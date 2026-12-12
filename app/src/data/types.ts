@@ -66,4 +66,4 @@ export const LONGEVITY = ["under 2 hours", "2-4 hours", "4-6 hours", "6-8 hours"
 export const SILLAGE = ["skin close", "arm's length", "fills a room", "leaves a trail"] as const;
 
 /** Spec 4.1 constants, shown on the "how it works" page. Keep in step with src/rules/similarity.ts. */
-export const SIMILARITY = { accordPoints: 2, notePoints: 1, minScore: 6, minSharedAccords: 2, maxMatches: 5 } as const;
+export const SIMILARITY = { accordPoints: 2, notePoints: 1, minScore: 8, minSharedAccords: 3, maxMatches: 5 } as const;

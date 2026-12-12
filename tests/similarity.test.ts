@@ -23,7 +23,7 @@ const floral: SimilarityInput = {
 describe("spec 4.2 similarity check", () => {
   const counts = noteCounts([freshSpicy, secondWoody, floral]);
 
-  it("scores the second fresh woody perfume 3 x 2 + 4 = 10 and shows it", () => {
+  it("scores the second fresh woody perfume 3 x 2 + 4 = 10 and shows it (passes 8 / 3 accords)", () => {
     const s = scorePair(freshSpicy, secondWoody, counts);
     expect(s.sharedAccords).toHaveLength(3);
     expect(s.sharedNotes).toHaveLength(4);
@@ -53,16 +53,16 @@ describe("threshold and ranking", () => {
   const base = (id: string, accords: string[], notes: string[], house = "H"): SimilarityInput =>
     ({ id, house, name: id, accords, notes });
 
-  it("needs at least two shared accords even when the score reaches 6", () => {
-    const self = base("self", ["woody", "amber", "citrus"], ["a", "b", "c", "d", "e"]);
-    const oneAccord = base("x", ["woody"], ["a", "b", "c", "d", "e"]); // 2 + 5 = 7, one accord
-    expect(similarPerfumes(self, [self, oneAccord])).toEqual([]);
+  it("needs at least three shared accords even when the score reaches the minimum", () => {
+    const self = base("self", ["woody", "amber", "citrus"], ["a", "b", "c", "d", "e", "f"]);
+    const twoAccords = base("x", ["woody", "amber"], ["a", "b", "c", "d", "e", "f"]); // 4 + 6 = 10, two accords
+    expect(similarPerfumes(self, [self, twoAccords])).toEqual([]);
   });
 
   it("breaks a score tie in favour of the rarer shared note", () => {
-    const self = base("self", ["woody", "amber"], ["bergamot", "birch", "x"]);
-    const common = base("common", ["woody", "amber"], ["bergamot", "x"]);   // shares bergamot, x
-    const rare = base("rare", ["woody", "amber"], ["birch", "x"]);          // shares birch, x
+    const self = base("self", ["woody", "amber", "musky"], ["bergamot", "birch", "x"]);
+    const common = base("common", ["woody", "amber", "musky"], ["bergamot", "x"]);   // 6 + 2 = 8, shares bergamot, x
+    const rare = base("rare", ["woody", "amber", "musky"], ["birch", "x"]);          // 6 + 2 = 8, shares birch, x
     const filler1 = base("f1", ["floral"], ["bergamot"]);
     const filler2 = base("f2", ["floral"], ["bergamot"]);
     const order = similarPerfumes(self, [self, common, rare, filler1, filler2]).map((m) => m.id);
@@ -70,8 +70,8 @@ describe("threshold and ranking", () => {
   });
 
   it("caps the list at five", () => {
-    const self = base("self", ["woody", "amber"], ["a", "b"]);
-    const others = Array.from({ length: 8 }, (_, i) => base(`p${i}`, ["woody", "amber"], ["a", "b"]));
+    const self = base("self", ["woody", "amber", "musky"], ["a", "b"]);
+    const others = Array.from({ length: 8 }, (_, i) => base(`p${i}`, ["woody", "amber", "musky"], ["a", "b"]));
     expect(similarPerfumes(self, [self, ...others])).toHaveLength(5);
   });
 

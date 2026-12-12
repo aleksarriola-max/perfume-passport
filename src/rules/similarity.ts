@@ -10,8 +10,8 @@
 
 export const ACCORD_POINTS = 2;
 export const NOTE_POINTS = 1;
-export const MIN_SCORE = 6;
-export const MIN_SHARED_ACCORDS = 2;
+export const MIN_SCORE = 8; // D-009, tuned on 95 live passports (was 6)
+export const MIN_SHARED_ACCORDS = 3; // D-009 (was 2)
 export const MAX_MATCHES = 5;
 
 export const NO_MATCH_TEXT = "Nothing else in the catalogue smells quite like this yet.";
