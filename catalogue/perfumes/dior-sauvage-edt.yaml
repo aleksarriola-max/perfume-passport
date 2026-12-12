@@ -1,0 +1,91 @@
+id: dior-sauvage-edt
+house: dior
+name: Sauvage
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_sauvage_edt
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_2015
+  - wiki_demachy
+perfumer:
+  value: François Demachy
+  status: verified
+  sources:
+  - dior_sauvage_universe
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources: &id001
+    - dior_sauvage_edt
+  - note: sichuan pepper
+    status: verified
+    sources: *id001
+  - note: ambroxan
+    status: verified
+    sources: *id001
+  - note: elemi
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_sauvage_edt:
+    kind: official
+    title: Sauvage Eau de Toilette — Dior
+    url: https://www.dior.com/en_us/beauty/products/sauvage-eau-de-toilette-Y0685240.html
+    accessed: '2026-12-12'
+  dior_sauvage_universe:
+    kind: official
+    title: Discover the Sauvage Universe — Dior
+    url: https://dior.com/en_au/fragrance/mens-fragrance/discover-sauvage
+    accessed: '2026-12-12'
+  nst_2015:
+    kind: press
+    title: Christian Dior Sauvage ~ new fragrance (Now Smell This, Aug 2015, citing WWD)
+    url: https://nstperfume.com/2015/08/09/christian-dior-sauvage-new-fragrance
+    accessed: '2026-12-12'
+  wiki_demachy:
+    kind: reference
+    title: François Demachy — Wikipedia
+    url: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Demachy
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
+- Dior's text says bergamot opens the scent, but does not label layers, so the spec's rule gives one unlayered list.
+  Dior's ingredient (INCI) list includes lavender oil; I did not treat INCI as a note claim.
+- 'excluded_single_source: {''notes'': [''lavender'', ''geranium'', ''vetiver'', ''patchouli''], ''why'': ''one
+  retailer pyramid only (The Perfume Shop); retailer alone never verifies''}'

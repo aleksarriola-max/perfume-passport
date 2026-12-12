@@ -1,0 +1,110 @@
+id: creed-aventus-edp
+house: creed
+name: Aventus
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_aventus
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+  - creed_aventus
+  - creed_journal_2023
+perfumer:
+  value: Olivier Creed with Erwin Creed
+  status: disputed
+  sources:
+  - creed_journal_2023
+  other:
+    value: Jean-Christophe Hérault (composed with Olivier and Erwin Creed)
+    sources:
+    - gearpatrol_aventus
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources: &id001
+    - creed_aventus
+  - note: lemon
+    display: Sicilian Lemon
+    status: verified
+    sources: *id001
+  - note: blackcurrant leaf
+    display: Blackcurrant Leaf Accord
+    status: verified
+    sources: *id001
+  heart:
+  - note: pineapple
+    display: Pineapple Accord
+    status: verified
+    sources: *id001
+  - note: pink pepper
+    status: verified
+    sources: *id001
+  - note: jasmine
+    display: Jasmine Accord
+    status: verified
+    sources: *id001
+  base:
+  - note: birch
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: musk
+    display: Musk Accord
+    status: verified
+    sources: *id001
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_aventus:
+    kind: official
+    title: Aventus — Creed Boutique
+    url: https://www.creedboutique.com/products/aventus
+    accessed: '2026-12-12'
+  creed_journal_2023:
+    kind: official
+    title: An Interview With Olivier & Erwin Creed (Creed Journal)
+    url: https://creedfragrances.co.uk/creed-journal/an-interview-with-olivier-erwin-creed-aventus-cologne
+    accessed: '2026-12-12'
+  gearpatrol_aventus:
+    kind: press
+    title: Creed Aventus explained — Gear Patrol
+    url: https://www.gearpatrol.com/style/grooming/a43507594/creed-aventus-explained
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
+- 'Official pyramid differs from the spec''s format example: pineapple is a heart note; no oakmoss or vanilla. ''Accord''
+  suffixes kept as display variants.'

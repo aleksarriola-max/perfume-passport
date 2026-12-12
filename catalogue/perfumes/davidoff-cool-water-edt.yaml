@@ -1,0 +1,82 @@
+id: davidoff-cool-water-edt
+house: davidoff
+name: Cool Water
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - davidoff_cw
+launch_year:
+  value: 1988
+  status: verified
+  sources:
+  - wiki_cw
+  - perfume_intelligence
+perfumer:
+  value: Pierre Bourdon
+  status: verified
+  sources:
+  - wiki_cw
+  - perfume_intelligence
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mint
+    status: verified
+    sources: &id001
+    - davidoff_cw
+  - note: lavender
+    status: verified
+    sources: *id001
+  - note: amber
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  davidoff_cw:
+    kind: official
+    title: Cool Water — Zino Davidoff
+    url: https://www.zinodavidoff.com/cs/node/346
+    accessed: '2026-12-12'
+  wiki_cw:
+    kind: reference
+    title: Cool Water (perfume) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Cool_Water_(perfume)
+    accessed: '2026-12-12'
+  perfume_intelligence:
+    kind: reference
+    title: Davidoff — Perfume Intelligence encyclopaedia
+    url: https://perfumeintelligence.co.uk/library/perfume/d/houses/davidoff.htm
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
+- 'excluded_single_source: {''notes'': [''coriander''], ''why'': ''retailer pyramids only (The Perfume Shop, Lookfantastic,
+  Sweetcare), likely one supplied text''}'
+- 'excluded_vintage: {''notes'': [''sea water'', ''rosemary'', ''jasmine'', ''geranium'', ''neroli'', ''oakmoss'',
+  ''musk'', ''sandalwood''], ''why'': ''older reference lists (Wikipedia, Perfume Intelligence) describe the 1988
+  composition; spec 3.0 forbids mixing vintage lists with the current formula''}'
+- FAILS 5.1 — only 3 verified current notes (minimum is 4)

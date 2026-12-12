@@ -1,0 +1,91 @@
+id: ysl-libre-edp
+house: yves-saint-laurent
+name: Libre
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wwd_2019
+  - nst_2019
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - wwd_2019
+  - nst_2019
+perfumer:
+  value: Anne Flipo and Carlos Benaïm
+  status: verified
+  sources:
+  - ysl_libre_edt
+  - wwd_2019
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    display: Diva Lavender
+    status: verified
+    sources: &id001
+    - wwd_2019
+    - nst_2019
+  - note: orange blossom
+    status: verified
+    sources: *id001
+  - note: vanilla
+    display: Madagascar vanilla
+    status: verified
+    sources: *id001
+  - note: neroli
+    status: verified
+    sources: *id001
+  - note: mandarin
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wwd_2019:
+    kind: press
+    title: YSL Beauté Poised To Launch Libre Women's Scent (WWD, 31 Jul 2019)
+    url: https://www.pressreader.com/usa/wwd-digital-daily/20190731/281590947174820
+    accessed: '2026-12-12'
+  nst_2019:
+    kind: press
+    title: Yves Saint Laurent Libre ~ new fragrance (Now Smell This, Aug 2019)
+    url: https://nstperfume.com/2019/08/01/yves-saint-laurent-libre-new-fragrance
+    accessed: '2026-12-12'
+  ysl_libre_edt:
+    kind: official
+    title: Libre Eau de Toilette — YSL Beauty (names the Libre perfumers)
+    url: https://www.yslbeauty.com/fragrance/fragrance-for-her/libre/libre-eau-de-toilette/WW-50789YSL.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
+- 'excluded_single_source: {''notes'': [''ambergris'', ''jasmine sambac'', ''white musks''], ''why'': ''one press
+  source or retailer pyramids only''}'

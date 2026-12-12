@@ -1,0 +1,77 @@
+id: chanel-no5-edp
+house: chanel
+name: N°5
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chanel_no5_edp
+launch_year:
+  value: 1921
+  status: verified
+  sources:
+  - chanel_no5_edp
+perfumer:
+  value: Ernest Beaux
+  status: verified
+  sources:
+  - chanel_no5_edp
+formula_note:
+  value: The eau de parfum was created in 1986 by Jacques Polge as a fuller version of Ernest Beaux's 1921 original,
+    per Chanel.
+  sources:
+  - chanel_no5_edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: aldehydes
+    status: verified
+    sources: &id001
+    - chanel_no5_edp
+  - note: rose
+    display: May Rose
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - formal
+  - night
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_no5_edp:
+    kind: official
+    title: N°5 Eau de Parfum — Chanel
+    url: https://www.chanel.com/hu/fragrance/p/125430/n5-eau-de-parfum-spray/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
+- 'caveat: Chanel also says ''bright citrus top notes'' — too generic to be a note.'

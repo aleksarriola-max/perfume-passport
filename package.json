@@ -1,0 +1,29 @@
+{
+  "name": "perfume-passport",
+  "version": "0.1.0",
+  "description": "Perfume Passport: one passport for every perfume. Catalogue data, rules and database.",
+  "scripts": {
+    "test": "vitest run --exclude tests/db.test.ts",
+    "test:db": "vitest run tests/db.test.ts",
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate.ts",
+    "coverage": "tsx scripts/coverage.ts",
+    "accords:report": "tsx scripts/accords-report.ts",
+    "load": "tsx scripts/load.ts"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "pg": "^8.23.1",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}

@@ -1,0 +1,105 @@
+id: mfk-baccarat-rouge-540-edp
+house: maison-francis-kurkdjian
+name: Baccarat Rouge 540
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_br540
+launch_year:
+  value: 2015
+  status: disputed
+  sources:
+  - afp_fashionnetwork_2015
+  - dazed_br540
+  other:
+    value: 2014 (250-bottle Baccarat limited edition) / 2016 (Wikipedia; Baccarat 'year of creation')
+    sources:
+    - nst_2014
+    - wiki_br540
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - afp_fashionnetwork_2015
+  - dazed_br540
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources: &id001
+    - mfk_br540
+  - note: saffron
+    status: verified
+    sources: *id001
+  - note: ambergris
+    display: Ambergris accord
+    status: verified
+    sources: *id001
+  - note: ambroxan
+    status: verified
+    sources: *id001
+  - note: hedione
+    status: verified
+    sources: *id001
+  - note: ethyl maltol
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_br540:
+    kind: official
+    title: Baccarat Rouge 540 Eau de Parfum — Maison Francis Kurkdjian
+    url: https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-eau-de-parfum-RA12232.html
+    accessed: '2026-12-12'
+  afp_fashionnetwork_2015:
+    kind: press
+    title: 'Baccarat Rouge 540: new addition to the MFK range (AFP-Relaxnews, Dec 2015)'
+    url: https://bd.fashionnetwork.com/news/Baccarat-Rouge-540-new-addition-to-the-Maison-Francis-Kurkdjian-perfume-range,607000.html
+    accessed: '2026-12-12'
+  dazed_br540:
+    kind: press
+    title: Francis Kurkdjian interview — Dazed
+    url: https://www.dazeddigital.com/beauty/article/70709/1/baccarat-rouge-540-francis-kurkdjian-interview-perfume-fragrance-scent
+    accessed: '2026-12-12'
+  nst_2014:
+    kind: press
+    title: Baccarat Rouge 540 ~ new fragrance (Now Smell This, Oct 2014)
+    url: https://nstperfume.com/2014/10/03/baccarat-rouge-540-new-fragrance/
+    accessed: '2026-12-12'
+  wiki_br540:
+    kind: reference
+    title: Baccarat Rouge 540 — Wikipedia
+    url: https://en.wikipedia.org/wiki/Baccarat_Rouge_540
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
+- 'excluded_single_source: {''notes'': [''cedar''], ''why'': "only in retailer pyramids (Dillard''s, Harrods, Bloomingdale''s,
+  Mecca), which copy one text; MFK says ''dry woody tones''"}'

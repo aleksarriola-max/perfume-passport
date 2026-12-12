@@ -1,0 +1,45 @@
+# The note vocabulary and the accord mapping table (spec 3.3, 3.4).
+#
+# Every note has exactly one primary accord (weight 1) and at most one secondary (weight 0.5).
+# The vocabulary holds only notes used in the catalogue. Synonyms are merged here, never in a
+# perfume file: "Calabrian Bergamot" is the note "bergamot" with a display variant on that passport.
+#
+# The mapping is curated data. Every change is logged in docs/decisions.md and re-runs the accords
+# for the whole catalogue.
+
+aldehydes:          {family: aldehydic, layer_habit: top,   primary: fresh,    secondary: powdery}
+amber:              {family: amber,     layer_habit: base,  primary: amber,    secondary: sweet}
+ambergris:          {family: animalic,  layer_habit: base,  primary: amber,    secondary: musky}
+ambroxan:           {family: amber,     layer_habit: base,  primary: amber,    secondary: woody}
+bergamot:           {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
+birch:              {family: woody,     layer_habit: base,  primary: smoky,    secondary: leathery}
+blackberry:         {family: fruity,    layer_habit: top,   primary: fruity,   secondary: sweet}
+blackcurrant leaf:  {family: green,     layer_habit: top,   primary: green,    secondary: fruity}
+cedar:              {family: woody,     layer_habit: base,  primary: woody}
+elemi:              {family: amber,     layer_habit: top,   primary: amber,    secondary: citrus}
+ethyl maltol:       {family: gourmand,  layer_habit: base,  primary: sweet}
+flint:              {family: mineral,   layer_habit: heart, primary: fresh,    secondary: smoky}
+grapefruit:         {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
+hedione:            {family: floral,    layer_habit: heart, primary: floral,   secondary: fresh}
+iris:               {family: floral,    layer_habit: heart, primary: powdery,  secondary: floral}
+jasmine:            {family: floral,    layer_habit: heart, primary: floral}
+jasmine sambac:     {family: floral,    layer_habit: heart, primary: floral}
+lavender:           {family: aromatic,  layer_habit: top,   primary: aromatic, secondary: floral}
+lemon:              {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
+mandarin:           {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fruity}
+mint:               {family: aromatic,  layer_habit: top,   primary: aromatic, secondary: fresh}
+musk:               {family: musk,      layer_habit: base,  primary: musky}
+neroli:             {family: floral,    layer_habit: top,   primary: floral,   secondary: citrus}
+orange:             {family: citrus,    layer_habit: top,   primary: citrus,   secondary: sweet}
+orange blossom:     {family: floral,    layer_habit: heart, primary: floral}
+patchouli:          {family: woody,     layer_habit: base,  primary: woody}
+pear:               {family: fruity,    layer_habit: top,   primary: fruity,   secondary: fresh}
+pepper:             {family: spicy,     layer_habit: top,   primary: spicy}
+pineapple:          {family: fruity,    layer_habit: top,   primary: fruity,   secondary: sweet}
+pink pepper:        {family: spicy,     layer_habit: top,   primary: spicy,    secondary: fruity}
+rose:               {family: floral,    layer_habit: heart, primary: floral}
+saffron:            {family: spicy,     layer_habit: top,   primary: spicy,    secondary: leathery}
+sandalwood:         {family: woody,     layer_habit: base,  primary: woody}
+sichuan pepper:     {family: spicy,     layer_habit: top,   primary: spicy,    secondary: citrus}
+tonka bean:         {family: gourmand,  layer_habit: base,  primary: sweet,    secondary: powdery}
+vanilla:            {family: gourmand,  layer_habit: base,  primary: sweet,    secondary: amber}

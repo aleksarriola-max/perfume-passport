@@ -1,0 +1,19 @@
+# Decisions log
+
+Every change to a rule, a fixed list or the mapping table is recorded here (spec 3.4, 3.6, 4.1).
+Newest first. "Open" means waiting for Aleks.
+
+| ID | Date | Status | Decision |
+| --- | --- | --- | --- |
+| D-009 | 2026-12-12 | **Open** | **Similarity threshold lets weak pairs through.** Aventus scores 6 against Shalimar (shared accords citrus, floral; shared notes bergamot, jasmine) and is shown as similar. Options: raise `MIN_SCORE` to 7; or require 3 shared accords; or retest once the seed is loaded (Phase 5). Pinned by an expected-fail test in `tests/catalogue.test.ts`. |
+| D-008 | 2026-12-12 | **Open** | **Accord tie-break hides base-note accords.** Aventus computes as fruity, citrus, fresh, green, floral: no smoky, which spec 4.3 says any honest description includes. Birch is its only smoky note and sits in the base, so the top-first tie-break puts smoky behind four top/heart accords at the same score. A mapping change can't fix this honestly. Smoky, leathery and musky also reach zero pilot perfumes. Options: (a) break ties base-first (the notes that last); (b) break ties by contributing notes before layer; (c) keep the rule and accept it. Pinned by an expected-fail test. |
+| D-007 | 2026-12-12 | **Open** | Added `mineral` (flint) and `aldehydic` (aldehydes) to `note_families`. Both pilot notes had no fitting family. |
+| D-006 | 2026-12-12 | Default | First-release size waits for Aleks's own timing of three pilot passports. |
+| D-005 | 2026-12-12 | Default | No links to Fragrantica or Parfumo until they confirm a plain "read more" link is welcome. |
+| D-004 | 2026-12-12 | Default | Similarity constants unchanged (`MIN_SCORE` 6, `MIN_SHARED_ACCORDS` 2); retest in Phase 5. See D-009. |
+| D-003 | 2026-12-12 | Default | A staff answer in the Q&A on a house's own product page counts as an official source, with its own source kind `official_qa` so it stays visible. |
+| D-002 | 2026-12-12 | Default | Minimum verified notes to ship stays at 4 (`MIN_NOTES_TO_SHIP`). |
+| D-001 | 2026-12-12 | Default | Passports without published layers: (a) the passport page gets an unlayered notes view that unfolds as well as the pyramid; (b) a note order taken from the house's own description is allowed, stored as `notes.basis: house_prose` and labelled on the page. Retailer pyramids are never used for layers. |
+| D-000 | 2026-12-12 | Done | Catalogue format is YAML, one file per perfume, because it is the easiest format to read and review in a pull request, and it allows comments next to the data. |
+
+"Default" decisions were taken from Claude's Phase 0 recommendations when Aleks said "start". Any of them can be overturned.

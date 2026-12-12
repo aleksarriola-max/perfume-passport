@@ -1,0 +1,91 @@
+id: guerlain-shalimar-edp
+house: guerlain
+name: Shalimar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - guerlain_shalimar_edp
+launch_year:
+  value: 1925
+  status: verified
+  sources:
+  - guerlain_shalimar_100
+  - wiki_shalimar
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+  - guerlain_shalimar_100
+formula_note:
+  value: Created by Jacques Guerlain in 1921 per Wikipedia, released 1925; the eau de parfum is a later concentration
+    of the original.
+  sources:
+  - wiki_shalimar
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - guerlain_shalimar_edp
+  - note: iris
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: rose
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: tonka bean
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_shalimar_edp:
+    kind: official
+    title: Shalimar Eau de Parfum — Guerlain
+    url: https://www.guerlain.com/us/en-us/p/shalimar-eau-de-parfum-P011355.html
+    accessed: '2026-12-12'
+  guerlain_shalimar_100:
+    kind: official
+    title: Shalimar — 100 years — Guerlain
+    url: https://www.guerlain.com/us/en-us/c/shalimar.html
+    accessed: '2026-12-12'
+  wiki_shalimar:
+    kind: reference
+    title: Shalimar (perfume) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Shalimar_(perfume)
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.

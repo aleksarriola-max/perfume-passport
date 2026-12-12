@@ -1,0 +1,87 @@
+id: lancome-la-vie-est-belle-edp
+house: lancome
+name: La Vie Est Belle
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lancome_guide
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - lancome_guide
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - lancome_perfumers
+  - lancome_guide
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources: &id001
+    - lancome_guide
+  - note: blackberry
+    status: verified
+    sources: *id001
+  heart:
+  - note: iris
+    display: Pallida Iris concrete
+    status: verified
+    sources: *id001
+  - note: orange blossom
+    status: verified
+    sources: *id001
+  - note: jasmine sambac
+    status: verified
+    sources: *id001
+  base:
+  - note: patchouli
+    display: Heart of Patchouli essence
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lancome_guide:
+    kind: official
+    title: A guide to La Vie Est Belle fragrance — Lancôme UK
+    url: https://www.lancome.co.uk/discover-lancome/a-guide-to-la-vie-est-belle-fragrance.html
+    accessed: '2026-12-12'
+  lancome_perfumers:
+    kind: official
+    title: Our perfumers — Lancôme USA
+    url: https://www.lancome-usa.com/our-perfumers.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
+- 'caveat: Lancôme''s guide lists no vanilla or praline in the base, though its 2012 launch copy (via Now Smell
+  This) named a ''gourmand accord'' of vanilla, tonka, praline. Flag for review: current vs launch lists differ.'

@@ -1,0 +1,95 @@
+id: chanel-bleu-de-chanel-edp
+house: chanel
+name: Bleu de Chanel
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chanel_bleu_edp
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - wiki_bleu
+  - afp_malaymail_2018
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - wiki_bleu
+  - afp_malaymail_2018
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    status: verified
+    sources:
+    - chanel_bleu_edp
+  - note: sandalwood
+    display: New Caledonian Sandalwood
+    status: verified
+    sources:
+    - chanel_bleu_edp
+  - note: tonka bean
+    status: verified
+    sources:
+    - chanel_bleu_qa
+  - note: vanilla
+    status: verified
+    sources:
+    - chanel_bleu_qa
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_bleu_edp:
+    kind: official
+    title: Bleu de Chanel Eau de Parfum — Chanel
+    url: https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/
+    accessed: '2026-12-12'
+  wiki_bleu:
+    kind: reference
+    title: Bleu de Chanel — Wikipedia
+    url: https://en.wikipedia.org/wiki/Bleu_de_Chanel
+    accessed: '2026-12-12'
+  afp_malaymail_2018:
+    kind: press
+    title: '''Bleu de Chanel'' channels elegance in new Parfum-strength fragrance (AFP-Relaxnews via Malay Mail,
+      2018)'
+    url: https://www.malaymail.com/news/life/2018/05/29/bleu-de-chanel-channels-elegance-in-new-parfum-strength-fragrance/1635999
+    accessed: '2026-12-12'
+  chanel_bleu_qa:
+    kind: official_qa
+    title: Bleu de Chanel Eau de Parfum — Chanel staff answer in product Q&A (Aug 2024)
+    url: https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
+- 'caveat: cedar and sandalwood come from Chanel''s product description; tonka bean and vanilla come from a Chanel
+  staff answer (Aug 2024) in the Q&A on the same official page. ''Citrus'', ''ambery'' and ''musky'' are too generic
+  to be notes.'
