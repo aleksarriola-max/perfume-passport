@@ -1,0 +1,80 @@
+id: dior-eau-sauvage-edt
+house: dior
+name: Eau Sauvage
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_eau_sauvage_edt
+launch_year:
+  value: 1966
+  status: verified
+  sources:
+  - dior_discover_eau_sauvage
+perfumer:
+  value: Edmond Roudnitska
+  status: verified
+  sources:
+  - dior_discover_eau_sauvage
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: San Carlo Bergamot from Calabria
+    status: verified
+    sources: &id001
+    - dior_eau_sauvage_edt
+  - note: hedione
+    status: verified
+    sources: *id001
+  - note: lavender
+    status: verified
+    sources: *id001
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_eau_sauvage_edt:
+    kind: official
+    title: Eau Sauvage Eau de Toilette — Dior
+    url: https://www.dior.com/en_au/beauty/products/eau-sauvage-eau-de-toilette-Y0097001.html
+    accessed: '2026-12-12'
+  dior_discover_eau_sauvage:
+    kind: official
+    title: Discover Eau Sauvage — Dior
+    url: https://dior.com/en_si/beauty/discover-eau-sauvage/dlp-frag-eausauvage.html
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "All five notes are named in Dior's product page text (bergamot, hedione, lavender, oak moss, patchouli). \"Floral notes\" and \"woody notes\" are too generic to count. Dior gives no layers, so one unlayered list."

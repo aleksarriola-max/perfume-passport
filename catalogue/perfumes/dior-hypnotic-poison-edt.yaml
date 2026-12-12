@@ -1,0 +1,100 @@
+id: dior-hypnotic-poison-edt
+house: dior
+name: Hypnotic Poison
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_hypnotic_poison_edt
+launch_year:
+  value: 1998
+  status: verified
+  sources:
+  - bdj_hypnotic_poison
+  - nst_hypnotic_poison_2006
+perfumer:
+  value: Annick Menardo
+  status: verified
+  sources:
+  - bdj_hypnotic_poison
+  - nst_hypnotic_poison_2006
+notes:
+  basis: unlayered
+  unlayered:
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - dior_hypnotic_poison_edt
+  - note: caraway
+    status: verified
+    sources: &id001
+    - bdj_hypnotic_poison
+    - nst_hypnotic_poison_2006
+  - note: jasmine
+    status: verified
+    sources:
+    - dior_hypnotic_poison_edt
+  - note: vanilla
+    status: verified
+    sources:
+    - dior_hypnotic_poison_edt
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_hypnotic_poison_edt:
+    kind: official
+    title: Hypnotic Poison Eau de Toilette — Dior
+    url: https://www.dior.com/en_au/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html
+    accessed: '2026-12-12'
+  bdj_hypnotic_poison:
+    kind: press
+    title: 'Christian Dior Hypnotic Poison: perfume review (Bois de Jasmin)'
+    url: https://boisdejasmin.com/?p=1033
+    accessed: '2026-12-12'
+  nst_hypnotic_poison_2006:
+    kind: press
+    title: 'The Christian Dior Poisons, part 2: Hypnotic Poison (Now Smell This, May 2006)'
+    url: https://nstperfume.com/2006/05/18/the-christian-dior-poisons-part-2-hypnotic-poison/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Dior labels almond as a top note, jasmine as the heart and vanilla as the base note. Caraway and musk come from
+  two press sources (Bois de Jasmin, Now Smell This), which pair them in accords with almond and with vanilla respectively;
+  I placed them in those layers. Both press sources date from about 2006 and may describe an older formula. Reviewer
+  check.
+- Press names the jasmine as jasmine sambac; Dior just says jasmine, so I kept jasmine.
+- 'excluded_single_source: {''notes'': [''moss'', ''jacaranda wood''], ''why'': ''moss is too generic; jacaranda
+  wood is paired only with moss, so unlike caraway and musk it cannot be placed in one of Dior''s layers without
+  guessing''}'
+- Wikipedia's François Demachy list gives "Hypnotic Poison (2000)" uncited; both press sources credit Annick Menardo,
+  1998.
+- 'Coordinator: Dior''s labelled pyramid has only 3 notes, so per D-011 this is one unlayered list; caraway and
+  musk come from two 2006 press reviews and may describe an earlier formula.'

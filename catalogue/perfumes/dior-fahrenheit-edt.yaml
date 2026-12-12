@@ -1,0 +1,100 @@
+id: dior-fahrenheit-edt
+house: dior
+name: Fahrenheit
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_fahrenheit_edt
+launch_year:
+  value: 1988
+  status: verified
+  sources:
+  - dior_discover_fahrenheit
+  - nst_fahrenheit_2007
+perfumer:
+  value: Jean-Louis Sieuzac
+  status: verified
+  sources:
+  - nst_fahrenheit_2007
+  - persolaise_fahrenheit_2014
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Sicilian Mandarin
+    status: verified
+    sources: &id001
+    - dior_fahrenheit_edt
+  heart:
+  - note: violet leaf
+    display: Violet
+    status: verified
+    sources: *id001
+  base:
+  - note: leather
+    status: verified
+    sources: *id001
+  - note: birch
+    status: verified
+    sources: *id001
+  - note: styrax
+    status: verified
+    sources: *id001
+  - note: cade
+    status: verified
+    sources: *id001
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - smoky
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_fahrenheit_edt:
+    kind: official
+    title: Fahrenheit Eau de Toilette — Dior
+    url: https://www.dior.com/en_us/beauty/products/Y0066001-
+    accessed: '2026-12-12'
+  dior_discover_fahrenheit:
+    kind: official
+    title: Discover Fahrenheit — Dior
+    url: https://dior.com/en_th/beauty/discover-fahrenheit.html
+    accessed: '2026-12-12'
+  nst_fahrenheit_2007:
+    kind: press
+    title: Christian Dior Fahrenheit for men — fragrance review (Now Smell This, Jun 2007)
+    url: https://nstperfume.com/2007/06/07/christian-dior-fahrenheit-for-men-fragrance-review
+    accessed: '2026-12-12'
+  persolaise_fahrenheit_2014:
+    kind: press
+    title: 'Persolaise review: Fahrenheit Le Parfum (Persolaise, Apr 2014)'
+    url: https://persolaise.com/2014/04/persolaise-review-fahrenheit-le-parfum.html
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are published by Dior on the product page (mandarin is \"the top note\", violet \"a heart note\", leather \"a base note\"). Birch, styrax and cade are the notes Dior says recreate the leather, so they sit with it in the base."
+- "Dior describes the violet through its leaves (green, slightly floral), so the note is violet leaf with display \"Violet\"."
+- "excluded_single_source: {'notes': ['bergamot', 'honeysuckle', 'hawthorn', 'sandalwood', 'nutmeg', 'cedar', 'patchouli', 'tonka bean'], 'why': 'Now Smell This 2007 list only, and it describes the older formula; not on Dior's current page'}"
+- "Wikipedia names Maurice Roger alongside Sieuzac without a citation; not treated as a perfumer claim."

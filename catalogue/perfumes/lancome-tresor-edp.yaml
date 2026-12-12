@@ -1,0 +1,91 @@
+id: lancome-tresor-edp
+house: lancome
+name: Trésor
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lancome_tresor_edp
+launch_year:
+  value: 1990
+  status: verified
+  sources:
+  - lancome_tresor_edp
+perfumer:
+  value: Sophia Grojsman
+  status: verified
+  sources:
+  - lancome_tresor_edp
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Rose Petals
+    status: verified
+    sources: &id001
+    - lancome_tresor_edp
+  - note: apricot
+    display: Apricot Blossoms
+    status: verified
+    sources: *id001
+  - note: peach
+    display: Peach Tree Flowers
+    status: verified
+    sources: *id001
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: heliotrope
+    status: verified
+    sources: *id001
+  - note: iris
+    status: verified
+    sources: *id001
+  base:
+  - note: sandalwood
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lancome_tresor_edp:
+    kind: official
+    title: Trésor Eau de Parfum — Lancôme UK
+    url: https://www.lancome.co.uk/perfume/women-s-perfume/tresor/tresor-eau-de-parfum/072025-LAC.html
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Lancôme publishes top, middle and base notes. 'Apricot Blossoms' and 'Peach Tree Flowers' are stored as the notes apricot and peach with display variants; reviewer may prefer separate blossom notes."

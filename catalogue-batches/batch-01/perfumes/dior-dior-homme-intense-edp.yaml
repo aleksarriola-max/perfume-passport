@@ -1,0 +1,77 @@
+id: dior-dior-homme-intense-edp
+house: dior
+name: Dior Homme Intense
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_homme_intense
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+  - bdj_dior_homme
+  - nst_dior_homme_2005
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    status: verified
+    sources: &id001
+    - dior_homme_intense
+  - note: ambrette
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Warm Cedar
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_homme_intense:
+    kind: official
+    title: Dior Homme Intense Eau de Parfum — Dior
+    url: https://www.dior.com/en_us/beauty/products/dior-homme-intense-Y0479201.html
+    accessed: '2026-12-12'
+  bdj_dior_homme:
+    kind: press
+    title: Christian Dior Dior Homme review — Bois de Jasmin
+    url: https://boisdejasmin.com/?p=971
+    accessed: '2026-12-12'
+  nst_dior_homme_2005:
+    kind: press
+    title: Dior Homme by Christian Dior — fragrance review (Now Smell This, Sep 2005)
+    url: https://nstperfume.com/2005/09/14/dior-homme-by-christian-dior-fragrance-review
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft: only three notes named by Dior (iris, ambrette, cedar); 'ambery facet' is too generic. Ship rule needs four."
+- "Launch year is the original Dior Homme (2005, Olivier Polge), per the brief. Both press sources review the original, not the Intense, so they were not used for notes or for the Intense's perfumer; perfumer left not_verified."

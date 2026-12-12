@@ -1,0 +1,80 @@
+id: rochas-moustache-edp
+house: rochas
+name: Moustache
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rochas_moustache_edp
+launch_year:
+  value: 1949
+  status: verified
+  sources:
+  - rochas_moustache_edp
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources: &id001
+    - rochas_moustache_edp
+  - note: pink pepper
+    display: Pink Peppercorns
+    status: verified
+    sources: *id001
+  heart:
+  - note: rose
+    display: Rose of Bulgaria
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Atlas Cedar
+    status: verified
+    sources: *id001
+  base:
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: benzoin
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rochas_moustache_edp:
+    kind: official
+    title: Moustache Eau de Parfum — Rochas
+    url: https://www-p.rochas.com/en/perfumes/moustache-eau-de-parfum
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Id and concentration changed from the assignment (rochas-moustache-edt): Rochas's site sells Moustache only as an Eau de Parfum; no Eau de Toilette is listed."
+- "Launch year 1949 is the original Moustache, per Rochas and the brief. The current eau de parfum's notes (mandarin, pink pepper, rose, cedar, patchouli, benzoin) read as a modern reworking; its perfumer is not named by Rochas and was not found in press, so not_verified. Wikipedia credits the 1949 original to Edmond Roudnitska, uncited."

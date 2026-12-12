@@ -1,0 +1,87 @@
+id: moschino-toy-2-edp
+house: moschino
+name: Toy 2
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - nst_toy2_2018
+  - moodie_toy2
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources: &press
+    - nst_toy2_2018
+    - moodie_toy2
+  - note: apple
+    status: verified
+    sources: *press
+  - note: magnolia
+    status: verified
+    sources: *press
+  - note: peony
+    status: verified
+    sources: *press
+  - note: jasmine
+    status: verified
+    sources: *press
+  - note: white currant
+    status: verified
+    sources: *press
+  - note: musk
+    status: verified
+    sources: *press
+  - note: sandalwood
+    status: verified
+    sources: *press
+  - note: amberwood
+    status: verified
+    sources: *press
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_toy2_2018:
+    kind: press
+    title: Moschino Toy 2 ~ new fragrance (Now Smell This, Sep 2018)
+    url: https://nstperfume.com/2018/09/21/moschino-toy-2-new-fragrance/
+    accessed: '2026-12-12'
+  moodie_toy2:
+    kind: press
+    title: 'The bear is back: Euroitalia gets playful with Moschino Toy 2 (The Moodie Davitt Report)'
+    url: https://moodiedavittreport.com/?p=383925
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "No Moschino-owned product page with notes was found (search returned only retailers), so concentration and notes rest on two press sources from different sites. Both likely draw on the same Euroitalia press kit. Reviewer check."
+- "Moodie Davitt labels top/heart/base but Now Smell This does not, so the list is unlayered."
+- "Launch year not_verified: Now Smell This announced it in September 2018, but no second dated source was confirmed. Perfumer: none named in either source; not_verified rather than not_credited because the house page was not reached."

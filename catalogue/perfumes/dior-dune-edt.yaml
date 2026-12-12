@@ -1,0 +1,73 @@
+id: dior-dune-edt
+house: dior
+name: Dune
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_dune
+launch_year:
+  value: 1991
+  status: verified
+  sources:
+  - dior_dune
+perfumer:
+  value: Dominique Ropion and Jean-Louis Sieuzac
+  status: verified
+  sources:
+  - dior_dune
+notes:
+  basis: house_prose
+  top:
+  - note: blackcurrant bud
+    display: Blackcurrant Bud Absolute
+    status: verified
+    sources: &id001
+    - dior_dune
+  - note: mandarin
+    status: verified
+    sources: *id001
+  heart:
+  - note: rose
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dune:
+    kind: official
+    title: Dune Eau de Toilette — Dior
+    url: https://www.dior.com/en_us/beauty/products/dune-Y0000411.html
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are house_prose: Dior's text puts blackcurrant bud and mandarin first, then a floral heart of rose and jasmine, wrapped in a \"woody accord\". The woody accord names no material, so there is no base layer."
+- "Dior calls the scent floral and amber; family Amber is my reading of that, reviewer may prefer Floral."

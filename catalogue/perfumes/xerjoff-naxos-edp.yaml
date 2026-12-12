@@ -1,0 +1,99 @@
+id: xerjoff-naxos-edp
+house: xerjoff
+name: Naxos
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kafkaesque_naxos_2016
+  - temptalia_naxos
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_credited
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources: &id001
+    - xerjoff_naxos
+  - note: bergamot
+    status: verified
+    sources: *id001
+  - note: lavender
+    status: verified
+    sources: *id001
+  - note: olibanum
+    display: Incense from Oman
+    status: verified
+    sources: *id001
+  heart:
+  - note: jasmine sambac
+    status: verified
+    sources: *id001
+  - note: honey
+    status: verified
+    sources: *id001
+  - note: cinnamon
+    status: verified
+    sources: *id001
+  base:
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: tobacco
+    display: Tobacco Leaf
+    status: verified
+    sources: *id001
+  - note: tonka bean
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xerjoff_naxos:
+    kind: official
+    title: Naxos — Xerjoff
+    url: https://www.xerjoff.com/products/naxos
+    accessed: '2026-12-12'
+  kafkaesque_naxos_2016:
+    kind: press
+    title: Xerjoff XJ 1861 Naxos (Kafkaesque, Aug 2016)
+    url: https://kafkaesqueblog.com/2016/08/12/xerjoff-xj-1861-naxos/
+    accessed: '2026-12-12'
+  temptalia_naxos:
+    kind: press
+    title: Xerjoff Naxos Eau de Parfum review (Temptalia, 2022)
+    url: https://www.temptalia.com/xerjoff-naxos-perfume-review
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Xerjoff's page publishes top, heart and base notes but gives the type only as 'Perfume'; Eau de Parfum comes from two press sources (Kafkaesque, Temptalia)."
+- "'Cashmere' in Xerjoff's heart left out: it is a fantasy/woody-musk descriptor, and Kafkaesque's 'Cashmeran' comes from a list built from a retailer and Fragrantica."
+- "Launch year not_verified: Kafkaesque says 2015, no second trusted source found. Perfumer not_credited: Xerjoff's page and both press sources name no one."

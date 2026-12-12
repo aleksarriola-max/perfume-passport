@@ -1,0 +1,98 @@
+id: dior-sauvage-edp
+house: dior
+name: Sauvage
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_sauvage_edp
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_2015
+  - wiki_demachy
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources: &id001
+    - dior_sauvage_edp
+  heart:
+  - note: sichuan pepper
+    status: verified
+    sources: *id001
+  - note: lavender
+    status: verified
+    sources: *id001
+  - note: star anise
+    status: verified
+    sources: *id001
+  base:
+  - note: vanilla
+    display: Papua New Guinean Vanilla Extract
+    status: verified
+    sources: *id001
+  - note: ambroxan
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_sauvage_edp:
+    kind: official
+    title: Sauvage Eau de Parfum — Dior
+    url: https://www.dior.com/en_us/beauty/products/sauvage-eau-de-parfum-Y0785220.html
+    accessed: '2026-12-12'
+  nst_2015:
+    kind: press
+    title: Christian Dior Sauvage ~ new fragrance (Now Smell This, Aug 2015, citing WWD)
+    url: https://nstperfume.com/2015/08/09/christian-dior-sauvage-new-fragrance
+    accessed: '2026-12-12'
+  wiki_demachy:
+    kind: reference
+    title: François Demachy — Wikipedia
+    url: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Demachy
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are house_prose from Dior's product page FAQ (opens with bergamot, heart of Sichuan pepper, lavender and
+  star anise, dry-down of vanilla extract and ambroxan). Patchouli is named elsewhere on the same page without a
+  position; I placed it in the base next to the vanilla it is paired with. Reviewer check.
+- Launch year is the original Sauvage (2015), per the brief. The eau de parfum followed later; no trusted source
+  found for its own year or perfumer, so perfumer is not_verified (Dior's Sauvage universe page credits Demachy
+  only for the Parfum).
+- Dior's Sauvage universe page lists nutmeg and pink pepper for the eau de parfum; the current product page does
+  not, so they are left out (current formula only).
+- 'Coordinator: patchouli removed. Dior names it but gives it no place in the order it describes, and layers are
+  never guessed.'

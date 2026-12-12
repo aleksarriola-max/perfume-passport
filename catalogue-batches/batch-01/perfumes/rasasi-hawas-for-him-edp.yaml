@@ -1,0 +1,87 @@
+id: rasasi-hawas-for-him-edp
+house: rasasi
+name: Hawas for Him
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rasasi_om_hawas
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources: &id001
+    - rasasi_om_hawas
+  - note: bergamot
+    status: verified
+    sources: *id001
+  - note: lemon
+    status: verified
+    sources: *id001
+  - note: cinnamon
+    status: verified
+    sources: *id001
+  heart:
+  - note: orange blossom
+    status: verified
+    sources: *id001
+  - note: cardamom
+    status: verified
+    sources: *id001
+  - note: plum
+    status: verified
+    sources: *id001
+  base:
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: ambergris
+    display: Grey Amber
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - fresh
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rasasi_om_hawas:
+    kind: official
+    title: Hawas for Him Eau de Parfum 100 ml — Rasasi Perfumes Oman store (om.rasasistore.com)
+    url: https://om.rasasistore.com/products/fs331002
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft on purpose: rasasi.com would not load, and the only house-like page is om.rasasistore.com, branded 'Welcome to Rasasi Perfumes' with regional sister stores (ksa., om.). I could not confirm Rasasi owns it, and its own description names sandalwood and cedar, which its note lists do not. If a reviewer confirms the store is Rasasi's, this can go live (10 notes, published layers)."
+- "'Grey Amber' is stored as ambergris (display variant). 'Dift Wood' (driftwood, a fantasy accord) left out."
+- "Launch year and perfumer not_verified: no press or house source found within the lookup budget."

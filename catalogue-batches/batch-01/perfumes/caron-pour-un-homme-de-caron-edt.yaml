@@ -1,0 +1,87 @@
+id: caron-pour-un-homme-de-caron-edt
+house: caron
+name: Pour un Homme de Caron
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - caron_puh
+launch_year:
+  value: 1934
+  status: verified
+  sources:
+  - caron_puh
+perfumer:
+  value: Ernest Daltroff
+  status: verified
+  sources:
+  - bdj_caron_puh
+  - nst_caron_puh_2011
+notes:
+  basis: published
+  top:
+  - note: lavender
+    status: verified
+    sources: &id001
+    - caron_puh
+  - note: lavandin
+    status: verified
+    sources: *id001
+  heart:
+  - note: rose
+    status: verified
+    sources: *id001
+  base:
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  caron_puh:
+    kind: official
+    title: Pour Un Homme de Caron Eau de Toilette — Parfums Caron
+    url: https://parfumscaron.com/en/products/pour-un-homme-vaporisateur
+    accessed: '2026-12-12'
+  bdj_caron_puh:
+    kind: press
+    title: 'Caron Pour Un Homme: perfume review (Bois de Jasmin)'
+    url: https://boisdejasmin.com/?p=738
+    accessed: '2026-12-12'
+  nst_caron_puh_2011:
+    kind: press
+    title: Caron Pour un Homme — fragrance review (Now Smell This, Sep 2011)
+    url: https://nstperfume.com/2011/09/21/caron-pour-un-homme-fragrance-review/
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Caron publishes top, heart and base notes. Its base also lists 'amber notes', left out as too generic. Lavandin is kept separate from lavender (a different plant)."

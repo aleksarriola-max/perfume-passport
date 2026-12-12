@@ -1,0 +1,83 @@
+id: coach-coach-edp
+house: coach
+name: Coach
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - coach_edp
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - nst_coach_2016
+  - saudigazette_coach_2016
+perfumer:
+  value: Anne Flipo and Juliette Karagueuzoglou
+  status: verified
+  sources:
+  - nst_coach_2016
+  - saudigazette_coach_2016
+notes:
+  basis: house_prose
+  top:
+  - note: raspberry
+    status: verified
+    sources: &id001
+    - coach_edp
+  heart:
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources: *id001
+  base:
+  - note: musk
+    display: Suede Musk
+    status: verified
+    sources: *id001
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  coach_edp:
+    kind: official
+    title: Eau de Parfum 90 ml — Coach
+    url: https://www.coach.com/products/eau-de-parfum-90ml/B2002.html
+    accessed: '2026-12-12'
+  nst_coach_2016:
+    kind: press
+    title: Coach The Fragrance ~ new perfume (Now Smell This, Jul 2016)
+    url: https://nstperfume.com/2016/07/21/coach-the-fragrance-new-perfume/
+    accessed: '2026-12-12'
+  saudigazette_coach_2016:
+    kind: press
+    title: Coach unveils new fragrance for women in Saudi Arabia (Saudi Gazette, Nov 2016)
+    url: https://saudigazette.com.sa/article/166677
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft: only three verified notes. Coach's page names raspberry (top), Turkish rose (heart) and a suede musk base, in that order (house_prose)."
+- "excluded_single_source: pear, pink pepper, gardenia, cyclamen, sandalwood (Now Smell This only; Saudi Gazette repeats only Coach's three)."

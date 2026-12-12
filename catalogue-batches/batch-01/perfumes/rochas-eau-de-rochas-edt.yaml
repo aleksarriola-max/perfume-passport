@@ -1,0 +1,104 @@
+id: rochas-eau-de-rochas-edt
+house: rochas
+name: Eau de Rochas
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - rochas_eau_de_rochas
+launch_year:
+  value: 1970
+  status: verified
+  sources:
+  - rochas_eau_de_rochas
+  - nst_eau_de_rochas_2008
+perfumer:
+  value: Nicolas Mamounas
+  status: verified
+  sources:
+  - nst_eau_de_rochas_2008
+  - cfb_eau_de_rochas
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - rochas_eau_de_rochas
+  - note: mandarin
+    status: verified
+    sources: *id001
+  - note: lemon
+    status: verified
+    sources: *id001
+  - note: verbena
+    status: verified
+    sources: *id001
+  heart:
+  - note: narcissus
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: lily of the valley
+    status: verified
+    sources: *id001
+  base:
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources: *id001
+  - note: myrrh
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rochas_eau_de_rochas:
+    kind: official
+    title: Eau de Rochas Eau de Toilette — Rochas
+    url: https://www-p.rochas.com/en?p=5155
+    accessed: '2026-12-12'
+  nst_eau_de_rochas_2008:
+    kind: press
+    title: Rochas Eau de Rochas — fragrance review (Now Smell This, Jul 2008)
+    url: https://nstperfume.com/2008/07/23/rochas-eau-de-rochas-fragrance-review/
+    accessed: '2026-12-12'
+  cfb_eau_de_rochas:
+    kind: press
+    title: 'ÇaFleureBon Saturday Night Classics: Eau de Rochas review (Nicolas Mamounas) 1970'
+    url: https://cafleurebon.com/cafleurebon-saturday-night-classics-eau-de-rochas-review-nicolas-mamounas-1970-50th-anniversary/
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Rochas publishes top, heart and base notes. The page was summarised by the fetch tool; verbena's position in the top was given as 'with verbena' after the citrus. Reviewer check."
+- "The Rochas URL is the www-p host of rochas.com, as returned by search. ÇaFleureBon confirmed from its headline only. Spellings differ (Nicolas / Nicholas); Nicolas used."

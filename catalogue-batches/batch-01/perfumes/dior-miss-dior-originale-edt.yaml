@@ -1,0 +1,87 @@
+id: dior-miss-dior-originale-edt
+house: dior
+name: Miss Dior Originale
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_miss_dior_originale_edt
+launch_year:
+  value: 1947
+  status: verified
+  sources:
+  - dior_miss_dior_edp
+  - wiki_miss_dior
+perfumer:
+  status: not_verified
+formula_note:
+  value: Wikipedia, citing The Telegraph (2013), says François Demachy revised the 1947 formula in 2011 and it was renamed
+    Miss Dior Original.
+  sources:
+  - wiki_miss_dior
+notes:
+  basis: unlayered
+  unlayered:
+  - note: galbanum
+    status: verified
+    sources: &id001
+    - dior_miss_dior_originale_edt
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: rose
+    display: Grasse Rose Absolute
+    status: verified
+    sources: *id001
+  - note: patchouli
+    display: Patchouli Essence
+    status: verified
+    sources: *id001
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_miss_dior_originale_edt:
+    kind: official
+    title: Miss Dior Eau de Toilette (Eau de toilette originale) — Dior Singapore
+    url: https://www.dior.com/en_sg/beauty/products/miss-dior-Y0062202.html
+    accessed: '2026-12-12'
+  dior_miss_dior_edp:
+    kind: official
+    title: Miss Dior Eau de Parfum — Dior (says Miss Dior was born in 1947)
+    url: https://dior.com/en_ie/beauty/products/miss-dior-eau-de-parfum-Y0996347.html
+    accessed: '2026-12-12'
+  wiki_miss_dior:
+    kind: reference
+    title: Miss Dior — Wikipedia (citing The Telegraph, Nov 2013)
+    url: https://en.wikipedia.org/wiki/Miss_Dior
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Dior sells this as \"Miss Dior Eau de Toilette\" with the subtitle \"Eau de toilette originale\" and calls it Miss Dior Original, the first Christian Dior fragrance. I kept the assignment's name, Miss Dior Originale."
+- "Dior's text puts galbanum's freshness over a floral heart of jasmine and rose, with patchouli, but gives no full order, so one unlayered list."
+- "Perfumer not_verified. Wikipedia (citing The Telegraph) credits Paul Vacher and Jean Carles for 1947 and a 2011 revision to François Demachy, but I could not reach a second trusted source before my web-fetch quota ran out."

@@ -1,0 +1,97 @@
+id: dior-poison-edt
+house: dior
+name: Poison
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_poison_edt
+launch_year:
+  value: 1985
+  status: verified
+  sources:
+  - dior_hypnotic_poison_edt
+  - nst_poison_2006
+perfumer:
+  value: Édouard Fléchier
+  status: disputed
+  sources:
+  - nst_poison_2006
+  other:
+    value: Édouard Fléchier and Jean Guichard
+    sources:
+    - persolaise_poison_2022
+notes:
+  basis: unlayered
+  unlayered:
+  - note: coriander
+    status: verified
+    sources: &id001
+    - dior_poison_edt
+  - note: honey
+    status: verified
+    sources: *id001
+  - note: opoponax
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_poison_edt:
+    kind: official
+    title: Poison Eau de Toilette — Dior
+    url: https://dior.com/en_ee/beauty/products/poison-Y0063201.html
+    accessed: '2026-12-12'
+  dior_hypnotic_poison_edt:
+    kind: official
+    title: Hypnotic Poison Eau de Toilette — Dior (says Poison was created in 1985)
+    url: https://www.dior.com/en_au/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html
+    accessed: '2026-12-12'
+  nst_poison_2006:
+    kind: press
+    title: 'The Christian Dior Poisons, part 1: Poison and Tendre Poison (Now Smell This, May 2006)'
+    url: https://nstperfume.com/2006/05/17/the-christian-dior-poisons-part-1-poison-and-tendre-poison/
+    accessed: '2026-12-12'
+  persolaise_poison_2022:
+    kind: press
+    title: Christian Dior Poison review — The Favourites (Persolaise, Aug 2022)
+    url: https://persolaise.com/2022/08/christian-dior-poison-review-the-favourites-edouard-flechier-1985.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Dior's page calls coriander the top note and opoponax the base note but places nothing else, so the list is unlayered.
+- Tuberose appears in the ingredient section of Dior's Poison page, but that section's text is written about J'adore
+  l'Absolu (a Dior copy slip). Without tuberose the passport still has four house notes. Reviewer check.
+- Perfumer marked disputed only because Persolaise credits Jean Guichard alongside Fléchier; Now Smell This names
+  Fléchier alone.
+- 'excluded_single_source: {''notes'': [''orange blossom'', ''cinnamon'', ''plum'', ''rose'', ''carnation'', ''jasmine'',
+  ''vanilla'', ''others''], ''why'': ''Now Smell This 2006 list only, launch formula''}'
+- 'Coordinator: tuberose removed. The tuberose text on Dior''s Poison page describes J''adore l''Absolu, so it is
+  not a claim about Poison.'

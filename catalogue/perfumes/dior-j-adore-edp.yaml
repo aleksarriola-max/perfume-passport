@@ -1,0 +1,87 @@
+id: dior-j-adore-edp
+house: dior
+name: J'adore
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_jadore_edp
+launch_year:
+  value: 1999
+  status: verified
+  sources:
+  - wiki_jadore
+  - cfb_jadore
+perfumer:
+  value: Calice Becker
+  status: verified
+  sources:
+  - wiki_jadore
+  - cfb_jadore
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ylang-ylang
+    display: Ylang-Ylang Essence from the Comoro Islands
+    status: verified
+    sources: &id001
+    - dior_jadore_edp
+  - note: rose
+    display: Damascena Rose Essence
+    status: verified
+    sources: *id001
+  - note: jasmine
+    display: Grasse Jasmine Grandiflorum
+    status: verified
+    sources: *id001
+  - note: jasmine sambac
+    display: Indian Jasmine Sambac
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_jadore_edp:
+    kind: official
+    title: J'adore Eau de Parfum — Dior Australia
+    url: https://dior.com/en_au/beauty/products/jadore-F071524009.html
+    accessed: '2026-12-12'
+  wiki_jadore:
+    kind: reference
+    title: J'adore (fragrance) — Wikipedia (citing Chandler Burr, The Perfect Scent, 2008)
+    url: https://en.wikipedia.org/wiki/J%27adore_(fragrance)
+    accessed: '2026-12-12'
+  cfb_jadore:
+    kind: press
+    title: 'ÇaFleureBon Modern Masterpiece: J''Adore by Christian Dior (Calice Becker) 1999'
+    url: https://cafleurebon.com/cafleurebon-modern-masterpiece-jadore-by-christian-dior-calice-becker-1999-hypnotizing-gold/
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Dior places ylang-ylang in the top and rose in the heart but does not place the two jasmines, so the list is unlayered."
+- "The ÇaFleureBon source was confirmed from its headline (Calice Becker, 1999) only; the page body was not fetched. Reviewer check."

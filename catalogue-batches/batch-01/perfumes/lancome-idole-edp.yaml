@@ -1,0 +1,96 @@
+id: lancome-idole-edp
+house: lancome
+name: Idôle
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lancome_idole_edp
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - lancome_idole_release_2019
+perfumer:
+  value: Shyamala Maisondieu, Adriana Medina and Nadège Le Garlantezec
+  status: verified
+  sources:
+  - lancome_idole_release_2019
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - lancome_idole_edp
+  - note: pear
+    display: Juicy Pear
+    status: verified
+    sources: *id001
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources: *id001
+  heart:
+  - note: rose
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lancome_idole_edp:
+    kind: official
+    title: Idôle Eau de Parfum — Lancôme Canada
+    url: https://www.lancome.ca/en/fragrance/idole-eau-de-parfum/A01707-LAC.html
+    accessed: '2026-12-12'
+  lancome_idole_release_2019:
+    kind: official
+    title: Lancôme unveils Idôle (Lancôme press release via PR Newswire, 2 Jul 2019)
+    url: https://prnewswire.co.uk/news-releases/lancome-unveils-idole-a-feminine-fragrance-for-a-new-generation-832324648.html
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Lancôme Canada publishes top, middle and bottom notes; used as published layers."

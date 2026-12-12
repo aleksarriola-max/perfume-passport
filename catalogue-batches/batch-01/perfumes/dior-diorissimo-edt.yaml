@@ -1,0 +1,78 @@
+id: dior-diorissimo-edt
+house: dior
+name: Diorissimo
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_diorissimo
+launch_year:
+  value: 1956
+  status: verified
+  sources:
+  - dior_diorissimo
+perfumer:
+  value: Edmond Roudnitska
+  status: verified
+  sources:
+  - dior_diorissimo
+formula_note:
+  value: Now sold in Dior's Dioriginals collection, whose original formulas Dior says were restored under Francis Kurkdjian.
+  sources:
+  - dior_diorissimo
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lily of the valley
+    status: verified
+    sources: &id001
+    - dior_diorissimo
+  - note: rose
+    status: verified
+    sources: *id001
+  - note: ylang-ylang
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: hyacinth
+    display: Hyacinth Accord
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_diorissimo:
+    kind: official
+    title: Diorissimo Eau de Toilette — Dior
+    url: https://www.dior.com/en_int/beauty/products/diorissimo-Y0000409.html
+    accessed: '2026-12-12'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Dior's text says rose, ylang-ylang and jasmine \"unfurl\" around the lily of the valley but gives no top/heart/base order, so one unlayered list."
