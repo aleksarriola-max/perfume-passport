@@ -128,7 +128,7 @@ export function Collection() {
           </>
         ) : (
           <div className="mt-8">
-            <p className="text-lg text-ink">Your shelves are empty. Start with one of these, or <a href="/" className="underline decoration-gold underline-offset-2">browse the catalogue</a>.</p>
+            <h2 className="text-lg text-ink">Your shelves are empty. Start with one of these, or <a href="/" className="underline decoration-gold underline-offset-2">browse the catalogue</a>.</h2>
             <ul className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
               {starters.map((p) => <PassportCard key={p.id} passport={p} />)}
             </ul>

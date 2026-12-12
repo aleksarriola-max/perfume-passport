@@ -22,15 +22,15 @@ export function noteLabel(n: { note: string; display: string | null }): string {
   return label.toLowerCase() === n.note.toLowerCase() ? n.note : label;
 }
 
-function NoteItem({ n, numbers }: { n: PassportNote; numbers: Map<string, number> }) {
+function NoteItem({ n, numbers, motionProps }: { n: PassportNote; numbers: Map<string, number>; motionProps?: object }) {
   return (
-    <li className="inline-flex items-baseline whitespace-nowrap">
+    <motion.li className="inline-flex items-baseline whitespace-nowrap" {...motionProps}>
       <Link to={`/?note=${encodeURIComponent(n.note)}`} className="hover:underline decoration-rule underline-offset-2">
         {noteLabel(n)}
       </Link>
       <Refs keys={n.sources} numbers={numbers} />
       {n.status === "disputed" && <span className="ml-1 text-sm text-disputed">disputed</span>}
-    </li>
+    </motion.li>
   );
 }
 
@@ -52,9 +52,8 @@ export function Notes({ passport: p, numbers }: { passport: Passport; numbers: M
       <div>
         <motion.ul className="flex flex-wrap gap-x-5 gap-y-2 text-lg text-ink" {...unfold(0)}>
           {notes.map((n, i) => (
-            <motion.span key={n.note} {...(reduce ? {} : { initial: { opacity: 0 }, animate: { opacity: 1 }, transition: { delay: 0.3 + i * 0.08 } })}>
-              <NoteItem n={n} numbers={numbers} />
-            </motion.span>
+            <NoteItem key={n.note} n={n} numbers={numbers}
+              motionProps={reduce ? {} : { initial: { opacity: 0 }, animate: { opacity: 1 }, transition: { delay: 0.3 + i * 0.08 } }} />
           ))}
         </motion.ul>
         <p className="mt-3 text-sm text-muted">The house names these notes without saying which come first, so we don't guess an order.</p>

@@ -41,7 +41,7 @@ export function Bottle({ house, concentration, accords, className, title }: Prop
   const [lx, ly, lw, lh] = s.label;
   const short = house.length > 14 ? house.split(" ").map((w) => w[0]).join("") : house;
   return (
-    <svg viewBox="0 0 120 200" className={className} role="img" aria-label={title ?? `Illustration of a ${concentration} bottle by ${house}`}>
+    <svg viewBox="0 0 120 200" className={className} {...(title === "" ? { "aria-hidden": true } : { role: "img", "aria-label": title ?? `Illustration of a ${concentration} bottle by ${house}` })}>
       <defs>
         <linearGradient id={`juice-${id}`} x1="0" y1="0" x2="0.4" y2="1">
           <stop offset="0" stopColor={a} />

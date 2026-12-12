@@ -65,7 +65,7 @@ export function Layout() {
         <div className="mx-auto max-w-6xl px-5 py-8 text-sm leading-relaxed">
           <p>Every fact on a passport has a source and a date. Where something is my opinion, it says so.</p>
           <p className="mt-1">Bottles are drawn illustrations, not photographs. Perfume names belong to their houses.</p>
-          <p className="mt-3 text-paper/50">Perfume Passport, a personal project by Aleks Arriola.</p>
+          <p className="mt-3 text-paper/65">Perfume Passport, a personal project by Aleks Arriola.</p>
         </div>
       </footer>
     </div>
