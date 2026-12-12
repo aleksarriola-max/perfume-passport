@@ -1,0 +1,91 @@
+id: billie-eilish-eilish-edp
+house: billie-eilish
+name: Eilish
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - eilish_store
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+    - eilish_prn_2021
+    - nst_eilish_2021
+perfumer:
+  status: not_credited
+notes:
+  basis: published
+  top:
+    - note: mandarin
+      status: verified
+      sources:
+        - eilish_store
+  heart:
+    - note: vanilla
+      display: Vanilla Bourbon
+      status: verified
+      sources:
+        - eilish_store
+    - note: cocoa
+      status: verified
+      sources:
+        - eilish_store
+  base:
+    - note: musk
+      display: Warm Musk
+      status: verified
+      sources:
+        - eilish_store
+    - note: tonka bean
+      display: Tonka
+      status: verified
+      sources:
+        - eilish_store
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - casual
+  status: editorial
+tags:
+  value:
+    - sweet
+    - warm
+    - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eilish_store:
+    kind: official
+    title: Eilish Eau de Parfum — Billie Eilish official store
+    url: https://store.billieeilish.com/products/eilish-eau-de-parfum
+    accessed: 2026-12-12
+  eilish_prn_2021:
+    kind: official
+    title: Introducing Eilish, the debut fragrance from Billie Eilish (press release, PR Newswire, 20 Oct 2021)
+    url: https://prnewswire.com/news-releases/introducing-eilish-the-debut-fragrance-from-billie-eilish-301404894.html
+    accessed: 2026-12-12
+  nst_eilish_2021:
+    kind: press
+    title: Eilish by Billie Eilish ~ new fragrance (Now Smell This, 27 Oct 2021)
+    url: https://nstperfume.com/2021/10/27/eilish-by-billie-eilish-new-fragrance/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "excluded_generic: 'Red Berries', 'Sugared Petals', 'Soft Spices Accord' and 'Creamy Woods' name no single material."
+  - "Perfumer: the house page, the launch press release, Now Smell This, Glossy and FashionNetwork name no perfumer (made with Parlux)."

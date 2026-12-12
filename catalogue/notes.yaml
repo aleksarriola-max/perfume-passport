@@ -10,36 +10,88 @@
 aldehydes:          {family: aldehydic, layer_habit: top,   primary: fresh,    secondary: powdery}
 amber:              {family: amber,     layer_habit: base,  primary: amber,    secondary: sweet}
 ambergris:          {family: animalic,  layer_habit: base,  primary: amber,    secondary: musky}
+amberwood:           {family: amber, layer_habit: base, primary: amber, secondary: woody}
+ambrette:            {family: musk, layer_habit: base, primary: musky, secondary: fruity}
 ambroxan:           {family: amber,     layer_habit: base,  primary: amber,    secondary: woody}
+apple:               {family: fruity, layer_habit: top, primary: fruity, secondary: fresh}
+artemisia:           {family: aromatic, layer_habit: top, primary: aromatic, secondary: green}
+basil:               {family: aromatic, layer_habit: heart, primary: aromatic, secondary: green}
 bergamot:           {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
 birch:              {family: woody,     layer_habit: base,  primary: smoky,    secondary: leathery}
+bitter orange:       {family: citrus, layer_habit: top, primary: citrus, secondary: green}
+black pepper:        {family: spicy, layer_habit: top, primary: spicy, secondary: woody}
 blackberry:         {family: fruity,    layer_habit: top,   primary: fruity,   secondary: sweet}
 blackcurrant leaf:  {family: green,     layer_habit: top,   primary: green,    secondary: fruity}
+cardamom:            {family: spicy, layer_habit: top, primary: spicy, secondary: fresh}
+cashmeran:           {family: woody, layer_habit: base, primary: woody, secondary: musky}
 cedar:              {family: woody,     layer_habit: base,  primary: woody}
+cinnamon leaf:       {family: spicy, layer_habit: heart, primary: spicy, secondary: woody}
+clary sage:          {family: aromatic, layer_habit: heart, primary: aromatic, secondary: amber}
+clove:               {family: spicy, layer_habit: heart, primary: spicy}
+cocoa:               {family: gourmand, layer_habit: base, primary: sweet, secondary: powdery}
+coffee:              {family: gourmand, layer_habit: heart, primary: sweet, secondary: smoky}
+coriander:           {family: spicy, layer_habit: top, primary: spicy, secondary: citrus}
+cotton candy:        {family: gourmand, layer_habit: heart, primary: sweet}
+coumarin:            {family: gourmand, layer_habit: base, primary: sweet, secondary: aromatic}
+cypress:             {family: woody, layer_habit: top, primary: woody, secondary: aromatic}
+datura:              {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 elemi:              {family: amber,     layer_habit: top,   primary: amber,    secondary: citrus}
 ethyl maltol:       {family: gourmand,  layer_habit: base,  primary: sweet}
 flint:              {family: mineral,   layer_habit: heart, primary: fresh,    secondary: smoky}
+freesia:             {family: floral, layer_habit: heart, primary: floral, secondary: fresh}
+gardenia:            {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
+geranium:            {family: floral, layer_habit: heart, primary: floral, secondary: aromatic}
+ginger:              {family: spicy, layer_habit: top, primary: spicy, secondary: fresh}
 grapefruit:         {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
 hedione:            {family: floral,    layer_habit: heart, primary: floral,   secondary: fresh}
+heliotrope:          {family: floral, layer_habit: heart, primary: powdery, secondary: sweet}
+honey:               {family: gourmand, layer_habit: heart, primary: sweet, secondary: amber}
+honeysuckle:         {family: floral, layer_habit: top, primary: floral, secondary: sweet}
 iris:               {family: floral,    layer_habit: heart, primary: powdery,  secondary: floral}
-jasmine:            {family: floral,    layer_habit: heart, primary: floral}
 jasmine sambac:     {family: floral,    layer_habit: heart, primary: floral}
+jasmine:            {family: floral,    layer_habit: heart, primary: floral}
+juniper:             {family: aromatic, layer_habit: top, primary: aromatic, secondary: fresh}
 lavender:           {family: aromatic,  layer_habit: top,   primary: aromatic, secondary: floral}
+leather:             {family: animalic, layer_habit: base, primary: leathery, secondary: smoky}
 lemon:              {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
+lemongrass:          {family: citrus, layer_habit: top, primary: citrus, secondary: green}
+lily of the valley:  {family: floral, layer_habit: heart, primary: floral, secondary: fresh}
+lime:                {family: citrus, layer_habit: top, primary: citrus, secondary: fresh}
+lychee:              {family: fruity, layer_habit: top, primary: fruity, secondary: floral}
+magnolia:            {family: floral, layer_habit: heart, primary: floral, secondary: citrus}
 mandarin:           {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fruity}
+melon:               {family: fruity, layer_habit: top, primary: fruity, secondary: aquatic}
 mint:               {family: aromatic,  layer_habit: top,   primary: aromatic, secondary: fresh}
 musk:               {family: musk,      layer_habit: base,  primary: musky}
+myrrh:               {family: amber, layer_habit: base, primary: amber, secondary: smoky}
 neroli:             {family: floral,    layer_habit: top,   primary: floral,   secondary: citrus}
-orange:             {family: citrus,    layer_habit: top,   primary: citrus,   secondary: sweet}
+oakmoss:             {family: green, layer_habit: base, primary: green, secondary: woody}
+olibanum:            {family: amber, layer_habit: base, primary: smoky, secondary: amber}
 orange blossom:     {family: floral,    layer_habit: heart, primary: floral}
+orange:             {family: citrus,    layer_habit: top,   primary: citrus,   secondary: sweet}
+orchid:              {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 patchouli:          {family: woody,     layer_habit: base,  primary: woody}
+peach:               {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 pear:               {family: fruity,    layer_habit: top,   primary: fruity,   secondary: fresh}
 pepper:             {family: spicy,     layer_habit: top,   primary: spicy}
+pineapple leaf:      {family: green, layer_habit: heart, primary: green, secondary: fruity}
 pineapple:          {family: fruity,    layer_habit: top,   primary: fruity,   secondary: sweet}
 pink pepper:        {family: spicy,     layer_habit: top,   primary: spicy,    secondary: fruity}
+praline:             {family: gourmand, layer_habit: base, primary: sweet}
+red algae:           {family: green, layer_habit: heart, primary: aquatic, secondary: green}
 rose:               {family: floral,    layer_habit: heart, primary: floral}
+rosemary:            {family: aromatic, layer_habit: top, primary: aromatic, secondary: fresh}
 saffron:            {family: spicy,     layer_habit: top,   primary: spicy,    secondary: leathery}
+sage:                {family: aromatic, layer_habit: heart, primary: aromatic, secondary: green}
 sandalwood:         {family: woody,     layer_habit: base,  primary: woody}
+sea salt:            {family: mineral, layer_habit: heart, primary: aquatic, secondary: fresh}
 sichuan pepper:     {family: spicy,     layer_habit: top,   primary: spicy,    secondary: citrus}
+suede:               {family: animalic, layer_habit: base, primary: leathery, secondary: powdery}
+thyme:               {family: aromatic, layer_habit: heart, primary: aromatic, secondary: spicy}
+toffee:              {family: gourmand, layer_habit: base, primary: sweet}
 tonka bean:         {family: gourmand,  layer_habit: base,  primary: sweet,    secondary: powdery}
+tuberose:            {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 vanilla:            {family: gourmand,  layer_habit: base,  primary: sweet,    secondary: amber}
+verbena:             {family: aromatic, layer_habit: heart, primary: citrus, secondary: aromatic}
+vetiver:             {family: woody, layer_habit: base, primary: woody, secondary: green}
+ylang-ylang:         {family: floral, layer_habit: heart, primary: floral, secondary: sweet}

@@ -1,0 +1,122 @@
+id: yves-saint-laurent-kouros-edt
+house: yves-saint-laurent
+name: Kouros
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - ysl_kouros
+launch_year:
+  value: 1981
+  status: verified
+  sources:
+    - wiki_kouros
+    - bdj_kouros_2005
+perfumer:
+  value: Pierre Bourdon
+  status: verified
+  sources:
+    - wiki_kouros
+    - bdj_kouros_2005
+notes:
+  basis: published
+  top:
+    - note: orange blossom
+      display: Orange Blossom Essence
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: lavender
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: artemisia
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: coriander
+      status: verified
+      sources:
+        - ysl_kouros
+  heart:
+    - note: geranium
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: cinnamon leaf
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: clove
+      display: Carnation/Clove
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: rosemary
+      status: verified
+      sources:
+        - ysl_kouros
+  base:
+    - note: oakmoss
+      display: Moss
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: leather
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: patchouli
+      status: verified
+      sources:
+        - ysl_kouros
+    - note: vetiver
+      status: verified
+      sources:
+        - ysl_kouros
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - bold
+    - warm
+    - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_kouros:
+    kind: official
+    title: Kouros Eau de Toilette Spray — YSL Beauty (UK)
+    url: https://www.yslbeauty.co.uk/fragrances/fragrances-for-him/kouros/kouros-eau-de-toilette-spray/282YSL.html
+    accessed: 2026-12-12
+  wiki_kouros:
+    kind: reference
+    title: Kouros (perfume) — Wikipedia (year cites Palm Beach Daily News 1981; perfumer cites The New York Times 2007)
+    url: https://en.wikipedia.org/wiki/Kouros_(perfume)
+    accessed: 2026-12-12
+  bdj_kouros_2005:
+    kind: press
+    title: "Yves Saint Laurent Kouros: fragrance review (Bois de Jasmin, Aug 2005)"
+    url: https://boisdejasmin.com/2005/08/yves-saint-laurent-kouros-fragrance-review.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Pyramid as labelled by the house. 'Carnation/Clove' recorded as clove (the description names clove); 'Moss' recorded as oakmoss (the description names oakmoss).
+  - "excluded_unlayered: {'notes': ['bergamot', 'jasmine', 'ambergris'], 'why': 'named in the house description but not in its labelled pyramid; left out rather than guess a layer'}"

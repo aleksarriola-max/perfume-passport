@@ -1,0 +1,141 @@
+id: yves-saint-laurent-y-edp
+house: yves-saint-laurent
+name: Y
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - ysl_y
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+    - nst_y_2017
+    - pamper_y_2018
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+    - ysl_y
+notes:
+  basis: unlayered
+  unlayered:
+    - note: apple
+      status: verified
+      sources:
+        - ysl_y
+    - note: geranium
+      status: verified
+      sources:
+        - ysl_y
+    - note: sage
+      status: verified
+      sources:
+        - ysl_y
+    - note: bergamot
+      status: verified
+      sources:
+        - ysl_y
+    - note: ginger
+      status: verified
+      sources:
+        - ysl_y
+    - note: juniper
+      status: verified
+      sources:
+        - ysl_y
+    - note: mint
+      status: verified
+      sources:
+        - ysl_y
+    - note: lychee
+      display: Litchi
+      status: verified
+      sources:
+        - ysl_y
+    - note: lemongrass
+      status: verified
+      sources:
+        - ysl_y
+    - note: lavender
+      status: verified
+      sources:
+        - ysl_y
+    - note: clary sage
+      status: verified
+      sources:
+        - ysl_y
+    - note: coumarin
+      status: verified
+      sources:
+        - ysl_y
+    - note: elemi
+      status: verified
+      sources:
+        - ysl_y
+    - note: olibanum
+      status: verified
+      sources:
+        - ysl_y
+    - note: vetiver
+      display: Smoky Vetiver
+      status: verified
+      sources:
+        - ysl_y
+    - note: amberwood
+      display: Amber Wood
+      status: verified
+      sources:
+        - ysl_y
+    - note: tonka bean
+      status: verified
+      sources:
+        - ysl_y
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - night
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_y:
+    kind: official
+    title: Y Eau de Parfum — YSL Beauty (Canada)
+    url: https://www.yslbeauty.ca/en/fragrance/men/y/y-eau-de-parfum/WW-50194YSL.html
+    accessed: 2026-12-12
+  nst_y_2017:
+    kind: press
+    title: Yves Saint Laurent Y ~ new fragrance (Now Smell This, 11 Aug 2017)
+    url: https://nstperfume.com/2017/08/11/yves-saint-laurent-y-new-fragrance/
+    accessed: 2026-12-12
+  pamper_y_2018:
+    kind: press
+    title: "New in: YSL Y Eau de Parfum (Pamper.my, 9 Oct 2018)"
+    url: https://pamper.my/news/beauty/body/newin-ysl-fragrance-y-eau-de-toilette-men
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Launch year is the original Y (Eau de Toilette, 2017) per rule 9; the EDP followed in 2018.
+  - "Unlayered on purpose: the house pyramid labels only Apple (top), Geranium and Sage (heart) and 'Sensual Wood' (base, generic); the other notes are listed on the same page without layers."

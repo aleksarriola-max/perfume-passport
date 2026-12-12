@@ -1,0 +1,85 @@
+id: mugler-angel-edp
+house: mugler
+name: Angel
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - mugler_angel
+launch_year:
+  value: 1992
+  status: verified
+  sources:
+    - mugler_angel
+perfumer:
+  value: Olivier Cresp and Yves de Chirin
+  status: verified
+  sources:
+    - mugler_angel
+notes:
+  basis: published
+  top:
+    - note: bergamot
+      display: Calabrian Bergamot
+      status: verified
+      sources:
+        - mugler_angel
+  heart:
+    - note: praline
+      display: Praline Accord
+      status: verified
+      sources:
+        - mugler_angel
+    - note: honey
+      status: verified
+      sources:
+        - mugler_angel
+    - note: cotton candy
+      display: Caramelized Cotton Candy
+      status: verified
+      sources:
+        - mugler_angel
+  base:
+    - note: vanilla
+      status: verified
+      sources:
+        - mugler_angel
+    - note: patchouli
+      status: verified
+      sources:
+        - mugler_angel
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - bold
+    - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_angel:
+    kind: official
+    title: Angel Eau de Parfum — Mugler (product page and FAQ)
+    url: https://www.mugler.com/fragrance/angel-eau-de-parfum-perfume/M010101003.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Honey and caramelized cotton candy come from the FAQ on the same official page; 'red fruits' is too generic to be a note.

@@ -1,0 +1,109 @@
+id: lacoste-pour-femme-edp
+house: lacoste
+name: Pour Femme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - lacoste_pf
+launch_year:
+  value: 2003
+  status: verified
+  sources:
+    - nst_cresp
+    - campaign_asia_2003
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: freesia
+      status: verified
+      sources:
+        - ip_pf
+        - lacoste_pf
+    - note: black pepper
+      status: verified
+      sources:
+        - ip_pf
+        - lacoste_pf
+  heart:
+    - note: jasmine
+      status: verified
+      sources:
+        - ip_pf
+        - lacoste_pf
+    - note: rose
+      status: verified
+      sources:
+        - lacoste_pf
+    - note: heliotrope
+      status: verified
+      sources:
+        - ip_pf
+        - lacoste_pf
+  base:
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - ip_pf
+        - lacoste_pf
+    - note: suede
+      status: verified
+      sources:
+        - ip_pf
+        - lacoste_pf
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - elegant
+    - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lacoste_pf:
+    kind: official
+    title: Lacoste Pour Femme Eau de Parfum 50ml — Lacoste (UK)
+    url: https://lacoste.com/gb/lacoste/women/accessories/fragrance/LC014A02.html
+    accessed: 2026-12-12
+  ip_pf:
+    kind: official
+    title: Lacoste Pour Femme Eau de Parfum — Interparfums (Lacoste fragrance licensee)
+    url: https://interparfumsinc.com/products/lacoste-pour-femme-eau-de-parfum
+    accessed: 2026-12-12
+  nst_cresp:
+    kind: press
+    title: Olivier Cresp perfumer index, lists Lacoste Pour Femme (2003) — Now Smell This
+    url: https://nstperfume.com/perfumers-a-to-e/olivier-cresp/
+    accessed: 2026-12-12
+  campaign_asia_2003:
+    kind: press
+    title: Lacoste perfume plugs 'authentic woman' in launch (Campaign Asia, 2 May 2003)
+    url: https://www.campaignasia.com/article/lacoste-perfume-plugs-authentic-woman-in-launch/189595
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Layers from Interparfums (licensee, counted as official). Rose is not in that pyramid but Lacoste's own page places it in the 'heart' with jasmine and heliotrope, so it sits in heart.
+  - "Perfumer: Olivier Cresp is credited only by Now Smell This's perfumer index (FragranceReview.com agrees but was not counted: no sources, unclear provenance), so not_verified."
+  - "Launch year: Campaign Asia's article is dated May 2003 and covers the launch but does not state a year itself; flagged for review."

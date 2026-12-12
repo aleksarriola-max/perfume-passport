@@ -1,0 +1,70 @@
+id: yves-saint-laurent-opium-edp
+house: yves-saint-laurent
+name: Opium
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - ysl_opium
+launch_year:
+  value: 1977
+  status: verified
+  sources:
+    - wiki_opium
+    - totalbeauty_2014
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: myrrh
+      status: verified
+      sources:
+        - ysl_opium
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - warm
+    - dark
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_opium:
+    kind: official
+    title: Opium Eau de Parfum Spray — YSL Beauty (UK)
+    url: https://www.yslbeauty.co.uk/fragrances/fragrances-for-her/opium/opium-eau-de-parfum/231YSL.html
+    accessed: 2026-12-12
+  wiki_opium:
+    kind: reference
+    title: Opium (perfume) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Opium_(perfume)
+    accessed: 2026-12-12
+  totalbeauty_2014:
+    kind: press
+    title: YSL's new Black Opium (Total Beauty, 7 May 2014; refers to the original 1977 Opium)
+    url: https://www.totalbeauty.com/mobile/content/blog/ysls-new-black-opium-long-140507
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "FAILS 5.1: only 1 verified note. The current house page names only myrrh ('warm amber notes' is generic)."
+  - "excluded_vintage: {'notes': ['mandarin', 'plum', 'clove', 'coriander', 'pepper', 'bay leaf', 'jasmine', 'rose', 'carnation', 'cinnamon', 'peach', 'iris', 'sandalwood', 'cedar', 'opopanax', 'labdanum', 'benzoin', 'castoreum', 'musk', 'patchouli', 'vetiver'], 'why': 'Wikipedia pyramid cites 1997/2000 handbooks describing the original formula; the current house page does not list them'}"
+  - Perfumers (Jean Amic and Jean-Louis Sieuzac) appear only uncited in the Wikipedia infobox, so not_verified. The year rests on an uncited Wikipedia line plus Total Beauty; flagged.
