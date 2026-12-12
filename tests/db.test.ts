@@ -9,6 +9,8 @@ import pg from "pg";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { readCatalogue } from "../src/catalogue/read.js";
 import { loadCatalogue } from "../src/catalogue/load.js";
+import { passportRecords } from "../src/catalogue/export.js";
+import { readdirSync } from "node:fs";
 
 const BIN = process.env.PG_BIN ?? "/usr/lib/postgresql/16/bin";
 const PORT = 54329;
@@ -50,7 +52,9 @@ beforeAll(async () => {
   db = new pg.Client({ host: dir, port: PORT, user: "postgres", database: "passport" });
   await db.connect();
   await db.query(readFileSync("tests/sql/supabase-stub.sql", "utf8"));
-  await db.query(readFileSync("supabase/migrations/20261212000000_init.sql", "utf8"));
+  for (const f of readdirSync("supabase/migrations").filter((f) => f.endsWith(".sql")).sort()) {
+    await db.query(readFileSync(join("supabase/migrations", f), "utf8"));
+  }
   await db.query("insert into auth.users (id, email) values ($1, 'a@example.com'), ($2, 'b@example.com')", [USER_A, USER_B]);
 }, 60_000);
 
@@ -153,6 +157,25 @@ describe("row-level security: the public", () => {
   it("cannot see anyone's library", async () => {
     await as("anon", null, async () => {
       await expectDenied("select * from public.user_library", [], /permission denied/);
+    });
+  });
+});
+
+describe("the passports view", () => {
+  it("returns exactly what the local export builds from the files", async () => {
+    const { rows } = await db.query("select data from public.passports order by id");
+    const fromDb = rows.map((r) => r.data);
+    const fromFiles = passportRecords(readCatalogue("catalogue").catalogue).sort((a, b) => a.id.localeCompare(b.id));
+    const norm = (x: unknown) => JSON.parse(JSON.stringify(x, (_k, v) => (v && typeof v === "object" && !Array.isArray(v)
+      ? Object.fromEntries(Object.entries(v).sort(([a], [b]) => a.localeCompare(b))) : v)));
+    expect(norm(fromDb)).toEqual(norm(fromFiles));
+  });
+
+  it("still hides drafts from the public (security_invoker)", async () => {
+    await as("anon", null, async () => {
+      const { rows } = await db.query("select id from public.passports");
+      expect(rows).toHaveLength(9);
+      expect(rows.map((r) => r.id)).not.toContain("davidoff-cool-water-edt");
     });
   });
 });
