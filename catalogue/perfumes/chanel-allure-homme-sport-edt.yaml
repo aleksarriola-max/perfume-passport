@@ -5,31 +5,65 @@ live: true
 concentration:
   value: Eau de Toilette
   status: verified
-  sources: [chanel_ahs_edt]
+  sources:
+  - chanel_ahs_edt
 launch_year:
   value: 2004
   status: verified
-  sources: [chanel_history_2000s]
+  sources:
+  - chanel_history_2000s
 perfumer:
   value: Jacques Polge
   status: verified
-  sources: [chanel_history_2000s]
+  sources:
+  - chanel_history_2000s
 notes:
-  basis: house_prose
-  top:
-  - {note: mandarin, display: Italian Mandarin, status: verified, sources: [chanel_ahs_edt]}
-  heart:
-  - {note: cedar, status: verified, sources: [chanel_ahs_edt]}
-  base:
-  - {note: tonka bean, status: verified, sources: [chanel_ahs_edt]}
-  - {note: musk, display: White Musk, status: verified, sources: [chanel_ahs_edt]}
-family: {value: Fresh, status: editorial}
-seasons: {value: [spring, summer], status: editorial}
-occasions: {value: [day, casual, office], status: editorial}
-tags: {value: [fresh, clean, bright], status: editorial}
-longevity: {status: not_reported}
-sillage: {status: not_reported}
-image: {status: placeholder}
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Italian Mandarin
+    status: verified
+    sources:
+    - chanel_ahs_edt
+  - note: cedar
+    status: verified
+    sources:
+    - chanel_ahs_edt
+  - note: tonka bean
+    status: verified
+    sources:
+    - chanel_ahs_edt
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - chanel_ahs_edt
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
 sources:
   chanel_ahs_edt:
     kind: official
@@ -43,5 +77,9 @@ sources:
     accessed: '2026-12-12'
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
-- Layers are house_prose — Chanel says Italian mandarin "heralds" cedar, and tonka bean with white musk forms the trail. Cedar is placed in the heart only because it follows the mandarin in that sentence; a reviewer may prefer unlayered.
+- Layers are house_prose — Chanel says Italian mandarin "heralds" cedar, and tonka bean with white musk forms the
+  trail. Cedar is placed in the heart only because it follows the mandarin in that sentence; a reviewer may prefer
+  unlayered.
 - The page also calls the blend "aquatic" with no named material, so no aquatic note is recorded.
+- 'Independent check, 2026-12-12: Chanel''s text gives no explicit order for cedar (only that mandarin ''heralds''
+  it), so the passport is unlayered rather than an inferred order.'

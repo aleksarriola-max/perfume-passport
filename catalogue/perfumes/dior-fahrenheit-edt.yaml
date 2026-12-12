@@ -20,19 +20,17 @@ perfumer:
   - nst_fahrenheit_2007
   - persolaise_fahrenheit_2014
 notes:
-  basis: published
-  top:
+  basis: unlayered
+  unlayered:
   - note: mandarin
     display: Sicilian Mandarin
     status: verified
     sources: &id001
     - dior_fahrenheit_edt
-  heart:
   - note: violet leaf
     display: Violet
     status: verified
     sources: *id001
-  base:
   - note: leather
     status: verified
     sources: *id001
@@ -93,8 +91,14 @@ sources:
     url: https://persolaise.com/2014/04/persolaise-review-fahrenheit-le-parfum.html
     accessed: '2026-12-12'
 review_notes:
-- "Editorial values are a curator draft for Aleks to overwrite."
-- "Layers are published by Dior on the product page (mandarin is \"the top note\", violet \"a heart note\", leather \"a base note\"). Birch, styrax and cade are the notes Dior says recreate the leather, so they sit with it in the base."
-- "Dior describes the violet through its leaves (green, slightly floral), so the note is violet leaf with display \"Violet\"."
-- "excluded_single_source: {'notes': ['bergamot', 'honeysuckle', 'hawthorn', 'sandalwood', 'nutmeg', 'cedar', 'patchouli', 'tonka bean'], 'why': 'Now Smell This 2007 list only, and it describes the older formula; not on Dior's current page'}"
-- "Wikipedia names Maurice Roger alongside Sieuzac without a citation; not treated as a perfumer claim."
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are published by Dior on the product page (mandarin is "the top note", violet "a heart note", leather "a
+  base note"). Birch, styrax and cade are the notes Dior says recreate the leather, so they sit with it in the base.
+- Dior describes the violet through its leaves (green, slightly floral), so the note is violet leaf with display
+  "Violet".
+- 'excluded_single_source: {''notes'': [''bergamot'', ''honeysuckle'', ''hawthorn'', ''sandalwood'', ''nutmeg'',
+  ''cedar'', ''patchouli'', ''tonka bean''], ''why'': ''Now Smell This 2007 list only, and it describes the older
+  formula; not on Dior''s current page''}'
+- Wikipedia names Maurice Roger alongside Sieuzac without a citation; not treated as a perfumer claim.
+- 'Independent check, 2026-12-12: Dior labels only 3 notes by layer (mandarin, violet, leather), so per D-011 this
+  is one unlayered list; birch, styrax and cade are house-named but were placed by inference.'

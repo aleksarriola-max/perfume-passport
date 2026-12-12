@@ -6,86 +6,86 @@ concentration:
   value: Eau de Toilette
   status: verified
   sources:
-    - rl_polo
+  - rl_polo
 launch_year:
   value: 1978
   status: verified
   sources:
-    - rl_polo
+  - rl_polo
 perfumer:
   value: Carlos Benaim
   status: verified
   sources:
-    - rl_polo
+  - rl_polo
 notes:
   basis: published
   top:
-    - note: pine
-      display: Pine accord
-      status: verified
-      sources:
-        - rl_polo
-    - note: thyme
-      display: Thyme oil
-      status: verified
-      sources:
-        - rl_polo
-    - note: basil
-      display: Basil oil
-      status: verified
-      sources:
-        - rl_polo
+  - note: pine
+    display: Pine accord
+    status: verified
+    sources:
+    - rl_polo
+  - note: thyme
+    display: Thyme oil
+    status: verified
+    sources:
+    - rl_polo
+  - note: basil
+    display: Basil oil
+    status: verified
+    sources:
+    - rl_polo
   heart:
-    - note: leather
-      display: Leather accord
-      status: verified
-      sources:
-        - rl_polo
-    - note: tobacco
-      display: Tobacco Leaf absolute
-      status: verified
-      sources:
-        - rl_polo
-    - note: tarragon
-      display: Tarragon accord
-      status: verified
-      sources:
-        - rl_polo
+  - note: leather
+    display: Leather accord
+    status: verified
+    sources:
+    - rl_polo
+  - note: tobacco
+    display: Tobacco Leaf absolute
+    status: verified
+    sources:
+    - rl_polo
+  - note: tarragon
+    display: Tarragon accord
+    status: verified
+    sources:
+    - rl_polo
   base:
-    - note: patchouli
-      display: Patchouli oil
-      status: verified
-      sources:
-        - rl_polo
-    - note: oakmoss
-      display: Oakmoss accord
-      status: verified
-      sources:
-        - rl_polo
-    - note: olibanum
-      display: Incense oil
-      status: verified
-      sources:
-        - rl_polo
+  - note: patchouli
+    display: Patchouli oil
+    status: verified
+    sources:
+    - rl_polo
+  - note: oakmoss
+    display: Oakmoss accord
+    status: verified
+    sources:
+    - rl_polo
+  - note: olibanum
+    display: Incense oil
+    status: verified
+    sources:
+    - rl_polo
 family:
   value: Aromatic
   status: editorial
 seasons:
   value:
-    - autumn
-    - winter
+  - autumn
+  - winter
   status: editorial
 occasions:
   value:
-    - day
-    - office
-    - formal
+  - day
+  - office
+  - formal
   status: editorial
 tags:
   value:
-    - dark
-    - bold
-    - elegant
+  - dark
+  - bold
+  - elegant
   status: editorial
 longevity:
   status: not_reported
@@ -100,6 +100,7 @@ sources:
     url: https://www.ralphlaurenfragrances.com/en_US/men/polo/polo-eau-de-toilette/RLFE016.html
     accessed: 2026-12-12
 review_notes:
-  - Editorial values are a curator draft for Aleks to overwrite.
-  - This is the green-bottle original. The house page gives the notes by layer, Carlos Benaim and the 1978 debut.
-  - "'Incense oil' is kept as its own note, incense, and not merged into frankincense, because the house doesn't say which resin it means."
+- Editorial values are a curator draft for Aleks to overwrite.
+- This is the green-bottle original. The house page gives the notes by layer, Carlos Benaim and the 1978 debut.
+- '''Incense oil'' is kept as its own note, incense, and not merged into frankincense, because the house doesn''t
+  say which resin it means. [Superseded at merge: ''incense oil'' is olibanum, shown as ''Incense''.]'
