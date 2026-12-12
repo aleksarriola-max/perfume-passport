@@ -37,9 +37,9 @@ function mergeFlowMap(mainPath: string, batchPath: string, keyWidth: number) {
   for (const [key, v] of Object.entries(batch)) {
     if (main[key] !== undefined) continue;
     const body = Object.entries(v)
-      .map(([k, val]) => `${k}: ${Array.isArray(val) ? `[${val.map((x) => JSON.stringify(x)).join(", ")}]` : /[:#,\[\]{}&*!|>'"%@`]/.test(String(val)) ? JSON.stringify(val) : val}`)
+      .map(([k, val]) => `${k}: ${Array.isArray(val) ? `[${val.map((x) => JSON.stringify(x)).join(", ")}]` : (/[:#,\[\]{}&*!|>'"%@`]/.test(String(val)) || /^\d+$/.test(String(val))) ? JSON.stringify(String(val)) : val}`)
       .join(", ");
-    const k = /[:#,\[\]{}&*!|>'"%@`]/.test(key) ? JSON.stringify(key) : key;
+    const k = /[:#,\[\]{}&*!|>'"%@`]/.test(key) || /^\d+$/.test(key) ? JSON.stringify(key) : key;
     entries.push(`${`${k}:`.padEnd(keyWidth)} {${body}}`);
     added++;
   }

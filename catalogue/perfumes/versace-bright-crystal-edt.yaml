@@ -1,0 +1,89 @@
+id: versace-bright-crystal-edt
+house: versace
+name: Bright Crystal
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - vers_bright
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: yuzu
+      status: verified
+      sources:
+        - vers_bright
+    - note: pomegranate
+      status: verified
+      sources:
+        - vers_bright
+  heart:
+    - note: peony
+      status: verified
+      sources:
+        - vers_bright
+    - note: magnolia
+      status: verified
+      sources:
+        - vers_bright
+    - note: lotus
+      display: Lotus Flower
+      status: verified
+      sources:
+        - vers_bright
+  base:
+    - note: mahogany
+      display: Acajou
+      status: verified
+      sources:
+        - vers_bright
+    - note: amber
+      display: Vegetal Amber
+      status: verified
+      sources:
+        - vers_bright
+    - note: musk
+      status: verified
+      sources:
+        - vers_bright
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_bright:
+    kind: official
+    title: Bright Crystal EDT 90 ml — Versace
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/bright-crystal/bright-crystal-edt-90-ml-pink/R510032-R090MLS_RNUL.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Launch year and perfumer not_verified: only Osmoz (https://osmoz.com/perfumes/versace/2320/bright-crystal) was read, and it gives 2006 and Alberto Morillas (Firmenich). One press source would verify both."
+  - "'Iced accord' is not a material. 'Acajou' is French for mahogany."

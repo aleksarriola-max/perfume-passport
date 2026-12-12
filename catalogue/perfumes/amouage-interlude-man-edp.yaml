@@ -1,0 +1,119 @@
+id: amouage-interlude-man-edp
+house: amouage
+name: Interlude Man
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - amouage_im
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+    - nst_interlude53_2020
+    - cfb_interlude
+perfumer:
+  value: Pierre Negrin
+  status: verified
+  sources:
+    - amouage_im
+    - cfb_interlude
+notes:
+  basis: published
+  top:
+    - note: bergamot
+      status: verified
+      sources:
+        - amouage_im
+    - note: oregano
+      status: verified
+      sources:
+        - amouage_im
+    - note: allspice
+      display: Pimento Berry Oil
+      status: verified
+      sources:
+        - amouage_im
+  heart:
+    - note: amber
+      status: verified
+      sources:
+        - amouage_im
+    - note: olibanum
+      display: Frankincense
+      status: verified
+      sources:
+        - amouage_im
+    - note: cistus
+      status: verified
+      sources:
+        - amouage_im
+    - note: opoponax
+      status: verified
+      sources:
+        - amouage_im
+  base:
+    - note: leather
+      status: verified
+      sources:
+        - amouage_im
+    - note: oud
+      display: Agarwood Smoke
+      status: verified
+      sources:
+        - amouage_im
+    - note: patchouli
+      status: verified
+      sources:
+        - amouage_im
+    - note: sandalwood
+      status: verified
+      sources:
+        - amouage_im
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - dark
+    - smoky
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_im:
+    kind: official
+    title: Interlude Man 100ml — Amouage
+    url: https://amouage.com/interlude-man.html
+    accessed: 2026-12-12
+  nst_interlude53_2020:
+    kind: press
+    title: Amouage Interlude 53 — new fragrance (Now Smell This, Nov 2020)
+    url: https://nstperfume.com/2020/11/27/amouage-interlude-53-new-fragrance/
+    accessed: 2026-12-12
+  cfb_interlude:
+    kind: press
+    title: Amouage Interlude 53, Interlude Black Iris and Interlude Man reviews (CaFleureBon)
+    url: https://cafleurebon.com/amouage-interlude-53-amouage-interlude-black-iris-and-amouage-interlude-man-reviews-pierre-negrin-3d-draw/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The Amouage page lists notes twice. The main listing (used here) and the 'Perfume Notes' section agree except that the second adds vanilla to the heart and says 'Oud' where the first says 'Agarwood Smoke'. Vanilla is left out because the house's own two lists disagree on it; agarwood and oud are the same material.
+  - Pimento berry is allspice (Pimenta dioica), so it is the note allspice with the house's wording as display.
+  - Interlude 53 (2020, 53% oil) is a separate, stronger version, not this passport. The house page gives 29% oil for this EDP.

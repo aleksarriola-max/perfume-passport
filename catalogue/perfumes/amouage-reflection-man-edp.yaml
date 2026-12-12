@@ -1,0 +1,107 @@
+id: amouage-reflection-man-edp
+house: amouage
+name: Reflection Man
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - amouage_rm
+launch_year:
+  status: not_verified
+perfumer:
+  value: Lucas Sieuzac
+  status: verified
+  sources:
+    - amouage_rm
+notes:
+  basis: published
+  top:
+    - note: rosemary
+      status: verified
+      sources:
+        - amouage_rm
+    - note: pink pepper
+      display: Red Pepper Berries
+      status: verified
+      sources:
+        - amouage_rm
+    - note: petitgrain
+      display: Bitter Orange Leaves
+      status: verified
+      sources:
+        - amouage_rm
+  heart:
+    - note: neroli
+      status: verified
+      sources:
+        - amouage_rm
+    - note: iris
+      display: Orris
+      status: verified
+      sources:
+        - amouage_rm
+    - note: jasmine
+      status: verified
+      sources:
+        - amouage_rm
+    - note: ylang-ylang
+      status: verified
+      sources:
+        - amouage_rm
+  base:
+    - note: vetiver
+      status: verified
+      sources:
+        - amouage_rm
+    - note: patchouli
+      status: verified
+      sources:
+        - amouage_rm
+    - note: sandalwood
+      status: verified
+      sources:
+        - amouage_rm
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - amouage_rm
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - formal
+  status: editorial
+tags:
+  value:
+    - clean
+    - soft
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_rm:
+    kind: official
+    title: Reflection Man 100ml — Amouage
+    url: https://amouage.com/reflection-man.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Launch year not_verified: only one independent source found, Now Smell This (7 Mar 2007, https://nstperfume.com/2007/03/07/amouage-reflection-woman-reflection-man-new-fragrances/), which said it would launch the next month, so April 2007. The house page gives no year. One more press source would verify 2007."
+  - "Synonym calls a reviewer should check: 'Red Pepper Berries' mapped to pink pepper (both names are used for Schinus berries) and 'Bitter Orange Leaves' mapped to petitgrain (the oil distilled from bitter orange leaves)."
+  - The house page gives 25% oil. Ylang-ylang is on the current house page but not in the 2007 launch list on Now Smell This; the current page is used.

@@ -1,0 +1,129 @@
+id: versace-eros-edt
+house: versace
+name: Eros
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - vers_eros
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+    - nst_eros_2012
+    - mdr_eros_2012
+perfumer:
+  value: Aurélien Guichard
+  status: verified
+  sources:
+    - nst_eros_2012
+    - mdr_eros_2012
+notes:
+  basis: published
+  top:
+    - note: lemon
+      display: Italian Lemon
+      status: verified
+      sources:
+        - vers_eros
+    - note: mandarin
+      status: verified
+      sources:
+        - vers_eros
+    - note: mint
+      display: Mint oil
+      status: verified
+      sources:
+        - vers_eros
+    - note: apple
+      display: Candied Apple
+      status: verified
+      sources:
+        - vers_eros
+  heart:
+    - note: geranium
+      display: Geranium flower
+      status: verified
+      sources:
+        - vers_eros
+    - note: clary sage
+      display: Clary sage essence
+      status: verified
+      sources:
+        - vers_eros
+    - note: ambermax
+      display: AmberMax®
+      status: verified
+      sources:
+        - vers_eros
+  base:
+    - note: cedar
+      display: Cedarwood Atlas and Virginia
+      status: verified
+      sources:
+        - vers_eros
+    - note: vetiver
+      display: Vetiver Orpur® essence
+      status: verified
+      sources:
+        - vers_eros
+    - note: patchouli
+      display: Patchouli Coeur Orpur® essence
+      status: verified
+      sources:
+        - vers_eros
+    - note: sandalwood
+      status: verified
+      sources:
+        - vers_eros
+    - note: vanilla
+      status: verified
+      sources:
+        - vers_eros
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+    - spring
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - casual
+  status: editorial
+tags:
+  value:
+    - sweet
+    - bold
+    - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_eros:
+    kind: official
+    title: Eros EDT 100 ml — Versace
+    url: https://www.versace.com/us/en/men/accessories/fragrances-body-care/eros/eros-edt-100-ml-blue/R740010-R100MLS_RNUL.html
+    accessed: 2026-12-12
+  nst_eros_2012:
+    kind: press
+    title: Versace Eros — new fragrance (Now Smell This, Oct 2012)
+    url: https://nstperfume.com/2012/10/12/versace-eros-new-fragrance
+    accessed: 2026-12-12
+  mdr_eros_2012:
+    kind: press
+    title: Euroitalia channels the Greek god of love for new Versace scent — Moodie Davitt Report
+    url: https://moodiedavittreport.com/euroitalia-channels-the-greek-god-of-love-for-new-versace-scent/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - AmberMax is a named Givaudan aroma molecule, so it is kept as its own note. The two cedarwoods (Atlas and Virginia) are one note.

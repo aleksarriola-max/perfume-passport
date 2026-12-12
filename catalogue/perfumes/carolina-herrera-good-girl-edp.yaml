@@ -1,0 +1,83 @@
+id: carolina-herrera-good-girl-edp
+house: carolina-herrera
+name: Good Girl
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - ch_goodgirl
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+    - ch_goodgirl
+    - nst_goodgirl_2016
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: almond
+      status: verified
+      sources:
+        - ch_goodgirl
+  heart:
+    - note: jasmine sambac
+      status: verified
+      sources:
+        - ch_goodgirl
+    - note: tuberose
+      display: Tuberose Chrystal
+      status: verified
+      sources:
+        - ch_goodgirl
+  base:
+    - note: tonka bean
+      status: verified
+      sources:
+        - ch_goodgirl
+    - note: cocoa
+      status: verified
+      sources:
+        - ch_goodgirl
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - dark
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ch_goodgirl:
+    kind: official
+    title: Good Girl Eau de Parfum — Carolina Herrera
+    url: https://www.carolinaherrera.com/ww/en/p-fragrance/good-girl-eau-de-parfum
+    accessed: 2026-12-12
+  nst_goodgirl_2016:
+    kind: press
+    title: Carolina Herrera Good Girl — new perfume (Now Smell This, Jul 2016)
+    url: https://nstperfume.com/2016/07/12/carolina-herrera-good-girl-new-perfume/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Perfumer not_verified: search results point to Louise Turner (e.g. an Everfumed interview), but the page fetch limit ran out before any source could be read. Read https://everfumed.com/louise-turner-interview and one press source, then set Louise Turner."
+  - The house page is for the refillable 100 ml EDP and says the bottle launched in 2016; Now Smell This reported the launch in Jul 2016.

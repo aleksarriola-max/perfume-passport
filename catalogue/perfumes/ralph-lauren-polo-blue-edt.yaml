@@ -1,0 +1,116 @@
+id: ralph-lauren-polo-blue-edt
+house: ralph-lauren
+name: Polo Blue
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - rl_poloblue
+launch_year:
+  value: 2003
+  status: disputed
+  sources:
+    - rl_poloblue
+  other:
+    value: 2002
+    sources:
+      - gp_poloblue
+      - bespoke_poloblue
+perfumer:
+  value: Carlos Benaim and Christophe Laudamiel
+  status: verified
+  sources:
+    - gp_poloblue
+    - bespoke_poloblue
+notes:
+  basis: published
+  top:
+    - note: melon
+      display: Cantaloupe Melon accord
+      status: verified
+      sources:
+        - rl_poloblue
+    - note: cucumber
+      display: Cucumber accord
+      status: verified
+      sources:
+        - rl_poloblue
+    - note: bergamot
+      display: Bergamot oil
+      status: verified
+      sources:
+        - rl_poloblue
+  heart:
+    - note: clary sage
+      display: Clary Sage oil
+      status: verified
+      sources:
+        - rl_poloblue
+    - note: geranium
+      display: Geranium oil
+      status: verified
+      sources:
+        - rl_poloblue
+  base:
+    - note: suede
+      display: Washed Suede accord
+      status: verified
+      sources:
+        - rl_poloblue
+    - note: patchouli
+      display: Patchouli heart
+      status: verified
+      sources:
+        - rl_poloblue
+    - note: musk
+      display: Sheer Musk accord
+      status: verified
+      sources:
+        - rl_poloblue
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rl_poloblue:
+    kind: official
+    title: Polo Blue Eau de Toilette — Ralph Lauren Fragrances
+    url: https://www.ralphlaurenfragrances.com/en_US/men/polo-blue/polo-blue-eau-de-toilette/RLFE001.html
+    accessed: 2026-12-12
+  gp_poloblue:
+    kind: press
+    title: Ralph Lauren's Polo Blue, explained — Gear Patrol
+    url: https://www.gearpatrol.com/?p=2865
+    accessed: 2026-12-12
+  bespoke_poloblue:
+    kind: press
+    title: Ralph Lauren Polo Blue EDT review — Bespoke Unit
+    url: https://bespokeunit.com/articles/fragrance/ralph-lauren-polo-blue-edt-review/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Launch year disputed: the house page says 2003; Gear Patrol and Bespoke Unit both say 2002. The house's year is shown. It may have reached shops in late 2002 and been dated 2003 by the house, so a reviewer should check."
+  - "Left out: 'Aquatic accord' (generic) and 'Basil Verbena oil' (it's unclear whether that means one material or two). 'Watery Melon accord' is folded into melon."

@@ -1,0 +1,122 @@
+id: versace-dylan-blue-edt
+house: versace
+name: Dylan Blue
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - vers_dylan
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+    - nst_dylan_2016
+    - fashionisto_dylan_2016
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: fig leaf
+      display: Fig Leaves
+      status: verified
+      sources:
+        - vers_dylan
+    - note: bergamot
+      status: verified
+      sources:
+        - vers_dylan
+    - note: grapefruit
+      status: verified
+      sources:
+        - vers_dylan
+  heart:
+    - note: violet leaf
+      display: Violet Leaves
+      status: verified
+      sources:
+        - vers_dylan
+    - note: patchouli
+      status: verified
+      sources:
+        - vers_dylan
+    - note: papyrus
+      status: verified
+      sources:
+        - vers_dylan
+    - note: black pepper
+      status: verified
+      sources:
+        - vers_dylan
+    - note: ambroxan
+      status: verified
+      sources:
+        - vers_dylan
+  base:
+    - note: musk
+      status: verified
+      sources:
+        - vers_dylan
+    - note: tonka bean
+      display: Tonka Beans
+      status: verified
+      sources:
+        - vers_dylan
+    - note: saffron
+      status: verified
+      sources:
+        - vers_dylan
+    - note: olibanum
+      display: Frankincense
+      status: verified
+      sources:
+        - vers_dylan
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - night
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bold
+    - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_dylan:
+    kind: official
+    title: Dylan Blue Pour Homme EDT 100 ml — Versace
+    url: https://www.versace.com/us/en/men/accessories/fragrances-body-care/dylan-blue-pour-homme/dylan-blue-pour-homme-edt-100-ml-blue/R721010-R100MLS_RNUL.html
+    accessed: 2026-12-12
+  nst_dylan_2016:
+    kind: press
+    title: Versace Pour Homme Dylan Blue fragrance review (Now Smell This, Aug 2016)
+    url: https://nstperfume.com/2016/08/31/versace-pour-homme-dylan-blue-fragrance-review/
+    accessed: 2026-12-12
+  fashionisto_dylan_2016:
+    kind: press
+    title: Versace 2016 Dylan Blue fragrance campaign — The Fashionisto (Jul 2016)
+    url: https://www.thefashionisto.com/versace-2016-dylan-blue-fragrance-campaign/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The house sells it as 'Dylan Blue Pour Homme'; the name is kept from the assignment.
+  - "Perfumer not_verified: neither source read names one, and the lookup budget ran out. It is often credited to Alberto Morillas, but no source was read to confirm it."
+  - "'Water notes' is too generic to be a note."

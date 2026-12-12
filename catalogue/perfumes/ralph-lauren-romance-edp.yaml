@@ -1,0 +1,115 @@
+id: ralph-lauren-romance-edp
+house: ralph-lauren
+name: Romance
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - rl_romance
+launch_year:
+  value: 1998
+  status: verified
+  sources:
+    - osmoz_romance
+    - everfumed_romance
+perfumer:
+  value: Harry Fremont
+  status: verified
+  sources:
+    - osmoz_romance
+    - everfumed_romance
+notes:
+  basis: published
+  top:
+    - note: mandarin
+      display: Mandarin essence
+      status: verified
+      sources:
+        - rl_romance
+    - note: pink pepper
+      display: Pink Peppercorn essence
+      status: verified
+      sources:
+        - rl_romance
+    - note: violet leaf
+      display: Violet Leaves absolute
+      status: verified
+      sources:
+        - rl_romance
+  heart:
+    - note: rose
+      display: Rose Damascena essence
+      status: verified
+      sources:
+        - rl_romance
+    - note: jasmine
+      display: Jasmine absolute
+      status: verified
+      sources:
+        - rl_romance
+    - note: marigold
+      display: Marigold essence
+      status: verified
+      sources:
+        - rl_romance
+    - note: geranium
+      display: Geranium essence
+      status: verified
+      sources:
+        - rl_romance
+  base:
+    - note: oakmoss
+      status: verified
+      sources:
+        - rl_romance
+    - note: musk
+      display: musks
+      status: verified
+      sources:
+        - rl_romance
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - elegant
+    - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rl_romance:
+    kind: official
+    title: Romance Eau de Parfum — Ralph Lauren Fragrances
+    url: https://www.ralphlaurenfragrances.com/en_US/women/romance/romance-eau-de-parfum/RLFE009.html
+    accessed: 2026-12-12
+  osmoz_romance:
+    kind: reference
+    title: Romance — Osmoz
+    url: https://www.osmoz.com/perfumes/ralph-lauren/1242/romance
+    accessed: 2026-12-12
+  everfumed_romance:
+    kind: press
+    title: "Ralph Lauren Romance for women: a review — Everfumed"
+    url: https://everfumed.com/ralph-lauren-romance/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "'Velvety soft woods' is too generic to be a note."

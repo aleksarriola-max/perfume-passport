@@ -1,0 +1,111 @@
+id: penhaligon-s-halfeti-edp
+house: penhaligon-s
+name: Halfeti
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - pen_halfeti
+launch_year:
+  status: not_verified
+perfumer:
+  value: Christian Provenzano
+  status: verified
+  sources:
+    - pen_halfeti_interview
+    - nst_halfeti_2015
+notes:
+  basis: unlayered
+  unlayered:
+    - note: oud
+      display: Oud Accord
+      status: verified
+      sources:
+        - pen_halfeti
+    - note: bergamot
+      status: verified
+      sources:
+        - pen_halfeti
+    - note: rose
+      display: Black Rose
+      status: verified
+      sources:
+        - pen_halfeti
+    - note: grapefruit
+      status: verified
+      sources:
+        - pen_halfeti
+    - note: amber
+      status: verified
+      sources:
+        - pen_halfeti_interview
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - pen_halfeti_interview
+    - note: patchouli
+      status: verified
+      sources:
+        - pen_halfeti_interview
+    - note: sandalwood
+      status: verified
+      sources:
+        - pen_halfeti_interview
+    - note: tonka bean
+      display: Tonka
+      status: verified
+      sources:
+        - pen_halfeti_interview
+    - note: vanilla
+      display: Vanilla Beans
+      status: verified
+      sources:
+        - pen_halfeti_interview
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - formal
+  status: editorial
+tags:
+  value:
+    - dark
+    - warm
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_halfeti:
+    kind: official
+    title: Halfeti Eau de Parfum — Penhaligon's
+    url: https://www.penhaligons.com/us/en/p/halfeti-eau-de-parfum-30-ml--000000000065190234
+    accessed: 2026-12-12
+  pen_halfeti_interview:
+    kind: official
+    title: On the mysteries of Halfeti — in conversation with Christian Provenzano (Penhaligon's)
+    url: https://www.penhaligons.com/us/en/mysteries-halfeti-conversation-christian-provenzano
+    accessed: 2026-12-12
+  nst_halfeti_2015:
+    kind: press
+    title: Penhaligon's Halfeti — new fragrance (Now Smell This, May 2015)
+    url: https://nstperfume.com/2015/05/26/penhaligons-halfeti-new-fragrance
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Launch year not_verified: only Now Smell This (26 May 2015) was read, and it says the perfume has just launched. The house interview says only 'the last five years'. One more source would verify 2015."
+  - The notes come from the product page plus the perfumer interview on the house's own site. 'Levantine spice' is too generic. Now Smell This's longer 2015 list is not used because the house's current text differs.

@@ -1,0 +1,109 @@
+id: 4711-echt-kolnisch-wasser-edc
+house: "4711"
+name: Echt Kölnisch Wasser
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+    - h4711_spray
+launch_year:
+  value: 1792
+  status: verified
+  sources:
+    - h4711_faq
+    - bdj_4711_2014
+perfumer:
+  status: not_credited
+notes:
+  basis: published
+  top:
+    - note: lemon
+      status: verified
+      sources:
+        - h4711_spray
+        - h4711_splash
+    - note: bergamot
+      status: verified
+      sources:
+        - h4711_spray
+        - h4711_splash
+    - note: orange
+      status: verified
+      sources:
+        - h4711_spray
+        - h4711_splash
+  heart:
+    - note: lavender
+      status: verified
+      sources:
+        - h4711_spray
+        - h4711_splash
+    - note: rosemary
+      status: verified
+      sources:
+        - h4711_spray
+        - h4711_splash
+  base:
+    - note: neroli
+      status: verified
+      sources:
+        - h4711_spray
+        - h4711_splash
+    - note: petitgrain
+      status: verified
+      sources:
+        - h4711_spray
+        - h4711_splash
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h4711_spray:
+    kind: official
+    title: 4711 Original Eau de Cologne (Spray) Cathedral Motif — 4711
+    url: https://4711.com/en/products/4711-echt-kolnisch-wasser-spray-dom-motiv
+    accessed: 2026-12-12
+  h4711_splash:
+    kind: official
+    title: 4711 Original Eau de Cologne (Splash) — 4711
+    url: https://4711.com/en/products/4711-echt-kolnisch-wasser-splash
+    accessed: 2026-12-12
+  h4711_faq:
+    kind: official
+    title: Brand and history (FAQ) — 4711
+    url: https://4711.com/en/pages/faq
+    accessed: 2026-12-12
+  bdj_4711_2014:
+    kind: press
+    title: 4711 Original Eau de Cologne review — Bois de Jasmin (Oct 2014)
+    url: https://boisdejasmin.com/2014/10/4711-original-eau-de-cologne-maurer-wirtz-perfume-review.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The house's English pages sell it as '4711 Original Eau de Cologne'; the German name Echt Kölnisch Wasser is kept from the assignment. Layers are the house's own Head/Heart/Base labels on two product pages.
+  - "Launch year 1792: the house dates the recipe to 8 Oct 1792 (and calls the monk story a legend); Bois de Jasmin also gives 1792. No source gives a separate first-sale date."
+  - "Perfumer not_credited: the house tells a legend about the recipe's origin and names no perfumer; Bois de Jasmin names only the founder, Wilhelm Muelhens, as 'creator'."

@@ -1,0 +1,111 @@
+id: van-cleef-and-arpels-first-edp
+house: van-cleef-and-arpels
+name: First
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - vca_first
+launch_year:
+  value: 1976
+  status: verified
+  sources:
+    - vca_first_coll
+    - cfb_first
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+    - vca_first_coll
+    - cfb_first
+notes:
+  basis: published
+  top:
+    - note: aldehydes
+      display: Aldehyde
+      status: verified
+      sources:
+        - vca_first
+    - note: hyacinth
+      status: verified
+      sources:
+        - vca_first
+  heart:
+    - note: rose
+      status: verified
+      sources:
+        - vca_first
+    - note: carnation
+      status: verified
+      sources:
+        - vca_first
+    - note: jasmine
+      status: verified
+      sources:
+        - vca_first
+    - note: tuberose
+      status: verified
+      sources:
+        - vca_first
+    - note: iris
+      status: verified
+      sources:
+        - vca_first
+  base:
+    - note: oakmoss
+      status: verified
+      sources:
+        - vca_first
+    - note: amber
+      status: verified
+      sources:
+        - vca_first
+    - note: sandalwood
+      status: verified
+      sources:
+        - vca_first
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - formal
+  status: editorial
+tags:
+  value:
+    - elegant
+    - soft
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vca_first:
+    kind: official
+    title: First Eau de Parfum — Van Cleef & Arpels
+    url: https://www.vancleefarpels.com/en/collections/fragrances/first/vcarpqo400---first.html
+    accessed: 2026-12-12
+  vca_first_coll:
+    kind: official
+    title: First fragrances — Van Cleef & Arpels
+    url: https://www.vancleefarpels.com/en/collections/fragrances/first.html
+    accessed: 2026-12-12
+  cfb_first:
+    kind: press
+    title: "CaFleureBon Saturday Night Classics: First Van Cleef and Arpels (Jean-Claude Ellena) 1976"
+    url: https://cafleurebon.com/cafleurebon-saturday-night-classics-first-van-cleef-and-arpels-jean-claude-ellena-1976/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.

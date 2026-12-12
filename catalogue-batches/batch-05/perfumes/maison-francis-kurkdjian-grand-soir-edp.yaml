@@ -1,0 +1,97 @@
+id: maison-francis-kurkdjian-grand-soir-edp
+house: maison-francis-kurkdjian
+name: Grand Soir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - mfk_grandsoir
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+    - nst_grandsoir_2016
+    - cfb_grandsoir_2016
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+    - note: labdanum
+      display: Cistus Labdanum
+      status: verified
+      sources:
+        - mfk_grandsoir
+    - note: lavandin
+      status: verified
+      sources:
+        - mfk_grandsoir
+    - note: cinnamon leaf
+      display: Cinnamon Leaf Accord
+      status: verified
+      sources:
+        - mfk_grandsoir
+  base:
+    - note: amber
+      display: Amber-Vanilla Accord
+      status: verified
+      sources:
+        - mfk_grandsoir
+    - note: vanilla
+      display: Amber-Vanilla Accord
+      status: verified
+      sources:
+        - mfk_grandsoir
+    - note: benzoin
+      display: Benzoin facets
+      status: verified
+      sources:
+        - mfk_grandsoir
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - formal
+  status: editorial
+tags:
+  value:
+    - warm
+    - cosy
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_grandsoir:
+    kind: official
+    title: Grand Soir Eau de parfum — Maison Francis Kurkdjian
+    url: https://www.franciskurkdjian.com/us-en/p/grand-soir-eau-de-parfum-RA122522.html
+    accessed: 2026-12-12
+  nst_grandsoir_2016:
+    kind: press
+    title: Maison Francis Kurkdjian Grand Soir — new fragrance (Now Smell This, Jul 2016)
+    url: https://nstperfume.com/2016/07/07/maison-francis-kurkdjian-grand-soir-new-fragrance/
+    accessed: 2026-12-12
+  cfb_grandsoir_2016:
+    kind: press
+    title: "New perfume review: Maison Francis Kurkdjian Grand Soir (Francis Kurkdjian) 2016 — CaFleureBon"
+    url: https://cafleurebon.com/new-perfume-review-maison-francis-kurkdian-grand-soir-francis-kurkdjian-2016-an-evening-in-paris-draw/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Layers come from the house's own text: it opens with labdanum, lavandin and cinnamon leaf, and the base is an amber-vanilla accord with benzoin. There is no heart. 'Amber-vanilla accord' is split into amber and vanilla, and Now Smell This also names both."
+  - "Perfumer not_verified: only CaFleureBon names Francis Kurkdjian; the house page names no one. One more source would verify him."
+  - Now Smell This also names tonka bean, but that is a single source.

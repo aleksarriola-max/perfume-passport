@@ -1,0 +1,126 @@
+id: calvin-klein-ck-one-edt
+house: calvin-klein
+name: CK One
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - ck_uk_one
+launch_year:
+  value: 1994
+  status: verified
+  sources:
+    - cfb_ckone
+    - airmail_ckone
+perfumer:
+  value: Alberto Morillas and Harry Fremont
+  status: disputed
+  sources:
+    - cfb_ckone
+    - airmail_ckone
+  other:
+    value: Ann Gottlieb
+    sources:
+      - pi_ck
+notes:
+  basis: published
+  top:
+    - note: bergamot
+      status: verified
+      sources:
+        - ck_us_one
+    - note: cardamom
+      status: verified
+      sources:
+        - ck_us_one
+    - note: pineapple
+      status: verified
+      sources:
+        - ck_us_one
+    - note: papaya
+      status: verified
+      sources:
+        - ck_us_one
+  heart:
+    - note: jasmine
+      status: verified
+      sources:
+        - ck_us_one
+    - note: violet
+      status: verified
+      sources:
+        - ck_us_one
+    - note: rose
+      status: verified
+      sources:
+        - ck_us_one
+    - note: nutmeg
+      status: verified
+      sources:
+        - ck_us_one
+  base:
+    - note: musk
+      status: verified
+      sources:
+        - ck_us_one
+    - note: amber
+      status: verified
+      sources:
+        - ck_us_one
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ck_us_one:
+    kind: official
+    title: ck one — Calvin Klein (US)
+    url: https://www.calvinklein.us/en/women/fragrance/fragrance/ck-one/10740-000.html
+    accessed: 2026-12-12
+  ck_uk_one:
+    kind: official
+    title: CK One Unisex Eau de Toilette 50ml — Calvin Klein (UK)
+    url: https://www.calvinklein.co.uk/ck-one-unisex-eau-de-toilette-50ml-9350073076mul
+    accessed: 2026-12-12
+  cfb_ckone:
+    kind: press
+    title: "CaFleureBon Modern Masterpieces: Calvin Klein CK One (Alberto Morillas and Harry Fremont) 1994"
+    url: https://cafleurebon.com/cafleurebon-modern-masterpieces-calvin-klein-ck-one-alberto-morillas-and-harry-fremont-1994-the-scent-of-gen-x/
+    accessed: 2026-12-12
+  airmail_ckone:
+    kind: press
+    title: All for One — Air Mail (May 2023)
+    url: https://airmail.news/look/issues/2023-5-5/all-for-one
+    accessed: 2026-12-12
+  pi_ck:
+    kind: reference
+    title: Calvin Klein — Perfume Intelligence encyclopaedia
+    url: https://perfumeintelligence.co.uk/library/perfume/j/houses/KleinC.htm
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The notes come from the US house page, which labels Top/Mid/End notes but gives no concentration; the concentration comes from the UK house page.
+  - "Perfumer disputed: CaFleureBon and Air Mail credit Firmenich's Alberto Morillas and Harry Fremont; Perfume Intelligence credits Ann Gottlieb, who is usually described as the brand's creative consultant rather than the perfumer. Wikipedia's launch-year line cites Fragrantica, so it is not used."

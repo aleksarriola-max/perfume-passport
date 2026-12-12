@@ -1,0 +1,127 @@
+id: calvin-klein-euphoria-edp
+house: calvin-klein
+name: Euphoria
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - osmoz_euphoria
+    - www_euphoria
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+    - nst_euphoria_2006
+    - osmoz_euphoria
+    - www_euphoria
+perfumer:
+  value: Dominique Ropion, Carlos Benaïm and Loc Dong
+  status: verified
+  sources:
+    - nst_euphoria_2006
+    - osmoz_euphoria
+    - pi_ck
+notes:
+  basis: unlayered
+  unlayered:
+    - note: pomegranate
+      status: verified
+      sources:
+        - nst_euphoria_2006
+        - cdeu_euphoria_2005
+    - note: persimmon
+      status: verified
+      sources:
+        - nst_euphoria_2006
+        - cdeu_euphoria_2005
+    - note: lotus
+      status: verified
+      sources:
+        - nst_euphoria_2006
+        - cdeu_euphoria_2005
+    - note: champaca
+      status: verified
+      sources:
+        - nst_euphoria_2006
+        - cdeu_euphoria_2005
+    - note: orchid
+      display: Black Orchid
+      status: verified
+      sources:
+        - nst_euphoria_2006
+        - cdeu_euphoria_2005
+    - note: amber
+      display: Liquid Amber
+      status: verified
+      sources:
+        - nst_euphoria_2006
+        - cdeu_euphoria_2005
+    - note: violet
+      display: Black Violet
+      status: verified
+      sources:
+        - nst_euphoria_2006
+        - cdeu_euphoria_2005
+    - note: mahogany
+      display: Mahogany Wood
+      status: verified
+      sources:
+        - nst_euphoria_2006
+        - cdeu_euphoria_2005
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_euphoria_2006:
+    kind: press
+    title: Calvin Klein Euphoria & Euphoria Blossom fragrance reviews (Now Smell This, Jun 2006)
+    url: https://nstperfume.com/2006/06/01/calvin-klein-euphoria-euphoria-blossom-fragrance-reviews/
+    accessed: 2026-12-12
+  cdeu_euphoria_2005:
+    kind: press
+    title: CK launches its first fragrance brand in seven years (CosmeticsDesign Europe, Jul 2005)
+    url: https://www.cosmeticsdesign-europe.com/Article/2005/07/12/CK-launches-its-first-fragrance-brand-in-seven-years
+    accessed: 2026-12-12
+  osmoz_euphoria:
+    kind: reference
+    title: Euphoria — Osmoz
+    url: https://www.osmoz.com/perfumes/calvin-klein/1580/euphoria
+    accessed: 2026-12-12
+  www_euphoria:
+    kind: press
+    title: Calvin Klein Euphoria Elixirs — Who What Wear
+    url: https://www.whowhatwear.com/beauty/fragrance/calvin-klein-euphoria-elixirs
+    accessed: 2026-12-12
+  pi_ck:
+    kind: reference
+    title: Calvin Klein — Perfume Intelligence encyclopaedia
+    url: https://perfumeintelligence.co.uk/library/perfume/j/houses/KleinC.htm
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - No Calvin Klein page for the original Euphoria EDP could be found (the US site lists only My Euphoria and the Elixirs). The notes are those named by two launch-era press sources (Now Smell This and CosmeticsDesign Europe); Osmoz agrees. 'Green accord' and 'cream accord' are too generic to count.
+  - The concentration comes from Osmoz's range listing and Who What Wear's product listing; neither is the house, so a reviewer may want a house source.
+  - "Unlayered: only Osmoz labels top/heart/base, and the press sources don't."

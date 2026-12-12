@@ -1,0 +1,176 @@
+id: amouage-jubilation-xxv-edp
+house: amouage
+name: Jubilation XXV
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - amouage_jxxv
+launch_year:
+  value: 2007
+  status: disputed
+  sources:
+    - kafka_jxxv
+    - nst_jxxv_2007
+  other:
+    value: 2008
+    sources:
+      - cfb_jxxv
+perfumer:
+  value: Bertrand Duchaufour
+  status: verified
+  sources:
+    - nst_jxxv_2007
+    - kafka_jxxv
+    - cfb_jxxv
+notes:
+  basis: published
+  top:
+    - note: labdanum
+      display: Labdanum Ciste
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: coriander
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: orange
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: davana
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: olibanum
+      display: Frankincense
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: blackberry
+      status: verified
+      sources:
+        - amouage_jxxv
+  heart:
+    - note: honey
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: bay
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: cinnamon
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: orchid
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: rose
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: clove
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: celery seed
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: guaiac wood
+      display: Gaiac Wood
+      status: verified
+      sources:
+        - amouage_jxxv
+  base:
+    - note: patchouli
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: opoponax
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: myrrh
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: cedar
+      display: Atlas Cedarwood
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: musk
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: ambergris
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: oud
+      display: Oud Wood
+      status: verified
+      sources:
+        - amouage_jxxv
+    - note: immortelle
+      status: verified
+      sources:
+        - amouage_jxxv
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - formal
+  status: editorial
+tags:
+  value:
+    - warm
+    - dark
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_jxxv:
+    kind: official
+    title: Jubilation XXV Man — Amouage
+    url: https://amouage.com/en-au/products/jubilation-xxv-man
+    accessed: 2026-12-12
+  nst_jxxv_2007:
+    kind: press
+    title: Amouage Jubilation XXV fragrance review (Now Smell This, Dec 2007)
+    url: https://nstperfume.com/2007/12/05/amouage-jubilation-xxv-fragrance-review
+    accessed: 2026-12-12
+  kafka_jxxv:
+    kind: press
+    title: "Perfume Review: Amouage Jubilation XXV — Kafkaesque"
+    url: https://kafkaesqueblog.com/tag/jubilation/
+    accessed: 2026-12-12
+  cfb_jxxv:
+    kind: press
+    title: Amouage Jubilation XXV Man review (Bertrand Duchaufour) 2008 — CaFleureBon
+    url: https://cafleurebon.com/?p=247686
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Launch year disputed: Kafkaesque says it launched in 2007 for the house's 25th anniversary, and Now Smell This reviewed it in Dec 2007; CaFleureBon gives 2008. 2007 is shown because a Dec 2007 review means it was on sale by then."
+  - The house's base list includes 'Moss' with no material named; it is left out as too generic to map (it may be oakmoss, but that would be a guess).
+  - The house page sells it as 'Jubilation XXV Man', EDP, 23% oil.

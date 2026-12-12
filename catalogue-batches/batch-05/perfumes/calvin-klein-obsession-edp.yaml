@@ -1,0 +1,81 @@
+id: calvin-klein-obsession-edp
+house: calvin-klein
+name: Obsession
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - ck_us_obsession
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: mandarin
+      status: verified
+      sources:
+        - ck_us_obsession
+    - note: bergamot
+      status: verified
+      sources:
+        - ck_us_obsession
+  heart:
+    - note: lavender
+      status: verified
+      sources:
+        - ck_us_obsession
+    - note: myrrh
+      status: verified
+      sources:
+        - ck_us_obsession
+  base:
+    - note: musk
+      status: verified
+      sources:
+        - ck_us_obsession
+    - note: sandalwood
+      status: verified
+      sources:
+        - ck_us_obsession
+    - note: patchouli
+      status: verified
+      sources:
+        - ck_us_obsession
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - warm
+    - bold
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ck_us_obsession:
+    kind: official
+    title: Obsession Eau De Parfum For Women — Calvin Klein (US)
+    url: https://www.calvinklein.us/en/obsession-eau-de-parfum-for-women/LX000719.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Launch year and perfumer not_verified: only one independent source read, Perfume Intelligence (https://perfumeintelligence.co.uk/library/perfume/j/houses/KleinC.htm), which gives 1985 and Jean Guichard of Roure. One press source would verify both."
+  - The house lists 'spices' in the heart; that is too generic to be a note.

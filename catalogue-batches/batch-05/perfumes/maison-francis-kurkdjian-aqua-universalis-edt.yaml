@@ -1,0 +1,94 @@
+id: maison-francis-kurkdjian-aqua-universalis-edt
+house: maison-francis-kurkdjian
+name: Aqua Universalis
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - mfk_aqua
+launch_year:
+  status: not_verified
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+    - mfk_aqua
+    - tcpb_aqua_2012
+notes:
+  basis: unlayered
+  unlayered:
+    - note: bergamot
+      status: verified
+      sources:
+        - mfk_aqua
+    - note: citron
+      status: verified
+      sources:
+        - mfk_aqua
+    - note: lemon
+      status: verified
+      sources:
+        - mfk_aqua
+    - note: musk
+      display: Musks
+      status: verified
+      sources:
+        - mfk_aqua
+    - note: lily of the valley
+      status: verified
+      sources:
+        - nst_mfk_2009
+        - tcpb_aqua_2012
+    - note: mock orange
+      status: verified
+      sources:
+        - nst_mfk_2009
+        - tcpb_aqua_2012
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_aqua:
+    kind: official
+    title: Aqua Universalis Eau de toilette — Maison Francis Kurkdjian
+    url: https://www.franciskurkdjian.com/us-en/p/aqua-universalis-eau-de-toilette-RA130321.html
+    accessed: 2026-12-12
+  nst_mfk_2009:
+    kind: press
+    title: Fragrance offerings at Maison Francis Kurkdjian (Now Smell This, Sep 2009)
+    url: https://nstperfume.com/2009/09/04/fragrance-offerings-at-maison-francis-kurkdjian/
+    accessed: 2026-12-12
+  tcpb_aqua_2012:
+    kind: press
+    title: Universal Water — Aqua Universalis review (The Candy Perfume Boy, Aug 2012)
+    url: https://thecandyperfumeboy.com/2012/08/28/universal-water-maison-francis-kurkdjian-aqua-universalis-perfume-review/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Launch year not_verified: Now Smell This (Sep 2009) lists it among the house's opening fragrances, which points to 2009, but no second source gives a year."
+  - The house names only a 'bouquet of white flowers'. Lily of the valley and mock orange are named by two press sources (Now Smell This 2009 and The Candy Perfume Boy 2012). 'Citrus' and 'light musky wood' are too generic.
+  - "Perfumer: the house page credits Francis Kurkdjian with the white-flower bouquet, and The Candy Perfume Boy names him."
