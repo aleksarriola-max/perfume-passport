@@ -122,17 +122,13 @@ describe("spec 3.4 sanity check on real perfumes", () => {
   const { accords, similar } = computeAll(real.catalogue);
   const names = (id: string) => accords.get(id)!.map((a) => a.accord);
 
-  // Spec 4.3: any honest description of Aventus includes fruity and smoky.
-  // KNOWN FAILURE, open decision D-008: birch is Aventus's only smoky note and sits in the base, so
-  // the top-first tie-break drops smoky behind four accords from top/heart notes. Not fixable by
-  // mapping. When D-008 is decided and the rule changes, this test turns red: remove `.fails`.
-  it.fails("Aventus includes fruity and smoky", () => {
+  // Spec 4.3: any honest description of Aventus includes fruity and smoky. Fixed by D-008.
+  it("Aventus includes fruity and smoky", () => {
     expect(names("creed-aventus-edp")).toEqual(expect.arrayContaining(["fruity", "smoky"]));
   });
 
-  // KNOWN FAILURE, open decision D-009: Aventus and Shalimar pass the threshold on two common accords
-  // (citrus, floral) and two common notes (bergamot, jasmine).
-  it.fails("Aventus is not shown as similar to Shalimar", () => {
+  // Was a known failure (D-009) before D-008; the threshold is retested on the full seed in Phase 5.
+  it("Aventus is not shown as similar to Shalimar", () => {
     expect(similar.get("creed-aventus-edp")!.map((m) => m.id)).not.toContain("guerlain-shalimar-edp");
   });
 

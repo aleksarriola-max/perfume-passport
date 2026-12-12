@@ -6,7 +6,7 @@ import {
 // Spec 4.2: the fresh spicy format example and its two comparison perfumes.
 const freshSpicy: SimilarityInput = {
   id: "fresh-spicy", house: "Example", name: "Fresh Spicy",
-  accords: ["spicy", "amber", "citrus", "woody", "aromatic"],
+  accords: ["amber", "spicy", "woody", "citrus", "aromatic"],
   notes: ["bergamot", "pepper", "lavender", "sichuan pepper", "ambroxan", "cedar", "labdanum"],
 };
 const secondWoody: SimilarityInput = {

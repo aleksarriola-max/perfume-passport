@@ -2,9 +2,9 @@
 //
 // 1. Mapping: each note maps to one primary accord (weight 1) and at most one secondary (weight 0.5).
 // 2. Score:   for each accord, add the weights of the perfume's notes that map to it.
-// 3. Rank:    score desc; ties: (1) accord whose highest-placed note sits higher in the pyramid
-//             (top > heart > base; an unlayered list is one level), (2) more contributing notes,
-//             (3) alphabetical.
+// 3. Rank:    score desc; ties: (1) accord whose lowest-placed note sits lower in the pyramid
+//             (base > heart > top, the notes that last; an unlayered list is one level),
+//             (2) more contributing notes, (3) alphabetical.   [decision D-008, 2026-12-12]
 // 4. Select:  top five; drop any accord scoring below 1 unless that leaves fewer than three,
 //             in which case keep the top three regardless.
 // 5. Display: bar = score / top accord's score.
@@ -47,10 +47,12 @@ export function rankAccords(notes: PlacedNote[], mapping: NoteAccord[]): AccordS
         accord: row.accord,
         score: 0,
         highestLayer: Number.POSITIVE_INFINITY,
+        lowestLayer: Number.NEGATIVE_INFINITY,
         contributingNotes: 0,
       };
       s.score += row.weight;
       s.highestLayer = Math.min(s.highestLayer, LAYER_RANK[n.layer]);
+      s.lowestLayer = Math.max(s.lowestLayer, LAYER_RANK[n.layer]);
       s.contributingNotes += 1;
       scores.set(row.accord, s);
     }
@@ -59,7 +61,7 @@ export function rankAccords(notes: PlacedNote[], mapping: NoteAccord[]): AccordS
   return [...scores.values()].sort(
     (a, b) =>
       b.score - a.score ||
-      a.highestLayer - b.highestLayer ||
+      b.lowestLayer - a.lowestLayer ||
       b.contributingNotes - a.contributingNotes ||
       a.accord.localeCompare(b.accord),
   );

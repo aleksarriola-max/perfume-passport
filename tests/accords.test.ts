@@ -18,6 +18,7 @@ const SPEC_MAPPING: NoteAccord[] = [
 
 const at = (layer: PlacedNote["layer"], ...notes: string[]) => notes.map((note) => ({ note, layer }));
 
+// Spec 3.4 as amended by decision D-008 (ties go to the accord whose notes sit lower, base first).
 describe("spec 3.4 worked example", () => {
   // top: bergamot; heart: lavender, cedar; base: ambroxan, vanilla
   const notes = [...at("top", "bergamot"), ...at("heart", "lavender", "cedar"), ...at("base", "ambroxan", "vanilla")];
@@ -27,9 +28,11 @@ describe("spec 3.4 worked example", () => {
     expect(scores).toEqual({ woody: 1.5, amber: 1.5, citrus: 1, aromatic: 1, sweet: 1, fresh: 0.5, floral: 0.5 });
   });
 
-  it("selects woody, amber, citrus, aromatic, sweet in that order", () => {
+  it("selects amber, woody, sweet, aromatic, citrus in that order", () => {
+    // woody and amber tie at 1.5 and both reach the base with two notes -> alphabetical.
+    // citrus, aromatic, sweet tie at 1; their notes sit in top, heart, base -> base first.
     expect(mainAccords(notes, SPEC_MAPPING).map((a) => a.accord)).toEqual([
-      "woody", "amber", "citrus", "aromatic", "sweet",
+      "amber", "woody", "sweet", "aromatic", "citrus",
     ]);
   });
 
@@ -46,14 +49,14 @@ describe("spec 4.2 worked example (fresh spicy passport)", () => {
     ...at("base", "ambroxan", "cedar", "labdanum"),
   ];
 
-  it("scores spicy 2, amber 2, citrus 1.5, woody 1.5, aromatic 1", () => {
+  it("scores amber 2, spicy 2, woody 1.5, citrus 1.5, aromatic 1", () => {
     const top5 = rankAccords(notes, SPEC_MAPPING).slice(0, 5).map((a) => [a.accord, a.score]);
-    expect(top5).toEqual([["spicy", 2], ["amber", 2], ["citrus", 1.5], ["woody", 1.5], ["aromatic", 1]]);
+    expect(top5).toEqual([["amber", 2], ["spicy", 2], ["woody", 1.5], ["citrus", 1.5], ["aromatic", 1]]);
   });
 
-  it("selects spicy, amber, citrus, woody, aromatic", () => {
+  it("selects amber, spicy, woody, citrus, aromatic", () => {
     expect(mainAccords(notes, SPEC_MAPPING).map((a) => a.accord)).toEqual([
-      "spicy", "amber", "citrus", "woody", "aromatic",
+      "amber", "spicy", "woody", "citrus", "aromatic",
     ]);
   });
 });

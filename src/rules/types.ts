@@ -20,6 +20,8 @@ export interface AccordScore {
   score: number;
   /** 0 = top, 1 = heart, 2 = base. An unlayered list counts as one level (0). */
   highestLayer: number;
+  /** Deepest layer of any contributing note; ties go to the deeper accord (D-008). */
+  lowestLayer: number;
   contributingNotes: number;
 }
 
