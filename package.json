@@ -9,7 +9,9 @@
     "validate": "tsx scripts/validate.ts",
     "coverage": "tsx scripts/coverage.ts",
     "accords:report": "tsx scripts/accords-report.ts",
-    "load": "tsx scripts/load.ts"
+    "load": "tsx scripts/load.ts",
+    "validate:batch": "tsx scripts/validate-batch.ts",
+    "merge:batch": "tsx scripts/merge-batch.ts"
   },
   "license": "UNLICENSED",
   "dependencies": {
