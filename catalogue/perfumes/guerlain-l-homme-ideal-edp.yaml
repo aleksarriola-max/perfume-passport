@@ -1,0 +1,126 @@
+id: guerlain-l-homme-ideal-edp
+house: guerlain
+name: L'Homme Idéal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - guerlain_lhi_edp
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+    - bdj_lhi_2014
+    - wiki_guerlain
+perfumer:
+  value: Thierry Wasser and Delphine Jelk
+  status: verified
+  sources:
+    - osmoz_lhi_edp
+    - female_lhi_edp
+formula_note:
+  value: Launch year is the original L'Homme Idéal (2014, an eau de toilette); Osmoz dates this Eau de Parfum to 2016.
+  sources:
+    - osmoz_lhi_edp
+    - bdj_lhi_2014
+notes:
+  basis: unlayered
+  unlayered:
+    - note: almond
+      status: verified
+      sources:
+        - guerlain_lhi_edp
+    - note: vanilla
+      display: Vanilla Tincture
+      status: verified
+      sources:
+        - guerlain_lhi_edp
+    - note: leather
+      status: verified
+      sources:
+        - guerlain_lhi_edp
+    - note: bergamot
+      status: verified
+      sources:
+        - osmoz_lhi_edp
+        - female_lhi_edp
+    - note: rose
+      display: Bulgarian Rose
+      status: verified
+      sources:
+        - osmoz_lhi_edp
+        - female_lhi_edp
+    - note: olibanum
+      display: Incense
+      status: verified
+      sources:
+        - osmoz_lhi_edp
+        - female_lhi_edp
+    - note: tonka bean
+      status: verified
+      sources:
+        - osmoz_lhi_edp
+        - female_lhi_edp
+    - note: sandalwood
+      status: verified
+      sources:
+        - osmoz_lhi_edp
+        - female_lhi_edp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_lhi_edp:
+    kind: official
+    title: L'Homme Idéal Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/lhomme-ideal-eau-de-parfum-P030311.html
+    accessed: 2026-12-12
+  osmoz_lhi_edp:
+    kind: reference
+    title: L'Homme Idéal Eau de Parfum — Osmoz
+    url: https://www.osmoz.com/perfumes/guerlain/8251/l-homme-ideal-eau-de-parfum
+    accessed: 2026-12-12
+  female_lhi_edp:
+    kind: press
+    title: L'Homme Idéal Eau de Parfum — Female.com.au
+    url: https://female.com.au/lhomme-ideal-eau-de-parfum.htm
+    accessed: 2026-12-12
+  bdj_lhi_2014:
+    kind: press
+    title: "Guerlain L'Homme Ideal: fragrance review — Bois de Jasmin (Jul 2014)"
+    url: https://boisdejasmin.com/2014/07/guerlain-lhomme-ideal-fragrance-review.html
+    accessed: 2026-12-12
+  wiki_guerlain:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Guerlain's page names only almond, vanilla tincture and leather. Bergamot, rose, incense (olibanum), tonka bean and
+    sandalwood are verified by Osmoz plus Female.com.au.
+  - "excluded: a Vivir article (2026) gives a fuller pyramid with cherry, lavender, thyme; it looks derived from a
+    database listing and was not used. Escentual's blog is a retailer and was not used."

@@ -1,0 +1,116 @@
+id: emporio-armani-stronger-with-you-intensely-edp
+house: emporio-armani
+name: Stronger With You Intensely
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - armani_swyi_au
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+    - nst_swy_2017
+    - fn_swy_2017
+perfumer:
+  status: not_verified
+formula_note:
+  value: Launch year is the original Stronger With You (2017, eau de toilette), per ruling 9. The year this Intensely Eau
+    de Parfum came out was not verified.
+  sources:
+    - nst_swy_2017
+notes:
+  basis: published
+  top:
+    - note: pink pepper
+      status: verified
+      sources:
+        - armani_swyi_au
+    - note: juniper
+      display: Juniper Berry
+      status: verified
+      sources:
+        - armani_swyi_au
+  heart:
+    - note: lavandin
+      status: verified
+      sources:
+        - armani_swyi_au
+    - note: sage
+      status: verified
+      sources:
+        - armani_swyi_au
+    - note: iris
+      display: Iris Absolute
+      status: verified
+      sources:
+        - armani_swyi_au
+    - note: cinnamon
+      status: verified
+      sources:
+        - armani_swyi_au
+  base:
+    - note: chestnut
+      display: Sugared Chestnut Accord
+      status: verified
+      sources:
+        - armani_swyi_au
+    - note: vanilla
+      status: verified
+      sources:
+        - armani_swyi_au
+    - note: suede
+      display: Suede Accord
+      status: verified
+      sources:
+        - armani_swyi_au
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armani_swyi_au:
+    kind: official
+    title: Stronger With You Intensely Eau De Parfum — Giorgio Armani Beauty Australia
+    url: https://www.giorgioarmanibeauty.com.au/fragrances/men-s-fragrances/stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html
+    accessed: 2026-12-12
+  nst_swy_2017:
+    kind: press
+    title: "Giorgio Armani Because It's You & Stronger With You: new fragrances — Now Smell This (May 2017)"
+    url: https://nstperfume.com/2017/05/26/giorgio-armani-because-its-you-stronger-with-you-new-fragrances
+    accessed: 2026-12-12
+  fn_swy_2017:
+    kind: press
+    title: Emporio Armani to introduce two fresh fragrances — FashionNetwork UK (May 2017)
+    url: https://uk.fashionnetwork.com/news/Emporio-Armani-to-introduce-two-fresh-fragrances,832123.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Pyramid labels from the official Armani Beauty Australia page (armani.com's page for this EDP could not be fetched).
+  - Lavandin is kept apart from lavender (a different plant, a hybrid). The suede accord is recorded as the existing
+    note suede.
+  - "Left out: 'green herbaceous violet accord' (unclear if violet flower or violet leaf) and 'ambery woods' (no
+    material named)."
+  - "Perfumer not_verified: no source checked within the lookup budget."

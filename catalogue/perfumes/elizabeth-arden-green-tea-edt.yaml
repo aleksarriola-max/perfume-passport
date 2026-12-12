@@ -1,0 +1,89 @@
+id: elizabeth-arden-green-tea-edt
+house: elizabeth-arden
+name: Green Tea
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - arden_green_tea_edt
+launch_year:
+  value: 1999
+  status: disputed
+  sources:
+    - bdj_green_tea
+  other:
+    value: 2000
+    sources:
+      - osmoz_green_tea
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: mint
+      status: verified
+      sources:
+        - arden_green_tea_edt
+    - note: jasmine
+      status: verified
+      sources:
+        - arden_green_tea_edt
+    - note: lemon
+      status: verified
+      sources:
+        - arden_green_tea_edt
+    - note: oakmoss
+      status: verified
+      sources:
+        - arden_green_tea_edt
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+    - office
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arden_green_tea_edt:
+    kind: official
+    title: Green Tea Eau de Toilette 100ml 2-piece Set — Elizabeth Arden UK
+    url: https://www.elizabetharden.co.uk/products/green-tea-100ml-2-piece-set
+    accessed: 2026-12-12
+  bdj_green_tea:
+    kind: press
+    title: Elizabeth Arden Green Tea review — Bois de Jasmin
+    url: https://boisdejasmin.com/?p=19880
+    accessed: 2026-12-12
+  osmoz_green_tea:
+    kind: reference
+    title: Green Tea — Osmoz
+    url: https://www.osmoz.com/perfumes/elizabeth-arden/4993/green-tea
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The only official Eau de Toilette page found is the UK 2-piece set; it names mint, jasmine, lemon and oakmoss. The
+    US site sells 'Green Tea Scent Spray' with no stated concentration and a different description (bergamot, lemon,
+    green tea, jasmine, celery, amber, musk, oakmoss); a reviewer should check whether the two are the same juice.
+  - "Perfumer not_verified: Bois de Jasmin credits Francis Kurkdjian; Wikipedia's list of his work includes Green Tea
+    but cites nothing."
+  - "'Sparkling greens' names no material."

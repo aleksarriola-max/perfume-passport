@@ -5,6 +5,7 @@ Newest first. "Open" means waiting for Aleks.
 
 | ID | Date | Status | Decision |
 | --- | --- | --- | --- |
+| O-001 | 2026-12-12 | **Open (for Aleks)** | **Single-molecule perfumes** (Escentric Molecules Molecule 01 = Iso E Super only) can never reach the 4-note minimum. Options: exempt them with a labelled "single material" passport, or leave them out of v1. Default until decided: left out. |
 | D-012 | 2026-12-12 | Pending (after batches merge) | **Vetiver maps woody + smoky**, not woody + green. Vetiver reads earthy and smoky; with green, Lalique Encre Noire computes no smoky. Applied to the whole catalogue in one change once batches 01-10 are merged, so batch vocabularies don't conflict. |
 | D-011 | 2026-12-12 | Done | **Partial house pyramids:** if the house labels a pyramid with 4+ notes, keep it and list other house-named notes as excluded; if fewer than 4, use one unlayered list of all house-named notes and record the pyramid in review_notes. |
 | D-010 | 2026-12-12 | Done | **Licensees count as official.** A company that makes and sells a house's fragrances under licence (e.g. Interparfums for Lacoste) is an official source for those fragrances. |

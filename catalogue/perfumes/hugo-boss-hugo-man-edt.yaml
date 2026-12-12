@@ -1,0 +1,61 @@
+id: hugo-boss-hugo-man-edt
+house: hugo-boss
+name: HUGO Man
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - hugo_man_eu
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: apple
+      display: Green Apple
+      status: verified
+      sources:
+        - hugo_man_eu
+    - note: fir
+      display: Fir Balsam
+      status: verified
+      sources:
+        - hugo_man_eu
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  hugo_man_eu:
+    kind: official
+    title: HUGO Man eau de toilette 125ml — Hugo Boss
+    url: https://www.hugoboss.com/hugo-man-eau-de-toilette-125ml/hbeu58097774.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Draft: only two verified notes. Hugo Boss names green apple and fir balsam plus 'aromatic notes' (no material). No
+    independent sources were found for more within the lookup budget."
+  - Launch year and perfumer not_verified.

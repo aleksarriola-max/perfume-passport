@@ -1,0 +1,143 @@
+id: guerlain-la-petite-robe-noire-edp
+house: guerlain
+name: La Petite Robe Noire
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - guerlain_lprn
+launch_year:
+  value: 2009
+  status: verified
+  sources:
+    - nst_lprn_2012
+    - wiki_guerlain
+perfumer:
+  value: Thierry Wasser
+  status: disputed
+  sources:
+    - nst_lprn_2012
+    - cpb_lprn_2012
+  other:
+    value: Delphine Jelk
+    sources:
+      - wiki_guerlain
+formula_note:
+  value: First sold in 2009 as a limited, boutique-only perfume; the 2012 Eau de Parfum for general sale is a reworked
+    version by Thierry Wasser (Now Smell This, The Candy Perfume Boy).
+  sources:
+    - nst_lprn_2012
+    - cpb_lprn_2012
+notes:
+  basis: unlayered
+  unlayered:
+    - note: cherry
+      display: Black Cherry
+      status: verified
+      sources:
+        - guerlain_lprn
+    - note: red berries
+      status: verified
+      sources:
+        - guerlain_lprn
+    - note: almond
+      status: verified
+      sources:
+        - guerlain_lprn
+    - note: bergamot
+      status: verified
+      sources:
+        - guerlain_lprn
+    - note: rose
+      display: Damask Rose
+      status: verified
+      sources:
+        - guerlain_lprn
+    - note: licorice
+      status: verified
+      sources:
+        - nst_lprn_2012
+        - cpb_lprn_2012
+    - note: black tea
+      display: Smoked Black Tea
+      status: verified
+      sources:
+        - nst_lprn_2012
+        - cpb_lprn_2012
+    - note: iris
+      status: verified
+      sources:
+        - nst_lprn_2012
+        - cpb_lprn_2012
+    - note: patchouli
+      status: verified
+      sources:
+        - nst_lprn_2012
+        - cpb_lprn_2012
+    - note: tonka bean
+      status: verified
+      sources:
+        - nst_lprn_2012
+        - cpb_lprn_2012
+    - note: vanilla
+      status: verified
+      sources:
+        - nst_lprn_2012
+        - cpb_lprn_2012
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - casual
+  status: editorial
+tags:
+  value:
+    - sweet
+    - playful
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_lprn:
+    kind: official
+    title: La Petite Robe Noire Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/la-petite-robe-noire-eau-de-parfum-P011469.html
+    accessed: 2026-12-12
+  nst_lprn_2012:
+    kind: press
+    title: Guerlain La Petite Robe Noire (2012) fragrance review — Now Smell This (Sep 2012)
+    url: https://nstperfume.com/2012/09/21/guerlain-la-petite-robe-noire-2012-fragrance-review
+    accessed: 2026-12-12
+  cpb_lprn_2012:
+    kind: press
+    title: "The Little Black Dress: The Remix — The Candy Perfume Boy (Oct 2012)"
+    url: https://thecandyperfumeboy.com/2012/10/19/the-little-black-dress-the-remix-guerlain-la-petite-robe-noire-2012-perfume-review/
+    accessed: 2026-12-12
+  wiki_guerlain:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Perfumer dispute: both 2012 reviews credit Thierry Wasser; Wikipedia credits Delphine Jelk with the 2009
+    composition, and Guerlain's page quotes Delphine Jelk as Perfume Creation Director without saying she composed it.
+    Likely both worked on it; a reviewer should check."
+  - Launch year 2009 follows ruling 9 (the original release); the version on sale dates from 2012.
+  - Notes beyond Guerlain's page (licorice, smoked black tea, iris, patchouli, tonka, vanilla) are in both 2012 reviews
+    of the current EDP. Aniseed is in only one and is left out.

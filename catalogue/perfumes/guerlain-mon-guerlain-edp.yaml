@@ -1,0 +1,90 @@
+id: guerlain-mon-guerlain-edp
+house: guerlain
+name: Mon Guerlain
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - guerlain_mon_guerlain
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+    - nst_mon_guerlain_2017
+    - moodie_mon_guerlain_2017
+perfumer:
+  value: Thierry Wasser and Delphine Jelk
+  status: verified
+  sources:
+    - nst_mon_guerlain_2017
+    - moodie_mon_guerlain_2017
+notes:
+  basis: unlayered
+  unlayered:
+    - note: lavender
+      display: French Lavender
+      status: verified
+      sources:
+        - guerlain_mon_guerlain
+    - note: jasmine sambac
+      display: Sambac Jasmine
+      status: verified
+      sources:
+        - guerlain_mon_guerlain
+    - note: sandalwood
+      status: verified
+      sources:
+        - guerlain_mon_guerlain
+    - note: vanilla
+      display: Tahitensis Vanilla
+      status: verified
+      sources:
+        - guerlain_mon_guerlain
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - date
+    - night
+    - casual
+  status: editorial
+tags:
+  value:
+    - sweet
+    - warm
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_mon_guerlain:
+    kind: official
+    title: Mon Guerlain Eau de Parfum — Guerlain Saudi Arabia (English)
+    url: https://www.guerlain.com/sa/en-sa/p/mon-guerlain-eau-de-parfum-G013139.html
+    accessed: 2026-12-12
+  nst_mon_guerlain_2017:
+    kind: press
+    title: Guerlain Mon Guerlain perfume review — Now Smell This (Mar 2017)
+    url: https://nstperfume.com/2017/03/14/guerlain-mon-guerlain-perfume-review/
+    accessed: 2026-12-12
+  moodie_mon_guerlain_2017:
+    kind: press
+    title: Guerlain goes global with new feminine fragrance Mon Guerlain — The Moodie Davitt Report (Feb 2017)
+    url: https://www.moodiedavittreport.com/guerlain-goes-global-with-new-feminine-fragrance-mon-guerlain/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Only four notes are verified; Now Smell This lists more (bergamot, rose, iris, coumarin) but no second independent
+    source does, so they are left out.

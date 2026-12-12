@@ -1,0 +1,65 @@
+id: hugo-boss-the-scent-edt
+house: hugo-boss
+name: BOSS The Scent
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - boss_the_scent
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: ginger
+      status: verified
+      sources:
+        - boss_the_scent
+    - note: maninka
+      status: verified
+      sources:
+        - boss_the_scent
+    - note: leather
+      status: verified
+      sources:
+        - boss_the_scent
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - bold
+    - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  boss_the_scent:
+    kind: official
+    title: BOSS The Scent eau de toilette 100ml — Hugo Boss
+    url: https://www.hugoboss.com/boss-the-scent-eau-de-toilette-100ml/hbeu58045781.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Draft: only three verified notes (ginger, maninka, leather from Hugo Boss's page). Now Smell This (Jul 2015) adds
+    lavender, but no second source does."
+  - "Launch year not_verified: only Now Smell This (2015) found. Perfumer not_verified."
+  - Order (ginger, maninka, leather 'unfold over time') is too loose for house_prose; kept unlayered.

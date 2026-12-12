@@ -1,0 +1,110 @@
+id: elizabeth-arden-red-door-edt
+house: elizabeth-arden
+name: Red Door
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - arden_red_door_edt
+launch_year:
+  value: 1989
+  status: verified
+  sources:
+    - arden_red_door
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: lily of the valley
+      status: verified
+      sources:
+        - arden_red_door
+    - note: freesia
+      status: verified
+      sources:
+        - arden_red_door
+        - arden_red_door_edt
+    - note: violet
+      display: Wild Violets
+      status: verified
+      sources:
+        - arden_red_door
+  heart:
+    - note: rose
+      display: Red Rose
+      status: verified
+      sources:
+        - arden_red_door
+        - arden_red_door_edt
+    - note: orange blossom
+      display: Moroccan Orange Flower
+      status: verified
+      sources:
+        - arden_red_door
+    - note: jasmine
+      status: verified
+      sources:
+        - arden_red_door
+    - note: ylang-ylang
+      status: verified
+      sources:
+        - arden_red_door
+  base:
+    - note: oakmoss
+      status: verified
+      sources:
+        - arden_red_door
+    - note: sandalwood
+      status: verified
+      sources:
+        - arden_red_door
+        - arden_red_door_edt
+    - note: honey
+      status: verified
+      sources:
+        - arden_red_door
+        - arden_red_door_edt
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+    - date
+  status: editorial
+tags:
+  value:
+    - bold
+    - sweet
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arden_red_door_edt:
+    kind: official
+    title: Red Door Eau De Toilette Spray — Elizabeth Arden US
+    url: https://www.elizabetharden.com/products/red-door-eau-de-toilette-spray
+    accessed: 2026-12-12
+  arden_red_door:
+    kind: official
+    title: Red Door — Elizabeth Arden US fragrance page
+    url: https://www.elizabetharden.com/fragrance/red-door/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Pyramid comes from Elizabeth Arden's Red Door fragrance page; the EDT product page lists key notes freesia, rose and
+    sandalwood and mentions honey and orchids, which agree with it. Orchid is not in the pyramid and is left out.
+  - "Perfumer not_verified: no trusted source found that credits one."

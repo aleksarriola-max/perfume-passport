@@ -1,0 +1,103 @@
+id: guerlain-mitsouko-edt
+house: guerlain
+name: Mitsouko
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - guerlain_mitsouko
+launch_year:
+  value: 1919
+  status: verified
+  sources:
+    - guerlain_history
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+    - guerlain_mitsouko
+    - guerlain_history
+notes:
+  basis: unlayered
+  unlayered:
+    - note: bergamot
+      status: verified
+      sources:
+        - guerlain_mitsouko
+    - note: peach
+      status: verified
+      sources:
+        - guerlain_mitsouko
+    - note: jasmine
+      status: verified
+      sources:
+        - guerlain_mitsouko
+    - note: rose
+      display: Rose Centifolia
+      status: verified
+      sources:
+        - guerlain_mitsouko
+    - note: black pepper
+      status: verified
+      sources:
+        - guerlain_mitsouko
+    - note: cardamom
+      status: verified
+      sources:
+        - guerlain_mitsouko
+    - note: pink pepper
+      display: Pink Berries
+      status: verified
+      sources:
+        - guerlain_mitsouko
+    - note: patchouli
+      status: verified
+      sources:
+        - guerlain_mitsouko
+    - note: vetiver
+      status: verified
+      sources:
+        - guerlain_mitsouko
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - office
+    - formal
+    - night
+  status: editorial
+tags:
+  value:
+    - elegant
+    - warm
+    - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_mitsouko:
+    kind: official
+    title: Les Légendaires Mitsouko Eau de Toilette — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/mitsouko-eau-de-toilette-P014306.html
+    accessed: 2026-12-12
+  guerlain_history:
+    kind: official
+    title: History — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/c/history.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Guerlain also names 'moss' and 'notes of undergrowth'. 'Moss' does not say which moss (oak or tree), so it is left
+    out rather than guessed as oakmoss.
+  - "'Pink berries' (baies roses) is pink pepper, kept as a display variant."
