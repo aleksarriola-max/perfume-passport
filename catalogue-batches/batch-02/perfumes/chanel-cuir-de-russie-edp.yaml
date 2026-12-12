@@ -1,0 +1,53 @@
+id: chanel-cuir-de-russie-edp
+house: chanel
+name: Cuir de Russie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [chanel_cdr_edp]
+launch_year:
+  value: 1927
+  status: verified
+  sources: [chanel_history_1920s, nst_cdr_2009]
+perfumer:
+  value: Ernest Beaux
+  status: verified
+  sources: [chanel_history_1920s]
+formula_note:
+  value: Now Smell This reports that Jacques Polge reorchestrated Cuir de Russie in 1983; Chanel now sells it in Les Exclusifs as Eau de Parfum (and Extrait).
+  sources: [nst_cdr_2009]
+notes:
+  basis: unlayered
+  unlayered:
+  - {note: birch, display: Birch Wood, status: verified, sources: [chanel_cdr_edp]}
+  - {note: labdanum, status: verified, sources: [chanel_cdr_edp]}
+  - {note: jasmine, status: verified, sources: [chanel_cdr_edp]}
+  - {note: ylang-ylang, status: verified, sources: [chanel_cdr_edp]}
+family: {value: Leather, status: editorial}
+seasons: {value: [autumn, winter], status: editorial}
+occasions: {value: [night, formal, date], status: editorial}
+tags: {value: [smoky, elegant, warm], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  chanel_cdr_edp:
+    kind: official
+    title: Cuir de Russie Les Exclusifs de Chanel Eau de Parfum — Chanel (GB)
+    url: https://www.chanel.com/gb/fragrance/p/122040/cuir-de-russie-eau-de-parfum-amber-leather-floral/
+    accessed: '2026-12-12'
+  chanel_history_1920s:
+    kind: official
+    title: The House of Chanel — history, the 1920s — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/1920/
+    accessed: '2026-12-12'
+  nst_cdr_2009:
+    kind: press
+    title: Chanel Cuir de Russie fragrance review — Now Smell This (Nov 2009)
+    url: https://nstperfume.com/2009/11/09/chanel-cuir-de-russie-fragrance-review/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Assignment was Eau de Toilette; Chanel offers only Eau de Parfum and Extrait, so the id is now chanel-cuir-de-russie-edp.
+- Notes from Chanel's current EDP text (birch wood, labdanum, jasmine, ylang-ylang). The 2009 NST review quotes an older Chanel pyramid with orange blossom, bergamot, mandarin and rose; that predates the EDP and is not used.

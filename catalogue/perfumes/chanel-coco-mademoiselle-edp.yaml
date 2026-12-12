@@ -1,0 +1,48 @@
+id: chanel-coco-mademoiselle-edp
+house: chanel
+name: Coco Mademoiselle
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [chanel_cm_edp]
+launch_year:
+  value: 2001
+  status: verified
+  sources: [chanel_history_2000s]
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources: [chanel_history_2000s]
+notes:
+  basis: house_prose
+  top:
+  - {note: orange, status: verified, sources: [chanel_cm_edp]}
+  heart:
+  - {note: jasmine, status: verified, sources: [chanel_cm_edp]}
+  - {note: rose, status: verified, sources: [chanel_cm_edp]}
+  base:
+  - {note: patchouli, status: verified, sources: [chanel_cm_edp]}
+  - {note: vetiver, status: verified, sources: [chanel_cm_edp]}
+family: {value: Chypre, status: editorial}
+seasons: {value: [spring, autumn, winter], status: editorial}
+occasions: {value: [day, office, date], status: editorial}
+tags: {value: [bright, elegant, warm], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  chanel_cm_edp:
+    kind: official
+    title: Coco Mademoiselle Eau de Parfum Spray — Chanel (GB)
+    url: https://www.chanel.com/gb/fragrance/p/116420/coco-mademoiselle-eau-de-parfum-spray
+    accessed: '2026-12-12'
+  chanel_history_2000s:
+    kind: official
+    title: The House of Chanel — history, the 2000s — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/2000/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are house_prose — Chanel's composition text gives orange first ("immediately"), then a heart of jasmine and rose, then a trail of patchouli and vetiver. No top/heart/base labels on the page.
+- Wikipedia's longer pyramid (bergamot, ylang-ylang, vanilla etc.) has no citations, so it is not used.

@@ -32,6 +32,7 @@ blackberry:         {family: fruity,    layer_habit: top,   primary: fruity,   s
 blackcurrant bud:    {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 blackcurrant leaf:  {family: green,     layer_habit: top,   primary: green,    secondary: fruity}
 blackcurrant:        {family: fruity, layer_habit: top, primary: fruity, secondary: green}
+bourbon:             {family: gourmand, layer_habit: base, primary: sweet, secondary: woody}
 cade:                {family: woody, layer_habit: base, primary: smoky, secondary: leathery}
 caraway:             {family: spicy, layer_habit: top, primary: spicy, secondary: aromatic}
 cardamom:            {family: spicy, layer_habit: top, primary: spicy, secondary: fresh}
@@ -133,6 +134,7 @@ pink pepper:        {family: spicy,     layer_habit: top,   primary: spicy,    s
 plum:                {family: fruity, layer_habit: heart, primary: fruity, secondary: sweet}
 pomegranate:         {family: fruity, layer_habit: top, primary: fruity, secondary: fresh}
 praline:             {family: gourmand, layer_habit: base, primary: sweet}
+quince:              {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 raspberry:           {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 red algae:           {family: green, layer_habit: heart, primary: aquatic, secondary: green}
 red berries:         {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
@@ -147,6 +149,7 @@ star anise:          {family: spicy, layer_habit: heart, primary: spicy, seconda
 styrax:              {family: amber, layer_habit: base, primary: amber, secondary: smoky}
 suede:               {family: animalic, layer_habit: base, primary: leathery, secondary: powdery}
 tarragon:            {family: aromatic, layer_habit: heart, primary: aromatic, secondary: green}
+tea:                 {family: green, layer_habit: heart, primary: green, secondary: fresh}
 thyme:               {family: aromatic, layer_habit: heart, primary: aromatic, secondary: spicy}
 tobacco:             {family: amber, layer_habit: base, primary: smoky, secondary: sweet}
 toffee:              {family: gourmand, layer_habit: base, primary: sweet}

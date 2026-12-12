@@ -1,0 +1,46 @@
+id: old-spice-original-cologne
+house: old-spice
+name: Classic Scent
+live: false
+concentration:
+  value: Cologne
+  status: verified
+  sources: [oldspice_classic_cologne]
+launch_year:
+  value: 1938
+  status: verified
+  sources: [wiki_old_spice, bespoke_old_spice]
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family: {value: Amber, status: editorial}
+seasons: {value: [autumn, winter], status: editorial}
+occasions: {value: [day, casual], status: editorial}
+tags: {value: [warm, cosy, clean], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  oldspice_classic_cologne:
+    kind: official
+    title: Classic Scent Men's Cologne Spray — Old Spice
+    url: https://oldspice.com/cologne-spray-for-men-classic-scent/
+    accessed: '2026-12-12'
+  wiki_old_spice:
+    kind: reference
+    title: Old Spice — Wikipedia
+    url: https://en.wikipedia.org/wiki/Old_Spice
+    accessed: '2026-12-12'
+  bespoke_old_spice:
+    kind: press
+    title: Old Spice Original Aftershave review — Bespoke Unit
+    url: https://bespokeunit.com/articles/fragrance/old-spice-aftershave-review/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Old Spice sells this as "Classic Scent" Cologne, so that is the name. The assignment id (original) is kept.
+- Draft, not shipped, because there are 0 verified notes. Old Spice's page names no notes. Wikipedia's pyramid rests on one book (Michael Edwards, American Legends, 2024), and Bespoke Unit's list is for the aftershave, which it says is a different product from the plastic-bottle cologne. Neither verifies the cologne's notes.
+- Launch year is the men's Old Spice (1938) - Wikipedia (citing Fast Company) and Bespoke Unit. The 1937 launch was the women's Early American Old Spice.
+- Perfumer not verified - only Wikipedia credits Bert Hauck (Dodge & Olcott), citing Edwards.

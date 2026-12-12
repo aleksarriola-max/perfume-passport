@@ -1,0 +1,52 @@
+id: narciso-rodriguez-for-her-edp
+house: narciso-rodriguez
+name: For Her
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [nr_for_her_edp]
+launch_year:
+  value: 2003
+  status: verified
+  sources: [bdj_nr_2006, wiki_nr_for_her]
+perfumer:
+  value: Christine Nagel and Francis Kurkdjian
+  status: verified
+  sources: [bdj_nr_2006, wiki_nr_for_her]
+notes:
+  basis: unlayered
+  unlayered:
+  - {note: peach, status: verified, sources: [nr_for_her_edp]}
+  - {note: rose, status: verified, sources: [nr_for_her_edp]}
+  - {note: musk, display: Heart of Musc, status: verified, sources: [nr_for_her_edp]}
+  - {note: patchouli, status: verified, sources: [nr_for_her_edp]}
+  - {note: amber, status: verified, sources: [nr_for_her_edp]}
+family: {value: Floral, status: editorial}
+seasons: {value: [spring, autumn, winter], status: editorial}
+occasions: {value: [day, office, date], status: editorial}
+tags: {value: [soft, clean, elegant], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  nr_for_her_edp:
+    kind: official
+    title: for her eau de parfum — Narciso Rodriguez Parfums
+    url: https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-her/for-her-edp.html
+    accessed: '2026-12-12'
+  bdj_nr_2006:
+    kind: press
+    title: Narciso Rodriguez for Her and Sarah Jessica Parker Lovely, perfume review — Bois de Jasmin (Jan 2006)
+    url: https://boisdejasmin.com/2006/01/fragrance_revie_6.html
+    accessed: '2026-12-12'
+  wiki_nr_for_her:
+    kind: reference
+    title: Narciso Rodriguez for Her — Wikipedia
+    url: https://en.wikipedia.org/wiki/Narciso_Rodriguez_for_Her
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year is the original For Her (EDT, 2003), per ruling 9. The pink EDP came later; Wikipedia gives both 2004 (uncited) and 2006 (citing WWD), and Bois de Jasmin reviewed it in Jan 2006.
+- 'Perfumer: Bois de Jasmin credits Nagel and Kurkdjian for For Her (2003) and names no separate EDP perfumer; Wikipedia credits the same pair for the EDP (citing WWD) and for the original (citing Le Monde).'
+- Notes are the house's own list, in its order; unlayered because the house gives no layers. "Heart of musc" is recorded as musk with that display.

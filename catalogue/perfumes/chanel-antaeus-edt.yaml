@@ -1,0 +1,50 @@
+id: chanel-antaeus-edt
+house: chanel
+name: Antaeus
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: [chanel_antaeus_gb]
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources: [nst_antaeus_2011, wiki_antaeus]
+notes:
+  basis: unlayered
+  unlayered:
+  - {note: lavender, status: verified, sources: [chanel_antaeus_gb]}
+  - {note: leather, display: Leather Accord, status: verified, sources: [chanel_antaeus_gb]}
+  - {note: labdanum, display: Cistus Labdanum, status: verified, sources: [chanel_antaeus_gb]}
+  - {note: clary sage, status: verified, sources: [chanel_antaeus_gb]}
+  - {note: patchouli, display: Indonesian Patchouli, status: verified, sources: [chanel_antaeus_gb]}
+family: {value: Leather, status: editorial}
+seasons: {value: [autumn, winter], status: editorial}
+occasions: {value: [night, formal, date], status: editorial}
+tags: {value: [dark, bold, warm], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  chanel_antaeus_gb:
+    kind: official
+    title: Antaeus Eau de Toilette Spray — Chanel (GB)
+    url: https://www.chanel.com/gb/fragrance/p/118460/antaeus-eau-de-toilette-spray/
+    accessed: '2026-12-12'
+  nst_antaeus_2011:
+    kind: press
+    title: Chanel Antaeus fragrance review — Now Smell This (Feb 2011)
+    url: https://nstperfume.com/2011/02/02/chanel-antaeus-fragrance-review/
+    accessed: '2026-12-12'
+  wiki_antaeus:
+    kind: reference
+    title: Antaeus (perfume) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Antaeus_(perfume)
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Launch year not verified: 1981 appears on Wikipedia (citing El Universal, 2007) and in a reader comment on Now Smell This, not in the NST article text. Chanel''s 1980s history page does not mention Antaeus. Needs a second source.'
+- Notes from Chanel's GB page (composition text). "Wood and spices" are too generic to be notes. The US page's staff Q&A answers repeat the same text.
+- Perfumer from NST (2011) and Wikipedia (citing The Scotsman, 2006). Wikipedia's pyramid is uncited and not used.

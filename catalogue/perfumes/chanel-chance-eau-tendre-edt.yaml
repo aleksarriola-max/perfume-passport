@@ -1,0 +1,64 @@
+id: chanel-chance-eau-tendre-edt
+house: chanel
+name: Chance Eau Tendre
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: [chanel_cet_edt]
+launch_year:
+  value: 2010
+  status: verified
+  sources: [chanel_history_2000s]
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources: [nst_cet_2010, shrine_cet_2010]
+notes:
+  basis: published
+  top:
+  - {note: grapefruit, status: verified, sources: [chanel_cet_qa]}
+  - {note: quince, status: verified, sources: [chanel_cet_qa]}
+  heart:
+  - {note: jasmine, status: verified, sources: [chanel_cet_qa]}
+  - {note: rose, status: verified, sources: [chanel_cet_qa]}
+  base:
+  - {note: musk, display: White Musk, status: verified, sources: [chanel_cet_qa]}
+family: {value: Fruity, status: editorial}
+seasons: {value: [spring, summer], status: editorial}
+occasions: {value: [day, casual, office], status: editorial}
+tags: {value: [soft, fresh, playful], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  chanel_cet_edt:
+    kind: official
+    title: Chance Eau Tendre Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/126310/chance-eau-tendre-eau-de-toilette-spray/
+    accessed: '2026-12-12'
+  chanel_cet_qa:
+    kind: official_qa
+    title: Chance Eau Tendre Eau de Toilette — Chanel staff answer in product Q&A (Dec 2024)
+    url: https://www.chanel.com/us/fragrance/p/126310/chance-eau-tendre-eau-de-toilette-spray/
+    accessed: '2026-12-12'
+  chanel_history_2000s:
+    kind: official
+    title: The House of Chanel — history, the 2000s — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/2000/
+    accessed: '2026-12-12'
+  nst_cet_2010:
+    kind: press
+    title: Chanel Chance Eau Tendre, new fragrance — Now Smell This (Feb 2010)
+    url: https://nstperfume.com/2010/02/17/chanel-chance-eau-tendre-new-fragrance
+    accessed: '2026-12-12'
+  shrine_cet_2010:
+    kind: press
+    title: Chanel Chance Eau Tendre, new fragrance — Perfume Shrine (Feb 2010)
+    url: https://perfumeshrine.blogspot.com/2010/02/chanel-chance-eau-tendre-new-fragrances.html?m=1
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are published by a Chanel staff answer (Dec 2024) in the Q&A on the product page; the product text names the grapefruit-quince accord, jasmine and white musk.
+- 'Not used: both 2010 launch reports (NST, Perfume Shrine) also list hyacinth, iris, cedar and amber, and neither lists rose. These describe the launch formula; the current Chanel answer differs, so the current answer is used (ruling 5).'
+- Launch year 2010 is the flanker's own year (Chanel history page lists Chance Eau Tendre as a 2010 flanker of Chance, 2002).

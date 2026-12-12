@@ -1,0 +1,33 @@
+id: azzaro-the-most-wanted-edp
+house: azzaro
+name: The Most Wanted
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [azzaro_tmw_edpi]
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family: {value: Amber, status: editorial}
+seasons: {value: [autumn, winter], status: editorial}
+occasions: {value: [night, date], status: editorial}
+tags: {value: [sweet, warm, bold], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  azzaro_tmw_edpi:
+    kind: official
+    title: The Most Wanted Eau de Parfum Intense — Azzaro
+    url: https://www.azzaro.com/en/fragrances/azzaro-the-most-wanted/eau-de-parfum-intense
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Draft, not shipped, because there are 0 verified notes. Azzaro's page (a stored copy that may be stale) names only generic accords (fougère, ambery, woody). Now Smell This (Apr 2021) names cardamom, a toffee accord and amber wood, but it is the only source.
+- Concentration - Azzaro sells it as "Eau de Parfum Intense". It's recorded as Eau de Parfum because the fixed list has no Intense. A reviewer should confirm that this is the version meant.
+- Launch year 2021 rests on NST alone (it announced the launch on 14 Apr 2021), so it's not verified. No perfumer was found.

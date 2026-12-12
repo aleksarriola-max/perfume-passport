@@ -1,0 +1,58 @@
+id: viktor-and-rolf-flowerbomb-edp
+house: viktor-and-rolf
+name: Flowerbomb
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [vr_flowerbomb_edp]
+launch_year:
+  value: 2005
+  status: verified
+  sources: [bdj_flowerbomb_2005, nst_flowerbomb_2005]
+perfumer:
+  value: Olivier Polge, Carlos Benaïm and Domitille Bertier
+  status: verified
+  sources: [bdj_flowerbomb_2005, nst_flowerbomb_2005]
+notes:
+  basis: published
+  top:
+  - {note: peony, display: Peony Accord, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
+  heart:
+  - {note: rose, display: Centifolia Rose Accord, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
+  base:
+  - {note: freesia, display: Freesia Accord, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
+  - {note: vanilla, status: verified, sources: [vr_flowerbomb_page]}
+family: {value: Floral, status: editorial}
+seasons: {value: [spring, autumn, winter], status: editorial}
+occasions: {value: [date, night, day], status: editorial}
+tags: {value: [sweet, playful, bold], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  vr_flowerbomb_edp:
+    kind: official
+    title: Flowerbomb Eau de Parfum — Viktor&Rolf
+    url: https://viktor-rolf.com/products/flowerbomb-eau-de-parfum
+    accessed: '2026-12-12'
+  vr_flowerbomb_page:
+    kind: official
+    title: Flowerbomb by Viktor&Rolf — collection page
+    url: https://www.viktor-rolf.com/pages/flowerbomb-perfume
+    accessed: '2026-12-12'
+  bdj_flowerbomb_2005:
+    kind: press
+    title: Viktor & Rolf Flowerbomb and Flowerbomb Extreme, perfume reviews — Bois de Jasmin (Dec 2005)
+    url: https://boisdejasmin.com/2005/12/fragrance_revie_1-3.html
+    accessed: '2026-12-12'
+  nst_flowerbomb_2005:
+    kind: press
+    title: Perfume review, Viktor & Rolf Flowerbomb — Now Smell This (Jul 2005)
+    url: https://nstperfume.com/2005/07/22/perfume-review-viktor-rolf-flowerbomb/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are published by Viktor&Rolf. The product page labels peony as top, centifolia rose as middle and freesia as base, and the collection page adds vanilla to the base. The product scent guide also mentions jasmine, without a layer, so it is not placed.
+- The 2005 press lists (tea, bergamot, jasmine sambac, orange blossom, orchid, freesia, rose, amber, musk, patchouli) describe the launch formula and differ from the current house page, so the current page is used (ruling 5).
+- Accord suffixes are kept in display. These are named materials, not generic floral accords.

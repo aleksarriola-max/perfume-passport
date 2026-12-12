@@ -1,0 +1,54 @@
+id: chanel-coco-noir-edp
+house: chanel
+name: Coco Noir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [chanel_cn_edp]
+launch_year:
+  value: 2012
+  status: verified
+  sources: [nst_cn_2012, fashionnetwork_cn_2012]
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources: [nst_cn_2012, fashionnetwork_cn_2012]
+notes:
+  basis: house_prose
+  top:
+  - {note: bergamot, status: verified, sources: [chanel_cn_edp]}
+  heart:
+  - {note: rose, display: May Rose, status: verified, sources: [chanel_cn_edp]}
+  - {note: geranium, display: Geranium Rose Leaf, status: verified, sources: [chanel_cn_edp]}
+  base:
+  - {note: tonka bean, display: Venezuelan Tonka Bean, status: verified, sources: [chanel_cn_edp]}
+  - {note: patchouli, display: Indonesian Patchouli, status: verified, sources: [chanel_cn_edp]}
+family: {value: Amber, status: editorial}
+seasons: {value: [autumn, winter], status: editorial}
+occasions: {value: [night, date, formal], status: editorial}
+tags: {value: [dark, warm, elegant], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  chanel_cn_edp:
+    kind: official
+    title: Coco Noir Eau de Parfum Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/113620/coco-noir-eau-de-parfum-spray/
+    accessed: '2026-12-12'
+  nst_cn_2012:
+    kind: press
+    title: Chanel Coco Noir, new fragrance — Now Smell This (Jul 2012)
+    url: https://nstperfume.com/2012/07/26/chanel-coco-noir-new-fragrance
+    accessed: '2026-12-12'
+  fashionnetwork_cn_2012:
+    kind: press
+    title: Exclusive — Chanel Coco perfume to show its dark side this autumn (FashionNetwork, Jun 2012)
+    url: https://au.fashionnetwork.com/news/Exclusive-Chanel-Coco-perfume-to-show-its-dark-side-this-autumn,257464.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are house_prose — Chanel's text opens with bergamot ("prelude"), then a heart of May rose and geranium rose leaf, then a trail of tonka bean and patchouli.
+- Perfumer — FashionNetwork credits Jacques Polge with Christopher Sheldrake (Chanel R&D director); NST credits Polge alone. Shown as Polge, which both support.
+- NST's launch list adds grapefruit, orange, jasmine, vanilla, sandalwood, incense and white musk; single press source, not used.

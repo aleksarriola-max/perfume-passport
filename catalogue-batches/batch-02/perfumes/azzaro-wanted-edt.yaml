@@ -1,0 +1,50 @@
+id: azzaro-wanted-edt
+house: azzaro
+name: Wanted
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: [azzaro_wanted_edt]
+launch_year:
+  value: 2016
+  status: verified
+  sources: [nst_wanted_2016, fashionisto_wanted_2016]
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - {note: lemon, status: verified, sources: [azzaro_wanted_edt]}
+  - {note: cardamom, status: verified, sources: [azzaro_wanted_edt]}
+  - {note: vetiver, status: verified, sources: [azzaro_wanted_edt]}
+  - {note: ginger, status: verified, sources: [nst_wanted_2016, fashionisto_wanted_2016]}
+  - {note: tonka bean, status: verified, sources: [nst_wanted_2016, fashionisto_wanted_2016]}
+family: {value: Woody, status: editorial}
+seasons: {value: [spring, autumn], status: editorial}
+occasions: {value: [day, night, casual], status: editorial}
+tags: {value: [fresh, bold, warm], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  azzaro_wanted_edt:
+    kind: official
+    title: Azzaro Wanted Eau de Toilette — Azzaro
+    url: https://www.azzaro.com/en/fragrances/azzaro-wanted/eau-de-toilette
+    accessed: '2026-12-12'
+  nst_wanted_2016:
+    kind: press
+    title: Azzaro Wanted, new fragrance — Now Smell This (May 2016)
+    url: https://nstperfume.com/2016/05/04/azzaro-wanted-new-fragrance/
+    accessed: '2026-12-12'
+  fashionisto_wanted_2016:
+    kind: press
+    title: Azzaro Wanted 2016 fragrance campaign — The Fashionisto (Jun 2016)
+    url: https://www.thefashionisto.com/azzaro-wanted-2016-fragrance-campaign/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Lemon, cardamom and vetiver come from Azzaro's page. Ginger and tonka bean come from two press launch reports (NST, The Fashionisto). The list is unlayered because only The Fashionisto gives layers.
+- Not used - cade (NST only) and juniper (Fashionisto only).
+- Perfumer not verified - only The Fashionisto credits Fabrice Pellegrin.

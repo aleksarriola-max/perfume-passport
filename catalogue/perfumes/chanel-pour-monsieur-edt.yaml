@@ -1,0 +1,42 @@
+id: chanel-pour-monsieur-edt
+house: chanel
+name: Pour Monsieur
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: [chanel_pm_edt]
+launch_year:
+  value: 1955
+  status: verified
+  sources: [chanel_pm_edt, chanel_history_1950s]
+perfumer:
+  value: Henri Robert
+  status: verified
+  sources: [chanel_history_1950s]
+notes:
+  basis: unlayered
+  unlayered:
+  - {note: lemon, display: Sicilian Lemon, status: verified, sources: [chanel_pm_edt]}
+  - {note: neroli, display: Tunisian Neroli, status: verified, sources: [chanel_pm_edt]}
+family: {value: Chypre, status: editorial}
+seasons: {value: [spring, summer], status: editorial}
+occasions: {value: [day, office, formal], status: editorial}
+tags: {value: [fresh, elegant, clean], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  chanel_pm_edt:
+    kind: official
+    title: Pour Monsieur Eau de Toilette Spray — Chanel (GB)
+    url: https://www.chanel.com/gb/fragrance/p/117460/pour-monsieur-eau-de-toilette-spray/
+    accessed: '2026-12-12'
+  chanel_history_1950s:
+    kind: official
+    title: The House of Chanel — history, the 1950s — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/1950/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Draft, not shipped, because only 2 verified notes. Chanel names only Sicilian lemon and Tunisian neroli; "spicy heart" and "woody trail" are generic. Now Smell This (2011) lists bergamot, petitgrain, mandarin, cardamom, oakmoss, patchouli, labdanum, cedar, vetiver, musk and vanilla, but no second independent source was found (Persolaise gives no list). The US page with staff Q&A failed to load.

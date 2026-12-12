@@ -1,0 +1,52 @@
+id: viktor-and-rolf-spicebomb-extreme-edp
+house: viktor-and-rolf
+name: Spicebomb Extreme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [vr_sbe_edp]
+launch_year:
+  value: 2015
+  status: verified
+  sources: [vr_sbe_edp]
+perfumer:
+  value: Carlos Benaïm and Jean-Christophe Hérault
+  status: verified
+  sources: [vr_sbe_edp]
+notes:
+  basis: unlayered
+  unlayered:
+  - {note: lavender, status: verified, sources: [vr_sbe_us]}
+  - {note: black pepper, display: Pepper Essence, status: verified, sources: [vr_sbe_edp, vr_sbe_us]}
+  - {note: saffron, display: Saffron Accord, status: verified, sources: [vr_sbe_edp, vr_sbe_us]}
+  - {note: cinnamon, status: verified, sources: [vr_sbe_us]}
+  - {note: cumin, status: verified, sources: [vr_sbe_us]}
+  - {note: grapefruit, status: verified, sources: [vr_sbe_us]}
+  - {note: allspice, display: Pimento Berries, status: verified, sources: [vr_sbe_us]}
+  - {note: tobacco, display: Tobacco Accord, status: verified, sources: [vr_sbe_us]}
+  - {note: bourbon, status: verified, sources: [vr_sbe_us]}
+  - {note: vanilla, status: verified, sources: [vr_sbe_us]}
+  - {note: labdanum, display: Cistus Absolute, status: verified, sources: [vr_sbe_edp, vr_sbe_us]}
+family: {value: Amber, status: editorial}
+seasons: {value: [autumn, winter], status: editorial}
+occasions: {value: [night, date], status: editorial}
+tags: {value: [warm, bold, sweet, dark], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  vr_sbe_edp:
+    kind: official
+    title: Spicebomb Extreme Eau de Parfum 90ml — Viktor&Rolf
+    url: https://viktor-rolf.com/products/spicebomb-extreme-eau-de-parfum-90ml
+    accessed: '2026-12-12'
+  vr_sbe_us:
+    kind: official
+    title: Spicebomb Extreme Eau de Parfum — Viktor&Rolf (US)
+    url: https://us.viktor-rolf.com/fragrance/spicebomb-extreme-VKR_034.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Unlayered per D-011. The global product page labels only 3 notes, so they don't make a usable pyramid - pepper essence (top), saffron accord (middle), cistus absolute (base). The list therefore holds every note the house names across both pages. The US page's prose order (lavender, black pepper and saffron first, then warm spices, then tobacco, bourbon and vanilla) is recorded here only.
+- Pepper essence is recorded as black pepper because the US page says "fiery black pepper". Pimento berries are recorded as allspice. "Woody amber" is generic and not recorded.

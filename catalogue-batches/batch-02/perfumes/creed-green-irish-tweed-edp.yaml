@@ -1,0 +1,69 @@
+id: creed-green-irish-tweed-edp
+house: creed
+name: Green Irish Tweed
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [creed_git_uk]
+launch_year:
+  value: 1985
+  status: verified
+  sources: [shrine_git_2013, gentlemansgazette_creed]
+perfumer:
+  value: Pierre Bourdon
+  status: disputed
+  sources: [shrine_git_2013]
+  other:
+    value: Olivier Creed
+    sources: [gentlemansjournal_git]
+notes:
+  basis: published
+  top:
+  - {note: mint, display: Peppermint, status: verified, sources: [creed_git_uk]}
+  - {note: verbena, status: verified, sources: [creed_git_uk]}
+  - {note: lemon, status: verified, sources: [creed_git_uk]}
+  - {note: bergamot, status: verified, sources: [creed_git_uk]}
+  - {note: galbanum, status: verified, sources: [creed_git_uk]}
+  heart:
+  - {note: geranium, status: verified, sources: [creed_git_uk]}
+  - {note: lavender, status: verified, sources: [creed_git_uk]}
+  - {note: violet, status: verified, sources: [creed_git_uk]}
+  base:
+  - {note: sandalwood, status: verified, sources: [creed_git_uk]}
+  - {note: cedar, display: Cedarwood, status: verified, sources: [creed_git_uk]}
+  - {note: ambroxan, status: verified, sources: [creed_git_uk]}
+  - {note: oakmoss, status: verified, sources: [creed_git_uk]}
+family: {value: Aromatic, status: editorial}
+seasons: {value: [spring, summer, autumn], status: editorial}
+occasions: {value: [day, office, formal], status: editorial}
+tags: {value: [fresh, clean, elegant], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  creed_git_uk:
+    kind: official
+    title: Green Irish Tweed Eau de Parfum — Creed (UK)
+    url: https://www.creedfragrances.co.uk/mens-fragrances/creed-git-100ml
+    accessed: '2026-12-12'
+  shrine_git_2013:
+    kind: press
+    title: Creed Green Irish Tweed (1985) fragrance review — Perfume Shrine (Mar 2013)
+    url: https://perfumeshrine.blogspot.com/2013/03/creed-green-irish-tweed-1985-fragrance.html
+    accessed: '2026-12-12'
+  gentlemansgazette_creed:
+    kind: press
+    title: Creed Fragrances, are they worth it? — Gentleman's Gazette
+    url: https://www.gentlemansgazette.com/creed-fragrances-cologne-review/
+    accessed: '2026-12-12'
+  gentlemansjournal_git:
+    kind: press
+    title: Aftershave icons — The Gentleman's Journal
+    url: https://www.thegentlemansjournal.com/article/aftershave-links-icons/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Creed's UK page labels head, heart and base notes, so basis is published.
+- Perfumer disputed. Perfume Shrine says Pierre Bourdon officially created it; The Gentleman's Journal credits Olivier Creed. Bourdon is shown as more likely. Creed's own page names no one. A Galaxus column also credits Bourdon, but Galaxus is a retailer, so it isn't cited.
+- Peppermint is recorded as note mint with display Peppermint. A reviewer should decide whether peppermint gets its own note.

@@ -1,0 +1,53 @@
+id: creed-silver-mountain-water-edp
+house: creed
+name: Silver Mountain Water
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: [creed_smw_uk_story]
+launch_year:
+  value: 1995
+  status: verified
+  sources: [creed_smw_journal]
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - {note: bergamot, status: verified, sources: [creed_smw_uk]}
+  - {note: blackcurrant, status: verified, sources: [creed_smw_uk]}
+  - {note: galbanum, status: verified, sources: [creed_smw_uk]}
+  - {note: orange, status: verified, sources: [creed_smw_uk]}
+  heart:
+  - {note: tea, status: verified, sources: [creed_smw_uk]}
+  base:
+  - {note: musk, status: verified, sources: [creed_smw_uk]}
+  - {note: sandalwood, status: verified, sources: [creed_smw_uk]}
+family: {value: Fresh, status: editorial}
+seasons: {value: [spring, summer], status: editorial}
+occasions: {value: [day, office, casual], status: editorial}
+tags: {value: [fresh, clean, bright], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  creed_smw_uk:
+    kind: official
+    title: Silver Mountain Water — Creed (UK) product page
+    url: https://www.creedfragrances.co.uk/products/silver-mountain-water
+    accessed: '2026-12-12'
+  creed_smw_uk_story:
+    kind: official
+    title: Silver Mountain Water Eau de Parfum — Creed (UK)
+    url: https://www.creedfragrances.co.uk/silver-mountain-water
+    accessed: '2026-12-12'
+  creed_smw_journal:
+    kind: official
+    title: Silver Mountain Water — Creed Journal
+    url: https://www.creedfragrance.com/c/journal/silver-mountain-water/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The "ozonic accord" in the heart has no named material, so it isn't recorded as a note. That's why the accords show no aquatic.
+- Perfumer not verified. Creed's journal credits only the "sixth-generation master perfumer" of the house, without a name. That is very likely Olivier Creed, but the page doesn't say so.

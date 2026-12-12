@@ -1,0 +1,52 @@
+id: chanel-egoiste-platinum-edt
+house: chanel
+name: Platinum Égoïste
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: [chanel_pe_edt]
+launch_year:
+  value: 1993
+  status: verified
+  sources: [bdj_egoiste, nst_platinum_2009]
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - {note: lavender, status: verified, sources: [chanel_pe_edt]}
+  - {note: rosemary, status: verified, sources: [chanel_pe_edt]}
+  - {note: petitgrain, display: Paraguayan Petitgrain, status: verified, sources: [chanel_pe_edt]}
+  heart:
+  - {note: clary sage, status: verified, sources: [chanel_pe_edt]}
+  - {note: geranium, status: verified, sources: [chanel_pe_edt]}
+family: {value: Aromatic, status: editorial}
+seasons: {value: [spring, autumn, winter], status: editorial}
+occasions: {value: [office, day, formal], status: editorial}
+tags: {value: [clean, fresh, elegant], status: editorial}
+longevity: {status: not_reported}
+sillage: {status: not_reported}
+image: {status: placeholder}
+sources:
+  chanel_pe_edt:
+    kind: official
+    title: Platinum Égoïste Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/124450/platinum-egoiste-eau-de-toilette-spray/
+    accessed: '2026-12-12'
+  bdj_egoiste:
+    kind: press
+    title: Chanel Égoïste review, with Platinum — Bois de Jasmin
+    url: https://boisdejasmin.com/?p=470
+    accessed: '2026-12-12'
+  nst_platinum_2009:
+    kind: press
+    title: Chanel Égoïste and Platinum Égoïste fragrance review — Now Smell This (Jan 2009)
+    url: https://nstperfume.com/2009/01/08/chanel-egoiste-platinum-egoiste-fragrance-review/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Chanel names it Platinum Égoïste, so that is the name; the assignment id is kept.
+- Layers are house_prose — Chanel's text opens with lavender, rosemary and petitgrain, then a heart of clary sage and geranium, over a base of "ambery wood" (generic, not a note).
+- Launch year 1993 per Bois de Jasmin; NST says "1993-1994", which agrees. Perfumer not verified - only NST credits Jacques Polge.
+- Both press sources also list cedar and vetiver; left out because there's no house order to place them in. A reviewer may add them.
