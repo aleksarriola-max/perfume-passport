@@ -4,7 +4,7 @@ One passport for every perfume in the world. Every fact has a source and a date,
 is labelled as an opinion.
 
 This repo holds the curated catalogue, the public rules that turn notes into accords and find similar
-perfumes, and the Supabase database. The app itself (React + Vite + Tailwind on Vercel) arrives in Phase 3.
+perfumes, the Supabase database, and the app (React + Vite + Tailwind, in `app/`, hosted on Vercel).
 
 ## Where things are
 
@@ -17,7 +17,11 @@ perfumes, and the Supabase database. The app itself (React + Vite + Tailwind on 
 | `src/rules/` | The accord rule (spec 3.4) and the similarity rule (spec 4.1). |
 | `src/catalogue/` | Reading, validating, computing and loading the catalogue. |
 | `supabase/migrations/` | The database schema, with row-level security on every table. |
+| `app/` | The website: Discover, passport pages, My collection, How it works. |
+| `catalogue-batches/` | Curation in progress: one folder per batch, merged with `npm run merge:batch`. |
 | `docs/decisions.md` | Every rule or list change, and the open questions. |
+| `docs/curation-brief.md` | The sourcing rules every curator follows. |
+| `docs/shipping.md` | From this repo to the live site. |
 
 ## Commands
 
@@ -30,6 +34,14 @@ npm run accords:report  # computed accords and similar perfumes for every passpo
 npm run coverage        # spec 5.2: does every filter have at least three perfumes?
 npm run load -- --dry-run
 DATABASE_URL=... npm run load   # write the catalogue to Supabase and recompute
+```
+
+## Running the app locally
+
+```bash
+cd app && npm install
+npm run export:local    # writes src/data/catalogue.local.json from the catalogue files
+npm run dev             # uses the local export (see .env.example for production settings)
 ```
 
 ## Adding or correcting a perfume
@@ -52,5 +64,5 @@ file retires the passport (`live = false`); nothing is deleted.
 
 ## Status
 
-Phase 1 of the build spec: data layer and rules. Pilot catalogue of 10 perfumes (9 live, 1 draft).
-See `docs/decisions.md` for the two open rule questions found by the sanity check.
+Phases 1, 3, 4 and 6 built; Phase 2 (seed curation) in progress; Phase 5 waits for the live database.
+See `docs/decisions.md` for open questions.
