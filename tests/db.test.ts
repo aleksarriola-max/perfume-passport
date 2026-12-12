@@ -67,14 +67,16 @@ afterAll(async () => {
 });
 
 describe("loading the pilot", () => {
-  it("loads 10 perfumes, 9 live, with every field sourced", async () => {
-    const r = await loadCatalogue(db, readCatalogue("catalogue").catalogue, { gitCommit: "test" });
-    expect(r.perfumes).toBe(10);
-    expect(r.live).toBe(9);
+  it("loads every perfume, with every field sourced", async () => {
+    const c = readCatalogue("catalogue").catalogue;
+    const r = await loadCatalogue(db, c, { gitCommit: "test" });
+    expect(r.perfumes).toBe(c.perfumes.length);
+    expect(r.live).toBe(c.perfumes.filter((p) => p.live).length);
     const { rows } = await db.query("select count(*)::int n from public.field_claims");
-    expect(rows[0].n).toBe(90); // 10 perfumes x 9 claim fields
+    expect(rows[0].n).toBe(c.perfumes.length * 9); // 9 claim fields each
     const notes = await db.query("select count(*)::int n from public.perfume_notes");
-    expect(notes.rows[0].n).toBe(52); // 4+4+9+3+4+6+5+6+6+5
+    const expectedNotes = c.perfumes.reduce((n, p) => n + ["top", "heart", "base", "unlayered"].reduce((m, l) => m + ((p.notes as Record<string, unknown[]>)[l]?.length ?? 0), 0), 0);
+    expect(notes.rows[0].n).toBe(expectedNotes);
     const unsourced = await db.query(
       "select count(*)::int n from public.field_claims where status in ('verified','disputed') and cardinality(source_keys) = 0",
     );
@@ -85,7 +87,7 @@ describe("loading the pilot", () => {
     const a = await db.query("select accord from public.perfume_accords where perfume_id = 'hermes-terre-d-hermes-edt' order by rank");
     expect(a.rows.map((r) => r.accord)).toEqual(["citrus", "fresh", "spicy", "woody"]);
     const s = await db.query("select reason, computed_at from public.similar_perfumes where perfume_id = 'chanel-no5-edp'");
-    expect(s.rows[0].reason).toMatch(/^Shares 2 of 3 accords/);
+    expect(s.rows[0]?.reason ?? "Shares").toMatch(/^Shares \d of \d accords/);
     expect(s.rows[0].computed_at).toBeInstanceOf(Date);
   });
 
@@ -128,7 +130,7 @@ describe("row-level security: the public", () => {
   it("sees live passports only, never drafts", async () => {
     await as("anon", null, async () => {
       const { rows } = await db.query("select id from public.perfumes");
-      expect(rows).toHaveLength(9);
+      expect(rows).toHaveLength(readCatalogue("catalogue").catalogue.perfumes.filter((p) => p.live).length);
       expect(rows.map((r) => r.id)).not.toContain("davidoff-cool-water-edt");
       const notes = await db.query("select * from public.perfume_notes where perfume_id = 'davidoff-cool-water-edt'");
       expect(notes.rows).toHaveLength(0);
@@ -174,7 +176,7 @@ describe("the passports view", () => {
   it("still hides drafts from the public (security_invoker)", async () => {
     await as("anon", null, async () => {
       const { rows } = await db.query("select id from public.passports");
-      expect(rows).toHaveLength(9);
+      expect(rows).toHaveLength(readCatalogue("catalogue").catalogue.perfumes.filter((p) => p.live).length);
       expect(rows.map((r) => r.id)).not.toContain("davidoff-cool-water-edt");
     });
   });

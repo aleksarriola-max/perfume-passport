@@ -18,10 +18,10 @@ const errorsOf = (c: Catalogue) => validate(c).errors.join("\n");
 describe("the pilot catalogue", () => {
   it("reads without shape errors", () => expect(real.errors).toEqual([]));
   it("validates with zero errors", () => expect(validate(real.catalogue).errors).toEqual([]));
-  it("has 9 live passports and Cool Water as a draft", () => {
-    const drafts = real.catalogue.perfumes.filter((p) => !p.live).map((p) => p.id);
-    expect(real.catalogue.perfumes.filter((p) => p.live)).toHaveLength(9);
-    expect(drafts).toEqual(["davidoff-cool-water-edt"]);
+  it("keeps Cool Water as a draft (3 current notes) and the other pilot passports live", () => {
+    const live = new Set(real.catalogue.perfumes.filter((p) => p.live).map((p) => p.id));
+    expect(live.has("davidoff-cool-water-edt")).toBe(false);
+    for (const id of ["creed-aventus-edp", "dior-sauvage-edt", "chanel-no5-edp", "guerlain-shalimar-edp"]) expect(live.has(id)).toBe(true);
   });
 });
 
