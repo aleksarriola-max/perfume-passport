@@ -1,42 +1,25 @@
-# Shipping checklist
+# Shipping Perfume Passport (Cloudflare)
 
-What it takes to go from this repo to the live site. Every step is scripted except the three account
-connections, which only Aleks can make.
+Everything runs on Cloudflare's free tier. No Supabase or Vercel account is needed.
 
-## 1. Accounts (Aleks, once)
+| Part | Where | Notes |
+|---|---|---|
+| Site | Cloudflare Pages project `perfume-passport` → https://perfume-passport.pages.dev | Connected to GitHub `aleksarriola-max/perfume-passport`; every push to `main` deploys. |
+| Build | `npm run build:site` → output `app/dist` | Validates the catalogue, exports it to `app/src/data/catalogue.local.json`, builds the app. A catalogue error stops the deploy. |
+| Catalogue data | Bundled into the site | Built from `catalogue/` on every deploy. No database involved. |
+| Collection API | Pages Function `functions/api/[[path]].ts` → `src/server/api.ts` | Passkey sign-in (WebAuthn), sessions, collection. |
+| Database | D1 `perfume-passport` (id in `wrangler.toml`) | Bound as `DB` by `wrangler.toml`. Schema: `d1/migrations/`. |
 
-- **Supabase**: connect the Supabase connector in Claude (or create a free project at supabase.com).
-- **GitHub**: create an empty repo `perfume-passport`.
-- **Vercel**: connected. Import the GitHub repo with **Root Directory = `app`**.
+## Changing the D1 schema
+Add a new file to `d1/migrations/`, then run it once on the live database: either
+`npx wrangler d1 migrations apply perfume-passport --remote` (needs `wrangler login`), or paste the SQL into
+Cloudflare dashboard → D1 → perfume-passport → Console.
 
-## 2. Database (Claude, via the Supabase connector)
+## Privacy checks (spec 7.3) before the collection is switched on
+1. `npm test` runs `tests/api.test.ts`: cross-account isolation, forged and expired sessions, account deletion, input and cross-site guards, against a real local D1.
+2. `npx wrangler pages dev` and `python3 scripts/e2e-passkeys.py`: two readers in real Chrome with virtual passkeys.
+3. On the live site: `/api/library` signed out returns 401, a cross-site write returns 403.
+4. Then `app/.env.production` sets `VITE_COLLECTION_ENABLED=true`.
 
-1. Create the project (free tier; region closest to Aleks).
-2. Apply `supabase/migrations/*.sql` in name order.
-3. Load the catalogue: `DATABASE_URL=<owner connection string> npm run load`.
-   The connection string stays in the shell; it is never committed or sent to the browser.
-4. Run the live row-level-security check (the same cases as `tests/db.test.ts`): anon sees live
-   passports only; user B can't read, change or forge user A's library rows.
-5. Auth: enable email sign-in (magic link); set the site URL and redirect URL to the Vercel domain
-   `/collection`.
-
-## 3. App (Vercel)
-
-Environment variables for Production and Preview:
-
-| Key | Value |
-| --- | --- |
-| `VITE_DATA_SOURCE` | `supabase` |
-| `VITE_SUPABASE_URL` | the project URL |
-| `VITE_SUPABASE_ANON_KEY` | the anon key (public by design) |
-| `VITE_COLLECTION_ENABLED` | `true` **only after** step 2.4 passes |
-
-Build command `npm run build`, output `dist`. `app/vercel.json` rewrites routes to `index.html`.
-
-## 4. Done check (spec Section 12), on the live URL
-
-- Discover: search (accents, typos), every shown filter, note explorer, surprise stamp return results.
-- `npm run coverage` passes for the live catalogue.
-- Every passport renders with animation, accords, stamps, statuses, sources and similar perfumes.
-- Collection: save, rate, note, sign out, sign in again: still there; a second account can't see it.
-- Axe audit: zero violations at 1280 and 390 px.
+## Supabase (kept, not used)
+`supabase/` and `VITE_DATA_SOURCE=supabase` still work if the project ever moves back to Postgres.

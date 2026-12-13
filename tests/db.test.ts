@@ -75,7 +75,7 @@ describe("loading the pilot", () => {
     const { rows } = await db.query("select count(*)::int n from public.field_claims");
     expect(rows[0].n).toBe(c.perfumes.length * 9); // 9 claim fields each
     const notes = await db.query("select count(*)::int n from public.perfume_notes");
-    const expectedNotes = c.perfumes.reduce((n, p) => n + ["top", "heart", "base", "unlayered"].reduce((m, l) => m + ((p.notes as Record<string, unknown[]>)[l]?.length ?? 0), 0), 0);
+    const expectedNotes = c.perfumes.reduce((n, p) => n + ["top", "heart", "base", "unlayered"].reduce((m, l) => m + ((p.notes as unknown as Record<string, unknown[]>)[l]?.length ?? 0), 0), 0);
     expect(notes.rows[0].n).toBe(expectedNotes);
     const unsourced = await db.query(
       "select count(*)::int n from public.field_claims where status in ('verified','disputed') and cardinality(source_keys) = 0",

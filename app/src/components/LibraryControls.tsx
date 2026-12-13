@@ -16,6 +16,7 @@ export function LibraryControls({ perfumeId, name }: { perfumeId: string; name: 
       </p>
     );
   }
+  if (lib.mode === "checking") return null;
   if (lib.mode === "signed-out") {
     return (
       <p className="text-sm text-ink">

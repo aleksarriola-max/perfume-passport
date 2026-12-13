@@ -24,31 +24,69 @@ function Shelf({ title, items, empty }: { title: string; items: { p: Passport; n
 
 function SignIn() {
   const lib = useLibrary();
-  const [email, setEmail] = useState("");
+  const [name, setName] = useState("");
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
-  const [busy, setBusy] = useState(false);
+  const [busy, setBusy] = useState<"in" | "up" | null>(null);
+
+  if (!lib.passkeysSupported) {
+    return (
+      <p className="mt-6 max-w-xl text-ink-soft">
+        My collection signs you in with a passkey, and this browser doesn't support them. Try a current version of Chrome, Safari, Edge or Firefox.
+      </p>
+    );
+  }
+
+  const run = async (which: "in" | "up") => {
+    setBusy(which);
+    setMsg(null);
+    const r = which === "in" ? await lib.signIn() : await lib.signUp(name.trim());
+    setMsg({ ok: r.ok, text: r.message });
+    setBusy(null);
+  };
+
   return (
-    <form
-      className="mt-6 max-w-md"
-      onSubmit={async (e) => {
-        e.preventDefault();
-        setBusy(true);
-        const r = await lib.signIn(email.trim());
-        setMsg({ ok: r.ok, text: r.message });
-        setBusy(false);
-      }}
-    >
-      <label htmlFor="email" className="field-label">Email</label>
-      <div className="mt-1 flex gap-2">
-        <input id="email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email"
-          className="min-w-0 flex-1 border border-rule bg-paper/60 px-3 py-2 text-ink focus:border-ink focus:outline-none" />
-        <button disabled={busy} className="border border-ink bg-ink px-4 py-2 text-paper disabled:opacity-60">
-          {busy ? "Sending…" : "Send sign-in link"}
+    <div className="mt-6 grid max-w-3xl gap-8 sm:grid-cols-2">
+      <section aria-labelledby="have-account">
+        <h2 id="have-account" className="display text-xl text-ink">Been here before</h2>
+        <p className="mt-1 text-sm text-ink-soft">Use the passkey you saved on this device or your phone.</p>
+        <button onClick={() => run("in")} disabled={!!busy} className="mt-3 border border-ink bg-ink px-4 py-2 text-paper disabled:opacity-60">
+          {busy === "in" ? "Waiting for your passkey…" : "Sign in with a passkey"}
         </button>
-      </div>
-      <p className="mt-2 text-sm text-muted">No password. We email you a link; your collection is visible only to you.</p>
-      {msg && <p className={`mt-3 text-sm ${msg.ok ? "text-ink" : "text-disputed"}`} role="status">{msg.text}</p>}
-    </form>
+      </section>
+      <form aria-labelledby="new-account" onSubmit={(e) => { e.preventDefault(); void run("up"); }}>
+        <h2 id="new-account" className="display text-xl text-ink">New here</h2>
+        <label htmlFor="pk-name" className="field-label mt-2 block">Name for your passkey (optional)</label>
+        <input id="pk-name" value={name} maxLength={60} onChange={(e) => setName(e.target.value)} autoComplete="nickname"
+          className="mt-1 w-full border border-rule bg-paper/60 px-3 py-2 text-ink focus:border-ink focus:outline-none" />
+        <button disabled={!!busy} className="mt-3 border border-ink px-4 py-2 text-ink hover:bg-ink hover:text-paper disabled:opacity-60">
+          {busy === "up" ? "Creating your passkey…" : "Create my collection"}
+        </button>
+      </form>
+      <p className="text-sm text-muted sm:col-span-2">
+        No password and no email. Your device keeps the passkey, unlocked with your face, fingerprint or PIN. Your collection is visible only to you.
+      </p>
+      {msg && <p className={`text-sm sm:col-span-2 ${msg.ok ? "text-ink" : "text-disputed"}`} role="status">{msg.text}</p>}
+    </div>
+  );
+}
+
+function DeleteAccount() {
+  const lib = useLibrary();
+  const [armed, setArmed] = useState(false);
+  const [msg, setMsg] = useState<string | null>(null);
+  return (
+    <div className="mt-12 border-t border-rule pt-5 text-sm">
+      {!armed ? (
+        <button onClick={() => setArmed(true)} className="text-ink-soft underline decoration-rule underline-offset-2">Delete my account</button>
+      ) : (
+        <p className="text-ink">
+          This deletes your passkey record and everything on these shelves, for good.{" "}
+          <button onClick={async () => setMsg((await lib.deleteAccount()).message)} className="font-medium text-disputed underline underline-offset-2">Delete everything</button>{" "}
+          <button onClick={() => setArmed(false)} className="text-ink-soft underline decoration-rule underline-offset-2">Keep my account</button>
+        </p>
+      )}
+      {msg && <p role="status" className="mt-2 text-ink">{msg}</p>}
+    </div>
   );
 }
 
@@ -77,7 +115,10 @@ export function Collection() {
           </>
         )}
 
+        {lib.mode === "checking" && <p className="mt-4 text-muted" role="status">Checking whether you're signed in…</p>}
+
         {(lib.mode === "local" || lib.mode === "signed-in") && <Shelves />}
+        {lib.mode === "signed-in" && <DeleteAccount />}
       </div>
     </div>
   );
@@ -103,7 +144,7 @@ export function Collection() {
       <>
         <div className="mt-3 flex flex-wrap items-baseline justify-between gap-4">
           <p className="text-muted">
-            {lib.mode === "local" ? "Local preview: saved in this browser only." : <>Signed in as {lib.email}. Only you can see this page.</>}
+            {lib.mode === "local" ? "Local preview: saved in this browser only." : "Signed in. Only you can see this page."}
           </p>
           {lib.mode === "signed-in" && (
             <button onClick={() => lib.signOut()} className="text-sm text-ink underline decoration-rule underline-offset-2">Sign out</button>

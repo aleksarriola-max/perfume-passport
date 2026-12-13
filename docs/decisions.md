@@ -26,3 +26,10 @@ Newest first. "Open" means waiting for Aleks.
 | D-000 | 2026-12-12 | Done | Catalogue format is YAML, one file per perfume, because it is the easiest format to read and review in a pull request, and it allows comments next to the data. |
 
 "Default" decisions were taken from Claude's Phase 0 recommendations when Aleks said "start". Any of them can be overturned.
+
+## D-016 Hosting and database move to Cloudflare (2026-12-13)
+Aleks's Supabase free tier is full (3 projects), so the project runs entirely on Cloudflare's free tier.
+- The catalogue is built from the YAML into the site on every deploy, so the public pages need no database and can never show data that differs from the repo.
+- D1 holds only reader data: accounts, passkeys, sessions, collection.
+- Sign-in is by passkey (WebAuthn), chosen by Aleks over GitHub sign-in and email links: free, no email service, no passwords.
+- Without Postgres row-level security, the rule is enforced in code: every collection query takes the user id from the session, never from the request. Tested in `tests/api.test.ts` and `scripts/e2e-passkeys.py`.

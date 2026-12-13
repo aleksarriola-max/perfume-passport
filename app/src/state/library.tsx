@@ -1,12 +1,10 @@
 // The personal library: favourites, owned, wishlist, rating, note (spec 7.2, 8.3).
-// Production: Supabase Auth + the user_library table, protected by row-level security.
-// Local development: kept in this browser only, clearly labelled.
-// The whole collection stays behind a notice until VITE_COLLECTION_ENABLED=true, which is set only
-// after the live cross-account RLS test passes (spec 7.3).
+// Production: passkey sign-in and the D1-backed /api (functions/, src/server/api.ts). The server
+// takes the reader from the session cookie, never from anything this file sends.
+// Local development (VITE_LIBRARY=local): kept in this browser only, clearly labelled.
+// The whole collection stays behind a notice until VITE_COLLECTION_ENABLED=true.
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
-import type { Session } from "@supabase/supabase-js";
-import { supabase } from "../lib/supabase";
-import { DATA_SOURCE } from "../data/source";
+import { browserSupportsWebAuthn, startAuthentication, startRegistration } from "@simplewebauthn/browser";
 
 export interface Entry {
   perfumeId: string;
@@ -18,20 +16,23 @@ export interface Entry {
 }
 
 export const COLLECTION_ENABLED = import.meta.env.VITE_COLLECTION_ENABLED === "true";
-export const LOCAL_LIBRARY = DATA_SOURCE === "local";
+export const LOCAL_LIBRARY = import.meta.env.VITE_LIBRARY === "local";
 const LOCAL_KEY = "perfume-passport.library.v1";
 
-type Mode = "disabled" | "local" | "signed-out" | "signed-in";
+type Mode = "disabled" | "local" | "checking" | "signed-out" | "signed-in";
+type Result = { ok: boolean; message: string };
 
 interface LibraryState {
   mode: Mode;
-  email: string | null;
+  passkeysSupported: boolean;
   entries: Map<string, Entry>;
   error: string | null;
   get(id: string): Entry;
   update(id: string, patch: Partial<Omit<Entry, "perfumeId">>): Promise<void>;
-  signIn(email: string): Promise<{ ok: boolean; message: string }>;
+  signUp(name: string): Promise<Result>;
+  signIn(): Promise<Result>;
   signOut(): Promise<void>;
+  deleteAccount(): Promise<Result>;
 }
 
 const blank = (perfumeId: string): Entry => ({ perfumeId, favourite: false, owned: false, wishlist: false, rating: null, personalNote: null });
@@ -55,42 +56,59 @@ function writeLocal(m: Map<string, Entry>) {
   }
 }
 
-interface Row {
-  perfume_id: string;
-  favourite: boolean;
-  owned: boolean;
-  wishlist: boolean;
-  rating: number | null;
-  personal_note: string | null;
+async function api<T>(method: string, path: string, body?: unknown): Promise<{ ok: boolean; status: number; data: T & { error?: string } }> {
+  try {
+    const res = await fetch(path, {
+      method,
+      credentials: "same-origin",
+      headers: body === undefined ? undefined : { "content-type": "application/json" },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+    const data = (await res.json().catch(() => ({}))) as T & { error?: string };
+    return { ok: res.ok, status: res.status, data };
+  } catch {
+    return { ok: false, status: 0, data: { error: "You're offline or the server didn't answer." } as T & { error?: string } };
+  }
 }
-const fromRow = (r: Row): Entry => ({
-  perfumeId: r.perfume_id, favourite: r.favourite, owned: r.owned, wishlist: r.wishlist, rating: r.rating, personalNote: r.personal_note,
-});
+
+// The reader closing the passkey prompt isn't an error worth shouting about.
+function passkeyMessage(e: unknown, fallback: string): string {
+  const name = (e as { name?: string })?.name;
+  if (name === "NotAllowedError" || name === "AbortError") return "Cancelled. Nothing was changed.";
+  if (name === "InvalidStateError") return "This device already has a passkey for Perfume Passport. Use Sign in instead.";
+  return fallback;
+}
 
 export function LibraryProvider({ children }: { children: ReactNode }) {
-  const [session, setSession] = useState<Session | null>(null);
+  const [signedIn, setSignedIn] = useState<boolean | null>(null);
   const [entries, setEntries] = useState<Map<string, Entry>>(() => (LOCAL_LIBRARY ? readLocal() : new Map()));
   const [error, setError] = useState<string | null>(null);
 
-  const mode: Mode = !COLLECTION_ENABLED ? "disabled" : LOCAL_LIBRARY ? "local" : session ? "signed-in" : "signed-out";
+  const mode: Mode = !COLLECTION_ENABLED
+    ? "disabled"
+    : LOCAL_LIBRARY
+      ? "local"
+      : signedIn === null
+        ? "checking"
+        : signedIn
+          ? "signed-in"
+          : "signed-out";
 
-  useEffect(() => {
-    if (!COLLECTION_ENABLED || LOCAL_LIBRARY || !supabase) return;
-    supabase.auth.getSession().then(({ data }) => setSession(data.session));
-    const { data } = supabase.auth.onAuthStateChange((_e, s) => setSession(s));
-    return () => data.subscription.unsubscribe();
+  const loadEntries = useCallback(async () => {
+    const r = await api<{ entries: Entry[] }>("GET", "/api/library");
+    if (r.status === 401) return setSignedIn(false);
+    if (!r.ok) return setError("Your collection couldn't be loaded. Try again in a moment.");
+    setEntries(new Map(r.data.entries.map((e) => [e.perfumeId, e])));
   }, []);
 
   useEffect(() => {
-    if (mode !== "signed-in" || !supabase) return;
-    supabase
-      .from("user_library")
-      .select("perfume_id, favourite, owned, wishlist, rating, personal_note")
-      .then(({ data, error: e }) => {
-        if (e) setError("Your collection couldn't be loaded. Try again in a moment.");
-        else setEntries(new Map((data as Row[]).map((r) => [r.perfume_id, fromRow(r)])));
-      });
-  }, [mode]);
+    if (!COLLECTION_ENABLED || LOCAL_LIBRARY) return;
+    api<{ signedIn: boolean }>("GET", "/api/me").then((r) => setSignedIn(r.ok && r.data.signedIn));
+  }, []);
+
+  useEffect(() => {
+    if (mode === "signed-in") void loadEntries();
+  }, [mode, loadEntries]);
 
   const get = useCallback((id: string) => entries.get(id) ?? blank(id), [entries]);
 
@@ -102,43 +120,72 @@ export function LibraryProvider({ children }: { children: ReactNode }) {
       m.set(id, next);
       setEntries(m);
       setError(null);
-      if (mode === "local") {
-        writeLocal(m);
-        return;
-      }
-      if (mode !== "signed-in" || !supabase || !session) return;
-      const { error: e } = await supabase.from("user_library").upsert({
-        user_id: session.user.id,
-        perfume_id: id,
-        favourite: next.favourite,
-        owned: next.owned,
-        wishlist: next.wishlist,
-        rating: next.rating,
-        personal_note: next.personalNote,
-        updated_at: new Date().toISOString(),
-      });
-      if (e) {
+      if (mode === "local") return writeLocal(m);
+      if (mode !== "signed-in") return;
+      const { perfumeId: _id, ...body } = next;
+      const r = await api("PUT", `/api/library/${encodeURIComponent(id)}`, body);
+      if (r.status === 401) {
         setEntries(prev);
-        setError("That change wasn't saved. Check your connection and try again.");
+        setSignedIn(false);
+        setError("You've been signed out. Sign in again to keep saving.");
+      } else if (!r.ok) {
+        setEntries(prev);
+        setError(r.data.error ?? "That change wasn't saved. Check your connection and try again.");
       }
     },
-    [entries, mode, session],
+    [entries, mode],
   );
 
-  const signIn = useCallback(async (email: string) => {
-    if (!supabase) return { ok: false, message: "Sign-in isn't connected yet." };
-    const { error: e } = await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/collection` } });
-    return e ? { ok: false, message: `The sign-in link wasn't sent: ${e.message}` } : { ok: true, message: `Check ${email} for your sign-in link.` };
+  const signUp = useCallback(async (name: string): Promise<Result> => {
+    const opts = await api<Parameters<typeof startRegistration>[0]["optionsJSON"]>("POST", "/api/auth/register/options", { name });
+    if (!opts.ok) return { ok: false, message: opts.data.error ?? "Sign-up couldn't start. Try again." };
+    let response;
+    try {
+      response = await startRegistration({ optionsJSON: opts.data });
+    } catch (e) {
+      return { ok: false, message: passkeyMessage(e, "Your device couldn't create a passkey.") };
+    }
+    const done = await api("POST", "/api/auth/register/verify", response);
+    if (!done.ok) return { ok: false, message: done.data.error ?? "The passkey couldn't be saved. Try again." };
+    setSignedIn(true);
+    return { ok: true, message: "Your collection is ready." };
+  }, []);
+
+  const signIn = useCallback(async (): Promise<Result> => {
+    const opts = await api<Parameters<typeof startAuthentication>[0]["optionsJSON"]>("POST", "/api/auth/login/options", {});
+    if (!opts.ok) return { ok: false, message: opts.data.error ?? "Sign-in couldn't start. Try again." };
+    let response;
+    try {
+      response = await startAuthentication({ optionsJSON: opts.data });
+    } catch (e) {
+      return { ok: false, message: passkeyMessage(e, "Your device couldn't use its passkey.") };
+    }
+    const done = await api("POST", "/api/auth/login/verify", response);
+    if (!done.ok) return { ok: false, message: done.data.error ?? "That passkey didn't work. Try again." };
+    setSignedIn(true);
+    return { ok: true, message: "Signed in." };
   }, []);
 
   const signOut = useCallback(async () => {
-    await supabase?.auth.signOut();
+    await api("POST", "/api/auth/logout", {});
     setEntries(new Map());
+    setSignedIn(false);
+  }, []);
+
+  const deleteAccount = useCallback(async (): Promise<Result> => {
+    const r = await api("DELETE", "/api/account", {});
+    if (!r.ok) return { ok: false, message: r.data.error ?? "Your account wasn't deleted. Try again." };
+    setEntries(new Map());
+    setSignedIn(false);
+    return { ok: true, message: "Your account and collection are deleted." };
   }, []);
 
   const value = useMemo<LibraryState>(
-    () => ({ mode, email: session?.user.email ?? null, entries, error, get, update, signIn, signOut }),
-    [mode, session, entries, error, get, update, signIn, signOut],
+    () => ({
+      mode, passkeysSupported: typeof window !== "undefined" && browserSupportsWebAuthn(),
+      entries, error, get, update, signUp, signIn, signOut, deleteAccount,
+    }),
+    [mode, entries, error, get, update, signUp, signIn, signOut, deleteAccount],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

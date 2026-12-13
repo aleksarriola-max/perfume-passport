@@ -1,0 +1,12 @@
+# Cloudflare Pages config. The site is built by `npm run build:site` (see docs/shipping.md).
+name = "perfume-passport"
+pages_build_output_dir = "app/dist"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Readers' accounts, passkeys, sessions and collections. Schema: d1/migrations.
+[[d1_databases]]
+binding = "DB"
+database_name = "perfume-passport"
+database_id = "673a3cca-de9b-4d6c-b361-13aa8e0a4248"
+migrations_dir = "d1/migrations"
