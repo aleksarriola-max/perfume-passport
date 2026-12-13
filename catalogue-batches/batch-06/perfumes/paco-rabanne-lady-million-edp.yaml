@@ -1,0 +1,107 @@
+id: paco-rabanne-lady-million-edp
+house: paco-rabanne
+name: "Lady Million"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - rabanne_lady_million
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+    - nst_lady_million_2010
+    - bdj_lady_million_2010
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: jasmine
+      display: "Jasmin Absolute"
+      status: verified
+      sources:
+        - rabanne_lady_million
+        - nst_lady_million_2010
+        - bdj_lady_million_2010
+    - note: honey
+      display: "Honey Accord"
+      status: verified
+      sources:
+        - rabanne_lady_million
+        - nst_lady_million_2010
+        - bdj_lady_million_2010
+    - note: raspberry
+      status: verified
+      sources:
+        - nst_lady_million_2010
+        - bdj_lady_million_2010
+    - note: neroli
+      status: verified
+      sources:
+        - nst_lady_million_2010
+        - bdj_lady_million_2010
+    - note: orange blossom
+      display: "Orange Flower"
+      status: verified
+      sources:
+        - nst_lady_million_2010
+        - bdj_lady_million_2010
+    - note: gardenia
+      status: verified
+      sources:
+        - nst_lady_million_2010
+        - bdj_lady_million_2010
+    - note: patchouli
+      status: verified
+      sources:
+        - nst_lady_million_2010
+        - bdj_lady_million_2010
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+    - spring
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - bold
+    - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rabanne_lady_million:
+    kind: official
+    title: "Lady Million Eau de Parfum — Rabanne (US)"
+    url: https://rabanne.com/us/en_US/fragrance/p/lady-million--000000000065051781
+    accessed: '2026-12-13'
+  nst_lady_million_2010:
+    kind: press
+    title: "Paco Rabanne Lady Million: new perfume (Now Smell This, 27 May 2010)"
+    url: https://nstperfume.com/2010/05/27/paco-rabanne-lady-million-new-perfume/
+    accessed: '2026-12-13'
+  bdj_lady_million_2010:
+    kind: press
+    title: "Paco Rabanne Lady Million: fragrance review (Bois de Jasmin, 6 Oct 2010)"
+    url: https://boisdejasmin.com/?p=468
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "D-011: the house pyramid (top white flowers bouquet, heart jasmin absolute, base honey accord) names only two materials, so the list is unlayered. The other notes are in both Now Smell This and Bois de Jasmin."
+  - "Not merged: Now Smell This says citron and Bois de Jasmin says lemon. These are different fruits, each single-source. Musk appears in Bois de Jasmin only."
+  - "Perfumers not verified: only Now Smell This names Anne Flipo, Béatrice Piquet and Dominique Ropion."

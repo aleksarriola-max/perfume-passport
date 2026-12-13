@@ -1,0 +1,93 @@
+id: marc-jacobs-perfect-edp
+house: marc-jacobs
+name: "Perfect"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - nst_perfect_2020
+    - pf_perfect_2020
+    - dazed_perfect_2020
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+    - nst_perfect_2020
+    - pf_perfect_2020
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: rhubarb
+      status: verified
+      sources:
+        - nst_perfect_2020
+        - pf_perfect_2020
+    - note: narcissus
+      display: "Daffodil"
+      status: verified
+      sources:
+        - nst_perfect_2020
+        - pf_perfect_2020
+  heart:
+    - note: almond
+      display: "Almond Milk"
+      status: verified
+      sources:
+        - nst_perfect_2020
+        - pf_perfect_2020
+  base:
+    - note: cashmeran
+      status: verified
+      sources:
+        - nst_perfect_2020
+        - pf_perfect_2020
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - sweet
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_perfect_2020:
+    kind: press
+    title: "Marc Jacobs Perfect: new perfume (Now Smell This, 15 Jul 2020)"
+    url: https://nstperfume.com/2020/07/15/marc-jacobs-perfect-new-perfume/
+    accessed: '2026-12-13'
+  pf_perfect_2020:
+    kind: press
+    title: "Marc Jacobs Perfect virtual launch party (Perfumer & Flavorist, 31 Aug 2020)"
+    url: https://www.perfumerflavorist.com/events/coverage/Marc-Jacobs-Perfect-Virtual-Launch-Party-572243241.html
+    accessed: '2026-12-13'
+  dazed_perfect_2020:
+    kind: press
+    title: "Marc Jacobs Perfect eau de parfum review (Dazed, 17 Sep 2020)"
+    url: https://www.dazeddigital.com/beauty/article/50476/1/marc-jacobs-perfect-eau-de-parfum-perfume-product-review
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "No house page was read: marcjacobs.com blocks automated fetching. Layers come from two press sources that both label top (rhubarb, daffodil), heart (almond milk) and base (cashmeran). Daffodil is recorded as narcissus, and almond milk as almond."
+  - "excluded_single_source: cedarwood in the dry-down (Now Smell This only)."
+  - "Perfumer not verified: only Now Smell This (an update to its post) names Domitille Michalon-Bertier."

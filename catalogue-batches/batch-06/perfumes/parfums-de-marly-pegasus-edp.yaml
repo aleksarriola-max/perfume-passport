@@ -1,0 +1,94 @@
+id: parfums-de-marly-pegasus-edp
+house: parfums-de-marly
+name: "Pegasus"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - pdm_pegasus
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: aniseed
+      display: "Anise"
+      status: verified
+      sources:
+        - pdm_pegasus
+    - note: bergamot
+      status: verified
+      sources:
+        - pdm_pegasus
+    - note: almond
+      status: verified
+      sources:
+        - pdm_pegasus
+  heart:
+    - note: cypress
+      status: verified
+      sources:
+        - pdm_pegasus
+    - note: violet leaf
+      display: "Violet Leaves"
+      status: verified
+      sources:
+        - pdm_pegasus
+    - note: orange blossom
+      status: verified
+      sources:
+        - pdm_pegasus
+  base:
+    - note: ambroxan
+      display: "Ambrox"
+      status: verified
+      sources:
+        - pdm_pegasus
+    - note: vanilla
+      status: verified
+      sources:
+        - pdm_pegasus
+    - note: sandalwood
+      status: verified
+      sources:
+        - pdm_pegasus
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+    - spring
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - office
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_pegasus:
+    kind: official
+    title: "Pegasus Eau de Parfum — Parfums de Marly"
+    url: https://parfums-de-marly.com/products/pegasus
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "The pyramid is as labelled by the house. The house page quotes Julien Sprecher as founder and creative director, which is not a perfumer credit."
+  - "Launch year and perfumer not verified: searches returned only retailers and banned databases."

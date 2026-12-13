@@ -1,0 +1,88 @@
+id: parfums-de-marly-delina-edp
+house: parfums-de-marly
+name: "Delina"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - pdm_delina
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: bergamot
+      status: verified
+      sources:
+        - pdm_delina
+    - note: lychee
+      status: verified
+      sources:
+        - pdm_delina
+    - note: rhubarb
+      status: verified
+      sources:
+        - pdm_delina
+  heart:
+    - note: rose
+      display: "Damascena Rose"
+      status: verified
+      sources:
+        - pdm_delina
+    - note: nutmeg
+      status: verified
+      sources:
+        - pdm_delina
+  base:
+    - note: cashmeran
+      status: verified
+      sources:
+        - pdm_delina
+    - note: musk
+      display: "Musks"
+      status: verified
+      sources:
+        - pdm_delina
+    - note: vetiver
+      status: verified
+      sources:
+        - pdm_delina
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+    - formal
+  status: editorial
+tags:
+  value:
+    - elegant
+    - soft
+    - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_delina:
+    kind: official
+    title: "Delina Eau de Parfum — Parfums de Marly"
+    url: https://parfums-de-marly.com/products/delina
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Launch year (2017) and perfumer (Quentin Bisch) are single-source (Now Smell This, 7 Feb 2017, https://nstperfume.com/2017/02/07/parfums-de-marly-delina-new-fragrance/). Retailers that repeat the perfumer don't count."
+  - "Now Smell This's 2017 list also has lily of the valley, peony, vanilla and frankincense, which the current house pyramid lacks."

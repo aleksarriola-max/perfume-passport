@@ -1,0 +1,116 @@
+id: marc-jacobs-daisy-edt
+house: marc-jacobs
+name: "Daisy"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+    - nst_daisy_2007
+    - mc_uk_daisy_2024
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+    - mc_uk_daisy_2024
+    - wiki_daisy
+perfumer:
+  value: "Alberto Morillas"
+  status: verified
+  sources:
+    - nst_daisy_2007
+    - mc_uk_daisy_2024
+notes:
+  basis: published
+  top:
+    - note: strawberry
+      display: "Wild Strawberry"
+      status: verified
+      sources:
+        - nst_daisy_2007
+        - mc_uk_daisy_2024
+    - note: grapefruit
+      display: "Red Grapefruit"
+      status: verified
+      sources:
+        - nst_daisy_2007
+        - mc_uk_daisy_2024
+    - note: violet leaf
+      display: "Violet Leaves"
+      status: verified
+      sources:
+        - nst_daisy_2007
+        - mc_uk_daisy_2024
+  heart:
+    - note: gardenia
+      status: verified
+      sources:
+        - nst_daisy_2007
+        - mc_uk_daisy_2024
+    - note: violet
+      status: verified
+      sources:
+        - nst_daisy_2007
+        - mc_uk_daisy_2024
+    - note: jasmine
+      status: verified
+      sources:
+        - nst_daisy_2007
+        - mc_uk_daisy_2024
+  base:
+    - note: musk
+      status: verified
+      sources:
+        - nst_daisy_2007
+        - mc_uk_daisy_2024
+    - note: vanilla
+      status: verified
+      sources:
+        - nst_daisy_2007
+        - mc_uk_daisy_2024
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+    - office
+  status: editorial
+tags:
+  value:
+    - fresh
+    - playful
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_daisy_2007:
+    kind: press
+    title: "Marc Jacobs Daisy: fragrance review (Now Smell This, 11 Sep 2007)"
+    url: https://nstperfume.com/2007/09/11/marc-jacobs-daisy-fragrance-review/
+    accessed: '2026-12-13'
+  mc_uk_daisy_2024:
+    kind: press
+    title: "Marc Jacobs Daisy review (Marie Claire UK, 30 Nov 2024)"
+    url: https://www.marieclaire.co.uk/beauty/fragrance/marc-jacobs-daisy
+    accessed: '2026-12-13'
+  wiki_daisy:
+    kind: reference
+    title: "Daisy (perfume) — Wikipedia (year cites Grazia UK 2014; perfumer cites L'Officiel Singapore 2018)"
+    url: https://en.wikipedia.org/wiki/Daisy_(perfume)
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "marcjacobs.com blocks automated fetching (robots.txt), so no house page was read. Concentration, notes and layers come from two press sources that give the same labelled pyramid (Now Smell This 2007, Marie Claire UK 2024). 'White woods' is too generic to be a note and is left out."
+  - "Wikipedia gives a shorter list (wild berries, white violet, jasmine, sandalwood) citing the Chicago Tribune 2021. Sandalwood is not counted, being single-source."

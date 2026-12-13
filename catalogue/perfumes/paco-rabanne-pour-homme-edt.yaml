@@ -1,0 +1,78 @@
+id: paco-rabanne-pour-homme-edt
+house: paco-rabanne
+name: "Pour Homme"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+    - rabanne_pour_homme
+launch_year:
+  value: 1973
+  status: verified
+  sources:
+    - rabanne_pour_homme
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: lavender
+      status: verified
+      sources:
+        - rabanne_pour_homme
+    - note: tarragon
+      status: verified
+      sources:
+        - rabanne_pour_homme
+    - note: geranium
+      status: verified
+      sources:
+        - rabanne_pour_homme
+    - note: clove
+      display: "Cloves"
+      status: verified
+      sources:
+        - rabanne_pour_homme
+    - note: tobacco
+      display: "Honeyed Tobacco"
+      status: verified
+      sources:
+        - rabanne_pour_homme
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+    - spring
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - formal
+  status: editorial
+tags:
+  value:
+    - clean
+    - elegant
+    - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rabanne_pour_homme:
+    kind: official
+    title: "Paco Rabanne Pour Homme Eau de Toilette — Rabanne (US)"
+    url: https://rabanne.com/us/en_US/fragrance/p/paco-rabanne-pour-homme--000000000065051929
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "The house description names lavender, tarragon, geranium, cloves and honeyed tobacco. 'Aromatic ferns', 'freshly shaved skin' and 'warm woods' are not materials. The house gives the year as 1973."
+  - "Perfumer not verified: no press source with a credit was found (Jean Martel is often credited, but only by databases)."

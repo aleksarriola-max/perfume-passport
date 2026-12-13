@@ -1,0 +1,84 @@
+id: dolce-and-gabbana-light-blue-pour-homme-edt
+house: dolce-and-gabbana
+name: Light Blue Pour Homme
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - dg_lbph_edt
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+    - nst_lbph_2007
+    - wiki_light_blue
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: rosemary
+      status: verified
+      sources:
+        - dg_lbph_edt
+    - note: patchouli
+      status: verified
+      sources:
+        - dg_lbph_edt
+    - note: bergamot
+      status: verified
+      sources:
+        - elle_in_light_blue_2025
+        - nst_lbph_2007
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_lbph_edt:
+    kind: official
+    title: Light Blue Pour Homme Eau de Toilette — Dolce&Gabbana
+    url: https://dolcegabbana.com/en/beauty/perfumes-for-him/light-blue-pour-homme/light-blue-pour-homme-eau-de-toilette---VP6846VP1059V000.html
+    accessed: '2026-12-12'
+  nst_lbph_2007:
+    kind: press
+    title: 'Dolce & Gabbana Light Blue pour Homme: fragrance review (Now Smell This, 13 Jun 2007)'
+    url: https://nstperfume.com/2007/06/13/dolce-gabbana-light-blue-pour-homme-fragrance-review
+    accessed: '2026-12-12'
+  elle_in_light_blue_2025:
+    kind: press
+    title: Dolce & Gabbana Light Blue at 25 (Elle India, 16 Dec 2025)
+    url: https://elle.in/beauty/dolce-gabbana-light-blue-at-25-10904822
+    accessed: '2026-12-12'
+  wiki_light_blue:
+    kind: reference
+    title: Light Blue (fragrance) — Wikipedia (Pour Homme section; notes cite MiMiFrouFrou, Apr 2007)
+    url: https://en.wikipedia.org/wiki/Light_Blue_(fragrance)
+    accessed: '2026-12-12'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'FAILS 5.1: only 3 verified notes. The current house page names rosemary and patchouli ("citruses" is generic). Bergamot is named by both Elle India (2025, quoting Alberto Morillas) and Now Smell This (2007).'
+  - 'Excluded as possibly old formula: Sicilian mandarin, grapefruit, juniper, Sichuan pepper, rosewood, musk wood, incense and oakmoss (Now Smell This 2007; Wikipedia via MiMiFrouFrou 2007). The current house page names patchouli, which neither 2007 list has, and Wikipedia mentions a 2025 reformulation. The current-formula rule applies, so these were left out pending a check.'
+  - 'Perfumer not verified: only Elle India (2025) names Alberto Morillas. Launch year 2007: Wikipedia gives 2007, and Now Smell This reviewed it as new in June 2007.'

@@ -1,0 +1,83 @@
+id: sol-de-janeiro-cheirosa-62-mist
+house: sol-de-janeiro
+name: "Cheirosa 62"
+live: true
+concentration:
+  value: "Perfume Mist"
+  status: verified
+  sources:
+    - sdj_cheirosa62_mist
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: pistachio
+      status: verified
+      sources:
+        - sdj_cheirosa62_mist
+    - note: almond
+      status: verified
+      sources:
+        - sdj_cheirosa62_mist
+  heart:
+    - note: heliotrope
+      status: verified
+      sources:
+        - sdj_cheirosa62_mist
+    - note: jasmine
+      display: "Jasmine Petals"
+      status: verified
+      sources:
+        - sdj_cheirosa62_mist
+  base:
+    - note: vanilla
+      status: verified
+      sources:
+        - sdj_cheirosa62_mist
+    - note: caramel
+      display: "Salted Caramel"
+      status: verified
+      sources:
+        - sdj_cheirosa62_mist
+    - note: sandalwood
+      status: verified
+      sources:
+        - sdj_cheirosa62_mist
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - sweet
+    - warm
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sdj_cheirosa62_mist:
+    kind: official
+    title: "Cheirosa 62 Perfume Mist — Sol de Janeiro"
+    url: https://soldejaneiro.com/products/cheirosa-62-perfume-mist
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "The house labels top, 'mid' and 'dry' layers, mapped here to top, heart and base. '1962' on the page refers to the inspiration, not a launch date."
+  - "Launch year and perfumer not verified: no press was searched within the lookup budget."

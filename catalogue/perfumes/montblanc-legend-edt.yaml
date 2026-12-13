@@ -1,0 +1,99 @@
+id: montblanc-legend-edt
+house: montblanc
+name: "Legend"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+    - montblanc_legend_collection
+    - montblanc_legend_100
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+    - nst_legend_2011
+    - luxuo_legend_spirit_2016
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: oakmoss
+      status: verified
+      sources:
+        - montblanc_legend_collection
+    - note: bergamot
+      status: verified
+      sources:
+        - montblanc_legend_collection
+  heart:
+    - note: cedar
+      status: verified
+      sources:
+        - montblanc_legend_collection
+    - note: pomarose
+      status: verified
+      sources:
+        - montblanc_legend_collection
+  base:
+    - note: sandalwood
+      status: verified
+      sources:
+        - montblanc_legend_collection
+    - note: tonka bean
+      status: verified
+      sources:
+        - montblanc_legend_collection
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  montblanc_legend_collection:
+    kind: official
+    title: "Legend collection page — Montblanc"
+    url: https://montblanc.com/fragrances/collection/legend
+    accessed: '2026-12-13'
+  montblanc_legend_100:
+    kind: official
+    title: "Legend Eau de Toilette 100 ml — Montblanc (US)"
+    url: https://www.montblanc.com/en-us/legend-eau-de-toilette-100-ml-MB107460.html
+    accessed: '2026-12-13'
+  nst_legend_2011:
+    kind: press
+    title: "Montblanc Legend: new fragrance (Now Smell This, 25 Feb 2011)"
+    url: https://nstperfume.com/2011/02/25/montblanc-legend-new-fragrance/
+    accessed: '2026-12-13'
+  luxuo_legend_spirit_2016:
+    kind: press
+    title: "Montblanc unveils new 'Legend' fragrance (Luxuo, 21 Jan 2016)"
+    url: https://www.luxuo.com/?p=122704
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "The pyramid is as labelled on the house collection page. The product page names no materials. Oakmoss is labelled a top note by the house, which is unusual."
+  - "Perfumer not verified: only Now Smell This (2011) names Olivier Pescheux. Its 2011 list (lavender, pineapple leaves, litsea cubeba, coumarin, geranium, apple, rose, Pomarose, tonka, evernyl, sandalwood) differs from the current house pyramid, so the house page is used under the current-formula rule."
+  - "Luxuo's article is about Legend Spirit, and it is used only for the original's 2011 launch year."

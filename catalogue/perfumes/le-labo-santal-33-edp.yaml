@@ -1,0 +1,110 @@
+id: le-labo-santal-33-edp
+house: le-labo
+name: Santal 33
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - lelabo_santal33
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+    - nst_santal33_2011
+    - bdj_santal33_2011
+perfumer:
+  value: Frank Voelkl
+  status: verified
+  sources:
+    - nst_santal33_2011
+    - bdj_santal33_2011
+notes:
+  basis: unlayered
+  unlayered:
+    - note: sandalwood
+      display: Australian Sandalwood
+      status: verified
+      sources:
+        - lelabo_santal33
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - lelabo_santal33
+    - note: cardamom
+      status: verified
+      sources:
+        - lelabo_santal33
+    - note: iris
+      status: verified
+      sources:
+        - lelabo_santal33
+    - note: violet
+      status: verified
+      sources:
+        - lelabo_santal33
+    - note: ambroxan
+      display: Ambrox
+      status: verified
+      sources:
+        - nst_santal33_2011
+        - bdj_santal33_2011
+    - note: papyrus
+      status: verified
+      sources:
+        - nst_santal33_2011
+        - bdj_santal33_2011
+    - note: leather
+      display: Leather Accord
+      status: verified
+      sources:
+        - nst_santal33_2011
+        - bdj_santal33_2011
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - warm
+    - smoky
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lelabo_santal33:
+    kind: official
+    title: SANTAL 33 Eau de Parfum — Le Labo
+    url: https://lelabofragrances.com/santal-33-147.html
+    accessed: '2026-12-12'
+  nst_santal33_2011:
+    kind: press
+    title: 'Le Labo Santal 33: new fragrance (Now Smell This, 21 Apr 2011)'
+    url: https://nstperfume.com/2011/04/21/le-labo-santal-33-new-fragrance
+    accessed: '2026-12-12'
+  bdj_santal33_2011:
+    kind: press
+    title: 'Le Labo Santal 33: new fragrance release (Bois de Jasmin, 26 Apr 2011)'
+    url: https://boisdejasmin.com/2011/04/le-labo-santal-33-new-fragrance-release.html
+    accessed: '2026-12-12'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Cardamom, iris, violet, Australian sandalwood and cedarwood are named on the house page; the page's "spicy, leathery, musky notes" are adjectives, not materials. Ambrox, papyrus and leather come from two 2011 launch reports (Now Smell This, Bois de Jasmin), which give the same list as the house plus these three.
+  - Bois de Jasmin spells the perfumer "Voekl"; Now Smell This spells it "Voelkl". Voelkl is used.

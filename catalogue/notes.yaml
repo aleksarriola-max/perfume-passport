@@ -7,6 +7,7 @@
 # The mapping is curated data. Every change is logged in docs/decisions.md and re-runs the accords
 # for the whole catalogue.
 
+akigalawood:         {family: woody, layer_habit: base, primary: woody, secondary: spicy}
 aldehydes:          {family: aldehydic, layer_habit: top,   primary: fresh,    secondary: powdery}
 allspice:            {family: spicy, layer_habit: top, primary: spicy, secondary: sweet}
 almond:              {family: gourmand, layer_habit: heart, primary: sweet, secondary: powdery}
@@ -34,6 +35,7 @@ blackcurrant leaf:  {family: green,     layer_habit: top,   primary: green,    s
 blackcurrant:        {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 bourbon:             {family: gourmand, layer_habit: base, primary: sweet, secondary: woody}
 cade:                {family: woody, layer_habit: base, primary: smoky, secondary: leathery}
+caramel:             {family: gourmand, layer_habit: base, primary: sweet}
 caraway:             {family: spicy, layer_habit: top, primary: spicy, secondary: aromatic}
 cardamom:            {family: spicy, layer_habit: top, primary: spicy, secondary: fresh}
 carnation:           {family: floral, layer_habit: heart, primary: floral, secondary: spicy}
@@ -104,6 +106,7 @@ marigold:            {family: floral, layer_habit: heart, primary: floral, secon
 melon:               {family: fruity, layer_habit: top, primary: fruity, secondary: aquatic}
 mint:               {family: aromatic,  layer_habit: top,   primary: aromatic, secondary: fresh}
 mock orange:         {family: floral, layer_habit: heart, primary: floral, secondary: citrus}
+moss:                {family: green, layer_habit: base, primary: green, secondary: woody}
 musk:               {family: musk,      layer_habit: base,  primary: musky}
 myrrh:               {family: amber, layer_habit: base, primary: amber, secondary: smoky}
 narcissus:           {family: floral, layer_habit: heart, primary: floral, secondary: green}
@@ -131,13 +134,16 @@ pine:                {family: green, layer_habit: top, primary: green, secondary
 pineapple leaf:      {family: green, layer_habit: heart, primary: green, secondary: fruity}
 pineapple:          {family: fruity,    layer_habit: top,   primary: fruity,   secondary: sweet}
 pink pepper:        {family: spicy,     layer_habit: top,   primary: spicy,    secondary: fruity}
+pistachio:           {family: gourmand, layer_habit: top, primary: sweet, secondary: woody}
 plum:                {family: fruity, layer_habit: heart, primary: fruity, secondary: sweet}
+pomarose:            {family: floral, layer_habit: heart, primary: floral, secondary: fruity}
 pomegranate:         {family: fruity, layer_habit: top, primary: fruity, secondary: fresh}
 praline:             {family: gourmand, layer_habit: base, primary: sweet}
 quince:              {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 raspberry:           {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 red algae:           {family: green, layer_habit: heart, primary: aquatic, secondary: green}
 red berries:         {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
+rhubarb:             {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 rose:               {family: floral,    layer_habit: heart, primary: floral}
 rosemary:            {family: aromatic, layer_habit: top, primary: aromatic, secondary: fresh}
 saffron:            {family: spicy,     layer_habit: top,   primary: spicy,    secondary: leathery}
@@ -146,6 +152,8 @@ sandalwood:         {family: woody,     layer_habit: base,  primary: woody}
 sea salt:            {family: mineral, layer_habit: heart, primary: aquatic, secondary: fresh}
 sichuan pepper:     {family: spicy,     layer_habit: top,   primary: spicy,    secondary: citrus}
 star anise:          {family: spicy, layer_habit: heart, primary: spicy, secondary: sweet}
+strawberry:          {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
+styrallyl acetate:   {family: green, layer_habit: top, primary: green, secondary: fruity}
 styrax:              {family: amber, layer_habit: base, primary: amber, secondary: smoky}
 suede:               {family: animalic, layer_habit: base, primary: leathery, secondary: powdery}
 tarragon:            {family: aromatic, layer_habit: heart, primary: aromatic, secondary: green}

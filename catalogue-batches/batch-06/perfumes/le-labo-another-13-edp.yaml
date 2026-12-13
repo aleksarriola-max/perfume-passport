@@ -1,0 +1,80 @@
+id: le-labo-another-13-edp
+house: le-labo
+name: Another 13
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - lelabo_another13
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+    - nst_another13_2010
+    - bdj_another13_2010
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: ambroxan
+      display: Ambroxyde
+      status: verified
+      sources:
+        - lelabo_another13
+        - nst_another13_2010
+        - bdj_another13_2010
+    - note: jasmine
+      status: verified
+      sources:
+        - lelabo_another13
+    - note: moss
+      status: verified
+      sources:
+        - lelabo_another13
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - clean
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lelabo_another13:
+    kind: official
+    title: ANOTHER 13 Eau de Parfum — Le Labo
+    url: https://www.lelabofragrances.com/another-13-463.html
+    accessed: '2026-12-12'
+  nst_another13_2010:
+    kind: press
+    title: 'Le Labo Another 13: new fragrance (Now Smell This, 31 Aug 2010)'
+    url: https://nstperfume.com/2010/08/31/le-labo-another-13-new-fragrance/
+    accessed: '2026-12-12'
+  bdj_another13_2010:
+    kind: press
+    title: 'Le Labo Another 13 and ambrox: perfume review (Bois de Jasmin, 1 Nov 2010)'
+    url: https://boisdejasmin.com/2010/11/le-labo-another-13-and-ambrox-perfume-review-1.html
+    accessed: '2026-12-12'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'FAILS 5.1: only 3 verified notes. The house names ambroxyde (recorded as ambroxan), jasmine and moss. The house says it calls ambroxyde a synthetic animal musk, so no separate musk note was added. "Moss" is not specified as oakmoss, so it is a new plain note.'
+  - 'Not verified, single source (Bois de Jasmin, 2010): apple, pear, ambrette and the perfumer Nathalie Lorson. A second independent source would make this live.'
+  - The house page says An0ther Magazine commissioned the scent in 2010; Now Smell This reported pre-orders in Aug 2010.

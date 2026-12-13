@@ -1,0 +1,121 @@
+id: montblanc-explorer-edp
+house: montblanc
+name: "Explorer"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - montblanc_explorer_100
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+    - nst_explorer_2019
+    - mdr_explorer_2019
+perfumer:
+  value: "Jordi Fernandez, Antoine Maisondieu and Olivier Pescheux"
+  status: verified
+  sources:
+    - nst_explorer_2019
+    - mdr_explorer_2019
+notes:
+  basis: unlayered
+  unlayered:
+    - note: bergamot
+      status: verified
+      sources:
+        - montblanc_explorer_100
+        - montblanc_explorer_collection
+    - note: pink pepper
+      status: verified
+      sources:
+        - montblanc_explorer_100
+    - note: clary sage
+      status: verified
+      sources:
+        - montblanc_explorer_100
+    - note: patchouli
+      status: verified
+      sources:
+        - montblanc_explorer_100
+        - montblanc_explorer_collection
+    - note: ambroxan
+      display: "Ambrofix"
+      status: verified
+      sources:
+        - montblanc_explorer_100
+        - montblanc_explorer_collection
+    - note: vetiver
+      status: verified
+      sources:
+        - montblanc_explorer_100
+        - montblanc_explorer_collection
+    - note: leather
+      status: verified
+      sources:
+        - montblanc_explorer_100
+        - montblanc_explorer_collection
+    - note: cedar
+      display: "Cedarwood"
+      status: verified
+      sources:
+        - montblanc_explorer_100
+    - note: akigalawood
+      status: verified
+      sources:
+        - montblanc_explorer_collection
+        - nst_explorer_2019
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - night
+  status: editorial
+tags:
+  value:
+    - warm
+    - bold
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  montblanc_explorer_100:
+    kind: official
+    title: "Explorer Eau de Parfum 100 ml — Montblanc (US)"
+    url: https://www.montblanc.com/en-us/explorer-eau-de-parfum-100-ml-MB124069.html
+    accessed: '2026-12-13'
+  montblanc_explorer_collection:
+    kind: official
+    title: "Explorer collection page and FAQ — Montblanc"
+    url: https://montblanc.com/fragrances/collection/explorer
+    accessed: '2026-12-13'
+  nst_explorer_2019:
+    kind: press
+    title: "Montblanc Explorer: new fragrance (Now Smell This, 16 Jan 2019)"
+    url: https://nstperfume.com/2019/01/16/montblanc-explorer-new-fragrance
+    accessed: '2026-12-13'
+  mdr_explorer_2019:
+    kind: press
+    title: "Unlimited adventure: Interparfums launches Montblanc Explorer fragrance for men (The Moodie Davitt Report, 7 Feb 2019)"
+    url: https://www.moodiedavittreport.com/unlimited-adventure-interparfums-launches-montblanc-explorer-fragrance-for-men/
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Unlayered because the house contradicts itself. The 100 ml product page labels top bergamot, pink pepper, clary sage; heart patchouli, Mahonial, Ambrofix; base vetiver, leather, cedarwood. The collection FAQ labels top bergamot, Pomarose, sage; heart vetiver, leather, sandalwood; base patchouli, Ambrofix, Akigalawood. The notes come from the product page, plus Akigalawood, which the FAQ and Now Smell This both name."
+  - "excluded: Pomarose, sage and sandalwood (FAQ only, which conflicts with the product page), and Mahonial (a captive material with no vocabulary entry; its smell could not be confirmed)."
+  - "Montblanc fragrances are made under licence by Interparfums (D-010)."

@@ -1,0 +1,92 @@
+id: paco-rabanne-1-million-edt
+house: paco-rabanne
+name: "1 Million"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+    - rabanne_1m_edt
+launch_year:
+  value: 2008
+  status: verified
+  sources:
+    - rabanne_1m_edt
+perfumer:
+  value: "Christophe Raynaud, Olivier Pescheux and Michel Girard"
+  status: verified
+  sources:
+    - rabanne_1m_edt
+notes:
+  basis: unlayered
+  unlayered:
+    - note: mandarin
+      display: "Blood Mandarin"
+      status: verified
+      sources:
+        - rabanne_1m_edt
+    - note: cinnamon
+      display: "Woody Cinnamon"
+      status: verified
+      sources:
+        - rabanne_1m_edt
+    - note: amber
+      display: "Leathery Amber"
+      status: verified
+      sources:
+        - rabanne_1m_edt
+    - note: grapefruit
+      display: "Frosted Grapefruit"
+      status: verified
+      sources:
+        - rabanne_1m_edt
+    - note: mint
+      display: "Icy Mint"
+      status: verified
+      sources:
+        - rabanne_1m_edt
+    - note: rose
+      status: verified
+      sources:
+        - rabanne_1m_edt
+    - note: patchouli
+      display: "Indian Patchouli"
+      status: verified
+      sources:
+        - rabanne_1m_edt
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - casual
+  status: editorial
+tags:
+  value:
+    - sweet
+    - warm
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rabanne_1m_edt:
+    kind: official
+    title: "1 Million Eau de Toilette — Rabanne (US)"
+    url: https://www.rabanne.com/us/en_US/fragrance/p/1-million--000000000065187136
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "D-011: the house labels only a 3-note pyramid (top blood mandarin, heart woody cinnamon, base leathery amber), so all house-named notes go in one unlayered list. Grapefruit, mint, rose and patchouli are named in the description. 'Smoky woody notes' is generic."
+  - "The house now trades as Rabanne. The house key stays paco-rabanne, as assigned."

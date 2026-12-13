@@ -1,0 +1,87 @@
+id: dolce-and-gabbana-light-blue-edt
+house: dolce-and-gabbana
+name: Light Blue
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - dg_light_blue_edt
+launch_year:
+  value: 2001
+  status: verified
+  sources:
+    - bdj_light_blue_2007
+    - elle_in_light_blue_2025
+perfumer:
+  value: Olivier Cresp
+  status: verified
+  sources:
+    - bdj_light_blue_2007
+    - elle_in_light_blue_2025
+notes:
+  basis: unlayered
+  unlayered:
+    - note: apple
+      display: Granny Smith Apple
+      status: verified
+      sources:
+        - bdj_light_blue_2007
+        - elle_in_light_blue_2025
+        - wiki_light_blue
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - bdj_light_blue_2007
+        - elle_in_light_blue_2025
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_light_blue_edt:
+    kind: official
+    title: Light Blue Eau de Toilette — Dolce&Gabbana
+    url: https://dolcegabbana.com/en-tw/beauty/women/gift/light-blue-eau-de-toilette---VT01JMVT0009V000.html
+    accessed: '2026-12-12'
+  bdj_light_blue_2007:
+    kind: press
+    title: 'Dolce & Gabbana Light Blue: perfume review (Bois de Jasmin, 25 Jan 2007)'
+    url: https://boisdejasmin.com/?p=654
+    accessed: '2026-12-12'
+  elle_in_light_blue_2025:
+    kind: press
+    title: Dolce & Gabbana Light Blue at 25 (Elle India, 16 Dec 2025)
+    url: https://elle.in/beauty/dolce-gabbana-light-blue-at-25-10904822
+    accessed: '2026-12-12'
+  wiki_light_blue:
+    kind: reference
+    title: Light Blue (fragrance) — Wikipedia (apple cites The New York Times 2007; pyramid cites Ulta, year cites Fragrantica)
+    url: https://en.wikipedia.org/wiki/Light_Blue_(fragrance)
+    accessed: '2026-12-12'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'FAILS 5.1: only 2 verified notes. The house pages name no materials (only "Woody Fruity" and "fruity and floral"). Elle India (2025) names Sicilian lemon, Granny Smith apple and cedarwood; Bois de Jasmin (2007) names Sicilian citron, bluebell, apple, jasmine sambac, bamboo, white rose, cedarwood, amber and musk. Only apple and cedarwood appear in both.'
+  - 'Not verified: lemon vs citron. Elle says Sicilian lemon, Bois de Jasmin says Sicilian citron. These are different fruits, so they were not merged. Wikipedia''s pyramid cites a retailer (Ulta), so it does not count for notes.'
+  - Elle India reports a 25th-anniversary edition with an added musk (Helvetolide). It is unclear whether this changed the standard EDT; check the current formula before shipping.

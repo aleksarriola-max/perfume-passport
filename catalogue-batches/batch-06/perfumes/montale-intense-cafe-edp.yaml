@@ -1,0 +1,73 @@
+id: montale-intense-cafe-edp
+house: montale
+name: "Intense Café"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - montale_intense_cafe
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  heart:
+    - note: rose
+      status: verified
+      sources:
+        - montale_intense_cafe
+    - note: coffee
+      status: verified
+      sources:
+        - montale_intense_cafe
+  base:
+    - note: amber
+      status: verified
+      sources:
+        - montale_intense_cafe
+    - note: vanilla
+      status: verified
+      sources:
+        - montale_intense_cafe
+    - note: musk
+      display: "White Musk"
+      status: verified
+      sources:
+        - montale_intense_cafe
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  montale_intense_cafe:
+    kind: official
+    title: "Intense Café — Montale Paris"
+    url: https://montaleparfums.com/en/gourmand/176-intense-cafe.html
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "The house pyramid gives top notes only as 'Floral Notes', which names no material, so the passport has no top layer."
+  - "Launch year and perfumer not verified: searches turned up only banned databases, retailers and one small blog."

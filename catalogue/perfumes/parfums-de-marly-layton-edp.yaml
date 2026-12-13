@@ -1,0 +1,109 @@
+id: parfums-de-marly-layton-edp
+house: parfums-de-marly
+name: "Layton"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - pdm_layton
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+    - nst_layton_2016
+    - dd_layton_2016
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: apple
+      status: verified
+      sources:
+        - pdm_layton
+    - note: bergamot
+      status: verified
+      sources:
+        - pdm_layton
+    - note: cardamom
+      status: verified
+      sources:
+        - pdm_layton
+  heart:
+    - note: lavender
+      status: verified
+      sources:
+        - pdm_layton
+    - note: violet
+      status: verified
+      sources:
+        - pdm_layton
+    - note: geranium
+      status: verified
+      sources:
+        - pdm_layton
+  base:
+    - note: patchouli
+      status: verified
+      sources:
+        - pdm_layton
+    - note: vanilla
+      status: verified
+      sources:
+        - pdm_layton
+    - note: guaiac wood
+      display: "Guaicwood"
+      status: verified
+      sources:
+        - pdm_layton
+    - note: praline
+      status: verified
+      sources:
+        - pdm_layton
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+    - office
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_layton:
+    kind: official
+    title: "Layton — Parfums de Marly"
+    url: https://parfums-de-marly.com/products/layton
+    accessed: '2026-12-13'
+  nst_layton_2016:
+    kind: press
+    title: "Parfums de Marly Layton: new fragrance (Now Smell This, 13 May 2016)"
+    url: https://nstperfume.com/2016/05/13/parfums-de-marly-layton-new-fragrance/
+    accessed: '2026-12-13'
+  dd_layton_2016:
+    kind: press
+    title: "Parfums de Marly launches Layton and Nisean fragrances (Diary Directory, 11 May 2016)"
+    url: https://www.diarydirectory.com/newsarticle/parfums-de-marly-launches-layton-and-nisean-fragrances/6340
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "The pyramid is as labelled by the house. The 2016 launch lists (mandarin, jasmine, sandalwood, pepper; no praline or bergamot) differ from it, so the current house pyramid is used."
+  - "Perfumer not verified: neither launch report names one. Diary Directory is a PR listing site; it is counted as press here, but check that."

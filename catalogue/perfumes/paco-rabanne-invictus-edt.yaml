@@ -1,0 +1,104 @@
+id: paco-rabanne-invictus-edt
+house: paco-rabanne
+name: "Invictus"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+    - nst_invictus_2013
+    - cb_invictus_2013
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+    - nst_invictus_2013
+    - cb_invictus_2013
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: grapefruit
+      status: verified
+      sources:
+        - nst_invictus_2013
+        - cb_invictus_2013
+    - note: bay
+      display: "Bay Leaf"
+      status: verified
+      sources:
+        - nst_invictus_2013
+        - cb_invictus_2013
+    - note: jasmine
+      status: verified
+      sources:
+        - nst_invictus_2013
+        - cb_invictus_2013
+    - note: hedione
+      status: verified
+      sources:
+        - nst_invictus_2013
+        - cb_invictus_2013
+    - note: guaiac wood
+      status: verified
+      sources:
+        - nst_invictus_2013
+        - cb_invictus_2013
+    - note: patchouli
+      status: verified
+      sources:
+        - nst_invictus_2013
+        - cb_invictus_2013
+    - note: oakmoss
+      display: "Oak Moss"
+      status: verified
+      sources:
+        - nst_invictus_2013
+        - cb_invictus_2013
+    - note: ambergris
+      status: verified
+      sources:
+        - nst_invictus_2013
+        - cb_invictus_2013
+family:
+  value: "Fresh"
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bold
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_invictus_2013:
+    kind: press
+    title: "Paco Rabanne Invictus: new fragrance (Now Smell This, 14 Jun 2013)"
+    url: https://nstperfume.com/2013/06/14/paco-rabanne-invictus-new-fragrance/
+    accessed: '2026-12-13'
+  cb_invictus_2013:
+    kind: press
+    title: "Paco Rabanne unveils new fragrance for men Invictus (Cosmetics Business, 14 Jun 2013)"
+    url: https://www.cosmeticsbusiness.com/paco-rabanne-unveils-new-fragrance-for-men-invictus-89161
+    accessed: '2026-12-13'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "No house page was found: rabanne.com search found no Invictus EDT URL, and a guessed collection URL failed. All facts come from two 2013 launch reports. Cosmetics Business labels head, heart and base, but Now Smell This does not, so the list is unlayered."
+  - "The 'marine accord' names no material and is left out. Both sources describe the 2013 launch formula, so a reviewer should compare the current house page when it can be reached."
+  - "Perfumers not verified: neither launch report names them."

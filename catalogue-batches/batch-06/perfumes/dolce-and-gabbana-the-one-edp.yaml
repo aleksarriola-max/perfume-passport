@@ -1,0 +1,64 @@
+id: dolce-and-gabbana-the-one-edp
+house: dolce-and-gabbana
+name: The One
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - dg_the_one_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: mandarin
+      display: Mandarin Orange
+      status: verified
+      sources:
+        - dg_the_one_edp
+    - note: rose
+      status: verified
+      sources:
+        - dg_the_one_edp
+    - note: vanilla
+      status: verified
+      sources:
+        - dg_the_one_edp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_the_one_edp:
+    kind: official
+    title: The One Eau de Parfum — Dolce&Gabbana
+    url: https://dolcegabbana.com/en-gr/beauty/women/the-one-eau-de-parfum---VP7117VP1039V000.html
+    accessed: '2026-12-12'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'FAILS 5.1: only 3 verified notes. Two regional house pages name only mandarin orange, rose and vanilla; the house calls the scent "Floral Amber". No press source with a note list was found within the lookup budget (searches returned only retailers and banned databases).'
+  - 'Launch year (commonly given as 2006) and perfumer (commonly credited to Christine Nagel) are not verified: no press source was read. A Jan 2026 travel-retail item headed "the new fragrances The One" suggests the line may have been refreshed; check before shipping.'
