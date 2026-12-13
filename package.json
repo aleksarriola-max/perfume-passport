@@ -11,7 +11,8 @@
     "accords:report": "tsx scripts/accords-report.ts",
     "load": "tsx scripts/load.ts",
     "validate:batch": "tsx scripts/validate-batch.ts",
-    "merge:batch": "tsx scripts/merge-batch.ts"
+    "merge:batch": "tsx scripts/merge-batch.ts",
+    "build:site": "npm run validate && npm --prefix app ci && npm --prefix app run export:local && npm --prefix app run build"
   },
   "license": "UNLICENSED",
   "dependencies": {

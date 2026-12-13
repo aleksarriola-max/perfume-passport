@@ -1,11 +1,12 @@
-// Where passports come from. Production: the Supabase `passports` view, nothing else.
-// Development: a local export of the catalogue files, only when VITE_DATA_SOURCE=local.
+// Where passports come from. Default: the export of the catalogue files, rebuilt from the YAML on
+// every deploy (Cloudflare Pages runs export:local before the build), so it can't drift from the repo.
+// VITE_DATA_SOURCE=supabase reads the Supabase `passports` view instead.
 // If the database can't be reached, the app says so; it never shows an empty or stale catalogue.
 import type { Passport } from "./types";
 import { supabase } from "../lib/supabase";
 
 export type DataSource = "local" | "supabase";
-export const DATA_SOURCE: DataSource = import.meta.env.VITE_DATA_SOURCE === "local" ? "local" : "supabase";
+export const DATA_SOURCE: DataSource = import.meta.env.VITE_DATA_SOURCE === "supabase" ? "supabase" : "local";
 
 export class CatalogueError extends Error {
   constructor(message: string, readonly kind: "config" | "network") {
