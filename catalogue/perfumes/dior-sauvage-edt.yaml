@@ -89,3 +89,14 @@ review_notes:
   Dior's ingredient (INCI) list includes lavender oil; I did not treat INCI as a note claim.
 - 'excluded_single_source: {''notes'': [''lavender'', ''geranium'', ''vetiver'', ''patchouli''], ''why'': ''one
   retailer pyramid only (The Perfume Shop); retailer alone never verifies''}'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#2a3550"
+  opaque: false
+  juice: "#5a76a8"
+  cap: "cylinder"
+  cap_colour: "#101418"
+  label: "printed"
+  label_size: "small"
+  source: "dior_sauvage_edt"

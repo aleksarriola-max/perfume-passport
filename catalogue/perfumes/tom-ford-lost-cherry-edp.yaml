@@ -119,3 +119,13 @@ review_notes:
 - The house's 'Griotte Sirup' key note is merged into cherry (same material); 'cherry liqueur accords' likewise.
 - Now Smell This relays an opening/heart/drydown order from launch marketing, but the current house page gives no
   order, so unlayered.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#a3202a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#c9505a"
+  label: "printed"
+  label_size: "large"
+  source: "tf_cherry"

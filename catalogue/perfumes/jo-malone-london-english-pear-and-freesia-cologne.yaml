@@ -94,3 +94,15 @@ review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
   - "Unlayered on purpose: the house pyramid labels only Williams Pear (top), Freesia (heart) and Patchouli (base); rose is named in the house description but has no layer, so all four are listed without layers rather than guessing rose's place."
   - "excluded_single_source: {'notes': ['amber', 'white musk', 'quince'], 'why': 'one press source each (Now Smell This or Perfume Shrine)'}"
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef1f0"
+  opaque: false
+  juice: "#f4f1e4"
+  cap: "dome"
+  cap_colour: "#c4c7ca"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f1ead8"
+  source: "jm_epf"

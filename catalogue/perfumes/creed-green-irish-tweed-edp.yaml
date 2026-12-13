@@ -67,3 +67,13 @@ review_notes:
 - Creed's UK page labels head, heart and base notes, so basis is published.
 - Perfumer disputed. Perfume Shrine says Pierre Bourdon officially created it; The Gentleman's Journal credits Olivier Creed. Bourdon is shown as more likely. Creed's own page names no one. A Galaxus column also credits Bourdon, but Galaxus is a retailer, so it isn't cited.
 - Peppermint is recorded as note mint with display Peppermint. A reviewer should decide whether peppermint gets its own note.
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#2c302e"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#1c1e1d"
+  label: "printed"
+  label_size: "large"
+  source: "creed_git_uk"

@@ -120,3 +120,14 @@ review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
   - Pyramid as labelled by the house. 'Carnation/Clove' recorded as clove (the description names clove); 'Moss' recorded as oakmoss (the description names oakmoss).
   - "excluded_unlayered: {'notes': ['bergamot', 'jasmine', 'ambergris'], 'why': 'named in the house description but not in its labelled pyramid; left out rather than guess a layer'}"
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2f3f3"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#eceeee"
+  accent: "#b8bbbd"
+  label: "printed"
+  label_size: "small"
+  source: "ysl_kouros"

@@ -50,3 +50,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Unlayered per D-011. The global product page labels only 3 notes, so they don't make a usable pyramid - pepper essence (top), saffron accord (middle), cistus absolute (base). The list therefore holds every note the house names across both pages. The US page's prose order (lavender, black pepper and saffron first, then warm spices, then tobacco, bourbon and vanilla) is recorded here only.
 - Pepper essence is recorded as black pepper because the US page says "fiery black pepper". Pimento berries are recorded as allspice. "Woody amber" is generic and not recorded.
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#161616"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#161616"
+  label: "band"
+  label_size: "large"
+  label_colour: "#b9894a"
+  source: "vr_sbe_us"
