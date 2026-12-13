@@ -17,7 +17,14 @@ export function noteLabel(n: { note: string; display: string | null }): string {
   if (!n.display) return n.note;
   const own = new Set(n.note.toLowerCase().split(/\s+/));
   const words = n.display.replace(/\s+accord$/i, "").split(/\s+/);
-  const out = words.map((w) => (own.has(w.toLowerCase()) ? w.toLowerCase() : w));
+  const firstOwn = words.findIndex((w) => own.has(w.toLowerCase()));
+  // Origin words before the note keep their capitals ("Calabrian bergamot"); so do place names after
+  // "from"/"of" ("incense from Oman"). Everything else is lower case ("tobacco leaf").
+  const out = words.map((w, i) => {
+    const prev = words[i - 1]?.toLowerCase();
+    const keep = (firstOwn > 0 && i < firstOwn) || prev === "from" || prev === "of";
+    return keep ? w : w.toLowerCase();
+  });
   const label = out.join(" ");
   return label.toLowerCase() === n.note.toLowerCase() ? n.note : label;
 }

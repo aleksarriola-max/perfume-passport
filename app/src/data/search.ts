@@ -86,6 +86,8 @@ export function search(index: Indexed[], query: string): Hit[] {
       }
       total += s;
     }
+    // A query that is the whole name ("sauvage") ranks above names that merely contain it ("Eau Sauvage").
+    if (ok && item.name.join(" ") === words.join(" ")) total += 5;
     if (ok) hits.push({ passport: item.passport, score: total, matchedNotes: [...matchedNotes] });
   }
   return hits.sort((a, b) => b.score - a.score || a.passport.name.localeCompare(b.passport.name));
