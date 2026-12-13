@@ -1,76 +1,49 @@
 id: elizabeth-arden-sunflowers-edt
 house: elizabeth-arden
 name: Sunflowers
-live: true
+live: false
 concentration:
   value: Eau de Toilette
   status: verified
   sources:
-    - arden_sunflowers_edt
+  - arden_sunflowers_edt
 launch_year:
   status: not_verified
 perfumer:
   status: not_verified
 notes:
-  basis: published
-  top:
-    - note: bergamot
-      status: verified
-      sources:
-        - arden_sunflowers_edt
-    - note: melon
-      status: verified
-      sources:
-        - arden_sunflowers_edt
-    - note: peach
-      status: verified
-      sources:
-        - arden_sunflowers_edt
-    - note: osmanthus
-      status: verified
-      sources:
-        - arden_sunflowers_edt
-  heart:
-    - note: jasmine
-      status: verified
-      sources:
-        - arden_sunflowers_edt
-    - note: cyclamen
-      status: verified
-      sources:
-        - arden_sunflowers_edt
-    - note: rose
-      status: verified
-      sources:
-        - arden_sunflowers_edt
-  base:
-    - note: sandalwood
-      status: verified
-      sources:
-        - arden_sunflowers_edt
-    - note: musk
-      display: Musks
-      status: verified
-      sources:
-        - arden_sunflowers_edt
+  basis: unlayered
+  unlayered:
+  - note: orange blossom
+    status: verified
+    sources:
+    - arden_sunflowers_edt
+  - note: rose
+    status: verified
+    sources:
+    - arden_sunflowers_edt
+  - note: musk
+    status: verified
+    sources:
+    - arden_sunflowers_edt
 family:
   value: Fruity
   status: editorial
 seasons:
   value:
-    - spring
-    - summer
+  - spring
+  - summer
   status: editorial
 occasions:
   value:
-    - day
-    - casual
+  - day
+  - casual
   status: editorial
 tags:
   value:
-    - bright
-    - fresh
-    - playful
+  - bright
+  - fresh
+  - playful
   status: editorial
 longevity:
   status: not_reported
@@ -85,9 +58,9 @@ sources:
     url: https://www.elizabetharden.com/products/sunflowers-eau-de-toilette-spray-naturel
     accessed: 2026-12-12
 review_notes:
-  - Editorial values are a curator draft for Aleks to overwrite.
-  - "Launch year not_verified: Now Smell This calls it '1993's Sunflowers' and the house page mentions a 30th
-    anniversary without a year; no second independent source found."
-  - "Perfumer not_verified: no source found."
-  - The house page gives the pyramid twice; rose and musks appear only in the second ('key ingredients') version, at the
-    same layers. Both are kept. 'Moss' (base) does not say which moss and is left out.
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Launch year not_verified: Now Smell This calls it ''1993''s Sunflowers'' and the house page mentions a 30th anniversary
+  without a year; no second independent source found.'
+- 'Perfumer not_verified: no source found.'
+- 'Independent check, 2026-12-13: the cited house page names only orange blossom, rose and musk, with no layers;
+  the 9-note pyramid was unsupported and is removed. Draft: 3 notes.'

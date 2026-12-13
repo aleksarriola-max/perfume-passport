@@ -5,6 +5,7 @@ Newest first. "Open" means waiting for Aleks.
 
 | ID | Date | Status | Decision |
 | --- | --- | --- | --- |
+| QA-001 | 2026-12-13 | Done | **Independent fact-check of 16 random passports** (about 156 facts against their cited sources). 15 of 16 hold up. Elizabeth Arden Sunflowers failed: its house page supports only 3 of 9 notes and no layers, so it is now a draft. Substantive error rate about 6% of facts, all in that one file; about 10% counting minor wording problems, which are fixed. Coco Noir's perfumer is now disputed. |
 | D-014 | 2026-12-12 | Done | **A recomposition sold under an old name is its own launch.** L'Interdit (2018) and Gentleman Eau de Parfum (2017 Gentleman Givenchy line) are new compositions, so their launch year is the new one, not 1957 or 1974. |
 | D-015 | 2026-12-13 | Done | **Plain "moss" stays `moss`.** Only "oakmoss" or "treemoss" named by the house becomes those notes. Sclarene maps woody + amber (was amber + woody). |
 | O-002 | 2026-12-13 | **Open (for Aleks)** | **Concentration from the house's word "perfume".** Kilian calls Angels' Share and Love, Don't Be Shy only "perfume"; retailers say EDP. Both have full house pyramids. Accept the retailer concentration when the house gives none? Default: no, they stay skipped. |
