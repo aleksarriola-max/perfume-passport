@@ -1,5 +1,5 @@
 // Discover (spec 8.1): search, filters, note explorer, surprise stamp, passport cards.
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router";
 import { useReadyCatalogue } from "../state/catalogue";
 import { closestTerm, search } from "../data/search";
@@ -26,6 +26,9 @@ export function Discover() {
   const note = sp.get("note");
   const filters = readFilters(sp);
   const [explorerOpen, setExplorerOpen] = useState(!!note);
+  const PAGE = 24;
+  const [limit, setLimit] = useState(PAGE);
+  useEffect(() => setLimit(PAGE), [sp]);
   const shown = visibleFilters(cat.passports);
 
   const set = (mut: (p: URLSearchParams) => void) => {
@@ -155,11 +158,21 @@ export function Discover() {
             )}
 
             {results.length ? (
-              <ul className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-                {results.map((p) => (
-                  <PassportCard key={p.id} passport={p} why={q ? why.get(p.id) : undefined} />
-                ))}
-              </ul>
+              <>
+                <ul className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                  {results.slice(0, limit).map((p) => (
+                    <PassportCard key={p.id} passport={p} why={q ? why.get(p.id) : undefined} />
+                  ))}
+                </ul>
+                {results.length > limit && (
+                  <div className="mt-8 text-center">
+                    <button onClick={() => setLimit((l) => l + PAGE)} className="border border-ink px-5 py-2 text-ink hover:bg-ink hover:text-paper">
+                      Show {Math.min(PAGE, results.length - limit)} more
+                    </button>
+                    <p className="mt-2 text-sm text-muted">Showing {limit} of {results.length}</p>
+                  </div>
+                )}
+              </>
             ) : (
               <EmptyResults q={q} filters={filters} note={note} onSurprise={surprise} set={set} />
             )}
