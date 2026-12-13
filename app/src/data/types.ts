@@ -38,6 +38,7 @@ export interface Passport {
   formulaNote: string | null;
   otherVersions: string[];
   image: { status: "placeholder" | "licensed"; file: string | null };
+  bottle: BottleLook | null;
   claims: {
     concentration: Claim<string>;
     launch_year: Claim<number>;
@@ -67,3 +68,19 @@ export const SILLAGE = ["skin close", "arm's length", "fills a room", "leaves a 
 
 /** Spec 4.1 constants, shown on the "how it works" page. Keep in step with src/rules/similarity.ts. */
 export const SIMILARITY = { accordPoints: 2, notePoints: 1, minScore: 8, minSharedAccords: 3, maxMatches: 5 } as const;
+
+// What the real bottle looks like (catalogue `bottle:`), drawn by components/Bottle.tsx.
+export interface BottleLook {
+  body: "rectangle" | "tall" | "square" | "cylinder" | "round" | "oval" | "flask" | "faceted" | "pyramid" | "sculpted";
+  shoulders: "square" | "chamfered" | "rounded";
+  glass: string;
+  opaque: boolean;
+  juice?: string;
+  cap: "block" | "flared" | "cylinder" | "tall-cylinder" | "dome" | "sphere" | "faceted" | "flat" | "sculpted";
+  cap_colour: string;
+  accent?: string;
+  label: "none" | "plate" | "band" | "printed";
+  label_size: "small" | "large";
+  label_colour?: string;
+  source: string;
+}

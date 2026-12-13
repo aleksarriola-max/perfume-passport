@@ -52,6 +52,24 @@ export const NotesSchema = z.strictObject({
   unlayered: z.array(NoteItem).optional(),
 });
 
+export const BOTTLE_BODIES = ["rectangle", "tall", "square", "cylinder", "round", "oval", "flask", "faceted", "pyramid", "sculpted"] as const;
+export const BOTTLE_CAPS = ["block", "flared", "cylinder", "tall-cylinder", "dome", "sphere", "faceted", "flat", "sculpted"] as const;
+const Hex = z.string().regex(/^#[0-9a-fA-F]{6}$/, "colour must be #rrggbb");
+export const BottleSchema = z.strictObject({
+  body: z.enum(BOTTLE_BODIES),
+  shoulders: z.enum(["square", "chamfered", "rounded"]).default("square"),
+  glass: Hex,                         // the glass as it looks; for clear glass use a pale tint
+  opaque: z.boolean().default(false), // true when the juice can't be seen (lacquered or solid glass)
+  juice: Hex.optional(),              // colour of the liquid, when visible
+  cap: z.enum(BOTTLE_CAPS),
+  cap_colour: Hex,
+  accent: Hex.optional(),             // collar, ring or trim colour
+  label: z.enum(["none", "plate", "band", "printed"]),
+  label_size: z.enum(["small", "large"]).default("small"),
+  label_colour: Hex.optional(),
+  source: z.string(),                 // key in sources: the official page the bottle was observed on
+});
+
 export const PerfumeSchema = z.strictObject({
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "id must be kebab-case"),
   house: z.string(),
@@ -69,6 +87,9 @@ export const PerfumeSchema = z.strictObject({
   tags: claim(z.array(z.string())),
   longevity: claim(z.string()),
   sillage: claim(z.string()),
+  // What the real bottle looks like, as observed on the house's own product page (spec 3.7).
+  // Shape and colour are facts about the object; the site draws it in its own style, no brand artwork.
+  bottle: BottleSchema.optional(),
   image: z.strictObject({
     status: z.enum(["placeholder", "licensed"]),
     file: z.string().optional(),

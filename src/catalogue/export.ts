@@ -12,6 +12,7 @@ export interface PassportRecord {
   formulaNote: string | null;
   otherVersions: string[];
   image: { status: string; file: string | null };
+  bottle: Record<string, unknown> | null;
   claims: Record<string, { value: unknown; status: string; sources: string[]; other: unknown }>;
   notes: { note: string; display: string | null; layer: string; status: string; sources: string[]; other: unknown; family: string }[];
   accords: { accord: string; score: number; bar: number }[];
@@ -34,6 +35,7 @@ export function passportRecords(c: Catalogue): PassportRecord[] {
       formulaNote: p.formula_note?.value ?? null,
       otherVersions: p.other_versions ?? [],
       image: { status: p.image.status, file: p.image.file ?? null },
+      bottle: p.bottle ?? null,
       claims: Object.fromEntries(
         CLAIMS.map((f) => [f, { value: p[f].value ?? null, status: p[f].status, sources: p[f].sources ?? [], other: p[f].other ?? null }]),
       ),

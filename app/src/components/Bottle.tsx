@@ -1,7 +1,201 @@
-// The designed placeholder bottle (spec 3.7): a generic silhouette by concentration, coloured by the
-// perfume's main accords, with the house name in our own type. No brand imagery, no logos.
+// Bottles (spec 3.7). When the catalogue describes the real bottle (`bottle:` in the perfume file:
+// shape, glass, juice, cap and label colours, observed on the house's own page), it is drawn from that.
+// Otherwise a generic silhouette by concentration, tinted by the main accords.
+// Either way it's our own drawing: the house name in our type, no logos or brand artwork.
 import { useId } from "react";
 import { tint } from "../lib/tints";
+import type { BottleLook } from "../data/types";
+
+const W = 120;
+const BASE = 188; // bottom of the bottle
+
+interface Props {
+  house: string;
+  concentration: string;
+  accords: { accord: string }[];
+  look?: BottleLook | null;
+  className?: string;
+  title?: string;
+}
+
+// ------------------------------------------------------------------------------------------------
+// Geometry for a described bottle
+// ------------------------------------------------------------------------------------------------
+
+const BODY: Record<BottleLook["body"], { w: number; h: number }> = {
+  rectangle: { w: 66, h: 104 },
+  tall: { w: 52, h: 118 },
+  square: { w: 82, h: 88 },
+  cylinder: { w: 50, h: 116 },
+  round: { w: 88, h: 88 },
+  oval: { w: 70, h: 100 },
+  flask: { w: 74, h: 100 },
+  faceted: { w: 76, h: 92 },
+  pyramid: { w: 86, h: 96 },
+  sculpted: { w: 72, h: 104 },
+};
+
+function bodyPath(look: BottleLook): { d: string; top: number; w: number; h: number; x: number } {
+  const { w, h } = BODY[look.body];
+  const x = (W - w) / 2;
+  const y = BASE - h;
+  const r = look.shoulders === "rounded" ? 14 : look.shoulders === "chamfered" ? 0 : 3;
+  const c = look.shoulders === "chamfered" ? 10 : 0;
+  const br = 4; // bottom corners
+  const rectish = () =>
+    c
+      ? `M${x + c} ${y} h${w - 2 * c} l${c} ${c} v${h - c - br} q0 ${br} -${br} ${br} h-${w - 2 * br} q-${br} 0 -${br} -${br} v-${h - c - br} z`
+      : `M${x + r} ${y} h${w - 2 * r} q${r} 0 ${r} ${r} v${h - r - br} q0 ${br} -${br} ${br} h-${w - 2 * br} q-${br} 0 -${br} -${br} v-${h - r - br} q0 -${r} ${r} -${r} z`;
+  let d: string;
+  switch (look.body) {
+    case "cylinder":
+      d = `M${x} ${y + 6} a${w / 2} 6 0 0 1 ${w} 0 v${h - 12} a${w / 2} 6 0 0 1 -${w} 0 z`;
+      break;
+    case "round":
+      d = `M${x} ${y + h / 2} a${w / 2} ${h / 2} 0 1 1 ${w} 0 a${w / 2} ${h / 2} 0 1 1 -${w} 0 z`;
+      break;
+    case "oval":
+      d = `M${x} ${y + h / 2} a${w / 2} ${h / 2} 0 1 1 ${w} 0 a${w / 2} ${h / 2} 0 1 1 -${w} 0 z`;
+      break;
+    case "flask":
+      d = `M${x + 14} ${y} h${w - 28} q14 0 14 18 v${h - 40} q0 22 -22 22 h-${w - 44} q-22 0 -22 -22 v-${h - 40} q0 -18 14 -18 z`;
+      break;
+    case "faceted": {
+      const k = 16;
+      d = `M${x + k} ${y} h${w - 2 * k} l${k} ${k} v${h - 2 * k} l-${k} ${k} h-${w - 2 * k} l-${k} -${k} v-${h - 2 * k} z`;
+      break;
+    }
+    case "pyramid":
+      d = `M${x + w * 0.3} ${y} h${w * 0.4} l${w * 0.3} ${h} h-${w} z`;
+      break;
+    case "sculpted":
+      d = `M${x + 16} ${y} h${w - 32} c18 6 20 26 10 44 c-8 14 8 30 4 46 q-3 14 -16 14 h-${w - 36} q-13 0 -16 -14 c-4 -16 12 -32 4 -46 c-10 -18 -8 -38 10 -44 z`;
+      break;
+    default:
+      d = rectish();
+  }
+  return { d, top: y, w, h, x };
+}
+
+function capPath(look: BottleLook, top: number, bodyW: number): { d: string; neck: string } {
+  const neckH = 7;
+  const neckW = Math.min(22, bodyW * 0.32);
+  const ny = top - neckH;
+  const neck = `M${(W - neckW) / 2} ${ny} h${neckW} v${neckH + 2} h-${neckW} z`;
+  const cx = W / 2;
+  const by = ny; // cap sits on the neck
+  let d: string;
+  switch (look.cap) {
+    case "block": {
+      const w = Math.max(30, bodyW * 0.55), h = 30;
+      d = `M${cx - w / 2} ${by - h} h${w} v${h} h-${w} z`;
+      break;
+    }
+    case "flared": {
+      const wt = Math.max(36, bodyW * 0.72), wb = Math.max(24, bodyW * 0.42), h = 40;
+      d = `M${cx - wt / 2} ${by - h} h${wt} l-${(wt - wb) / 2} ${h} h-${wb} z`;
+      break;
+    }
+    case "cylinder": {
+      const w = 30, h = 28;
+      d = `M${cx - w / 2} ${by - h + 3} a${w / 2} 3 0 0 1 ${w} 0 v${h - 3} h-${w} z`;
+      break;
+    }
+    case "tall-cylinder": {
+      const w = 22, h = 52;
+      d = `M${cx - w / 2} ${by - h + 3} a${w / 2} 3 0 0 1 ${w} 0 v${h - 3} h-${w} z`;
+      break;
+    }
+    case "dome": {
+      const w = 40, h = 24;
+      d = `M${cx - w / 2} ${by} v-6 a${w / 2} ${h - 6} 0 0 1 ${w} 0 v6 z`;
+      break;
+    }
+    case "sphere":
+      d = `M${cx - 18} ${by - 17} a18 18 0 1 1 36 0 a18 18 0 1 1 -36 0 z`;
+      break;
+    case "faceted": {
+      const w = 36, h = 40;
+      d = `M${cx} ${by - h} l${w / 2} ${h * 0.35} l-${w * 0.12} ${h * 0.65} h-${w * 0.76} l-${w * 0.12} -${h * 0.65} z`;
+      break;
+    }
+    case "flat": {
+      const w = Math.max(26, bodyW * 0.5), h = 12;
+      d = `M${cx - w / 2} ${by - h} h${w} v${h} h-${w} z`;
+      break;
+    }
+    case "sculpted":
+      d = `M${cx - 14} ${by} c-10 -10 -12 -30 0 -40 c8 -7 20 -7 28 0 c12 10 10 30 0 40 z`;
+      break;
+  }
+  return { d, neck };
+}
+
+const luminance = (hex: string) => {
+  const n = parseInt(hex.slice(1), 16);
+  const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => v / 255);
+  return 0.2126 * r! + 0.7152 * g! + 0.0722 * b!;
+};
+
+function DescribedBottle({ look, house, id }: { look: BottleLook; house: string; id: string }) {
+  const body = bodyPath(look);
+  const cap = capPath(look, body.top, body.w);
+  const label = look.label_colour ?? "#f3ecdd";
+  const short = house.length > 14 ? house.split(" ").map((w) => w[0]).join("") : house;
+  const juiceTop = body.top + body.h * 0.12;
+  const lw = look.label_size === "large" ? body.w * 0.62 : body.w * 0.46;
+  const lh = look.label_size === "large" ? body.h * 0.34 : body.h * 0.18;
+  const ly = body.top + body.h * (look.label_size === "large" ? 0.38 : 0.45);
+  const onLabel = luminance(label) > 0.5 ? "#1c2340" : "#f3ecdd";
+  const onGlass = luminance(look.opaque ? look.glass : (look.juice ?? look.glass)) > 0.5 ? "#1c2340" : "#f3ecdd";
+  return (
+    <>
+      <defs>
+        <clipPath id={`body-${id}`}><path d={body.d} /></clipPath>
+        <linearGradient id={`shine-${id}`} x1="0" x2="1">
+          <stop offset="0" stopColor="#fff" stopOpacity="0.5" />
+          <stop offset="0.3" stopColor="#fff" stopOpacity="0" />
+          <stop offset="0.85" stopColor="#000" stopOpacity="0" />
+          <stop offset="1" stopColor="#000" stopOpacity="0.18" />
+        </linearGradient>
+      </defs>
+      <ellipse cx={W / 2} cy={BASE + 3} rx={body.w / 2 + 6} ry="4" fill="#1c2340" opacity="0.12" />
+      <path d={cap.neck} fill={look.accent ?? "#c9bc9b"} />
+      <g clipPath={`url(#body-${id})`}>
+        <path d={body.d} fill={look.glass} />
+        {!look.opaque && look.juice && (
+          <rect x={body.x} y={juiceTop} width={body.w} height={BASE - juiceTop} fill={look.juice} opacity="0.88" />
+        )}
+        {look.label === "band" && <rect x={body.x} y={ly} width={body.w} height={14} fill={label} />}
+        <path d={body.d} fill={`url(#shine-${id})`} />
+      </g>
+      <path d={body.d} fill="none" stroke="#1c2340" strokeOpacity="0.4" />
+      <path d={cap.d} fill={look.cap_colour} stroke="#1c2340" strokeOpacity="0.3" />
+      {look.accent && look.cap !== "sphere" && look.cap !== "sculpted" && (
+        <path d={cap.neck} fill="none" stroke={look.accent} strokeWidth="2" />
+      )}
+      {look.label === "plate" && (
+        <rect x={(W - lw) / 2} y={ly} width={lw} height={lh} fill={label} stroke="#1c2340" strokeOpacity="0.25" strokeWidth="0.6" />
+      )}
+      {look.label !== "none" && (
+        <text
+          x={W / 2}
+          y={look.label === "band" ? ly + 10 : look.label === "plate" ? ly + lh / 2 + 3.5 : ly + 4}
+          textAnchor="middle"
+          fontFamily="var(--font-display)"
+          fontSize={short.length > 9 ? 7 : 9}
+          fill={look.label === "printed" ? onGlass : onLabel}
+        >
+          {short}
+        </text>
+      )}
+    </>
+  );
+}
+
+// ------------------------------------------------------------------------------------------------
+// Generic bottle, when the real one hasn't been described yet
+// ------------------------------------------------------------------------------------------------
 
 type Shape = { body: string; neck: string; cap: string; label: [number, number, number, number] };
 
@@ -25,23 +219,14 @@ const shapeFor = (concentration: string) =>
     ? SHAPES.facet!
     : /eau de parfum/i.test(concentration) ? SHAPES.square! : SHAPES.tall!;
 
-interface Props {
-  house: string;
-  concentration: string;
-  accords: { accord: string }[];
-  className?: string;
-  title?: string;
-}
-
-export function Bottle({ house, concentration, accords, className, title }: Props) {
-  const id = useId().replace(/:/g, "");
+function GenericBottle({ house, concentration, accords, id }: { house: string; concentration: string; accords: { accord: string }[]; id: string }) {
   const s = shapeFor(concentration);
   const a = tint(accords[0]?.accord);
   const b = tint(accords[1]?.accord ?? accords[0]?.accord);
   const [lx, ly, lw, lh] = s.label;
   const short = house.length > 14 ? house.split(" ").map((w) => w[0]).join("") : house;
   return (
-    <svg viewBox="0 0 120 200" className={className} {...(title === "" ? { "aria-hidden": true } : { role: "img", "aria-label": title ?? `Illustration of a ${concentration} bottle by ${house}` })}>
+    <>
       <defs>
         <linearGradient id={`juice-${id}`} x1="0" y1="0" x2="0.4" y2="1">
           <stop offset="0" stopColor={a} />
@@ -61,6 +246,16 @@ export function Bottle({ house, concentration, accords, className, title }: Prop
       <text x={lx + lw / 2} y={ly + lh / 2 + 4} textAnchor="middle" fontFamily="var(--font-display)" fontSize={short.length > 9 ? 7 : 9} fill="#1c2340">
         {short}
       </text>
+    </>
+  );
+}
+
+export function Bottle({ house, concentration, accords, look, className, title }: Props) {
+  const id = useId().replace(/:/g, "");
+  const label = title ?? (look ? `Drawing of the ${concentration} bottle by ${house}` : `Illustration of a ${concentration} bottle by ${house}`);
+  return (
+    <svg viewBox="0 0 120 200" className={className} {...(title === "" ? { "aria-hidden": true } : { role: "img", "aria-label": label })}>
+      {look ? <DescribedBottle look={look} house={house} id={id} /> : <GenericBottle house={house} concentration={concentration} accords={accords} id={id} />}
     </svg>
   );
 }

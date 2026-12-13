@@ -167,6 +167,12 @@ export function validate(c: Catalogue): Report {
 
     // Other references to sources
     for (const k of p.formula_note?.sources ?? []) if (!p.sources[k]) errors.push(`${at}: formula_note source "${k}" is not defined`);
+    if (p.bottle) {
+      const b = p.sources[p.bottle.source];
+      if (!b) errors.push(`${at}: bottle source "${p.bottle.source}" is not defined`);
+      else if (b.kind !== "official") errors.push(`${at}: bottle must be observed on an official source, not ${b.kind}`);
+      if (!p.bottle.opaque && !p.bottle.juice) errors.push(`${at}: bottle has see-through glass, so give the juice colour`);
+    }
     if (p.image.status === "licensed" && (!p.image.file || !p.image.licence_source)) {
       errors.push(`${at}: a licensed image needs its file and the source of its licence`);
     }

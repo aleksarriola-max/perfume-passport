@@ -21,7 +21,7 @@ export function PassportCard({ passport: p, why, note, rating }: Props) {
         to={`/p/${p.id}`}
         className="paper relative grid h-full grid-cols-[76px_1fr] gap-4 border border-rule p-4 pr-5 transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-14px_rgba(28,35,64,0.45)] focus-visible:-translate-y-0.5"
       >
-        <Bottle house={p.house.name} concentration={p.concentration} accords={p.accords} className="h-28 w-[76px]" title="" />
+        <Bottle look={p.bottle} house={p.house.name} concentration={p.concentration} accords={p.accords} className="h-28 w-[76px]" title="" />
         <div className="min-w-0">
           <p className="field-label">{p.house.name}</p>
           <h3 className="display mt-0.5 text-xl leading-tight text-ink">{p.name}</h3>
