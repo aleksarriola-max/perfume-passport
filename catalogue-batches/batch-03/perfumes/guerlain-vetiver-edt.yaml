@@ -1,0 +1,107 @@
+id: guerlain-vetiver-edt
+house: guerlain
+name: Vétiver
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - guerlain_vetiver
+launch_year:
+  value: 1959
+  status: verified
+  sources:
+    - bdj_vetiver_2011
+    - wiki_guerlain
+perfumer:
+  value: Jean-Paul Guerlain
+  status: verified
+  sources:
+    - bdj_vetiver_2011
+    - wiki_guerlain
+notes:
+  basis: house_prose
+  top:
+    - note: orange
+      status: verified
+      sources:
+        - guerlain_vetiver
+    - note: bergamot
+      status: verified
+      sources:
+        - guerlain_vetiver
+    - note: lemon
+      status: verified
+      sources:
+        - guerlain_vetiver
+  heart:
+    - note: nutmeg
+      status: verified
+      sources:
+        - guerlain_vetiver
+    - note: pepper
+      status: verified
+      sources:
+        - guerlain_vetiver
+  base:
+    - note: vetiver
+      status: verified
+      sources:
+        - guerlain_vetiver
+    - note: tobacco
+      status: verified
+      sources:
+        - guerlain_vetiver
+    - note: tonka bean
+      status: verified
+      sources:
+        - guerlain_vetiver
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - formal
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_vetiver:
+    kind: official
+    title: Vétiver Eau de Toilette — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/vetiver-eau-de-toilette-P030486.html
+    accessed: 2026-12-12
+  bdj_vetiver_2011:
+    kind: press
+    title: "Guerlain Vetiver and Christian Dior Vetiver: fragrance review — Bois de Jasmin (Jan 2011)"
+    url: https://boisdejasmin.com/2011/01/guerlain-vetiver-and-christian-dior-vetiver-fragrance-review.html
+    accessed: 2026-12-12
+  wiki_guerlain:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Layers are house_prose: Guerlain's text opens on orange, bergamot and lemon, puts nutmeg and pepper at the heart,
+    then gives way to vetiver, tobacco and tonka bean."
+  - Name kept as the house spells it (Vétiver); the assignment id stays guerlain-vetiver-edt.
+  - Guerlain's page names no year or perfumer ('the Guerlain Perfumer'); both come from Bois de Jasmin and Wikipedia.

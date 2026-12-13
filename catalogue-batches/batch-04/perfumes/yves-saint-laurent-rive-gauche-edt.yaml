@@ -1,0 +1,158 @@
+id: yves-saint-laurent-rive-gauche-edt
+house: yves-saint-laurent
+name: Rive Gauche
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - ysl_rg
+launch_year:
+  value: 1970
+  status: disputed
+  sources:
+    - bdj_rg_2006
+  other:
+    value: 1971
+    sources:
+      - wiki_rg
+perfumer:
+  value: Jacques Polge and Michel Hy
+  status: verified
+  sources:
+    - wiki_rg
+    - bdj_rg_2006
+formula_note:
+  value: Reformulated in 2003 by Daniela Andrier (Givaudan); the notes here are from the current house page.
+  sources:
+    - wiki_rg
+    - bdj_rg_2006
+notes:
+  basis: published
+  top:
+    - note: aldehydes
+      status: verified
+      sources:
+        - ysl_rg
+    - note: honeysuckle
+      status: verified
+      sources:
+        - ysl_rg
+    - note: bergamot
+      status: verified
+      sources:
+        - ysl_rg
+    - note: peach
+      status: verified
+      sources:
+        - ysl_rg
+    - note: lemon
+      status: verified
+      sources:
+        - ysl_rg
+  heart:
+    - note: rose
+      status: verified
+      sources:
+        - ysl_rg
+    - note: iris
+      status: verified
+      sources:
+        - ysl_rg
+    - note: geranium
+      status: verified
+      sources:
+        - ysl_rg
+    - note: ylang-ylang
+      status: verified
+      sources:
+        - ysl_rg
+    - note: lily of the valley
+      display: Lily-of-the-Valley
+      status: verified
+      sources:
+        - ysl_rg
+    - note: jasmine
+      status: verified
+      sources:
+        - ysl_rg
+    - note: magnolia
+      status: verified
+      sources:
+        - ysl_rg
+    - note: gardenia
+      status: verified
+      sources:
+        - ysl_rg
+  base:
+    - note: oakmoss
+      status: verified
+      sources:
+        - ysl_rg
+    - note: vetiver
+      display: Tahitian Vetiver
+      status: verified
+      sources:
+        - ysl_rg
+    - note: musk
+      status: verified
+      sources:
+        - ysl_rg
+    - note: sandalwood
+      status: verified
+      sources:
+        - ysl_rg
+    - note: amber
+      status: verified
+      sources:
+        - ysl_rg
+    - note: tonka bean
+      status: verified
+      sources:
+        - ysl_rg
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - formal
+  status: editorial
+tags:
+  value:
+    - clean
+    - bright
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_rg:
+    kind: official
+    title: Rive Gauche Eau de Toilette — YSL Beauty (Australia)
+    url: https://www.yslbeauty.com.au/fragrance/womens-perfume/rive-gauche-eau-de-toilette/403YSL.html
+    accessed: 2026-12-12
+  wiki_rg:
+    kind: reference
+    title: Rive Gauche (perfume) — Wikipedia (perfumers cite Herman 2013; reformulation cites Turin & Sanchez 2008)
+    url: https://en.wikipedia.org/wiki/Rive_Gauche_(perfume)
+    accessed: 2026-12-12
+  bdj_rg_2006:
+    kind: press
+    title: "Yves Saint Laurent Rive Gauche: perfume review (Bois de Jasmin, Jun 2006)"
+    url: https://boisdejasmin.com/2006/06/yves-saint-laurent-rive-gauche-perfume-review.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Launch year disputed: Bois de Jasmin says 1970, Wikipedia says 1971 (uncited). 1970 shown as it comes from a press source; reviewer should check."
+  - "'Green Notes' in the house top notes is too generic to be a note."

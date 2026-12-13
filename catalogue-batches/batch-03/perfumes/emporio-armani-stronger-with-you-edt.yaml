@@ -1,0 +1,98 @@
+id: emporio-armani-stronger-with-you-edt
+house: emporio-armani
+name: Stronger With You
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - armani_swy_edt
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+    - nst_swy_2017
+    - fn_swy_2017
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+    - note: cardamom
+      status: verified
+      sources:
+        - armani_swy_edt
+    - note: pink pepper
+      status: verified
+      sources:
+        - armani_swy_edt
+    - note: violet leaf
+      display: Violet Leaves
+      status: verified
+      sources:
+        - armani_swy_edt
+  heart:
+    - note: sage
+      status: verified
+      sources:
+        - armani_swy_edt
+  base:
+    - note: vanilla
+      status: verified
+      sources:
+        - armani_swy_edt
+    - note: chestnut
+      display: Sweet Chestnut Accord
+      status: verified
+      sources:
+        - armani_swy_edt
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - casual
+    - date
+    - night
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armani_swy_edt:
+    kind: official
+    title: Stronger With You 100 ml Eau de Toilette — Armani (Germany, English)
+    url: https://www.armani.com/en-de/emporio-armani/stronger-with-you-100-ml-eau-de-toilette-cod-L5617100-NLP-100ML/
+    accessed: 2026-12-12
+  nst_swy_2017:
+    kind: press
+    title: "Giorgio Armani Because It's You & Stronger With You: new fragrances — Now Smell This (May 2017)"
+    url: https://nstperfume.com/2017/05/26/giorgio-armani-because-its-you-stronger-with-you-new-fragrances
+    accessed: 2026-12-12
+  fn_swy_2017:
+    kind: press
+    title: Emporio Armani to introduce two fresh fragrances — FashionNetwork UK (May 2017)
+    url: https://uk.fashionnetwork.com/news/Emporio-Armani-to-introduce-two-fresh-fragrances,832123.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Layers are house_prose: Armani's text names top notes and a sage heart, and puts vanilla and the chestnut accord in
+    the 'drydown' rather than labelling a base."
+  - "Perfumer not_verified: Now Smell This credits Cécile Matton; no second independent source was checked within the
+    lookup budget."
+  - The fetched page summary also mentioned musk in the drydown, but it could not be confirmed word for word, so musk is
+    left out.

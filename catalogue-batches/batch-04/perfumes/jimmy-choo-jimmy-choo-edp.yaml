@@ -1,0 +1,90 @@
+id: jimmy-choo-jimmy-choo-edp
+house: jimmy-choo
+name: Jimmy Choo
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - jc_edp
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+    - nst_jc_2010
+    - huffpost_jc_2011
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: pear
+      status: verified
+      sources:
+        - jc_edp
+    - note: orange
+      display: Sweet Italian Orange
+      status: verified
+      sources:
+        - jc_edp
+  heart:
+    - note: orchid
+      display: Tiger Orchid
+      status: verified
+      sources:
+        - jc_edp
+  base:
+    - note: toffee
+      status: verified
+      sources:
+        - jc_edp
+    - note: patchouli
+      display: Indonesian Patchouli
+      status: verified
+      sources:
+        - jc_edp
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+    - night
+  status: editorial
+tags:
+  value:
+    - sweet
+    - elegant
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jc_edp:
+    kind: official
+    title: Jimmy Choo Eau de Parfum 100ml — Jimmy Choo
+    url: https://www.jimmychoo.com/en/women/beauty/fragrance/jimmy-choo-100ml/jimmy-choo-eau-de-parfum-100ml-JCEDP100MLFPKC110653.html
+    accessed: 2026-12-12
+  nst_jc_2010:
+    kind: press
+    title: Jimmy Choo by Jimmy Choo ~ new fragrance (Now Smell This, 25 Oct 2010; launch Feb 2011)
+    url: https://nstperfume.com/2010/10/25/jimmy-choo-by-jimmy-choo-new-fragrance
+    accessed: 2026-12-12
+  huffpost_jc_2011:
+    kind: press
+    title: Jimmy Choo launches first fragrance (HuffPost UK; in stores January 2011)
+    url: https://www.huffingtonpost.co.uk/amp/entry/jimmy-choo-launches-first-fragrance_n_7414102/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Perfumer: Olivier Polge is credited only by Now Smell This (two posts, one site); HuffPost UK and Cosmetics Business name no one, so not_verified."

@@ -1,0 +1,101 @@
+id: guerlain-l-heure-bleue-edt
+house: guerlain
+name: L'Heure Bleue
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - guerlain_lheure_bleue
+launch_year:
+  value: 1912
+  status: verified
+  sources:
+    - guerlain_lheure_bleue
+    - guerlain_history
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+    - guerlain_lheure_bleue
+    - guerlain_history
+notes:
+  basis: house_prose
+  top:
+    - note: aniseed
+      status: verified
+      sources:
+        - guerlain_lheure_bleue
+    - note: bergamot
+      status: verified
+      sources:
+        - guerlain_lheure_bleue
+  heart:
+    - note: neroli
+      status: verified
+      sources:
+        - guerlain_lheure_bleue
+    - note: carnation
+      display: Carnation Accord
+      status: verified
+      sources:
+        - guerlain_lheure_bleue
+  base:
+    - note: iris
+      status: verified
+      sources:
+        - guerlain_lheure_bleue
+    - note: vanilla
+      status: verified
+      sources:
+        - guerlain_lheure_bleue
+    - note: benzoin
+      status: verified
+      sources:
+        - guerlain_lheure_bleue
+    - note: tonka bean
+      status: verified
+      sources:
+        - guerlain_lheure_bleue
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - warm
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_lheure_bleue:
+    kind: official
+    title: Les Légendaires L'Heure Bleue 1912 Eau de Toilette — Guerlain US
+    url: https://www.guerlain.com/us/en-us/p/les-legendaires-lheure-bleue---eau-de-toilette-P014307.html
+    accessed: 2026-12-12
+  guerlain_history:
+    kind: official
+    title: History — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/c/history.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Layers are house_prose: Guerlain's description names the top (aniseed, bergamot), heart (neroli, carnation accord)
+    and base (iris, vanilla, benzoin, tonka bean) in running text, not as a pyramid."
+  - The page also mentions a violet accord outside the note description; left out.

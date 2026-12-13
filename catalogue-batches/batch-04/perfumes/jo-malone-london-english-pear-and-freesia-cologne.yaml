@@ -1,0 +1,96 @@
+id: jo-malone-london-english-pear-and-freesia-cologne
+house: jo-malone-london
+name: English Pear & Freesia
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+    - jm_epf
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+    - nst_epf_2010
+    - shrine_epf_2010
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+    - nst_epf_2010
+    - shrine_epf_2010
+notes:
+  basis: unlayered
+  unlayered:
+    - note: pear
+      display: Williams Pear
+      status: verified
+      sources:
+        - jm_epf
+        - jm_epf_story
+    - note: freesia
+      status: verified
+      sources:
+        - jm_epf
+        - jm_epf_story
+    - note: patchouli
+      status: verified
+      sources:
+        - jm_epf
+        - jm_epf_story
+    - note: rose
+      status: verified
+      sources:
+        - jm_epf
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - soft
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jm_epf:
+    kind: official
+    title: English Pear & Freesia Cologne — Jo Malone London
+    url: https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne
+    accessed: 2026-12-12
+  jm_epf_story:
+    kind: official
+    title: English Pear & Freesia — Jo Malone London (Our Stories)
+    url: https://www.jomalone.co.uk/our-stories/english-pear-freesia
+    accessed: 2026-12-12
+  nst_epf_2010:
+    kind: press
+    title: Jo Malone English Pear & Freesia ~ new fragrance (Now Smell This, 9 Jun 2010)
+    url: https://nstperfume.com/2010/06/09/jo-malone-english-pear-freesia-new-fragrance
+    accessed: 2026-12-12
+  shrine_epf_2010:
+    kind: press
+    title: "Jo Malone launches new line: English Pear & Freesia (Perfume Shrine, 24 May 2010)"
+    url: https://perfumeshrine.blogspot.com/2010/05/jo-malone-launches-new-line-english.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Unlayered on purpose: the house pyramid labels only Williams Pear (top), Freesia (heart) and Patchouli (base); rose is named in the house description but has no layer, so all four are listed without layers rather than guessing rose's place."
+  - "excluded_single_source: {'notes': ['amber', 'white musk', 'quince'], 'why': 'one press source each (Now Smell This or Perfume Shrine)'}"

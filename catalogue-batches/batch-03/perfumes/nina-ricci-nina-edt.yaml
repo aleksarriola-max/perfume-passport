@@ -1,0 +1,87 @@
+id: nina-ricci-nina-edt
+house: nina-ricci
+name: Nina
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - nr_nina_edt
+launch_year:
+  value: 2006
+  status: verified
+  sources:
+    - nr_nina_edt
+perfumer:
+  value: Olivier Cresp
+  status: verified
+  sources:
+    - nr_nina_edt
+notes:
+  basis: published
+  top:
+    - note: lemon
+      status: verified
+      sources:
+        - nr_nina_edt
+    - note: lime
+      status: verified
+      sources:
+        - nr_nina_edt
+  heart:
+    - note: gardenia
+      status: verified
+      sources:
+        - nr_nina_edt
+    - note: apple
+      display: Toffee Apple
+      status: verified
+      sources:
+        - nr_nina_edt
+  base:
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - nr_nina_edt
+    - note: musk
+      display: White Musk
+      status: verified
+      sources:
+        - nr_nina_edt
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - playful
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nr_nina_edt:
+    kind: official
+    title: Nina Eau de Toilette — Nina Ricci UK
+    url: https://www.ninaricci.com/en-uk/fragrance/product/nina
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Nina Ricci's page credits Olivier Cresp only; other accounts sometimes add a second perfumer, which was not checked
+    within the lookup budget.

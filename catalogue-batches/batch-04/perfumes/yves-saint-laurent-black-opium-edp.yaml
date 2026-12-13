@@ -1,0 +1,80 @@
+id: yves-saint-laurent-black-opium-edp
+house: yves-saint-laurent
+name: Black Opium
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - ysl_bo
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+    - nst_bo_2014
+    - wiki_bo
+perfumer:
+  value: Nathalie Lorson, Marie Salamagne, Olivier Cresp and Honorine Blanc
+  status: verified
+  sources:
+    - nst_bo_2014
+    - wiki_bo
+notes:
+  basis: house_prose
+  heart:
+    - note: coffee
+      display: Black Coffee
+      status: verified
+      sources:
+        - ysl_bo
+  base:
+    - note: vanilla
+      status: verified
+      sources:
+        - ysl_bo
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - dark
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_bo:
+    kind: official
+    title: Black Opium Eau de Parfum — YSL Beauty (UK)
+    url: https://www.yslbeauty.co.uk/WW-40701YSL.html
+    accessed: 2026-12-12
+  nst_bo_2014:
+    kind: press
+    title: Yves Saint Laurent Black Opium ~ new perfume (Now Smell This, 16 May 2014)
+    url: https://nstperfume.com/2014/05/16/yves-saint-laurent-black-opium-new-perfume/
+    accessed: 2026-12-12
+  wiki_bo:
+    kind: reference
+    title: Black Opium (perfume) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Black_Opium_(perfume)
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "FAILS 5.1: only 2 verified notes. The house page names coffee ('signature heart') and vanilla ('base'); its 'white flower accord' names no material."
+  - "excluded_single_source: {'notes': ['pink pepper', 'orange blossom', 'jasmine', 'pear', 'cedar', 'musk', 'patchouli'], 'why': 'Now Smell This only; the Wikipedia pyramid is uncited, so not independent'}"
+  - Year and perfumers rest on Now Smell This plus an uncited Wikipedia infobox; reviewer may want a second press source.

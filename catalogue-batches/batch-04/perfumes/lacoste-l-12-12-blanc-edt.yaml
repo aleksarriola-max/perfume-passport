@@ -1,0 +1,102 @@
+id: lacoste-l-12-12-blanc-edt
+house: lacoste
+name: L.12.12 Blanc
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - lacoste_blanc
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+    - nst_l1212_2011
+    - happi_l1212_2011
+perfumer:
+  status: not_credited
+notes:
+  basis: published
+  top:
+    - note: grapefruit
+      status: verified
+      sources:
+        - ip_blanc
+        - lacoste_blanc
+    - note: cardamom
+      status: verified
+      sources:
+        - ip_blanc
+        - lacoste_blanc
+  heart:
+    - note: tuberose
+      status: verified
+      sources:
+        - ip_blanc
+    - note: ylang-ylang
+      status: verified
+      sources:
+        - ip_blanc
+  base:
+    - note: vetiver
+      status: verified
+      sources:
+        - ip_blanc
+        - lacoste_blanc
+    - note: suede
+      status: verified
+      sources:
+        - ip_blanc
+        - lacoste_blanc
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lacoste_blanc:
+    kind: official
+    title: L.12.12 Blanc Eau de Toilette 100ml — Lacoste (Mexico)
+    url: https://www.lacoste.com/mx/lacoste/hombre/LC001A01.html
+    accessed: 2026-12-12
+  ip_blanc:
+    kind: official
+    title: L.12.12 Blanc Eau de Toilette — Interparfums (Lacoste fragrance licensee)
+    url: https://www.interparfumsinc.com/products/l.12.12-blanc-eau-de-toilette
+    accessed: 2026-12-12
+  nst_l1212_2011:
+    kind: press
+    title: Lacoste Eau de Lacoste L.12.12 collection ~ new fragrances (Now Smell This, 5 Jan 2011)
+    url: https://nstperfume.com/2011/01/05/lacoste-eau-de-lacoste-l-12-12-collection-new-fragrances/
+    accessed: 2026-12-12
+  happi_l1212_2011:
+    kind: press
+    title: Lacoste rolls out new scents (Happi, 25 Feb 2011)
+    url: https://www.happi.com/contents/view_breaking-news/2011-02-25/lacoste-rolls-out-new-scents/70770
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Layers come from Interparfums, the company that makes Lacoste fragrances under licence; counted as official. Lacoste's own page names grapefruit, cardamom, vetiver and suede. Tuberose and ylang-ylang rest on Interparfums (also named by Now Smell This).
+  - "excluded_single_source: {'notes': ['rosemary', 'leather', 'cedar'], 'why': 'Now Smell This 2011 only'}"
+  - "Perfumer: neither the house nor the 2011 press names one."

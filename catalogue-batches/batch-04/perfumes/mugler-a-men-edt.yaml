@@ -1,0 +1,75 @@
+id: mugler-a-men-edt
+house: mugler
+name: A*Men
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - mugler_amen
+launch_year:
+  value: 1996
+  status: verified
+  sources:
+    - mugler_amen
+perfumer:
+  value: Jacques Huclier
+  status: verified
+  sources:
+    - mugler_amen
+notes:
+  basis: published
+  top:
+    - note: lavender
+      status: verified
+      sources:
+        - mugler_amen
+  heart:
+    - note: coffee
+      display: Toasted Arabica Coffee Beans
+      status: verified
+      sources:
+        - mugler_amen
+  base:
+    - note: patchouli
+      status: verified
+      sources:
+        - mugler_amen
+    - note: vanilla
+      display: Bourbon Vanilla
+      status: verified
+      sources:
+        - mugler_amen
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - bold
+    - dark
+    - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_amen:
+    kind: official
+    title: A*Men Eau de Toilette — Mugler
+    url: https://mugler.com/fragrance/mens-fragrances/a-men/a-men-eau-de-toilette/M020101024.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.

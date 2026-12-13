@@ -1,0 +1,79 @@
+id: jo-malone-london-lime-basil-and-mandarin-cologne
+house: jo-malone-london
+name: Lime Basil & Mandarin
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+    - jm_lbm
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: mandarin
+      status: verified
+      sources:
+        - jm_lbm_story
+    - note: basil
+      status: verified
+      sources:
+        - jm_lbm
+        - jm_lbm_story
+    - note: amberwood
+      status: verified
+      sources:
+        - jm_lbm_story
+    - note: lime
+      status: verified
+      sources:
+        - jm_lbm
+    - note: thyme
+      display: White Thyme
+      status: verified
+      sources:
+        - jm_lbm
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+    - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jm_lbm:
+    kind: official
+    title: Lime Basil & Mandarin Cologne — Jo Malone London
+    url: https://jomalone.com/product/25946/10101/colognes/lime-basil-mandarin-cologne
+    accessed: 2026-12-12
+  jm_lbm_story:
+    kind: official
+    title: Lime Basil & Mandarin — Jo Malone London (Our Stories)
+    url: https://www.jomalone.co.uk/our-stories/lime-basil-mandarin
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Unlayered on purpose: the house pyramid labels only Mandarin (top), Basil (heart) and Amberwood (base); lime and white thyme come from the product description with no layer."
+  - "Launch year not verified: the only date found was 'first concocted in 1991' in the Mr Porter journal (a retailer), and 1999 is often repeated elsewhere without a source. Perfumer not verified: no source credits anyone (Jo Malone herself is commonly assumed)."

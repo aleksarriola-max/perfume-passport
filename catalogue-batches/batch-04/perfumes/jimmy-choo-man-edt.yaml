@@ -1,0 +1,105 @@
+id: jimmy-choo-man-edt
+house: jimmy-choo
+name: Man
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - jc_man
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+    - nst_jcman_2014
+    - luxuo_jcman_2014
+perfumer:
+  value: Anne Flipo
+  status: verified
+  sources:
+    - nst_jcman_2014
+    - luxuo_jcman_2014
+notes:
+  basis: house_prose
+  top:
+    - note: lavender
+      status: verified
+      sources:
+        - jc_man
+    - note: mandarin
+      status: verified
+      sources:
+        - jc_man
+    - note: melon
+      display: Honeydew Melon
+      status: verified
+      sources:
+        - jc_man
+  heart:
+    - note: pink pepper
+      status: verified
+      sources:
+        - jc_man
+    - note: geranium
+      status: verified
+      sources:
+        - jc_man
+    - note: pineapple leaf
+      status: verified
+      sources:
+        - jc_man
+  base:
+    - note: patchouli
+      status: verified
+      sources:
+        - jc_man
+    - note: suede
+      status: verified
+      sources:
+        - jc_man
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jc_man:
+    kind: official
+    title: Jimmy Choo Man Eau de Toilette 100ml — Jimmy Choo (US)
+    url: https://us.jimmychoo.com/en/men/fragrance/jimmy-choo-man-100ml/jimmy-choo-man-eau-de-toilette-100ml-J000058989001.html
+    accessed: 2026-12-12
+  nst_jcman_2014:
+    kind: press
+    title: Jimmy Choo Man ~ new fragrance (Now Smell This, 13 Jun 2014)
+    url: https://nstperfume.com/2014/06/13/jimmy-choo-man-new-fragrance/
+    accessed: 2026-12-12
+  luxuo_jcman_2014:
+    kind: press
+    title: Jimmy Choo first men's fragrance (Luxuo, Jun 2014)
+    url: https://www.luxuo.com/beauty/jimmy-choo-first-men-fragrance.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "house_prose: the house page orders the notes 'on top' / 'in the heart' / 'finally' without formal labels. 'Ambery woods' is too generic to be a note."

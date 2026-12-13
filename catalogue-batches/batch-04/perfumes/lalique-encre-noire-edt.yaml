@@ -1,0 +1,89 @@
+id: lalique-encre-noire-edt
+house: lalique
+name: Encre Noire
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - lalique_en
+launch_year:
+  value: 2006
+  status: verified
+  sources:
+    - nst_en_2006
+    - bdj_en_2013
+perfumer:
+  value: Nathalie Lorson
+  status: verified
+  sources:
+    - nst_en_2006
+    - bdj_en_2013
+notes:
+  basis: house_prose
+  top:
+    - note: cypress
+      status: verified
+      sources:
+        - lalique_en
+  heart:
+    - note: vetiver
+      display: Bourbon and Haitian Vetyver
+      status: verified
+      sources:
+        - lalique_en
+    - note: cashmeran
+      display: Cashmere Wood
+      status: verified
+      sources:
+        - lalique_en
+    - note: musk
+      status: verified
+      sources:
+        - lalique_en
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+    - date
+  status: editorial
+tags:
+  value:
+    - dark
+    - smoky
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lalique_en:
+    kind: official
+    title: Encre Noire, Eau de Toilette — Lalique (US)
+    url: https://us.lalique.com/products/encre-noire-eau-de-toilette
+    accessed: 2026-12-12
+  nst_en_2006:
+    kind: press
+    title: Lalique Encre Noire for men ~ new fragrance (Now Smell This, 16 Oct 2006)
+    url: https://nstperfume.com/2006/10/16/lalique-encre-noire-for-men-new-fragrance
+    accessed: 2026-12-12
+  bdj_en_2013:
+    kind: press
+    title: "Lalique Encre Noire: perfume review (Bois de Jasmin, Nov 2013)"
+    url: https://boisdejasmin.com/2013/11/lalique-encre-noire-perfume-review.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "house_prose: the house text calls cypress the 'top notes' and puts vetiver, cashmere wood and musk in the 'core'; no separate base is named."
+  - "'Cashmere wood' recorded as the note cashmeran (the material usually sold as cashmere wood); reviewer to confirm."

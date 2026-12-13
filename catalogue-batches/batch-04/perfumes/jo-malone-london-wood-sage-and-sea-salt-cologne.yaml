@@ -1,0 +1,103 @@
+id: jo-malone-london-wood-sage-and-sea-salt-cologne
+house: jo-malone-london
+name: Wood Sage & Sea Salt
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+    - jm_wsss
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+    - nst_wsss_2014
+    - bdj_wsss_2014
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+    - nst_wsss_2014
+    - bdj_wsss_2014
+notes:
+  basis: unlayered
+  unlayered:
+    - note: ambrette
+      display: Ambrette Seeds
+      status: verified
+      sources:
+        - jm_wsss_story
+        - nst_wsss_2014
+        - bdj_wsss_2014
+    - note: sea salt
+      status: verified
+      sources:
+        - jm_wsss_story
+        - nst_wsss_2014
+        - bdj_wsss_2014
+    - note: sage
+      status: verified
+      sources:
+        - jm_wsss_story
+        - nst_wsss_2014
+        - bdj_wsss_2014
+    - note: grapefruit
+      status: verified
+      sources:
+        - nst_wsss_2014
+        - bdj_wsss_2014
+    - note: red algae
+      status: verified
+      sources:
+        - nst_wsss_2014
+        - bdj_wsss_2014
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+    - office
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jm_wsss:
+    kind: official
+    title: Wood Sage & Sea Salt Cologne — Jo Malone London
+    url: https://jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne
+    accessed: 2026-12-12
+  jm_wsss_story:
+    kind: official
+    title: Wood Sage & Sea Salt — Jo Malone London (Our Stories)
+    url: https://www.jomalone.co.uk/our-stories/wood-sage-sea-salt
+    accessed: 2026-12-12
+  nst_wsss_2014:
+    kind: press
+    title: Jo Malone Wood Sage & Sea Salt ~ new fragrance (Now Smell This, 23 May 2014)
+    url: https://nstperfume.com/2014/05/23/jo-malone-wood-sage-sea-salt-new-fragrance/
+    accessed: 2026-12-12
+  bdj_wsss_2014:
+    kind: press
+    title: "Jo Malone Wood Sage and Sea Salt: fragrance review (Bois de Jasmin, Sep 2014)"
+    url: https://boisdejasmin.com/2014/09/jo-malone-wood-sage-and-sea-salt-fragrance-review.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Unlayered on purpose: the house pyramid labels Ambrette Seeds (top), Sea Salt (heart) and Sage (base); grapefruit and red algae come from two press sources with no layer."

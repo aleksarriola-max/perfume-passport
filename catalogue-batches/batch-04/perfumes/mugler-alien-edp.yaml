@@ -1,0 +1,82 @@
+id: mugler-alien-edp
+house: mugler
+name: Alien
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - mugler_alien
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+    - nst_alien_2005
+    - cpb_alien_2015
+perfumer:
+  value: Dominique Ropion and Laurent Bruyère
+  status: verified
+  sources:
+    - mugler_alien
+notes:
+  basis: published
+  top:
+    - note: jasmine sambac
+      status: verified
+      sources:
+        - mugler_alien
+  heart:
+    - note: amber
+      display: White Amber Accord
+      status: verified
+      sources:
+        - mugler_alien
+  base:
+    - note: cashmeran
+      status: verified
+      sources:
+        - mugler_alien
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - bold
+    - warm
+    - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_alien:
+    kind: official
+    title: Alien Eau de Parfum — Mugler
+    url: https://www.mugler.com/fragrance/womens-fragrances/alien/alien-eau-de-parfum/M010401002.html
+    accessed: 2026-12-12
+  nst_alien_2005:
+    kind: press
+    title: "Perfume review: Thierry Mugler Alien (Now Smell This, 16 Sep 2005)"
+    url: https://nstperfume.com/2005/09/16/perfume-review-thierry-mugler-alien
+    accessed: 2026-12-12
+  cpb_alien_2015:
+    kind: press
+    title: "2005: A Space Odyssey – ten years of Thierry Mugler's Alien (The Candy Perfume Boy, Oct 2015)"
+    url: https://thecandyperfumeboy.com/2015/10/05/2005-a-space-odyssey-ten-years-of-thierry-muglers-alien/
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "FAILS 5.1: only 3 verified notes. The house, Now Smell This and The Candy Perfume Boy all describe the same three-part composition (jasmine sambac, amber, cashmeran); no fourth material was found."

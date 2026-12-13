@@ -1,0 +1,94 @@
+id: nina-ricci-l-air-du-temps-edt
+house: nina-ricci
+name: L'Air du Temps
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - nr_adt_edt
+launch_year:
+  value: 1948
+  status: verified
+  sources:
+    - nr_adt_edt
+    - nr_adt_article
+perfumer:
+  value: Francis Fabron
+  status: verified
+  sources:
+    - nr_adt_edt
+    - nr_adt_article
+notes:
+  basis: published
+  top:
+    - note: carnation
+      status: verified
+      sources:
+        - nr_adt_edt
+    - note: gardenia
+      status: verified
+      sources:
+        - nr_adt_edt
+  heart:
+    - note: rose
+      display: Centifolia Rose
+      status: verified
+      sources:
+        - nr_adt_edt
+    - note: jasmine
+      display: Grasse Jasmine
+      status: verified
+      sources:
+        - nr_adt_edt
+  base:
+    - note: sandalwood
+      display: Mysore Sandalwood
+      status: verified
+      sources:
+        - nr_adt_edt
+    - note: iris
+      status: verified
+      sources:
+        - nr_adt_edt
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - formal
+  status: editorial
+tags:
+  value:
+    - soft
+    - elegant
+    - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nr_adt_edt:
+    kind: official
+    title: L'Air du Temps Eau de Toilette — Nina Ricci
+    url: https://ninaricci.com/en-ww/fragrance/product/lair-du-temps-eau-de-toilette
+    accessed: 2026-12-12
+  nr_adt_article:
+    kind: official
+    title: The iconic L'Air du Temps — Nina Ricci
+    url: https://ninaricci.com/en-ww/articles/the-iconic-l-air-du-temps
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The Nina Ricci article mentions 'the clove notes of pink carnation'; this describes the carnation, not a separate
+    clove note, so clove is left out.

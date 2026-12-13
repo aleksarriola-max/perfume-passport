@@ -1,0 +1,88 @@
+id: guerlain-jicky-edp
+house: guerlain
+name: Jicky
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - guerlain_jicky_edp
+launch_year:
+  value: 1889
+  status: verified
+  sources:
+    - guerlain_jicky_edp
+    - guerlain_history
+perfumer:
+  value: Aimé Guerlain
+  status: verified
+  sources:
+    - guerlain_jicky_edp
+    - guerlain_history
+notes:
+  basis: unlayered
+  unlayered:
+    - note: lemon
+      status: verified
+      sources:
+        - guerlain_jicky_edp
+    - note: lavender
+      status: verified
+      sources:
+        - guerlain_jicky_edp
+    - note: bergamot
+      status: verified
+      sources:
+        - guerlain_jicky_edp
+    - note: rosemary
+      status: verified
+      sources:
+        - guerlain_jicky_edp
+    - note: vanilla
+      status: verified
+      sources:
+        - guerlain_jicky_edp
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - formal
+  status: editorial
+tags:
+  value:
+    - fresh
+    - warm
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_jicky_edp:
+    kind: official
+    title: Les Légendaires Jicky Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-jicky---eau-de-parfum-P014315.html
+    accessed: 2026-12-12
+  guerlain_history:
+    kind: official
+    title: History — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/c/history.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Assignment was Jicky Eau de Toilette (guerlain-jicky-edt). Guerlain now sells Jicky only as Eau de Parfum in Les
+    Légendaires, so this passport is the EDP.
+  - The UK page showed the EDP as temporarily unavailable on 2026-12-12; it is listed on other Guerlain regional sites.
+  - Guerlain's text calls the opening spicy over an ambery facet; 'spicy notes' and 'woody notes' name no material and
+    are left out.

@@ -1,0 +1,82 @@
+id: yves-saint-laurent-la-nuit-de-l-homme-edt
+house: yves-saint-laurent
+name: La Nuit de L'Homme
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - ysl_lndlh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: cardamom
+      display: Cardamom Oil
+      status: verified
+      sources:
+        - ysl_lndlh
+    - note: vetiver
+      display: Vetiver Oil
+      status: verified
+      sources:
+        - ysl_lndlh
+    - note: tonka bean
+      display: Tonka Bean Accord
+      status: verified
+      sources:
+        - ysl_lndlh
+    - note: bergamot
+      status: verified
+      sources:
+        - ysl_lndlh
+    - note: cedar
+      status: verified
+      sources:
+        - ysl_lndlh
+    - note: lavender
+      status: verified
+      sources:
+        - ysl_lndlh
+    - note: coumarin
+      status: verified
+      sources:
+        - ysl_lndlh
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - elegant
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_lndlh:
+    kind: official
+    title: La Nuit de L'Homme Eau de Toilette — YSL Beauty (Australia)
+    url: https://www.yslbeauty.com.au/fragrance/mens-perfume/la-nuit-de-l-homme/la-nuit-de-l-homme-eau-de-toilette/426YSL.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Unlayered on purpose: the house page contradicts itself (its Notes panel puts vetiver in the middle, its description puts vetiver in the base and cedar and lavender in the heart)."
+  - Launch year (2009) and perfumers (Anne Flipo, Pierre Wargnye, Dominique Ropion) found only on Now Smell This (Jan 2009), so not_verified.

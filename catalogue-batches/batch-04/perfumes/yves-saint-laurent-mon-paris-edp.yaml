@@ -1,0 +1,90 @@
+id: yves-saint-laurent-mon-paris-edp
+house: yves-saint-laurent
+name: Mon Paris
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - ysl_mp
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+    - nst_mp_2016
+    - pbn_mp
+perfumer:
+  value: Olivier Cresp, Harry Fremont and Dora Baghriche
+  status: verified
+  sources:
+    - nst_mp_2016
+    - pbn_mp
+notes:
+  basis: published
+  top:
+    - note: pear
+      status: verified
+      sources:
+        - ysl_mp
+  heart:
+    - note: datura
+      status: verified
+      sources:
+        - ysl_mp
+  base:
+    - note: patchouli
+      status: verified
+      sources:
+        - ysl_mp
+    - note: musk
+      display: White Musk
+      status: verified
+      sources:
+        - ysl_mp
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+    - night
+  status: editorial
+tags:
+  value:
+    - sweet
+    - playful
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_mp:
+    kind: official
+    title: Mon Paris Eau de Parfum — YSL Beauty (UK)
+    url: https://www.yslbeauty.co.uk/fragrances/fragrances-for-her/mon-paris/mon-paris-eau-de-parfum/WW-41800YSL.html
+    accessed: 2026-12-12
+  nst_mp_2016:
+    kind: press
+    title: Yves Saint Laurent Mon Paris ~ new perfume (Now Smell This, 25 May 2016)
+    url: https://nstperfume.com/2016/05/25/yves-saint-laurent-mon-paris-new-perfume
+    accessed: 2026-12-12
+  pbn_mp:
+    kind: press
+    title: Yves Saint Laurent returns with a lighter Mon Paris (Premium Beauty News)
+    url: https://www.premiumbeautynews.com/en/yves-saint-laurent-returns-with-a,11645
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Pyramid as labelled by the house ('Pear & Fruit', 'Datura & White Flowers', 'Patchouli & White Musk'; 'fruit' and 'white flowers' are generic).
+  - "excluded_unlayered: {'notes': ['peony'], 'why': 'named in the house description (and by Now Smell This) but not in the labelled pyramid'}"
+  - Premium Beauty News covers the later EDT and states the EDP came out in 2016 by the same three perfumers.

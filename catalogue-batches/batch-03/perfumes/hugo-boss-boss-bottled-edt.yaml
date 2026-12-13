@@ -1,0 +1,64 @@
+id: hugo-boss-boss-bottled-edt
+house: hugo-boss
+name: BOSS Bottled
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - boss_bottled_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+    - note: apple
+      status: verified
+      sources:
+        - boss_bottled_us
+  heart:
+    - note: cinnamon
+      status: verified
+      sources:
+        - boss_bottled_us
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+    - spring
+  status: editorial
+occasions:
+  value:
+    - office
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - clean
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  boss_bottled_us:
+    kind: official
+    title: BOSS Bottled eau de toilette 50 ml — Hugo Boss US
+    url: https://www.hugoboss.com/us/boss-bottled-eau-de-toilette-50-ml/hbna58000035.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "Draft: only two verified notes. Hugo Boss's US and EU pages name only apple (top) and cinnamon (heart) plus 'deep
+    woody notes' (no material). No two independent press or reference sources were found for more notes within the
+    lookup budget."
+  - "Launch year (widely given as 1998) and perfumer not_verified: no trusted source found."

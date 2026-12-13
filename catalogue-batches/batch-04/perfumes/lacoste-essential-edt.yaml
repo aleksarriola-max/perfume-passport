@@ -1,0 +1,55 @@
+id: lacoste-essential-edt
+house: lacoste
+name: Essential
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - lacoste_essential
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: black pepper
+      status: verified
+      sources:
+        - lacoste_essential
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lacoste_essential:
+    kind: official
+    title: Lacoste Essential Eau de Toilette 75ml — Lacoste
+    url: https://global.lacoste.com/en/lacoste/men/accessories/fragrance/LC011A02.html
+    accessed: 2026-12-12
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "FAILS 5.1: only 1 verified note. The current house page names black pepper and otherwise says only 'citrus' and 'woody notes' (generic)."
+  - "excluded_single_source: {'notes': ['tangerine', 'bergamot', 'tomato leaf', 'blackcurrant', 'rose', 'patchouli', 'sandalwood'], 'why': 'Now Smell This 2007 review only; Wikipedia repeats it citing NST; it may describe the 2005 formula and the house page lists the scent in a new 2026 collection'}"
+  - Launch year (2005) and perfumer (Laurent Bruyère) appear only uncited on Wikipedia, so not_verified.
