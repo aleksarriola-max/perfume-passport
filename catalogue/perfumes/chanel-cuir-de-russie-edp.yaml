@@ -51,3 +51,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Assignment was Eau de Toilette; Chanel offers only Eau de Parfum and Extrait, so the id is now chanel-cuir-de-russie-edp.
 - Notes from Chanel's current EDP text (birch wood, labdanum, jasmine, ylang-ylang). The 2009 NST review quotes an older Chanel pyramid with orange blossom, bergamot, mandarin and rose; that predates the EDP and is not used.
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#f1ecd8"
+  opaque: false
+  juice: "#e3c560"
+  cap: "cylinder"
+  cap_colour: "#151515"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f7f5ef"
+  source: "chanel_cdr_edp"

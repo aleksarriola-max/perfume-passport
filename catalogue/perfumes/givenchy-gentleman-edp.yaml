@@ -85,3 +85,13 @@ review_notes:
 - 'Launch year and perfumer not verified: Givenchy''s page gives neither, and no Now Smell This / Bois de Jasmin
   style source was found within the lookup budget. This is the Gentleman Givenchy Eau de Parfum (the 2017 Gentleman
   Givenchy line), not the 1974 Gentleman; which year counts as ''original'' needs a ruling.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#121212"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  source: "giv_gent"

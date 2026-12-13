@@ -101,3 +101,15 @@ review_notes:
   - Guerlain also names 'moss' and 'notes of undergrowth'. 'Moss' does not say which moss (oak or tree), so it is left
     out rather than guessed as oakmoss.
   - "'Pink berries' (baies roses) is pink pepper, kept as a display variant."
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eef1f0"
+  opaque: false
+  juice: "#ead79c"
+  cap: "sculpted"
+  cap_colour: "#e6e9ea"
+  accent: "#c9a24a"
+  label: "printed"
+  label_size: "large"
+  source: "guerlain_mitsouko"

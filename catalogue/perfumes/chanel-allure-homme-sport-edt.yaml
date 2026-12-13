@@ -80,3 +80,14 @@ review_notes:
 - The page also calls the blend "aquatic" with no named material, so no aquatic note is recorded.
 - 'Independent check, 2026-12-12: Chanel''s text gives no explicit order for cedar (only that mandarin ''heralds''
   it), so the passport is unlayered rather than an inferred order.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#cfd1d3"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#151515"
+  accent: "#c4c6c8"
+  label: "printed"
+  label_size: "large"
+  source: "chanel_ahs_edt"
