@@ -1,0 +1,81 @@
+id: cartier-la-panthere-edp
+house: cartier
+name: La Panthère
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - cartier_panthere
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - nst_panthere_2014
+  - gdm_panthere_2014
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_panthere
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gardenia
+    status: verified
+    sources:
+    - cartier_panthere
+  - note: musk
+    status: verified
+    sources:
+    - cartier_panthere
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_panthere:
+    kind: official
+    title: La Panthère Eau de Parfum — Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/fragrances/la-panthere-eau-de-parfum-CRFS327037.html
+    accessed: '2026-12-13'
+  nst_panthere_2014:
+    kind: press
+    title: 'Cartier La Panthère: perfume review (Now Smell This, 4 Mar 2014)'
+    url: https://nstperfume.com/2014/03/04/cartier-la-panthere-perfume-review/
+    accessed: '2026-12-13'
+  gdm_panthere_2014:
+    kind: press
+    title: La Panthère by Mathilde Laurent for Cartier (Grain de Musc, 3 Feb 2014)
+    url: https://graindemusc.blogspot.com/2014/02/la-panthere-by-mathilde-laurent-for.html
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'FAILS 5.1: only 2 verified notes (gardenia, musk). Cartier names only these; Now Smell This says the press materials
+  listed only gardenia, chypre and musk.'
+- 'excluded_single_source: oakmoss and patchouli (Grain de Musc only). ''Chypre'' and ''fruity'' are not notes.'
+- Launch year 2014 from two dated launch-time reviews (NST calls it new in March 2014; Grain de Musc says it comes
+  out 15 March).

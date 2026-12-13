@@ -1,0 +1,107 @@
+id: tom-ford-oud-wood-edp
+house: tom-ford
+name: Oud Wood
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_oud
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+  - nst_pb_2007
+  - kafka_oud_2013
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rosewood
+    status: verified
+    sources:
+    - tf_oud
+  - note: cardamom
+    status: verified
+    sources:
+    - tf_oud
+  - note: pink pepper
+    status: verified
+    sources:
+    - tf_oud
+  - note: oud
+    status: verified
+    sources:
+    - tf_oud
+  - note: sandalwood
+    status: verified
+    sources:
+    - tf_oud
+  - note: vetiver
+    status: verified
+    sources:
+    - tf_oud
+  - note: patchouli
+    status: verified
+    sources:
+    - tf_oud
+  - note: tonka bean
+    status: verified
+    sources:
+    - tf_oud
+  - note: amber
+    status: verified
+    sources:
+    - tf_oud
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_oud:
+    kind: official
+    title: Oud Wood Eau de Parfum — Tom Ford Beauty
+    url: https://www.tomfordbeauty.com/product/oud-wood-eau-de-parfum
+    accessed: '2026-12-12'
+  nst_pb_2007:
+    kind: press
+    title: Tom Ford Private Blend ~ new collection of fragrances (Now Smell This, Feb 2007)
+    url: https://nstperfume.com/2007/02/02/tom-ford-private-blend-new-collection-of-fragrances/
+    accessed: '2026-12-12'
+  kafka_oud_2013:
+    kind: press
+    title: Perfume Review – Tom Ford Private Blend Oud Wood (Kafkaesque, Feb 2013)
+    url: https://kafkaesqueblog.com/2013/02/06/perfume-review-tom-ford-private-blend-oud-wood-an-approachable-oud/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes from the house page: key-notes list (cardamom, pink pepper, patchouli, amber, oud, tonka bean) plus rosewood,
+  sandalwood and vetiver from its description. The description says rosewood and cardamom give way to oud, but gives
+  no full order, so unlayered.'
+- Now Smell This's 2007 list has Chinese pepper (sichuan pepper) and vanilla; the current house page has pink pepper
+  and no vanilla, so the current page is used.
+- 'Perfumer not verified: Tom Ford names no one and neither press source credits anyone.'

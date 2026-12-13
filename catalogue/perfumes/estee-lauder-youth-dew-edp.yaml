@@ -1,0 +1,94 @@
+id: estee-lauder-youth-dew-edp
+house: estee-lauder
+name: Youth-Dew
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - el_youth_dew
+launch_year:
+  value: 1953
+  status: verified
+  sources:
+  - el_youth_dew
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - el_youth_dew
+  - note: jonquil
+    status: verified
+    sources:
+    - el_youth_dew
+  - note: lavender
+    status: verified
+    sources:
+    - el_youth_dew
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - el_youth_dew
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - el_youth_dew
+  base:
+  - note: moss
+    status: verified
+    sources:
+    - el_youth_dew
+  - note: vetiver
+    status: verified
+    sources:
+    - el_youth_dew
+  - note: patchouli
+    status: verified
+    sources:
+    - el_youth_dew
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  el_youth_dew:
+    kind: official
+    title: Youth-Dew Eau de Parfum Spray — Estée Lauder (US)
+    url: https://www.esteelauder.com/product/571/2063/product-catalog/fragrance/youth-dew/eau-de-parfum-spray
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Name spelled 'Youth-Dew' as on the house page (assignment said 'Youth Dew'); id unchanged.
+- Layers are Estée Lauder's own Top / Middle / Base labels. 'Spices' (middle) names no material and is left out.
+  'Moss' recorded as oakmoss; jonquil kept separate from narcissus (a different absolute).
+- 'Launch year 1953: the house says Youth-Dew was created that year and first sold as a bath oil, so this is the
+  year of the scent, not of the EDP format.'
+- 'Perfumer not verified: the house names none and press was not searched within the lookup budget.'

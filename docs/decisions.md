@@ -5,6 +5,9 @@ Newest first. "Open" means waiting for Aleks.
 
 | ID | Date | Status | Decision |
 | --- | --- | --- | --- |
+| D-014 | 2026-12-12 | Done | **A recomposition sold under an old name is its own launch.** L'Interdit (2018) and Gentleman Eau de Parfum (2017 Gentleman Givenchy line) are new compositions, so their launch year is the new one, not 1957 or 1974. |
+| D-015 | 2026-12-13 | Done | **Plain "moss" stays `moss`.** Only "oakmoss" or "treemoss" named by the house becomes those notes. Sclarene maps woody + amber (was amber + woody). |
+| O-002 | 2026-12-13 | **Open (for Aleks)** | **Concentration from the house's word "perfume".** Kilian calls Angels' Share and Love, Don't Be Shy only "perfume"; retailers say EDP. Both have full house pyramids. Accept the retailer concentration when the house gives none? Default: no, they stay skipped. |
 | O-001 | 2026-12-12 | **Open (for Aleks)** | **Single-molecule perfumes** (Escentric Molecules Molecule 01 = Iso E Super only) can never reach the 4-note minimum. Options: exempt them with a labelled "single material" passport, or leave them out of v1. Default until decided: left out. |
 | D-012 | 2026-12-12 | Pending (after batches merge) | **Vetiver maps woody + smoky**, not woody + green. Vetiver reads earthy and smoky; with green, Lalique Encre Noire computes no smoky. Applied to the whole catalogue in one change once batches 01-10 are merged, so batch vocabularies don't conflict. |
 | D-011 | 2026-12-12 | Done | **Partial house pyramids:** if the house labels a pyramid with 4+ notes, keep it and list other house-named notes as excluded; if fewer than 4, use one unlayered list of all house-named notes and record the pyramid in review_notes. |

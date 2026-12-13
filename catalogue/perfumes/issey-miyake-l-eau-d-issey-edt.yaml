@@ -1,0 +1,112 @@
+id: issey-miyake-l-eau-d-issey-edt
+house: issey-miyake
+name: L'Eau d'Issey
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - im_eau
+launch_year:
+  value: 1992
+  status: verified
+  sources:
+  - wiki_eau
+  - nst_eau_2016
+perfumer:
+  value: Jacques Cavallier
+  status: verified
+  sources:
+  - wiki_eau
+  - nst_eau_2016
+notes:
+  basis: published
+  top:
+  - note: lotus
+    display: Lotus Accord
+    status: verified
+    sources:
+    - im_eau
+  - note: rose
+    status: verified
+    sources:
+    - im_eau
+  heart:
+  - note: lily
+    display: Lily Accord
+    status: verified
+    sources:
+    - im_eau
+  - note: peony
+    status: verified
+    sources:
+    - im_eau
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - im_eau
+  - note: sandalwood
+    status: verified
+    sources:
+    - im_eau
+  - note: musk
+    status: verified
+    sources:
+    - im_eau
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - im_eau
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  im_eau:
+    kind: official
+    title: L'Eau d'Issey Eau de Toilette — Issey Miyake Parfums
+    url: https://www.isseymiyakeparfums.com/womens-fragrances/l-eau-d-issey/eau-de-toilette/
+    accessed: '2026-12-12'
+  wiki_eau:
+    kind: reference
+    title: L'eau d'Issey — Wikipedia
+    url: https://en.wikipedia.org/wiki/L%27eau_d%27Issey
+    accessed: '2026-12-12'
+  nst_eau_2016:
+    kind: press
+    title: Issey Miyake L'Eau d'Issey fragrance review (Now Smell This, Jun 2016)
+    url: https://nstperfume.com/2016/06/17/issey-miyake-leau-dissey-fragrance-review/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the house's own 'olfactive notes' text, which names top (lotus accord, rose), heart (lily accord,
+  peonies) and a precious-woods base whose subsection names amber, sandalwood, musk and cedarwood; 'exotic wood'
+  is generic and excluded.
+- Wikipedia also credits Maureen Doherty (citing her Guardian obituary); Jacques Cavallier is shown as the perfumer,
+  which both sources agree on.
+- 'Not used: freesia, cyclamen, carnation, osmanthus, tuberose, ambrette seed from Now Smell This''s list (single
+  source, not on the current house page).'

@@ -1,0 +1,70 @@
+id: hermes-twilly-d-hermes-edp
+house: hermes
+name: Twilly d'Hermès
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - hermes_twilly
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+    - hermes_twilly
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+    - hermes_twilly
+notes:
+  basis: unlayered
+  unlayered:
+    - note: ginger
+      display: Candied Ginger
+      status: verified
+      sources:
+        - hermes_twilly
+    - note: tuberose
+      status: verified
+      sources:
+        - hermes_twilly
+    - note: sandalwood
+      status: verified
+      sources:
+        - hermes_twilly
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+    - casual
+  status: editorial
+tags:
+  value:
+    - warm
+    - playful
+    - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  hermes_twilly:
+    kind: official
+    title: Twilly d'Hermès Eau de parfum — Hermès (Australia)
+    url: https://www.hermes.com/au/en/product/twilly-d-hermes-eau-de-parfum-V107265V0/
+    accessed: '2026-12-12'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - "FAILS 5.1: only 3 verified notes. Hermès names ginger, tuberose and sandalwood as its main raw materials, with no top/heart/base. Now Smell This (25 Aug 2017) also names only these three; its fruit and musk impressions are the reviewer's, not stated notes."

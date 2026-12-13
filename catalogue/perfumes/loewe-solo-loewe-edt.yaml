@@ -1,0 +1,73 @@
+id: loewe-solo-loewe-edt
+house: loewe
+name: Solo Loewe
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - loewe_solo
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: guava
+    status: verified
+    sources:
+    - loewe_solo
+  - note: cumin
+    status: verified
+    sources:
+    - loewe_solo
+  - note: musk
+    status: verified
+    sources:
+    - loewe_solo
+  - note: mandarin
+    display: Italian Mandarin
+    status: verified
+    sources:
+    - loewe_solo
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  loewe_solo:
+    kind: official
+    title: LOEWE Solo EDT 50ml — LOEWE Perfumes (Malaysia)
+    url: https://www.perfumesloewe.com/int/en_MY/fragrances/loewe-solo/loewe-solo-edt-REBSoloEDT.html
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house now sells it as 'LOEWE Solo' Eau de Toilette in a new bottle and says it is the original fragrance;
+  name kept as 'Solo Loewe' from the assignment. Check the display name.
+- Notes are from the current house page (no layers). A 2004 Moodie Davitt Report launch piece lists different accords
+  (lavender, thyme, bergamot, lemon, mandarin, nutmeg, cinnamon, pink pepper); they may describe the launch formula
+  and were not used.
+- Launch year (2004 per Moodie Davitt, one source) and perfumer not verified.

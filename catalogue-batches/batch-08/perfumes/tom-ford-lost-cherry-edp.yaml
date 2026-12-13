@@ -1,0 +1,121 @@
+id: tom-ford-lost-cherry-edp
+house: tom-ford
+name: Lost Cherry
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_cherry
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - nst_cherry_2018
+  - kafka_cherry_2018
+perfumer:
+  value: Louise Turner
+  status: verified
+  sources:
+  - bdj_cherry_2019
+  - cfb_cherry_2018
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cherry
+    display: Black Cherry Accord
+    status: verified
+    sources:
+    - tf_cherry
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - tf_cherry
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - tf_cherry
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - tf_cherry
+  - note: peru balsam
+    status: verified
+    sources:
+    - tf_cherry
+  - note: tonka bean
+    display: Roasted Tonka
+    status: verified
+    sources:
+    - tf_cherry
+  - note: sandalwood
+    status: verified
+    sources:
+    - tf_cherry
+  - note: vetiver
+    status: verified
+    sources:
+    - tf_cherry
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - tf_cherry
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_cherry:
+    kind: official
+    title: Lost Cherry Eau de Parfum — Tom Ford Beauty
+    url: https://www.tomfordbeauty.com/product/lost-cherry-eau-de-parfum
+    accessed: '2026-12-12'
+  nst_cherry_2018:
+    kind: press
+    title: Tom Ford Lost Cherry ~ new fragrance (Now Smell This, Sep 2018)
+    url: https://nstperfume.com/2018/09/05/tom-ford-lost-cherry-new-fragrance/
+    accessed: '2026-12-12'
+  kafka_cherry_2018:
+    kind: press
+    title: Tom Ford Lost Cherry (Kafkaesque, Nov 2018)
+    url: https://kafkaesqueblog.com/2018/11/14/tom-ford-lost-cherry/
+    accessed: '2026-12-12'
+  bdj_cherry_2019:
+    kind: press
+    title: 'Tom Ford Lost Cherry : Perfume Review (Bois de Jasmin, Feb 2019)'
+    url: https://boisdejasmin.com/2019/02/tom-ford-lost-cherry-perfume-review.html
+    accessed: '2026-12-12'
+  cfb_cherry_2018:
+    kind: press
+    title: Private Blend Tom Ford Lost Cherry (Louise Turner) Review (CaFleureBon, Nov 2018)
+    url: https://cafleurebon.com/private-blend-tom-ford-lost-cherry-louise-turner-review-innocence-experience-draw/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house's 'Griotte Sirup' key note is merged into cherry (same material); 'cherry liqueur accords' likewise.
+- Now Smell This relays an opening/heart/drydown order from launch marketing, but the current house page gives no
+  order, so unlayered.

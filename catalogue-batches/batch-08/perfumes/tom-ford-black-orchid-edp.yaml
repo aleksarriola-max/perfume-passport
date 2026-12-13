@@ -1,0 +1,111 @@
+id: tom-ford-black-orchid-edp
+house: tom-ford
+name: Black Orchid
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_orchid
+launch_year:
+  value: 2006
+  status: verified
+  sources:
+  - nst_orchid_2006
+  - bdj_orchid_2006
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: truffle
+    display: Black Truffle
+    status: verified
+    sources:
+    - tf_orchid
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - tf_orchid
+  - note: bergamot
+    status: verified
+    sources:
+    - tf_orchid
+  - note: bitter orange
+    status: verified
+    sources:
+    - tf_orchid
+  - note: orchid
+    display: Black Orchid
+    status: verified
+    sources:
+    - tf_orchid
+  - note: plum
+    display: Black Plum
+    status: verified
+    sources:
+    - tf_orchid
+  - note: rum
+    display: Rum Absolute
+    status: verified
+    sources:
+    - tf_orchid
+  - note: patchouli
+    status: verified
+    sources:
+    - tf_orchid
+  - note: vanilla
+    status: verified
+    sources:
+    - tf_orchid
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_orchid:
+    kind: official
+    title: Black Orchid Eau de Parfum — Tom Ford Beauty
+    url: https://www.tomfordbeauty.com/product/black-orchid-eau-de-parfum
+    accessed: '2026-12-12'
+  nst_orchid_2006:
+    kind: press
+    title: Tom Ford Black Orchid, Marc Jacobs Autumn Splash & more (Now Smell This, Jul 2006)
+    url: https://nstperfume.com/2006/07/28/tom-ford-black-orchid-marc-jacobs-autumn-splash-miller-harris-lair-de-rien-more/
+    accessed: '2026-12-12'
+  bdj_orchid_2006:
+    kind: press
+    title: 'Tom Ford Black Orchid : Fragrance Review (Bois de Jasmin, Nov 2006)'
+    url: https://boisdejasmin.com/?p=701
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes from the current house page (key notes plus bergamot, bitter orange and vanilla from its description). The
+  page says it opens with black truffle and ylang ylang but gives no further order, so unlayered.
+- The 2006 press pyramids (jasmine, gardenia, mandarin, lotus wood, incense, amber, sandalwood) differ from the
+  current house list and are not used; no source documents a reformulation.
+- 'Perfumer not verified: both press sources say only ''perfumers of Givaudan''; Bois de Jasmin tags Dave Apel and
+  Pierre Negrin, a single source.'

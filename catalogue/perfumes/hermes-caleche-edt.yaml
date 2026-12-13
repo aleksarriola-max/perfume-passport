@@ -1,0 +1,80 @@
+id: hermes-caleche-edt
+house: hermes
+name: Calèche
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - hermes_caleche
+launch_year:
+  value: 1961
+  status: verified
+  sources:
+  - hermes_caleche
+perfumer:
+  value: Guy Robert
+  status: verified
+  sources:
+  - hermes_caleche
+notes:
+  basis: unlayered
+  unlayered:
+  - note: aldehydes
+    status: verified
+    sources:
+    - hermes_caleche
+  - note: jasmine
+    status: verified
+    sources:
+    - hermes_caleche
+  - note: rose
+    status: verified
+    sources:
+    - hermes_caleche
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - hermes_caleche
+  - note: iris
+    status: verified
+    sources:
+    - hermes_caleche
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  hermes_caleche:
+    kind: official
+    title: Calèche Eau de toilette — Hermès (UK)
+    url: https://www.hermes.com/uk/en/product/caleche-eau-de-toilette-V107391V0/
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Hermès lists aldehyde, jasmine and rose as main raw materials; ylang-ylang and iris are named in the page's story
+  section as part of the composition. No top/heart/base given, so unlayered.
+- '''Citrus fruit'', ''woody'' and ''chypre accords'' on the same page are too generic to be notes. Year (1961)
+  and perfumer (Guy Robert) are stated by the house.'

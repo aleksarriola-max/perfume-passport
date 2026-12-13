@@ -1,0 +1,74 @@
+id: kenzo-flower-by-kenzo-edp
+house: kenzo
+name: Flower by Kenzo
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kz_flower
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pink pepper
+    status: verified
+    sources:
+    - kz_flower
+  - note: rose
+    display: Damascena Rose
+    status: verified
+    sources:
+    - kz_flower
+  - note: vanilla
+    status: verified
+    sources:
+    - kz_flower
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - kz_flower
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kz_flower:
+    kind: official
+    title: Flower by Kenzo Eau de Parfum — Kenzo Parfums
+    url: https://www.kenzoparfums.com/fr/en/fragrance/femme/flower-by-kenzo-femme/flower-by-kenzo-eau-de-parfum/K10100001.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Launch year and perfumer not verified: Bois de Jasmin gives 2000 and Alberto Morillas; an LVMH release on Poppy
+  Bouquet only implies the original is about twenty years older. A second explicit source is needed.'
+- The house sentence names pink pepper, then rose, then vanilla and white musk, but not as an explicit layered order,
+  so unlayered.
+- 'excluded_single_source: hawthorn, violet, cassia, opoponax (Bois de Jasmin only).'

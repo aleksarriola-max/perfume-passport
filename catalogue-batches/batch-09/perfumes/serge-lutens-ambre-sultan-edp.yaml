@@ -1,0 +1,127 @@
+id: serge-lutens-ambre-sultan-edp
+house: serge-lutens
+name: Ambre Sultan
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sl_ambre
+launch_year:
+  value: 1993
+  status: disputed
+  sources:
+  - nst_ambre_2012
+  other:
+    value: 2000
+    sources:
+    - shrine_ambre_2011
+perfumer:
+  value: Christopher Sheldrake
+  status: verified
+  sources:
+  - nst_ambre_2012
+  - bdj_ambre_2011
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vanilla
+    status: verified
+    sources:
+    - sl_ambre
+  - note: patchouli
+    status: verified
+    sources:
+    - sl_ambre
+  - note: coriander
+    status: verified
+    sources:
+    - nst_ambre_2012
+    - bdj_ambre_2011
+  - note: oregano
+    status: verified
+    sources:
+    - nst_ambre_2012
+    - bdj_ambre_2011
+  - note: bay
+    display: Bay Leaf
+    status: verified
+    sources:
+    - nst_ambre_2012
+    - bdj_ambre_2011
+  - note: myrtle
+    status: verified
+    sources:
+    - nst_ambre_2012
+    - bdj_ambre_2011
+  - note: angelica
+    display: Angelica Root
+    status: verified
+    sources:
+    - nst_ambre_2012
+    - bdj_ambre_2011
+  - note: sandalwood
+    status: verified
+    sources:
+    - nst_ambre_2012
+    - bdj_ambre_2011
+  - note: benzoin
+    status: verified
+    sources:
+    - nst_ambre_2012
+    - bdj_ambre_2011
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl_ambre:
+    kind: official
+    title: Ambre Sultan — Serge Lutens (US)
+    url: https://www.sergelutens.com/us/ambre-sultan.html
+    accessed: '2026-12-13'
+  nst_ambre_2012:
+    kind: press
+    title: 'Serge Lutens Ambre Sultan: fragrance review (Now Smell This, 19 Sep 2012)'
+    url: https://nstperfume.com/2012/09/19/serge-lutens-ambre-sultan-fragrance-review/
+    accessed: '2026-12-13'
+  bdj_ambre_2011:
+    kind: press
+    title: 'Serge Lutens Ambre Sultan: perfume review (Bois de Jasmin, Oct 2011)'
+    url: https://boisdejasmin.com/?p=163
+    accessed: '2026-12-13'
+  shrine_ambre_2011:
+    kind: press
+    title: 'Serge Lutens Ambre Sultan: fragrance review (Perfume Shrine, Mar 2011)'
+    url: https://perfumeshrine.blogspot.com/2011/03/serge-lutens-ambre-sultan-fragrance.html
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Serge Lutens names vanilla and patchouli; the other notes are named by both Now Smell This and Bois de Jasmin.
+  No layers anywhere, so unlayered.
+- '''Amber'' is left out: NST presents it as a heading made of sandalwood, patchouli, benzoin and vanilla, so it
+  isn''t a separate material.'
+- 'Launch year disputed: NST says 1993; Perfume Shrine says the scent was created in 2000. 1993 shown; a reviewer
+  should check (Bois de Jasmin gives no year).'

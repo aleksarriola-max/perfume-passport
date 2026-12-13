@@ -1,0 +1,65 @@
+id: kenzo-kenzo-homme-edt
+house: kenzo
+name: Kenzo Homme
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kz_homme
+launch_year:
+  status: not_verified
+perfumer:
+  value: Christian Matthieu
+  status: verified
+  sources:
+  - kz_homme
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pine
+    status: verified
+    sources:
+    - kz_homme
+  - note: sandalwood
+    status: verified
+    sources:
+    - kz_homme
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kz_homme:
+    kind: official
+    title: KENZO HOMME Eau de Toilette — Kenzo Parfums
+    url: https://www.kenzoparfums.com/fr/en/fragrance/homme/kenzo-homme/kenzo-homme-eau-de-toilette/K10200039.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only two verified notes. The house page names pine and sandalwood; ''sea sprays'' is a description, not
+  a material.'
+- 'Launch year not verified: the house calls it its original men''s Eau de Toilette (1991 by common account) but
+  gives no year, and no press source was found.'
+- Concentration taken from the product name on the house page; the page lists sizes only.

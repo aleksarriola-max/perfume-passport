@@ -1,0 +1,81 @@
+id: tom-ford-ombre-leather-edp
+house: tom-ford
+name: Ombré Leather
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_ombre
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cardamom
+    status: verified
+    sources:
+    - tf_ombre
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - tf_ombre
+  - note: leather
+    display: Black Leather
+    status: verified
+    sources:
+    - tf_ombre
+  - note: patchouli
+    status: verified
+    sources:
+    - tf_ombre
+  - note: vetiver
+    status: verified
+    sources:
+    - tf_ombre
+  - note: amber
+    status: verified
+    sources:
+    - tf_ombre
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_ombre:
+    kind: official
+    title: Ombré Leather Eau de Parfum — Tom Ford Beauty
+    url: https://www.tomfordbeauty.com/product/ombre-leather-eau-de-parfum
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Launch year not verified: Now Smell This (Jun 2018) reports the launch but says it may or may not be a reissue
+  of the limited 2016 Private Blend Ombré Leather 16; no second source settled it within the lookup budget.'
+- 'Perfumer not verified: Tom Ford names no one and Now Smell This credits no one.'
+- 'Excluded: ''White Moss'' (house key note) is not an identifiable single material, so it is left out rather than
+  mapped to oakmoss.'

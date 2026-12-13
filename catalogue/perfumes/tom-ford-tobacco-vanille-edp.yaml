@@ -1,0 +1,76 @@
+id: tom-ford-tobacco-vanille-edp
+house: tom-ford
+name: Tobacco Vanille
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_tobacco
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tobacco
+    display: Tobacco Leaf
+    status: verified
+    sources:
+    - tf_tobacco
+  - note: ginger
+    status: verified
+    sources:
+    - tf_tobacco
+  - note: tonka bean
+    status: verified
+    sources:
+    - tf_tobacco
+  - note: cocoa
+    status: verified
+    sources:
+    - tf_tobacco
+  - note: vanilla
+    status: verified
+    sources:
+    - tf_tobacco
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_tobacco:
+    kind: official
+    title: Tobacco Vanille Eau de Parfum — Tom Ford Beauty
+    url: https://www.tomfordbeauty.com/product/tobacco-vanille-eau-de-parfum
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Launch year not verified: only Now Smell This (Feb 2007, Private Blend launch post) dates it to March 2007; no
+  second independent source found within the lookup budget.'
+- 'Perfumer not verified: Tom Ford names no one and no press source found credits anyone (Olivier Gillotin is credited
+  only on excluded databases).'
+- 'Excluded as generic: ''spice notes'', ''fruit accord'', ''dry fruit accords'', ''sweet wood sap''. Tobacco flower
+  appears only in the 2007 Now Smell This list, not on the current house page.'

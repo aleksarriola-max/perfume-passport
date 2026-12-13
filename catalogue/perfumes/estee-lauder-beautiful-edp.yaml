@@ -1,0 +1,119 @@
+id: estee-lauder-beautiful-edp
+house: estee-lauder
+name: Beautiful
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - el_beautiful
+launch_year:
+  value: 1985
+  status: verified
+  sources:
+  - bdj_beautiful
+  - mentalfloss_80s
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - el_beautiful
+  - note: mandarin
+    status: verified
+    sources:
+    - el_beautiful
+  - note: lily
+    status: verified
+    sources:
+    - el_beautiful
+  - note: tuberose
+    status: verified
+    sources:
+    - el_beautiful
+  - note: marigold
+    status: verified
+    sources:
+    - el_beautiful
+  heart:
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - el_beautiful
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - el_beautiful
+  - note: jasmine
+    status: verified
+    sources:
+    - el_beautiful
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - el_beautiful
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - el_beautiful
+  - note: vetiver
+    status: verified
+    sources:
+    - el_beautiful
+  - note: amber
+    status: verified
+    sources:
+    - el_beautiful
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  el_beautiful:
+    kind: official
+    title: Beautiful Eau de Parfum Spray — Estée Lauder (US)
+    url: https://www.esteelauder.com/product/9780/2116/product-catalog/fragrance/fragrance-collections/beautiful/beautiful/eau-de-parfum-spray
+    accessed: '2026-12-13'
+  bdj_beautiful:
+    kind: press
+    title: 'Estée Lauder Beautiful: fragrance review (Bois de Jasmin)'
+    url: https://boisdejasmin.com/?p=650
+    accessed: '2026-12-13'
+  mentalfloss_80s:
+    kind: press
+    title: 11 iconic perfumes of the '80s (Mental Floss)
+    url: https://www.mentalfloss.com/culture/fashion-beauty/11-iconic-perfumes-80s
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are Estée Lauder's own Top / Middle / Base labels.
+- 'Perfumer not verified: the house credits only Evelyn Lauder''s vision, and neither press source read names a
+  perfumer.'

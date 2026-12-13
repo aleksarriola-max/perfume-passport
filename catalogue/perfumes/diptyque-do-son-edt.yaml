@@ -1,0 +1,101 @@
+id: diptyque-do-son-edt
+house: diptyque
+name: Do Son
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dip_doson
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+  - nst_doson_2005
+  - bdj_doson_2005
+perfumer:
+  value: Fabrice Pellegrin
+  status: verified
+  sources:
+  - nst_doson_2005
+  - bdj_doson_2005
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tuberose
+    status: verified
+    sources:
+    - dip_doson
+  - note: orange blossom
+    status: verified
+    sources:
+    - dip_doson
+  - note: jasmine
+    status: verified
+    sources:
+    - dip_doson
+  - note: rose
+    status: verified
+    sources:
+    - nst_doson_2005
+    - bdj_doson_2005
+  - note: iris
+    status: verified
+    sources:
+    - nst_doson_2005
+    - bdj_doson_2005
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - nst_doson_2005
+    - bdj_doson_2005
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dip_doson:
+    kind: official
+    title: Do Son Eau de toilette — Diptyque
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-toilette-do-son-doson100v2
+    accessed: '2026-12-12'
+  nst_doson_2005:
+    kind: press
+    title: Diptyque Do Son perfume review (Now Smell This, Nov 2005)
+    url: https://nstperfume.com/2005/11/07/diptyque-do-son-perfume-review/
+    accessed: '2026-12-12'
+  bdj_doson_2005:
+    kind: press
+    title: Diptyque Do Son review (Bois de Jasmin, Sep 2005)
+    url: https://boisdejasmin.com/?p=1083
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Tuberose, orange blossom and jasmine from the house page; its 'Marine accord' is generic and excluded. Rose, iris
+  and white musk are named by both Now Smell This and Bois de Jasmin (2005 launch lists); the current house list
+  does not contradict them.
+- 'excluded_single_source: orange tree leaves, benzoin (Now Smell This only); daffodil (Bois de Jasmin only). Ylang-ylang
+  appears in the house story about a market, not as a note.'

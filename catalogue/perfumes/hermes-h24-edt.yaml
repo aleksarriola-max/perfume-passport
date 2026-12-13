@@ -1,0 +1,89 @@
+id: hermes-h24-edt
+house: hermes
+name: H24
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - hermes_h24
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - nst_h24_2021
+  - wallpaper_h24_2021
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - hermes_h24
+notes:
+  basis: unlayered
+  unlayered:
+  - note: clary sage
+    status: verified
+    sources:
+    - hermes_h24
+  - note: narcissus
+    status: verified
+    sources:
+    - hermes_h24
+  - note: rosewood
+    status: verified
+    sources:
+    - hermes_h24
+  - note: sclarene
+    status: verified
+    sources:
+    - hermes_h24
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  hermes_h24:
+    kind: official
+    title: H24 Eau de toilette — Hermès (UK)
+    url: https://www.hermes.com/uk/en/product/h24-eau-de-toilette-V101561V0/
+    accessed: '2026-12-12'
+  nst_h24_2021:
+    kind: press
+    title: Hermès H24 ~ new fragrance (Now Smell This, 30 Jan 2021)
+    url: https://nstperfume.com/2021/01/30/hermes-h24-new-fragrance
+    accessed: '2026-12-13'
+  wallpaper_h24_2021:
+    kind: press
+    title: Hermès debuts its first men's fragrance in 15 years (Wallpaper, 25 Feb 2021)
+    url: https://wallpaper.com/beauty-grooming/hermes-debuts-first-mens-fragrance-in-15-years
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Hermès names clary sage, narcissus, rosewood and sclarene as the main raw materials, with no top/heart/base, so
+  unlayered. Perfumer Christine Nagel is named on the same page; Now Smell This names the same four materials.
+- 'Launch year 2021: Now Smell This (30 Jan 2021) says it launches in February; Wallpaper covers the debut on 25
+  Feb 2021. The house page gives no year.'
+- Sclarene is a synthetic aroma material that Hermès calls warm and metallic; mapped amber/woody in the batch vocabulary.

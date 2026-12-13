@@ -1,0 +1,110 @@
+id: estee-lauder-white-linen-edp
+house: estee-lauder
+name: White Linen
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - el_white_linen
+launch_year:
+  value: 1978
+  status: verified
+  sources:
+  - bdj_white_linen_2012
+  - nst_white_linen_2018
+perfumer:
+  value: Sophia Grojsman
+  status: verified
+  sources:
+  - bdj_white_linen_2012
+  - nst_white_linen_2018
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Damask Rose
+    status: verified
+    sources:
+    - el_white_linen
+  - note: jasmine
+    status: verified
+    sources:
+    - el_white_linen
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - el_white_linen
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - el_white_linen
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - el_white_linen
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - el_white_linen
+  - note: moss
+    status: verified
+    sources:
+    - el_white_linen
+  - note: amber
+    status: verified
+    sources:
+    - el_white_linen
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  el_white_linen:
+    kind: official
+    title: White Linen Eau de Parfum Spray — Estée Lauder (US)
+    url: https://www.esteelauder.com/product/571/1992/product-catalog/fragrance/white-linen/eau-de-parfum-spray
+    accessed: '2026-12-13'
+  bdj_white_linen_2012:
+    kind: press
+    title: 'Estée Lauder White Linen: fragrance review (Bois de Jasmin, Nov 2012)'
+    url: https://boisdejasmin.com/2012/11/estee-lauder-white-linen-fragrance-review.html
+    accessed: '2026-12-13'
+  nst_white_linen_2018:
+    kind: press
+    title: 'Estée Lauder White Linen: fragrance review (Now Smell This, 12 Mar 2018)'
+    url: https://nstperfume.com/2018/03/12/estee-lauder-white-linen-fragrance-review/
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are Estée Lauder's own Top / Middle / Base labels. 'Moss' is recorded as oakmoss (as batch 04 did for Kouros)
+  and 'Orris' as iris; please confirm.
+- Estée Lauder also sells a 'White Linen Legacy' Eau de Parfum in its Legacy Collection; this passport follows the
+  page titled plain 'White Linen'. Check that the two are not the same product renamed.
+- The '1992' in the house URL is a category number, not a year.

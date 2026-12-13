@@ -1,0 +1,85 @@
+id: givenchy-ange-ou-demon-edp
+house: givenchy
+name: Ange ou Démon
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_ange
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: thyme
+    display: White Thyme
+    status: verified
+    sources:
+    - giv_ange
+  - note: mandarin
+    status: verified
+    sources:
+    - giv_ange
+  - note: saffron
+    status: verified
+    sources:
+    - giv_ange
+  heart:
+  - note: lily
+    status: verified
+    sources:
+    - giv_ange
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - giv_ange
+  base:
+  - note: oak
+    display: Oakwood
+    status: verified
+    sources:
+    - giv_ange
+  - note: tonka bean
+    status: verified
+    sources:
+    - giv_ange
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_ange:
+    kind: official
+    title: Ange ou Démon Eau de Parfum — Givenchy Beauty
+    url: https://www.givenchybeauty.com/us/p/ange-ou-demon-P037296.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Launch year and perfumer not verified: only Now Smell This (Jun 2006) was found; it gives an August 2006 launch
+  and credits Olivier Cresp and Jean-Pierre Bethouart (Firmenich). A second independent source is needed.'
+- The US product page showed the item out of stock at the time of access; it is still listed by the house.
+- Now Smell This's 2006 list adds orchid, vanilla and rosewood, which the current house pyramid does not name; excluded.

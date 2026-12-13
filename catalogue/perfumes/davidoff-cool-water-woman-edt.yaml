@@ -1,0 +1,88 @@
+id: davidoff-cool-water-woman-edt
+house: davidoff
+name: Cool Water Woman
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - davidoff_cw
+launch_year:
+  value: 1996
+  status: disputed
+  sources:
+  - pi_davidoff
+  other:
+    value: 1997
+    sources:
+    - wiki_cool_water
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: melon
+    status: verified
+    sources:
+    - davidoff_cw
+  - note: pineapple
+    status: verified
+    sources:
+    - davidoff_cw
+  - note: blackcurrant
+    status: verified
+    sources:
+    - davidoff_cw
+  - note: lily of the valley
+    status: verified
+    sources:
+    - davidoff_cw
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  davidoff_cw:
+    kind: official
+    title: Cool Water — Zino Davidoff (Cool Water Eau de Toilette woman section)
+    url: https://www.zinodavidoff.com/cs/node/346
+    accessed: '2026-12-13'
+  pi_davidoff:
+    kind: reference
+    title: Davidoff — Perfume Intelligence encyclopaedia
+    url: https://perfumeintelligence.co.uk/library/perfume/d/houses/davidoff.htm
+    accessed: '2026-12-13'
+  wiki_cool_water:
+    kind: reference
+    title: Cool Water (perfume) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Cool_Water_(perfume)
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Davidoff names melon, pineapple and blackcurrant, a lily of the valley heart and a base of 'woods' (too generic
+  to be a note). Only the heart is positioned, so unlayered.
+- 'Launch year disputed: Perfume Intelligence gives 1996; Wikipedia gives 1997, citing a beautyste.com review. 1996
+  shown.'
+- 'Perfumer not verified: Perfume Intelligence credits Pierre Bourdon (one reference source only).'

@@ -1,0 +1,64 @@
+id: kenzo-l-eau-kenzo-pour-homme-edt
+house: kenzo
+name: L'Eau Kenzo Pour Homme
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kz_leau
+launch_year:
+  status: not_verified
+perfumer:
+  value: Olivier Cresp
+  status: verified
+  sources:
+  - kz_leau
+notes:
+  basis: unlayered
+  unlayered:
+  - note: yuzu
+    status: verified
+    sources:
+    - kz_leau
+  - note: lotus
+    display: Lotus leaf
+    status: verified
+    sources:
+    - kz_leau
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kz_leau:
+    kind: official
+    title: L'Eau Kenzo pour Homme — Kenzo Parfums
+    url: https://www.kenzoparfums.com/fr/en/fragrance/homme/l-eau-kenzo-homme/l-eau-kenzo-pour-homme/K10200040.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only two verified notes. The house names yuzu and a lotus leaf over a woody base; ''aquatic'', ''citrus'',
+  ''flowers'', ''fruits'' and ''woody base'' are generic.'
+- Lotus leaf is recorded as the note lotus with a display variant; a reviewer may prefer a separate note.
+- 'Launch year not verified: no source found within the lookup budget.'

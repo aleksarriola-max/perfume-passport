@@ -1,0 +1,116 @@
+id: maison-margiela-replica-jazz-club-edt
+house: maison-margiela
+name: Replica Jazz Club
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mm_jazz
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - nst_replica_2013
+  - fashionbeans_jazz_2013
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Pepper Essence
+    status: verified
+    sources:
+    - mm_jazz
+  - note: lemon
+    display: Primofiore Lemon Oil
+    status: verified
+    sources:
+    - mm_jazz
+  - note: neroli
+    display: Neroli Oil
+    status: verified
+    sources:
+    - mm_jazz
+  heart:
+  - note: rum
+    display: Rum Absolute
+    status: verified
+    sources:
+    - mm_jazz
+  - note: clary sage
+    display: Clary Sage Oil
+    status: verified
+    sources:
+    - mm_jazz
+  - note: vetiver
+    display: Java Vetiver Oil
+    status: verified
+    sources:
+    - mm_jazz
+  base:
+  - note: styrax
+    display: Styrax Resin
+    status: verified
+    sources:
+    - mm_jazz
+  - note: tobacco
+    display: Tobacco Leaf Absolute
+    status: verified
+    sources:
+    - mm_jazz
+  - note: vanilla
+    display: Vanilla Bean CO2
+    status: verified
+    sources:
+    - mm_jazz
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_jazz:
+    kind: official
+    title: Replica Jazz Club eau de toilette — Maison Margiela
+    url: https://www.maisonmargiela.com/wx/replica-jazz-club-eau-de-toilette-S33YX0016S10930.html
+    accessed: '2026-12-13'
+  nst_replica_2013:
+    kind: press
+    title: Maison Martin Margiela Replica Jazz Club, Lazy Sunday Morning & Promenade in the Gardens ~ new fragrances
+      (Now Smell This, 11 Sep 2013)
+    url: https://nstperfume.com/2013/09/11/maison-martin-margiela-replica-jazz-club-lazy-sunday-morning-promenade-in-the-gardens-new-fragrances/
+    accessed: '2026-12-13'
+  fashionbeans_jazz_2013:
+    kind: press
+    title: Maison Martin Margiela Replica Jazz Club EDT (FashionBeans, 20 Nov 2013)
+    url: https://www.fashionbeans.com/2013/maison-martin-margiela-replica-jazz-club-edt/
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are the house's own Top / Middle / Base specification.
+- 'Launch year 2013: NST (Sep 2013) announces an October launch; FashionBeans introduces it in Nov 2013. Perfumer
+  not verified: no source read names one. NST''s 2013 list also has leather, which the current house pyramid does
+  not.'

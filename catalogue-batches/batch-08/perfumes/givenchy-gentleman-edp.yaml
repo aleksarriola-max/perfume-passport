@@ -1,0 +1,87 @@
+id: givenchy-gentleman-edp
+house: givenchy
+name: Gentleman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_gent
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pepper
+    status: verified
+    sources:
+    - giv_gent
+  - note: lavender
+    status: verified
+    sources:
+    - giv_gent
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - giv_gent
+  - note: peru balsam
+    display: Peru Balm
+    status: verified
+    sources:
+    - giv_gent
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - giv_gent
+  - note: vanilla
+    display: Black Vanilla
+    status: verified
+    sources:
+    - giv_gent
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_gent:
+    kind: official
+    title: Gentleman Givenchy Eau de Parfum — Givenchy Beauty
+    url: https://www.givenchybeauty.com/us/p/gentleman-givenchy-P011120.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Pyramid as labelled by Givenchy. Its description also says 'black pepper' but the pyramid says only 'Pepper',
+  so the plain note pepper is used.
+- 'The house page is inconsistent on the balsam: the pyramid says Peru balm, its ingredient section says Tolu balm.
+  Peru balsam is kept as the pyramid states; a reviewer may want to recheck.'
+- 'Launch year and perfumer not verified: Givenchy''s page gives neither, and no Now Smell This / Bois de Jasmin
+  style source was found within the lookup budget. This is the Gentleman Givenchy Eau de Parfum (the 2017 Gentleman
+  Givenchy line), not the 1974 Gentleman; which year counts as ''original'' needs a ruling.'

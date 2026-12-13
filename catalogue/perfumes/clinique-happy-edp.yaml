@@ -1,0 +1,101 @@
+id: clinique-happy-edp
+house: clinique
+name: Happy
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - cl_happy
+launch_year:
+  value: 1997
+  status: verified
+  sources:
+  - cfb_happy
+  - vogue_happy
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    display: Ruby red grapefruit
+    status: verified
+    sources:
+    - cl_happy
+  - note: mandarin
+    status: verified
+    sources:
+    - cl_happy
+  - note: bergamot
+    status: verified
+    sources:
+    - cl_happy
+  heart:
+  - note: stephanotis
+    display: Hawaiian wedding flower
+    status: verified
+    sources:
+    - cl_happy
+  - note: orchid
+    display: Morning dew orchid
+    status: verified
+    sources:
+    - cl_happy
+  base:
+  - note: mimosa
+    status: verified
+    sources:
+    - cl_happy
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cl_happy:
+    kind: official
+    title: Clinique Happy Eau de Parfum Spray — Clinique
+    url: https://www.clinique.com/product/1579/5188/fragrance/clinique-happy/clinique-happy-eau-de-parfum-spray
+    accessed: '2026-12-12'
+  cfb_happy:
+    kind: press
+    title: 'CaFleureBon Saturday Night Classics: Clinique Happy (1997)'
+    url: https://cafleurebon.com/cafleurebon-saturday-night-classics-clinique-happy-rodrigo-flores-roux-jean-claude-delville-1997/
+    accessed: '2026-12-12'
+  vogue_happy:
+    kind: press
+    title: How Clinique Happy Engineered My Happiness (Vogue, via Yahoo Lifestyle)
+    url: https://www.yahoo.com/lifestyle/clinique-happy-engineered-happiness-210000787.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Id changed from clinique-happy-edt: Clinique sells women''s Happy only as an Eau de Parfum Spray; the only EDT
+  on its page is Happy For Men.'
+- '''Hawaiian wedding flower'' is mapped to stephanotis (the plant''s common name); ''transparent wood accord''
+  is generic and excluded.'
+- 'Perfumer not verified: CaFleureBon credits Rodrigo Flores-Roux and Jean-Claude Delville; the Vogue piece names
+  no perfumer; Clinique names no one.'
+- 'excluded_single_source: laurel, boysenberry blossom, melati, crinum lily, magnolia (CaFleureBon''s 1997 pyramid
+  only).'

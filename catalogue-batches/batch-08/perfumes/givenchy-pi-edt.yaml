@@ -1,0 +1,74 @@
+id: givenchy-pi-edt
+house: givenchy
+name: Pi
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - giv_pi
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - giv_pi
+  - note: pine
+    display: Pine needle
+    status: verified
+    sources:
+    - giv_pi
+  base:
+  - note: ironwood
+    status: verified
+    sources:
+    - giv_pi
+  - note: benzoin
+    display: Benzoin Crystals
+    status: verified
+    sources:
+    - giv_pi
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_pi:
+    kind: official
+    title: PI Eau de Toilette — Givenchy Beauty
+    url: https://www.givenchybeauty.com/us/p/pi-F10100063.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Pyramid as labelled by Givenchy. Its only heart note, 'Infinium', is a house name, not an identifiable material,
+  so it is excluded and the heart is empty.
+- 'Launch year and perfumer not verified: Givenchy gives neither, and only blogs and databases were found within
+  the lookup budget.'
+- The US product page showed the item out of stock at the time of access; it is still listed by the house.

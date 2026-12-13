@@ -1,0 +1,62 @@
+id: cartier-pasha-de-cartier-edt
+house: cartier
+name: Pasha de Cartier
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_pasha
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    status: verified
+    sources:
+    - cartier_pasha
+  - note: patchouli
+    status: verified
+    sources:
+    - cartier_pasha
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_pasha:
+    kind: official
+    title: Pasha de Cartier Eau de Toilette (ref. 65100035) — Cartier International
+    url: https://int.cartier.com/en/collections/gifts/inspiration/a-perfume--an-emotion/65100035-pasha-de-cartier.html
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'FAILS 5.1: only 2 verified notes. Cartier names lavender and patchouli in a fougère accord, nothing else.'
+- 'Launch year (commonly 1992) and perfumer not verified: no press or reference source outside banned databases
+  and retailers was found within the lookup budget.'

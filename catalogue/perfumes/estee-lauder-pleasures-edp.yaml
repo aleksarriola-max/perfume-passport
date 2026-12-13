@@ -1,0 +1,107 @@
+id: estee-lauder-pleasures-edp
+house: estee-lauder
+name: Pleasures
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - el_pleasures
+launch_year:
+  value: 1995
+  status: verified
+  sources:
+  - el_pleasures
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily
+    display: White Lily
+    status: verified
+    sources:
+    - el_pleasures
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - el_pleasures
+  heart:
+  - note: lilac
+    display: Black Lilac
+    status: verified
+    sources:
+    - el_pleasures
+  - note: peony
+    display: White Peony
+    status: verified
+    sources:
+    - el_pleasures
+  - note: karo karounde
+    display: Karo-Karounde Blossoms
+    status: verified
+    sources:
+    - el_pleasures
+  - note: pink pepper
+    display: Baie Rose
+    status: verified
+    sources:
+    - el_pleasures
+  - note: rose
+    display: Pink Rose
+    status: verified
+    sources:
+    - el_pleasures
+  - note: jasmine
+    status: verified
+    sources:
+    - el_pleasures
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - el_pleasures
+  - note: patchouli
+    status: verified
+    sources:
+    - el_pleasures
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  el_pleasures:
+    kind: official
+    title: Estée Lauder Pleasures Eau de Parfum Spray — Estée Lauder (US)
+    url: https://www.esteelauder.com/product/12853/2094
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are Estée Lauder's own Top / Middle / Base labels. 'Green Accents' (top) names no material and is left
+  out.
+- '''Baie Rose'' is recorded as pink pepper with the house''s wording as display. Year 1995 is stated on the house
+  page (''Created in 1995'').'
+- 'Perfumer not verified: the house names none and press was not searched within the lookup budget.'

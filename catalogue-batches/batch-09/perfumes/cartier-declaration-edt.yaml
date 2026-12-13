@@ -1,0 +1,108 @@
+id: cartier-declaration-edt
+house: cartier
+name: Déclaration
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_declaration
+launch_year:
+  value: 1998
+  status: verified
+  sources:
+  - bdj_declaration
+  - nst_declaration_2012
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - bdj_declaration
+  - nst_declaration_2012
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    status: verified
+    sources:
+    - cartier_declaration
+  - note: cardamom
+    status: verified
+    sources:
+    - cartier_declaration
+  - note: bergamot
+    status: verified
+    sources:
+    - bdj_declaration
+    - nst_declaration_2012
+  - note: bitter orange
+    status: verified
+    sources:
+    - bdj_declaration
+    - nst_declaration_2012
+  - note: birch
+    status: verified
+    sources:
+    - bdj_declaration
+    - nst_declaration_2012
+  - note: artemisia
+    status: verified
+    sources:
+    - bdj_declaration
+    - nst_declaration_2012
+  - note: vetiver
+    status: verified
+    sources:
+    - bdj_declaration
+    - nst_declaration_2012
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_declaration:
+    kind: official
+    title: Déclaration Eau de Toilette — Cartier (UK)
+    url: https://www.cartier.com/en-gb/fragrances/fragrances/declaration/declaration-CR66100032
+    accessed: '2026-12-13'
+  bdj_declaration:
+    kind: press
+    title: 'Cartier Declaration: perfume review (Bois de Jasmin, Feb 2006)'
+    url: https://boisdejasmin.com/2006/02/declaration_by_.html
+    accessed: '2026-12-13'
+  nst_declaration_2012:
+    kind: press
+    title: 'Cartier Déclaration three ways: Eau de Toilette, Essence and Cologne (Now Smell This, 5 Sep 2012)'
+    url: https://nstperfume.com/2012/09/05/cartier-declaration-three-ways-eau-de-toilette-essence-and-cologne-fragrance-reviews/
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Cartier's page names cedar and cardamom only; the other five notes appear in both Bois de Jasmin and Now Smell
+  This. No source labels layers, so unlayered.
+- 'excluded_single_source: juniper and oakmoss (Now Smell This only); musk and cumin (Bois de Jasmin only). The
+  INCI list on Cartier''s page was ignored.'
+- Both press sources are from 2006 and 2012; no reformulation is documented, but the lists may describe an older
+  batch.
