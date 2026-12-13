@@ -1,0 +1,76 @@
+id: byredo-gypsy-water-edp
+house: byredo
+name: Gypsy Water
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - nst_gypsy_2017
+  - bazaarsg_byredo_2023
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - nst_gypsy_2017
+    - bazaarsg_byredo_2023
+  - note: olibanum
+    display: Incense
+    status: verified
+    sources:
+    - nst_gypsy_2017
+    - bazaarsg_byredo_2023
+  - note: sandalwood
+    status: verified
+    sources:
+    - nst_gypsy_2017
+    - bazaarsg_byredo_2023
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_gypsy_2017:
+    kind: press
+    title: Byredo Gypsy Water fragrance review (Now Smell This, Oct 2017)
+    url: https://nstperfume.com/2017/10/02/byredo-gypsy-water-fragrance-review/
+    accessed: '2026-12-12'
+  bazaarsg_byredo_2023:
+    kind: press
+    title: The 11 Best Byredo Perfumes (Harper's Bazaar Singapore, Oct 2023)
+    url: https://www.harpersbazaar.com.sg/beauty/best-byredo-perfumes
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only three verified notes. byredo.com blocks automated reading (robots), and only two press sources were found.'
+- 'excluded_single_source: juniper berries, lemon, pepper, orris, pine needle, amber, vanilla (Now Smell This only).'
+- 'Launch year 2008 and perfumer Jérôme Epinette come from Now Smell This only, so both are not_verified.'
+- '"Incense" is recorded as olibanum; reviewer may prefer a separate incense note.'

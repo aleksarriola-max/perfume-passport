@@ -1,0 +1,84 @@
+id: gucci-flora-gorgeous-gardenia-edp
+house: gucci
+name: Flora Gorgeous Gardenia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - happi_ffgg_2021
+  - nst_lemming_2021
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gardenia
+    display: White Gardenia
+    status: verified
+    sources: &all
+    - happi_ffgg_2021
+    - nst_lemming_2021
+    - moodie_ffgg
+  - note: jasmine
+    display: Jasmine Grandiflorum Absolute
+    status: verified
+    sources: *all
+  - note: pear blossom
+    display: Pear Blossom Accord
+    status: verified
+    sources: *all
+  - note: brown sugar
+    display: Brown Sugar Accord
+    status: verified
+    sources: *all
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  happi_ffgg_2021:
+    kind: press
+    title: Gucci relaunches Flora Gorgeous Gardenia with a campaign featuring Miley Cyrus (Happi, Jul 2021)
+    url: https://www.happi.com/contents/view_breaking-news/2021-07-28/gucci-relaunches-flora-gorgeous-gardenia-with-a-campaign-featuring-miley-cyrus/
+    accessed: '2026-12-12'
+  nst_lemming_2021:
+    kind: press
+    title: The Daily Lemming (Now Smell This, Jul 2021)
+    url: https://nstperfume.com/2021/07/29/the-daily-lemming-1105/
+    accessed: '2026-12-12'
+  moodie_ffgg:
+    kind: press
+    title: 'Coty unveils Gucci Flora Gorgeous Gardenia Eau de Parfum (The Moodie Davitt Report)'
+    url: https://moodiedavittreport.com/?p=392397
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'No gucci.com or Coty product page found; all fields rest on press. The three sources repeat the same four materials (they likely share one press kit, but they are separate publications).'
+- 'Launch year not_verified: the EDP launched in August 2021 (Happi, NST), but Happi calls it a more concentrated version of an earlier Flora Gorgeous Gardenia EDT, and under rule 9 the year should be that original''s; no source for the EDT''s year was read.'
+- 'Perfumer: no source read names one; not_verified.'
+- 'Pear blossom is kept separate from pear (a blossom accord, not the fruit).'

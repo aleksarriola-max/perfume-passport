@@ -1,0 +1,101 @@
+id: kayali-vanilla-28-edp
+house: kayali
+name: Vanilla 28
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - zoe_vanilla28_2022
+  - nylon_vanilla28_2026
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - zoe_vanilla28_2022
+  - nylon_vanilla28_2026
+perfumer:
+  value: Gabriela Chelariu
+  status: verified
+  sources:
+  - kayali_vanilla28
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orchid
+    display: Vanilla Orchid
+    status: verified
+    sources: &k
+    - kayali_vanilla28
+  - note: jasmine
+    display: Creamy Jasmine
+    status: verified
+    sources: *k
+  - note: vanilla
+    display: Vanilla Infusion, Vanilla Surabsolute
+    status: verified
+    sources: *k
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources: *k
+  - note: brown sugar
+    status: verified
+    sources: *k
+  - note: musk
+    status: verified
+    sources: *k
+  - note: patchouli
+    status: verified
+    sources: *k
+  - note: amber
+    status: verified
+    sources: *k
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kayali_vanilla28:
+    kind: official
+    title: Vanilla | 28 — Kayali
+    url: https://kayali.com/products/vanilla-28
+    accessed: '2026-12-12'
+  zoe_vanilla28_2022:
+    kind: press
+    title: Kayali Vanilla 28 (The Zoe Report, Mar 2022)
+    url: https://www.thezoereport.com/beauty/kayali-vanilla-28-popular-vanilla-fragrance
+    accessed: '2026-12-12'
+  nylon_vanilla28_2026:
+    kind: press
+    title: Kayali Vanilla 28 (Nylon, Aug 2026)
+    url: https://www.nylon.com/beauty/kayali-vanilla28
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Unlayered: the house page shows three unlabelled groups (vanilla orchid, jasmine / vanilla infusion, vanilla surabsolute, tonka / brown sugar, musk, patchouli, amber); the order suggests top/heart/base but the house does not say so, so no layers were inferred.'
+- 'Concentration is not stated on the house page; it rests on The Zoe Report (text) and Nylon (link text naming "Vanilla | 28 Eau de Parfum").'
+- 'Two vanilla materials are merged into one vanilla note; the orchid is "vanilla orchid", recorded as orchid.'
+- 'House country left blank: not checked.'

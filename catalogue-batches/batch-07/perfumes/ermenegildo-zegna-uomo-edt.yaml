@@ -1,0 +1,81 @@
+id: ermenegildo-zegna-uomo-edt
+house: ermenegildo-zegna
+name: Uomo
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - nst_zegna_uomo_2013
+  - shortlist_zegna_uomo_2013
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - nst_zegna_uomo_2013
+  - shortlist_zegna_uomo_2013
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - nst_zegna_uomo_2013
+  - shortlist_zegna_uomo_2013
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &both
+    - nst_zegna_uomo_2013
+    - shortlist_zegna_uomo_2013
+  - note: violet leaf
+    display: Violettyne
+    status: verified
+    sources: *both
+  - note: vetiver
+    status: verified
+    sources: *both
+  - note: cedar
+    status: verified
+    sources: *both
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_zegna_uomo_2013:
+    kind: press
+    title: Zegna Uomo by Ermenegildo Zegna ~ new fragrance (Now Smell This, Feb 2013)
+    url: https://nstperfume.com/2013/02/06/zegna-uomo-by-ermenegildo-zegna-new-fragrance
+    accessed: '2026-12-12'
+  shortlist_zegna_uomo_2013:
+    kind: press
+    title: The New Scent From Zegna (ShortList, May 2013)
+    url: https://www.shortlist.com/news/the-new-scent-from-zegna
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'No house page found: zegna.com currently lists only the Essenze line, so this may be discontinued at the house; retailers still sell it. Reviewer: confirm it is still a current product.'
+- 'Violettyne is a captive molecule both sources describe as a stand-in for violet leaf absolute; recorded as violet leaf with display "Violettyne".'

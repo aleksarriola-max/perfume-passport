@@ -1,0 +1,92 @@
+id: burberry-hero-edt
+house: burberry
+name: "Hero"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - burberry_hero
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - nst_hero_2021
+  - gci_hero_2021
+perfumer:
+  value: "Aurélien Guichard"
+  status: verified
+  sources:
+  - nst_hero_2021
+  - vmag_hero_2021
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "cedar"
+    display: "Cedarwood Oils"
+    status: verified
+    sources:
+    - burberry_hero
+  - note: "juniper"
+    status: verified
+    sources:
+    - burberry_hero
+  - note: "black pepper"
+    status: verified
+    sources:
+    - burberry_hero
+  - note: "bergamot"
+    status: verified
+    sources:
+    - burberry_hero
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  burberry_hero:
+    kind: official
+    title: "Burberry Hero Eau de Toilette — Burberry (Belgium)"
+    url: https://be.burberry.com/prod-40818661/
+    accessed: '2026-12-13'
+  nst_hero_2021:
+    kind: press
+    title: "Burberry Hero ~ new fragrance (Now Smell This, Jul 2021)"
+    url: https://nstperfume.com/2021/07/27/burberry-hero-new-fragrance/
+    accessed: '2026-12-13'
+  gci_hero_2021:
+    kind: press
+    title: "Burberry Reveals Latest Fragrance for Men (GCI Magazine, Jul 2021)"
+    url: https://www.gcimagazine.com/consumers-markets/news/21877600/burberry-reveals-latest-fragrance-for-men
+    accessed: '2026-12-13'
+  vmag_hero_2021:
+    kind: press
+    title: "Burberry reveals new fragrance for men, Burberry Hero, starring Adam Driver (V Magazine, Jul 2021)"
+    url: https://vmagazine.com/article/burberry-reveals-new-fragrance-for-men-burberry-hero-starring-adam-driver/
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "The house page gives the notes in an order but labels no layers. Now Smell This places bergamot, juniper and black pepper at the top, a single source, so the passport is unlayered."
+- "Perfumer: Now Smell This (in an update) and V Magazine both credit Aurélien Guichard."

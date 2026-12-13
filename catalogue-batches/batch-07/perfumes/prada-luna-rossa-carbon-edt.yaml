@@ -1,0 +1,94 @@
+id: prada-luna-rossa-carbon-edt
+house: prada
+name: Luna Rossa Carbon
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - pradabeauty_lrc
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - pradabeauty_lrc
+perfumer:
+  value: Daniela Andrier
+  status: verified
+  sources:
+  - pradabeauty_lrc
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    status: verified
+    sources:
+    - pradabeauty_lrc
+  - note: geranium
+    status: verified
+    sources:
+    - pradabeauty_lrc
+  - note: ambroxan
+    status: verified
+    sources:
+    - pradabeauty_lrc
+  - note: bergamot
+    display: Italian Bergamot Leaf
+    status: verified
+    sources:
+    - nst_lrc_2017
+    - openers_lrc_2017
+  - note: patchouli
+    status: verified
+    sources:
+    - nst_lrc_2017
+    - openers_lrc_2017
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pradabeauty_lrc:
+    kind: official
+    title: Luna Rossa Carbon Eau de Toilette — Prada Beauty
+    url: https://www.prada-beauty.com/fragrance/luna-rossa/luna-rossa-carbon-eau-de-toilette/MPL01367.html
+    accessed: '2026-12-12'
+  nst_lrc_2017:
+    kind: press
+    title: Prada Luna Rossa Carbon ~ new fragrance (Now Smell This, Feb 2017)
+    url: https://nstperfume.com/2017/02/11/prada-luna-rossa-carbon-new-fragrance/
+    accessed: '2026-12-12'
+  openers_lrc_2017:
+    kind: press
+    title: Prada Luna Rossa Carbon (openers, May 2017)
+    url: https://openers.jp/en/newsboard/newsboard_beauty/jWdGok9z
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'D-011: the house labels a three-note pyramid (top lavender, heart geranium, base ambroxan), fewer than four, so all notes go in one unlayered list. "Mineral" in the house key notes names no material.'
+- 'Bergamot and patchouli come from two press sources (NST lists bergamot; openers says Italian bergamot leaf).'
+- 'excluded_single_source: pepper (openers only).'
+- 'House names the perfumer as Daniela Roche-Andrier; recorded as Daniela Andrier, the name used elsewhere in the catalogue.'

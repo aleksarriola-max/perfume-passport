@@ -1,0 +1,93 @@
+id: chloe-chloe-edp
+house: chloe
+name: "Chloé"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - chloe_uk
+launch_year:
+  value: 2008
+  status: verified
+  sources:
+  - nst_chloe_2007
+  - moodie_chloe_2007
+perfumer:
+  value: "Michel Almairac and Amandine Marie"
+  status: verified
+  sources:
+  - nst_chloe_2007
+  - moodie_chloe_2007
+notes:
+  basis: published
+  top:
+  - note: "peony"
+    status: verified
+    sources:
+    - chloe_uk
+  heart:
+  - note: "rose"
+    display: "Rose Petals"
+    status: verified
+    sources:
+    - chloe_uk
+  - note: "magnolia"
+    status: verified
+    sources:
+    - chloe_uk
+  base:
+  - note: "cedar"
+    status: verified
+    sources:
+    - chloe_uk
+  - note: "ambergris"
+    status: verified
+    sources:
+    - chloe_uk
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_uk:
+    kind: official
+    title: "Chloé Eau de Parfum — Chloé UK"
+    url: https://chloe.com/gb/fragrance_cod46467838kb.html
+    accessed: '2026-12-13'
+  nst_chloe_2007:
+    kind: press
+    title: "Chloé Eau de Parfum by Chloé ~ new fragrance (Now Smell This, Oct 2007)"
+    url: https://nstperfume.com/2007/10/08/chloe-eau-de-parfum-by-chloe-new-fragrance/
+    accessed: '2026-12-13'
+  moodie_chloe_2007:
+    kind: press
+    title: "Coty and Chloé unveil new signature scent (The Moodie Davitt Report, Oct 2007)"
+    url: https://moodiedavittreport.com/coty-and-chloe-unveil-new-signature-scent-311007
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers from the house page, which labels top, heart and base."
+- "Launch press (2007) also lists lychee, freesia, lily of the valley and amber. The current house page does not, so they are left out under the current-formula rule."

@@ -1,0 +1,91 @@
+id: ariana-grande-sweet-like-candy-edp
+house: ariana-grande
+name: Sweet Like Candy
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - cosmeticsbusiness_slc_2016
+  - bustle_slc_buy_2016
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - cosmeticsbusiness_slc_2016
+  - bustle_slc_notes_2016
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackberry
+    display: Sugar-Frosted Blackberry
+    status: verified
+    sources: &both
+    - cosmeticsbusiness_slc_2016
+    - bustle_slc_notes_2016
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources: *both
+  - note: pear
+    status: verified
+    sources: *both
+  - note: marshmallow
+    display: Cashmere Marshmallow
+    status: verified
+    sources: *both
+  - note: vanilla
+    status: verified
+    sources: *both
+  - note: blackcurrant
+    display: Crème de Cassis
+    status: verified
+    sources: *both
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cosmeticsbusiness_slc_2016:
+    kind: press
+    title: Ariana Grande launches third fragrance, Sweet Like Candy (Cosmetics Business, Sep 2016)
+    url: https://cosmeticsbusiness.com/ariana-grande-launches-third-fragrance-sweet-like-candy-120828
+    accessed: '2026-12-12'
+  bustle_slc_notes_2016:
+    kind: press
+    title: What does Ariana Grande's Sweet Like Candy perfume smell like (Bustle, Jul 2016)
+    url: https://www.bustle.com/articles/173723-what-does-ariana-grandes-sweet-like-candy-perfume-smell-like-it-has-lots-of-sugary
+    accessed: '2026-12-12'
+  bustle_slc_buy_2016:
+    kind: press
+    title: Where can you buy Ariana Grande's Sweet Like Candy perfume (Bustle, Jul 2016)
+    url: https://www.bustle.com/articles/173721-where-can-you-buy-ariana-grandes-sweet-like-candy-perfume-get-the-sugary-scent-here
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Unlayered: only Cosmetics Business labels a pyramid (top blackberry, bergamot, pear; heart jasmine sambac, plumeria, honeysuckle; base vanilla, cashmere marshmallow, creme de cassis).'
+- 'excluded_single_source: jasmine sambac, plumeria, honeysuckle (Cosmetics Business only). "Creamy cashmere woods" (Bustle) names no material.'
+- 'Concentration: Cosmetics Business states eau de parfum in the text; Bustle states it only in its shopping caption ("Sweet Like Candy Eau de Parfum"). Worth a reviewer check. House site could not be fetched.'
+- 'Perfumer: no source found names one; house page not reached, so not_verified.'

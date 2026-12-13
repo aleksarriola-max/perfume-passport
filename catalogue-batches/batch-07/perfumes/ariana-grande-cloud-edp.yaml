@@ -1,0 +1,99 @@
+id: ariana-grande-cloud-edp
+house: ariana-grande
+name: Cloud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - nst_cloud_2018
+  - zoe_cloud
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - nst_cloud_2018
+  - zoe_cloud
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - nst_cloud_2018
+    - allure_cloud_2019
+    - zoe_cloud
+  - note: pear
+    status: verified
+    sources: *id001
+  - note: lavender
+    display: Lavender Blossom
+    status: verified
+    sources: *id001
+  heart:
+  - note: coconut
+    display: Crème de Coconut
+    status: verified
+    sources: *id001
+  - note: praline
+    status: verified
+    sources: *id001
+  base:
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_cloud_2018:
+    kind: press
+    title: Ariana Grande Cloud ~ new perfume (Now Smell This, Jun 2018)
+    url: https://nstperfume.com/2018/06/29/ariana-grande-cloud-new-perfume/
+    accessed: '2026-12-12'
+  allure_cloud_2019:
+    kind: press
+    title: Ariana Grande's Cloud Perfume Is the Perfect Prelude to Her New Album (Allure via Yahoo Life, Feb 2019)
+    url: https://www.yahoo.com/lifestyle/ariana-grandes-cloud-perfume-perfect-133000241.html
+    accessed: '2026-12-12'
+  zoe_cloud:
+    kind: press
+    title: Ariana Grande Cloud perfume (The Zoe Report, 2022, updated Feb 2024)
+    url: https://www.thezoereport.com/beauty/ariana-grande-cloud-perfume
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers: Allure and The Zoe Report both label top (bergamot, pear, lavender), heart (coconut, praline) and base
+  (musk). Vanilla is placed in the heart on The Zoe Report alone; Now Smell This lists it without a layer.'
+- 'excluded_single_source: whipped cream and orchid (Allure only); amber and cashmere (The Zoe Report only). "Creamy
+  woods" / "blonde woods" name no material.'
+- 'House site (arianagrandefragrances.com) could not be fetched, so concentration and year rest on two press sources.
+  Perfumer: no source found names one; the house page was not reachable, so this is not_verified rather than not_credited.'
+- 'Coordinator: vanilla removed from the pyramid; it is a verified note but only one source gives its layer, and
+  layers are never guessed.'

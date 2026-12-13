@@ -1,0 +1,96 @@
+id: giorgio-armani-si-edp
+house: giorgio-armani
+name: "Sì"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - armani_uk_si
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - nst_si_2013
+  - shrine_si_2013
+perfumer:
+  value: "Christine Nagel"
+  status: verified
+  sources:
+  - nst_si_2013
+  - shrine_si_2013
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant"
+    display: "Blackcurrant Liqueur"
+    status: verified
+    sources:
+    - armani_uk_si
+  heart:
+  - note: "rose"
+    display: "Rose de Mai Absolute"
+    status: verified
+    sources:
+    - armani_uk_si
+  - note: "freesia"
+    status: verified
+    sources:
+    - armani_uk_si
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - armani_uk_si
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - armani_uk_si
+family:
+  value: "Chypre"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "warm"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armani_uk_si:
+    kind: official
+    title: "Sì Eau de Parfum — Armani Beauty UK"
+    url: https://www.armanibeauty.co.uk/perfume/womens-perfumes/si/si-eau-de-parfum/AP35200.html
+    accessed: '2026-12-13'
+  nst_si_2013:
+    kind: press
+    title: "Giorgio Armani Sì ~ new perfume (Now Smell This, May 2013)"
+    url: https://nstperfume.com/2013/05/30/giorgio-armani-si-new-perfume/
+    accessed: '2026-12-13'
+  shrine_si_2013:
+    kind: press
+    title: "Giorgio Armani Sì fragrance review (Perfume Shrine, Sep 2013)"
+    url: https://perfumeshrine.blogspot.com/2013/09/giorgio-armani-si-fragrance-review.html
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers from the UK house page, which labels top, heart and base notes."
+- "excluded (D-011): musk. The Canadian house page mentions 'second skin notes of musk' and a 'musky white woody chypre accord' with no position, so it is left out. https://www.armani-beauty.ca/en_CA/fragrances/women-s-fragrances/si-eau-de-parfum/ww-00380-arm.html"
+- "The Canadian page's FAQ mentions vanilla, which no pyramid lists; left out. Launch year: Now Smell This (May 2013) gives a September launch; Perfume Shrine (Sep 2013) calls it the latest launch."

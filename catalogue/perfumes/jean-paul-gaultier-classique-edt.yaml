@@ -1,0 +1,89 @@
+id: jean-paul-gaultier-classique-edt
+house: jean-paul-gaultier
+name: "Classique"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - jpg_classique
+launch_year:
+  value: 1993
+  status: verified
+  sources:
+  - nst_classique_2007
+  - wiki_classique
+perfumer:
+  value: "Jacques Cavallier"
+  status: verified
+  sources:
+  - jpg_classique_30
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - jpg_classique
+  - note: "ginger"
+    status: verified
+    sources:
+    - jpg_classique
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - jpg_classique
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - jpg_classique_30
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jpg_classique:
+    kind: official
+    title: "Classique Eau de Toilette — Jean Paul Gaultier (US)"
+    url: https://www.jeanpaulgaultier.com/us/en/p/range-classique/classique-eau-de-toilette-000000000065119959
+    accessed: '2026-12-13'
+  jpg_classique_30:
+    kind: official
+    title: "A signature fragrance 30 years in the making — Jean Paul Gaultier"
+    url: https://www.jeanpaulgaultier.com/ww/en/gaultier-universe/classique-30-years/house-of-gaultier/a-signature-fragrance-30-years-in-the-making
+    accessed: '2026-12-13'
+  nst_classique_2007:
+    kind: press
+    title: "Jean Paul Gaultier Classique perfume review (Now Smell This, Apr 2007)"
+    url: https://nstperfume.com/2007/04/13/jean-paul-gaultier-classique-perfume-review/
+    accessed: '2026-12-13'
+  wiki_classique:
+    kind: reference
+    title: "Classique (fragrance) — Wikipedia"
+    url: https://en.wikipedia.org/wiki/Classique_(fragrance)
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "The product page shows top/heart/base headings over three notes (vanilla, ginger, orange blossom) without tying a note to a heading, so the passport is unlayered. Ylang-ylang comes from the house's 30-year Classique article. That article's \"waxy white flowers\" and \"musky, powdery base\" are too generic to be notes."
+- "Launch year: Wikipedia cites an Amazon listing for 1993, so it is weak support next to Now Smell This. First sold in 1993 under the Jean Paul Gaultier name, later renamed Classique."

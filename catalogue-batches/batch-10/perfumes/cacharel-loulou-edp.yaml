@@ -1,0 +1,111 @@
+id: cacharel-loulou-edp
+house: cacharel
+name: "Loulou"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - bdj_loulou_2013
+  - shrine_loulou_2011
+launch_year:
+  value: 1987
+  status: verified
+  sources:
+  - bdj_loulou_2013
+  - shrine_loulou_2011
+perfumer:
+  value: "Jean Guichard"
+  status: verified
+  sources:
+  - bdj_loulou_2013
+  - shrine_loulou_2011
+formula_note:
+  value: "Bois de Jasmin (2013) compares the current Eau de Parfum with early-1990s bottles and describes the current version as toned down."
+  sources:
+  - bdj_loulou_2013
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - bdj_loulou_2013
+    - shrine_loulou_2011
+  - note: "marigold"
+    status: verified
+    sources:
+    - bdj_loulou_2013
+    - shrine_loulou_2011
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - bdj_loulou_2013
+    - shrine_loulou_2011
+  - note: "heliotrope"
+    status: verified
+    sources:
+    - bdj_loulou_2013
+    - shrine_loulou_2011
+  - note: "iris"
+    status: verified
+    sources:
+    - bdj_loulou_2013
+    - shrine_loulou_2011
+  - note: "tiare"
+    status: verified
+    sources:
+    - bdj_loulou_2013
+    - shrine_loulou_2011
+  - note: "musk"
+    status: verified
+    sources:
+    - bdj_loulou_2013
+    - shrine_loulou_2011
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - bdj_loulou_2013
+    - shrine_loulou_2011
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "soft"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bdj_loulou_2013:
+    kind: press
+    title: "Cacharel Loulou: perfume review, now and then (Bois de Jasmin, Oct 2013)"
+    url: https://boisdejasmin.com/2013/10/cacharel-loulou-perfume-review-original-reformulated.html
+    accessed: '2026-12-13'
+  shrine_loulou_2011:
+    kind: press
+    title: "Cacharel Loulou fragrance review (Perfume Shrine, Apr 2011)"
+    url: https://perfumeshrine.blogspot.com/2011/04/cacharel-loulou-fragrance-review.html
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "No house source: cacharel.com could not be fetched (robots.txt unreachable), and cacharel.fr has no product pages. Everything here rests on two press sources, so a reviewer should check it against a Cacharel or L'Oréal page when one is reachable."
+- "Concentration: Bois de Jasmin reviews the current Eau de Parfum; Perfume Shrine mentions the Eau de Parfum sprayer. Perfume Shrine iris is given as orris."
+- "excluded_single_source: mandarin, blackcurrant bud, mimosa, sandalwood, olibanum, vanilla (Bois de Jasmin only); cassis, bergamot, aniseed, violet, mace, plum (Perfume Shrine only)."
+- "Both sources are from 2011 and 2013, so the list may not match the formula sold now."

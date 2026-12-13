@@ -1,0 +1,82 @@
+id: valentino-born-in-roma-donna-edp
+house: valentino
+name: "Born in Roma Donna"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - val_donna
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - nst_donna_2019
+  - moodie_bir_2019
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - val_donna
+  - note: "cashmeran"
+    status: verified
+    sources:
+    - val_donna
+  - note: "vanilla"
+    display: "Bourbon Vanilla"
+    status: verified
+    sources:
+    - val_donna
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  val_donna:
+    kind: official
+    title: "Born in Roma Donna Eau de Parfum — Valentino Beauty"
+    url: https://www.valentino-beauty.co.uk/int/fragrances/women-fragrances/born-in-roma-donna/born-in-roma-donna/MPL00468.html
+    accessed: '2026-12-13'
+  nst_donna_2019:
+    kind: press
+    title: "Valentino Donna Born in Roma ~ new fragrance (Now Smell This, Jul 2019)"
+    url: https://nstperfume.com/2019/07/04/valentino-donna-born-in-roma-new-fragrance
+    accessed: '2026-12-13'
+  moodie_bir_2019:
+    kind: press
+    title: "Born in Roma: L'Oréal Travel Retail unveils new fragrances from Valentino Beauty (The Moodie Davitt Report, Oct 2019)"
+    url: https://www.moodiedavittreport.com/born-in-roma-loreal-travel-retail-unveils-new-fragrances-from-valentino-beauty/
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft: only 3 verified notes (minimum 4)."
+- "House pyramid (D-011, fewer than 4 notes, so unlayered): top jasmine sambac; heart cashmeran; base Bourbon vanilla."
+- "excluded_single_source: blackcurrant, bergamot, guaiac wood, pink pepper (Now Smell This only)."
+- "Perfumer not verified: Moodie Davitt alone credits Amandine Marie and Honorine Blanc. A Marie Claire piece credits Amandine Clerc-Marie and Honorine Blanc, but for the Intense."

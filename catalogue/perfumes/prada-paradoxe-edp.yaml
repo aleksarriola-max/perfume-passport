@@ -1,0 +1,76 @@
+id: prada-paradoxe-edp
+house: prada
+name: Paradoxe
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pradabeauty_paradoxe
+launch_year:
+  status: not_verified
+perfumer:
+  value: Nadège Le Garlantezec, Shyamala Maisondieu and Antoine Maisondieu
+  status: verified
+  sources:
+  - pradabeauty_paradoxe
+  - pradasphere_paradoxe
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    display: Neroli Bud
+    status: verified
+    sources: &p
+    - pradabeauty_paradoxe
+  - note: ambroxan
+    display: Ambrofix
+    status: verified
+    sources: *p
+  - note: musk
+    display: Serenolide
+    status: verified
+    sources: *p
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pradabeauty_paradoxe:
+    kind: official
+    title: Paradoxe Eau de Parfum — Prada Beauty
+    url: https://www.prada-beauty.com/fragrance/paradoxe-eau-de-parfum/MPL01610.html
+    accessed: '2026-12-12'
+  pradasphere_paradoxe:
+    kind: official
+    title: Paradoxe — Pradasphere, Prada
+    url: https://www.prada.com/ch/fr/pradasphere/fragrances/paradoxe.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only three verified notes. The house labels a three-note pyramid (top neroli bud, heart Ambrofix, base Serenolide), fewer than four, so it is one unlayered list (D-011).'
+- 'Ambrofix is Givaudan''s ambrox material, recorded as ambroxan; Serenolide is a musk molecule, recorded as musk. Reviewer may prefer separate entries.'
+- 'Launch year (2022) and further notes (amber, vanilla, jasmine are often cited) were not checked: the shared web-search budget ran out before press could be searched.'

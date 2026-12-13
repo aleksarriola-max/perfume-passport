@@ -1,0 +1,100 @@
+id: bvlgari-man-in-black-edp
+house: bvlgari
+name: Man in Black
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bvlgari_mib
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - nst_mib_2014
+  - fashionisto_mib_2014
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - bvlgari_mib
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rum
+    display: Ambery Rum
+    status: verified
+    sources:
+    - bvlgari_mib
+  - note: tuberose
+    status: verified
+    sources:
+    - bvlgari_mib
+  - note: iris
+    display: Iris Concrete
+    status: verified
+    sources:
+    - bvlgari_mib
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - bvlgari_mib
+  - note: benzoin
+    status: verified
+    sources:
+    - bvlgari_mib
+  - note: tonka bean
+    status: verified
+    sources:
+    - bvlgari_mib
+  - note: guaiac wood
+    status: verified
+    sources:
+    - bvlgari_mib
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bvlgari_mib:
+    kind: official
+    title: Bvlgari Man in Black Eau de Parfum — Bulgari
+    url: https://www.bulgari.com/en-hk/41385.html
+    accessed: '2026-12-12'
+  nst_mib_2014:
+    kind: press
+    title: Bvlgari Man in Black ~ new fragrance (Now Smell This, Jul 2014)
+    url: https://nstperfume.com/2014/07/26/bvlgari-man-in-black-new-fragrance
+    accessed: '2026-12-12'
+  fashionisto_mib_2014:
+    kind: press
+    title: BVLGARI Launches Man in Black Fragrance (The Fashionisto, Jul 2014)
+    url: https://thefashionisto.com/?p=330066
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Unlayered: the house text mentions spicy top notes and a floral heart but does not assign the named materials to layers. "Vibrant spices" names no material.'
+- 'Now Smell This and The Fashionisto (both 2014) list the same eight materials as the house page, so the current page and the launch formula agree.'

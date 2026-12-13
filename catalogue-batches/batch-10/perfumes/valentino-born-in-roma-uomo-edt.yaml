@@ -1,0 +1,93 @@
+id: valentino-born-in-roma-uomo-edt
+house: valentino
+name: "Born in Roma Uomo"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - val_uomo
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - nst_uomo_2019
+  - moodie_bir_2019
+perfumer:
+  value: "Antoine Maisondieu and Guillaume Flavigny"
+  status: verified
+  sources:
+  - nst_uomo_2019
+  - moodie_bir_2019
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "violet leaf"
+    status: verified
+    sources:
+    - val_uomo
+  - note: "sage"
+    status: verified
+    sources:
+    - val_uomo
+  - note: "vetiver"
+    display: "Smoked Vetiver"
+    status: verified
+    sources:
+    - val_uomo
+  - note: "sea salt"
+    display: "Mineral Salt"
+    status: verified
+    sources:
+    - val_uomo
+  - note: "ginger"
+    status: verified
+    sources:
+    - val_uomo
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "smoky"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  val_uomo:
+    kind: official
+    title: "Born in Roma Uomo Eau de Toilette — Valentino Beauty"
+    url: https://www.valentino-beauty.co.uk/int/fragrances/men-fragrances/born-in-roma-uomo/born-in-roma-uomo-eau-de-toilette/MPL00475.html
+    accessed: '2026-12-13'
+  nst_uomo_2019:
+    kind: press
+    title: "Valentino Uomo Born in Roma ~ new fragrance (Now Smell This, Jul 2019)"
+    url: https://nstperfume.com/2019/07/18/valentino-uomo-born-in-roma-new-fragrance/
+    accessed: '2026-12-13'
+  moodie_bir_2019:
+    kind: press
+    title: "Born in Roma: L'Oréal Travel Retail unveils new fragrances from Valentino Beauty (The Moodie Davitt Report, Oct 2019)"
+    url: https://www.moodiedavittreport.com/born-in-roma-loreal-travel-retail-unveils-new-fragrances-from-valentino-beauty/
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "House pyramid (D-011, fewer than 4 notes, so unlayered): top violet leaf; heart sage (one heading on the page calls sage a top note, which conflicts); base smoked vetiver. Mineral salt and ginger are named in the house prose with no position."
+- "Mineral salt is recorded as sea salt, the nearest vocabulary note; a reviewer may prefer a separate note."

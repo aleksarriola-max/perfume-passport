@@ -1,0 +1,106 @@
+id: bvlgari-omnia-crystalline-edt
+house: bvlgari
+name: Omnia Crystalline
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - bvlgari_omnia_cryst
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+  - nst_omnia_cryst_2005
+  - happi_omnia_cryst_2005
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - bvlgari_omnia_cryst
+notes:
+  basis: published
+  top:
+  - note: bamboo
+    status: verified
+    sources:
+    - bvlgari_omnia_editorial
+  - note: pear
+    display: Nashi Pear
+    status: verified
+    sources:
+    - bvlgari_omnia_editorial
+  heart:
+  - note: lotus
+    display: Lotus Flower
+    status: verified
+    sources:
+    - bvlgari_omnia_editorial
+  - note: peony
+    display: White Peony
+    status: verified
+    sources:
+    - bvlgari_omnia_editorial
+  base:
+  - note: balsa wood
+    display: Balsa Wood Accord
+    status: verified
+    sources:
+    - bvlgari_omnia_editorial
+  - note: musk
+    display: Crystalline Musk
+    status: verified
+    sources:
+    - bvlgari_omnia_editorial
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bvlgari_omnia_cryst:
+    kind: official
+    title: Omnia Crystalline Eau de Toilette — Bulgari
+    url: https://www.bulgari.com/en-hk/42056.html
+    accessed: '2026-12-12'
+  bvlgari_omnia_editorial:
+    kind: official
+    title: 'Omnia Crystalline: un icono atemporal de la perfumería — Bulgari editorial'
+    url: https://www.bulgari.com/es-es/editorial/13868
+    accessed: '2026-12-12'
+  nst_omnia_cryst_2005:
+    kind: press
+    title: Hermès L'Eau d'Orange Douce, Bvlgari Omnia Crystalline ~ new fragrances (Now Smell This, Jun 2005)
+    url: https://nstperfume.com/2005/06/06/hermes-leau-dorange-douce-bvlgari-omnia-crystalline-new-fragrances/
+    accessed: '2026-12-12'
+  happi_omnia_cryst_2005:
+    kind: press
+    title: Bulgari introduces Omnia Crystalline (Happi, 2005)
+    url: https://www.happi.com/contents/view_breaking-news/2005-12-09/bulgari-introduces-omnia-crystalline-a-woody-/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers come from the Bulgari editorial page, which labels the EDT top (bamboo, nashi pear), heart (lotus, peony) and base (balsa wood, crystalline musk). The product page names the same materials without layers.'
+- 'excluded (D-011): heliotrope. The product page''s pyramid line reads "Musk Accord & Heliotrope Accord", but heliotrope is not in the labelled six-note pyramid.'
+- 'Launch year: Now Smell This (Jun 2005) says US launch at Nordstrom in July 2005 but believed it had appeared in duty free the year before; Happi dates the US rollout to 2005. Reviewer: check whether a 2004 travel-retail launch should make this disputed.'

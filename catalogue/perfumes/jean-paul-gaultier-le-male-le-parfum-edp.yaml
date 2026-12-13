@@ -1,0 +1,88 @@
+id: jean-paul-gaultier-le-male-le-parfum-edp
+house: jean-paul-gaultier
+name: "Le Male Le Parfum"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - jpg_lmlp
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - persolaise_lmlp_2020
+  - moodie_lmlp_2020
+perfumer:
+  value: "Quentin Bisch and Nathalie Gracia-Cetto"
+  status: verified
+  sources:
+  - persolaise_lmlp_2020
+  - moodie_lmlp_2020
+notes:
+  basis: published
+  top:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - jpg_lmlp
+  heart:
+  - note: "lavender"
+    status: verified
+    sources:
+    - jpg_lmlp
+  - note: "iris"
+    status: verified
+    sources:
+    - jpg_lmlp
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - jpg_lmlp
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "cosy"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jpg_lmlp:
+    kind: official
+    title: "Le Male Le Parfum Eau de Parfum Intense — Jean Paul Gaultier (UK)"
+    url: https://www.jeanpaulgaultier.com/uk/en/p/range-le-male/le-male-le-parfum-eau-de-parfum-intense-000000000065156529
+    accessed: '2026-12-13'
+  persolaise_lmlp_2020:
+    kind: press
+    title: "Jean Paul Gaultier Le Male Le Parfum review (Persolaise, Aug 2020)"
+    url: https://persolaise.com/2020/08/jean-paul-gaultier-le-male-le-parfum-review-quentin-bisch-2020.html
+    accessed: '2026-12-13'
+  moodie_lmlp_2020:
+    kind: press
+    title: "Le Male Le Parfum: Puig unveils new male fragrance from Jean Paul Gaultier (The Moodie Davitt Report, Dec 2020)"
+    url: https://moodiedavittreport.com/le-male-le-parfum-puig-unveils-new-male-fragrance-from-jean-paul-gaultier
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "The house sells it as \"Eau de Parfum Intense\". It is recorded as Eau de Parfum, the nearest value in the concentration list."
+- "Layers from the house page: the headings list cardamom, then lavender and iris, then vanilla, and the body text places them as top, heart and base. Moodie Davitt gives the same layers."

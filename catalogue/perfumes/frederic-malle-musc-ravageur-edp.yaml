@@ -1,0 +1,96 @@
+id: frederic-malle-musc-ravageur-edp
+house: frederic-malle
+name: Musc Ravageur
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_musc_ravageur
+launch_year:
+  value: 2000
+  status: disputed
+  sources:
+  - bdj_musc_ravageur
+  other:
+    value: 2002
+    sources:
+    - cfb_musc_ravageur_2018
+perfumer:
+  value: Maurice Roucel
+  status: verified
+  sources:
+  - malle_musc_ravageur
+formula_note:
+  value: CaFleureBon (2018) says the formula was reformulated in 2009.
+  sources:
+  - cfb_musc_ravageur_2018
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &fm
+    - malle_musc_ravageur
+  - note: mandarin
+    status: verified
+    sources: *fm
+  - note: cinnamon
+    status: verified
+    sources: *fm
+  - note: vanilla
+    status: verified
+    sources: *fm
+  - note: sandalwood
+    status: verified
+    sources: *fm
+  - note: musk
+    display: White Musk
+    status: verified
+    sources: *fm
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_musc_ravageur:
+    kind: official
+    title: Musc Ravageur — Frédéric Malle
+    url: https://fredericmalle.com/product/19566/50126/perfume/musc-ravageur
+    accessed: '2026-12-12'
+  bdj_musc_ravageur:
+    kind: press
+    title: 'Frederic Malle Musc Ravageur: Perfume Review (Bois de Jasmin, 2005)'
+    url: https://boisdejasmin.com/2005/08/musc_ravageur_e.html
+    accessed: '2026-12-12'
+  cfb_musc_ravageur_2018:
+    kind: press
+    title: 'ÇaFleureBon Modern Masterpieces: Frédéric Malle Musc Ravageur (Feb 2018)'
+    url: https://cafleurebon.com/cafleurebon-modern-masterpieces-frederic-malle-musc-ravageur-maurice-roucel-2002-review-murder-on-the-dance-floor/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'D-011: the house labels a three-note pyramid (top vanilla, middle cinnamon, base musk), fewer than four, so all six house-named notes are one unlayered list.'
+- 'excluded_single_source: lavender and amber (Bois de Jasmin prose only); clove, benzoin, castoreum, ambrette and birch tar (CaFleureBon prose only, which also claims the scent contains no musk).'
+- 'Launch year disputed: Bois de Jasmin gives 2000; CaFleureBon''s title gives 2002 and its text says the name created buzz in 2001. 2000 shown as the likelier year.'

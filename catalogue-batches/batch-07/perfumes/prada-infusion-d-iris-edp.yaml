@@ -1,0 +1,84 @@
+id: prada-infusion-d-iris-edp
+house: prada
+name: Infusion d'Iris
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pradabeauty_iris
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+  - nst_iris_2007
+  - bdj_iris_2007
+perfumer:
+  value: Daniela Andrier
+  status: verified
+  sources:
+  - pradabeauty_iris
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    display: Iris Pallida
+    status: verified
+    sources: &p
+    - pradabeauty_iris
+  - note: neroli
+    status: verified
+    sources: *p
+  - note: mandarin
+    status: verified
+    sources: *p
+  - note: benzoin
+    status: verified
+    sources: *p
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pradabeauty_iris:
+    kind: official
+    title: Infusion d'Iris Eau de Parfum — Prada Beauty
+    url: https://www.prada-beauty.com/fragrance/les-infusions/infusion-diris-eau-de-parfum/MPL01370.html
+    accessed: '2026-12-12'
+  nst_iris_2007:
+    kind: press
+    title: Prada Infusion d'Iris fragrance review (Now Smell This, Aug 2007)
+    url: https://nstperfume.com/2007/08/13/prada-infusion-diris-fragrance-review/
+    accessed: '2026-12-12'
+  bdj_iris_2007:
+    kind: press
+    title: 'Prada Infusion d''Iris: Perfume Review (Bois de Jasmin, Oct 2007)'
+    url: https://boisdejasmin.com/2007/10/prada-iris-infu.html
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Prada Beauty (prada-beauty.com, the fragrance licensee site) is counted as official (D-010).'
+- 'Unlayered: the house calls neroli and mandarin top notes and benzoin a base note but places no layer on iris, so no pyramid was recorded.'
+- 'Current formula rule: Now Smell This and Bois de Jasmin (2007) both list mandarin, orange blossom, galbanum, iris, incense, benzoin, cedar, lentisc and vetiver. The current house page names neroli instead of orange blossom and none of galbanum, incense, cedar, lentisc or vetiver, so those were left out as possibly the launch formula. Reviewer may decide they still apply.'

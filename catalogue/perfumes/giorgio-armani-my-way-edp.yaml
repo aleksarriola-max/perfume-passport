@@ -1,0 +1,106 @@
+id: giorgio-armani-my-way-edp
+house: giorgio-armani
+name: "My Way"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - armani_myway
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - nst_myway_2020
+  - moodie_myway_2020
+perfumer:
+  value: "Carlos Benaïm and Bruno Jovanovic"
+  status: verified
+  sources:
+  - nst_myway_2020
+  - moodie_myway_2020
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - armani_myway
+  - note: "orange blossom"
+    display: "Orange Blossom from Egypt"
+    status: verified
+    sources:
+    - armani_myway
+  heart:
+  - note: "tuberose"
+    status: verified
+    sources:
+    - armani_myway
+  - note: "jasmine"
+    display: "Jasmine from India"
+    status: verified
+    sources:
+    - armani_myway
+  base:
+  - note: "vanilla"
+    display: "Bourbon Vanilla from Madagascar"
+    status: verified
+    sources:
+    - armani_myway
+  - note: "cedar"
+    display: "Virginia Cedarwood"
+    status: verified
+    sources:
+    - armani_myway
+  - note: "musk"
+    display: "White Musks"
+    status: verified
+    sources:
+    - armani_myway
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "bright"
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armani_myway:
+    kind: official
+    title: "My Way Eau de Parfum 90 ml — Giorgio Armani"
+    url: https://www.armani.com/en/giorgio-armani/eau-de-parfum-my-way-90-ml-cod-LB402700-NLP-90ML/
+    accessed: '2026-12-13'
+  nst_myway_2020:
+    kind: press
+    title: "Giorgio Armani My Way ~ new perfume (Now Smell This, Jul 2020)"
+    url: https://nstperfume.com/2020/07/17/giorgio-armani-my-way-new-perfume/
+    accessed: '2026-12-13'
+  moodie_myway_2020:
+    kind: press
+    title: "My Way: Giorgio Armani reveals new sustainable fragrance pillar (The Moodie Davitt Report, Sep 2020)"
+    url: https://moodiedavittreport.com/my-way-giorgio-armani-reveals-new-sustainable-fragrance-pillar/
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers come from the house product page, which names the top, heart and base notes."
+- "L'Oréal's own article on My Way (licensee, official under D-010) also names iris, with no position; left out per D-011. URL: https://loreal.com/en/articles/brands/my-way-armani"

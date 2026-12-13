@@ -1,0 +1,82 @@
+id: abercrombie-and-fitch-fierce-cologne
+house: abercrombie-and-fitch
+name: Fierce
+live: false
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - af_fierce
+launch_year:
+  value: 2002
+  status: verified
+  sources:
+  - wiki_fierce
+  - mel_fierce_2022
+perfumer:
+  value: Christophe Laudamiel
+  status: verified
+  sources:
+  - wiki_fierce
+  - mel_fierce_2022
+notes:
+  basis: unlayered
+  unlayered:
+  - note: sandalwood
+    status: verified
+    sources:
+    - af_fierce
+  - note: musk
+    display: Sensual Musk Wood
+    status: verified
+    sources:
+    - af_fierce
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  af_fierce:
+    kind: official
+    title: Fierce Cologne 3.4 oz — Abercrombie & Fitch
+    url: https://www.abercrombie.com/shop/us/p/fierce-cologne-5217071
+    accessed: '2026-12-12'
+  wiki_fierce:
+    kind: reference
+    title: Fierce (fragrance) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Fierce_(fragrance)
+    accessed: '2026-12-12'
+  mel_fierce_2022:
+    kind: press
+    title: Interview with the creator of Abercrombie & Fitch Fierce (MEL Magazine, Mar 2022)
+    url: https://melmagazine.com/en-us/story/abercrombie-and-fitch-cologne-creator-interview
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only two verified notes. The A&F page names marine breeze, sandalwood and sensual musk wood; "marine breeze" names no material, so it is not a note.'
+- 'excluded_single_source: sage, cucumber, oakmoss and grapefruit (MEL Magazine only, describing the formula as it was pitched in 2002). The Wikipedia pyramid (fir, lemon, cardamom, petitgrain, rosemary, vetiver, rosewood etc.) is marked citation needed, so it was not used.'
+- 'Launch year: Wikipedia cites the NY Daily News (2009); MEL Magazine also gives 2002. Perfumer: both name Christophe Laudamiel (IFF). Wikipedia, citing the Boston Globe (2007), also credits Bruno Jovanovic, and MEL says Laudamiel reworked an earlier formula handed to him by Carlos Benaim; the co-credit rests on one source, so only Laudamiel is shown.'
+- 'Concentration: the house sells it as "Fierce Cologne" and gives no other concentration; Cologne is taken from the product name.'

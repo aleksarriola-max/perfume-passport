@@ -1,0 +1,96 @@
+id: frederic-malle-portrait-of-a-lady-edp
+house: frederic-malle
+name: Portrait of a Lady
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_poal
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+  - nst_poal_2010
+  - whowhatwear_poal_2025
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - malle_poal
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    status: verified
+    sources: &fm
+    - malle_poal
+  - note: cumin
+    status: verified
+    sources: *fm
+  - note: pink pepper
+    status: verified
+    sources: *fm
+  heart:
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources: *fm
+  base:
+  - note: patchouli
+    status: verified
+    sources: *fm
+  - note: labdanum
+    status: verified
+    sources: *fm
+  - note: olibanum
+    display: Incense
+    status: verified
+    sources: *fm
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_poal:
+    kind: official
+    title: Portrait of a Lady by Dominique Ropion — Frédéric Malle
+    url: https://m.fredericmalle.com/product/19566/50241/portrait-of-a-lady/by-dominique-ropion
+    accessed: '2026-12-12'
+  nst_poal_2010:
+    kind: press
+    title: Frederic Malle Portrait of a Lady ~ new perfume (Now Smell This, Nov 2010)
+    url: https://nstperfume.com/2010/11/18/frederic-malle-portrait-of-a-lady-new-perfume
+    accessed: '2026-12-12'
+  whowhatwear_poal_2025:
+    kind: press
+    title: 15 years later, this Parisian perfume is still my number one (Who What Wear UK, Sep 2025)
+    url: https://www.whowhatwear.com/uk/beauty/fragrance/frederic-malle-portrait-of-a-lady-review-uk
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels top (raspberry, cumin, pink pepper), middle (rose) and base (patchouli, labdanum, incense); seven notes, so the pyramid is kept (D-011).'
+- 'excluded (D-011): blackcurrant, sandalwood and amber, named in the house description but not in the labelled pyramid.'
+- '"Incense" is recorded as olibanum; reviewer may prefer a separate incense note.'

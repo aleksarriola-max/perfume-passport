@@ -1,0 +1,102 @@
+id: burberry-her-edp
+house: burberry
+name: "Her"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - burberry_her
+  - gci_her_2018
+  - nst_her_2018
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - gci_her_2018
+  - nst_her_2018
+perfumer:
+  value: "Francis Kurkdjian"
+  status: verified
+  sources:
+  - gci_her_2018
+  - nst_her_2018
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "violet"
+    status: verified
+    sources:
+    - burberry_her
+  - note: "jasmine"
+    status: verified
+    sources:
+    - burberry_her
+  - note: "amber"
+    display: "Creamy Amber"
+    status: verified
+    sources:
+    - burberry_her
+  - note: "raspberry"
+    status: verified
+    sources:
+    - gci_her_2018
+    - nst_her_2018
+  - note: "blueberry"
+    status: verified
+    sources:
+    - gci_her_2018
+    - nst_her_2018
+  - note: "musk"
+    status: verified
+    sources:
+    - gci_her_2018
+    - nst_her_2018
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "playful"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  burberry_her:
+    kind: official
+    title: "Burberry Her — Burberry (US)"
+    url: https://us.burberry.com/burberry-her/
+    accessed: '2026-12-13'
+  gci_her_2018:
+    kind: press
+    title: "A Fragrance for Her: Burberry Releases Latest Scent (GCI Magazine, Oct 2018)"
+    url: https://www.gcimagazine.com/brands-products/fragrance-home/news/21882493/a-fragrance-for-her-burberry-releases-latest-scent
+    accessed: '2026-12-13'
+  nst_her_2018:
+    kind: press
+    title: "Burberry Her ~ new fragrance (Now Smell This, Sep 2018)"
+    url: https://nstperfume.com/2018/09/03/burberry-her-new-fragrance/
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "The Burberry page lists crushed berries, violet, jasmine, wood and creamy amber with no layers. 'Crushed berries' and 'wood' are too generic to be notes. It is a range page for Burberry Her, so a reviewer may want to confirm its note list is the EDP's."
+- "GCI Magazine labels top (berries, blackcurrant, blueberry, raspberry), heart (jasmine, violet) and base (amber, musk), but no second source labels layers, so the passport is unlayered."
+- "excluded_single_source: blackcurrant (GCI only); cherry, strawberry, blackberry (Now Smell This only)."

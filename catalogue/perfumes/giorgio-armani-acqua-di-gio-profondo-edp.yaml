@@ -1,0 +1,93 @@
+id: giorgio-armani-acqua-di-gio-profondo-edp
+house: giorgio-armani
+name: "Acqua di Giò Profondo"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - armani_ca_profondo
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - nst_profondo_2020
+  - fashionisto_profondo_2020
+perfumer:
+  value: "Alberto Morillas"
+  status: verified
+  sources:
+  - nst_profondo_2020
+  - fashionisto_profondo_2020
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "Green Mandarin"
+    status: verified
+    sources:
+    - armani_ca_profondo
+  heart:
+  - note: "lavandin"
+    status: verified
+    sources:
+    - armani_ca_profondo
+  - note: "rosemary"
+    status: verified
+    sources:
+    - armani_ca_profondo
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - armani_ca_profondo
+  - note: "patchouli"
+    status: verified
+    sources:
+    - armani_ca_profondo
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armani_ca_profondo:
+    kind: official
+    title: "Acqua di Giò Profondo Eau de Parfum — Armani Beauty Canada"
+    url: https://www.armani-beauty.ca/en_CA/fragrances/men-s-fragrances/acqua-di-gio-profondo-eau-de-parfum/ww-00848-arm.html
+    accessed: '2026-12-13'
+  nst_profondo_2020:
+    kind: press
+    title: "Giorgio Armani Acqua di Giò Profondo ~ new fragrance (Now Smell This, Feb 2020)"
+    url: https://nstperfume.com/2020/02/20/giorgio-armani-aqua-di-gio-profondo-new-fragrance
+    accessed: '2026-12-13'
+  fashionisto_profondo_2020:
+    kind: press
+    title: "Giorgio Armani Acqua di Giò Profondo 2020 campaign (The Fashionisto, May 2020)"
+    url: https://www.thefashionisto.com/giorgio-armani-acqua-di-gio-profondo-2020-campaign/
+    accessed: '2026-12-13'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers come from the house page, which places each note under top, heart or base. The house also names marine notes in the top; left out as generic."
+- "Now Smell This (2020) lists a longer launch list (bergamot, calone, aquozone, lavender, cypress, lentisc, musk, mineral amber). Only the current house list is used."

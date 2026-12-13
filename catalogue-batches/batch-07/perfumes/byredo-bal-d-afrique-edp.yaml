@@ -1,0 +1,121 @@
+id: byredo-bal-d-afrique-edp
+house: byredo
+name: Bal d'Afrique
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - nst_bal_2009
+  - bazaarsg_byredo_2023
+launch_year:
+  value: 2009
+  status: verified
+  sources:
+  - nst_bal_2009
+  - anothermag_bal_2026
+perfumer:
+  value: Jérôme Epinette
+  status: verified
+  sources:
+  - nst_bal_2009
+  - anothermag_bal_2026
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    status: verified
+    sources:
+    - nst_bal_2009
+    - anothermag_bal_2026
+  - note: marigold
+    display: African Marigold
+    status: verified
+    sources:
+    - nst_bal_2009
+    - anothermag_bal_2026
+    - bazaarsg_byredo_2023
+  - note: cyclamen
+    status: verified
+    sources:
+    - nst_bal_2009
+    - anothermag_bal_2026
+  - note: jasmine
+    status: verified
+    sources:
+    - nst_bal_2009
+    - anothermag_bal_2026
+  - note: violet
+    status: verified
+    sources:
+    - nst_bal_2009
+    - anothermag_bal_2026
+    - bazaarsg_byredo_2023
+  - note: vetiver
+    status: verified
+    sources:
+    - nst_bal_2009
+    - anothermag_bal_2026
+  - note: cedar
+    display: Moroccan Cedarwood
+    status: verified
+    sources:
+    - nst_bal_2009
+    - bazaarsg_byredo_2023
+  - note: amber
+    display: Black Amber
+    status: verified
+    sources:
+    - nst_bal_2009
+    - anothermag_bal_2026
+  - note: musk
+    status: verified
+    sources:
+    - nst_bal_2009
+    - anothermag_bal_2026
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_bal_2009:
+    kind: press
+    title: Byredo Bal d'Afrique fragrance review (Now Smell This, Jun 2009)
+    url: https://nstperfume.com/2009/06/03/byredo-bal-dafrique-fragrance-review/
+    accessed: '2026-12-12'
+  anothermag_bal_2026:
+    kind: press
+    title: The Endurance of Byredo's Bal d'Afrique (AnOther Magazine, Jun 2026)
+    url: https://www.anothermag.com/fashion-beauty/17266/byredo-bal-d-afrique-perfume-beauty-editor-fragrance-scent-review
+    accessed: '2026-12-12'
+  bazaarsg_byredo_2023:
+    kind: press
+    title: The 11 Best Byredo Perfumes (Harper's Bazaar Singapore, Oct 2023)
+    url: https://www.harpersbazaar.com.sg/beauty/best-byredo-perfumes
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'byredo.com blocks automated reading (robots), so everything here rests on press. Concentration: Now Smell This plus Harper''s Bazaar Singapore; reviewer may want to confirm on the house page by hand.'
+- 'excluded_single_source: lemon and buchu (Now Smell This only); bergamot, blackcurrant and tonka bean (AnOther only, from staff impressions rather than a note list).'

@@ -1,0 +1,103 @@
+id: byredo-mojave-ghost-edp
+house: byredo
+name: Mojave Ghost
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - nst_mojave_2014
+  - bazaarsg_byredo_2023
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - nst_mojave_2014
+  - entrepreneur_mojave_2024
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ambrette
+    status: verified
+    sources: &three
+    - nst_mojave_2014
+    - nst_mojave_2015
+    - entrepreneur_mojave_2024
+  - note: sapodilla
+    display: Jamaican Sapodilla
+    status: verified
+    sources:
+    - nst_mojave_2014
+    - entrepreneur_mojave_2024
+  - note: violet
+    status: verified
+    sources: *three
+  - note: magnolia
+    status: verified
+    sources: *three
+  - note: sandalwood
+    status: verified
+    sources: *three
+  - note: musk
+    display: Chantilly Musk
+    status: verified
+    sources: *three
+  - note: cedar
+    status: verified
+    sources: *three
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_mojave_2014:
+    kind: press
+    title: Byredo Mojave Ghost ~ new fragrance (Now Smell This, Aug 2014)
+    url: https://nstperfume.com/2014/08/07/byredo-mojave-ghost-new-fragrance
+    accessed: '2026-12-12'
+  nst_mojave_2015:
+    kind: press
+    title: Byredo Mojave Ghost fragrance review (Now Smell This, Feb 2015)
+    url: https://nstperfume.com/2015/02/11/byredo-mojave-ghost-fragrance-review/
+    accessed: '2026-12-12'
+  entrepreneur_mojave_2024:
+    kind: press
+    title: 'The Executive Selection: Byredo Mojave Ghost (Entrepreneur Middle East, Jun 2024)'
+    url: https://mena.entrepreneur.com/?p=3454
+    accessed: '2026-12-12'
+  bazaarsg_byredo_2023:
+    kind: press
+    title: The 11 Best Byredo Perfumes (Harper's Bazaar Singapore, Oct 2023)
+    url: https://www.harpersbazaar.com.sg/beauty/best-byredo-perfumes
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'byredo.com blocks automated reading (robots), so everything rests on press. Unlayered: only Now Smell This (2014, paraphrasing ad copy) gives top/middle/base.'
+- 'Sapodilla: NST 2014 says "Jamaican sapodilla", Entrepreneur says "Jamaican nesberry" (the Jamaican name for sapodilla); NST 2015 says "mamey sapote", a different fruit, so that line is not counted.'
+- 'excluded_single_source: ambergris (NST 2014 only); vetiver (Entrepreneur only); amber (NST 2015 only).'
+- 'Perfumer (Jérôme Epinette is often credited) is named by none of the sources read, so not_verified.'
