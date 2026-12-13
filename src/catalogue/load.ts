@@ -95,20 +95,20 @@ export async function loadCatalogue(db: ClientBase, c: Catalogue, opts: { gitCom
       await db.query(
         `insert into public.perfumes (id, house_id, name, concentration, launch_year, perfumer, family, seasons,
            occasions, tags, longevity_band, sillage_band, notes_basis, formula_note, other_versions, image_status,
-           image_file, live, loaded_at)
-         values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18, now())
+           image_file, bottle, live, loaded_at)
+         values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19, now())
          on conflict (id) do update set house_id = excluded.house_id, name = excluded.name,
            concentration = excluded.concentration, launch_year = excluded.launch_year, perfumer = excluded.perfumer,
            family = excluded.family, seasons = excluded.seasons, occasions = excluded.occasions, tags = excluded.tags,
            longevity_band = excluded.longevity_band, sillage_band = excluded.sillage_band,
            notes_basis = excluded.notes_basis, formula_note = excluded.formula_note,
            other_versions = excluded.other_versions, image_status = excluded.image_status,
-           image_file = excluded.image_file, live = excluded.live, loaded_at = now()`,
+           image_file = excluded.image_file, bottle = excluded.bottle, live = excluded.live, loaded_at = now()`,
         [
           p.id, p.house, p.name, p.concentration.value, p.launch_year.value ?? null, p.perfumer.value ?? null,
           p.family.value ?? null, p.seasons.value ?? [], p.occasions.value ?? [], p.tags.value ?? [],
           p.longevity.value ?? null, p.sillage.value ?? null, p.notes.basis, p.formula_note?.value ?? null,
-          p.other_versions ?? [], p.image.status, p.image.file ?? null, p.live,
+          p.other_versions ?? [], p.image.status, p.image.file ?? null, p.bottle ? JSON.stringify(p.bottle) : null, p.live,
         ],
       );
 

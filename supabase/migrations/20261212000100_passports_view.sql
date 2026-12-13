@@ -13,6 +13,7 @@ select
     'formulaNote', p.formula_note,
     'otherVersions', to_jsonb(p.other_versions),
     'image', jsonb_build_object('status', p.image_status, 'file', p.image_file),
+    'bottle', p.bottle,
     'claims', (
       select coalesce(jsonb_object_agg(fc.field, jsonb_build_object(
         'value', fc.value, 'status', fc.status, 'sources', to_jsonb(fc.source_keys), 'other', fc.other_claim)), '{}'::jsonb)

@@ -48,6 +48,7 @@ create table public.perfumes (
   other_versions      text[] not null default '{}',
   image_status        text not null default 'placeholder' check (image_status in ('placeholder', 'licensed')),
   image_file          text,
+  bottle              jsonb,               -- the real bottle as described in the catalogue
   live                boolean not null default false,
   loaded_at           timestamptz not null default now(),
   unique (house_id, name, concentration)       -- spec 3.0: one passport per house + name + concentration
