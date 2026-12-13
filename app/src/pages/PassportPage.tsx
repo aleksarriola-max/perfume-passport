@@ -4,6 +4,7 @@ import { Link, useParams } from "react-router";
 import { motion, useReducedMotion } from "motion/react";
 import { useReadyCatalogue } from "../state/catalogue";
 import { Bottle } from "../components/Bottle";
+import { officialPage } from "../data/officialPage";
 import { Stamp } from "../components/Stamp";
 import { Notes } from "../components/Notes";
 import { AccordBars } from "../components/AccordBars";
@@ -109,7 +110,20 @@ export function PassportPage() {
               {p.otherVersions.length > 0 && <Field label="Other versions">{p.otherVersions.join(", ")}</Field>}
             </dl>
             {p.formulaNote && <p className="mt-4 text-sm text-ink-soft">{p.formulaNote}</p>}
-            <p className="mt-4 text-xs text-muted">Bottle shown as an illustration, not a photograph.</p>
+            {(() => {
+              const page = officialPage(p);
+              return page ? (
+                <p className="mt-4 text-sm text-ink">
+                  Bottle drawn as an illustration.{" "}
+                  <a href={page.url} target="_blank" rel="noopener noreferrer" className="underline decoration-gold underline-offset-2">
+                    See the real bottle at {page.host}
+                  </a>
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </p>
+              ) : (
+                <p className="mt-4 text-xs text-muted">Bottle shown as an illustration, not a photograph.</p>
+              );
+            })()}
 
             <div className="mt-8 border-t border-rule pt-5">
               <h2 className="display mb-3 text-xl text-ink">In my collection</h2>
