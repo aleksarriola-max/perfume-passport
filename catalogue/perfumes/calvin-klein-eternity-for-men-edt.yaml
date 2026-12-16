@@ -85,3 +85,13 @@ review_notes:
 - 'Two current Calvin Klein US pages for the Eau de Toilette label pyramids that disagree. The single-bottle page gives top mandarin, lavender, green botanics; middle basil, geranium, sage; base sandalwood, rosewood, amber. The three-size set page gives top mandarin, sage, galbanum; middle basil, geranium, lavender; base cedarwood, moss, amber. Because the house contradicts itself on layers, the passport uses one unlayered list of the six notes both pages name (mandarin, lavender, sage, basil, geranium, amber). Excluded until Aleks decides: sandalwood and rosewood (single page only) and galbanum, cedarwood and moss (set page only). "Green botanics" is generic, so it is not a note.'
 - 'Launch year and perfumer not verified: the Now Smell This perfumer index lists "Calvin Klein Eternity for men (1989)" under Carlos Benaim, but no second qualifying source was found within the lookup budget. Wikipedia''s Eternity article gives neither. The house pages name neither.'
 - 'Not the same perfume as calvin-klein-eternity-edp (Eternity for women), so other_versions is empty.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2f4ea"
+  juice: "#e4e8a8"
+  cap: "cylinder"
+  cap_colour: "#c4c6c8"
+  label: "printed"
+  label_size: "large"
+  source: "ck_efm"

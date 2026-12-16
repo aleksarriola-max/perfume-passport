@@ -83,3 +83,15 @@ review_notes:
 - 'Current product page (Prada Beauty) is headed Eau de Toilette and lists 10 to 150 ml plus a refill. One passage in its body says "Eau de Parfum", which conflicts with the heading, the URL and the size list, so the heading is taken as the house label. The EDP and Le Parfum are separate products and would be separate passports.'
 - 'Notes: the product page names bergamot, vetiver and iris (it heads them "Fougere notes"). Prada''s own Luna Rossa Ocean story page names, for the Eau de Toilette, citrus with lavender and sage, then a suede and saffron accord and orris. Orris is recorded as iris, and "citrus" alone is generic, so it is not a note. Neither page labels layers, and the story page''s sentence order is not an explicit opens/dries-down order, so the list is unlayered. The INCI list is ignored.'
 - 'Launch year and perfumer not verified: neither house page gives them, and no two qualifying press sources were reached within the lookup budget (retailer reviews such as Escentual''s don''t count). The house calls it "the new men''s fragrance" without a date.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#1e3a66"
+  juice: "#14284a"
+  cap: "cylinder"
+  cap_colour: "#141416"
+  accent: "#c8202e"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#b01c2c"
+  source: "prada_lro"
