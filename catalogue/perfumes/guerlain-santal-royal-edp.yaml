@@ -8,7 +8,8 @@ concentration:
   sources:
   - guerlain_sr
 launch_year:
-  status: not_verified
+  value: 2014
+  status: verified
   sources:
   - ps_sr_2014
   - gpb_sr
@@ -19,9 +20,10 @@ perfumer:
   - ps_sr_2014
   - gpb_sr
 formula_note:
-  value: The Guerlain Perfumes blog reports that Santal Royal was reformulated by Thierry Wasser and relaunched in 2024 in the Absolus Allegoria collection (it launched in 2014 in Les Absolus d'Orient).
+  value: Reformulated by Thierry Wasser and relaunched in 2024 in the Absolus Allegoria collection, which revamps the 2014 Les Absolus d'Orient line in formula and bottle.
   sources:
   - gpb_sr
+  - mdr_aa_2024
 notes:
   basis: unlayered
   unlayered:
@@ -84,9 +86,25 @@ sources:
     title: Santal Royal (c2014) — Guerlain Perfumes blog (2 Oct 2014, updated for the 2024 relaunch)
     url: https://guerlainperfumesblog.blogspot.com/2014/10/santal-royal-c2014.html
     accessed: '2026-12-16'
+  mdr_aa_2024:
+    kind: press
+    title: Guerlain reveals Absolus Allegoria Rose Amira fragrance exclusively with Dubai Duty Free — The Moodie Davitt Report (12 Mar 2024)
+    url: https://moodiedavittreport.com/?p=409288
+    accessed: '2026-12-16'
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'The house now sells it as "Absolus Allegoria Santal Royal - Eau de Parfum". The passport keeps the perfume name Santal Royal and treats Absolus Allegoria as the collection, as with Les Exclusifs de Chanel. The page showed "temporarily unavailable" next to an add-to-cart button, but it is a current product page.'
 - 'Notes are the five materials the house description names (sandalwood, dark leather, oud accord, jasmine, rose), with no layers, so unlayered. The house INCI list is ignored. The 2014 launch lists (neroli, cinnamon, amber/ambergris, musk) describe the earlier formula and are not used.'
-- 'Launch year not verified: Perfume Shrine (6 Oct 2014) and the Guerlain Perfumes blog both place the launch in 2014, but the blog says the 2024 Absolus Allegoria version was reformulated, with Wasser revisiting the structure. Whether that makes it a new composition (D-014, 2024) or the same perfume reformulated (rule 9, 2014) is for Aleks. Only one source describes the 2024 change.'
+- 'Launch year 2014 (refresh 04, 2026-12-16): Perfume Shrine and the Guerlain Perfumes blog both date the launch to 2014 in Les Absolus d''Orient. Two sources now describe the 2024 Absolus Allegoria version, and both treat it as the same perfume revised: the blog says it was reformulated and relaunched, with Wasser reinterpreting his own composition, and The Moodie Davitt Report (Mar 2024) says five of the six Absolus Allegoria scents, Santal Royal among them, revamp the Absolus d''Orient fragrances in formula and bottle. Only Rose Amira was new. So this is a reformulation kept under the current-formula rule (notes from the current page), not a new composition sold under an old name (D-014), and the year is 2014. The house page gives no year.'
 - 'Perfumer: both press sources credit Thierry Wasser for the 2014 original, and the Guerlain Perfumes blog also credits him with the 2024 revision. The house page names him only as house perfumer, about sandalwood sourcing.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#161414"
+  opaque: true
+  cap: "sphere"
+  cap_colour: "#d4b15c"
+  accent: "#c9a24a"
+  label: "printed"
+  label_size: "large"
+  source: "guerlain_sr"

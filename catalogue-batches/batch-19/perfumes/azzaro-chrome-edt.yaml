@@ -1,0 +1,71 @@
+id: azzaro-chrome-edt
+house: azzaro
+name: Chrome
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - azzaro_chrome
+launch_year:
+  status: not_verified
+  sources:
+  - bespoke_chrome
+perfumer:
+  status: not_verified
+  sources:
+  - bespoke_chrome
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources: &h
+    - azzaro_chrome
+  - note: tea
+    display: Woody-Tea Accord
+    status: verified
+    sources: *h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  azzaro_chrome:
+    kind: official
+    title: Chrome Eau de Toilette — Azzaro
+    url: https://www.azzaro.com/en/fragrances/azzaro-chrome/eau-de-toilette
+    accessed: '2026-12-16'
+  bespoke_chrome:
+    kind: press
+    title: Azzaro Chrome Men's Fragrance Review — Bespoke Unit (2017, updated 2020)
+    url: https://bespokeunit.com/articles/fragrance/azzaro-chrome/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft, not shipped: only 2 verified notes (minimum 4). The current house page (azzaro.com, Chrome Eau de Toilette, family "citrus aquatic woody") names fresh citrus, white musk, aquatic and green touches and a woody-tea accord, with no layers. Only white musk and tea are named materials; citrus, aquatic and green are generic (ruling 1). The page shows no sizes or buy button in its text, as with the other Azzaro passports on the same site.'
+- 'Bespoke Unit (2017/2020) gives a labelled pyramid (rosemary, bergamot, lemon, pineapple leaf; oakmoss, coriander, neroli, jasmine; rosewood, cedarwood, tonka bean, labdanum) without naming its source. It is one press source and was not used. Searches otherwise turned up only retailers and banned databases.'
+- 'Launch year and perfumer not verified: Bespoke Unit credits Gérard Haury and gives both 1996 and 1997, a single source that contradicts itself. The house page names neither. Azzaro also sells Chrome Eau de Parfum, Parfum and other flankers, which would be separate passports.'

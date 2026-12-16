@@ -1,0 +1,71 @@
+id: montblanc-legend-red-edp
+house: montblanc
+name: Legend Red
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mb_lr
+launch_year:
+  status: not_verified
+  sources:
+  - nst_lr_2022
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    display: Blood Orange
+    status: verified
+    sources: &h
+    - mb_lr
+  - note: sage
+    status: verified
+    sources: *h
+  - note: mahogany
+    display: Mahogany Woods
+    status: verified
+    sources: *h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_lr:
+    kind: official
+    title: Montblanc Legend Red Eau de Parfum, 100 ml — Montblanc (UK)
+    url: https://www.montblanc.com/en-gb/montblanc-legend-red-eau-de-parfum-100-ml-MB129755.html
+    accessed: '2026-12-16'
+  nst_lr_2022:
+    kind: press
+    title: Montblanc Legend Red ~ new fragrance — Now Smell This (18 Jan 2022)
+    url: https://nstperfume.com/2022/01/18/montblanc-legend-red-new-fragrance
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft, not shipped: only 3 verified notes (minimum 4). The current UK house page (Eau de Parfum, 30/50/100 ml, add to bag) labels a three-note pyramid: top blood orange, heart sage, base mahogany woods. That is fewer than 4, so it becomes one unlayered list (D-011), and it names no other materials. Now Smell This (Jan 2022) adds grapefruit, cardamom, cedar, juniper berry, Atlas cedar and tonka bean, and calls the sage clary sage, but it is a single press source, so none of these is used. All other results were retailers. A second independent source (or an Interparfums release, official under D-010) for those notes would let this ship.'
+- 'Launch year not verified: Now Smell This (18 Jan 2022) reports it as just launched, a single source. No perfumer is named by the house or NST. Not another version of montblanc-legend-edt (a separate flanker), so other_versions is empty.'

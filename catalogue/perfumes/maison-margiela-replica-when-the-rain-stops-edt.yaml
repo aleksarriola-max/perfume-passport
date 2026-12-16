@@ -1,0 +1,110 @@
+id: maison-margiela-replica-when-the-rain-stops-edt
+house: maison-margiela
+name: Replica When the Rain Stops
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mm_wtrs
+launch_year:
+  value: 2021
+  status: disputed
+  sources:
+  - nst_wtrs_2021
+  other:
+    value: 2022
+    sources:
+    - mc_wtrs_2022
+    - hb_wtrs_2022
+perfumer:
+  value: Fanny Bal
+  status: verified
+  sources:
+  - hb_wtrs_2022
+  - mc_wtrs_2022
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Oil
+    status: verified
+    sources: &h
+    - mm_wtrs
+  - note: pink pepper
+    display: Pink Pepper Essence
+    status: verified
+    sources: *h
+  heart:
+  - note: rose
+    display: Isparta Rose Petal Essence
+    status: verified
+    sources: *h
+  - note: jasmine
+    display: Jasmine Grandiflorum Superinfusion
+    status: verified
+    sources: *h
+  base:
+  - note: pine
+    display: Pine Needle Oil
+    status: verified
+    sources: *h
+  - note: patchouli
+    display: Patchouli Bali Essence
+    status: verified
+    sources: *h
+  - note: moss
+    display: Moss Accord
+    status: verified
+    sources: *h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_wtrs:
+    kind: official
+    title: Replica When the Rain Stops eau de toilette — Maison Margiela (US)
+    url: https://www.maisonmargiela.com/en-us/replica-when-the-rain-stops-eau-de-toilette-8058260955754.html
+    accessed: '2026-12-16'
+  nst_wtrs_2021:
+    kind: press
+    title: Maison Margiela When the Rain Stops ~ new fragrance — Now Smell This (13 Dec 2021)
+    url: https://nstperfume.com/2021/12/13/maison-margiela-when-the-rain-stops-new-fragrance
+    accessed: '2026-12-16'
+  hb_wtrs_2022:
+    kind: press
+    title: Maison Margiela Ushers in Spring With "When the Rain Stops" Replica Fragrance — Hypebeast (Mar 2022)
+    url: https://hypebeast.com/2022/3/maison-margiela-ushers-in-spring-with-replica-when-the-rain-stops-fragrance
+    accessed: '2026-12-16'
+  mc_wtrs_2022:
+    kind: press
+    title: 'Worth it: Maison Margiela ''REPLICA'' When the Rain Stops Eau De Toilette — Marie Claire (6 Jul 2022)'
+    url: https://marieclaire.com/beauty/Maison-Margiela-REPLICA-When-the-Rain-Stops-perfume-review
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The current US house page (Eau de Toilette, 100 ml, add to bag or preorder) labels the pyramid: top bergamot oil, vegetal accord, pink pepper essence; middle aquatic accord, Isparta rose petal essence, jasmine grandiflorum superinfusion; base pine needle oil, patchouli Bali essence, moss accord. "Vegetal accord" and "aquatic accord" name no material, so they are excluded as generic (ruling 1). The other 7 notes keep their labelled layers (D-011). Pine needle oil is recorded as pine, and the moss accord as plain moss (D-015).'
+- 'Launch year disputed: Now Smell This (13 Dec 2021) reports it as already introduced, at Sephora. Hypebeast (Mar 2022, the date taken from its URL) calls it a spring release now available, and Marie Claire (Jul 2022) calls it one of 2022''s newest launches. 2021 is shown as the likely first release, perhaps US first and wider in 2022. Perfumer Fanny Bal is named by Hypebeast and Marie Claire; the house page names no one.'

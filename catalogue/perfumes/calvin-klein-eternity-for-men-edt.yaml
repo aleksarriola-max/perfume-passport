@@ -1,0 +1,87 @@
+id: calvin-klein-eternity-for-men-edt
+house: calvin-klein
+name: Eternity for Men
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - ck_efm
+launch_year:
+  status: not_verified
+  sources:
+  - nst_benaim
+perfumer:
+  status: not_verified
+  sources:
+  - nst_benaim
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources: &b
+    - ck_efm
+    - ck_efm_set
+  - note: lavender
+    status: verified
+    sources: *b
+  - note: sage
+    status: verified
+    sources: *b
+  - note: basil
+    status: verified
+    sources: *b
+  - note: geranium
+    status: verified
+    sources: *b
+  - note: amber
+    status: verified
+    sources: *b
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ck_efm:
+    kind: official
+    title: Eternity Eau De Toilette For Men (50/100/200 ml) — Calvin Klein (US)
+    url: https://www.calvinklein.us/en/men/fragrance/fragrance/eternity-eau-de-toilette-for-men/088300605514.html
+    accessed: '2026-12-16'
+  ck_efm_set:
+    kind: official
+    title: Eternity Eau De Toilette For Men (100 ml, 30 ml and 10 ml set) — Calvin Klein (US)
+    url: https://www.calvinklein.us/en/eternity-eau-de-toilette-for-men/LX002165.html
+    accessed: '2026-12-16'
+  nst_benaim:
+    kind: press
+    title: Carlos Benaim (perfumer index) — Now Smell This
+    url: https://nstperfume.com/perfumers-a-to-e/carlos-benaim/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Two current Calvin Klein US pages for the Eau de Toilette label pyramids that disagree. The single-bottle page gives top mandarin, lavender, green botanics; middle basil, geranium, sage; base sandalwood, rosewood, amber. The three-size set page gives top mandarin, sage, galbanum; middle basil, geranium, lavender; base cedarwood, moss, amber. Because the house contradicts itself on layers, the passport uses one unlayered list of the six notes both pages name (mandarin, lavender, sage, basil, geranium, amber). Excluded until Aleks decides: sandalwood and rosewood (single page only) and galbanum, cedarwood and moss (set page only). "Green botanics" is generic, so it is not a note.'
+- 'Launch year and perfumer not verified: the Now Smell This perfumer index lists "Calvin Klein Eternity for men (1989)" under Carlos Benaim, but no second qualifying source was found within the lookup budget. Wikipedia''s Eternity article gives neither. The house pages name neither.'
+- 'Not the same perfume as calvin-klein-eternity-edp (Eternity for women), so other_versions is empty.'

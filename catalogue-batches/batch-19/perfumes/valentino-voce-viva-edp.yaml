@@ -1,0 +1,84 @@
+id: valentino-voce-viva-edp
+house: valentino
+name: Voce Viva
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - val_vv
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - val_vv
+perfumer:
+  value: Honorine Blanc and Amandine Clerc-Marie
+  status: verified
+  sources:
+  - val_vv
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources: &h
+    - val_vv
+  - note: mandarin
+    status: verified
+    sources: *h
+  heart:
+  - note: orange blossom
+    display: Orange Blossom Absolute
+    status: verified
+    sources: *h
+  - note: gardenia
+    display: Golden Gardenia Accord
+    status: verified
+    sources: *h
+  base:
+  - note: moss
+    display: Crystal Moss Accord
+    status: verified
+    sources: *h
+  - note: vanilla
+    display: Vanilla Infusion
+    status: verified
+    sources: *h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  val_vv:
+    kind: official
+    title: Voce Viva Eau de Parfum — Valentino Beauty (US)
+    url: https://www.valentino-beauty.us/fragrances/fragrances-women/fragrances-women-voce/voce-viva-eau-de-parfum-MPL00961.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The current US house page labels the layers itself: a top of Italian bergamot with mandarin, a heart note of orange blossom absolute with a golden gardenia accord, and a base note of a crystal moss accord with a vanilla infusion. So the basis is published. The crystal moss accord is recorded as plain moss (D-015). The INCI list is ignored.'
+- 'Perfumers and launch year 2020 are stated on the same house page. Voce Viva Intensa and other flankers would be separate passports.'

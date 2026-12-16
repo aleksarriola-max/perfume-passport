@@ -1,0 +1,91 @@
+id: yves-saint-laurent-l-homme-edt
+house: yves-saint-laurent
+name: L'Homme
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - ysl_lh
+launch_year:
+  value: 2006
+  status: verified
+  sources:
+  - nst_lh_2006
+  - bespoke_lh_2017
+perfumer:
+  value: Anne Flipo, Pierre Wargnye and Dominique Ropion
+  status: verified
+  sources:
+  - nst_lh_2006
+  - bespoke_lh_2017
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &h
+    - ysl_lh
+  - note: ginger
+    status: verified
+    sources: *h
+  - note: cardamom
+    status: verified
+    sources: *h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *h
+  - note: vetiver
+    status: verified
+    sources: *h
+  - note: coumarin
+    status: verified
+    sources: *h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_lh:
+    kind: official
+    title: L'Homme Eau de Toilette Spray — YSL Beauty (US)
+    url: https://www.yslbeautyus.com/fragrance/mens-fragrances/lhomme/lhomme-eau-de-toilette/3365440316560.html
+    accessed: '2026-12-16'
+  nst_lh_2006:
+    kind: press
+    title: L'Homme Yves Saint Laurent, Lancôme Miracle Forever ~ new fragrances — Now Smell This (6 Jul 2006)
+    url: https://nstperfume.com/2006/07/06/lhomme-yves-saint-laurent-lancome-miracle-forever-new-fragrances/
+    accessed: '2026-12-16'
+  bespoke_lh_2017:
+    kind: press
+    title: 'Yves Saint Laurent l''Homme Fragrance Review: A Safe Date Choice For Men — Bespoke Unit (2017, updated 2021)'
+    url: https://bespokeunit.com/articles/fragrance/yves-saint-laurent-lhomme-review/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes are the six materials the current US house page names: bergamot, ginger and vetiver in the description, and cardamom, cedarwood and coumarin in its headline. There are no layers and no explicit order, so the list is unlayered. The page keyword "citrus wood" is not a named material, so it is not used. The 2006 launch list in Now Smell This (white pepper, basil, violet leaf, sandalwood, amber, tonka bean and others) is not on the current page and is not used (current formula only).'
+- 'Launch year 2006 and perfumers from Now Smell This (Jul 2006, announcing a September launch as an Eau de Toilette) and Bespoke Unit (2017). The house page names neither. The international page (yslbeauty.com/int) redirected to the US site.'
+- 'Other L''Homme versions (Parfum Intense, Le Parfum, Ultime and others) would be separate passports; none is in the catalogue, so other_versions is empty.'

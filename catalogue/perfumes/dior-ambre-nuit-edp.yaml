@@ -17,6 +17,12 @@ perfumer:
   status: not_verified
   sources:
   - kafka_an_2013
+formula_note:
+  value: First sold in 2009 as an Eau de Cologne in the Dior Homme cologne series, it moved into La Collection Christian Dior (now La Collection Privée) in 2010 and is sold now as an Eau de Parfum. No source found says the composition was changed.
+  sources:
+  - nst_an_2009
+  - nst_lc_2010
+  - kafka_an_2013
 notes:
   basis: unlayered
   unlayered:
@@ -82,6 +88,11 @@ sources:
     title: Christian Dior Ambre Nuit ~ new fragrance — Now Smell This (6 Nov 2009)
     url: https://nstperfume.com/2009/11/06/christian-dior-ambre-nuit-new-fragrance/
     accessed: '2026-12-16'
+  nst_lc_2010:
+    kind: press
+    title: Christian Dior La Collection Christian Dior ~ new fragrances — Now Smell This (23 Nov 2010)
+    url: https://nstperfume.com/2010/11/23/christian-dior-la-collection-christian-dior-new-fragrances/
+    accessed: '2026-12-16'
   kafka_an_2013:
     kind: press
     title: Perfume Review – Dior Ambre Nuit (La Collection Privée) — Kafkaesque (13 Jul 2013)
@@ -97,3 +108,15 @@ review_notes:
 - 'The current house page names amber (as the top) and Damascus rose (as the heart) and no base, fewer than 4, so all notes form one unlayered list (D-011). The house INCI list is ignored.'
 - 'Bergamot, guaiac wood, cedar, ambergris and patchouli come from two press sources: Kafkaesque (2013), which quotes Dior''s own list, and Temptalia (2022, the Eau de Parfum). Temptalia also labels layers and adds grapefruit and pink pepper; it is a single source for those, so they and the layers are not used. Now Smell This (2009) names bergamot, Turkish rose and cistus labdanum only.'
 - 'Launch year 2009: Now Smell This (Nov 2009) announces it, at first as an Eau de Cologne in the Dior Homme cologne series sold at Colette, and Kafkaesque gives 2009. The current Eau de Parfum is treated as the same perfume (rule 9). Perfumer not verified: only Kafkaesque credits François Demachy; the house page names Francis Kurkdjian only for the separate Esprit de Parfum.'
+- 'Launch year re-checked (refresh 04, 2026-12-16): Now Smell This (Nov 2010) says Ambre Nuit, Bois d''Argent and Eau Noire were moved from the Dior Homme cologne collection into the new La Collection Christian Dior, so the perfume now sold as an Eau de Parfum is the 2009 one carried over, not a new composition reusing the name. No qualifying source documents a recomposition, and Kafkaesque (2013) reviews the EDP as the 2009 release. So 2009 stays under rule 9 and D-014 does not apply. Dior''s pages give no year.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2efe6"
+  juice: "#d6a85a"
+  cap: "cylinder"
+  cap_colour: "#161616"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8e8e6"
+  source: "dior_an"

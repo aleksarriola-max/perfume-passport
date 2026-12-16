@@ -8,18 +8,18 @@ concentration:
   sources:
   - chanel_cor
 launch_year:
-  status: not_verified
+  value: 2007
+  status: verified
   sources:
   - nst_cor_2009
+  - kafka_cor_2012
 perfumer:
-  value: Jacques Polge
-  status: disputed
+  value: Jacques Polge and Christopher Sheldrake
+  status: verified
   sources:
-  - nst_cor_2009
-  other:
-    value: Christopher Sheldrake
-    sources:
-    - bdj_cor_2011
+  - kafka_cor_2012
+  - nst_sheldrake
+  - wiki_polge
 notes:
   basis: unlayered
   unlayered:
@@ -86,9 +86,35 @@ sources:
     title: Chanel Coromandel fragrance review — Now Smell This (26 Aug 2009)
     url: https://nstperfume.com/2009/08/26/chanel-coromandel-fragrance-review/
     accessed: '2026-12-16'
+  kafka_cor_2012:
+    kind: press
+    title: 'Perfume Review: Chanel Coromandel – Frankincense & Opium Dens — Kafkaesque (13 Dec 2012)'
+    url: https://kafkaesqueblog.com/tag/coromandel/
+    accessed: '2026-12-16'
+  nst_sheldrake:
+    kind: press
+    title: Christopher Sheldrake (perfumer index) — Now Smell This
+    url: https://nstperfume.com/perfumers-l-to-s/christopher-sheldrake/
+    accessed: '2026-12-16'
+  wiki_polge:
+    kind: reference
+    title: Jacques Polge — Wikipedia
+    url: https://en.wikipedia.org/wiki/Jacques_Polge
+    accessed: '2026-12-16'
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'The current house page says the scent is built around patchouli, vanilla and benzoin, with no layers. Frankincense (recorded as olibanum, its synonym in the vocabulary) comes from Temptalia (2022, Eau de Parfum), which gives it as part of Chanel''s own list, and Bois de Jasmin (2011). Temptalia''s longer labelled pyramid matches the banned databases and is not used. Bois de Jasmin''s jasmine, generic woods and amber are single-source or generic, so they are left out.'
 - 'Formula: Now Smell This (2009) and Bois de Jasmin (2011) review the original Eau de Toilette. The current product is an Eau de Parfum; no qualifying source in this pass documents the change or a reformulation. Only frankincense rests partly on the older reviews, and Temptalia confirms it for the EDP.'
-- 'Perfumer disputed: Now Smell This credits Jacques Polge, and Bois de Jasmin credits Christopher Sheldrake. The house page names neither. They may have worked together, but no qualifying source found says so.'
-- 'Launch year not verified: only Now Smell This states 2007 (for the original EDT). By rule 9 the year is the original''s.'
+- 'Perfumer (refresh 04, 2026-12-16): the earlier dispute is settled as a joint credit. Kafkaesque (2012) says Polge made it together with Sheldrake, the Now Smell This perfumer index lists it under Sheldrake as "with Jacques Polge", and Wikipedia''s Polge article lists it as made with Sheldrake. The 2009 NST review (Polge) and Bois de Jasmin (Sheldrake) each name one of the pair, so nothing contradicts the joint credit. Chanel''s page names no perfumer.'
+- 'Launch year 2007 (refresh 04): Now Smell This (2009 review and perfumer index) and Kafkaesque (2012) give 2007 for the original Eau de Toilette in Les Exclusifs. By rule 9 the year is the original''s.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2f0e8"
+  juice: "#d9bf5a"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#ffffff"
+  source: "chanel_cor"

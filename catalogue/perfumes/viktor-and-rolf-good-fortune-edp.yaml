@@ -1,0 +1,84 @@
+id: viktor-and-rolf-good-fortune-edp
+house: viktor-and-rolf
+name: Good Fortune
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vr_gf_eu
+launch_year:
+  value: 2022
+  status: verified
+  sources:
+  - vr_gf_eu
+  - vr_gf_us
+perfumer:
+  value: Nicolas Beaulieu and Anne Flipo
+  status: verified
+  sources:
+  - vr_gf_us
+notes:
+  basis: published
+  top:
+  - note: fennel
+    status: verified
+    sources: &h
+    - vr_gf_eu
+    - vr_gf_us
+  - note: gentian
+    status: verified
+    sources: *h
+  heart:
+  - note: jasmine
+    display: Jasmine Superinfusion
+    status: verified
+    sources: *h
+  base:
+  - note: vanilla
+    display: Bourbon Vanilla Infusion
+    status: verified
+    sources: *h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vr_gf_eu:
+    kind: official
+    title: Good Fortune Eau de Parfum for Women — Viktor&Rolf (Europe & UK store)
+    url: https://www.viktor-rolf.com/products/good-fortune-eau-de-parfum
+    accessed: '2026-12-16'
+  vr_gf_us:
+    kind: official
+    title: Good Fortune Eau De Parfum — Viktor&Rolf (US, marked discontinued)
+    url: https://us.viktor-rolf.com/good-fortune/good-fortune-eau-de-parfum-VKR_264.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current page (D-019): the Europe & UK house store (viktor-rolf.com) has a Good Fortune Eau de Parfum product page, 50 ml, with a notify-when-in-stock prompt and no discontinued wording. The US house page says the product has been discontinued. The EU/UK page is a current official page, so the passport is written, but please check: the fetch tool served a stored copy of the EU page with no retrieval date, so its status may be out of date.'
+- 'Both house pages label the same pyramid: top fennel and gentian co-distillate, heart jasmine superinfusion, base bourbon vanilla (infusion). So the basis is published, with the co-distillate split into its two named materials. That is exactly 4 notes.'
+- 'Perfumers Nicolas Beaulieu and Anne Flipo are named on the US house page; 2022 is given on both house pages.'
+- 'New vocabulary: fennel and gentian (batch-19/notes.yaml).'

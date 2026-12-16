@@ -8,10 +8,11 @@ concentration:
   sources:
   - dg_k
 launch_year:
-  status: not_verified
+  value: 2019
+  status: verified
   sources:
   - nst_k_2019
-  - gci_k_2020
+  - happi_k_2019
 perfumer:
   value: Daphné Bugey and Nathalie Lorson
   status: verified
@@ -139,6 +140,11 @@ sources:
     title: K by Dolce & Gabbana ~ new fragrance — Now Smell This (13 Aug 2019)
     url: https://nstperfume.com/2019/08/13/k-by-dolce-gabbana-new-fragrance/
     accessed: '2026-12-16'
+  happi_k_2019:
+    kind: press
+    title: Dolce&Gabbana Debuts 'K' for Men — Happi (4 Nov 2019)
+    url: https://www.happi.com/contents/view_breaking-news/2019-11-04/dolcegabbana-debuts-k-for-men/25038
+    accessed: '2026-12-16'
   fh_k_2020:
     kind: press
     title: Dolce&Gabbana men's Eau de Parfum launch — Fashion Headline (24 Sep 2020)
@@ -148,7 +154,7 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'The current house page names only Sicilian lemon, fig and Virginian cedarwood, without layers. The full pyramid comes from two independent press sources (GCI, Aug 2020; Fashion Headline, Sep 2020), which label the same top, heart and base notes, so the basis is published; it includes the three house notes and contradicts nothing on the house page.'
 - 'Pimento is recorded as allspice and nagarmotha as cypriol (same materials). Blood orange is recorded as orange. GCI gives "lemon torchio"; the house says Sicilian lemon.'
-- 'Launch year not verified: GCI says the EDP (Aug 2020) reinterprets the K Eau de Toilette, so by rule 9 the year is the original K''s, likely 2019 (a Now Smell This post of 13 Aug 2019 announces K by Dolce & Gabbana; seen in search results only, not read). If Aleks treats the EDP as its own composition under D-014, 2020 is verified by GCI and Fashion Headline. Fashion Headline gives a 30 Sep 2020 launch in Japan and does not use the name K but shows the K bottle (#KbyDolceGabbana). The house also sells K Eau de Parfum Intense and K Parfum, which are separate passports.'
+- 'Launch year 2019 (refresh 04, 2026-12-16): Now Smell This (13 Aug 2019, read this time) announces K by Dolce & Gabbana as a new Eau de Toilette by Daphné Bugey and Nathalie Lorson, and Happi (4 Nov 2019) reports its launch. GCI (Aug 2020) says the same two perfumers reinterpreted the original for the EDP, building on the EDT, which is still sold. That makes the EDP a later concentration of K, not a new composition reusing an old name, so rule 9 gives the original''s year, as for Y EDP and Sauvage Elixir; D-014 does not apply. The EDP itself came out in 2020 (GCI, Fashion Headline). The house also sells K Eau de Parfum Intense and K Parfum, which are separate passports.'
 bottle:
   body: "tall"
   shoulders: "square"
