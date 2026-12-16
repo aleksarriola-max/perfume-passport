@@ -77,3 +77,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Notes are the house page's 'Main Notes' list plus vanilla from its description; the house gives no layers.
 - 'Launch year and perfumer not verified: the house page names neither, and searches found only retailers and excluded databases.'
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#3b2c4a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#33263f"
+  accent: "#d8bd6a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d8bd6a"
+  source: "initio_side_effect"
