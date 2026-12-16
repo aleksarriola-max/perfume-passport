@@ -6,6 +6,11 @@ concentration:
   value: Eau de Parfum
   status: verified
   sources:
+  pi_lutens:
+    kind: reference
+    title: Serge Lutens house listing — Perfume Intelligence
+    url: https://perfumeintelligence.co.uk/library/perfume/l/houses/Lutens.htm
+    accessed: '2026-12-15'
   - lutens_chergui
 launch_year:
   value: 2001
@@ -14,6 +19,7 @@ launch_year:
   - bdj_chergui
   - shrine_chergui_2009
   - kafka_chergui_2013
+  - pi_lutens
 perfumer:
   value: Christopher Sheldrake
   status: verified
