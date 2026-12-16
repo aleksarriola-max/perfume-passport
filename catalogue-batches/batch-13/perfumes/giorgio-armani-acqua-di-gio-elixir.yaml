@@ -1,0 +1,104 @@
+id: giorgio-armani-acqua-di-gio-elixir
+house: giorgio-armani
+name: Acqua di Giò
+live: true
+concentration:
+  value: Elixir
+  status: verified
+  sources:
+  - armani_adg_elixir
+launch_year:
+  value: 1996
+  status: verified
+  sources:
+  - wiki_adg
+  - national_morillas_2011
+perfumer:
+  status: not_verified
+other_versions:
+- giorgio-armani-acqua-di-gio-edt
+- giorgio-armani-acqua-di-gio-profondo-edp
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - armani_adg_elixir
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - armani_adg_elixir
+  heart:
+  - note: violet
+    display: Violet Accord
+    status: verified
+    sources:
+    - armani_adg_elixir
+  - note: calone
+    display: Calone™
+    status: verified
+    sources:
+    - armani_adg_elixir
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - armani_adg_elixir
+  - note: leather
+    display: Leathery Accord
+    status: verified
+    sources:
+    - armani_adg_elixir
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armani_adg_elixir:
+    kind: official
+    title: Acqua di Giò Elixir — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/mens-perfumes/acqua-di-gio/acqua-di-gio-elixir/ww-00926-arm.html
+    accessed: '2026-12-15'
+  wiki_adg:
+    kind: reference
+    title: Acqua di Giò — Wikipedia
+    url: https://en.wikipedia.org/wiki/Acqua_di_Gi%C3%B2
+    accessed: '2026-12-12'
+  national_morillas_2011:
+    kind: press
+    title: Premier perfumer Alberto Morillas offers insight on winning scents (The National, Nov 2011)
+    url: https://www.thenationalnews.com/lifestyle/premier-perfumer-alberto-morillas-offers-insight-on-winning-scents-1.455652
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration 'Elixir' is the only label on the house page (no Parfum/EDP); retailers variously call it EDP, Parfum
+  or perfume extract, which is ignored. Name 'Acqua di Giò' with concentration Elixir, matching giorgio-armani-acqua-di-gio-edt.
+- Launch year is the original Acqua di Giò's (1996, rule 9), on the sources of giorgio-armani-acqua-di-gio-edt.
+- Pyramid published by the house. The heart's 'aquatic accord' is generic and left out; 'violet accord' and 'leathery
+  accord' are recorded as violet and leather with the accord in display.
+- 'Perfumer not verified: the house names no one and a search found only retailers and databases.'

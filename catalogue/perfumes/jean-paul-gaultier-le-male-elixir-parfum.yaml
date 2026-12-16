@@ -1,0 +1,93 @@
+id: jean-paul-gaultier-le-male-elixir-parfum
+house: jean-paul-gaultier
+name: Le Male Elixir
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - jpg_lme
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+other_versions:
+- jean-paul-gaultier-le-male-edt
+- jean-paul-gaultier-le-male-le-parfum-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mint
+    status: verified
+    sources:
+    - jpg_lme
+  - note: lavender
+    status: verified
+    sources:
+    - jpg_lme
+  - note: bergamot
+    status: verified
+    sources:
+    - jpg_lme
+  - note: tonka bean
+    status: verified
+    sources:
+    - jpg_lme
+  - note: honey
+    status: verified
+    sources:
+    - jpg_lme
+  - note: tobacco
+    status: verified
+    sources:
+    - jpg_lme
+  - note: benzoin
+    status: verified
+    sources:
+    - jpg_lme
+  - note: vanilla
+    status: verified
+    sources:
+    - jpg_lme
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jpg_lme:
+    kind: official
+    title: Le Male Elixir Parfum — Jean Paul Gaultier (US)
+    url: https://www.jeanpaulgaultier.com/us/en/p/range-le-male/le-male-elixir-parfum-000000000065189084
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Assignment said concentration Elixir; the house labels it 'Le Male Elixir Parfum', so the concentration is Parfum
+  (in the list) and the id is jean-paul-gaultier-le-male-elixir-parfum (was jean-paul-gaultier-le-male-elixir).
+  'Elixir' stays in the name, as 'Le Parfum' does in jean-paul-gaultier-le-male-le-parfum-edp.
+- 'Launch year not verified: only Now Smell This (29 Mar 2023, ''will launch'') dates it; a second search found
+  only retailers and databases. Rule 9 does not apply because Le Male Elixir is a named flanker, not just a concentration
+  of Le Male.'
+- 'Perfumer not verified: the house credits no one and Now Smell This says it doesn''t know.'
+- 'Notes unlayered: the page shows a top/heart/base heading without assigning notes, and its prose order (mint and
+  lavender first, then tonka, honey and benzoin) leaves bergamot, tobacco and vanilla unplaced.'

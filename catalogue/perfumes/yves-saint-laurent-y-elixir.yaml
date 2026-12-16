@@ -1,0 +1,95 @@
+id: yves-saint-laurent-y-elixir
+house: yves-saint-laurent
+name: Y
+live: true
+concentration:
+  value: Elixir
+  status: verified
+  sources:
+  - ysl_y_elixir
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - nst_y_2017
+  - pamper_y_2018
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - ysl_y_elixir
+other_versions:
+- yves-saint-laurent-y-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    display: Diva Lavender
+    status: verified
+    sources:
+    - ysl_y_elixir
+  - note: geranium
+    status: verified
+    sources:
+    - ysl_y_elixir
+  - note: olibanum
+    display: Incense
+    status: verified
+    sources:
+    - ysl_y_elixir
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - ysl_y_elixir
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_y_elixir:
+    kind: official
+    title: Y L'Elixir — YSL Beauty (Australia)
+    url: https://www.yslbeauty.com.au/fragrance/mens-perfume/y/y-l--elixir/WW-51155YSL.html
+    accessed: '2026-12-15'
+  nst_y_2017:
+    kind: press
+    title: Yves Saint Laurent Y ~ new fragrance (Now Smell This, 11 Aug 2017)
+    url: https://nstperfume.com/2017/08/11/yves-saint-laurent-y-new-fragrance/
+    accessed: '2026-12-12'
+  pamper_y_2018:
+    kind: press
+    title: 'New in: YSL Y Eau de Parfum (Pamper.my, 9 Oct 2018)'
+    url: https://pamper.my/news/beauty/body/newin-ysl-fragrance-y-eau-de-toilette-men
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own label is ''Elixir'' (the page calls it the highest concentration of Y and uses
+  no Parfum/EDP label). The Australian page names it ''Y L''Elixir'', the US page ''Y Elixir''; the passport name
+  is ''Y'' with concentration Elixir, matching yves-saint-laurent-y-edp.'
+- Launch year is the original Y's (2017, rule 9), on the sources of yves-saint-laurent-y-edp. The Elixir's own launch
+  year was not looked up (the page shows only a 'NEW' badge).
+- 'Notes unlayered: the page gives no top/heart/base. ''Mysterious incense'' is recorded as olibanum (display ''Incense'').
+  The US page (yslbeautyus.com) could not be fetched.'

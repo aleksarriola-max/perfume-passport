@@ -1,0 +1,101 @@
+id: dior-sauvage-parfum
+house: dior
+name: Sauvage
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - dior_sauvage_parfum
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_2015
+  - wiki_demachy
+perfumer:
+  status: not_verified
+other_versions:
+- dior-sauvage-edt
+- dior-sauvage-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Calabrian Mandarin
+    status: verified
+    sources:
+    - dior_sauvage_parfum
+  - note: bergamot
+    status: verified
+    sources:
+    - dior_sauvage_parfum
+  - note: sandalwood
+    display: Sri Lankan Sandalwood
+    status: verified
+    sources:
+    - dior_sauvage_parfum
+  - note: cedar
+    status: verified
+    sources:
+    - dior_sauvage_parfum
+  - note: vanilla
+    status: verified
+    sources:
+    - dior_sauvage_parfum
+  - note: tonka bean
+    status: verified
+    sources:
+    - dior_sauvage_parfum
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_sauvage_parfum:
+    kind: official
+    title: Sauvage Parfum — Dior (Hungary, English)
+    url: https://dior.com/en_hu/beauty/products/sauvage-parfum-Y0998004.html
+    accessed: '2026-12-15'
+  nst_2015:
+    kind: press
+    title: Christian Dior Sauvage ~ new fragrance (Now Smell This, Aug 2015, citing WWD)
+    url: https://nstperfume.com/2015/08/09/christian-dior-sauvage-new-fragrance
+    accessed: '2026-12-12'
+  wiki_demachy:
+    kind: reference
+    title: François Demachy — Wikipedia
+    url: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Demachy
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Parfum from the house's own product name 'Sauvage Parfum'; name kept as 'Sauvage' to match dior-sauvage-edt
+  and chanel-bleu-de-chanel-parfum.
+- Launch year is the original Sauvage's (2015, rule 9), on the sources of dior-sauvage-edt.
+- 'Notes unlayered: the page groups them under three headings (mandarin and bergamot; sandalwood and cedar; vanilla
+  and tonka bean) without top/heart/base labels.'
+- 'Perfumer not verified: the page names no perfumer for the Parfum and a search found no press credit; Demachy''s
+  credit for the original is not carried over.'

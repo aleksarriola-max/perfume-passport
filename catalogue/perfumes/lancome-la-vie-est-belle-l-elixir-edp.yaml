@@ -1,0 +1,112 @@
+id: lancome-la-vie-est-belle-l-elixir-edp
+house: lancome
+name: La Vie Est Belle L'Elixir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lancome_lveb_elixir
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - nst_lveb_elixir_2024
+  - fgr_lveb_elixir_2024
+perfumer:
+  status: not_verified
+other_versions:
+- lancome-la-vie-est-belle-edp
+notes:
+  basis: house_prose
+  top:
+  - note: raspberry
+    display: Liquorous Raspberry Accord
+    status: verified
+    sources:
+    - lancome_lveb_elixir
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - lancome_lveb_elixir
+  heart:
+  - note: violet leaf
+    display: Violet Leaf Absolute
+    status: verified
+    sources:
+    - lancome_lveb_elixir
+  - note: rose
+    display: Rose Heart Absolute
+    status: verified
+    sources:
+    - lancome_lveb_elixir
+  base:
+  - note: cocoa
+    display: Cocoa Butter Absolute
+    status: verified
+    sources:
+    - lancome_lveb_elixir
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - lancome_lveb_elixir
+  - note: cedar
+    display: Virginia Cedar
+    status: verified
+    sources:
+    - lancome_lveb_elixir
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lancome_lveb_elixir:
+    kind: official
+    title: La Vie est Belle L'Elixir Eau de Parfum — Lancôme (Canada)
+    url: https://www.lancome.ca/en/fragrance/la-vie-est-belle-l-elixir-eau-de-parfum/00973-LAC.html
+    accessed: '2026-12-15'
+  nst_lveb_elixir_2024:
+    kind: press
+    title: Lancôme La Vie est Belle L'Elixir ~ new fragrance (Now Smell This, Aug 2024)
+    url: https://nstperfume.com/2024/08/16/lancome-la-vie-est-belle-lelixir-new-fragrance/
+    accessed: '2026-12-15'
+  fgr_lveb_elixir_2024:
+    kind: press
+    title: Julia Roberts leads Lancôme's La vie est Belle L'Elixir campaign (Fashion Gone Rogue, Oct 2024)
+    url: https://fashiongonerogue.com/julia-roberts-lancome-la-vie-est-belle/lancome-la-vie-est-belle-lelixir-bottle
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Assignment said concentration Elixir; the house labels it 'La Vie est Belle L'Elixir Eau de Parfum', so the concentration
+  is Eau de Parfum and the id is lancome-la-vie-est-belle-l-elixir-edp (was lancome-la-vie-est-belle-elixir). 'L'Elixir'
+  stays in the name as a named flanker, so the launch year is its own.
+- 'Launch year 2024: Now Smell This reports the launch in August 2024; Fashion Gone Rogue (Oct 2024) calls it a
+  new perfume in its 2024 campaign. Neither prints a release date.'
+- 'Notes basis house_prose: the house text says it begins with raspberry and bergamot, moves to violet leaf and
+  rose, and names cocoa butter, leather accord and Virginia cedar as the base.'
+- 'Perfumer not verified: Now Smell This credits Christophe Raynaud and Antoine Maisondieu, but the house names
+  no one and no second source was found.'

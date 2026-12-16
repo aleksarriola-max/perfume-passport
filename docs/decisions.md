@@ -52,3 +52,5 @@ Added to lists.yaml: Eau de Toilette Intense, Eau de Parfum Intense, Parfum Inte
 Extrait de Parfum, Eau Fraîche, Cologne Intense, Body Mist, Hair Mist, Attar, Solid Perfume.
 The concentration is always the house's own label. Sauvage Elixir, Y Elixir and similar flankers get
 their own passports.
+
+Also added (D-020, 2026-12-15): Fragrance Mist (Victoria's Secret's label) and Fine Fragrance Mist (Bath & Body Works').

@@ -1,0 +1,89 @@
+id: paco-rabanne-phantom-parfum
+house: paco-rabanne
+name: Phantom
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - rabanne_phantom_parfum
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - bm_phantom_2021
+  - bp_phantom_2021
+perfumer:
+  status: not_verified
+other_versions:
+- paco-rabanne-phantom-edt
+notes:
+  basis: published
+  top:
+  - note: vetiver
+    status: verified
+    sources:
+    - rabanne_phantom_parfum
+  heart:
+  - note: lavender
+    display: Lavender Trio
+    status: verified
+    sources:
+    - rabanne_phantom_parfum
+  base:
+  - note: vanilla
+    display: Vanilla Bean
+    status: verified
+    sources:
+    - rabanne_phantom_parfum
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rabanne_phantom_parfum:
+    kind: official
+    title: Phantom Parfum — Rabanne (UK)
+    url: https://www.rabanne.com/uk/en_GB/fragrance/p/phantom-parfum--000000000065188737
+    accessed: '2026-12-15'
+  bm_phantom_2021:
+    kind: press
+    title: 'Robot love: Paco Rabanne''s Phantom looks to the future of fragrance (BeautyMatter, 4 Aug 2021)'
+    url: https://beautymatter.com/articles/robot-love-paco-rabannes-phantom-looks-to-the-future-of-fragrance-with-a-nod-to-the-past
+    accessed: '2026-12-13'
+  bp_phantom_2021:
+    kind: press
+    title: Paco Rabanne debuts Phantom, its first connected fragrance (Beauty Packaging, 3 Aug 2021)
+    url: https://www.beautypackaging.com/contents/view_breaking-news/2021-08-03/paco-rabanne-debuts-phantom-its-first-connected-fragrance/
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'FAILS 5.1: only 3 verified notes.'
+- The house pages (UK and US) for Phantom Parfum name only three notes, one per layer (vetiver, lavender trio, vanilla
+  bean), and the overview names no others. Retailer and database lists were not used.
+- Concentration Parfum from the house's product name 'Phantom Parfum'; name 'Phantom', matching paco-rabanne-phantom-edt.
+- 'Launch year is the original Phantom''s (2021, rule 9), on the sources of paco-rabanne-phantom-edt. Perfumer not
+  verified: the house names no one.'

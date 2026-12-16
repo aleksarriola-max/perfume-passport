@@ -1,0 +1,98 @@
+id: tom-ford-ombre-leather-parfum
+house: tom-ford
+name: Ombré Leather
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - tf_ombre_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+other_versions:
+- tom-ford-ombre-leather-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cardamom
+    status: verified
+    sources:
+    - tf_ombre_parfum
+  - note: violet leaf
+    status: verified
+    sources:
+    - tf_ombre_parfum
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - tf_ombre_parfum
+  - note: leather
+    display: Black Leather
+    status: verified
+    sources:
+    - tf_ombre_parfum
+  - note: tobacco
+    display: Green Tobacco
+    status: verified
+    sources:
+    - tf_ombre_parfum
+  - note: patchouli
+    status: verified
+    sources:
+    - tf_ombre_parfum
+  - note: moss
+    display: White Moss
+    status: verified
+    sources:
+    - tf_ombre_parfum
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - tf_ombre_parfum
+  - note: amber
+    status: verified
+    sources:
+    - tf_ombre_parfum
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_ombre_parfum:
+    kind: official
+    title: Ombré Leather Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/ombre-leather-parfum
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Parfum from the house's product name 'Ombré Leather Parfum'; name 'Ombré Leather', matching tom-ford-ombre-leather-edp.
+- 'Launch year not verified: rule 9 would take the original''s year, but tom-ford-ombre-leather-edp has it not_verified
+  too, and no lookup was spent on it here.'
+- 'Notes unlayered: the page lists six key notes and its text adds violet leaf, cedarwood and green tobacco, with
+  no layers.'
+- 'Perfumer not verified: the house names no one.'

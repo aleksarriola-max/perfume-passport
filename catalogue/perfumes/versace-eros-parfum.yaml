@@ -1,0 +1,139 @@
+id: versace-eros-parfum
+house: versace
+name: Eros
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - versace_eros_parfum
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - nst_eros_2012
+  - mdr_eros_2012
+perfumer:
+  status: not_verified
+other_versions:
+- versace-eros-edt
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Italian Lemon Orpur®
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: mandarin
+    display: Italian Mandarin Orpur®
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: litsea cubeba
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: elemi
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: black pepper
+    status: verified
+    sources:
+    - versace_eros_parfum
+  heart:
+  - note: pomarose
+    display: Pomarose®
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: geranium
+    display: Egyptian Geranium Orpur®
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: lavender
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: clary sage
+    status: verified
+    sources:
+    - versace_eros_parfum
+  base:
+  - note: benzoin
+    display: Benzoin Orpur®
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: cashmeran
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: patchouli
+    display: Patchouli Coeur Indonesia Orpur®
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: vanilla
+    status: verified
+    sources:
+    - versace_eros_parfum
+  - note: vetiver
+    display: Haitian Vetiver Orpur®
+    status: verified
+    sources:
+    - versace_eros_parfum
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  versace_eros_parfum:
+    kind: official
+    title: Eros Parfum 100 ml — Versace (UK)
+    url: https://www.versace.com/gb/en/eros-parfum-100-ml-black/R740210-R100MLS_RTU_TU_RNUL__.html
+    accessed: '2026-12-15'
+  nst_eros_2012:
+    kind: press
+    title: Versace Eros — new fragrance (Now Smell This, Oct 2012)
+    url: https://nstperfume.com/2012/10/12/versace-eros-new-fragrance
+    accessed: '2026-12-12'
+  mdr_eros_2012:
+    kind: press
+    title: Euroitalia channels the Greek god of love for new Versace scent — Moodie Davitt Report
+    url: https://moodiedavittreport.com/euroitalia-channels-the-greek-god-of-love-for-new-versace-scent/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Parfum from the house's product name 'Eros Parfum'; name 'Eros', matching versace-eros-edt.
+- Launch year is the original Eros's (2012, rule 9), on the sources of versace-eros-edt. Retailers date the Parfum
+  to 2021; not checked further.
+- Pyramid published by the house. One top-note entry on the page read only 'Madagascar Orpur' (the material name
+  seemed cut off), so it is left out. 'Benzoin Orpur® Cashmeran' is read as two notes, benzoin and cashmeran; a
+  reviewer may want to check the page.
+- 'Perfumer not verified: the house names no one and a search found only retailers.'

@@ -1,0 +1,96 @@
+id: prada-luna-rossa-carbon-edp
+house: prada
+name: Luna Rossa Carbon
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_lrc_edp
+  - pradabeauty_lrc_edp
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - nst_lrc_2017
+  - openers_lrc_2017
+perfumer:
+  status: not_verified
+other_versions:
+- prada-luna-rossa-carbon-edt
+notes:
+  basis: published
+  top:
+  - note: lavender
+    status: verified
+    sources:
+    - prada_lrc_edp
+    - pradabeauty_lrc_edp
+  heart:
+  - note: licorice
+    display: Licorice Accord
+    status: verified
+    sources:
+    - prada_lrc_edp
+    - pradabeauty_lrc_edp
+  base:
+  - note: cypress
+    status: verified
+    sources:
+    - prada_lrc_edp
+    - pradabeauty_lrc_edp
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_lrc_edp:
+    kind: official
+    title: Luna Rossa Carbon EDP 100 ml — Prada (US)
+    url: https://www.prada.com/us/en/p/luna-rossa-carbon-edp-100-ml/2A1159_B008_F0Z99_P_ML100
+    accessed: '2026-12-15'
+  pradabeauty_lrc_edp:
+    kind: official
+    title: Luna Rossa Carbon Eau de Parfum — Prada Beauty
+    url: https://www.prada-beauty.com/fragrance/luna-rossa-carbon-eau-de-parfum/MPL01859.html
+    accessed: '2026-12-15'
+  nst_lrc_2017:
+    kind: press
+    title: Prada Luna Rossa Carbon ~ new fragrance (Now Smell This, Feb 2017)
+    url: https://nstperfume.com/2017/02/11/prada-luna-rossa-carbon-new-fragrance/
+    accessed: '2026-12-12'
+  openers_lrc_2017:
+    kind: press
+    title: Prada Luna Rossa Carbon (openers, May 2017)
+    url: https://openers.jp/en/newsboard/newsboard_beauty/jWdGok9z
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'FAILS 5.1: only 3 verified notes.'
+- 'Both house pages (prada.com and prada-beauty.com) name only three key notes for the EDP: lavender (top), licorice
+  accord (heart) and cypress (base). The EDT''s notes are not carried over.'
+- 'Launch year is the original Luna Rossa Carbon''s (2017, rule 9), on the 2017 launch coverage cited by prada-luna-rossa-carbon-edt.
+  Perfumer not verified: the house names no one.'

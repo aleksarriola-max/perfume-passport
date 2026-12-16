@@ -1,0 +1,111 @@
+id: yves-saint-laurent-libre-edp-intense
+house: yves-saint-laurent
+name: Libre
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - ysl_libre_intense
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - wwd_2019
+  - nst_2019
+perfumer:
+  value: Anne Flipo and Carlos Benaïm
+  status: verified
+  sources:
+  - nst_libre_intense_2020
+  - fashion_ysl_2020
+other_versions:
+- ysl-libre-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    display: Lavender Essence
+    status: verified
+    sources:
+    - ysl_libre_intense
+    - nst_libre_intense_2020
+  - note: orange blossom
+    status: verified
+    sources:
+    - ysl_libre_intense
+    - nst_libre_intense_2020
+  - note: orchid
+    display: Orchid Accord
+    status: verified
+    sources:
+    - ysl_libre_intense
+    - nst_libre_intense_2020
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources:
+    - ysl_libre_intense
+    - nst_libre_intense_2020
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_libre_intense:
+    kind: official
+    title: Libre Eau de Parfum Intense — YSL Beauty (US)
+    url: https://www.yslbeautyus.com/fragrance/womens-fragrances/libre/libre-eau-de-parfum-intense/306YSL.html
+    accessed: '2026-12-15'
+  nst_libre_intense_2020:
+    kind: press
+    title: Yves Saint Laurent Libre Intense ~ new fragrance (Now Smell This, Aug 2020)
+    url: https://nstperfume.com/2020/08/14/yves-saint-laurent-libre-intense-new-fragrance
+    accessed: '2026-12-15'
+  fashion_ysl_2020:
+    kind: press
+    title: New fragrances from YSL Beauty (Fashion Magazine, Oct 2020)
+    url: https://fashionmagazine.com/beauty-grooming/ysl-fragrance/
+    accessed: '2026-12-15'
+  wwd_2019:
+    kind: press
+    title: YSL Beauté Poised To Launch Libre Women's Scent (WWD, 31 Jul 2019)
+    url: https://www.pressreader.com/usa/wwd-digital-daily/20190731/281590947174820
+    accessed: '2026-12-12'
+  nst_2019:
+    kind: press
+    title: Yves Saint Laurent Libre ~ new fragrance (Now Smell This, Aug 2019)
+    url: https://nstperfume.com/2019/08/01/yves-saint-laurent-libre-new-fragrance
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration 'Eau de Parfum Intense' is the house's own label (YSL Beauty US product name). Name kept as 'Libre',
+  matching ysl-libre-edp.
+- Launch year is the original Libre's (2019, rule 9), on the sources of ysl-libre-edp; the Intense launched in 2020
+  (Now Smell This, Fashion Magazine).
+- 'Perfumer: Now Smell This and Fashion Magazine both credit Anne Flipo and Carlos Benaïm for the Intense (Fashion
+  spells it ''Anna''); the house page names only Benaïm.'
+- 'Not added (single press source, Now Smell This only): mandarin, bergamot, jasmine, vetiver, ambergris accord,
+  tonka bean.'

@@ -1,0 +1,104 @@
+id: tom-ford-oud-wood-parfum
+house: tom-ford
+name: Oud Wood
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - tf_oud_parfum
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+  - nst_pb_2007
+  - kafka_oud_2013
+perfumer:
+  status: not_verified
+other_versions:
+- tom-ford-oud-wood-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cardamom
+    status: verified
+    sources:
+    - tf_oud_parfum
+  - note: pink pepper
+    status: verified
+    sources:
+    - tf_oud_parfum
+  - note: saffron
+    status: verified
+    sources:
+    - tf_oud_parfum
+  - note: oud
+    status: verified
+    sources:
+    - tf_oud_parfum
+  - note: patchouli
+    status: verified
+    sources:
+    - tf_oud_parfum
+  - note: amber
+    status: verified
+    sources:
+    - tf_oud_parfum
+  - note: tonka bean
+    status: verified
+    sources:
+    - tf_oud_parfum
+  - note: vanilla
+    status: verified
+    sources:
+    - tf_oud_parfum
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_oud_parfum:
+    kind: official
+    title: Oud Wood Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/oud-wood-parfum
+    accessed: '2026-12-15'
+  nst_pb_2007:
+    kind: press
+    title: Tom Ford Private Blend ~ new collection of fragrances (Now Smell This, Feb 2007)
+    url: https://nstperfume.com/2007/02/02/tom-ford-private-blend-new-collection-of-fragrances/
+    accessed: '2026-12-12'
+  kafka_oud_2013:
+    kind: press
+    title: Perfume Review – Tom Ford Private Blend Oud Wood (Kafkaesque, Feb 2013)
+    url: https://kafkaesqueblog.com/2013/02/06/perfume-review-tom-ford-private-blend-oud-wood-an-approachable-oud/
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Parfum from the house's product name 'Oud Wood Parfum'; name 'Oud Wood', matching tom-ford-oud-wood-edp.
+- Launch year is the original Oud Wood's (2007, rule 9), on the sources of tom-ford-oud-wood-edp. The Parfum's own
+  launch year was not looked up.
+- 'Notes unlayered: the page lists six key notes and its text adds vanilla, saffron and amber resin, with no layers.
+  Amber and ''amber resin'' are recorded once as amber.'
+- 'Perfumer not verified: the house names no one; not searched further within budget.'
