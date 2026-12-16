@@ -215,7 +215,7 @@ const SHAPES: Record<string, Shape> = {
 };
 
 const shapeFor = (concentration: string) =>
-  /parfum$|^parfum|extrait/i.test(concentration) && !/eau de parfum/i.test(concentration)
+  /parfum$|^parfum|extrait|elixir|absolu|attar|intense$/i.test(concentration) && !/^eau de parfum$/i.test(concentration)
     ? SHAPES.facet!
     : /eau de parfum/i.test(concentration) ? SHAPES.square! : SHAPES.tall!;
 

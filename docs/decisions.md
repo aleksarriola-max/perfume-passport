@@ -46,3 +46,9 @@ Ralph Lauren has discontinued Polo Blue EDT, so the passport is rebuilt as Polo 
 From batch 12, a perfume is added only if its house has a current official product page for it.
 Existing passports whose house page has gone (Davidoff Cool Water Woman, Elizabeth Arden Green Tea)
 stay as they are, on their earlier official sources.
+
+## D-020 Every concentration a house sells is its own passport (Aleks, 2026-12-15)
+Added to lists.yaml: Eau de Toilette Intense, Eau de Parfum Intense, Parfum Intense, Elixir, Absolu,
+Extrait de Parfum, Eau Fraîche, Cologne Intense, Body Mist, Hair Mist, Attar, Solid Perfume.
+The concentration is always the house's own label. Sauvage Elixir, Y Elixir and similar flankers get
+their own passports.
