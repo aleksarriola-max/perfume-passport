@@ -1,0 +1,5 @@
+# Refresh 05 (2026-12-16)
+1. amouage-interlude-woman-edp: the official URL now redirects to the Amouage homepage. Find the current official product page (any country version). If none exists, set live: false (D-019) with a review_notes line explaining why.
+2. viktor-and-rolf-good-fortune-edp: the US house page says discontinued; the Europe/UK page was only seen as a stored copy. Check whether any official Viktor&Rolf store still sells it. If none does, set live: false (D-019) with a review_notes line.
+3. le-labo-gaiac-10-edp: the official URL now goes to an editorial page about the Tokyo city exclusive. Check that a current Le Labo product page exists for it and that the concentration and notes still match; fix the source or set live: false (D-019).
+4. juliette-has-a-gun-mmmm-edp (check exact id): six of nine notes come from the house's recipe-style descriptive text and meta description, not a note list. Under the brief's house_prose rules, decide whether that text counts as the house naming those notes. If it doesn't, remove them (it becomes a draft); explain either way.
