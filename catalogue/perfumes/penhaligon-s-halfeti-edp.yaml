@@ -92,9 +92,9 @@ image:
 sources:
   pen_halfeti:
     kind: official
-    title: Halfeti Eau de Parfum — Penhaligon's
-    url: https://www.penhaligons.com/us/en/p/halfeti-eau-de-parfum-30-ml--000000000065190234
-    accessed: 2026-12-12
+    title: Halfeti Eau de Parfum 100ml — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/halfeti-eau-de-parfum-100ml--000000000065225962
+    accessed: 2026-12-13
   pen_halfeti_interview:
     kind: official
     title: On the mysteries of Halfeti — in conversation with Christian Provenzano (Penhaligon's)
@@ -109,3 +109,16 @@ review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
   - "Launch year not_verified: only Now Smell This (26 May 2015) was read, and it says the perfume has just launched. The house interview says only 'the last five years'. One more source would verify 2015."
   - The notes come from the product page plus the perfumer interview on the house's own site. 'Levantine spice' is too generic. Now Smell This's longer 2015 list is not used because the house's current text differs.
+  - "Refresh 2026-12-13: source moved from the old 30 ml page to the current US 100 ml product page. It confirms the Eau de Parfum and still names grapefruit, oud accord, rose (the 'black rose') and bergamot as key notes. No claim changed."
+bottle:
+  body: cylinder
+  shoulders: rounded
+  glass: "#eeeee8"
+  juice: "#e2c98e"
+  cap: sphere
+  cap_colour: "#e8e9e5"
+  accent: "#a9b89a"
+  label: plate
+  label_size: large
+  label_colour: "#1e1e1e"
+  source: pen_halfeti

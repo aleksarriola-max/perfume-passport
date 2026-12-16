@@ -1,0 +1,79 @@
+id: initio-side-effect-edp
+house: initio
+name: Side Effect
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - initio_side_effect
+launch_year: &id001
+  status: not_verified
+perfumer: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cinnamon
+    status: verified
+    sources:
+    - initio_side_effect
+  - note: rum
+    status: verified
+    sources:
+    - initio_side_effect
+  - note: tobacco
+    status: verified
+    sources:
+    - initio_side_effect
+  - note: saffron
+    status: verified
+    sources:
+    - initio_side_effect
+  - note: sandalwood
+    status: verified
+    sources:
+    - initio_side_effect
+  - note: hedione
+    status: verified
+    sources:
+    - initio_side_effect
+  - note: vanilla
+    display: Vanilla Bean
+    status: verified
+    sources:
+    - initio_side_effect
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  initio_side_effect:
+    kind: official
+    title: Side Effect — Initio Parfums Privés
+    url: https://us.initioparfums.com/products/side-effect
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the house page's 'Main Notes' list plus vanilla from its description; the house gives no layers.
+- 'Launch year and perfumer not verified: the house page names neither, and searches found only retailers and excluded databases.'

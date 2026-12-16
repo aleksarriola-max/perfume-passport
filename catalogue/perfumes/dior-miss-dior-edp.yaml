@@ -26,38 +26,25 @@ formula_note:
 notes:
   basis: unlayered
   unlayered:
-  - note: lily of the valley
-    status: verified
-    sources: &id001
-    - dior_miss_dior_edp
-  - note: peony
-    display: Peony Accord
-    status: verified
-    sources: *id001
-  - note: iris
-    status: verified
-    sources: *id001
   - note: rose
-    display: Centifolia Rose (Grasse Rose)
+    display: Centifolia Rose Absolute (Grasse Rose)
     status: verified
-    sources: *id001
-  - note: musk
-    display: Musks
-    status: verified
-    sources: *id001
+    sources:
+    - dior_miss_dior_edp
   - note: vanilla
-    display: Papua New Guinean Vanilla
     status: verified
-    sources: *id001
-  - note: benzoin
-    status: verified
-    sources: *id001
+    sources:
+    - dior_miss_dior_edp
   - note: tonka bean
+    display: Tonka Bean Absolute
     status: verified
-    sources: *id001
+    sources:
+    - dior_miss_dior_edp
   - note: sandalwood
+    display: Sandalwood Accord
     status: verified
-    sources: *id001
+    sources:
+    - dior_miss_dior_edp
 family:
   value: Floral
   status: editorial
@@ -87,9 +74,9 @@ image:
 sources:
   dior_miss_dior_edp:
     kind: official
-    title: Miss Dior Eau de Parfum — Dior
-    url: https://dior.com/en_ie/beauty/products/miss-dior-eau-de-parfum-Y0996347.html
-    accessed: '2026-12-12'
+    title: Miss Dior Eau de Parfum — Dior (International)
+    url: https://www.dior.com/en_int/beauty/products/miss-dior-eau-de-parfum-E000001556.html
+    accessed: '2026-12-13'
   dior_tr_new_miss_dior_edp:
     kind: official
     title: Discover the new Miss Dior Eau de Parfum — Dior Türkiye
@@ -100,3 +87,17 @@ review_notes:
 - "Dior's page groups the notes (floral bouquet, rose, \"tender woods\") but gives no top/heart/base order, so one unlayered list."
 - "Launch year 1947 follows the brief (year of the original). The current eau de parfum is a much later composition; its own launch year was not confirmed from two trusted sources. Reviewer may prefer to record that instead."
 - "The Dior Türkiye page (tr.dior.com) is run under Dior's domain; I treated it as official. Reviewer check."
+- "Refresh 2026-12-13: the old product page (Y0996347) now returns 'page not available'. The current international page (E000001556) presents Miss Dior Eau de Parfum as reinvented, in a new bottle, and names only Centifolia (Grasse) rose absolute, vanilla, tonka bean absolute and a sandalwood accord. Following the current-formula rule, lily of the valley, peony, iris, musk and benzoin were removed (no other qualifying source in the file supports them); rose, vanilla, tonka bean and sandalwood stay verified on the new page. The page confirms the Eau de Parfum and the 1947 origin of Miss Dior."
+- "Reviewer check: the new page names no perfumer. The perfumer (François Demachy) and the formula_note rest on the Dior Türkiye page about the previous new Miss Dior EDP; since the EDP has been reinvented again, both may now be out of date."
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: "#f6dadc"
+  juice: "#f29ca4"
+  cap: block
+  cap_colour: "#e6e7e9"
+  accent: "#c8cacc"
+  label: plate
+  label_size: small
+  label_colour: "#f5f5f3"
+  source: dior_miss_dior_edp

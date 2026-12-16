@@ -23,12 +23,11 @@ notes:
   basis: unlayered
   unlayered:
   - note: ylang-ylang
-    display: Ylang-Ylang Essence from the Comoro Islands
     status: verified
     sources: &id001
     - dior_jadore_edp
   - note: rose
-    display: Damascena Rose Essence
+    display: Damascus Rose
     status: verified
     sources: *id001
   - note: jasmine
@@ -36,7 +35,6 @@ notes:
     status: verified
     sources: *id001
   - note: jasmine sambac
-    display: Indian Jasmine Sambac
     status: verified
     sources: *id001
 family:
@@ -68,9 +66,9 @@ image:
 sources:
   dior_jadore_edp:
     kind: official
-    title: J'adore Eau de Parfum — Dior Australia
-    url: https://dior.com/en_au/beauty/products/jadore-F071524009.html
-    accessed: '2026-12-12'
+    title: J'adore Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/j%E2%80%99adore-eau-de-parfum-Y0998031.html
+    accessed: '2026-12-13'
   wiki_jadore:
     kind: reference
     title: J'adore (fragrance) — Wikipedia (citing Chandler Burr, The Perfect Scent, 2008)
@@ -85,3 +83,14 @@ review_notes:
 - "Editorial values are a curator draft for Aleks to overwrite."
 - "Dior places ylang-ylang in the top and rose in the heart but does not place the two jasmines, so the list is unlayered."
 - "The ÇaFleureBon source was confirmed from its headline (Calice Becker, 1999) only; the page body was not fetched. Reviewer check."
+- "Refresh 2026-12-13: source moved to the current Dior US product page (Y0998031). It confirms the Eau de Parfum and names ylang-ylang, Damascus rose, jasmine grandiflorum (Grasse jasmine) and jasmine sambac, so all four notes stay verified. Displays trimmed to what this page says: the Comoro Islands origin and 'Indian' for the sambac are not on it. The page quotes Francis Kurkdjian also naming violet and lily-of-the-valley in a perfumer's remark; not added (outside this refresh, and a reviewer may judge whether that counts as a note list)."
+bottle:
+  body: sculpted
+  shoulders: rounded
+  glass: "#f8f2e4"
+  juice: "#efc86c"
+  cap: sphere
+  cap_colour: "#f2eee6"
+  accent: "#c9a24a"
+  label: none
+  source: dior_jadore_edp

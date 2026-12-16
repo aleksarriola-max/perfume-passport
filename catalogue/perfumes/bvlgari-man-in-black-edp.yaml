@@ -21,17 +21,7 @@ perfumer:
 notes:
   basis: unlayered
   unlayered:
-  - note: rum
-    display: Ambery Rum
-    status: verified
-    sources:
-    - bvlgari_mib
   - note: tuberose
-    status: verified
-    sources:
-    - bvlgari_mib
-  - note: iris
-    display: Iris Concrete
     status: verified
     sources:
     - bvlgari_mib
@@ -41,10 +31,6 @@ notes:
     sources:
     - bvlgari_mib
   - note: benzoin
-    status: verified
-    sources:
-    - bvlgari_mib
-  - note: tonka bean
     status: verified
     sources:
     - bvlgari_mib
@@ -81,9 +67,9 @@ image:
 sources:
   bvlgari_mib:
     kind: official
-    title: Bvlgari Man in Black Eau de Parfum — Bulgari
-    url: https://www.bulgari.com/en-hk/41385.html
-    accessed: '2026-12-12'
+    title: Bvlgari Man In Black Eau de Parfum — Bulgari (UK)
+    url: https://www.bulgari.com/en-gb/product/MAN-IN-BLACK-EDP
+    accessed: '2026-12-13'
   nst_mib_2014:
     kind: press
     title: Bvlgari Man in Black ~ new fragrance (Now Smell This, Jul 2014)
@@ -98,3 +84,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Unlayered: the house text mentions spicy top notes and a floral heart but does not assign the named materials to layers. "Vibrant spices" names no material.'
 - 'Now Smell This and The Fashionisto (both 2014) list the same eight materials as the house page, so the current page and the launch formula agree.'
+- 'Refresh 2026-12-13: source moved to the current UK product page (redesigned refillable flacon). It still confirms Eau de Parfum and Alberto Morillas, and names tuberose absolute, leather accord, Siam benzoin absolute and guaiac wood essence. It no longer names rum, iris or tonka bean (the top is now "vibrant spices accord" and an "ambery accord", both generic). Those three rest only on the 2014 launch reports, so under the current-formula rule they were removed (notes may only be verified or disputed); excluded_not_current: rum, iris, tonka bean. The page now labels top, heart and dry-down, but the top names no material, so the list stays unlayered.'
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: "#1c1c1c"
+  opaque: true
+  cap: cylinder
+  cap_colour: "#b77a5c"
+  accent: "#b77a5c"
+  label: printed
+  label_size: large
+  source: bvlgari_mib

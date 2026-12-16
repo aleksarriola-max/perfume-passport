@@ -1,0 +1,92 @@
+id: chanel-allure-homme-edition-blanche-edp
+house: chanel
+name: Allure Homme Édition Blanche
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chanel_aheb_edp
+launch_year:
+  value: 2008
+  status: verified
+  sources:
+  - nst_aheb_2008
+  - osmoz_aheb
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - nst_aheb_2008
+  - osmoz_aheb
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - chanel_aheb_edp
+  - note: sandalwood
+    display: New Caledonian Sandalwood
+    status: verified
+    sources:
+    - chanel_aheb_edp
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - chanel_aheb_edp
+  - note: vanilla
+    display: Vanilla from Madagascar
+    status: verified
+    sources:
+    - chanel_aheb_edp
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_aheb_edp:
+    kind: official
+    title: Allure Homme Édition Blanche Eau de Parfum Spray — Chanel US
+    url: https://www.chanel.com/us/fragrance/p/127470/allure-homme-edition-blanche-eau-de-parfum-spray/
+    accessed: '2026-12-13'
+  nst_aheb_2008:
+    kind: press
+    title: Chanel Allure Homme Edition Blanche fragrance review (Now Smell This, Mar 2008)
+    url: https://nstperfume.com/2008/03/21/chanel-allure-homme-edition-blanche-fragrance-review/
+    accessed: '2026-12-13'
+  osmoz_aheb:
+    kind: reference
+    title: Allure pour Homme Edition Blanche — Osmoz
+    url: https://www.osmoz.com/perfumes/chanel/1634/allure-pour-homme-edition-blanche
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the four the house description names, with no layers.
+- Launch year and perfumer refer to the 2008 Eau de Toilette Concentrée, the first release (ruling 9); NST's review is dated
+  March 2008 and Osmoz lists a 2008 creation. The year the Eau de Parfum followed was not checked.
+- NST's 2008 list (bergamot, cedar, tonka bean, white musk, ginger, amber, white and pink pepper) describes the earlier concentration
+  and is a single source, so it is left out.

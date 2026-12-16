@@ -74,8 +74,8 @@ image:
 sources:
   montblanc_legend_collection:
     kind: official
-    title: "Legend collection page — Montblanc"
-    url: https://montblanc.com/fragrances/collection/legend
+    title: "Legend collection page — Montblanc (US)"
+    url: https://www.montblanc.com/en-us/fragrances/collection/legend
     accessed: '2026-12-13'
   montblanc_legend_100:
     kind: official
@@ -97,3 +97,14 @@ review_notes:
   - "The pyramid is as labelled on the house collection page. The product page names no materials. Oakmoss is labelled a top note by the house, which is unusual."
   - "Perfumer not verified: only Now Smell This (2011) names Olivier Pescheux. Its 2011 list (lavender, pineapple leaves, litsea cubeba, coumarin, geranium, apple, rose, Pomarose, tonka, evernyl, sandalwood) differs from the current house pyramid, so the house page is used under the current-formula rule."
   - "Luxuo's article is about Legend Spirit, and it is used only for the original's 2011 launch year."
+  - "Refresh 2026-12-13: the collection source now points to the US collection page (the unlocalised URL no longer resolves). Its expanded text still labels the Legend Eau de Toilette pyramid as top oakmoss and bergamot, heart cedar and pomarose, base sandalwood and tonka bean, and lists the Eau de Toilette for sale. No claim changed. The bottle was observed on the US 100 ml product page (montblanc_legend_100), which still names no materials."
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: "#151515"
+  opaque: true
+  cap: cylinder
+  cap_colour: "#c4c7ca"
+  accent: "#b8bbbe"
+  label: none
+  source: montblanc_legend_100

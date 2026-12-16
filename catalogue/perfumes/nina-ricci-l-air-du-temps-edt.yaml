@@ -81,8 +81,8 @@ sources:
   nr_adt_edt:
     kind: official
     title: L'Air du Temps Eau de Toilette — Nina Ricci
-    url: https://ninaricci.com/en-ww/fragrance/product/lair-du-temps-eau-de-toilette
-    accessed: 2026-12-12
+    url: https://www.ninaricci.com/fragrance/product/lair-du-temps-eau-de-toilette
+    accessed: 2026-12-13
   nr_adt_article:
     kind: official
     title: The iconic L'Air du Temps — Nina Ricci
@@ -92,3 +92,15 @@ review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
   - The Nina Ricci article mentions 'the clove notes of pink carnation'; this describes the carnation, not a separate
     clove note, so clove is left out.
+  - "Refresh 2026-12-13: source moved to the current international product page (the en-ww path no longer resolves). It confirms the Eau de Toilette, the 1948 creation, Francis Fabron, and the labelled pyramid (top carnation, gardenia; heart Centifolia rose, Grasse jasmine; base Mysore sandalwood, iris). No claim changed."
+bottle:
+  body: sculpted
+  shoulders: rounded
+  glass: "#f6f1e6"
+  juice: "#e8c158"
+  cap: sculpted
+  cap_colour: "#eef0f2"
+  label: plate
+  label_size: small
+  label_colour: "#c8a24c"
+  source: nr_adt_edt

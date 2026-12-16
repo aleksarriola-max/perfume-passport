@@ -92,8 +92,8 @@ sources:
   lelabo_santal33:
     kind: official
     title: SANTAL 33 Eau de Parfum — Le Labo
-    url: https://lelabofragrances.com/santal-33-147.html
-    accessed: '2026-12-12'
+    url: https://www.lelabofragrances.com/santal-33-147.html
+    accessed: '2026-12-13'
   nst_santal33_2011:
     kind: press
     title: 'Le Labo Santal 33: new fragrance (Now Smell This, 21 Apr 2011)'
@@ -108,3 +108,15 @@ review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
   - Cardamom, iris, violet, Australian sandalwood and cedarwood are named on the house page; the page's "spicy, leathery, musky notes" are adjectives, not materials. Ambrox, papyrus and leather come from two 2011 launch reports (Now Smell This, Bois de Jasmin), which give the same list as the house plus these three.
   - Bois de Jasmin spells the perfumer "Voekl"; Now Smell This spells it "Voelkl". Voelkl is used.
+  - "Refresh 2026-12-13: source now points to the www host (same product, reached from the current Santal 33 collection page). It confirms Eau de Parfum and still names cardamom, iris, violet, Australian sandalwood and cedarwood. No claim changed."
+bottle:
+  body: cylinder
+  shoulders: rounded
+  glass: "#eef0ee"
+  juice: "#ede7cf"
+  cap: cylinder
+  cap_colour: "#3d3d3d"
+  label: plate
+  label_size: large
+  label_colour: "#ebe7dc"
+  source: lelabo_santal33

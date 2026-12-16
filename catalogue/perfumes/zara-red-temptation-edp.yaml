@@ -60,10 +60,21 @@ image:
 sources:
   zara_rt:
     kind: official
-    title: Red Zara Temptation EDP 80 ml — Zara (UK)
-    url: https://www.zara.com/uk/en/red-zara-temptation-edp-80-ml---2-71-fl--oz--p20110972.html
-    accessed: 2026-12-12
+    title: Red Zara Temptation EDP 80 ml — Zara (US)
+    url: https://www.zara.com/us/en/red-zara-temptation-edp-80ml--2-71-fl--oz---p20110972.html
+    accessed: 2026-12-13
 review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
   - "house_prose: the house text gives an opening (bitter orange, saffron) and a heart (praline, jasmine); its 'amber, woody and musky base' names no materials."
   - "Launch year and perfumer: Zara names neither and no press source was found, so not_verified."
+  - "Refresh 2026-12-13: the UK product page now redirects to a search; the source moved to the US page for the same item (ref. 0110/972). It confirms the Eau de Parfum and keeps the same order: opening bitter orange and saffron, heart praline and jasmine, base described only as amber, woody and musky. No claim changed."
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: "#f4f1ee"
+  juice: "#f6ebe4"
+  cap: cylinder
+  cap_colour: "#c4a46a"
+  label: printed
+  label_size: small
+  source: zara_rt

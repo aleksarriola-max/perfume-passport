@@ -17,11 +17,11 @@ perfumer:
 notes:
   basis: published
   top:
-  - {note: peony, display: Peony Accord, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
+  - {note: peony, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
   heart:
-  - {note: rose, display: Centifolia Rose Accord, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
+  - {note: rose, display: Centifolia Rose, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
   base:
-  - {note: freesia, display: Freesia Accord, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
+  - {note: freesia, status: verified, sources: [vr_flowerbomb_edp, vr_flowerbomb_page]}
   - {note: vanilla, status: verified, sources: [vr_flowerbomb_page]}
 family: {value: Floral, status: editorial}
 seasons: {value: [spring, autumn, winter], status: editorial}
@@ -33,9 +33,9 @@ image: {status: placeholder}
 sources:
   vr_flowerbomb_edp:
     kind: official
-    title: Flowerbomb Eau de Parfum — Viktor&Rolf
-    url: https://viktor-rolf.com/products/flowerbomb-eau-de-parfum
-    accessed: '2026-12-12'
+    title: Flowerbomb Eau de Parfum by Viktor & Rolf — Viktor&Rolf Fragrances (US)
+    url: https://us.viktor-rolf.com/fragrance/flowerbomb-eau-de-parfum-by-viktor-rolf-VKR_002.html
+    accessed: '2026-12-13'
   vr_flowerbomb_page:
     kind: official
     title: Flowerbomb by Viktor&Rolf — collection page
@@ -56,3 +56,16 @@ review_notes:
 - Layers are published by Viktor&Rolf. The product page labels peony as top, centifolia rose as middle and freesia as base, and the collection page adds vanilla to the base. The product scent guide also mentions jasmine, without a layer, so it is not placed.
 - The 2005 press lists (tea, bergamot, jasmine sambac, orange blossom, orchid, freesia, rose, amber, musk, patchouli) describe the launch formula and differ from the current house page, so the current page is used (ruling 5).
 - Accord suffixes are kept in display. These are named materials, not generic floral accords.
+- 'Refresh 2026-12-13: viktor-rolf.com/products now returns 404 (that domain is fashion only); the source moved to the house fragrance site us.viktor-rolf.com. The new page confirms the Eau de Parfum and labels top peony, middle Centifolia rose, base freesia, so the layers stand. It names them without the word "accord", so the accord displays were dropped. Its prose also mentions jasmine, orchid, amber, patchouli and vanilla; not added in this refresh.'
+- 'Reviewer check: the new page credits four perfumers (Olivier Polge, Carlos Benaim, Domitille Michalon Bertier and Dominique Ropion); the perfumer claim, from 2005 press, lists three. The collection page (vr_flowerbomb_page) on viktor-rolf.com was not re-checked and may also be gone.'
+bottle:
+  body: faceted
+  shoulders: rounded
+  glass: "#f3dfe0"
+  juice: "#efc4c6"
+  cap: faceted
+  cap_colour: "#e8c4c3"
+  accent: "#c0c2c4"
+  label: printed
+  label_size: small
+  source: vr_flowerbomb_edp

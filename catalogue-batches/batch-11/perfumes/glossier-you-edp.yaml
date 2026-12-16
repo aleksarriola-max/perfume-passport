@@ -1,0 +1,91 @@
+id: glossier-you-edp
+house: glossier
+name: You
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - glossier_you
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - itg_you_2017
+  - nst_you_2017
+perfumer:
+  value: Dora Baghriche and Frank Voelkl
+  status: verified
+  sources:
+  - itg_you_2017
+  - nst_you_2017
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - glossier_you
+  heart:
+  - note: iris
+    status: verified
+    sources:
+    - glossier_you
+  base:
+  - note: ambrette
+    status: verified
+    sources:
+    - glossier_you
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - glossier_you
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  glossier_you:
+    kind: official
+    title: Glossier You — Glossier
+    url: https://www.glossier.com/products/glossier-you
+    accessed: '2026-12-13'
+  itg_you_2017:
+    kind: official
+    title: Meet the perfumers behind Glossier You (Into The Gloss, Oct 2017)
+    url: https://intothegloss.com/2017/10/glossier-you-perfumers/
+    accessed: '2026-12-13'
+  nst_you_2017:
+    kind: press
+    title: Glossier You ~ new fragrance (Now Smell This, Oct 2017)
+    url: https://nstperfume.com/2017/10/20/glossier-you-new-fragrance
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the house page (top pink pepper, heart iris, base ambrette and Ambrox).
+- Into The Gloss is Glossier's own editorial site, so it is recorded as official; Now Smell This independently names the same
+  two perfumers and the 2017 launch.

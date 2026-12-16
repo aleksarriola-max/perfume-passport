@@ -6,6 +6,7 @@ concentration:
   value: Eau de Parfum
   status: verified
   sources:
+  - ysl_libre_edp
   - wwd_2019
   - nst_2019
 launch_year:
@@ -18,30 +19,41 @@ perfumer:
   value: Anne Flipo and Carlos Benaïm
   status: verified
   sources:
-  - ysl_libre_edt
   - wwd_2019
+  - nst_2019
 notes:
   basis: unlayered
   unlayered:
   - note: lavender
     display: Diva Lavender
     status: verified
-    sources: &id001
+    sources:
+    - ysl_libre_edp
     - wwd_2019
     - nst_2019
   - note: orange blossom
     status: verified
-    sources: *id001
+    sources:
+    - ysl_libre_edp
+    - wwd_2019
+    - nst_2019
   - note: vanilla
     display: Madagascar vanilla
     status: verified
-    sources: *id001
+    sources:
+    - ysl_libre_edp
+    - wwd_2019
+    - nst_2019
   - note: neroli
     status: verified
-    sources: *id001
+    sources:
+    - wwd_2019
+    - nst_2019
   - note: mandarin
     status: verified
-    sources: *id001
+    sources:
+    - wwd_2019
+    - nst_2019
 family:
   value: Floral
   status: editorial
@@ -80,12 +92,25 @@ sources:
     title: Yves Saint Laurent Libre ~ new fragrance (Now Smell This, Aug 2019)
     url: https://nstperfume.com/2019/08/01/yves-saint-laurent-libre-new-fragrance
     accessed: '2026-12-12'
-  ysl_libre_edt:
+  ysl_libre_edp:
     kind: official
-    title: Libre Eau de Toilette — YSL Beauty (names the Libre perfumers)
-    url: https://www.yslbeauty.com/fragrance/fragrance-for-her/libre/libre-eau-de-toilette/WW-50789YSL.html
-    accessed: '2026-12-12'
+    title: Libre Eau de Parfum — YSL Beauty (US)
+    url: https://www.yslbeautyus.com/fragrance/womens-fragrances/libre/libre-eau-de-parfum/109YSL.html
+    accessed: '2026-12-13'
 review_notes:
 - Editorial values (family, seasons, occasions, tags) are Claude's drafts from the Phase 0 pilot, for Aleks to overwrite.
 - 'excluded_single_source: {''notes'': [''ambergris'', ''jasmine sambac'', ''white musks''], ''why'': ''one press
   source or retailer pyramids only''}'
+- 'Refresh 2026-12-13: the source cited the Libre Eau de Toilette page for an Eau de Parfum passport. Key renamed ysl_libre_edt -> ysl_libre_edp and pointed at the current YSL Beauty US Eau de Parfum page (the yslbeauty.com EDP links redirect US visitors there). That page confirms the Eau de Parfum and names French (Diva) lavender, Moroccan orange blossom, a musk accord and Madagascar Bourbon vanilla; it is now added as a source for concentration, lavender, orange blossom and vanilla. It names only Carlos Benaïm, so the perfumer claim (Anne Flipo and Carlos Benaïm) now rests on WWD and Now Smell This, which both credit the pair. Neroli and mandarin are not on the house page and stay verified on the two 2019 press sources. The musk accord was not added (outside this refresh); reviewer may add it.'
+bottle:
+  body: tall
+  shoulders: square
+  glass: "#f4f0e6"
+  juice: "#f1d894"
+  cap: block
+  cap_colour: "#111111"
+  accent: "#c9a24a"
+  label: plate
+  label_size: large
+  label_colour: "#c9a24a"
+  source: ysl_libre_edp

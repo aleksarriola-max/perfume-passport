@@ -1,0 +1,109 @@
+id: armaf-club-de-nuit-woman-edp
+house: armaf
+name: Club de Nuit Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - armaf_cdnw
+  - armaf_cdn_range
+launch_year: &id001
+  status: not_verified
+perfumer: *id001
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: grapefruit
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: peach
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: orange
+    status: verified
+    sources:
+    - armaf_cdnw
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: jasmine
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: lychee
+    display: Litchi
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: rose
+    status: verified
+    sources:
+    - armaf_cdnw
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: patchouli
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: vanilla
+    status: verified
+    sources:
+    - armaf_cdnw
+  - note: vetiver
+    status: verified
+    sources:
+    - armaf_cdnw
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bright
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armaf_cdnw:
+    kind: official
+    title: Club de Nuit Woman — Armaf
+    url: https://armaf.com/products/club-de-nuit-w
+    accessed: '2026-12-13'
+  armaf_cdn_range:
+    kind: official
+    title: Club de Nuit collection listing — Armaf
+    url: https://armaf.com/products/club-de-nuit-woman-15-off
+    accessed: '2026-12-13'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the house product page (top, middle, base).
+- 'Launch year and perfumer not verified: the house names neither and no press source was found within the lookup budget.'
