@@ -55,3 +55,8 @@ their own passports.
 
 Also added (D-020, 2026-12-15): Fragrance Mist (Victoria's Secret's label) and Fine Fragrance Mist (Bath & Body Works').
 Also added (D-020, 2026-12-16): Cologne Absolue (Atelier Cologne's label).
+
+## D-021 Melon notes stay fruity first, aquatic second (Aleks, 2026-12-16)
+Aleks asked to follow how people describe the note. Perfume references and writers describe melon and
+watermelon as both fruity and watery/aquatic (perfumery guides file them as "fruity aquatic"), so the
+mapping is kept. A perfume that lists two melon notes will lean fruity/aquatic; that reflects its house list.
