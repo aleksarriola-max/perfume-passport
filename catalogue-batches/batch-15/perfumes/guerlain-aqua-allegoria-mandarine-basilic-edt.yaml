@@ -1,0 +1,76 @@
+id: guerlain-aqua-allegoria-mandarine-basilic-edt
+house: guerlain
+name: Aqua Allegoria Mandarine Basilic
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - guerlain_mb_us
+launch_year:
+  status: not_verified
+  sources:
+  - nst_mb_2007
+perfumer:
+  status: not_verified
+  sources:
+  - nst_mb_2007
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources: [guerlain_mb_us, guerlain_mb_uk]
+  - note: basil
+    status: verified
+    sources: [guerlain_mb_us, guerlain_mb_uk]
+  - note: tea
+    display: Green Tea
+    status: verified
+    sources: [guerlain_mb_us, guerlain_mb_uk]
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_mb_us:
+    kind: official
+    title: Aqua Allegoria Mandarine Basilic Eau de Toilette — Guerlain (US)
+    url: https://www.guerlain.com/us/en-us/p/aqua-allegoria-mandarine-basilic---eau-de-toilette-P014394.html
+    accessed: '2026-12-16'
+  guerlain_mb_uk:
+    kind: official
+    title: Aqua Allegoria Mandarine Basilic Eau de Toilette — Guerlain (UK)
+    url: https://www.guerlain.com/uk/en-uk/p/aqua-allegoria-mandarine-basilic---eau-de-toilette-G062177.html
+    accessed: '2026-12-16'
+  nst_mb_2007:
+    kind: press
+    title: Guerlain Aqua Allegoria Angélique Lilas and Mandarine Basilic, new fragrances — Now Smell This (Feb 2007)
+    url: https://nstperfume.com/2007/02/12/guerlain-aqua-allegoria-angelique-lilas-and-mandarine-basilic-new-fragrances
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified notes. The US and UK Guerlain pages name mandarin, basil and green tea, plus generic "woody notes", with no layers or order. The INCI list is ignored.'
+- 'Now Smell This (Feb 2007) is the only press source found within the lookup budget. It gives 2007, Marie Salamagne and a longer note list (orange blossom, white peony, ivy, Roman camomile, amber, sandalwood as well as the three above). With one source each, launch year, perfumer and the extra notes stay unverified. The current pages quote Thierry Wasser as Guerlain Master Perfumer, which may point to a later rework; reviewer check.'

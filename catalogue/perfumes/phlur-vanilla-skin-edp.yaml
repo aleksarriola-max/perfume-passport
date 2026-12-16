@@ -1,0 +1,95 @@
+id: phlur-vanilla-skin-edp
+house: phlur
+name: Vanilla Skin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - phlur_vanilla_skin
+launch_year:
+  status: not_verified
+perfumer:
+  value: Clement Gavarry
+  status: verified
+  sources:
+  - phlur_vanilla_skin
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources: &n
+    - phlur_vanilla_skin
+  - note: apple
+    display: Pink Apple
+    status: verified
+    sources: *n
+  - note: sugar
+    display: Sugar Crystals
+    status: verified
+    sources: *n
+  heart:
+  - note: lily
+    status: verified
+    sources: *n
+  - note: jasmine
+    display: Jasmine Petals
+    status: verified
+    sources: *n
+  - note: cashmeran
+    display: Cashmere Wood
+    status: verified
+    sources: *n
+  base:
+  - note: benzoin
+    status: verified
+    sources: *n
+  - note: vanilla
+    status: verified
+    sources: *n
+  - note: sandalwood
+    status: verified
+    sources: *n
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources: *n
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  phlur_vanilla_skin:
+    kind: official
+    title: Vanilla Skin Eau de Parfum — Phlur
+    url: https://phlur.com/products/vanilla-skin-perfume
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels top, heart and base and names Clement Gavarry as the perfumer. "Cashmere wood" is recorded as cashmeran, as elsewhere in the catalogue. Sugar is a new vocabulary note.'
+- 'This is the Eau de Parfum; Phlur also sells a Vanilla Skin hair and body mist, a separate product not covered here.'
+- 'Launch year not verified: the house page calls it new but gives no date; Refinery29 and Grazia (updated Feb 2025) give no launch date either.'

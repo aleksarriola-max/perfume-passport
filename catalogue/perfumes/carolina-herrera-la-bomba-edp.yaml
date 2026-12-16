@@ -1,0 +1,93 @@
+id: carolina-herrera-la-bomba-edp
+house: carolina-herrera
+name: La Bomba
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_la_bomba
+launch_year:
+  status: not_verified
+  sources:
+  - nst_la_bomba_2025
+perfumer:
+  status: not_verified
+  sources:
+  - nst_la_bomba_2025
+  - fashion_la_bomba_2026
+notes:
+  basis: published
+  top:
+  - note: dragon fruit
+    display: Exotic Pitaya
+    status: verified
+    sources: &n
+    - ch_la_bomba
+    - ch_la_bomba_editorial
+  heart:
+  - note: peony
+    display: Cherry Peony
+    status: verified
+    sources: *n
+  - note: frangipani
+    display: Red Frangipani
+    status: verified
+    sources: *n
+  base:
+  - note: vanilla
+    display: Solar Vanilla
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ch_la_bomba:
+    kind: official
+    title: La Bomba Eau de Parfum — Carolina Herrera
+    url: https://www.carolinaherrera.com/ww/en/p-fragrance/labomba
+    accessed: '2026-12-16'
+  ch_la_bomba_editorial:
+    kind: official
+    title: La Bomba fragrance editorial page — Carolina Herrera (Mexico)
+    url: https://www.carolinaherrera.com/mx/en/editorial/fragrance-la-bomba
+    accessed: '2026-12-16'
+  nst_la_bomba_2025:
+    kind: press
+    title: Carolina Herrera La Bomba, new perfume — Now Smell This (Jun 2025)
+    url: https://nstperfume.com/2025/06/11/carolina-herrera-la-bomba-new-perfume/
+    accessed: '2026-12-16'
+  fashion_la_bomba_2026:
+    kind: press
+    title: Carolina Herrera La Bomba — FASHION Magazine (May 2026)
+    url: https://fashionmagazine.com/beauty-grooming/fragrance-and-nails/carolina-herrera-la-bomba/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels top (exotic pitaya), heart (cherry peony, red frangipani) and base (solar vanilla); the house editorial page gives the same four. Pitaya is recorded as dragon fruit (same fruit). The editorial page''s meta description names other materials (wild berries, Venezuelan orchid, red amber), which look like a different version''s copy, so they are left out. Reviewer check.'
+- 'Launch year not verified: Now Smell This (Jun 2025) reports a June 2025 travel-retail debut; no second source gives a year.'
+- 'Perfumer not verified: Now Smell This names Quentin Bisch, Christophe Raynaud and Louise Turner; FASHION Magazine (May 2026) confirms only Christophe Raynaud as one of three noses.'

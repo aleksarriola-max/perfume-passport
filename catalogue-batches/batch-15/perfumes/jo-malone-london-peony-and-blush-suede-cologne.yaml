@@ -1,0 +1,79 @@
+id: jo-malone-london-peony-and-blush-suede-cologne
+house: jo-malone-london
+name: Peony & Blush Suede
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - jml_peony_cologne
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: apple
+    display: Red Apple
+    status: verified
+    sources: [jml_peony_cologne, jml_fleeting_beauty]
+  - note: peony
+    status: verified
+    sources: [jml_peony_cologne]
+  - note: jasmine
+    status: verified
+    sources: [jml_fleeting_beauty]
+  - note: rose
+    status: verified
+    sources: [jml_fleeting_beauty]
+  - note: gillyflower
+    status: verified
+    sources: [jml_fleeting_beauty]
+  - note: suede
+    display: Blush Suede
+    status: verified
+    sources: [jml_peony_cologne, jml_fleeting_beauty]
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jml_peony_cologne:
+    kind: official
+    title: Peony & Blush Suede Cologne — Jo Malone London (UK)
+    url: https://www.jomalone.co.uk/product/25946/27028/colognes/peony-blush-suede-cologne
+    accessed: '2026-12-16'
+  jml_fleeting_beauty:
+    kind: official
+    title: Fleeting beauty (Peony & Blush Suede story) — Jo Malone London (UK)
+    url: https://www.jomalone.co.uk/our-stories/fleeting-beauty
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The product page labels only one note per layer (top red apple, heart peony, base suede), fewer than 4, so following D-011 the notes are one unlayered list of all house-named notes, adding jasmine, rose and gillyflower from the house''s own story page for this scent.'
+- 'Gillyflower is added as its own note. The name is used for clove-scented pinks (carnation family) but also for stock and wallflower, so it was not merged into carnation. Reviewer check.'
+- 'The fetch tool served a stored copy of the product page dated 2026-12-12; it shows sizes on sale with no sold-out notice.'
+- Launch year and perfumer not verified; no press was searched within the lookup budget.

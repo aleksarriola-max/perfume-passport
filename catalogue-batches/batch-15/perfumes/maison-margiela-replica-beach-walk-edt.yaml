@@ -1,0 +1,100 @@
+id: maison-margiela-replica-beach-walk-edt
+house: maison-margiela
+name: Replica Beach Walk
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mm_beach_walk
+launch_year:
+  status: not_verified
+  sources:
+  - nst_beach_walk_2012
+perfumer:
+  status: not_verified
+  sources:
+  - nst_beach_walk_2012
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Essence
+    status: verified
+    sources: &n
+    - mm_beach_walk
+  - note: pink pepper
+    display: Pink Pepper Essence
+    status: verified
+    sources: *n
+  - note: lemon
+    display: Lemon Essence
+    status: verified
+    sources: *n
+  heart:
+  - note: ylang-ylang
+    display: Ylang Ylang Essence
+    status: verified
+    sources: *n
+  - note: heliotrope
+    display: Heliotrope Accord
+    status: verified
+    sources: *n
+  - note: coconut
+    display: Coconut Milk Accord
+    status: verified
+    sources: *n
+  base:
+  - note: cedar
+    display: Cedarwood Essence
+    status: verified
+    sources: *n
+  - note: musk
+    display: White Musks
+    status: verified
+    sources: *n
+  - note: benzoin
+    display: Benzoin Resinoid
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_beach_walk:
+    kind: official
+    title: Replica Beach Walk eau de toilette — Maison Margiela (US)
+    url: https://www.maisonmargiela.com/en-us/replica-beach-walk-eau-de-toilette-8054370646483.html
+    accessed: '2026-12-16'
+  nst_beach_walk_2012:
+    kind: press
+    title: Maison Martin Margiela Replica Flower Market, Beach Walk, Funfair Evening, new fragrances — Now Smell This (May 2012)
+    url: https://nstperfume.com/2012/05/25/maison-martin-margiela-replica-flower-market-beach-walk-funfair-evening-new-fragrances
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels top, middle and base notes. Its middle notes also include "transluzone", a supplier''s trade-name material whose smell I could not confirm from a qualifying source, so it is left out rather than mapped by guess. Reviewer check.'
+- 'The US page shows a "Preorder" label next to Add to Bag; the product page itself is current.'
+- 'Launch year and perfumer not verified: Now Smell This (May 2012) gives a June 2012 launch and credits Jacques Cavallier and Marie Salamagne for the trio; no second source within the lookup budget.'

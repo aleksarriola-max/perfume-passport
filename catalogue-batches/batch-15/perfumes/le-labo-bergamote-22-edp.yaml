@@ -1,0 +1,85 @@
+id: le-labo-bergamote-22-edp
+house: le-labo
+name: Bergamote 22
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ll_bergamote_22
+launch_year:
+  status: not_verified
+  sources:
+  - nst_bergamote_22_2006
+perfumer:
+  status: not_verified
+  sources:
+  - nst_bergamote_22_2006
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: [ll_bergamote_22_refill]
+  - note: petitgrain
+    display: Petit Grain
+    status: verified
+    sources: [ll_bergamote_22, ll_bergamote_22_refill]
+  - note: grapefruit
+    status: verified
+    sources: [ll_bergamote_22, ll_bergamote_22_refill]
+  - note: amber
+    status: verified
+    sources: [ll_bergamote_22, ll_bergamote_22_refill]
+  - note: musk
+    status: verified
+    sources: [ll_bergamote_22, ll_bergamote_22_refill]
+  - note: vetiver
+    status: verified
+    sources: [ll_bergamote_22, ll_bergamote_22_refill]
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ll_bergamote_22:
+    kind: official
+    title: BERGAMOTE 22 eau de parfum — Le Labo
+    url: https://www.lelabofragrances.com/bergamote-22-131.html
+    accessed: '2026-12-16'
+  ll_bergamote_22_refill:
+    kind: official
+    title: BERGAMOTE 22 Eau de Parfum Refill — Le Labo
+    url: https://lelabofragrances.com/bergamote-22-988.html
+    accessed: '2026-12-16'
+  nst_bergamote_22_2006:
+    kind: press
+    title: Le Labo Bergamote 22 fragrance review — Now Smell This (Apr 2006)
+    url: https://nstperfume.com/2006/04/02/le-labo-bergamote-22-fragrance-review/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes unlayered: the house pages name petit grain, grapefruit, amber, musk and vetiver with no layers or order. The refill page''s description also names bergamot itself as the material, so bergamot is included on that source.'
+- 'Launch year and perfumer not verified: Now Smell This (Apr 2006) credits Daphne Bugey and reviews the line as recently launched; no second source within the lookup budget. Its note list also adds nutmeg, orange blossom, aspic and cedar, which the house pages do not name.'

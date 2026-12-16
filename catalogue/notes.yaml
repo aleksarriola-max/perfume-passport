@@ -88,10 +88,12 @@ fig wood:            {family: woody, layer_habit: base, primary: woody, secondar
 fig:                 {family: fruity, layer_habit: heart, primary: fruity, secondary: green}
 fir:                 {family: woody, layer_habit: base, primary: woody, secondary: green}
 flint:              {family: mineral,   layer_habit: heart, primary: fresh,    secondary: smoky}
+frangipani:          {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 freesia:             {family: floral, layer_habit: heart, primary: floral, secondary: fresh}
 galbanum:            {family: green, layer_habit: top, primary: green, secondary: fresh}
 gardenia:            {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 geranium:            {family: floral, layer_habit: heart, primary: floral, secondary: aromatic}
+gillyflower:         {family: floral, layer_habit: heart, primary: floral, secondary: spicy}
 ginger:              {family: spicy, layer_habit: top, primary: spicy, secondary: fresh}
 grapefruit:         {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
 guaiac wood:         {family: woody, layer_habit: base, primary: woody, secondary: smoky}
@@ -158,6 +160,7 @@ osmanthus:           {family: floral, layer_habit: heart, primary: floral, secon
 oud:                 {family: woody, layer_habit: base, primary: woody, secondary: leathery}
 palo santo:          {family: woody, layer_habit: base, primary: woody, secondary: smoky}
 papaya:              {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
+paprika:             {family: spicy, layer_habit: heart, primary: spicy, secondary: sweet}
 papyrus:             {family: woody, layer_habit: heart, primary: woody, secondary: smoky}
 passion fruit:       {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 patchouli:          {family: woody,     layer_habit: base,  primary: woody}
@@ -203,6 +206,7 @@ strawberry:          {family: fruity, layer_habit: top, primary: fruity, seconda
 styrallyl acetate:   {family: green, layer_habit: top, primary: green, secondary: fruity}
 styrax:              {family: amber, layer_habit: base, primary: amber, secondary: smoky}
 suede:               {family: animalic, layer_habit: base, primary: leathery, secondary: powdery}
+sugar:               {family: gourmand, layer_habit: top, primary: sweet}
 sweet pea:           {family: floral, layer_habit: top, primary: floral, secondary: fresh}
 sycamore:            {family: woody, layer_habit: base, primary: woody, secondary: green}
 tarragon:            {family: aromatic, layer_habit: heart, primary: aromatic, secondary: green}

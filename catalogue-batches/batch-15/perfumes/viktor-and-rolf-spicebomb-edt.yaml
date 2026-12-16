@@ -1,0 +1,97 @@
+id: viktor-and-rolf-spicebomb-edt
+house: viktor-and-rolf
+name: Spicebomb
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - vr_spicebomb_edt
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - vr_spicebomb_edt
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - vr_spicebomb_edt
+other_versions:
+- viktor-and-rolf-spicebomb-extreme-edp
+notes:
+  basis: house_prose
+  top:
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources: &n
+    - vr_spicebomb_edt
+  - note: elemi
+    status: verified
+    sources: *n
+  - note: bergamot
+    status: verified
+    sources: *n
+  - note: grapefruit
+    status: verified
+    sources: *n
+  heart:
+  - note: cinnamon
+    status: verified
+    sources: *n
+  - note: saffron
+    status: verified
+    sources: *n
+  - note: paprika
+    status: verified
+    sources: *n
+  base:
+  - note: leather
+    display: White Leather Accord
+    status: verified
+    sources: *n
+  - note: tobacco
+    display: Tobacco Accord
+    status: verified
+    sources: *n
+  - note: vetiver
+    status: verified
+    sources: *n
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vr_spicebomb_edt:
+    kind: official
+    title: Spicebomb Eau de Toilette — Viktor&Rolf (US)
+    url: https://us.viktor-rolf.com/spicebomb/spicebomb-VKR_030.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers are house_prose: the house page describes an opening accord (pink peppercorn, elemi, bergamot, grapefruit), then a heart (cinnamon, saffron, paprika), then a dry-down (leather, tobacco, vetiver), with no top/heart/base labels. Its Key Notes list (bergamot, grapefruit, cinnamon, vetiver, tobacco, white leather accord) agrees.'
+- 'Left out: chilli (named only in the story section, outside the order) and black pepper (a callout label only). Both are house-named, so a reviewer may want them added unplaced.'
+- 'Launch year 2012 and perfumer Olivier Polge are stated on the house page. The page''s size list is inconsistent (it mentions 50 ml and 90 ml, but also offers 150 ml).'

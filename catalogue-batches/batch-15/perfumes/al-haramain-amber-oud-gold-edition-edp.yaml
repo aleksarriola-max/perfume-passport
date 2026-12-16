@@ -1,0 +1,75 @@
+id: al-haramain-amber-oud-gold-edition-edp
+house: al-haramain
+name: Amber Oud Gold Edition
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ah_aogold_200
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - ah_aogold_200
+  heart:
+  - note: melon
+    status: verified
+    sources: *n
+  - note: pineapple
+    status: verified
+    sources: *n
+  - note: amber
+    status: verified
+    sources: *n
+  base:
+  - note: vanilla
+    status: verified
+    sources: *n
+  - note: musk
+    status: verified
+    sources: *n
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_aogold_200:
+    kind: official
+    title: Haramain Amber Oud Gold Edition, 200ml, Eau De Parfum — Al Haramain Perfumes (shop)
+    url: https://shop.alharamainperfumes.com/default/amber-oud-gold-edition-200ml.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house page labels top (bergamot, green notes), middle (melon, pineapple, gourmand, amber) and base (woody notes, vanilla, musk). "Green notes", "gourmand" and "woody notes" are generic and left out.'
+- 'The page is the house''s own shop (reached from alharamainperfumes.com) and shows the 200 ml as "Sold Out"; the product page itself is current, and the house''s spray collection still lists it. A separate Gold Edition Extreme (Extrait De Parfum) exists.'
+- 'No note named oud: despite the name, the house list has no oud or agarwood.'
+- Launch year and perfumer not verified; the 6-lookup budget went on finding the house page.

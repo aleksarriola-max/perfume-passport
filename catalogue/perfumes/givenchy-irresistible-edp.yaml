@@ -1,0 +1,82 @@
+id: givenchy-irresistible-edp
+house: givenchy
+name: Irresistible
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - givenchy_irresistible_edp
+launch_year:
+  status: not_verified
+  sources:
+  - nst_irresistible_2020
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    display: Pear Accord
+    status: verified
+    sources: &n
+    - givenchy_irresistible_edp
+  - note: ambrette
+    display: Ambrette Absolute
+    status: verified
+    sources: *n
+  heart:
+  - note: rose
+    display: Rose Essential
+    status: verified
+    sources: *n
+  - note: iris
+    display: Iris Butter
+    status: verified
+    sources: *n
+  base:
+  - note: cedar
+    display: Cedarwood Essence
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  givenchy_irresistible_edp:
+    kind: official
+    title: Irresistible Eau de Parfum — Givenchy Beauty (UK)
+    url: https://www.givenchybeauty.com/gb/p/irresistible-P036792.html
+    accessed: '2026-12-16'
+  nst_irresistible_2020:
+    kind: press
+    title: Givenchy Irresistible, new perfume — Now Smell This (May 2020)
+    url: https://nstperfume.com/2020/05/12/givenchy-irresistible-new-perfume/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels top (pear accord, ambrette absolute), heart (rose essential, iris butter) and base (cedarwood essence, blond wood). "Blond wood" is generic and left out. The page also mentions musk without placing it in a layer; following D-011 it is left out of the pyramid.'
+- 'Launch year and perfumer not verified: Now Smell This (May 2020) reports the launch and names no perfumer; no second source was found within the lookup budget.'

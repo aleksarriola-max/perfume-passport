@@ -1,0 +1,119 @@
+id: chanel-bleu-de-chanel-edt
+house: chanel
+name: Bleu de Chanel
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - chanel_bleu_edt
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+  - nst_bleu_2010
+  - bdj_bleu_2010
+perfumer:
+  value: Jacques Polge
+  status: disputed
+  sources:
+  - nst_bleu_2010
+  - bdj_bleu_2010
+  other:
+    value: Olivier Polge
+    sources:
+    - chanel_bleu_edt
+other_versions:
+- chanel-bleu-de-chanel-edp
+- chanel-bleu-de-chanel-parfum
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: mint
+    display: Peppermint
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: ginger
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: nutmeg
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: jasmine
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: olibanum
+    display: Incense
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: vetiver
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: cedar
+    status: verified
+    sources: [chanel_bleu_edt]
+  - note: sandalwood
+    display: New Caledonian Sandalwood
+    status: verified
+    sources: [chanel_bleu_edt]
+  - note: patchouli
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+  - note: labdanum
+    status: verified
+    sources: [nst_bleu_2010, bdj_bleu_2010]
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_bleu_edt:
+    kind: official
+    title: Bleu de Chanel Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/107460/bleu-de-chanel-eau-de-toilette-spray/
+    accessed: '2026-12-16'
+  nst_bleu_2010:
+    kind: press
+    title: Chanel Bleu de Chanel, new fragrance — Now Smell This (May 2010)
+    url: https://nstperfume.com/2010/05/24/chanel-bleu-de-chanel-new-fragrance/
+    accessed: '2026-12-16'
+  bdj_bleu_2010:
+    kind: press
+    title: Bleu de Chanel review — Bois de Jasmin (Nov 2010)
+    url: https://boisdejasmin.com/?p=460
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The current house page names only cedar and New Caledonian sandalwood as materials (plus generic citrus, aromatic accord and woody notes), with no layers or order. The other notes are named by both Now Smell This and Bois de Jasmin at the 2010 launch; the EDT is the original 2010 composition. Bergamot, lemon and a "sea" accord appear only in Bois de Jasmin, so they are left out.'
+- 'Perfumer disputed: Now Smell This and Bois de Jasmin credit Jacques Polge (Bois de Jasmin adds Christopher Sheldrake). The current Chanel page names Olivier Polge as in-house perfumer creator in its story section. Reviewer check whether that is a credit for this EDT or for the house in general.'
+- 'Launch year 2010: Now Smell This (May 2010) gives an August launch, and Bois de Jasmin reviewed it as a new launch in November 2010.'
