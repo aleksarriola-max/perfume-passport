@@ -1,0 +1,103 @@
+id: maison-margiela-replica-bubble-bath-edt
+house: maison-margiela
+name: Replica Bubble Bath
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mm_bubble_bath
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - nst_bubble_bath_2020
+  - imageie_bubble_bath_2020
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Pepper Essence
+    status: verified
+    sources: &n
+    - mm_bubble_bath
+  - note: bergamot
+    display: Bergamot Essence
+    status: verified
+    sources: *n
+  heart:
+  - note: lavender
+    display: Lavender Flower Accord
+    status: verified
+    sources: *n
+  - note: rose
+    display: Rose Superessence
+    status: verified
+    sources: *n
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources: *n
+  base:
+  - note: patchouli
+    display: Patchouli Essence
+    status: verified
+    sources: *n
+  - note: coconut
+    display: Coconut Milk Accord
+    status: verified
+    sources: *n
+  - note: musk
+    display: White Musks
+    status: verified
+    sources: *n
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_bubble_bath:
+    kind: official
+    title: Replica Bubble Bath eau de toilette — Maison Margiela (Denmark)
+    url: https://www.maisonmargiela.com/en-dk/replica-bubble-bath-eau-de-toilette-8051979195589.html
+    accessed: '2026-12-16'
+  nst_bubble_bath_2020:
+    kind: press
+    title: Maison Margiela Bubble Bath ~ new fragrance — Now Smell This (6 Apr 2020)
+    url: https://nstperfume.com/2020/04/06/maison-margiela-bubble-bath-new-fragrance/
+    accessed: '2026-12-16'
+  imageie_bubble_bath_2020:
+    kind: press
+    title: A clean, comforting perfume designed to smell like a bubble bath — Image.ie (21 Jul 2020)
+    url: https://www.image.ie/style/shopping-fix-a-clean-comforting-perfume-designed-to-smell-like-a-bubble-bath-209407
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page (top, middle, base). The top-note "soap bubbles accord" is an effect, not a material, and is left out.'
+- 'Launch year 2020: Now Smell This (Apr 2020) reports the launch and Image.ie (Jul 2020) calls it just launched. No perfumer is named by the house or either source.'

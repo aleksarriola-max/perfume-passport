@@ -1,0 +1,86 @@
+id: maison-francis-kurkdjian-724-edp
+house: maison-francis-kurkdjian
+name: '724'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_724
+launch_year:
+  status: not_verified
+  sources:
+  - nst_724_2022
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - mfk_724
+  - note: aldehydes
+    status: verified
+    sources: *n
+  heart:
+  - note: jasmine
+    display: Grandiflorum Jasmine Absolute
+    status: verified
+    sources: *n
+  - note: sweet pea
+    status: verified
+    sources: *n
+  - note: mock orange
+    status: verified
+    sources: *n
+  base:
+  - note: sandalwood
+    display: White Sandalwood
+    status: verified
+    sources: *n
+  - note: musk
+    display: White Musk
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_724:
+    kind: official
+    title: 724 Eau de parfum — Maison Francis Kurkdjian (US)
+    url: https://www.franciskurkdjian.com/us-en/p/724-eau-de-parfum-RA12352.html
+    accessed: '2026-12-16'
+  nst_724_2022:
+    kind: press
+    title: Maison Francis Kurkdjian 724 ~ new fragrance — Now Smell This (22 Aug 2022)
+    url: https://nstperfume.com/2022/08/22/maison-francis-kurkdjian-724-new-fragrance/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Note order from the house description: bergamot and aldehydes first, a heart of jasmine, sweet pea and mock orange, then sandalwood and white musk. Now Smell This labels the same notes top, heart and base, but it is one press source, so the basis is house_prose.'
+- 'Launch year not verified: Now Smell This (22 Aug 2022) announces it as new and says it reworks 754, a 2012 Bergdorf Goodman exclusive; treated as its own 2022 launch (D-014) pending a second source. Perfumer not verified: Francis Kurkdjian is quoted as founder, but neither source credits a perfumer outright.'

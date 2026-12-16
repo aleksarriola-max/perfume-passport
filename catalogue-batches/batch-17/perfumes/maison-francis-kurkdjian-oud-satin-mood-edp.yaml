@@ -1,0 +1,87 @@
+id: maison-francis-kurkdjian-oud-satin-mood-edp
+house: maison-francis-kurkdjian
+name: Oud Satin Mood
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_osm
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_osm_2015
+  - persolaise_osm_2015
+perfumer:
+  status: not_verified
+  sources:
+  - persolaise_osm_2015
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources: &n
+    - mfk_osm
+  - note: violet
+    display: Violet Accord
+    status: verified
+    sources: *n
+  - note: rose
+    display: Damascena Rose
+    status: verified
+    sources: *n
+  - note: vanilla
+    status: verified
+    sources: *n
+  - note: amber
+    status: verified
+    sources: *n
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_osm:
+    kind: official
+    title: OUD satin mood Eau de parfum — Maison Francis Kurkdjian (US)
+    url: https://www.franciskurkdjian.com/us-en/p/oud-satin-mood-eau-de-parfum-RA122221.html
+    accessed: '2026-12-16'
+  nst_osm_2015:
+    kind: press
+    title: Maison Francis Kurkdjian Oud Satin Mood ~ new fragrance — Now Smell This (17 Mar 2015)
+    url: https://nstperfume.com/2015/03/17/maison-francis-kurkdjian-oud-satin-mood-new-fragrance/
+    accessed: '2026-12-16'
+  persolaise_osm_2015:
+    kind: press
+    title: 'Persolaise Review: Oud Satin Mood from Maison Francis Kurkdjian (May 2015)'
+    url: https://persolaise.com/2015/05/persolaise-review-oud-satin-mood-fro.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house page names oud wood, a violet accord, Damascena rose and a vanilla amber accord, without layers. As in Grand Soir, the vanilla-amber accord is split into vanilla and amber. Now Smell This also names oud, rose, violet, vanilla and benzoin (benzoin is a single source).'
+- 'Launch year 2015: Now Smell This (Mar 2015) expects a May 2015 debut and Persolaise reviewed it in May 2015. Perfumer not verified: only the Persolaise review title credits Francis Kurkdjian; the house page names no perfumer.'

@@ -1,0 +1,106 @@
+id: parfums-de-marly-percival-edp
+house: parfums-de-marly
+name: Percival
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pdm_percival
+launch_year:
+  status: not_verified
+  sources:
+  - nst_percival_2018
+  - luxus_percival_2021
+perfumer:
+  status: not_verified
+  sources:
+  - luxus_percival_2021
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - pdm_percival
+  - note: mandarin
+    status: verified
+    sources: *n
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources: *n
+  heart:
+  - note: lavender
+    status: verified
+    sources: *n
+  - note: iris
+    status: verified
+    sources: *n
+  - note: cardamom
+    status: verified
+    sources: *n
+  base:
+  - note: fir
+    display: Fir Balsam
+    status: verified
+    sources: *n
+  - note: tonka bean
+    status: verified
+    sources: *n
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources: *n
+  - note: musk
+    display: White Musks
+    status: verified
+    sources: *n
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_percival:
+    kind: official
+    title: Percival Eau de Parfum — Parfums de Marly
+    url: https://parfums-de-marly.com/products/percival
+    accessed: '2026-12-16'
+  nst_percival_2018:
+    kind: press
+    title: Parfums de Marly Percival ~ new fragrance — Now Smell This (6 Oct 2018)
+    url: https://nstperfume.com/2018/10/06/parfums-de-marly-percival-new-fragrance
+    accessed: '2026-12-16'
+  luxus_percival_2021:
+    kind: press
+    title: Les Parfums de Marly presents its new fragrance Percival — Luxus Plus (24 Nov 2021)
+    url: https://luxus-plus.com/en/les-parfums-de-marly-presents-their-new-fragrance-percival/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the current house page (it spells lavender "Lavander"). Every size was marked sold out or unavailable on the day, but the page is current.'
+- 'The press note lists differ from the current house page: Now Smell This (2018) and Luxus Plus (2021) name jasmine, violet, geranium, coriander, cinnamon and nutmeg and no iris, cardamom or pink pepper (Luxus Plus also names clearwood and Hedione). This may be a reformulation, but no source documents one, so only the current house notes are used (current-formula rule).'
+- 'Launch year not verified: Now Smell This dates the launch to October 2018 (available at Luckyscent); Luxus Plus presents it as new in November 2021, probably a regional launch. Perfumer not verified: only Luxus Plus credits Hamid Merati-Kashani (Firmenich).'

@@ -1,0 +1,95 @@
+id: tom-ford-fucking-fabulous-edp
+house: tom-ford
+name: Fucking Fabulous
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_ff
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - nst_ff_2017
+  - coveteur_ff_2017
+perfumer:
+  status: not_credited
+notes:
+  basis: unlayered
+  unlayered:
+  - note: almond
+    display: Bitter Almond Oil
+    status: verified
+    sources: &n
+    - tf_ff
+  - note: clary sage
+    display: Clary Sage Oil
+    status: verified
+    sources: *n
+  - note: lavender
+    status: verified
+    sources: *n
+  - note: iris
+    display: Orris Accord
+    status: verified
+    sources: *n
+  - note: cashmeran
+    status: verified
+    sources: *n
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources: *n
+  - note: tonka bean
+    display: Tonka Resinoid
+    status: verified
+    sources: *n
+  - note: vanilla
+    status: verified
+    sources: *n
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_ff:
+    kind: official
+    title: Fucking Fabulous Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/product/fucking-fabulous-eau-de-parfum
+    accessed: '2026-12-16'
+  nst_ff_2017:
+    kind: press
+    title: Tom Ford Fucking Fabulous ~ new perfume — Now Smell This (1 Sep 2017)
+    url: https://nstperfume.com/2017/09/01/tom-ford-fucking-fabulous-new-perfume/
+    accessed: '2026-12-16'
+  coveteur_ff_2017:
+    kind: press
+    title: The story behind Tom Ford's Fucking Fabulous — Coveteur (11 Sep 2017)
+    url: https://coveteur.com/2017/09/11/tom-ford-fucking-fabulous-fragrance-story
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house page lists six key notes (bitter almond oil, tonka resinoid, orris accord, cashmeran, leather accord, clary sage oil) without layers, and its description adds lavender and vanilla. "Blonde woods accord" is generic and left out. Now Smell This lists the same six key notes; Coveteur names lavender, vanilla, almond, orris and clary sage.'
+- 'Launch year: Now Smell This (1 Sep 2017) says it launches the following week; Coveteur (11 Sep 2017) says it was revealed the week before. Neither source nor the house names a perfumer.'

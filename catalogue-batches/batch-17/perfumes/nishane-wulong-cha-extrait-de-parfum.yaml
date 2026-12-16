@@ -1,0 +1,88 @@
+id: nishane-wulong-cha-extrait-de-parfum
+house: nishane
+name: Wulong Cha
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_wc
+launch_year:
+  status: not_verified
+  sources:
+  - cfb_wc
+perfumer:
+  status: not_verified
+  sources:
+  - cfb_wc
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - nishane_wc
+  - note: litsea cubeba
+    status: verified
+    sources: *n
+  - note: mandarin
+    status: verified
+    sources: *n
+  heart:
+  - note: nutmeg
+    status: verified
+    sources: *n
+  - note: tea
+    display: Oolong Tea
+    status: verified
+    sources: *n
+  base:
+  - note: fig
+    display: Mediterranean Fig
+    status: verified
+    sources: *n
+  - note: musk
+    display: White Musks
+    status: verified
+    sources: *n
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_wc:
+    kind: official
+    title: Wūlóng Chá Extrait de Parfum — Nishane
+    url: https://nishane.com/products/wulong-cha
+    accessed: '2026-12-16'
+  cfb_wc:
+    kind: press
+    title: Nishane Istanbul Wūlóng Chá (Jorge Lee) 2013 perfume review — CaFleureBon
+    url: https://cafleurebon.com/nishane-istanbul-wulong-cha-jorge-lee-2013-perfume-review-tea-for-a-late-summers-day/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page, which sells it as "WŪLÓNG CHÁ" Extrait de Parfum; the catalogue name follows the assignment without diacritics. Oolong tea is recorded as tea with a display variant (black tea is a separate vocabulary note).'
+- 'Launch year and perfumer not verified: only the CaFleureBon review title gives Jorge Lee and 2013 (read from search results, not opened); the house names no perfumer. The house also sells a separate Wūlóng Chá X, which is not this passport.'

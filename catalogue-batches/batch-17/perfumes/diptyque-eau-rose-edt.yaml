@@ -1,0 +1,79 @@
+id: diptyque-eau-rose-edt
+house: diptyque
+name: Eau Rose
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dip_eau_rose
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - nst_eau_rose_2012
+  - shrine_eau_rose_2012
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Damascena Rose, Centifolia Rose
+    status: verified
+    sources: &n
+    - dip_eau_rose
+  - note: lychee
+    display: Litchi Accord
+    status: verified
+    sources: *n
+  - note: ambroxan
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dip_eau_rose:
+    kind: official
+    title: Eau Rose Eau de toilette — Diptyque (France, English)
+    url: https://diptyqueparis.com/en-fr/products/eau-de-toilette-eau-rose-rose100v2
+    accessed: '2026-12-16'
+  nst_eau_rose_2012:
+    kind: press
+    title: Diptyque Eau Rose ~ new fragrance — Now Smell This (2 Jan 2012)
+    url: https://nstperfume.com/2012/01/02/diptyque-eau-rose-new-fragrance/
+    accessed: '2026-12-16'
+  shrine_eau_rose_2012:
+    kind: press
+    title: Diptyque Eau Rose & Rosa Mundi — Perfume Shrine (9 Jan 2012)
+    url: https://perfumeshrine.blogspot.com/2012/01/diptyque-eau-rose-rosa-mundi-new.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only three verified notes. The current house page names Damascena rose, Centifolia rose, a litchi accord and ambroxan; the two roses are one note (rose) with a display variant. Its prose adds rose leaves, thorns, stem and buds, which are not materials.'
+- 'Both 2012 press sources list bergamot, blackcurrant, lychee, geranium, rose, cedar, musk and honey (Perfume Shrine with layers, Now Smell This also hedione, Perfume Shrine also jasmine). They describe the launch formula; the current page differs (it adds ambroxan and names only roses and litchi), so under the current-formula rule they are not used. If Aleks judges the formula unchanged, bergamot, blackcurrant, geranium, cedar, musk and honey would verify from the two press sources.'
+- 'Launch year 2012 from both press sources. No perfumer named by the house or either source; CaFleureBon credits Fabrice Pellegrin for the 2022 Eau de Parfum, which is a different passport.'

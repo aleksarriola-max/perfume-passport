@@ -1,0 +1,93 @@
+id: jo-malone-london-blackberry-and-bay-cologne
+house: jo-malone-london
+name: Blackberry & Bay
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - jml_bb
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - nst_bb_2012
+  - cfb_bb_2012
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackberry
+    status: verified
+    sources:
+    - jml_bb
+  - note: grapefruit
+    display: Grapefruit Zest
+    status: verified
+    sources:
+    - nst_bb_2012
+    - cfb_bb_2012
+  - note: bay
+    display: Bay Leaves
+    status: verified
+    sources:
+    - jml_bb
+  - note: vetiver
+    status: verified
+    sources:
+    - nst_bb_2012
+    - cfb_bb_2012
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - jml_bb
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jml_bb:
+    kind: official
+    title: Blackberry & Bay Cologne — Jo Malone London (UK)
+    url: https://www.jomalone.co.uk/product/25946/23540/colognes/blackberry-bay-cologne
+    accessed: '2026-12-16'
+  nst_bb_2012:
+    kind: press
+    title: Jo Malone Blackberry & Bay ~ new fragrance — Now Smell This (15 May 2012)
+    url: https://nstperfume.com/2012/05/15/jo-malone-blackberry-bay-new-fragrance
+    accessed: '2026-12-16'
+  cfb_bb_2012:
+    kind: press
+    title: 'New Niche Fragrance Review: Jo Malone Blackberry & Bay — CaFleureBon (Oct 2012)'
+    url: https://cafleurebon.com/new-niche-fragrance-review-jo-malone-blackberry-bay-end-of-summer-memories/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels a three-note pyramid (top blackberry, heart bay leaves, base cedarwood), fewer than four, so all notes are one unlayered list (D-011). The house explains that its blackberry uses blackcurrant extract and buchu, and its bay is a galbanum-based accord; these describe how the accords are built and are not recorded as separate notes.'
+- 'Grapefruit and vetiver come from two independent 2012 press sources (Now Smell This, CaFleureBon), which also name blackberry, bay and cedar. The current house page names fewer notes but nothing that contradicts them, so they are kept; a reviewer should check this reading of the current-formula rule.'
+- 'Launch year 2012: Now Smell This (May 2012) announces a September 2012 launch and CaFleureBon (Oct 2012) calls it the newest release. No perfumer is named by the house or either source.'

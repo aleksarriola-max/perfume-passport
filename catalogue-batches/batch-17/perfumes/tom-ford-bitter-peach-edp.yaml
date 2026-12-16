@@ -1,0 +1,91 @@
+id: tom-ford-bitter-peach-edp
+house: tom-ford
+name: Bitter Peach
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_bp
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - nst_bp_2020
+  - zoe_bp_2020
+perfumer:
+  status: not_credited
+notes:
+  basis: unlayered
+  unlayered:
+  - note: peach
+    display: Pêche de Vigne Accord
+    status: verified
+    sources: &n
+    - tf_bp
+  - note: orange
+    display: Blood Orange Oil
+    status: verified
+    sources: *n
+  - note: davana
+    display: Davana Oil
+    status: verified
+    sources: *n
+  - note: labdanum
+    display: Labdanum Absolute
+    status: verified
+    sources: *n
+  - note: patchouli
+    display: Patchouli Oil
+    status: verified
+    sources: *n
+  - note: sandalwood
+    display: Sandalwood Oil
+    status: verified
+    sources: *n
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_bp:
+    kind: official
+    title: Bitter Peach Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/product/bitter-peach-eau-de-parfum
+    accessed: '2026-12-16'
+  nst_bp_2020:
+    kind: press
+    title: Tom Ford Bitter Peach ~ new fragrance — Now Smell This (29 Sep 2020)
+    url: https://nstperfume.com/2020/09/29/tom-ford-bitter-peach-new-fragrance/
+    accessed: '2026-12-16'
+  zoe_bp_2020:
+    kind: press
+    title: Tom Ford's Bitter Peach fragrance — The Zoe Report (8 Oct 2020)
+    url: https://www.thezoereport.com/p/tom-fords-bitter-peach-fragrance-is-a-fall-appropriate-tribute-to-the-summer-fruit-38132855
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes are the six key notes on the house page, which gives no layers. Blood orange is recorded as orange with a display variant. The house calls the davana "rum-infused"; rum is not recorded as a separate note.'
+- 'Now Smell This and The Zoe Report list a longer note list (cardamom, heliotrope, rum, cognac, jasmine, benzoin, cashmeran, vanilla, tonka bean, styrax). Only The Zoe Report labels layers, so the passport stays unlayered on the house notes. A reviewer could add cardamom, heliotrope, benzoin, cashmeran, vanilla and tonka bean, which both press sources name.'
+- 'Launch year 2020 from both press sources (Now Smell This, 29 Sep 2020, "available now"; The Zoe Report, Oct 2020, "new"). No perfumer is credited by the house or either source.'

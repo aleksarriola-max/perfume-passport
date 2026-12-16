@@ -1,0 +1,95 @@
+id: chanel-paris-biarritz-edt
+house: chanel
+name: Paris-Biarritz
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - chanel_pb
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - bdj_eaux_2018
+  - fn_eaux_2018
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - chanel_pb_line
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources:
+    - bdj_eaux_2018
+    - fn_eaux_2018
+  - note: mandarin
+    display: Sicilian Mandarin
+    status: verified
+    sources:
+    - chanel_pb
+  - note: lily of the valley
+    display: Lily of the Valley Accord
+    status: verified
+    sources:
+    - chanel_pb
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - bdj_eaux_2018
+    - fn_eaux_2018
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_pb:
+    kind: official
+    title: Paris - Biarritz Les Eaux de Chanel Eau de Toilette Spray — Chanel (UK)
+    url: https://www.chanel.com/gb/fragrance/p/102610/paris-biarritz-les-eaux-de-chanel-eau-de-toilette-spray/
+    accessed: '2026-12-16'
+  chanel_pb_line:
+    kind: official
+    title: Les Eaux de Chanel, Paris-Biarritz — Chanel (Singapore)
+    url: https://www.chanel.com/sg/fragrance/les-eaux-de-chanel/paris-biarritz/
+    accessed: '2026-12-16'
+  bdj_eaux_2018:
+    kind: press
+    title: 'Les Eaux de Chanel: New Perfumes and Voyages — Bois de Jasmin (14 May 2018)'
+    url: https://boisdejasmin.com/?p=27822
+    accessed: '2026-12-16'
+  fn_eaux_2018:
+    kind: press
+    title: A trip to the coast with Les Eaux de Chanel — FashionNetwork (28 May 2018)
+    url: https://th.fashionnetwork.com/news/A-trip-to-the-coast-with-Les-Eaux-de-Chanel-,981478.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house names only Sicilian mandarin and a lily of the valley accord, without layers. Grapefruit and white musks come from two independent 2018 press sources (Bois de Jasmin, FashionNetwork), which also name mandarin and lily of the valley. FashionNetwork alone adds vetiver, left out as single-source.'
+- 'Launch year 2018: both press sources give a June 2018 launch. Perfumer Olivier Polge is credited on the house''s Les Eaux de Chanel page and by both press sources.'

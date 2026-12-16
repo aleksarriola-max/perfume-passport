@@ -1,0 +1,89 @@
+id: parfums-de-marly-valaya-edp
+house: parfums-de-marly
+name: Valaya
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pdm_valaya
+launch_year:
+  status: not_verified
+  sources:
+  - nst_valaya_2023
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - pdm_valaya
+  - note: mandarin
+    status: verified
+    sources: *n
+  - note: peach
+    display: White Peach
+    status: verified
+    sources: *n
+  heart:
+  - note: orange blossom
+    status: verified
+    sources: *n
+  base:
+  - note: musk
+    display: White Musks
+    status: verified
+    sources: *n
+  - note: akigalawood
+    status: verified
+    sources: *n
+  - note: vanilla
+    status: verified
+    sources: *n
+  - note: vetiver
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_valaya:
+    kind: official
+    title: Valaya Eau de Parfum — Parfums de Marly
+    url: https://parfums-de-marly.com/products/valaya
+    accessed: '2026-12-16'
+  nst_valaya_2023:
+    kind: press
+    title: Parfums de Marly Valaya ~ new fragrance — Now Smell This (17 Jan 2023)
+    url: https://nstperfume.com/2023/01/17/parfums-de-marly-valaya-new-fragrance
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page. "White Flowers" in the heart is generic and left out.'
+- 'Launch year not verified: Now Smell This (17 Jan 2023) says the house "has launched" it, so the release may be late 2022 or early 2023; no second source read within the lookup budget. No perfumer is named by the house or Now Smell This (the house quotes founder Julien Sprecher only).'
+- 'Now Smell This also names nympheal and Ambrofix, which the house page does not list.'

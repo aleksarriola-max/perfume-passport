@@ -1,0 +1,83 @@
+id: mugler-alien-goddess-edp
+house: mugler
+name: Alien Goddess
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_goddess
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - mugler_goddess
+perfumer:
+  value: Marie Salamagne and Nathalie Lorson
+  status: verified
+  sources:
+  - mugler_goddess
+other_versions:
+- mugler-alien-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Bergamot Heart
+    status: verified
+    sources: &n
+    - mugler_goddess
+  - note: jasmine
+    display: Jasmine Grandiflorum Superinfusion
+    status: verified
+    sources: *n
+  - note: coconut
+    display: Coconut Cream Accord
+    status: verified
+    sources: *n
+  - note: benzoin
+    display: Benzoin Resinoid
+    status: verified
+    sources: *n
+  - note: vanilla
+    display: Bourbon Vanilla Infusion
+    status: verified
+    sources: *n
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_goddess:
+    kind: official
+    title: Alien Goddess Eau de Parfum — Mugler (US)
+    url: https://www.mugler.com/fragrance/alien-goddess-eau-de-parfum/M020604230.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes are the five key notes on the house page. "Bergamot heart" is the house''s name for a bergamot extract, not a layer; the page marks top, middle and base as not applicable, so the list is unlayered. The INCI list is ignored.'
+- 'Perfumers and launch year (2021) are from the house page, which spells the second perfumer both "Larson" and "Lorson"; Nathalie Lorson is the usual spelling.'
+- 'Linked to mugler-alien-edp as part of the Alien line, as other flankers link to their originals. The house also sells Alien Goddess Intense, a separate passport.'

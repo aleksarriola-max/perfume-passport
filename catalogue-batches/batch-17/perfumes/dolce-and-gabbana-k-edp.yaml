@@ -1,0 +1,151 @@
+id: dolce-and-gabbana-k-edp
+house: dolce-and-gabbana
+name: K
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dg_k
+launch_year:
+  status: not_verified
+  sources:
+  - nst_k_2019
+  - gci_k_2020
+perfumer:
+  value: Daphné Bugey and Nathalie Lorson
+  status: verified
+  sources:
+  - gci_k_2020
+  - fh_k_2020
+notes:
+  basis: published
+  top:
+  - note: orange
+    display: Blood Orange
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  - note: lemon
+    display: Sicilian Lemon
+    status: verified
+    sources:
+    - dg_k
+    - gci_k_2020
+    - fh_k_2020
+  - note: juniper
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  - note: cardamom
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  heart:
+  - note: allspice
+    display: Pimento
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  - note: geranium
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  - note: clary sage
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  - note: lavandin
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  - note: fig
+    display: Fig Milk
+    status: verified
+    sources:
+    - dg_k
+    - gci_k_2020
+    - fh_k_2020
+  base:
+  - note: cedar
+    display: Virginian Cedarwood
+    status: verified
+    sources:
+    - dg_k
+    - gci_k_2020
+    - fh_k_2020
+  - note: patchouli
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  - note: vetiver
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+  - note: cypriol
+    display: Nagarmotha
+    status: verified
+    sources:
+    - gci_k_2020
+    - fh_k_2020
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_k:
+    kind: official
+    title: K by Dolce&Gabbana Eau de Parfum — Dolce&Gabbana (UK)
+    url: https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-him/k-by-dolceandgabbana/k-by-dolceandgabbana-eau-de-parfum---VP001UVP0009V000.html
+    accessed: '2026-12-16'
+  gci_k_2020:
+    kind: press
+    title: Dolce & Gabbana Launches K by Dolce & Gabbana Eau de Parfum — Global Cosmetic Industry (18 Aug 2020)
+    url: https://www.gcimagazine.com/brands-products/news/21874144/dolce-gabbana-launches-k-by-dolce-gabbana-eau-de-parfum
+    accessed: '2026-12-16'
+  nst_k_2019:
+    kind: press
+    title: K by Dolce & Gabbana ~ new fragrance — Now Smell This (13 Aug 2019)
+    url: https://nstperfume.com/2019/08/13/k-by-dolce-gabbana-new-fragrance/
+    accessed: '2026-12-16'
+  fh_k_2020:
+    kind: press
+    title: Dolce&Gabbana men's Eau de Parfum launch — Fashion Headline (24 Sep 2020)
+    url: https://www.fashion-headline.com/article/46807
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The current house page names only Sicilian lemon, fig and Virginian cedarwood, without layers. The full pyramid comes from two independent press sources (GCI, Aug 2020; Fashion Headline, Sep 2020), which label the same top, heart and base notes, so the basis is published; it includes the three house notes and contradicts nothing on the house page.'
+- 'Pimento is recorded as allspice and nagarmotha as cypriol (same materials). Blood orange is recorded as orange. GCI gives "lemon torchio"; the house says Sicilian lemon.'
+- 'Launch year not verified: GCI says the EDP (Aug 2020) reinterprets the K Eau de Toilette, so by rule 9 the year is the original K''s, likely 2019 (a Now Smell This post of 13 Aug 2019 announces K by Dolce & Gabbana; seen in search results only, not read). If Aleks treats the EDP as its own composition under D-014, 2020 is verified by GCI and Fashion Headline. Fashion Headline gives a 30 Sep 2020 launch in Japan and does not use the name K but shows the K bottle (#KbyDolceGabbana). The house also sells K Eau de Parfum Intense and K Parfum, which are separate passports.'

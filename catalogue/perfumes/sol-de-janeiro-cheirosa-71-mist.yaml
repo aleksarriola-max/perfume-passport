@@ -1,0 +1,75 @@
+id: sol-de-janeiro-cheirosa-71-mist
+house: sol-de-janeiro
+name: Cheirosa 71
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - sdj_c71
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: vanilla
+    display: Caramelized Vanilla
+    status: verified
+    sources: &n
+    - sdj_c71
+  - note: sea salt
+    status: verified
+    sources: *n
+  heart:
+  - note: macadamia
+    display: Toasted Macadamia Nut
+    status: verified
+    sources: *n
+  - note: white chocolate
+    status: verified
+    sources: *n
+  base:
+  - note: tonka bean
+    status: verified
+    sources: *n
+  - note: coconut blossom
+    status: verified
+    sources: *n
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - day
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sdj_c71:
+    kind: official
+    title: Cheirosa 71 Perfume Mist — Sol de Janeiro (US)
+    url: https://soldejaneiro.com/products/cheirosa-71-perfume-mist
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page (top, mid, dry). The house page is headed "New & Improved", so the formula may have changed; the notes are from the current page. The house also sells a separate "body fragrance mist" under the same number, which is not this passport.'
+- 'Macadamia, white chocolate and coconut blossom are new vocabulary notes. Coconut blossom is kept apart from coconut (a different part of the plant).'
+- 'Launch year and perfumer not verified: one search returned only the house and retailers. The house mentions the 1971 Rio bakery that inspired the number, which is not a launch year.'

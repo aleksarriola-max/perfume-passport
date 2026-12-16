@@ -1,0 +1,85 @@
+id: tom-ford-soleil-blanc-edp
+house: tom-ford
+name: Soleil Blanc
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_sb
+launch_year:
+  status: not_verified
+  sources:
+  - nst_sb_2015
+  - moodie_sb
+perfumer:
+  status: not_credited
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - tf_sb
+  - note: cardamom
+    status: verified
+    sources: *n
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources: *n
+  - note: coconut
+    display: Coco de Mer Accord
+    status: verified
+    sources: *n
+  - note: benzoin
+    display: Benzoin Extract
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_sb:
+    kind: official
+    title: Soleil Blanc Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/product/soleil-blanc-eau-de-parfum
+    accessed: '2026-12-16'
+  nst_sb_2015:
+    kind: press
+    title: Tom Ford Soleil Blanc ~ new fragrance — Now Smell This (29 Dec 2015)
+    url: https://nstperfume.com/2015/12/29/tom-ford-soleil-blanc-new-fragrance/
+    accessed: '2026-12-16'
+  moodie_sb:
+    kind: press
+    title: Sun and luxury make up new Tom Ford Private Blend products — The Moodie Davitt Report
+    url: https://moodiedavittreport.com/sun-and-luxury-make-up-new-tom-ford-private-blend-products
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house page lists bergamot, ylang ylang and benzoin as key notes and names cardamom and a coco de mer accord in its description, without layers. Coco de mer (the double coconut palm) is recorded as coconut with a display variant; a reviewer may prefer to leave it out, which would leave exactly 4 notes.'
+- 'The Moodie Davitt Report gives a labelled pyramid (cardamom, pink pepper, bergamot, pistachio; jasmine, tuberose; amber, tonka bean; coconut milk). It is a single source, so those extra notes and the layers are not used.'
+- 'Launch year not verified: Now Smell This (29 Dec 2015) reports pre-orders at Bergdorf Goodman, and the undated Moodie Davitt piece places the travel-retail rollout in 2016. 2016 is the likely first full release year. No perfumer is credited.'

@@ -1,0 +1,88 @@
+id: le-labo-lys-41-edp
+house: le-labo
+name: Lys 41
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lelabo_lys41
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - nst_lys41_2013
+  - shrine_lys41_2013
+perfumer:
+  value: Daphné Bugey
+  status: verified
+  sources:
+  - nst_lys41_2013
+  - shrine_lys41_2013
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources: &n
+    - lelabo_lys41
+  - note: tuberose
+    display: Tuberose Absolute
+    status: verified
+    sources: *n
+  - note: lily
+    status: verified
+    sources: *n
+  - note: vanilla
+    status: verified
+    sources: *n
+  - note: musk
+    display: Musks
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lelabo_lys41:
+    kind: official
+    title: LYS 41 Eau de Parfum — Le Labo
+    url: https://www.lelabofragrances.com/lys-41-140.html
+    accessed: '2026-12-16'
+  nst_lys41_2013:
+    kind: press
+    title: Le Labo Ylang 49 & Lys 41 ~ new fragrances — Now Smell This (28 May 2013)
+    url: https://nstperfume.com/2013/05/28/le-labo-ylang-49-lys-41-new-fragrances
+    accessed: '2026-12-16'
+  shrine_lys41_2013:
+    kind: press
+    title: Le Labo Lys 41 and Ylang 49 — Perfume Shrine (13 May 2013)
+    url: https://perfumeshrine.blogspot.com/2013/05/le-labo-lys-41-and-ylang-49-new.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes from the house description (jasmine, tuberose absolute, lily, then vanilla and musks); "noble woods" is generic and left out. The house gives no layers or explicit order, so the list is unlayered. The INCI list is ignored.'
+- 'Both 2013 press sources describe a June 2013 launch at about 25% (Now Smell This calls it Extrait de Parfum); the house sells it today as Eau de Parfum, which is the passport label. Perfume Shrine also names tiare (single source).'

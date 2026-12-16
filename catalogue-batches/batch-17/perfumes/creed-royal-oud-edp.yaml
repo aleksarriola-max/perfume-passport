@@ -1,0 +1,96 @@
+id: creed-royal-oud-edp
+house: creed
+name: Royal Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_ro
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+  - nst_ro_2011
+  - gg_ro_2011
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources: &n
+    - creed_ro
+  - note: cardamom
+    status: verified
+    sources: *n
+  heart:
+  - note: angelica
+    status: verified
+    sources: *n
+  - note: geranium
+    status: verified
+    sources: *n
+  base:
+  - note: oud
+    status: verified
+    sources: *n
+  - note: olibanum
+    display: Incense Accord
+    status: verified
+    sources: *n
+  - note: benzoin
+    status: verified
+    sources: *n
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *n
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - office
+  status: editorial
+tags:
+  value:
+  - smoky
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_ro:
+    kind: official
+    title: Royal Oud — Creed Boutique
+    url: https://www.creedboutique.com/products/royal-oud
+    accessed: '2026-12-16'
+  nst_ro_2011:
+    kind: press
+    title: Creed Royal Oud, Original Cologne, Jardin d'Amalfi & White Flowers ~ new fragrances — Now Smell This (18 Jul 2011)
+    url: https://nstperfume.com/2011/07/18/creed-royal-oud-original-cologne-jardin-damalfi-white-flowers-new-fragrances
+    accessed: '2026-12-16'
+  gg_ro_2011:
+    kind: press
+    title: Creed Royal Oud — Gentleman's Gazette (22 Jul 2011)
+    url: https://www.gentlemansgazette.com/creed-royal-oud-fragrance-perfume/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the current house page (head grapefruit, cardamom; heart angelica, geranium; base oud, incense accord, benzoin, cedarwood). The incense accord is recorded as olibanum, as elsewhere in the catalogue. The page showed the product as sold out on the day, but it is the current product page.'
+- 'The 2011 launch lists differ (Now Smell This quotes lemon, pink pepper, bergamot; angelica, galbanum, Lebanese cedar; sandalwood, musk, oud; Gentleman''s Gazette is similar). This may be a reformulation, but no source documents one, so only the current house pyramid is used. A reviewer should check.'
+- 'Launch year 2011: Now Smell This (Jul 2011) and Gentleman''s Gazette (Jul 2011, in stores from October). No perfumer is named by the house or either source; left not_verified rather than not_credited because Creed usually attributes its scents to the Creed family.'
