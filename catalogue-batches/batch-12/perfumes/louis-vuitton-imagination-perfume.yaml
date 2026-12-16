@@ -1,0 +1,115 @@
+id: louis-vuitton-imagination-perfume
+house: louis-vuitton
+name: Imagination
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - lv_imagination
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - robb_my_2021
+  - wanted_2021
+perfumer:
+  value: Jacques Cavallier Belletrud
+  status: verified
+  sources:
+  - lv_imagination
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - lv_imagination
+  - note: black tea
+    status: verified
+    sources:
+    - lv_imagination
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - lv_imagination
+  - note: neroli
+    display: Tunisian Neroli
+    status: verified
+    sources:
+    - robb_my_2021
+    - wanted_2021
+  - note: cedar
+    display: Sicilian Cedar
+    status: verified
+    sources:
+    - robb_my_2021
+    - wanted_2021
+  - note: ginger
+    display: Nigerian Ginger
+    status: verified
+    sources:
+    - robb_my_2021
+    - wanted_2021
+  - note: cinnamon
+    status: verified
+    sources:
+    - robb_my_2021
+    - wanted_2021
+  - note: guaiac wood
+    status: verified
+    sources:
+    - robb_my_2021
+    - wanted_2021
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_imagination:
+    kind: official
+    title: Imagination Perfume — Louis Vuitton UK
+    url: https://uk.louisvuitton.com/eng-gb/products/imagination-nvprod2970067v/LP0219
+    accessed: '2026-12-15'
+  robb_my_2021:
+    kind: press
+    title: Louis Vuitton's Imagination (Robb Report Malaysia, June 2021)
+    url: https://robbreport.com.my/style/louis-vuitton-mens-fragrance-imagination/
+    accessed: '2026-12-15'
+  wanted_2021:
+    kind: press
+    title: The art of Imagination with Louis Vuitton (Wanted, August 2021)
+    url: https://wantedonline.co.za/fashion-and-grooming/2021-08-18-the-art-of-imagination-with-louis-vuitton/
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration ''Perfume'' under D-017: Louis Vuitton calls it only ''Imagination Perfume''.'
+- The house's key notes are amber, black tea and bergamot, and its text names Ambrox; 'amber' is taken to mean the
+  Ambrox and recorded once, as ambroxan.
+- Neroli, cedar, ginger, cinnamon and guaiac wood come from two independent launch articles that agree. Ambergris
+  (Robb Report only) and incense (Wanted only) have one source each and are left out.
+- Launch year 2021 rests on both articles presenting it as new in June and August 2021; neither prints a release
+  date.

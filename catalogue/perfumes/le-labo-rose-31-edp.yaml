@@ -1,0 +1,99 @@
+id: le-labo-rose-31-edp
+house: le-labo
+name: Rose 31
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lelabo_rose31
+launch_year:
+  status: not_verified
+perfumer:
+  value: Daphné Bugey
+  status: verified
+  sources:
+  - anothermag_bugey_2015
+  - nst_rose31_2006
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Centifolia Rose
+    status: verified
+    sources:
+    - lelabo_rose31
+  - note: cumin
+    status: verified
+    sources:
+    - lelabo_rose31
+  - note: olibanum
+    status: verified
+    sources:
+    - lelabo_rose31
+  - note: cedar
+    status: verified
+    sources:
+    - lelabo_rose31
+  - note: amber
+    status: verified
+    sources:
+    - lelabo_rose31
+  - note: guaiac wood
+    display: Gaïac Wood
+    status: verified
+    sources:
+    - lelabo_rose31
+  - note: cistus
+    status: verified
+    sources:
+    - lelabo_rose31
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lelabo_rose31:
+    kind: official
+    title: Rose 31 Eau de Parfum — Le Labo
+    url: https://www.lelabofragrances.com/rose-31-146.html?locale=EN&region=US
+    accessed: '2026-12-15'
+  anothermag_bugey_2015:
+    kind: press
+    title: The woman behind Le Labo's Rose 31 (AnOther, 2015)
+    url: https://anothermag.com/fashion-beauty/7193/the-woman-behind-le-labos-rose-31
+    accessed: '2026-12-15'
+  nst_rose31_2006:
+    kind: press
+    title: Le Labo Rose 31, fragrance review (Now Smell This, Apr 2006)
+    url: https://nstperfume.com/2006/04/01/le-labo-rose-31-fragrance-review/
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house text moves from rose to spicy and woody notes with guaiac and cistus 'in the background', which is not
+  a clear top/heart/base order, so the notes are unlayered. 'Musky notes' is too generic and is left out.
+- 'Launch year not verified: Now Smell This reviewed it in April 2006 and AnOther says Le Labo was founded in 2006,
+  but neither states the year Rose 31 was released.'

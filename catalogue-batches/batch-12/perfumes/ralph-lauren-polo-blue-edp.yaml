@@ -1,0 +1,85 @@
+id: ralph-lauren-polo-blue-edp
+house: ralph-lauren
+name: Polo Blue
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rl_poloblue_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rl_poloblue_edp
+  - note: cardamom
+    status: verified
+    sources:
+    - rl_poloblue_edp
+  heart:
+  - note: iris
+    display: Blue Orris accord
+    status: verified
+    sources:
+    - rl_poloblue_edp
+  - note: clary sage
+    status: verified
+    sources:
+    - rl_poloblue_edp
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - rl_poloblue_edp
+  - note: patchouli
+    display: Patchouli Coeur
+    status: verified
+    sources:
+    - rl_poloblue_edp
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rl_poloblue_edp:
+    kind: official
+    title: Polo Blue Eau de Parfum — Ralph Lauren Fragrances
+    url: https://www.ralphlaurenfragrances.com/en_US/men/polo-blue/polo-blue-eau-de-parfum/RLFE003.html
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Replaces ralph-lauren-polo-blue-edt (D-018); the EDT file is left in place for retirement at merge.
+- 'Layers are the house''s labelled pyramid. Left out: ''Marine accord'' and ''Dry Woods accord'' (generic) and
+  ''Basil Verbena'' (unclear whether one material or two, as on the EDT).'
+- 'Nothing is carried over from the EDT file: the EDP page has a different pyramid and names no launch year or perfumer.
+  The EDT''s year (2002/2003) and perfumers (Carlos Benaim, Christophe Laudamiel) were for the EDT and are not verified
+  for this passport.'

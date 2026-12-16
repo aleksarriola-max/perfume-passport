@@ -1,0 +1,81 @@
+id: dior-miss-dior-blooming-bouquet-edt
+house: dior
+name: Miss Dior Blooming Bouquet
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_mdbb
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: sweet pea
+    status: verified
+    sources:
+    - dior_mdbb
+  - note: bergamot
+    status: verified
+    sources:
+    - dior_mdbb
+  heart:
+  - note: rose
+    display: Damascus Rose
+    status: verified
+    sources:
+    - dior_mdbb
+  - note: peony
+    status: verified
+    sources:
+    - dior_mdbb
+  base:
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - dior_mdbb
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_mdbb:
+    kind: official
+    title: Miss Dior Blooming Bouquet Eau de Toilette — Dior Canada
+    url: https://www.dior.com/en_ca/beauty/products/miss-dior-blooming-bouquet-Y0996612.html
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers are basis house_prose: the house text opens with sweet pea and bergamot, moves to a rose and peony duo,
+  and ends on white musks.'
+- 'Current formula only: Osmoz lists the 2014 original (mandarin; rose, peony, peach, apricot; white musks), which
+  differs from the current house page, so the line appears to have been reworked. No source documenting the change
+  was read, so there is no formula_note.'
+- 'Launch year and perfumer not verified: Osmoz gives 2014 and François Demachy for the original, a single source,
+  and that may not apply to the current composition (D-014).'

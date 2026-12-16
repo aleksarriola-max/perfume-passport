@@ -1,0 +1,86 @@
+id: burberry-goddess-edp
+house: burberry
+name: Goddess
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - burberry_goddess
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - nst_goddess_2023
+  - happi_goddess_2023
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vanilla
+    status: verified
+    sources:
+    - burberry_goddess
+  - note: lavender
+    status: verified
+    sources:
+    - burberry_goddess
+  - note: ginger
+    status: verified
+    sources:
+    - nst_goddess_2023
+    - happi_goddess_2023
+  - note: cocoa
+    status: verified
+    sources:
+    - nst_goddess_2023
+    - happi_goddess_2023
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  burberry_goddess:
+    kind: official
+    title: Burberry Goddess Eau de Parfum — Burberry UK
+    url: https://uk.burberry.com/-p40835981/
+    accessed: '2026-12-15'
+  nst_goddess_2023:
+    kind: press
+    title: Burberry Goddess, new perfume (Now Smell This, Jun 2023)
+    url: https://nstperfume.com/2023/06/06/burberry-goddess-new-perfume/
+    accessed: '2026-12-15'
+  happi_goddess_2023:
+    kind: press
+    title: Burberry unveils new fragrance Burberry Goddess (Happi, Jul 2023)
+    url: https://www.happi.com/contents/view_breaking-news/2023-07-31/burberry-unveils-new-fragrance-burberry-goddess-ea/
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house names a trio of vanillas and lavender; ginger and cocoa come from Now Smell This and Happi, which agree.
+- Now Smell This places the three vanillas across top, heart and base, but that is one source, so the notes are
+  unlayered.
+- 'Perfumer not verified: Now Smell This credits Amandine Clerc-Marie (one source).'

@@ -1,0 +1,81 @@
+id: chanel-bleu-de-chanel-parfum
+house: chanel
+name: Bleu de Chanel
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - chanel_bleu_parfum
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+  - afp_malaymail_2018
+  - wiki_bleu
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    status: verified
+    sources:
+    - chanel_bleu_parfum
+  - note: sandalwood
+    display: New Caledonian Sandalwood
+    status: verified
+    sources:
+    - chanel_bleu_parfum
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_bleu_parfum:
+    kind: official
+    title: Bleu de Chanel Parfum — Chanel
+    url: https://www.chanel.com/us/fragrance/p/107180/bleu-de-chanel-parfum-spray/
+    accessed: '2026-12-15'
+  afp_malaymail_2018:
+    kind: press
+    title: '''Bleu de Chanel'' channels elegance in new Parfum-strength fragrance (AFP-Relaxnews via Malay Mail,
+      2018)'
+    url: https://www.malaymail.com/news/life/2018/05/29/bleu-de-chanel-channels-elegance-in-new-parfum-strength-fragrance/1635999
+    accessed: '2026-12-15'
+  wiki_bleu:
+    kind: reference
+    title: Bleu de Chanel — Wikipedia
+    url: https://en.wikipedia.org/wiki/Bleu_de_Chanel
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'FAILS 5.1: only 2 verified notes. The house page names cedar and New Caledonian sandalwood; its staff Q&A names
+  no notes; AFP adds only ''citrus'' (generic). Wikipedia''s pyramid is for the EDT and cites Fragrantica.'
+- Launch year is the original's (2010, rule 9); the Parfum itself followed in 2018 (AFP).
+- 'Perfumer not verified: AFP credits Olivier Polge; Chanel''s page names him only as perfumer of the Bleu de Chanel
+  line, and Wikipedia''s credit cites Fragrantica.'
+- The id is chanel-bleu-de-chanel-parfum and the name 'Bleu de Chanel', matching chanel-bleu-de-chanel-edp; the
+  assignment's id was chanel-bleu-de-chanel-parfum-parfum.

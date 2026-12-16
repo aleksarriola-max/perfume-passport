@@ -1,0 +1,79 @@
+id: kilian-love-don-t-be-shy-perfume
+house: kilian
+name: Love, Don't Be Shy
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - kilian_ldbs
+launch_year:
+  status: not_verified
+perfumer:
+  value: Calice Becker
+  status: verified
+  sources:
+  - kilian_ldbs
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - kilian_ldbs
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - kilian_ldbs
+  - note: honeysuckle
+    status: verified
+    sources:
+    - kilian_ldbs
+  base:
+  - note: marshmallow
+    status: verified
+    sources:
+    - kilian_ldbs
+  - note: labdanum
+    display: Cistus Labdanum
+    status: verified
+    sources:
+    - kilian_ldbs
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_ldbs:
+    kind: official
+    title: Love, don't be shy — Kilian Paris
+    url: https://m.bykilian.com/product/19797/50771/perfume/love-dont-be-shy/the-narcotics
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration ''Perfume'' under D-017: the house sells it as ''perfume'' in every size.'
+- The house writes the name 'Love, don't be shy'; the catalogue keeps the assignment's capitalisation.
+- '''Cistus Labdanum'' is recorded as labdanum (the resin), not as a separate cistus note.'
+- 'Launch year not verified: one search found only retailers and excluded databases.'

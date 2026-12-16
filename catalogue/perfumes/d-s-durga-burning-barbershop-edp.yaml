@@ -1,0 +1,88 @@
+id: d-s-durga-burning-barbershop-edp
+house: d-s-durga
+name: Burning Barbershop
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dsd_burning_barbershop
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: spearmint
+    status: verified
+    sources:
+    - dsd_burning_barbershop
+  - note: lime
+    status: verified
+    sources:
+    - dsd_burning_barbershop
+  - note: spruce
+    display: Hemlock Spruce
+    status: verified
+    sources:
+    - dsd_burning_barbershop
+  heart:
+  - note: lavender
+    display: Lavender Absolute
+    status: verified
+    sources:
+    - dsd_burning_barbershop
+  - note: tuberose
+    status: verified
+    sources:
+    - dsd_burning_barbershop
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - dsd_burning_barbershop
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - dsd_burning_barbershop
+  - note: hay
+    status: verified
+    sources:
+    - dsd_burning_barbershop
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - smoky
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dsd_burning_barbershop:
+    kind: official
+    title: Burning Barbershop — D.S. & Durga
+    url: https://dsanddurga.com/products/burning-barbershop
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are the house's labelled pyramid. 'Burnt Oil' (base) is an accord name, not a material, and is left out.
+- 'Launch year and perfumer not verified: one search found no press with either.'

@@ -1,0 +1,73 @@
+id: zara-vibrant-leather-edp
+house: zara
+name: Vibrant Leather
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - zara_vibrant_leather
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - zara_vibrant_leather
+  - note: lemon
+    status: verified
+    sources:
+    - zara_vibrant_leather
+  - note: leather
+    status: verified
+    sources:
+    - zara_vibrant_leather
+  - note: patchouli
+    status: verified
+    sources:
+    - zara_vibrant_leather
+  - note: papyrus
+    status: verified
+    sources:
+    - zara_vibrant_leather
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zara_vibrant_leather:
+    kind: official
+    title: Zara Vibrant Leather EDP — Zara US
+    url: https://www.zara.com/us/en/zara-vibrant-leather-edp-150-ml--5-07-fl--oz--p20210845.html
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house names five notes with no layers.
+- 'Launch year and perfumer not verified: the house names neither and no press was read.'

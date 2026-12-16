@@ -1,0 +1,94 @@
+id: kilian-angels-share-perfume
+house: kilian
+name: Angels' Share
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - kilian_as
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - nst_as_2020
+  - zoe_as_2020
+perfumer:
+  value: Benoist Lapouza
+  status: verified
+  sources:
+  - kilian_as
+  - nst_as_2020
+notes:
+  basis: published
+  top:
+  - note: cognac
+    status: verified
+    sources:
+    - kilian_as
+  heart:
+  - note: oak
+    status: verified
+    sources:
+    - kilian_as
+  - note: cinnamon
+    status: verified
+    sources:
+    - kilian_as
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - kilian_as
+  - note: sandalwood
+    status: verified
+    sources:
+    - kilian_as
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_as:
+    kind: official
+    title: Angels' Share — Kilian Paris
+    url: https://www.bykilian.com/product/19797/82905/perfume/angels-share/the-liquors
+    accessed: '2026-12-15'
+  nst_as_2020:
+    kind: press
+    title: By Kilian Roses on Ice and Angels' Share, new fragrances (Now Smell This, Aug 2020)
+    url: https://nstperfume.com/2020/08/17/by-kilian-roses-on-ice-angels-share-new-fragrances/
+    accessed: '2026-12-15'
+  zoe_as_2020:
+    kind: press
+    title: Kilian Angels' Share (The Zoe Report, Nov 2020)
+    url: https://www.thezoereport.com/p/kilian-angels-share-is-the-new-escapist-perfume-that-keeps-selling-out-44149536
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration ''Perfume'' under D-017: the house sells it as ''perfume'' in every size; retailers'' ''Eau de
+  Parfum'' is not used.'
+- Layers are the house's labelled pyramid. Praline and vanilla appear in both press sources but not on the house
+  page; they are left out rather than placed in a layer the house doesn't give.
+- The house page spells the perfumer both 'Benoist' and 'Benoit' Lapouza; Now Smell This uses 'Benoist'.

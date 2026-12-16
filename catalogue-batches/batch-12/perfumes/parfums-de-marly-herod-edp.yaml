@@ -1,0 +1,95 @@
+id: parfums-de-marly-herod-edp
+house: parfums-de-marly
+name: Herod
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pdm_herod
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cinnamon
+    status: verified
+    sources:
+    - pdm_herod
+  - note: pepper
+    status: verified
+    sources:
+    - pdm_herod
+  heart:
+  - note: tobacco
+    display: Tobacco Leaf
+    status: verified
+    sources:
+    - pdm_herod
+  - note: olibanum
+    display: Incense
+    status: verified
+    sources:
+    - pdm_herod
+  - note: cistus
+    status: verified
+    sources:
+    - pdm_herod
+  - note: osmanthus
+    status: verified
+    sources:
+    - pdm_herod
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - pdm_herod
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - pdm_herod
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - pdm_herod
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_herod:
+    kind: official
+    title: Herod — Parfums de Marly
+    url: https://parfums-de-marly.com/products/herod
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are the house's labelled pyramid.
+- Both sizes were marked sold out or unavailable on the house page when read; the product page itself is current.
+- 'Launch year and perfumer not verified: one search found only retailers, Scento and excluded databases.'

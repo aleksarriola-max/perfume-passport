@@ -1,0 +1,71 @@
+id: dolce-and-gabbana-the-one-for-men-edp
+house: dolce-and-gabbana
+name: The One for Men
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dg_the_one_men_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    display: Italian Tarocco Blood Orange
+    status: verified
+    sources:
+    - dg_the_one_men_edp
+  - note: clary sage
+    display: French Clary Sage
+    status: verified
+    sources:
+    - dg_the_one_men_edp
+  - note: sandalwood
+    display: Australian Sandalwood
+    status: verified
+    sources:
+    - dg_the_one_men_edp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_the_one_men_edp:
+    kind: official
+    title: The One for Men Eau de Parfum — Dolce&Gabbana US
+    url: https://www.dolcegabbana.com/en-us/the-one-for-men/the-one-for-men---VP2015VP2459V000.html
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'FAILS 5.1: only 3 verified notes. The US and AU house pages name only Tarocco blood orange, clary sage and sandalwood;
+  a press search found only retailers.'
+- The house text implies an order (orange and sage first, then sandalwood) but not a clear three-step one, so the
+  notes are unlayered.
+- Neither house page shows a price or a bag button, though the product pages are live; a reviewer may want to confirm
+  it is still sold. The notes differ from the commonly cited 2015 EDP, which suggests a reworked formula.
+- Launch year and perfumer not verified. House key and id follow the catalogue (dolce-and-gabbana-...).

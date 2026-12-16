@@ -1,0 +1,83 @@
+id: jean-paul-gaultier-le-beau-edt
+house: jean-paul-gaultier
+name: Le Beau
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - jpg_le_beau
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - nst_le_beau_2019
+  - osmoz_le_beau
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - jpg_le_beau
+  - note: coconut
+    display: Coconut Wood
+    status: verified
+    sources:
+    - jpg_le_beau
+  - note: tonka bean
+    status: verified
+    sources:
+    - jpg_le_beau
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jpg_le_beau:
+    kind: official
+    title: Le Beau Eau de Toilette — Jean Paul Gaultier UK
+    url: https://www.jeanpaulgaultier.com/uk/en/fragrances/range-le-beau/le-beau-eau-de-toilette
+    accessed: '2026-12-15'
+  nst_le_beau_2019:
+    kind: press
+    title: Jean Paul Gaultier Le Beau & La Belle, new fragrances (Now Smell This, Jun 2019)
+    url: https://nstperfume.com/2019/06/12/jean-paul-gaultier-le-beau-la-belle-new-fragrances/
+    accessed: '2026-12-15'
+  osmoz_le_beau:
+    kind: reference
+    title: Le Beau — Osmoz
+    url: https://www.osmoz.com/perfumes/jean-paul-gaultier/8587/le-beau
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'FAILS 5.1: only 3 verified notes. The house, Now Smell This and Osmoz all name just bergamot, coconut wood and
+  tonka bean.'
+- The house page heads its list 'top notes - heart notes - base notes' without assigning them, so the notes are
+  unlayered. Osmoz alone puts them one per layer.
+- 'Perfumer not verified: Now Smell This credits Quentin Bisch (one press source); an Escentual blog adds Sonia
+  Constant, but Escentual is a retailer.'

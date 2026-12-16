@@ -1,0 +1,111 @@
+id: phlur-missing-person-edp
+house: phlur
+name: Missing Person
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - phlur_missing_person
+launch_year:
+  value: 2022
+  status: verified
+  sources:
+  - happi_phlur_2022
+  - glossy_phlur_2022
+perfumer:
+  value: Constance Georges-Picot
+  status: verified
+  sources:
+  - phlur_missing_person
+notes:
+  basis: published
+  top:
+  - note: musk
+    display: Skin Musk
+    status: verified
+    sources:
+    - phlur_missing_person
+  - note: bergamot
+    display: Bergamot Nectar
+    status: verified
+    sources:
+    - phlur_missing_person
+  - note: jasmine
+    display: Sheer Jasmine
+    status: verified
+    sources:
+    - phlur_missing_person
+  heart:
+  - note: cyclamen
+    status: verified
+    sources:
+    - phlur_missing_person
+  - note: neroli
+    display: Neroli Blossom
+    status: verified
+    sources:
+    - phlur_missing_person
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - phlur_missing_person
+  base:
+  - note: sandalwood
+    display: Australian Sandalwood Oil
+    status: verified
+    sources:
+    - phlur_missing_person
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - phlur_missing_person
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  phlur_missing_person:
+    kind: official
+    title: Missing Person — Phlur
+    url: https://phlur.com/en-ca/products/missing-person-50ml
+    accessed: '2026-12-15'
+  happi_phlur_2022:
+    kind: press
+    title: Fine fragrance brand Phlur relaunches with Chriselle Lim as creative director (Happi, Feb 2022)
+    url: https://www.happi.com/contents/view_breaking-news/2022-02-23/fine-fragrance-brand-phlur-relaunches-with-influencer-chriselle-lim-as-creative-director/
+    accessed: '2026-12-15'
+  glossy_phlur_2022:
+    kind: press
+    title: Chriselle Lim reinvents clean fragrance brand Phlur (Glossy, Feb 2022)
+    url: https://www.glossy.co/beauty/exclusive-chriselle-lim-reinvents-clean-fragrance-brand-phlur/
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are the house's labelled pyramid, with musk in both top ('Skin Musk') and base ('White Musk') as the house
+  gives it. 'Blonde Wood' is generic and left out.
+- 'Launch year 2022: both articles (Feb 2022) present Missing Person as the new scent of Phlur''s relaunch.'

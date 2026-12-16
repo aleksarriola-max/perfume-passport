@@ -1,0 +1,108 @@
+id: clive-christian-x-masculine-perfume
+house: clive-christian
+name: X Masculine
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_x
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - cc_x
+  - note: pink pepper
+    status: verified
+    sources:
+    - cc_x
+  - note: ginger
+    status: verified
+    sources:
+    - cc_x
+  - note: bergamot
+    status: verified
+    sources:
+    - cc_x
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - cc_x
+  - note: violet
+    status: verified
+    sources:
+    - cc_x
+  - note: cinnamon
+    status: verified
+    sources:
+    - cc_x
+  - note: jasmine
+    status: verified
+    sources:
+    - cc_x
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - cc_x
+  - note: vetiver
+    status: verified
+    sources:
+    - cc_x
+  - note: treemoss
+    display: Tree Moss
+    status: verified
+    sources:
+    - cc_x
+  - note: vanilla
+    status: verified
+    sources:
+    - cc_x
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_x:
+    kind: official
+    title: X Masculine — Clive Christian
+    url: https://www.clivechristian.com/products/x-masculine?Volume=50
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration ''Perfume'' under D-017: the house describes it only as a ''20% perfume concentration''.'
+- 'Name: the assignment says ''X for Men''; the house now sells it as ''X Masculine'' (Original Collection), so
+  the house''s current name is used and the id follows it.'
+- Layers are the house's labelled top/heart/base. The page summary also listed cinnamon again in the base; it is
+  recorded once, in the heart, so a reviewer may want to check the page.
+- 'Launch year and perfumer not verified: the house page names neither, and no qualifying press was read within
+  the lookup budget (batch 11 saw 2002 only in Perfume Intelligence).'
