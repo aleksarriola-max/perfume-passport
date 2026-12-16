@@ -6,6 +6,7 @@ concentration:
   value: Eau de Parfum
   status: verified
   sources:
+  - agf_tun
   - luxe_tun_2019
 launch_year:
   value: 2019
@@ -26,12 +27,14 @@ notes:
     display: White Pear
     status: verified
     sources:
+    - agf_tun
     - luxe_tun_2019
     - nst_tun_2019
   - note: raspberry
-    display: Wild Raspberry
+    display: White Raspberry
     status: verified
     sources:
+    - agf_tun
     - luxe_tun_2019
     - nst_tun_2019
   heart:
@@ -39,12 +42,14 @@ notes:
     display: Crème de Coconut
     status: verified
     sources:
+    - agf_tun
     - luxe_tun_2019
     - nst_tun_2019
   - note: rose
     display: Pink Rose Petals
     status: verified
     sources:
+    - agf_tun
     - luxe_tun_2019
     - nst_tun_2019
   base:
@@ -52,6 +57,7 @@ notes:
     display: Velvet Musk
     status: verified
     sources:
+    - agf_tun
     - luxe_tun_2019
     - nst_tun_2019
 family:
@@ -80,6 +86,11 @@ sillage:
 image:
   status: placeholder
 sources:
+  agf_tun:
+    kind: official
+    title: THANK U, NEXT Eau de Parfum — Ariana Grande Fragrances product page
+    url: https://www.arianagrandefragrances.com/products/thank-u-next
+    accessed: '2026-12-15'
   luxe_tun_2019:
     kind: official
     title: Thank U, Next fragrance by Ariana Grande — LUXE Brands press release (PR Newswire Asia, Aug 2019)
@@ -97,3 +108,7 @@ review_notes:
 - 'Excluded: ''Macaroon Sugar'' (dry down). It is a gourmand accord with no single material, and no vocabulary note fits without
   guessing.'
 - Name styled as the house writes it ('THANK U, NEXT'); the assignment says 'Thank U Next'.
+- 'Refresh 02 (2026-12-15): added the current official product page (arianagrandefragrances.com) per D-019. It confirms Eau
+  de Parfum and the same Top/Mid/Base pyramid (Mid recorded as heart), including Macaroon Sugar in the base, still excluded.
+  Its pyramid names the raspberry ''White Raspberry'' (its prose says wild), so the display now follows the pyramid. The page
+  names no perfumer or year; those stay on the 2019 licensee release plus Now Smell This.'

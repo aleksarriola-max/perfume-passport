@@ -11,8 +11,8 @@ launch_year:
   value: 2021
   status: verified
   sources:
-  - robb_my_2021
-  - wanted_2021
+  - aeworld_2021
+  - vmag_2021
 perfumer:
   value: Jacques Cavallier Belletrud
   status: verified
@@ -94,6 +94,16 @@ sources:
     title: Imagination Perfume — Louis Vuitton UK
     url: https://uk.louisvuitton.com/eng-gb/products/imagination-nvprod2970067v/LP0219
     accessed: '2026-12-15'
+  aeworld_2021:
+    kind: press
+    title: Louis Vuitton launches new men's fragrance (A&E World, May 2021)
+    url: https://aeworld.com/beauty/fragrance/louis-vuitton-launches-new-mens-fragrance/
+    accessed: '2026-12-15'
+  vmag_2021:
+    kind: press
+    title: Louis Vuitton's master perfumer dreams up new 'Imagination' fragrance for men (V Magazine, June 2021)
+    url: https://vmagazine.com/?p=222422
+    accessed: '2026-12-15'
   robb_my_2021:
     kind: press
     title: Louis Vuitton's Imagination (Robb Report Malaysia, June 2021)
@@ -113,3 +123,6 @@ review_notes:
   (Robb Report only) and incense (Wanted only) have one source each and are left out.
 - Launch year 2021 rests on both articles presenting it as new in June and August 2021; neither prints a release
   date.
+- 'Refresh 02 (2026-12-15): launch year now rests on two articles that state the launch, not just their dates. A&E World
+  (30 May 2021) says it goes on sale from 3 June 2021 at Louis Vuitton stores and online; V Magazine (4 June 2021) says it
+  debuts that week. Robb Report and Wanted remain as note sources only.'

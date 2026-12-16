@@ -9,13 +9,11 @@ concentration:
   - lutens_chergui
 launch_year:
   value: 2001
-  status: disputed
+  status: verified
   sources:
   - bdj_chergui
-  other:
-    value: 2005
-    sources:
-    - nst_chergui_2014
+  - shrine_chergui_2009
+  - kafka_chergui_2013
 perfumer:
   value: Christopher Sheldrake
   status: verified
@@ -109,6 +107,16 @@ sources:
     title: 'Serge Lutens Chergui: perfume review (Bois de Jasmin)'
     url: https://boisdejasmin.com/?p=923
     accessed: '2026-12-13'
+  shrine_chergui_2009:
+    kind: press
+    title: 'Serge Lutens news: Chergui and Féminité du Bois (Perfume Shrine, Jan 2009)'
+    url: https://perfumeshrine.blogspot.com/2009/01/serge-lutens-news-chergui-and-feminite.html
+    accessed: '2026-12-15'
+  kafka_chergui_2013:
+    kind: press
+    title: 'Perfume review: Serge Lutens Chergui, the desert wind (Kafkaesque, Jan 2013)'
+    url: https://kafkaesqueblog.com/2013/01/13/perfume-review-serge-lutens-chergui-the-desert-wind/
+    accessed: '2026-12-15'
   nst_chergui_2014:
     kind: press
     title: Serge Lutens Chergui fragrance review (Now Smell This, Jan 2014)
@@ -121,6 +129,10 @@ review_notes:
 - 'Excluded: leather (Bois de Jasmin only).'
 - 'Launch year disputed: Bois de Jasmin gives 2001; Now Smell This gives 2005, apparently for the export Eau de Parfum. 2001
   is shown under ruling 9 (first release).'
+- 'Refresh 02 (2026-12-15): launch year settled as 2001, verified. Perfume Shrine (2009) and Kafkaesque (2013) both say
+  Chergui first came out in 2001 as an exclusive of the Palais Royal salon in Paris, matching Bois de Jasmin; Kafkaesque dates
+  the worldwide (export) release to 2005, which explains the Now Smell This date. Under ruling 9 the first release counts.
+  The house page gives no year.'
 bottle:
   body: "tall"
   shoulders: "square"

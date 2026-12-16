@@ -11,9 +11,9 @@ launch_year:
   status: verified
   sources: [bdj_flowerbomb_2005, nst_flowerbomb_2005]
 perfumer:
-  value: Olivier Polge, Carlos Benaïm and Domitille Bertier
+  value: Olivier Polge, Carlos Benaïm, Domitille Michalon Bertier and Dominique Ropion
   status: verified
-  sources: [bdj_flowerbomb_2005, nst_flowerbomb_2005]
+  sources: [vr_flowerbomb_edp]
 notes:
   basis: published
   top:
@@ -35,12 +35,12 @@ sources:
     kind: official
     title: Flowerbomb Eau de Parfum by Viktor & Rolf — Viktor&Rolf Fragrances (US)
     url: https://us.viktor-rolf.com/fragrance/flowerbomb-eau-de-parfum-by-viktor-rolf-VKR_002.html
-    accessed: '2026-12-13'
+    accessed: '2026-12-15'
   vr_flowerbomb_page:
     kind: official
     title: Flowerbomb by Viktor&Rolf — collection page
     url: https://www.viktor-rolf.com/pages/flowerbomb-perfume
-    accessed: '2026-12-12'
+    accessed: '2026-12-15'
   bdj_flowerbomb_2005:
     kind: press
     title: Viktor & Rolf Flowerbomb and Flowerbomb Extreme, perfume reviews — Bois de Jasmin (Dec 2005)
@@ -58,6 +58,12 @@ review_notes:
 - Accord suffixes are kept in display. These are named materials, not generic floral accords.
 - 'Refresh 2026-12-13: viktor-rolf.com/products now returns 404 (that domain is fashion only); the source moved to the house fragrance site us.viktor-rolf.com. The new page confirms the Eau de Parfum and labels top peony, middle Centifolia rose, base freesia, so the layers stand. It names them without the word "accord", so the accord displays were dropped. Its prose also mentions jasmine, orchid, amber, patchouli and vanilla; not added in this refresh.'
 - 'Reviewer check: the new page credits four perfumers (Olivier Polge, Carlos Benaim, Domitille Michalon Bertier and Dominique Ropion); the perfumer claim, from 2005 press, lists three. The collection page (vr_flowerbomb_page) on viktor-rolf.com was not re-checked and may also be gone.'
+- 'Refresh 02 (2026-12-15): perfumer now follows the house. The current product page credits four perfumers (Olivier Polge,
+  Carlos Benaim, Domitille Michalon Bertier and Dominique Ropion); the 2005 Bois de Jasmin and Now Smell This reviews name only
+  the first three, so they no longer back the claim. The collection page (vr_flowerbomb_page) is still live and still labels
+  top peony, middle centifolia rose, base freesia and vanilla, so it stays and the vanilla claim is unchanged.'
+- 'Reviewer check: on this read the product page showed only "Key Notes: Peony Accord, Centifolia Rose Accord, Freesia Accord"
+  with no layer labels (the 2026-12-13 read saw top/middle/base). Layers still rest on the collection page.'
 bottle:
   body: faceted
   shoulders: rounded

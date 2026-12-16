@@ -20,7 +20,7 @@ perfumer:
     - nst_en_2006
     - bdj_en_2013
 notes:
-  basis: house_prose
+  basis: published
   top:
     - note: cypress
       status: verified
@@ -32,12 +32,14 @@ notes:
       status: verified
       sources:
         - lalique_en
+  base:
     - note: cashmeran
       display: Cashmere Wood
       status: verified
       sources:
         - lalique_en
     - note: musk
+      display: Musks
       status: verified
       sources:
         - lalique_en
@@ -72,7 +74,7 @@ sources:
     kind: official
     title: Encre Noire, Eau de Toilette 100 ml (M13201/1) — Lalique (US)
     url: https://us.lalique.com/products/encre-noire-eau-de-toilette-m13201-1-1/
-    accessed: 2026-12-13
+    accessed: 2026-12-15
   nst_en_2006:
     kind: press
     title: Lalique Encre Noire for men ~ new fragrance (Now Smell This, 16 Oct 2006)
@@ -88,6 +90,8 @@ review_notes:
   - "house_prose: the house text calls cypress the 'top notes' and puts vetiver, cashmere wood and musk in the 'core'; no separate base is named."
   - "'Cashmere wood' recorded as the note cashmeran (the material usually sold as cashmere wood); reviewer to confirm."
   - "Refresh 2026-12-13: source moved to the current US product page (ref. M13201/1). Its prose still gives cypress as the top and vetyver (Bourbon and Haitian), cashmere wood and musk as the core, so every note and the house_prose order stay as recorded. The page now also labels a pyramid (top: cypress, vetyveryl acetate; heart: Haiti and Bourbon vetyver; dry-down: cashmere wood, musks). Reviewer: this could justify switching to basis: published with vetiver in the heart and cashmere wood and musk in the base; not changed in this URL refresh."
+  - "Refresh 02 (2026-12-15), D-011: the current US page labels a pyramid with 5 notes (Top Notes: cypress, vetyveryl acetate; Heart Notes: Haiti and Bourbon vetyver; Dry-down Notes: cashmere wood, musks), so the notes now use it, basis: published, with Dry-down recorded as base. Vetiver stays in the heart; cashmere wood and musk move to the base. The house_prose line above describes the earlier basis."
+  - "excluded_no_vocab: vetyveryl acetate (labelled top). It is a vetiver derivative, not the same material as vetiver, and the vocabulary has no entry for it; adding one was outside this refresh. Aleks: add 'vetiveryl acetate' to notes.yaml (woody/smoky) and place it in the top if wanted."
 bottle:
   body: square
   shoulders: square

@@ -15,13 +15,10 @@ launch_year:
   - luxus_myslf_2023
 perfumer:
   value: Daniela Andrier, Christophe Raynaud and Antoine Maisondieu
-  status: disputed
+  status: verified
   sources:
+  - ysl_au_myslf_story
   - luxus_myslf_2023
-  other:
-    value: Christophe Raynaud
-    sources:
-    - nst_myslf_2023
 notes:
   basis: unlayered
   unlayered:
@@ -76,6 +73,11 @@ sources:
     title: MYSLF Eau de Parfum — YSL Beauty US
     url: https://www.yslbeautyus.com/fragrance/mens-fragrances/myslf/myslf-eau-de-parfum/3614273852739.html
     accessed: '2026-12-15'
+  ysl_au_myslf_story:
+    kind: official
+    title: MYSLF, a vision of modern masculinity — YSL Beauty Australia
+    url: https://www.yslbeauty.com.au/myslf-a-vision-of-modern-masculinity.html
+    accessed: '2026-12-15'
   nst_myslf_2023:
     kind: press
     title: Yves Saint Laurent MYSLF, new fragrance (Now Smell This, Jul 2023)
@@ -92,4 +94,7 @@ review_notes:
   note, so under D-011 the notes are one unlayered list from the house's description.
 - 'Ambrofix is recorded as ambroxan (display ''Ambrofix''): it is a form of the same ambrox material.'
 - 'Perfumer disputed: Luxus Plus names three Givaudan perfumers; Now Smell This names only Christophe Raynaud.'
+- 'Refresh 02 (2026-12-15): perfumer settled as verified. YSL Beauty''s own MYSLF story page (Australia) names Daniela
+  Andrier, Christophe Raynaud and Antoine Maisondieu as the perfumers, matching Luxus Plus. The Now Smell This credit to
+  Raynaud alone is the incomplete one. The US product page names no perfumer.'
 - House key and id follow the catalogue (yves-saint-laurent-...), not the assignment's ysl-myslf-edp.
