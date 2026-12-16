@@ -3,7 +3,7 @@ house: nishane
 name: Hacivat
 live: true
 concentration:
-  value: Extrait
+  value: Extrait de Parfum
   status: verified
   sources:
   - nishane_hacivat
@@ -74,10 +74,10 @@ sources:
     kind: official
     title: Hacivat Extrait de Parfum — Nishane
     url: https://nishane.com/products/hacivat
-    accessed: '2026-12-12'
+    accessed: '2026-12-16'
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
-- 'Concentration: the house sells it as Extrait de Parfum, recorded as Extrait.'
+- 'Concentration fix (batch 15, 2026-12-16): the current house page (nishane.com/products/hacivat) labels it "Extrait de Parfum", which is in lists.yaml since D-020, so the value changed from "Extrait" to "Extrait de Parfum". The id keeps its -extrait suffix. The page''s notes and layers are unchanged.'
 - '"Dry Timberwood" in the house base is not a recognisable material, so it is left out as generic woods. Clearwood is a named patchouli-derived material and is kept.'
 - 'Launch year 2017 and perfumer Jorge Lee (with creative directors Mert Güzel and Murat Katran) come from CaFleureBon (Mar 2017, https://cafleurebon.com/nishane-istanbul-launches-shadow-play-perfume-trilogy-karagoz-zenne-and-hacivat-mert-guzel-murat-katran-and-jorge-lee-2017/) only; no second source found, so both are not_verified.'
 bottle:

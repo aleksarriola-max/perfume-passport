@@ -15,10 +15,9 @@ launch_year:
 perfumer:
   status: not_verified
 formula_note:
-  value: Dior presents the current eau de parfum as a new composition by François Demachy; the 1947 date is the original
-    Miss Dior, now sold separately as Miss Dior Originale.
+  value: Dior presents the current eau de parfum as a reinvented Miss Dior and names no perfumer for it; the 1947 date is
+    the original Miss Dior.
   sources:
-  - dior_tr_new_miss_dior_edp
   - dior_miss_dior_edp
 notes:
   basis: unlayered
@@ -84,12 +83,8 @@ sources:
     title: Miss Dior Eau de Parfum — Dior (International)
     url: https://www.dior.com/en_int/beauty/products/miss-dior-eau-de-parfum-E000001556.html
     accessed: '2026-12-16'
-  dior_tr_new_miss_dior_edp:
-    kind: official
-    title: Discover the new Miss Dior Eau de Parfum — Dior Türkiye
-    url: https://tr.dior.com/en/pages/yeni%CC%87-mi%CC%87ss-di%CC%87or-eau-de-parfum-u-kesfedi%CC%87n
-    accessed: '2026-12-12'
 review_notes:
+- "formula_note fix (batch 15, 2026-12-16): the current international page (E000001556) calls this Eau de Parfum a reinvented Miss Dior and credits no perfumer; François Demachy is not mentioned. The old formula_note credited Demachy from the Dior Türkiye page about the previous version, so it now says only what the current page supports, and the Türkiye source was removed. The 'sold separately as Miss Dior Originale' clause rested on that page too and was dropped. Older review_notes below that mention the Türkiye page are history."
 - "Notes refresh (batch 14, 2026-12-16): re-read the current international Dior page (E000001556). It names Centifolia rose absolute, vanilla, tonka bean absolute and a sandalwood accord, and its headed sections add patchouli and rosewood accords, so patchouli and rosewood were added. The 'almond-toned' vanilla is a description, not a separate material, so no almond note. Still no top/heart/base labels or order: unlayered. The page names no perfumer, so perfumer stays not_verified. Reviewer check: formula_note still credits François Demachy, from the Türkiye page about the previous version."
 - "Refresh 02 (2026-12-15): perfumer set to not_verified. The François Demachy credit was for the previous version; Dior's current page credits no one, and only one source (an affiliate review site) names Francis Kurkdjian for the new version. The current page also lists patchouli and rosewood: notes to be refreshed in the next pass."
 - "Editorial values are a curator draft for Aleks to overwrite."
