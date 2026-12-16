@@ -109,3 +109,7 @@ Keep it short:
 - Notes you added to the vocabulary.
 - Any changed id/concentration and why.
 - Doubts: anything a reviewer should double-check, and any computed accords that look wrong.
+
+## Added 2026-12-15 (D-017, D-019)
+- Only add a perfume if the house has a **current official product page** for it (any country version). No current page: skip it, with the reason.
+- If the house labels it only "Perfume", use concentration **Perfume**; if it's sold as an oil, **Perfume Oil**. Never take the concentration from a retailer.

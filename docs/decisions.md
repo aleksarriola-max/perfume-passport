@@ -8,7 +8,7 @@ Newest first. "Open" means waiting for Aleks.
 | QA-001 | 2026-12-13 | Done | **Independent fact-check of 16 random passports** (about 156 facts against their cited sources). 15 of 16 hold up. Elizabeth Arden Sunflowers failed: its house page supports only 3 of 9 notes and no layers, so it is now a draft. Substantive error rate about 6% of facts, all in that one file; about 10% counting minor wording problems, which are fixed. Coco Noir's perfumer is now disputed. |
 | D-014 | 2026-12-12 | Done | **A recomposition sold under an old name is its own launch.** L'Interdit (2018) and Gentleman Eau de Parfum (2017 Gentleman Givenchy line) are new compositions, so their launch year is the new one, not 1957 or 1974. |
 | D-015 | 2026-12-13 | Done | **Plain "moss" stays `moss`.** Only "oakmoss" or "treemoss" named by the house becomes those notes. Sclarene maps woody + amber (was amber + woody). |
-| O-002 | 2026-12-13 | **Open (for Aleks)** | **Concentration from the house's word "perfume".** Kilian calls Angels' Share and Love, Don't Be Shy only "perfume"; retailers say EDP. Both have full house pyramids. Accept the retailer concentration when the house gives none? Default: no, they stay skipped. |
+| O-002 | 2026-12-13 | Done (D-017) | **Concentration from the house's word "perfume".** Kilian calls Angels' Share and Love, Don't Be Shy only "perfume"; retailers say EDP. Both have full house pyramids. Accept the retailer concentration when the house gives none? Default: no, they stay skipped. |
 | O-001 | 2026-12-12 | **Open (for Aleks)** | **Single-molecule perfumes** (Escentric Molecules Molecule 01 = Iso E Super only) can never reach the 4-note minimum. Options: exempt them with a labelled "single material" passport, or leave them out of v1. Default until decided: left out. |
 | D-012 | 2026-12-13 | Done | **Vetiver maps woody + smoky**, not woody + green. Vetiver reads earthy and smoky; with green, Lalique Encre Noire computes no smoky. Applied to the whole catalogue in one change once batches 01-10 are merged, so batch vocabularies don't conflict. |
 | D-011 | 2026-12-12 | Done | **Partial house pyramids:** if the house labels a pyramid with 4+ notes, keep it and list other house-named notes as excluded; if fewer than 4, use one unlayered list of all house-named notes and record the pyramid in review_notes. |
@@ -33,3 +33,16 @@ Aleks's Supabase free tier is full (3 projects), so the project runs entirely on
 - D1 holds only reader data: accounts, passkeys, sessions, collection.
 - Sign-in is by passkey (WebAuthn), chosen by Aleks over GitHub sign-in and email links: free, no email service, no passwords.
 - Without Postgres row-level security, the rule is enforced in code: every collection query takes the user id from the session, never from the request. Tested in `tests/api.test.ts` and `scripts/e2e-passkeys.py`.
+
+## D-017 "Perfume" and "Perfume Oil" are concentrations (Aleks, 2026-12-15)
+When the house's own label is just "Perfume" (Kilian, Louis Vuitton, Clive Christian's "20% perfume
+concentration"), the concentration is **Perfume**. When the house sells it as an oil, it's **Perfume Oil**.
+Retailer labels such as "EDP" are still never used. Resolves O-002.
+
+## D-018 Polo Blue moves to the Eau de Parfum (Aleks, 2026-12-15)
+Ralph Lauren has discontinued Polo Blue EDT, so the passport is rebuilt as Polo Blue Eau de Parfum from the current house page.
+
+## D-019 New passports need a current official page (Aleks, 2026-12-15)
+From batch 12, a perfume is added only if its house has a current official product page for it.
+Existing passports whose house page has gone (Davidoff Cool Water Woman, Elizabeth Arden Green Tea)
+stay as they are, on their earlier official sources.
