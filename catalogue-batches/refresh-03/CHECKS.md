@@ -1,0 +1,4 @@
+# Refresh 03 (2026-12-16)
+1. frederic-malle-carnal-flower-edp: only 4 notes (two of them melon/watermelon), so the computed accords lead with fruity/aquatic for a tuberose perfume. Re-check Frédéric Malle's current page and add every note it names (respect its layering or lack of it).
+2. catalogue/notes.yaml, note "truffle": mapped woody/musky. Check how perfume references describe truffle's smell and propose the nearest of the 15 accords (lists.yaml). Change the mapping only if references clearly support it; explain either way.
+3. jo-malone-london-blackberry-and-bay-cologne: grapefruit and vetiver come only from 2012 press, not the current house page. Under the current-formula rule (as applied to Miss Dior and Bvlgari Man in Black in refresh 01), decide whether they stay; if the current page lists the notes and omits these, remove them and add a review_notes line.

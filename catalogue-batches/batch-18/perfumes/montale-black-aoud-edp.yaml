@@ -1,0 +1,87 @@
+id: montale-black-aoud-edp
+house: montale
+name: Black Aoud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - montale_ba
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources: &n
+    - montale_ba
+  - note: mandarin
+    status: verified
+    sources: *n
+  - note: oud
+    status: verified
+    sources: *n
+  - note: saffron
+    status: verified
+    sources: *n
+  heart:
+  - note: rose
+    status: verified
+    sources: *n
+  - note: patchouli
+    status: verified
+    sources: *n
+  base:
+  - note: leather
+    status: verified
+    sources: *n
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources: *n
+  - note: sandalwood
+    status: verified
+    sources: *n
+  - note: musk
+    display: White Musk
+    status: verified
+    sources: *n
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  montale_ba:
+    kind: official
+    title: 'Black Aoud: Eau de Parfum — Montale'
+    url: https://montaleparfums.com/en/aoud/30-48-black-aoud-noir.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page: top lemon, mandarin, oud, saffron; heart rose, patchouli; base leather, guaiacwood, sandalwood, white musk. The page offers add to cart but also shows a temporarily-unavailable notice; it is a current product page.'
+- 'Launch year and perfumer not verified: the house page names neither. Now Smell This (14 Jun 2007, https://nstperfume.com/2007/06/14/montale-black-aoud-fragrance-review/) and Bois de Jasmin (9 May 2011, https://boisdejasmin.com/?p=270) review it as an Eau de Parfum but give no year or perfumer. Their informal note mentions (oud, rose, leather, sandalwood; labdanum) are not used beyond the house pyramid.'
+- 'Montale also sells Intense Black Aoud, a separate, stronger version that is not part of this passport.'

@@ -1,0 +1,92 @@
+id: guerlain-santal-royal-edp
+house: guerlain
+name: Santal Royal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - guerlain_sr
+launch_year:
+  status: not_verified
+  sources:
+  - ps_sr_2014
+  - gpb_sr
+perfumer:
+  value: Thierry Wasser
+  status: verified
+  sources:
+  - ps_sr_2014
+  - gpb_sr
+formula_note:
+  value: The Guerlain Perfumes blog reports that Santal Royal was reformulated by Thierry Wasser and relaunched in 2024 in the Absolus Allegoria collection (it launched in 2014 in Les Absolus d'Orient).
+  sources:
+  - gpb_sr
+notes:
+  basis: unlayered
+  unlayered:
+  - note: sandalwood
+    status: verified
+    sources: &h
+    - guerlain_sr
+  - note: leather
+    display: Dark Leather
+    status: verified
+    sources: *h
+  - note: oud
+    display: Oud Accord
+    status: verified
+    sources: *h
+  - note: jasmine
+    status: verified
+    sources: *h
+  - note: rose
+    status: verified
+    sources: *h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_sr:
+    kind: official
+    title: Absolus Allegoria Santal Royal - Eau de Parfum — Guerlain (UK)
+    url: https://www.guerlain.com/uk/en-uk/p/absolus-allegoria-santal-royal---eau-de-parfum-G014824.html
+    accessed: '2026-12-16'
+  ps_sr_2014:
+    kind: press
+    title: Guerlain Santal Royal, new fragrance — Perfume Shrine (6 Oct 2014)
+    url: https://perfumeshrine.blogspot.com/2014/10/guerlain-santal-royal-new-fragrance.html
+    accessed: '2026-12-16'
+  gpb_sr:
+    kind: press
+    title: Santal Royal (c2014) — Guerlain Perfumes blog (2 Oct 2014, updated for the 2024 relaunch)
+    url: https://guerlainperfumesblog.blogspot.com/2014/10/santal-royal-c2014.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house now sells it as "Absolus Allegoria Santal Royal - Eau de Parfum". The passport keeps the perfume name Santal Royal and treats Absolus Allegoria as the collection, as with Les Exclusifs de Chanel. The page showed "temporarily unavailable" next to an add-to-cart button, but it is a current product page.'
+- 'Notes are the five materials the house description names (sandalwood, dark leather, oud accord, jasmine, rose), with no layers, so unlayered. The house INCI list is ignored. The 2014 launch lists (neroli, cinnamon, amber/ambergris, musk) describe the earlier formula and are not used.'
+- 'Launch year not verified: Perfume Shrine (6 Oct 2014) and the Guerlain Perfumes blog both place the launch in 2014, but the blog says the 2024 Absolus Allegoria version was reformulated, with Wasser revisiting the structure. Whether that makes it a new composition (D-014, 2024) or the same perfume reformulated (rule 9, 2014) is for Aleks. Only one source describes the 2024 change.'
+- 'Perfumer: both press sources credit Thierry Wasser for the 2014 original, and the Guerlain Perfumes blog also credits him with the 2024 revision. The house page names him only as house perfumer, about sandalwood sourcing.'

@@ -1,0 +1,111 @@
+id: tom-ford-neroli-portofino-edp
+house: tom-ford
+name: Neroli Portofino
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_np
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+  - bdj_np_2011
+  - cfb_np_2014
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - bdj_np_2011
+  - cfb_np_2014
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    display: Neroli Accord
+    status: verified
+    sources: &h
+    - tf_np
+  - note: bergamot
+    status: verified
+    sources: *h
+  - note: lemon
+    status: verified
+    sources: *h
+  - note: mandarin
+    status: verified
+    sources: &p
+    - bdj_np_2011
+    - cfb_np_2014
+  - note: lavender
+    status: verified
+    sources: *p
+  - note: myrtle
+    status: verified
+    sources: *p
+  - note: rosemary
+    status: verified
+    sources: *p
+  - note: jasmine
+    status: verified
+    sources: *p
+  - note: orange blossom
+    display: Orange Blossom Water
+    status: verified
+    sources: *p
+  - note: ambrette
+    display: Ambrette Seeds
+    status: verified
+    sources: *p
+  - note: angelica
+    display: Angelica Root
+    status: verified
+    sources: *p
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_np:
+    kind: official
+    title: Neroli Portofino Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/product/neroli-portofino-eau-de-parfum
+    accessed: '2026-12-16'
+  bdj_np_2011:
+    kind: press
+    title: 'Tom Ford Neroli Portofino: Perfume and Body Products Review — Bois de Jasmin (5 Apr 2011)'
+    url: https://boisdejasmin.com/?p=303
+    accessed: '2026-12-16'
+  cfb_np_2014:
+    kind: press
+    title: 'Perfume Review: Tom Ford Private Blend Mandarino di Amalfi, Costa Azzurra and Neroli Portofino — CaFleureBon (28 Jul 2014)'
+    url: https://cafleurebon.com/?p=62894
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house page lists three key notes (neroli accord, bergamot, lemon) with no layers and mentions amber only as an undertone, which is too generic to count. The other eight notes come from two independent press sources, Bois de Jasmin (2011) and CaFleureBon (2014), which give the same list and include all three house notes, so nothing contradicts the current page. The page calls its list key notes, which reads as a selection rather than the full formula.'
+- 'Left out: bitter orange (Bois de Jasmin says bitter orange leaves, CaFleureBon says bitter orange, so the two may mean different materials), pittosporum (CaFleureBon only), and woods/amber (generic, or "woody amber accord" in one source).'
+- 'Launch year 2007 (Private Blend launch) and perfumer Rodrigo Flores-Roux are stated by both press sources. Bois de Jasmin notes a 2011 relaunch in new blue packaging, with no reformulation mentioned.'

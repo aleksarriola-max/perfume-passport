@@ -1,0 +1,88 @@
+id: tom-ford-noir-extreme-edp
+house: tom-ford
+name: Noir Extreme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_ne
+launch_year:
+  status: not_verified
+  sources:
+  - nst_ne_2015
+  - senatus_ne_2015
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    display: Neroli Oil North Africa Orpur
+    status: verified
+    sources: &h
+    - tf_ne
+  - note: saffron
+    status: verified
+    sources: *h
+  - note: kulfi
+    display: Indian Kulfi
+    status: verified
+    sources: *h
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources: *h
+  - note: sandalwood
+    status: verified
+    sources: *h
+  - note: vanilla
+    display: Vanilla Ember
+    status: verified
+    sources: *h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_ne:
+    kind: official
+    title: Noir Extreme Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/product/noir-extreme-eau-de-parfum
+    accessed: '2026-12-16'
+  nst_ne_2015:
+    kind: press
+    title: Tom Ford Noir Extreme ~ new fragrance — Now Smell This (24 Jan 2015)
+    url: https://nstperfume.com/2015/01/24/tom-ford-noir-extreme-new-fragrance/
+    accessed: '2026-12-16'
+  senatus_ne_2015:
+    kind: press
+    title: TOM FORD Noir Extreme Reveals Added Dimension of Noir Man — Senatus (17 Aug 2015)
+    url: https://senatus.net/article/tom-ford-noir-extreme-reveals-added-dimension-noir-man
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes are the six key notes the house page lists. The page description gives an order (spices and citrus, then kulfi and florals, then sandalwood and vanilla), but its first two stages use generic words, so it is not used for layers and the list stays unlayered. Amber appears only as a description of the finish and is left out as generic.'
+- 'Senatus (2015) gives a labelled pyramid that adds mandarin, cardamom, nutmeg, mastic, jasmine and orange blossom. It is a single source, and Now Smell This only quotes a retailer (Harrods) note list, so these are not used.'
+- 'Launch year not verified: Now Smell This (24 Jan 2015) reports pre-orders on the Tom Ford site, and Senatus (Aug 2015) calls it the third Noir iteration without giving a year. 2015 is likely. No perfumer is credited.'

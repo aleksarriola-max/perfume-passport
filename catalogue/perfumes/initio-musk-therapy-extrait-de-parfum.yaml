@@ -1,0 +1,84 @@
+id: initio-musk-therapy-extrait-de-parfum
+house: initio
+name: Musk Therapy
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - initio_mt
+  - initio_mt_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &h
+    - initio_mt
+    - initio_mt_us
+  - note: mandarin
+    status: verified
+    sources: *h
+  - note: magnolia
+    display: White Magnolia
+    status: verified
+    sources: *h
+  - note: blackcurrant
+    display: Blackcurrant (Cassis)
+    status: verified
+    sources: *h
+  - note: sandalwood
+    display: White Sandalwood
+    status: verified
+    sources: *h
+  - note: musk
+    display: White Musk, Pink Musk
+    status: verified
+    sources: *h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  initio_mt:
+    kind: official
+    title: Musk Therapy — Initio Parfums Privés
+    url: https://initioparfums.com/products/musk-therapy
+    accessed: '2026-12-16'
+  initio_mt_us:
+    kind: official
+    title: Musk Therapy — Initio Parfums Privés (US)
+    url: https://us.initioparfums.com/products/musk-therapy
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the house label "Extrait de Parfum": both the international and US house pages label Musk Therapy so in their Hedonist Collection carousel, while the product block itself gives no concentration. The assignment said Eau de Parfum, which only some retailers use, so the id suffix is -extrait-de-parfum.'
+- 'Notes are the seven main notes the house lists, with white musk and pink musk merged into one note, musk (rule 4). No layers. The description names the same materials (with cassis for blackcurrant).'
+- 'Launch year and perfumer not verified: the house names neither, and a search found only retailers and one fashion site, which is not enough on its own.'

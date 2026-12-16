@@ -1,0 +1,74 @@
+id: sol-de-janeiro-cheirosa-87-mist
+house: sol-de-janeiro
+name: Cheirosa 87
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - sdj_c87
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coconut
+    display: Leite de Coco
+    status: verified
+    sources: &n
+    - sdj_c87
+  heart:
+  - note: tuberose
+    display: Solar Tuberose
+    status: verified
+    sources: *n
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources: *n
+  base:
+  - note: vanilla
+    display: Creamy Vanilla
+    status: verified
+    sources: *n
+  - note: amber
+    display: Amber Essence
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sdj_c87:
+    kind: official
+    title: Cheirosa 87 Perfume Mist — Sol de Janeiro (US)
+    url: https://soldejaneiro.com/products/cheirosa-87-perfume-mist
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page (top, mid, dry; dry is recorded as base, as for the other Cheirosa passports). "Warm sand" in the top is an effect, not a material, so it is left out. Leite de coco (coconut milk) is recorded as coconut with a display variant.'
+- 'The page also calls the scent "Rio Radiance". Launch year and perfumer are not on the house page and were not looked up further.'

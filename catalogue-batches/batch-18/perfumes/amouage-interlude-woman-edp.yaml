@@ -1,0 +1,136 @@
+id: amouage-interlude-woman-edp
+house: amouage
+name: Interlude Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - amouage_iw
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - nst_iw_2012
+  - cfb_iw_2012
+perfumer:
+  value: Karine Vinchon Spehner
+  status: verified
+  sources:
+  - nst_iw_2012
+  - cfb_iw_2012
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - amouage_iw
+  - note: grapefruit
+    status: verified
+    sources: *n
+  - note: ginger
+    status: verified
+    sources: *n
+  - note: marigold
+    display: Tagete
+    status: verified
+    sources: *n
+  heart:
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources: *n
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources: *n
+  - note: orange blossom
+    status: verified
+    sources: *n
+  - note: immortelle
+    display: Helichrysum
+    status: verified
+    sources: *n
+  - note: jasmine
+    status: verified
+    sources: *n
+  - note: opoponax
+    status: verified
+    sources: *n
+  base:
+  - note: vanilla
+    status: verified
+    sources: *n
+  - note: benzoin
+    status: verified
+    sources: *n
+  - note: amber
+    status: verified
+    sources: *n
+  - note: sandalwood
+    status: verified
+    sources: *n
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources: *n
+  - note: oakmoss
+    status: verified
+    sources: *n
+  - note: leather
+    status: verified
+    sources: *n
+  - note: tonka bean
+    status: verified
+    sources: *n
+  - note: musk
+    status: verified
+    sources: *n
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - smoky
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_iw:
+    kind: official
+    title: Interlude Woman 100ml — Amouage (UAE)
+    url: https://amouage.com/en-ae/products/interlude-woman-100ml
+    accessed: '2026-12-16'
+  nst_iw_2012:
+    kind: press
+    title: Amouage Interlude ~ new fragrances — Now Smell This (23 Jun 2012)
+    url: https://nstperfume.com/2012/06/23/amouage-interlude-new-fragrances
+    accessed: '2026-12-16'
+  cfb_iw_2012:
+    kind: press
+    title: 'New Fragrance: Amouage Interlude for Man and for Woman — CaFleureBon (27 Jun 2012)'
+    url: https://cafleurebon.com/new-fragrance-amouage-interlude-for-man-and-for-woman/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled in the main notes list on the house page (EDP, 26% oil, 100 ml). "Animali" in the base is generic and left out. Tagete is recorded as marigold, helichrysum as immortelle, frankincense as olibanum and agarwood as oud (same materials). The page''s second "Perfume Notes" list says Rose, Immortelle and Oud for the same materials and leaves out the generic animalic, so the two lists agree on every recorded note.'
+- 'The 100 ml size showed as sold out or unavailable, but the page is a current product page with no discontinued wording.'
+- 'Launch year 2012 and perfumer Karine Vinchon Spehner (of Robertet): Now Smell This (23 Jun 2012) announces the launch, and CaFleureBon (27 Jun 2012) gives September 2012 availability in North America. Both credit her (CaFleureBon spells it "Karin Vichon Spehner"). The catalogue credits Pierre Negrin for Interlude Man, a separate perfume.'
+- 'Interlude Man (amouage-interlude-man-edp) is a companion launch, not another version of this perfume, so it is not linked in other_versions.'

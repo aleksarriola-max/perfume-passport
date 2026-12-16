@@ -1,0 +1,84 @@
+id: diptyque-fleur-de-peau-edp
+house: diptyque
+name: Fleur de Peau
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dip_fdp
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - nst_fdp_2018
+  - aew_fdp_2018
+perfumer:
+  status: not_verified
+  sources:
+  - nst_fdp_2018
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources: &h
+    - dip_fdp
+  - note: iris
+    status: verified
+    sources: *h
+  - note: ambrette
+    display: Ambrette Seed
+    status: verified
+    sources: *h
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources: *h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dip_fdp:
+    kind: official
+    title: Fleur de Peau Eau de Parfum — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-parfum-fleur-de-peau-fleurp75cv1
+    accessed: '2026-12-16'
+  nst_fdp_2018:
+    kind: press
+    title: Diptyque Tempo & Fleur de Peau ~ new fragrances — Now Smell This (1 Feb 2018)
+    url: https://nstperfume.com/2018/02/01/diptyque-tempo-fleur-de-peau-new-fragrances
+    accessed: '2026-12-16'
+  aew_fdp_2018:
+    kind: press
+    title: Diptyque Releases Two Anniversary Fragrances — A&E World (24 Feb 2018)
+    url: https://aeworld.com/?p=65245
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes are the four the house page names (musk, iris, ambrette seed, pink peppercorn), with no layers. The house INCI list is ignored.'
+- 'Launch year 2018: Now Smell This (1 Feb 2018) announces a March 2018 launch, and A&E World (24 Feb 2018) reports its release for Diptyque''s 50 years of fragrance. Perfumer not verified: only Now Smell This credits Olivier Pescheux; A&E World names him only for Tempo.'
+- 'Press note lists differ from each other and from the house page (Now Smell This adds rose and ambergris; A&E World adds mandarin and bergamot). Each is a single source, so none is used.'

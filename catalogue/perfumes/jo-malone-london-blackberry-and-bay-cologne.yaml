@@ -1,7 +1,7 @@
 id: jo-malone-london-blackberry-and-bay-cologne
 house: jo-malone-london
 name: Blackberry & Bay
-live: true
+live: false
 concentration:
   value: Cologne
   status: verified
@@ -22,22 +22,11 @@ notes:
     status: verified
     sources:
     - jml_bb
-  - note: grapefruit
-    display: Grapefruit Zest
-    status: verified
-    sources:
-    - nst_bb_2012
-    - cfb_bb_2012
   - note: bay
     display: Bay Leaves
     status: verified
     sources:
     - jml_bb
-  - note: vetiver
-    status: verified
-    sources:
-    - nst_bb_2012
-    - cfb_bb_2012
   - note: cedar
     display: Cedarwood
     status: verified
@@ -89,5 +78,17 @@ sources:
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'The house labels a three-note pyramid (top blackberry, heart bay leaves, base cedarwood), fewer than four, so all notes are one unlayered list (D-011). The house explains that its blackberry uses blackcurrant extract and buchu, and its bay is a galbanum-based accord; these describe how the accords are built and are not recorded as separate notes.'
-- 'Grapefruit and vetiver come from two independent 2012 press sources (Now Smell This, CaFleureBon), which also name blackberry, bay and cedar. The current house page names fewer notes but nothing that contradicts them, so they are kept; a reviewer should check this reading of the current-formula rule.'
+- 'Refresh 03 (2026-12-16): grapefruit and vetiver came only from the 2012 launch press (Now Smell This, CaFleureBon). The current UK house page lists its notes (top blackberry, heart bay leaves, base cedarwood) and names neither, so under the current-formula rule, as applied to Miss Dior and Bvlgari Man in Black in refresh 01, both were removed; excluded_not_current: grapefruit, vetiver. That leaves 3 verified notes, so the passport is now a draft (live: false) until a current house source names a fourth material.'
 - 'Launch year 2012: Now Smell This (May 2012) announces a September 2012 launch and CaFleureBon (Oct 2012) calls it the newest release. No perfumer is named by the house or either source.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f0f2f2"
+  juice: "#f6f6f4"
+  cap: "dome"
+  cap_colour: "#c8c9cb"
+  accent: "#2a2a2a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f3eddc"
+  source: "jml_bb"

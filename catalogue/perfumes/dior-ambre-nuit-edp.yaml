@@ -1,0 +1,99 @@
+id: dior-ambre-nuit-edp
+house: dior
+name: Ambre Nuit
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_an
+launch_year:
+  value: 2009
+  status: verified
+  sources:
+  - nst_an_2009
+  - kafka_an_2013
+perfumer:
+  status: not_verified
+  sources:
+  - kafka_an_2013
+notes:
+  basis: unlayered
+  unlayered:
+  - note: amber
+    status: verified
+    sources: &h
+    - dior_an
+  - note: rose
+    display: Damascus Rose
+    status: verified
+    sources: *h
+  - note: bergamot
+    status: verified
+    sources: &p
+    - kafka_an_2013
+    - temptalia_an_2022
+  - note: guaiac wood
+    status: verified
+    sources: *p
+  - note: cedar
+    status: verified
+    sources: *p
+  - note: ambergris
+    status: verified
+    sources: *p
+  - note: patchouli
+    status: verified
+    sources: *p
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_an:
+    kind: official
+    title: Ambre Nuit Eau de Parfum — Dior (US)
+    url: https://dior.com/en_us/beauty/products/ambre-nuit-Y0958160.html
+    accessed: '2026-12-16'
+  nst_an_2009:
+    kind: press
+    title: Christian Dior Ambre Nuit ~ new fragrance — Now Smell This (6 Nov 2009)
+    url: https://nstperfume.com/2009/11/06/christian-dior-ambre-nuit-new-fragrance/
+    accessed: '2026-12-16'
+  kafka_an_2013:
+    kind: press
+    title: Perfume Review – Dior Ambre Nuit (La Collection Privée) — Kafkaesque (13 Jul 2013)
+    url: https://kafkaesqueblog.com/tag/ambre-nuit-dior/
+    accessed: '2026-12-16'
+  temptalia_an_2022:
+    kind: press
+    title: Dior Ambre Nuit Perfume Review — Temptalia (27 Feb 2022)
+    url: https://www.temptalia.com/dior-ambre-nuit-perfume-review/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The current house page names amber (as the top) and Damascus rose (as the heart) and no base, fewer than 4, so all notes form one unlayered list (D-011). The house INCI list is ignored.'
+- 'Bergamot, guaiac wood, cedar, ambergris and patchouli come from two press sources: Kafkaesque (2013), which quotes Dior''s own list, and Temptalia (2022, the Eau de Parfum). Temptalia also labels layers and adds grapefruit and pink pepper; it is a single source for those, so they and the layers are not used. Now Smell This (2009) names bergamot, Turkish rose and cistus labdanum only.'
+- 'Launch year 2009: Now Smell This (Nov 2009) announces it, at first as an Eau de Cologne in the Dior Homme cologne series sold at Colette, and Kafkaesque gives 2009. The current Eau de Parfum is treated as the same perfume (rule 9). Perfumer not verified: only Kafkaesque credits François Demachy; the house page names Francis Kurkdjian only for the separate Esprit de Parfum.'

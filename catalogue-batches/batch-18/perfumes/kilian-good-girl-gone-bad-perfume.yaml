@@ -1,0 +1,74 @@
+id: kilian-good-girl-gone-bad-perfume
+house: kilian
+name: Good Girl Gone Bad
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - kilian_gggb
+launch_year:
+  status: not_verified
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - kilian_gggb
+notes:
+  basis: published
+  top:
+  - note: orange blossom
+    status: verified
+    sources: &n
+    - kilian_gggb
+  - note: rose
+    status: verified
+    sources: *n
+  heart:
+  - note: osmanthus
+    status: verified
+    sources: *n
+  - note: tuberose
+    status: verified
+    sources: *n
+  base:
+  - note: narcissus
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  - day
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_gggb:
+    kind: official
+    title: Good girl gone Bad by Kilian (The Narcotics) — Kilian Paris (US)
+    url: https://m.bykilian.com/product/19797/52759/perfume/good-girl-gone-bad-by-kilian/the-narcotics
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the house label "Perfume" (D-017): the house sells it in 7.5 ml to 100 ml sizes as "perfume", never as Eau de Parfum. Retailers call it EDP, which is not used. The Extrême and Eau Fraîche versions are separate products and are not part of this passport.'
+- 'Pyramid as labelled on the house page: top orange blossom, rose; heart osmanthus, tuberose; base narcissus. The description also names jasmine, which has no layer, so it is excluded per D-011 (pyramid of 4+ kept, other house-named notes left out). "Rose of May absolute" in the description is the same rose.'
+- 'Launch year not verified: the house page gives no year, and no press source was read within the lookup budget.'

@@ -1,0 +1,87 @@
+id: louis-vuitton-ombre-nomade-perfume
+house: louis-vuitton
+name: Ombre Nomade
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - lv_on
+launch_year:
+  status: not_verified
+  sources:
+  - ten_on_2018
+perfumer:
+  value: Jacques Cavallier Belletrud
+  status: verified
+  sources:
+  - lv_on
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - lv_on
+  - note: benzoin
+    display: Benzoin Balm
+    status: verified
+    sources:
+    - lv_on
+  - note: olibanum
+    display: Incense
+    status: verified
+    sources:
+    - lv_on
+  - note: raspberry
+    status: verified
+    sources:
+    - lv_on_story
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_on:
+    kind: official
+    title: Ombre Nomade Perfume — Louis Vuitton (UK)
+    url: https://uk.louisvuitton.com/eng-gb/products/ombre-nomade-nvprod990245v/LP0095
+    accessed: '2026-12-16'
+  lv_on_story:
+    kind: official
+    title: Ombre Nomade (story page) — Louis Vuitton (US)
+    url: https://us.louisvuitton.com/eng-us/stories/ombre-nomade
+    accessed: '2026-12-16'
+  ten_on_2018:
+    kind: press
+    title: Louis Vuitton Launches Les Parfums Ombre Nomade — 10 Magazine (30 May 2018)
+    url: https://10magazine.com/louis-vuitton-launches-les-parfums-ombre-nomade/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the house label "Perfume" (D-017). The assignment said Eau de Parfum, which the house does not use, so the id suffix is -perfume.'
+- 'The product page lists three key notes (oud wood, benzoin balm, incense). The house story page on Ombre Nomade names oud (Assam), benzoin and raspberry, so raspberry rests on that official page. Neither page gives layers. The "leathery, spicy and woody accents" on the story page are generic. 10 Magazine (2018) also names rose, but it is a single source, so rose is left out.'
+- 'Launch year not verified: 10 Magazine (30 May 2018) says it is on sale now at Harrods. No second source was read within the lookup budget. 2018 is likely.'
+- 'The house also lists a second Ombre Nomade product line (nvprod7290021v, LP0520/LP0529), not read in this pass. It may be a refill or another size; a reviewer may want to check that it is not a separate concentration.'
