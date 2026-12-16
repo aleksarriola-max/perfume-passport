@@ -1,0 +1,81 @@
+id: frederic-malle-carnal-flower-edp
+house: frederic-malle
+name: Carnal Flower
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fm_carnal_flower
+launch_year:
+  status: not_verified
+  sources:
+  - bdj_carnal_flower_2005
+  - nst_carnal_flower_2006
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - fm_carnal_flower
+notes:
+  basis: unlayered
+  unlayered:
+  - note: watermelon
+    status: verified
+    sources: &n
+    - fm_carnal_flower
+  - note: melon
+    status: verified
+    sources: *n
+  - note: tuberose
+    status: verified
+    sources: *n
+  - note: musk
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fm_carnal_flower:
+    kind: official
+    title: Carnal Flower Eau de Parfum by Dominique Ropion — Frédéric Malle
+    url: https://m.fredericmalle.com/product/19566/50210/perfume/carnal-flower
+    accessed: '2026-12-16'
+  bdj_carnal_flower_2005:
+    kind: press
+    title: Frederic Malle Carnal Flower, perfume review — Bois de Jasmin (Nov 2005)
+    url: https://boisdejasmin.com/2005/11/fragrance_revie_14.html
+    accessed: '2026-12-16'
+  nst_carnal_flower_2006:
+    kind: press
+    title: Perfume review, Carnal Flower by Frederic Malle — Now Smell This (Jan 2006)
+    url: https://nstperfume.com/2006/01/03/perfume-review-carnal-flower-by-frederic-malle
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes unlayered under D-011: the house labels a one-note-per-layer pyramid (top watermelon, heart tuberose, base musk), fewer than 4, so all house-named notes form one list with melon from the description. The page also mentions camphor and spices as facets; camphor is left out because it reads as a description of the tuberose, and "spices" is generic.'
+- 'Launch year not verified: Bois de Jasmin (18 Nov 2005) reviews it as on sale only at Barneys, and Now Smell This (3 Jan 2006) calls it the latest Malle release; neither states a year outright, though both point to late 2005. Bois de Jasmin also lists bergamot, camphor, ylang-ylang, jasmine, orange blossom and coconut, which the house page does not name.'

@@ -1,0 +1,89 @@
+id: maison-francis-kurkdjian-gentle-fluidity-gold-edp
+house: maison-francis-kurkdjian
+name: Gentle Fluidity Gold
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_gf_gold
+launch_year:
+  status: not_verified
+  sources:
+  - nst_gentle_fluidity_2019
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - lvmh_gentle_fluidity
+notes:
+  basis: unlayered
+  unlayered:
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources: &n
+    - mfk_gf_gold
+  - note: nutmeg
+    status: verified
+    sources: *n
+  - note: coriander
+    status: verified
+    sources: *n
+  - note: musk
+    display: Musks
+    status: verified
+    sources: *n
+  - note: amberwood
+    display: Amber Wood
+    status: verified
+    sources: *n
+  - note: vanilla
+    status: verified
+    sources: *n
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_gf_gold:
+    kind: official
+    title: gentle Fluidity Gold Edition - Eau de parfum — Maison Francis Kurkdjian (US)
+    url: https://www.franciskurkdjian.com/us-en/p/gentle-fluidity-gold-edition---eau-de-parfum-RA122821.html
+    accessed: '2026-12-16'
+  lvmh_gentle_fluidity:
+    kind: official
+    title: Gentle Fluidity, one name for the two new olfactory signatures by Maison Francis Kurkdjian — LVMH
+    url: https://www.lvmh.com/news-documents/news/gentle-fluidity-one-name-for-the-two-new-olfactory-signatures-by-francis-kurkdjian/
+    accessed: '2026-12-16'
+  nst_gentle_fluidity_2019:
+    kind: press
+    title: Maison Francis Kurkdjian Gentle Fluidity, new fragrances — Now Smell This (Jan 2019)
+    url: https://nstperfume.com/2019/01/04/maison-francis-kurkdjian-gentle-fluidity-new-fragrances/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes unlayered: the house page describes each ingredient (juniper berries, nutmeg, coriander, musks, amber wood, vanilla) and calls juniper a top note and musks base notes, but labels no full pyramid and gives no order, so no layers are claimed. The house sells it as "gentle Fluidity Gold Edition"; the catalogue name follows the assignment.'
+- 'Perfumer from the LVMH (owner group) news page, which credits Francis Kurkdjian; counted as official. Launch year not verified: Now Smell This dates the launch to January 2019, but no second source was read within the lookup budget.'

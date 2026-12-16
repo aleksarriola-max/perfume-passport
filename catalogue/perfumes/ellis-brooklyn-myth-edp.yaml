@@ -1,0 +1,92 @@
+id: ellis-brooklyn-myth-edp
+house: ellis-brooklyn
+name: Myth
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_myth
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jérôme Epinette
+  status: verified
+  sources:
+  - eb_myth
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - eb_myth
+  - note: ambrette
+    display: Ambrette Seeds
+    status: verified
+    sources: *n
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources: *n
+  heart:
+  - note: orchid
+    display: Tiger Orchid
+    status: verified
+    sources: *n
+  - note: lotus
+    display: Pink Lotus
+    status: verified
+    sources: *n
+  - note: jasmine
+    display: Jasmine Petals
+    status: verified
+    sources: *n
+  base:
+  - note: patchouli
+    status: verified
+    sources: *n
+  - note: musk
+    display: Liquid Musks
+    status: verified
+    sources: *n
+  - note: cedar
+    display: White Cedarwood
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_myth:
+    kind: official
+    title: Myth Eau de Parfum — Ellis Brooklyn
+    url: https://ellisbrooklyn.com/products/myth-eau-de-parfum
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page (top, mid, "dry" for the base).'
+- 'Perfumer from the house page, which writes "JEROME EPINETTE"; recorded with the usual accents. Launch year not verified: the house page gives none and no press source was looked up within the lookup budget.'

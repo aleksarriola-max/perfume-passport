@@ -1,0 +1,94 @@
+id: acqua-di-parma-blu-mediterraneo-fico-di-amalfi-edt
+house: acqua-di-parma
+name: Blu Mediterraneo Fico di Amalfi
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - adp_fico
+launch_year:
+  status: not_verified
+  sources:
+  - nst_fico_2006
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Italian Lemon
+    status: verified
+    sources: &n
+    - adp_fico
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources: *n
+  - note: grapefruit
+    status: verified
+    sources: *n
+  heart:
+  - note: fig
+    display: Fig Nectar
+    status: verified
+    sources: *n
+  - note: pink pepper
+    status: verified
+    sources: *n
+  - note: jasmine
+    display: Jasmine Petals
+    status: verified
+    sources: *n
+  base:
+  - note: fig wood
+    status: verified
+    sources: *n
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *n
+  - note: benzoin
+    status: verified
+    sources: *n
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_fico:
+    kind: official
+    title: Blu Mediterraneo Fico di Amalfi Eau de Toilette — Acqua di Parma (UK)
+    url: https://www.acquadiparma.com/en-gb/fico-di-amalfi
+    accessed: '2026-12-16'
+  nst_fico_2006:
+    kind: press
+    title: Fico di Amalfi by Blu Mediterraneo — Now Smell This (Feb 2006)
+    url: https://nstperfume.com/2006/02/09/fico-di-amalfi-by-blu-mediterraneo/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page (top, heart, base).'
+- 'Launch year not verified: Now Smell This (9 Feb 2006) calls it the latest release, pointing to early 2006; no second source read within the lookup budget. No perfumer is credited by the house or that review.'

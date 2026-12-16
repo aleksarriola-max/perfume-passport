@@ -1,0 +1,77 @@
+id: penhaligon-s-luna-edt
+house: penhaligon-s
+name: Luna
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - ph_luna
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - ph_luna
+perfumer:
+  value: Alienor Massenet
+  status: verified
+  sources:
+  - ph_luna
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - ph_luna
+  - note: jasmine
+    display: Jasmine Accord
+    status: verified
+    sources: *n
+  - note: rose
+    display: Rose Accord
+    status: verified
+    sources: *n
+  - note: fir
+    display: Fir Balsam
+    status: verified
+    sources: *n
+  - note: musk
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_luna:
+    kind: official
+    title: Luna Eau de Toilette 100ml — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/luna-eau-de-toilette-100ml--000000000065223840
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes unlayered under D-011: the house labels top bergamot, heart jasmine accord and base fir balsam (fewer than 4), and lists rose accord and musk as key notes without a layer, so all five form one list.'
+- 'Perfumer and year from the house page ("Created: 2016"). The page spells the perfumer "Alienor Massanet"; recorded as the usual spelling Alienor Massenet. A reviewer may want to confirm.'

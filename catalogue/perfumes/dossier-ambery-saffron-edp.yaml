@@ -1,0 +1,81 @@
+id: dossier-ambery-saffron-edp
+house: dossier
+name: Ambery Saffron
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dossier_ambery_saffron
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources: &n
+    - dossier_ambery_saffron
+  - note: orange blossom
+    status: verified
+    sources: *n
+  heart:
+  - note: jasmine
+    status: verified
+    sources: *n
+  - note: plum
+    status: verified
+    sources: *n
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *n
+  base:
+  - note: oakmoss
+    status: verified
+    sources: *n
+  - note: fir
+    display: Fir Balsam
+    status: verified
+    sources: *n
+  - note: amber
+    status: verified
+    sources: *n
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dossier_ambery_saffron:
+    kind: official
+    title: Ambery Saffron Eau de Parfum — Dossier
+    url: https://dossier.co/products/ambery-saffron
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page (top, middle, base). The house also sells a separate Ambery Saffron Extrait de Parfum, which is not this passport.'
+- 'Launch year and perfumer not verified: the house page gives neither, and no press source was looked up within the lookup budget.'

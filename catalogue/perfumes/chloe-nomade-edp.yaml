@@ -1,0 +1,82 @@
+id: chloe-nomade-edp
+house: chloe
+name: Nomade
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chloe_nomade
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - nst_nomade_2018
+  - gci_nomade_2018
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - nst_nomade_2018
+  - gci_nomade_2018
+notes:
+  basis: unlayered
+  unlayered:
+  - note: plum
+    display: Mirabelle Plum
+    status: verified
+    sources: &n
+    - chloe_nomade
+  - note: freesia
+    status: verified
+    sources: *n
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources: *n
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_nomade:
+    kind: official
+    title: Chloé Nomade Eau de Parfum 30 ml — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA64994052.html
+    accessed: '2026-12-16'
+  nst_nomade_2018:
+    kind: press
+    title: Chloé Nomade, new perfume — Now Smell This (Jan 2018)
+    url: https://nstperfume.com/2018/01/31/chloe-nomade-new-perfume/
+    accessed: '2026-12-16'
+  gci_nomade_2018:
+    kind: press
+    title: Chloé releases new fragrance Nomade — Global Cosmetic Industry (Feb 2018)
+    url: https://www.gcimagazine.com/brands-products/fragrance-home/news/21881340/chloe-releases-new-fragrance-nomade
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified notes. The house page labels one note per layer (top Mirabelle plum, heart freesia, base oak moss) and names no other materials; Now Smell This and GCI give the same three. Under D-011 (fewer than 4) the notes are one unlayered list.'
+- 'Launch year 2018 (February) and perfumer Quentin Bisch from Now Smell This and GCI; the house page credits no one.'

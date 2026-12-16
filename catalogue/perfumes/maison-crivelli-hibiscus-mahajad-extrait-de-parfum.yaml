@@ -1,0 +1,82 @@
+id: maison-crivelli-hibiscus-mahajad-extrait-de-parfum
+house: maison-crivelli
+name: Hibiscus Mahajád
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - crivelli_hibiscus
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources: &n
+    - crivelli_hibiscus
+  - note: hibiscus
+    display: Hibiscus Tea
+    status: verified
+    sources: *n
+  - note: pomegranate
+    status: verified
+    sources: *n
+  - note: blackcurrant
+    status: verified
+    sources: *n
+  - note: mint
+    status: verified
+    sources: *n
+  - note: cinnamon
+    status: verified
+    sources: *n
+  - note: vanilla
+    display: Vanilla Orchid
+    status: verified
+    sources: *n
+  - note: amber
+    status: verified
+    sources: *n
+  - note: leather
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  crivelli_hibiscus:
+    kind: official
+    title: Hibiscus Mahajád Extrait de parfum — Maison Crivelli
+    url: https://maisoncrivelli.com/en-no/products/hibiscus-mahajad
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Name as the house spells it (Hibiscus Mahajád).'
+- 'Notes unlayered: the house page names its materials in a list of poetic pairs and calls only the rose the heart and vanilla orchid part of the base, with no full pyramid. "Black gold" and "marble maze" are not materials and are left out. Hibiscus tea is recorded as hibiscus and vanilla orchid as vanilla.'
+- 'Launch year and perfumer not verified: the house page gives neither and searches within the lookup budget found only retailers.'

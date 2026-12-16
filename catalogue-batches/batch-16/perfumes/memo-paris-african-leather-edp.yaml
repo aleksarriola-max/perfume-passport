@@ -1,0 +1,100 @@
+id: memo-paris-african-leather-edp
+house: memo-paris
+name: African Leather
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - memo_african_leather
+launch_year:
+  status: not_verified
+  sources:
+  - nst_african_leather_2015
+perfumer:
+  value: Aliénor Massenet
+  status: verified
+  sources:
+  - memo_african_leather
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    display: Cardamom Essence
+    status: verified
+    sources: &n
+    - memo_african_leather
+  - note: pink pepper
+    display: Pink Pepper Essence
+    status: verified
+    sources: *n
+  heart:
+  - note: geranium
+    display: Geranium Absolute
+    status: verified
+    sources: *n
+  - note: rose
+    display: Rose Essence
+    status: verified
+    sources: *n
+  base:
+  - note: patchouli
+    display: Patchouli Essence
+    status: verified
+    sources: *n
+  - note: cinnamon
+    display: Cinnamon Essence
+    status: verified
+    sources: *n
+  - note: oud
+    display: Oud Essence
+    status: verified
+    sources: *n
+  - note: leather
+    display: Spicy Leather
+    status: verified
+    sources: *n
+  - note: amber
+    status: verified
+    sources: *n
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  memo_african_leather:
+    kind: official
+    title: African Leather Eau de Parfum — Memo Paris (US)
+    url: https://us.memoparis.com/products/african-leather-eau-de-parfum
+    accessed: '2026-12-16'
+  nst_african_leather_2015:
+    kind: press
+    title: Memo African Leather, new fragrance — Now Smell This (Jun 2015)
+    url: https://nstperfume.com/2015/06/27/memo-african-leather-new-fragrance/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page. "Spicy leather" is recorded as leather.'
+- 'Launch year not verified: Now Smell This announced it as new in June 2015; no second source within the lookup budget.'

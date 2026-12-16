@@ -1,0 +1,82 @@
+id: frederic-malle-rose-tonnerre-edp
+house: frederic-malle
+name: Rose Tonnerre
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fm_rose_tonnerre
+launch_year:
+  status: not_verified
+perfumer:
+  value: Edouard Fléchier
+  status: verified
+  sources:
+  - fm_rose_tonnerre
+formula_note:
+  value: Sold as Une Rose until about 2022, then renamed Rose Tonnerre; Now Smell This reports the Malle site as saying the scent is unchanged.
+  sources:
+  - nst_rose_tonnerre_2022
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources: &n
+    - fm_rose_tonnerre
+  - note: truffle
+    display: Truffle Accord
+    status: verified
+    sources: *n
+  - note: wine lees
+    status: verified
+    sources: *n
+  - note: honey
+    status: verified
+    sources: *n
+  - note: patchouli
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fm_rose_tonnerre:
+    kind: official
+    title: Rose Tonnerre Eau de Parfum by Edouard Fléchier — Frédéric Malle (EU)
+    url: https://m.fredericmalle.eu/product/19566/97338/perfume/rose-tonnerre/by-edouard-flechier
+    accessed: '2026-12-16'
+  nst_rose_tonnerre_2022:
+    kind: press
+    title: Truffle and rose — Now Smell This (Jan 2022)
+    url: https://nstperfume.com/2022/01/20/truffle-and-rose/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Assigned as Une Rose. The house no longer sells it under that name: its current page is Rose Tonnerre, and Now Smell This (Jan 2022) calls it "Rose Tonnerre, née Une Rose", citing the Malle site as saying the scent itself is unchanged. Written under the current house name.'
+- 'Notes unlayered under D-011: the house labels one note per layer (top rose, heart truffle accord, base patchouli), fewer than 4, so all house-named notes form one list with wine lees and honey from the description.'
+- 'Launch year not verified: Une Rose is usually dated 2003, but no source was read for it within the lookup budget.'

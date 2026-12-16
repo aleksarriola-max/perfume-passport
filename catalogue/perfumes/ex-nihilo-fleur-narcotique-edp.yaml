@@ -1,0 +1,79 @@
+id: ex-nihilo-fleur-narcotique-edp
+house: ex-nihilo
+name: Fleur Narcotique
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - exn_fleur_narcotique
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - exn_fleur_narcotique
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &n
+    - exn_fleur_narcotique
+  - note: lychee
+    status: verified
+    sources: *n
+  - note: peach
+    status: verified
+    sources: *n
+  heart:
+  - note: orange blossom
+    status: verified
+    sources: *n
+  - note: jasmine
+    status: verified
+    sources: *n
+  base:
+  - note: musk
+    status: verified
+    sources: *n
+  - note: moss
+    status: verified
+    sources: *n
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - office
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  exn_fleur_narcotique:
+    kind: official
+    title: Fleur Narcotique Eau de parfum — Ex Nihilo
+    url: https://ex-nihilo-paris.com/products/fleur-narcotique-eau-de-parfum
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the house page. Petalia™ (heart; a trade-name material) is left out rather than guess its smell, and "transparent wood" (base) is generic. Plain "moss" stays moss (D-015).'
+- 'Launch year not verified: it is usually dated 2014, but searches within the lookup budget found only retailers and aggregators.'
