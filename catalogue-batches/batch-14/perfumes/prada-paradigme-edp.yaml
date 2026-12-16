@@ -1,0 +1,86 @@
+id: prada-paradigme-edp
+house: prada
+name: Paradigme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_paradigme_edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Marie Salamagne, Bruno Jovanovic and Nicolas Bonneville
+  status: verified
+  sources:
+  - prada_paradigme_edp
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - prada_paradigme_edp
+  - note: musk
+    display: Airy Musks
+    status: verified
+    sources:
+    - prada_paradigme_edp
+  heart:
+  - note: geranium
+    display: Bourbon Geranium
+    status: verified
+    sources:
+    - prada_paradigme_edp
+  base:
+  - note: peru balsam
+    display: Peru Balm
+    status: verified
+    sources:
+    - prada_paradigme_edp
+  - note: benzoin
+    status: verified
+    sources:
+    - prada_paradigme_edp
+  - note: guaiac wood
+    status: verified
+    sources:
+    - prada_paradigme_edp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - office
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_paradigme_edp:
+    kind: official
+    title: Paradigme Eau de Parfum — Prada Beauty
+    url: https://www.prada-beauty.com/fragrance/paradigme/paradigme-eau-de-parfum/MPL01826.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels base, heart and top. Its top entry is the Calabrian bergamot "with airy musks", so musk is placed in the top as the house places it. The "ambery woods" heading is generic; its named materials (Peru balm, benzoin, guaiac wood) are the notes.'
+- Launch year not verified; no press was searched within the lookup budget.

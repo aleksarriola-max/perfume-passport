@@ -1,0 +1,95 @@
+id: dior-joy-edp
+house: dior
+name: JOY by Dior
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_joy_edp
+  - dior_tr_joy_edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: François Demachy
+  status: verified
+  sources:
+  - dior_tr_joy_edp
+  - lvmh_joy
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - dior_tr_joy_edp
+  - note: mandarin
+    status: verified
+    sources:
+    - dior_tr_joy_edp
+  - note: rose
+    display: Grasse Rose Absolute
+    status: verified
+    sources:
+    - dior_tr_joy_edp
+  - note: jasmine
+    status: verified
+    sources:
+    - dior_tr_joy_edp
+  - note: sandalwood
+    status: verified
+    sources:
+    - dior_tr_joy_edp
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - dior_tr_joy_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_joy_edp:
+    kind: official
+    title: JOY by Dior Eau de Parfum — Dior (Australia)
+    url: https://dior.com/en_au/beauty/products/joy-by-dior-Y0996027.html
+    accessed: '2026-12-16'
+  dior_tr_joy_edp:
+    kind: official
+    title: JOY by Dior Eau de Parfum — Dior Türkiye
+    url: https://tr.dior.com/en/collections/joy-by-dior/products/joy-by-dior-eau-de-parfum
+    accessed: '2026-12-16'
+  lvmh_joy:
+    kind: official
+    title: JOY by Dior, a new fragrance experience from Parfums Christian Dior — LVMH
+    url: https://www.lvmh.com/news-documents/news/joy-by-dior-a-new-fragrance-experience-from-parfums-christian-dior/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Name is the house''s own, "JOY by Dior"; the id keeps the assignment''s dior-joy-edp. The assignment said "Joy".'
+- 'Notes rest on the Dior Türkiye page (tr.dior.com, treated as official as on dior-miss-dior-edp; reviewer check). The dior.com Australia and US pages for the Eau de Parfum name no materials. No layer labels or order, so unlayered. "Musks" is kept as musk.'
+- 'Perfumer: François Demachy, named by Dior Türkiye and by LVMH, Dior''s parent group (treated as official).'
+- 'Launch year not verified: LVMH''s undated item gives no year, and the 2018 launch report from Now Smell This was found but not read within the lookup budget. A separate Eau de Parfum Intense is also sold (not this passport).'

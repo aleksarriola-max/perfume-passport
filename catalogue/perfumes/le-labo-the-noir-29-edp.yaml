@@ -1,0 +1,84 @@
+id: le-labo-the-noir-29-edp
+house: le-labo
+name: Thé Noir 29
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ll_the_noir_29_refill
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - ll_the_noir_29_refill
+  - note: fig
+    status: verified
+    sources:
+    - ll_the_noir_29_refill
+  - note: bay
+    display: Bay Leaves
+    status: verified
+    sources:
+    - ll_the_noir_29_refill
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - ll_the_noir_29_refill
+  - note: vetiver
+    status: verified
+    sources:
+    - ll_the_noir_29_refill
+  - note: musk
+    status: verified
+    sources:
+    - ll_the_noir_29_refill
+  - note: black tea
+    display: Black Tea Leaves
+    status: verified
+    sources:
+    - ll_the_noir_29_refill
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ll_the_noir_29_refill:
+    kind: official
+    title: THÉ NOIR 29 Eau de Parfum Refill 50ml — Le Labo
+    url: https://lelabofragrances.com/th-noir-29-1036.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Source is the house''s current product page for the 50 ml Eau de Parfum refill, which carries the label "Eau De Parfum". The main Thé Noir 29 page names no notes and no concentration.'
+- 'Notes unlayered: the page contrasts a light side (bergamot, fig, bay leaves) with a deeper side (cedarwood, vetiver, musk) and puts black tea in the dry down, but gives no full top/heart/base order. The tea''s hay and tobacco facets are descriptions, not notes.'
+- Launch year and perfumer not verified; no press was searched within the lookup budget.

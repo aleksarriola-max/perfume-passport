@@ -1,0 +1,82 @@
+id: xerjoff-erba-pura-edp
+house: xerjoff
+name: Erba Pura
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - xerjoff_erba_pura
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - xerjoff_erba_pura
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - xerjoff_erba_pura
+  - note: orange
+    display: Sicilian Orange
+    status: verified
+    sources:
+    - xerjoff_erba_pura
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xerjoff_erba_pura
+  - note: vanilla
+    display: Madagascar Vanilla Beans
+    status: verified
+    sources:
+    - xerjoff_erba_pura
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - xerjoff_erba_pura
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xerjoff_erba_pura:
+    kind: official
+    title: Erba Pura Eau de Parfum — Xerjoff
+    url: https://www.xerjoff.com/products/erba-pura-eau-de-parfum
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels top, heart and base. Its only heart entry, "Mediterranean Fruit", is generic and left out, so the passport has no heart layer.'
+- 'Reviewer check: the house page is live, but both sizes were marked sold out when fetched (stored copy of 2026-12-15). The page itself is current, so D-019 is met.'
+- Launch year and perfumer not verified; no press was searched within the lookup budget.

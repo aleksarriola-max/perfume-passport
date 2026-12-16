@@ -1,0 +1,107 @@
+id: nishane-ani-extrait-de-parfum
+house: nishane
+name: Ani
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_ani
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nishane_ani
+  - note: ginger
+    display: Blue Ginger
+    status: verified
+    sources:
+    - nishane_ani
+  - note: pink pepper
+    status: verified
+    sources:
+    - nishane_ani
+  heart:
+  - note: blackcurrant bud
+    status: verified
+    sources:
+    - nishane_ani
+  - note: cardamom
+    status: verified
+    sources:
+    - nishane_ani
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - nishane_ani
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - nishane_ani
+  - note: benzoin
+    status: verified
+    sources:
+    - nishane_ani
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nishane_ani
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - nishane_ani
+  - note: sandalwood
+    status: verified
+    sources:
+    - nishane_ani
+  - note: vanilla
+    status: verified
+    sources:
+    - nishane_ani
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_ani:
+    kind: official
+    title: ANI Extrait de Parfum — Nishane
+    url: https://nishane.com/products/ani
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels top, heart and base. "Green Notes" is generic and left out; "Blue Ginger" is recorded as ginger.'
+- 'The house label is "Extrait de Parfum" (in lists.yaml since D-020). Reviewer check: nishane-hacivat-extrait records Hacivat as "Extrait"; the two Nishane passports now use different labels.'
+- Launch year and perfumer not verified; no press was searched within the lookup budget.

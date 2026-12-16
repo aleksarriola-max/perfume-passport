@@ -1,0 +1,92 @@
+id: dior-dior-homme-edt
+house: dior
+name: Dior Homme
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_homme_edt
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+  - bdj_dior_homme
+  - nst_dior_homme_2005
+perfumer:
+  status: not_verified
+other_versions:
+- dior-dior-homme-intense-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    display: Atlas Cedar
+    status: verified
+    sources:
+    - dior_homme_edt
+    - dior_homme_edt_us
+  - note: patchouli
+    status: verified
+    sources:
+    - dior_homme_edt
+    - dior_homme_edt_us
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - dior_homme_edt
+    - dior_homme_edt_us
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - office
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_homme_edt:
+    kind: official
+    title: Dior Homme Eau de Toilette — Dior (UK)
+    url: https://dior.com/en_gb/beauty/products/dior-homme-eau-de-toilette-Y0996157.html
+    accessed: '2026-12-16'
+  dior_homme_edt_us:
+    kind: official
+    title: Dior Homme Eau de Toilette — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/dior-homme-Y0996157.html
+    accessed: '2026-12-16'
+  bdj_dior_homme:
+    kind: press
+    title: Christian Dior Dior Homme review — Bois de Jasmin
+    url: https://boisdejasmin.com/?p=971
+    accessed: '2026-12-12'
+  nst_dior_homme_2005:
+    kind: press
+    title: Dior Homme by Christian Dior — fragrance review (Now Smell This, Sep 2005)
+    url: https://nstperfume.com/2005/09/14/dior-homme-by-christian-dior-fragrance-review
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes. Both Dior pages (UK and US) name Atlas cedar, patchouli and Haitian vetiver, plus unnamed "spices" and a generic woody-musky summary. The ship rule needs four.'
+- 'Notes unlayered: the US page puts the cedar in "the heart notes" and calls vetiver a base note, and the notes section heads patchouli "Patchouli heart", but there is no full top/heart/base pyramid.'
+- Launch year 2005 is the original Dior Homme's (rule 9), cited from the sources already on dior-dior-homme-intense-edp (accessed 2026-12-12).
+- 'Perfumer not verified: Olivier Polge created the 2005 original; the current Eau de Toilette is widely described as a 2020 reworking by François Demachy, but only one press source (Persolaise) was found and not read within the lookup budget. Dior''s pages name no one.'

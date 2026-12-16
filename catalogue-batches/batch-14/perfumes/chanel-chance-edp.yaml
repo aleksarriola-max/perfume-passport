@@ -1,0 +1,85 @@
+id: chanel-chance-edp
+house: chanel
+name: Chance
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chanel_chance_edp
+launch_year:
+  value: 2002
+  status: verified
+  sources:
+  - chanel_history_2000s
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - chanel_history_2000s
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pink pepper
+    status: verified
+    sources:
+    - chanel_chance_edp
+  - note: jasmine
+    status: verified
+    sources:
+    - chanel_chance_edp
+  - note: patchouli
+    display: Amber Patchouli
+    status: verified
+    sources:
+    - chanel_chance_edp
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - chanel_chance_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - chanel_chance_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_chance_edp:
+    kind: official
+    title: CHANCE Eau de Parfum Spray — Chanel (UK)
+    url: https://www.chanel.com/gb/fragrance/p/126520/chance-eau-de-parfum-spray/
+    accessed: '2026-12-16'
+  chanel_history_2000s:
+    kind: official
+    title: The House of Chanel — history, the 2000s — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/2000/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes unlayered: the house description names pink pepper, jasmine, "amber patchouli", white musks and vanilla with no top/heart/base labels and no clear order. The ingredient list (INCI) is ignored; the page has no staff Q&A on notes.'
+- Launch year 2002 and Jacques Polge are Chance's own, from Chanel's history page (rule 9). The Eau de Parfum came later; its own year was not checked within the lookup budget.

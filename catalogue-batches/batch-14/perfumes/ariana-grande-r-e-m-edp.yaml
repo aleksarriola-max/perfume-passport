@@ -1,0 +1,108 @@
+id: ariana-grande-r-e-m-edp
+house: ariana-grande
+name: R.E.M.
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - luxe_rem_release_2020
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - luxe_rem_release_2020
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: quince
+    status: verified
+    sources:
+    - ag_rem
+  - note: fig
+    status: verified
+    sources:
+    - ag_rem
+    - luxe_rem_release_2020
+  - note: caramel
+    display: Salted Caramel
+    status: verified
+    sources:
+    - ag_rem
+    - luxe_rem_release_2020
+  - note: marshmallow
+    status: verified
+    sources:
+    - ag_rem
+  heart:
+  - note: pear blossom
+    status: verified
+    sources:
+    - ag_rem
+    - luxe_rem_release_2020
+  - note: lavender
+    display: Lavender Blossom
+    status: verified
+    sources:
+    - ag_rem
+    - luxe_rem_release_2020
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - ag_rem
+    - luxe_rem_release_2020
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - ag_rem
+    - luxe_rem_release_2020
+  - note: sandalwood
+    status: verified
+    sources:
+    - ag_rem
+    - luxe_rem_release_2020
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ag_rem:
+    kind: official
+    title: R.E.M. — Ariana Grande Fragrances
+    url: https://www.arianagrandefragrances.com/products/r-e-m
+    accessed: '2026-12-16'
+  luxe_rem_release_2020:
+    kind: official
+    title: Ariana Grande launches her new fragrance R.E.M. (LUXE Brands press release, Aug 2020)
+    url: https://www.newswire.ca/news-releases/grammy-winning-and-multi-platinum-recording-artist-ariana-grande-launches-her-new-fragrance-r-e-m--805979513.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and launch year rest on the 2020 launch release from LUXE Brands, the licensee (D-010): it names the Eau de Parfum. The current house page gives sizes but no concentration word.'
+- 'Notes follow the current house page (top, mid, base labelled). The 2020 release had pear instead of quince and no marshmallow in the top; following the current-formula rule, the page''s list is used and pear is left out.'
+- 'Perfumer not verified: the release credits only Firmenich, the company; no press credit was searched within the lookup budget.'

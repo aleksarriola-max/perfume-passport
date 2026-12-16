@@ -1,0 +1,66 @@
+id: diptyque-orpheon-edp
+house: diptyque
+name: Orphéon
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - diptyque_orpheon_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: juniper
+    display: Juniper Berry
+    status: verified
+    sources:
+    - diptyque_orpheon_edp
+  - note: cedar
+    status: verified
+    sources:
+    - diptyque_orpheon_edp
+  - note: tonka bean
+    status: verified
+    sources:
+    - diptyque_orpheon_edp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  diptyque_orpheon_edp:
+    kind: official
+    title: Orphéon Eau de Parfum 75 ml — Diptyque (UK)
+    url: https://uk.diptyqueparis.com/products/eau-de-parfum-orpheon-orphp75c
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes. The house page names juniper berry, cedar and tonka bean, with no layers. The rest of the product text is impressions (tobacco smoke, blusher, burnished wood), not named materials.'
+- 'Reviewer check: a promotional block on the same page, about a larger "exceptional format" of Orphéon, mentions powdery iris. It is not in the product''s own note list, so iris is left out.'
+- Launch year and perfumer not verified; the lookup budget went on finding the product page.

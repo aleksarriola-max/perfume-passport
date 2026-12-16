@@ -1,0 +1,107 @@
+id: amouage-guidance-edp
+house: amouage
+name: Guidance
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - amouage_guidance
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - amouage_guidance
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: hazelnut
+    status: verified
+    sources:
+    - amouage_guidance
+  heart:
+  - note: saffron
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: rose
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: osmanthus
+    status: verified
+    sources:
+    - amouage_guidance
+  base:
+  - note: cistus
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: sandalwood
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: akigalawood
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: ambergris
+    status: verified
+    sources:
+    - amouage_guidance
+  - note: vanilla
+    status: verified
+    sources:
+    - amouage_guidance
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_guidance:
+    kind: official
+    title: Guidance 100ml — Amouage (Bahrain)
+    url: https://amouage.com/en-bh/products/100ml-guidance
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house labels top, heart and base and gives the concentration as EDP. Frankincense is recorded as olibanum, as elsewhere in the catalogue.
+- 'Reviewer check: the Bahrain page showed the 100 ml as sold out or unavailable; other amouage.com product URLs failed to load. The page itself is current. A separate Guidance 46 extrait exists and is not this passport.'
+- 'Launch year not verified: Now Smell This covered the launch in December 2022, but no second source was read within the lookup budget.'

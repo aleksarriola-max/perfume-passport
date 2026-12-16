@@ -1,0 +1,88 @@
+id: chanel-gabrielle-chanel-edp
+house: chanel
+name: Gabrielle Chanel
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chanel_gabrielle_edp
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - fashionnetwork_gabrielle_2017
+  - cde_gabrielle_2017
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - fashionnetwork_gabrielle_2017
+  - cde_gabrielle_2017
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - chanel_gabrielle_edp
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - chanel_gabrielle_edp
+  - note: orange blossom
+    status: verified
+    sources:
+    - chanel_gabrielle_edp
+  - note: tuberose
+    display: Grasse Tuberose
+    status: verified
+    sources:
+    - chanel_gabrielle_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_gabrielle_edp:
+    kind: official
+    title: GABRIELLE CHANEL Eau de Parfum Spray — Chanel (UK)
+    url: https://www.chanel.com/gb/fragrance/p/120525/gabrielle-chanel-eau-de-parfum-spray/
+    accessed: '2026-12-16'
+  fashionnetwork_gabrielle_2017:
+    kind: press
+    title: Chanel celebrates founder with a new perfume launch for autumn (FashionNetwork UK, Feb 2017)
+    url: https://uk.fashionnetwork.com/news/Chanel-celebrates-founder-with-a-new-perfume-launch-for-autumn,795920.html
+    accessed: '2026-12-16'
+  cde_gabrielle_2017:
+    kind: press
+    title: Chanel releases first fragrance in 15 years (CosmeticsDesign Europe, Sep 2017)
+    url: https://www.cosmeticsdesign-europe.com/Article/2017/09/05/Chanel-releases-first-fragrance-in-15-years
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Name is the house's own, 'Gabrielle Chanel' (the assignment said 'Gabrielle'), so the id is chanel-gabrielle-chanel-edp.
+- Notes unlayered; the house names its four flowers with no top/heart/base labels or order. Exactly 4 notes, the minimum to ship.
+- 'Launch year: FashionNetwork (Feb 2017) announces it for autumn 2017; CosmeticsDesign Europe (5 Sep 2017) reports it went on sale that weekend. Both name Olivier Polge (CosmeticsDesign spells it "Polges").'
