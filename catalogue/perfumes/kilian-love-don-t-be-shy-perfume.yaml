@@ -77,3 +77,15 @@ review_notes:
 - The house writes the name 'Love, don't be shy'; the catalogue keeps the assignment's capitalisation.
 - '''Cistus Labdanum'' is recorded as labdanum (the resin), not as a separate cistus note.'
 - 'Launch year not verified: one search found only retailers and excluded databases.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f6f3f0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c9a24a"
+  accent: "#e3b3b8"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#cdb07a"
+  source: "kilian_ldbs"

@@ -92,3 +92,14 @@ review_notes:
 - Layers are the house's labelled pyramid. Praline and vanilla appear in both press sources but not on the house
   page; they are left out rather than placed in a layer the house doesn't give.
 - The house page spells the perfumer both 'Benoist' and 'Benoit' Lapouza; Now Smell This uses 'Benoist'.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#efe8dc"
+  juice: "#b5652a"
+  cap: "sphere"
+  cap_colour: "#c9a24a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e9dcc0"
+  source: "kilian_as"
