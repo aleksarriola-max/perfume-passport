@@ -6,11 +6,6 @@ concentration:
   value: Eau de Parfum
   status: verified
   sources:
-  pi_lutens:
-    kind: reference
-    title: Serge Lutens house listing — Perfume Intelligence
-    url: https://perfumeintelligence.co.uk/library/perfume/l/houses/Lutens.htm
-    accessed: '2026-12-15'
   - lutens_chergui
 launch_year:
   value: 2001
@@ -103,6 +98,11 @@ sillage:
 image:
   status: placeholder
 sources:
+  pi_lutens:
+    kind: reference
+    title: Serge Lutens house listing — Perfume Intelligence
+    url: https://perfumeintelligence.co.uk/library/perfume/l/houses/Lutens.htm
+    accessed: '2026-12-15'
   lutens_chergui:
     kind: official
     title: Chergui Eau de Parfum — Serge Lutens UK
