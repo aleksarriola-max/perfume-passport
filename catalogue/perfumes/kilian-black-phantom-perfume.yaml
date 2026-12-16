@@ -76,3 +76,14 @@ review_notes:
 - 'Concentration is the house label "Perfume" (D-017); the house page sells it as Black Phantom - "Memento Mori". Now Smell This (2017) and retailers call it Eau de Parfum, which is not used.'
 - 'Pyramid as labelled on the house page: top rum, caramel; heart coffee; base cyanide, sugar cane. "Cyanide" is the house name for a bitter-almond effect, not a material, so it is left out rather than guessed. Sugar cane is recorded as sugar with a display variant. The house also lists sandalwood as a main note without a layer; it is excluded per D-011 (pyramid of 4+ kept, other house-named notes left out).'
 - 'Launch year not verified: Now Smell This (25 Mar 2017) reports pre-orders at Saks; no second source found within the lookup budget (Temptalia gives no year). Now Smell This also names Javanese vetiver and sandalwood.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#141414"
+  opaque: true
+  cap: "tall-cylinder"
+  cap_colour: "#c9a95a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#cdb27a"
+  source: "kilian_bp"
