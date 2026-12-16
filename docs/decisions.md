@@ -54,3 +54,4 @@ The concentration is always the house's own label. Sauvage Elixir, Y Elixir and 
 their own passports.
 
 Also added (D-020, 2026-12-15): Fragrance Mist (Victoria's Secret's label) and Fine Fragrance Mist (Bath & Body Works').
+Also added (D-020, 2026-12-16): Cologne Absolue (Atelier Cologne's label).
