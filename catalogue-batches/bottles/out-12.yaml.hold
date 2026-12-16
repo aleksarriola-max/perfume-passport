@@ -1,0 +1,33 @@
+chanel-coromandel-edp:
+  body: rectangle
+  shoulders: rounded
+  glass: '#f2f0e8'
+  juice: '#d9bf5a'
+  cap: cylinder
+  cap_colour: '#141414'
+  label: plate
+  label_size: large
+  label_colour: '#ffffff'
+  source: chanel_cor
+dior-ambre-nuit-edp:
+  body: rectangle
+  shoulders: rounded
+  glass: '#f2efe6'
+  juice: '#d6a85a'
+  cap: cylinder
+  cap_colour: '#161616'
+  label: plate
+  label_size: large
+  label_colour: '#e8e8e6'
+  source: dior_an
+guerlain-santal-royal-edp:
+  body: cylinder
+  shoulders: rounded
+  glass: '#161414'
+  opaque: true
+  cap: sphere
+  cap_colour: '#d4b15c'
+  accent: '#c9a24a'
+  label: printed
+  label_size: large
+  source: guerlain_sr

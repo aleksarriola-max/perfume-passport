@@ -82,3 +82,15 @@ review_notes:
 - 'Concentration is the house label "Extrait de Parfum": both the international and US house pages label Musk Therapy so in their Hedonist Collection carousel, while the product block itself gives no concentration. The assignment said Eau de Parfum, which only some retailers use, so the id suffix is -extrait-de-parfum.'
 - 'Notes are the seven main notes the house lists, with white musk and pink musk merged into one note, musk (rule 4). No layers. The description names the same materials (with cassis for blackcurrant).'
 - 'Launch year and perfumer not verified: the house names neither, and a search found only retailers and one fashion site, which is not enough on its own.'
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f6f6f4"
+  opaque: true
+  cap: "block"
+  cap_colour: "#f4f4f2"
+  accent: "#161616"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9a95a"
+  source: "initio_mt"
