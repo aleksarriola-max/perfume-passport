@@ -87,3 +87,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Id changed from gucci-guilty-parfum to gucci-guilty-pour-homme-parfum (the house product is Gucci Guilty Parfum Pour Homme).
 - The house text uses opening/heart/base wording but not labelled top/heart/base lists, so the notes are one unlayered list. "Dry woods" is generic and not recorded. Perfumer and launch year are not on the house page.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#26262a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#b8b8bc"
+  source: "h"

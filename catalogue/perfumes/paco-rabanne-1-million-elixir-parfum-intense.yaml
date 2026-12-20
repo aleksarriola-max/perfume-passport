@@ -77,3 +77,14 @@ review_notes:
 - Concentration is Parfum Intense on the house page, so the assigned Parfum was replaced.
 - The house labels a pyramid with only three notes (top rose damascena, heart vanilla absolute, base cedarwood); per D-011 all house-named notes (also osmanthus, tonka bean, davana from the description) are one unlayered list. Black vanilla seeds counted as vanilla.
 - Perfumer and launch year are not on the house page and were not verified.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#d4a948"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#d4a948"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "h"

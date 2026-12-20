@@ -66,3 +66,13 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Renamed from "Her Elixir" (Eau de Parfum): the house sells Her Elixir de Parfum. The house label is "Elixir de Parfum"; the nearest value in lists.yaml, Elixir, is used (as for Sauvage Elixir, D-020), so name is Her.'
 - The house text gives no layers and no perfumer or launch year; it also says "fruity gourmand notes", which is generic and not recorded.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#e8c8c6"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#ecd0d0"
+  accent: "#c9a24a"
+  label: "none"
+  source: "h"
