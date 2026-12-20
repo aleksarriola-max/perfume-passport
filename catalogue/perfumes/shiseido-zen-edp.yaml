@@ -98,3 +98,13 @@ review_notes:
 - 'Current page (D-019): the UK house page lists 30 and 50 ml, both out of stock with a notify-me option and the 50 ml marked as a last-chance offer. It gives no discontinued wording, so it counts as current. A US house page (shiseido.com, $88, add to cart) was seen only as an undated stored copy and names no notes.'
 - 'Layers: the UK page''s Key Ingredients text labels each layer in so many words (the top, the heart, the base note), so the basis is published. The top sentence mentions a blue rose that the bergamot and grapefruit lift; rose is recorded once, in the heart, where the house names it as a note. Oriental incense is recorded as olibanum, as on other passports.'
 - 'Perfumer Michel Almairac is named on the house page. Launch year not verified: the house page gives none, and Shiseido has used the name Zen for an earlier perfume, so press would be needed to date this composition under D-014. None was looked up within the budget.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2eed2"
+  juice: "#ecdc8c"
+  cap: "block"
+  cap_colour: "#d4a870"
+  label: "printed"
+  label_size: "small"
+  source: "shiseido_zen_uk"

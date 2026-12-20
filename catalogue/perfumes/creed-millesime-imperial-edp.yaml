@@ -75,3 +75,13 @@ review_notes:
 - 'Current house page (Eau de Parfum, 50 to 980 ml, add to cart) labels head, heart and base notes; head is taken as top, so basis is published.'
 - 'Excluded: the head line reads "Blackcurrant & Violet Leaves", which could mean blackcurrant (fruit) or blackcurrant leaves, so blackcurrant is left out rather than guessed. The heart''s "Salty Marine Accord" is left out as a generic accord with no named material.'
 - 'Launch year and perfumer not verified: the house page gives neither, the one press article found (Esquire Australia) was blocked, and the other results were retailers or Parfumo.'
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#d8b45c"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#d4b062"
+  label: "printed"
+  label_size: "large"
+  source: "creed_mi"
