@@ -1,0 +1,72 @@
+id: hermes-eau-d-orange-verte-edc
+house: hermes
+name: Eau d'orange verte
+live: false
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - hermes_eov
+launch_year:
+  value: 1979
+  status: verified
+  sources:
+  - hermes_eov
+perfumer:
+  value: Françoise Caron
+  status: verified
+  sources:
+  - hermes_eov
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    status: verified
+    sources:
+    - hermes_eov
+  - note: mint
+    status: verified
+    sources:
+    - hermes_eov
+  - note: moss
+    display: Woody Moss
+    status: verified
+    sources:
+    - hermes_eov
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  hermes_eov:
+    kind: official
+    title: Eau d'orange verte Eau de cologne 3.38 fl.oz — Hermès (US)
+    url: https://www.hermes.com/us/en/product/eau-d-orange-verte-eau-de-cologne-V101916V0/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3: orange, mint, moss).'
+- Year 1979 and perfumer Françoise Caron come from the house page, which says it was created in 1979 as Eau de cologne Hermès and renamed Eau d'orange verte in 1997.
+- Moss is the house's "woody moss" and stays plain moss (D-015). Hermès also sells Concentré d'orange verte (Eau de Toilette), which is not covered here.

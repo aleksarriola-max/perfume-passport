@@ -1,0 +1,76 @@
+id: byredo-rose-of-no-man-s-land-edp
+house: byredo
+name: Rose of No Man's Land
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - byredo_ronml
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - byredo_ronml
+  heart:
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - byredo_ronml
+  - note: raspberry blossom
+    status: verified
+    sources:
+    - byredo_ronml
+  base:
+  - note: papyrus
+    status: verified
+    sources:
+    - byredo_ronml
+  - note: amber
+    display: White Amber
+    status: verified
+    sources:
+    - byredo_ronml
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_ronml:
+    kind: official
+    title: Rose of No Man's Land Eau de Parfum — Byredo (Switzerland, English)
+    url: https://www.byredo.com/ch_en/c/perfume/best-sellers/rose-of-no-man-s-land
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and layers are from the house collection page (the US product page is blocked to automated fetching by robots rules, so it was not read). Raspberry blossom is kept as its own note rather than raspberry.
+- 'Year not verified: Now Smell This (Oct 2015) calls it Byredo''s newest, suggesting 2015, but does not state it. Perfumer not named by the house.'

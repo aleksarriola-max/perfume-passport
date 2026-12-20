@@ -1,0 +1,92 @@
+id: chanel-chance-eau-vive-edt
+house: chanel
+name: Chance Eau Vive
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - chanel_cev
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - persolaise_cev
+  - wiki_chance
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - persolaise_cev
+  - wiki_chance
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources:
+    - chanel_cev
+  - note: orange
+    display: Blood Orange
+    status: verified
+    sources:
+    - chanel_cev
+  - note: jasmine
+    status: verified
+    sources:
+    - chanel_cev
+  - note: cedar
+    status: verified
+    sources:
+    - chanel_cev
+  - note: iris
+    status: verified
+    sources:
+    - chanel_cev
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_cev:
+    kind: official
+    title: CHANCE EAU VIVE Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/126550/chance-eau-vive-eau-de-toilette-spray
+    accessed: '2026-12-20'
+  persolaise_cev:
+    kind: press
+    title: 'Persolaise Review: Chance Eau Vive from Chanel (Olivier Polge; 2015)'
+    url: https://persolaise.com/2015/07/persolaise-review-chance-eau-vive-from.html
+    accessed: '2026-12-20'
+  wiki_chance:
+    kind: reference
+    title: Chanel Chance — Wikipedia (Chance Eau Vive)
+    url: https://en.wikipedia.org/wiki/Chanel_Chance
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page names grapefruit and blood orange, jasmine and a cedar-iris accord; I did not see explicit top/heart/base labels in the fetched text, so one unlayered list is used.
+- Wikipedia (citing The Perfume Society) lists a different note set (orange blossom, musk, vetiver, raspberry accord, etc.); not used.
+- 'Launch year 2015 and perfumer Olivier Polge: Persolaise (title and text) and Wikipedia agree.'

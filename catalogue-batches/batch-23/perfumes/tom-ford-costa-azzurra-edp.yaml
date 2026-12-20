@@ -1,0 +1,75 @@
+id: tom-ford-costa-azzurra-edp
+house: tom-ford
+name: Costa Azzurra
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_ca
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - tf_ca
+  - note: cypress
+    display: Cypress Oil
+    status: verified
+    sources:
+    - tf_ca
+  - note: oak
+    display: Oakwood
+    status: verified
+    sources:
+    - tf_ca
+  - note: cistus
+    display: Cistus Absolute
+    status: verified
+    sources:
+    - tf_ca
+  - note: amber
+    display: Salty Amber
+    status: verified
+    sources:
+    - tf_ca
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_ca:
+    kind: official
+    title: Costa Azzurra Eau de Parfum — TOM FORD Beauty
+    url: https://www.tomfordbeauty.com/products/costa-azzurra-eau-de-parfum
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house lists lemon, cypress oil, oakwood, a driftwood accord (left out, not a single material), cistus absolute and salty amber, with no layers.
+- 'Year not verified: Now Smell This announced it as new in May 2014, which suggests 2014, but one press source is not enough. No perfumer named by the house or by that post.'

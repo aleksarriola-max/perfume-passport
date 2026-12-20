@@ -1,0 +1,93 @@
+id: giorgio-armani-acqua-di-gioia-edp
+house: giorgio-armani
+name: Acqua di Gioia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - armani_adg_us
+  - armani_adg_uk
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    display: Primofiore Lemon
+    status: verified
+    sources:
+    - armani_adg_us
+    - armani_adg_uk
+  - note: mint
+    status: verified
+    sources:
+    - armani_adg_uk
+  - note: jasmine
+    display: Water Jasmine
+    status: verified
+    sources:
+    - armani_adg_us
+    - armani_adg_uk
+  - note: gardenia
+    status: verified
+    sources:
+    - armani_adg_us
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - armani_adg_us
+    - armani_adg_uk
+  - note: labdanum
+    status: verified
+    sources:
+    - armani_adg_us
+    - armani_adg_uk
+  - note: brown sugar
+    status: verified
+    sources:
+    - armani_adg_uk
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armani_adg_us:
+    kind: official
+    title: Acqua di Gioia Eau de Parfum — Giorgio Armani Beauty (US)
+    url: https://www.giorgioarmanibeauty-usa.com/fragrances/womens-perfume/acqua-di-gioia/acqua-di-gioia-eau-de-parfum/A378.html
+    accessed: '2026-12-20'
+  armani_adg_uk:
+    kind: official
+    title: Acqua di Gioia Eau de Parfum — Armani Beauty (UK)
+    url: https://www.armanibeauty.co.uk/perfume/womens-perfumes/acqua-di-gioia/acqua-di-gioia-eau-de-parfum/AP35101.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Neither house page labels layers (US text: opens with citrus, moves to jasmine, lingers with cedarwood); one unlayered list is used. US page names lemon, jasmine, gardenia, cedarwood, labdanum; UK page names lemon, mint, water jasmine, cedarwood, labdanum, brown sugar. Notes seen on one page only are cited to that page.'
+- Year and perfumer not verified (house gives neither; I found no readable non-retailer source). The US page shows the 10 ml size out of stock; the UK page the 50 ml size out of stock.

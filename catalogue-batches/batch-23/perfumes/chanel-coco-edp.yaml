@@ -1,0 +1,113 @@
+id: chanel-coco-edp
+house: chanel
+name: Coco
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chanel_coco
+launch_year:
+  value: 1984
+  status: verified
+  sources:
+  - chanel_hist_1980
+  - hello_chanel
+  - wiki_coco
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - chanel_hist_1980
+  - hello_chanel
+  - wiki_coco
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Sicilian Mandarin
+    status: verified
+    sources:
+    - chanel_coco
+  heart:
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - chanel_coco
+  - note: ylang-ylang
+    display: Comoros Ylang-Ylang
+    status: verified
+    sources:
+    - chanel_coco
+  - note: orange blossom
+    display: Tunisian Orange Blossom
+    status: verified
+    sources:
+    - chanel_coco
+  base:
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - chanel_coco
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - chanel_coco
+  - note: benzoin
+    status: verified
+    sources:
+    - chanel_coco
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_coco:
+    kind: official
+    title: COCO Eau de Parfum Spray 50 ml — Chanel (Greece, English)
+    url: https://www.chanel.com/gr/fragrance/p/113430/coco-eau-de-parfum-spray/
+    accessed: '2026-12-20'
+  chanel_hist_1980:
+    kind: official
+    title: 'The House of Chanel, 1984: launch of Coco perfume — Chanel'
+    url: https://www.chanel.com/us/about-chanel/the-house-of-chanel/1980/
+    accessed: '2026-12-20'
+  hello_chanel:
+    kind: press
+    title: The history of Chanel perfume — Hello! Magazine
+    url: https://www.hellomagazine.com/hfm/beauty-trends/415212/history-of-chanel-perfume/
+    accessed: '2026-12-20'
+  wiki_coco:
+    kind: reference
+    title: Coco (perfume) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Coco_(perfume)
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are labelled on the house page (checked on the Greek page, in English).
+- 'Launch year 1984 and perfumer Jacques Polge: Chanel''s own history page ("1984 launch of Coco perfume", first women''s perfume by Polge), Hello! Magazine and Wikipedia agree.'

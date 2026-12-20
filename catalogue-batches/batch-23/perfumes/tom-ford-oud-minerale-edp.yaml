@@ -1,0 +1,76 @@
+id: tom-ford-oud-minerale-edp
+house: tom-ford
+name: Oud Minérale
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_om
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - tf_om
+  - note: oud
+    display: Oud Blend
+    status: verified
+    sources:
+    - tf_om
+  - note: styrax
+    status: verified
+    sources:
+    - tf_om
+  - note: ambergris
+    display: Ambergris Accord
+    status: verified
+    sources:
+    - tf_om
+  - note: fir
+    display: Fir Balsam
+    status: verified
+    sources:
+    - tf_om
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - fresh
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_om:
+    kind: official
+    title: Oud Minérale Eau de Parfum — TOM FORD Beauty
+    url: https://www.tomfordbeauty.com/products/oud-minerale-eau-de-parfum
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Five notes named by the house with no layers; "marine notes" is generic and left out. Concentration comes from the product name; no percentage is given.
+- Year and perfumer not stated and not verified.

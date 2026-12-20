@@ -1,0 +1,91 @@
+id: versace-crystal-noir-parfum
+house: versace
+name: Crystal Noir
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - versace_cn
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - versace_cn
+  - note: pepper
+    status: verified
+    sources:
+    - versace_cn
+  - note: ginger
+    status: verified
+    sources:
+    - versace_cn
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - versace_cn
+  - note: peony
+    status: verified
+    sources:
+    - versace_cn
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - versace_cn
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - versace_cn
+  - note: sandalwood
+    status: verified
+    sources:
+    - versace_cn
+  - note: musk
+    status: verified
+    sources:
+    - versace_cn
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  versace_cn:
+    kind: official
+    title: Crystal Noir Parfum 90 ml — Versace (US)
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/crystal-noir/crystal-noir-parfum-90-ml-black/R07332-R090MLS_RNUL.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Replaces the assigned Eau de Parfum: the house sells Crystal Noir as Parfum and EDT, and its page labels this one "Parfum" (D-017).'
+- The page labels top, heart and base. Year (original 2004) and perfumer are not stated by the house and I found no readable independent source. The 90 ml page shows "Out of Stock".

@@ -1,0 +1,115 @@
+id: guerlain-idylle-edp
+house: guerlain
+name: Idylle
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - guerlain_idylle
+launch_year:
+  value: 2009
+  status: verified
+  sources:
+  - bdj_idylle
+  - nst_idylle_2009
+perfumer:
+  value: Thierry Wasser
+  status: verified
+  sources:
+  - guerlain_idylle
+  - bdj_idylle
+  - nst_idylle_2009
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: peony
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: freesia
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: lilac
+    display: White Lilac
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: jasmine
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: patchouli
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: moss
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: bergamot
+    status: verified
+    sources:
+    - guerlain_idylle
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - guerlain_idylle
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  guerlain_idylle:
+    kind: official
+    title: Les Légendaires Idylle Eau de Parfum — Guerlain (UK)
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-idylle---eau-de-parfum-P013274.html
+    accessed: '2026-12-20'
+  nst_idylle_2009:
+    kind: press
+    title: Guerlain Idylle new perfume — Now Smell This (5 Jun 2009)
+    url: https://nstperfume.com/2009/06/05/guerlain-idylle-new-perfume/
+    accessed: '2026-12-20'
+  bdj_idylle:
+    kind: press
+    title: Idylle — Bois de Jasmin
+    url: https://boisdejasmin.com/?p=379
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page groups notes (floral bouquet; patchouli as the base of a chypre accord with rose, moss and bergamot; white musks) but does not label top, heart and base, so one unlayered list is used.
+- Launch year 2009 (Bois de Jasmin; Now Smell This announced a September 2009 launch). Perfumer Thierry Wasser is named on the house page and by both press sources; Now Smell This's comments mention Annick Ménardo's involvement but that is unconfirmed.
+- The house page shows "Temporarily unavailable" with an email-when-in-stock option.

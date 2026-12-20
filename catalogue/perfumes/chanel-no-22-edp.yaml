@@ -1,0 +1,75 @@
+id: chanel-no-22-edp
+house: chanel
+name: N°22
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chanel_n22
+launch_year:
+  value: 1922
+  status: verified
+  sources:
+  - chanel_n22
+perfumer:
+  value: Ernest Beaux
+  status: verified
+  sources:
+  - chanel_n22
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tuberose
+    status: verified
+    sources:
+    - chanel_n22
+  - note: rose
+    status: verified
+    sources:
+    - chanel_n22
+  - note: orange blossom
+    status: verified
+    sources:
+    - chanel_n22
+  - note: aldehydes
+    status: verified
+    sources:
+    - chanel_n22
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - formal
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_n22:
+    kind: official
+    title: N°22 Eau de Parfum (Les Exclusifs de Chanel) — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/122020/n22-eau-de-parfum-floral-powdery-aldehydic/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house names tuberose, rose, orange blossom and aldehydes with no layers.
+- Year 1922 and perfumer Ernest Beaux come from the same house page, which says the name refers to 1922 and that Beaux composed it as a variation on N°5. Only one source, but it is the house.
+- Chanel also sells a separate N°22 Extrait de Parfum; this passport is the Eau de Parfum (Les Exclusifs).

@@ -1,0 +1,91 @@
+id: dior-addict-edp
+house: dior
+name: Dior Addict
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_addict
+launch_year:
+  value: 2002
+  status: verified
+  sources:
+  - persolaise_addict
+  - scentadvice_addict
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin leaf
+    display: Mandarin Leaf
+    status: verified
+    sources:
+    - dior_addict
+  - note: orange blossom
+    display: Tunisian Orange Blossom
+    status: verified
+    sources:
+    - dior_addict
+  heart:
+  - note: jasmine sambac
+    display: Jasmine Sambac Absolute
+    status: verified
+    sources:
+    - dior_addict
+  base:
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources:
+    - dior_addict
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_addict:
+    kind: official
+    title: Dior Addict Eau de Parfum — Dior (UK)
+    url: https://www.dior.com/en_gb/beauty/products/Y0072844-
+    accessed: '2026-12-20'
+  persolaise_addict:
+    kind: press
+    title: Dior Addict eau de parfum review (Thierry Wasser, François Demachy; 2002, 2014) — Persolaise
+    url: https://persolaise.com/2023/03/dior-addict-eau-de-parfum-review-thierry-wasser-francois-demachy-2002-2014.html
+    accessed: '2026-12-20'
+  scentadvice_addict:
+    kind: press
+    title: Addict EDP 2026 — Scent Advice (Jan 2026)
+    url: https://scentadvice.com/addict-edp-2026-dior/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers (top: mandarin leaf, Tunisian orange blossom; heart: jasmine sambac absolute; base: Bourbon vanilla) are labelled on the house page, which names no other notes.'
+- Launch year 2002 is the original Dior Addict EDP, per Persolaise and Scent Advice (a fragrance-archive site); neither is the house. The house page states no year.
+- 'Perfumer not verified: Persolaise credits Thierry Wasser for the 2002 original and François Demachy for the 2014 version; Scent Advice says the 2026 listing keeps the notes but names no perfumer. The house names no one, so the current formula has no verified perfumer.'
+- 'New vocabulary: mandarin leaf. Treated as a different material from the mandarin fruit note.'

@@ -1,0 +1,68 @@
+id: jo-malone-london-orange-blossom-cologne
+house: jo-malone-london
+name: Orange Blossom
+live: false
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - jm_ob
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: clementine flower
+    status: verified
+    sources:
+    - jm_ob
+  heart:
+  - note: lilac
+    display: White Lilac
+    status: verified
+    sources:
+    - jm_ob
+  base:
+  - note: orriswood
+    status: verified
+    sources:
+    - jm_ob
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jm_ob:
+    kind: official
+    title: Orange Blossom Cologne — Jo Malone London (US)
+    url: https://www.jomalone.com/product/25946/10106/colognes/orange-blossom-cologne
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3). The house page names clementine flower (top), white lilac (heart) and orriswood (base) only.'
+- Year and perfumer not stated and not verified.
+- 'New vocabulary: clementine flower, orriswood.'

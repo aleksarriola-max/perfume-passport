@@ -1,0 +1,65 @@
+id: burberry-mr-burberry-edt
+house: burberry
+name: Mr. Burberry
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - burberry_mr
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - burberry_mr
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - burberry_mr
+  - note: guaiac wood
+    status: verified
+    sources:
+    - burberry_mr
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  burberry_mr:
+    kind: official
+    title: Mr. Burberry Eau de Toilette 50 ml — Burberry (Canada)
+    url: https://ca.burberry.com/mr-burberry-eau-de-toilette-50ml-p39727531
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3). The house page labels only top (grapefruit) and base (vetiver, guaiac wood) and names no heart notes.'
+- Year and perfumer are not stated on the page. It has an Add to Bag button.
