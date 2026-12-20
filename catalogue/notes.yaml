@@ -19,6 +19,7 @@ ambermax:            {family: amber, layer_habit: base, primary: amber, secondar
 amberwood:           {family: amber, layer_habit: base, primary: amber, secondary: woody}
 ambrette:            {family: musk, layer_habit: base, primary: musky, secondary: fruity}
 ambrocenide:         {family: woody, layer_habit: base, primary: woody, secondary: amber}
+ambrofix:            {family: amber, layer_habit: heart, primary: amber, secondary: woody}
 ambroxan:           {family: amber,     layer_habit: base,  primary: amber,    secondary: woody}
 angelica:            {family: aromatic, layer_habit: top, primary: aromatic, secondary: green}
 animalis:            {family: animalic, layer_habit: base, primary: musky, secondary: leathery}
@@ -63,9 +64,11 @@ cedar:              {family: woody,     layer_habit: base,  primary: woody}
 celery seed:         {family: aromatic, layer_habit: heart, primary: green, secondary: spicy}
 chamomile:           {family: aromatic, layer_habit: top, primary: aromatic, secondary: fruity}
 champaca:            {family: floral, layer_habit: heart, primary: floral, secondary: fruity}
+champagne:           {family: fruity, layer_habit: top, primary: fruity, secondary: fresh}
 cherry blossom:      {family: floral, layer_habit: top, primary: floral, secondary: powdery}
 cherry:              {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 chestnut:            {family: gourmand, layer_habit: base, primary: sweet, secondary: woody}
+chinotto:            {family: citrus, layer_habit: top, primary: citrus, secondary: fruity}
 cinnamon leaf:       {family: spicy, layer_habit: heart, primary: spicy, secondary: woody}
 cinnamon:            {family: spicy, layer_habit: heart, primary: spicy, secondary: sweet}
 cistus:              {family: amber, layer_habit: heart, primary: amber, secondary: leathery}
@@ -116,6 +119,7 @@ geranium:            {family: floral, layer_habit: heart, primary: floral, secon
 gillyflower:         {family: floral, layer_habit: heart, primary: floral, secondary: spicy}
 ginger flower:       {family: floral, layer_habit: heart, primary: floral, secondary: spicy}
 ginger:              {family: spicy, layer_habit: top, primary: spicy, secondary: fresh}
+grape:               {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 grapefruit:         {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
 green leaf:          {family: green, layer_habit: top, primary: green, secondary: fresh}
 green tea:           {family: green, layer_habit: top, primary: green, secondary: fresh}
@@ -205,11 +209,13 @@ paprika:             {family: spicy, layer_habit: heart, primary: spicy, seconda
 papyrus:             {family: woody, layer_habit: heart, primary: woody, secondary: smoky}
 passion fruit:       {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 patchouli:          {family: woody,     layer_habit: base,  primary: woody}
+peach blossom:       {family: floral, layer_habit: heart, primary: floral, secondary: fruity}
 peach:               {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 pear blossom:        {family: floral, layer_habit: heart, primary: floral, secondary: fruity}
 pear:               {family: fruity,    layer_habit: top,   primary: fruity,   secondary: fresh}
 peony:               {family: floral, layer_habit: heart, primary: floral, secondary: fresh}
 pepper:             {family: spicy,     layer_habit: top,   primary: spicy}
+pepperwood:          {family: spicy, layer_habit: heart, primary: spicy, secondary: woody}
 persimmon:           {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 peru balsam:         {family: amber, layer_habit: base, primary: amber, secondary: sweet}
 petitgrain:          {family: citrus, layer_habit: top, primary: citrus, secondary: green}
@@ -232,6 +238,7 @@ raspberry blossom:   {family: floral, layer_habit: heart, primary: floral, secon
 raspberry:           {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 red algae:           {family: green, layer_habit: heart, primary: aquatic, secondary: green}
 red berries:         {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
+red currant:         {family: fruity, layer_habit: top, primary: fruity}
 rhubarb:             {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 rice:                {family: gourmand, layer_habit: heart, primary: powdery, secondary: sweet}
 rose:               {family: floral,    layer_habit: heart, primary: floral}

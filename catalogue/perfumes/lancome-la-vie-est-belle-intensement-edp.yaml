@@ -1,0 +1,95 @@
+id: lancome-la-vie-est-belle-intensement-edp
+house: lancome
+name: La Vie Est Belle Intensément
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: raspberry
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine sambac
+    display: Sambac Jasmine
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - h
+  - note: heliotrope
+    status: verified
+    sources:
+    - h
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: La Vie est Belle Intensément Eau de Parfum (Lancôme Canada)
+    url: https://www.lancome.ca/en/fragrance/la-vie-est-belle-intensement-eau-de-parfum/A01824-LAC.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and layers are as labelled on the Lancôme Canada page; the "accord" suffix on raspberry and heliotrope is dropped, "Concentrate/Absolute/Resinoid" forms are mapped to the plain note.
+- The house page names no perfumer ("one of France's leading perfumers") and no launch year. Some retailers label this product "Eau de Parfum Intense"; the house page says eau de parfum, which is used.

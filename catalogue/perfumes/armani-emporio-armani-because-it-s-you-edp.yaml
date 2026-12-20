@@ -1,0 +1,99 @@
+id: armani-emporio-armani-because-it-s-you-edp
+house: emporio-armani
+name: Because It's You
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h2
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant
+    status: verified
+    sources:
+    - h
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: violet leaf
+    display: Violet Leaves Accord
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - h
+  - note: jasmine sambac
+    display: Jasmin Sambac Absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla Extract
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Emporio Armani Because It's You (Armani Beauty UK)
+    url: https://www.armanibeauty.co.uk/perfume/womens-perfumes/emporio-armani-for-her/emporio-armani-because-its-you/ww-00085-arm.html
+    accessed: '2026-12-20'
+  h2:
+    kind: official
+    title: Emporio Armani Because It's You Eau de Parfum (Armani Beauty international, page title)
+    url: https://www.armanibeauty.com/int/fragrances/women-s-fragrance/emporio-armani/emporio-armani-because-it-s-you/ww-00085-arm.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The UK page lists the notes but does not state the concentration. The house's international page for the same product (armanibeauty.com/int) is titled 'Emporio Armani Because It's You Eau de Parfum' in its search listing; that page redirected when fetched, so the concentration rests on that title only (source h2). Double-check.
+- The house page names no perfumer and no launch year.

@@ -1,0 +1,79 @@
+id: paco-rabanne-1-million-elixir-parfum-intense
+house: paco-rabanne
+name: 1 Million Elixir
+live: true
+concentration:
+  value: Parfum Intense
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Rose Damascena
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: davana
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 1 Million Elixir (Rabanne)
+    url: https://rabanne.com/us/en_US/fragrance/p/1-million-elixir--000000000065177272
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is Parfum Intense on the house page, so the assigned Parfum was replaced.
+- The house labels a pyramid with only three notes (top rose damascena, heart vanilla absolute, base cedarwood); per D-011 all house-named notes (also osmanthus, tonka bean, davana from the description) are one unlayered list. Black vanilla seeds counted as vanilla.
+- Perfumer and launch year are not on the house page and were not verified.

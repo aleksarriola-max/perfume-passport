@@ -1,0 +1,89 @@
+id: gucci-guilty-pour-homme-parfum
+house: gucci
+name: Guilty Pour Homme
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavandin
+    display: French Lavandin Abrialis
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    display: Lemon Sfumatrice
+    status: verified
+    sources:
+    - h
+  - note: juniper
+    status: verified
+    sources:
+    - h
+  - note: cistus
+    display: Spanish Cistus
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - h
+  - note: nutmeg
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Gucci Guilty Parfum Pour Homme (Gucci)
+    url: https://www.gucci.com/ro/en_gb/pr/beauty/fragrances/fragrances-for-men/gucci-guilty/gucci-guilty-parfum-pour-homme-90ml-p-703097999990099
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Id changed from gucci-guilty-parfum to gucci-guilty-pour-homme-parfum (the house product is Gucci Guilty Parfum Pour Homme).
+- The house text uses opening/heart/base wording but not labelled top/heart/base lists, so the notes are one unlayered list. "Dry woods" is generic and not recorded. Perfumer and launch year are not on the house page.

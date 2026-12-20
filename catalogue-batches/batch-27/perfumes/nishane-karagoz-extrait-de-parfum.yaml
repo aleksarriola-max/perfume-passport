@@ -1,0 +1,85 @@
+id: nishane-karagoz-extrait-de-parfum
+house: nishane
+name: Karagoz
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grape
+    display: Black Grape
+    status: verified
+    sources:
+    - h
+  - note: pineapple
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: oud
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - playful
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Karagoz (Nishane)
+    url: https://nishane.com/product/karagoz/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house top note "aromatic bouquet" (bouquet garni in the description tab) names no single material and is not recorded. Perfumer and launch year are not on the house page and were not verified.

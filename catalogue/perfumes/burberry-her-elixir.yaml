@@ -1,0 +1,68 @@
+id: burberry-her-elixir
+house: burberry
+name: Her
+live: true
+concentration:
+  value: Elixir
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: red berries
+    display: Dark Red Berries
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Her Elixir de Parfum (Burberry)
+    url: https://int.burberry.com/her-elixir-de-parfum-50ml-p40828141
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Renamed from "Her Elixir" (Eau de Parfum): the house sells Her Elixir de Parfum. The house label is "Elixir de Parfum"; the nearest value in lists.yaml, Elixir, is used (as for Sauvage Elixir, D-020), so name is Her.'
+- The house text gives no layers and no perfumer or launch year; it also says "fruity gourmand notes", which is generic and not recorded.

@@ -1,0 +1,93 @@
+id: montale-arabians-edp
+house: montale
+name: Arabians Tonka
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: oud
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: oakmoss
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: leather
+    status: verified
+    sources:
+    - h
+  - note: brown sugar
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Arabians Tonka Eau de Parfum (Montale)
+    url: https://www.montaleparfums.com/en/oriental/282-arabians-tonka.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house product is Arabians Tonka (name as the assignment; id kept). Perfumer and launch year are not on the house page and were not verified.

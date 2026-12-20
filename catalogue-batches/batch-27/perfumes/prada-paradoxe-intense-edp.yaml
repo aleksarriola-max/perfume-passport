@@ -1,0 +1,73 @@
+id: prada-paradoxe-intense-edp
+house: prada
+name: Paradoxe Intense
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: ambrofix
+    status: verified
+    sources:
+    - h
+  - note: moss
+    display: Moss Accord
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Paradoxe Intense Eau de Parfum (Prada Beauty)
+    url: https://www.prada-beauty.com/new/paradoxe-intense-eau-de-parfum/MPL01658.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house labels a three-note pyramid (top neroli, heart Ambrofix, base moss accord); per D-011 all house-named notes are one unlayered list, adding jasmine and amber named in the description.
+- Ambrofix is a branded amber material and is kept as its own note (ambrofix), not merged with ambroxan, by judgement; mapped amber + woody.
+- Perfumer and launch year are not on the house page and were not verified.
