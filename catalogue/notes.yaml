@@ -7,6 +7,7 @@
 # The mapping is curated data. Every change is logged in docs/decisions.md and re-runs the accords
 # for the whole catalogue.
 
+absinthe:            {family: aromatic, layer_habit: top, primary: aromatic, secondary: green}
 akigalawood:         {family: woody, layer_habit: base, primary: woody, secondary: spicy}
 aldehydes:          {family: aldehydic, layer_habit: top,   primary: fresh,    secondary: powdery}
 allspice:            {family: spicy, layer_habit: top, primary: spicy, secondary: sweet}
@@ -40,6 +41,7 @@ blackberry:         {family: fruity,    layer_habit: top,   primary: fruity,   s
 blackcurrant bud:    {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 blackcurrant leaf:  {family: green,     layer_habit: top,   primary: green,    secondary: fruity}
 blackcurrant:        {family: fruity, layer_habit: top, primary: fruity, secondary: green}
+bluebell:            {family: floral, layer_habit: top, primary: floral, secondary: green}
 blueberry:           {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 bourbon:             {family: gourmand, layer_habit: base, primary: sweet, secondary: woody}
 breu:                {family: amber, layer_habit: base, primary: amber, secondary: woody}
@@ -91,6 +93,7 @@ datura:              {family: floral, layer_habit: heart, primary: floral, secon
 davana:              {family: fruity, layer_habit: top, primary: fruity, secondary: aromatic}
 dragon fruit:        {family: fruity, layer_habit: top, primary: fruity, secondary: fresh}
 ebony:               {family: woody, layer_habit: base, primary: woody, secondary: smoky}
+eglantine:           {family: floral, layer_habit: heart, primary: floral}
 elemi:              {family: amber,     layer_habit: top,   primary: amber,    secondary: citrus}
 ethyl maltol:       {family: gourmand,  layer_habit: base,  primary: sweet}
 fennel:              {family: aromatic, layer_habit: top, primary: aromatic, secondary: spicy}
@@ -142,6 +145,7 @@ lavender:           {family: aromatic,  layer_habit: top,   primary: aromatic, s
 leather:             {family: animalic, layer_habit: base, primary: leathery, secondary: smoky}
 lemon:              {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
 lemongrass:          {family: citrus, layer_habit: top, primary: citrus, secondary: green}
+lentisk:             {family: green, layer_habit: base, primary: green, secondary: woody}
 licorice:            {family: gourmand, layer_habit: heart, primary: sweet, secondary: aromatic}
 lilac:               {family: floral, layer_habit: heart, primary: floral, secondary: powdery}
 lily of the valley:  {family: floral, layer_habit: heart, primary: floral, secondary: fresh}
@@ -171,6 +175,7 @@ musk:               {family: musk,      layer_habit: base,  primary: musky}
 myrrh:               {family: amber, layer_habit: base, primary: amber, secondary: smoky}
 myrtle:              {family: aromatic, layer_habit: top, primary: aromatic, secondary: fresh}
 narcissus:           {family: floral, layer_habit: heart, primary: floral, secondary: green}
+nectarine:           {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 neroli:             {family: floral,    layer_habit: top,   primary: floral,   secondary: citrus}
 nutmeg:              {family: spicy, layer_habit: heart, primary: spicy, secondary: woody}
 oak:                 {family: woody, layer_habit: base, primary: woody, secondary: sweet}

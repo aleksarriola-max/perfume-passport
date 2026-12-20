@@ -1,0 +1,103 @@
+id: frederic-malle-lipstick-rose-edp
+house: frederic-malle
+name: Lipstick Rose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fm_lr
+launch_year:
+  value: 2000
+  status: verified
+  sources:
+  - fm_2000
+  - bdj_lr
+perfumer:
+  value: Ralf Schwieger
+  status: verified
+  sources:
+  - fm_lr
+  - fm_2000
+  - bdj_lr
+notes:
+  basis: unlayered
+  unlayered:
+  - note: violet
+    status: verified
+    sources:
+    - fm_lr
+  - note: rose
+    status: verified
+    sources:
+    - fm_lr
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - fm_lr
+  - note: sandalwood
+    status: verified
+    sources:
+    - fm_lr
+  - note: iris
+    status: verified
+    sources:
+    - fm_lr
+  - note: raspberry
+    status: verified
+    sources:
+    - fm_lr
+  - note: grapefruit
+    status: verified
+    sources:
+    - fm_lr
+  - note: vanilla
+    status: verified
+    sources:
+    - fm_lr
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - day
+  status: editorial
+tags:
+  value:
+  - soft
+  - playful
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fm_lr:
+    kind: official
+    title: Lipstick Rose — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50155/parfums/lipstick-rose/by-ralf-schwieger
+    accessed: '2026-12-20'
+  fm_2000:
+    kind: official
+    title: 6.6.2000 / 6.6.2020 — Frédéric Malle 20-year anniversary
+    url: https://m.ru.fredericmalle.com/20-year-anniversary/june-6
+    accessed: '2026-12-20'
+  bdj_lr:
+    kind: press
+    title: 'Frederic Malle Lipstick Rose: Perfume Review — Bois de Jasmin (2005)'
+    url: https://boisdejasmin.com/2005/08/frederic-malle-lipstick-rose-perfume-review.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page's notes line is 'violet, rose, white musk, sandalwood' and its description also names iris, raspberry, grapefruit and vanilla; no layer labels, so one unlayered list.
+- The house product page spells the perfumer's name two ways (Schwieger / Schewiger); the anniversary page gives Schwieger.

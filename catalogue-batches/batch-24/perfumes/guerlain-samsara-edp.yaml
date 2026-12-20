@@ -1,0 +1,93 @@
+id: guerlain-samsara-edp
+house: guerlain
+name: Samsara
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - g_sam
+launch_year:
+  value: 1989
+  status: verified
+  sources:
+  - nst_sam
+  - bdj_sam
+perfumer:
+  value: Jean-Paul Guerlain
+  status: verified
+  sources:
+  - nst_sam
+  - bdj_sam
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - g_sam
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - g_sam
+  - note: sandalwood
+    status: verified
+    sources:
+    - g_sam
+  - note: iris
+    status: verified
+    sources:
+    - g_sam
+  - note: tonka bean
+    status: verified
+    sources:
+    - g_sam
+  - note: vanilla
+    status: verified
+    sources:
+    - g_sam
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  g_sam:
+    kind: official
+    title: Les Légendaires Samsara - Eau de Parfum — Guerlain (US)
+    url: https://www.guerlain.com/us/en-us/p/les-legendaires-samsara---eau-de-parfum-P014316.html
+    accessed: '2026-12-20'
+  nst_sam:
+    kind: press
+    title: guerlain samsara perfume review — Now Smell This (2010-07-05)
+    url: https://nstperfume.com/2010/07/05/guerlain-samsara-perfume-review/
+    accessed: '2026-12-20'
+  bdj_sam:
+    kind: press
+    title: 'Guerlain Samsara New and Vintage: Perfume Review — Bois de Jasmin (2011)'
+    url: https://boisdejasmin.com/2011/10/guerlain-samsara-new-and-vintage-perfume-review.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page names six materials with no layer labels and does not name a perfumer or year. Bois de Jasmin says 1989 (1988 in Europe) and that the extrait came first, with the Eau de Parfum following in 1990.
+- The cached house page showed the 75 ml size as out of stock; the page itself is live.

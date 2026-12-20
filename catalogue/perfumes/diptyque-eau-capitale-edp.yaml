@@ -1,0 +1,95 @@
+id: diptyque-eau-capitale-edp
+house: diptyque
+name: Eau Capitale
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dq_ec
+launch_year:
+  value: 2020
+  status: disputed
+  sources:
+  - nst_ec20
+  other:
+    value: 2019
+    sources:
+    - nst_ec19
+    - fragroom_ec
+perfumer:
+  value: Olivier Pescheux
+  status: verified
+  sources:
+  - nst_ec19
+  - fragroom_ec
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - dq_ec
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - dq_ec
+  - note: rose
+    status: verified
+    sources:
+    - dq_ec
+  - note: patchouli
+    status: verified
+    sources:
+    - dq_ec
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dq_ec:
+    kind: official
+    title: Eau Capitale Eau de parfum — Diptyque (US)
+    url: https://us.diptyqueparis.com/products/eau-de-parfum-eau-capitale-capitap75cv1
+    accessed: '2026-12-20'
+  nst_ec19:
+    kind: press
+    title: diptyque eau capitale new fragrance — Now Smell This (2019-12-02)
+    url: https://nstperfume.com/2019/12/02/diptyque-eau-capitale-new-fragrance
+    accessed: '2026-12-20'
+  nst_ec20:
+    kind: press
+    title: diptyque eau capitale fragrance review — Now Smell This (2020-02-06)
+    url: https://nstperfume.com/2020/02/06/diptyque-eau-capitale-fragrance-review/
+    accessed: '2026-12-20'
+  fragroom_ec:
+    kind: press
+    title: Interview With Olivier Pescheux, Creator Of Diptyque Eau Capitale — Fragroom
+    url: https://fragroom.com/tag/diptyque-eau-capitale/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page names bergamot, pink peppercorn, rose and patchouli with the order 'bergamot, then roses, then patchouli' but no explicit layer labels, so the list is unlayered. It also says roses and spices form a chypre accord ('spices' is not a material). Notes seen only in press (ylang-ylang, cinnamon, akigalawood) are not recorded.
+- 'Launch year disputed: Now Smell This announced it in Dec 2019 and Fragroom says late 2019, while the NST review (Feb 2020) places the launch in 2020. The value shown is the one the review supports; check against a Diptyque press release.'

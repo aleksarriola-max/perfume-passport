@@ -1,0 +1,73 @@
+id: hermes-jour-d-hermes-edp
+house: hermes
+name: Jour d'Hermès
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h_jour
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - h_jour
+  - nst_jour
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h_jour
+  - nst_jour
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gardenia
+    status: verified
+    sources:
+    - h_jour
+  - note: sweet pea
+    status: verified
+    sources:
+    - h_jour
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_jour:
+    kind: official
+    title: Jour d'Hermès Eau de parfum 2.87 fl.oz — Hermès (US)
+    url: https://www.hermes.com/us/en/product/jour-d-hermes-eau-de-parfum-V27557/
+    accessed: '2026-12-20'
+  nst_jour:
+    kind: press
+    title: hermes jour d'hermes perfume review — Now Smell This (2012-12-06)
+    url: https://nstperfume.com/2012/12/06/hermes-jour-dhermes-perfume-review/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- 'Draft: the house names only gardenia and sweet pea (its ''main raw materials''). A Tendance Parfums page lists a fuller pyramid (lemon, white flowers, musk and others), but it is a shop-style source and is not used.'
+- Hermès also sells Jour d'Hermès Absolu and other versions, which are not covered here.

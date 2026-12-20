@@ -1,0 +1,89 @@
+id: le-labo-matcha-26-edp
+house: le-labo
+name: Matcha 26
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ll_m26
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - nst_m26
+  - hb_m26
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tea
+    display: Matcha Tea Accord
+    status: verified
+    sources:
+    - ll_m26
+  - note: fig
+    display: Creamy Fig
+    status: verified
+    sources:
+    - ll_m26
+  - note: vetiver
+    status: verified
+    sources:
+    - ll_m26
+  - note: cedar
+    display: Cedar Woods
+    status: verified
+    sources:
+    - ll_m26
+  - note: bitter orange
+    status: verified
+    sources:
+    - ll_m26
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ll_m26:
+    kind: official
+    title: THÉ MATCHA 26 Eau de Parfum — Le Labo
+    url: https://www.lelabofragrances.com/th-matcha-26-911.html
+    accessed: '2026-12-20'
+  nst_m26:
+    kind: press
+    title: le labo the matcha 26 new fragrance — Now Smell This (2021-10-02)
+    url: https://nstperfume.com/2021/10/02/le-labo-the-matcha-26-new-fragrance/
+    accessed: '2026-12-20'
+  hb_m26:
+    kind: press
+    title: Le Labo Launches THÉ MATCHA 26 Fragrance — Hypebeast (2021-10)
+    url: https://hypebeast.com/2021/10/le-labo-the-matcha-26-perfume-cologne
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house sells it as THÉ MATCHA 26; the assignment name is kept.
+- House text names matcha tea accord, creamy fig, soft vetiver, textural cedar woods and bitter orange without layer labels. Press also mentions sesame, bergamot and sandalwood; not recorded because the house does not name them.
+- Perfumer not named by the house or by the two press pieces read.

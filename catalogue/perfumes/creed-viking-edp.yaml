@@ -1,0 +1,140 @@
+id: creed-viking-edp
+house: creed
+name: Viking
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_vk
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - nst_vk
+  - dd_vk
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - creed_vk
+  - note: lemon
+    status: verified
+    sources:
+    - creed_vk
+  - note: orange
+    status: verified
+    sources:
+    - creed_vk
+  - note: mint
+    display: Peppermint
+    status: verified
+    sources:
+    - creed_vk
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - creed_vk
+  - note: absinthe
+    status: verified
+    sources:
+    - creed_vk
+  heart:
+  - note: allspice
+    status: verified
+    sources:
+    - creed_vk
+  - note: clove
+    status: verified
+    sources:
+    - creed_vk
+  - note: jasmine
+    status: verified
+    sources:
+    - creed_vk
+  - note: lavender
+    status: verified
+    sources:
+    - creed_vk
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - creed_vk
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - creed_vk
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - creed_vk
+  - note: tonka bean
+    status: verified
+    sources:
+    - creed_vk
+  - note: vetiver
+    status: verified
+    sources:
+    - creed_vk
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - creed_vk
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_vk:
+    kind: official
+    title: Viking — Creed Boutique
+    url: https://creedboutique.com/products/viking
+    accessed: '2026-12-20'
+  nst_vk:
+    kind: press
+    title: creed viking new fragrance — Now Smell This (2017-08-28)
+    url: https://nstperfume.com/2017/08/28/creed-viking-new-fragrance/
+    accessed: '2026-12-20'
+  dd_vk:
+    kind: press
+    title: The House of Creed unveils new men's fragrance Viking — Diary Directory (2017-10-12)
+    url: https://www.diarydirectory.com/newsarticle/the-house-of-creed-unveils-new-mens-fragrance-viking/15347
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and layers are from Creed's current product page ('Head' is the house's word for top). The 2017 launch coverage lists a different pyramid (for example patchouli, lavandin, sandalwood, no absinthe or allspice); the current house page is used (current formula only), and no source documents a reformulation.
+- The house page lists the concentration as Eau de Parfum; Creed also sells a separate Viking Cologne, which is not covered here.
+- Perfumer not named by the house or the two press pieces read.
+- 'New vocabulary: absinthe. Peppermint is recorded as mint with ''Peppermint'' as the display.'

@@ -1,0 +1,76 @@
+id: mancera-cedrat-boise-perfume
+house: mancera
+name: Cedrat Boisé
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - man_cb
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  heart:
+  - note: jasmine
+    display: Aquatic Jasmine
+    status: verified
+    sources:
+    - man_cb
+  - note: patchouli
+    display: Leaves of Patchouli
+    status: verified
+    sources:
+    - man_cb
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - man_cb
+  - note: oakmoss
+    status: verified
+    sources:
+    - man_cb
+  - note: vanilla
+    display: Sensual Vanilla
+    status: verified
+    sources:
+    - man_cb
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man_cb:
+    kind: official
+    title: Cedrat Boise - Fresh Citrus Woody Perfume — Mancera
+    url: https://www.manceraparfums.com/en/woody/16-cedrat-boise.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page calls the product 'Perfume' and names no concentration, so the concentration is Perfume (D-017); the assignment's Eau de Parfum is not used. The id was changed to mancera-cedrat-boise-perfume.
+- The house page lists only heart and base notes (no top notes) and gave 'woody notes' as a generic base entry, not recorded. The page was marked temporarily out of stock when read. Year and perfumer not stated.

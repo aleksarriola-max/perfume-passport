@@ -1,0 +1,88 @@
+id: byredo-sundazed-edp
+house: byredo
+name: Sundazed
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - byredo_sd
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - dazed_sd
+  - nst_sd
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - byredo_sd
+  - note: mandarin
+    status: verified
+    sources:
+    - byredo_sd
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - byredo_sd
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - byredo_sd
+  base:
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - byredo_sd
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_sd:
+    kind: official
+    title: 'Sundazed: Eau de Parfum 50 ml — Byredo (Switzerland, English)'
+    url: https://www.byredo.com/ch_en/p/sundazed-eau-de-parfum
+    accessed: '2026-12-20'
+  dazed_sd:
+    kind: press
+    title: byredo announces new sundazed perfume — Dazed (2019-04-15)
+    url: https://www.dazeddigital.com/beauty/article/44020/1/byredo-announces-new-sundazed-perfume
+    accessed: '2026-12-20'
+  nst_sd:
+    kind: press
+    title: byredo sundazed new fragrance — Now Smell This (2019-04-17)
+    url: https://nstperfume.com/2019/04/17/byredo-sundazed-new-fragrance/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Perfumer not named by the house or by the two press pieces read, so left unverified.
+- Notes and layers are from the house's Switzerland product page; byredo.com product pages are partly blocked to automated fetching. Press mentions cotton candy and white musk in the base, but the house page lists only 'Musks', so cotton candy is not recorded.

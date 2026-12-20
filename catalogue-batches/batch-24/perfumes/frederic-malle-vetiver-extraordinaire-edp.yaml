@@ -1,0 +1,91 @@
+id: frederic-malle-vetiver-extraordinaire-edp
+house: frederic-malle
+name: Vetiver Extraordinaire
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fm_ve
+launch_year:
+  value: 2002
+  status: verified
+  sources:
+  - nst_ve
+  - ps_ve
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - fm_ve
+  - nst_ve
+  - ps_ve
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bitter orange
+    status: verified
+    sources:
+    - fm_ve
+  - note: vetiver
+    status: verified
+    sources:
+    - fm_ve
+  - note: sandalwood
+    status: verified
+    sources:
+    - fm_ve
+  - note: oakmoss
+    status: verified
+    sources:
+    - fm_ve
+  - note: amber
+    status: verified
+    sources:
+    - fm_ve
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fm_ve:
+    kind: official
+    title: Vetiver Extraordinaire — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50189/parfums/vetiver-extraordinaire/by-dominique-ropion
+    accessed: '2026-12-20'
+  nst_ve:
+    kind: press
+    title: frederic malle vetiver extraordinaire fragrance review — Now Smell This (2005-10-05)
+    url: https://nstperfume.com/2005/10/05/frederic-malle-vetiver-extraordinaire-fragrance-review
+    accessed: '2026-12-20'
+  ps_ve:
+    kind: press
+    title: Vetiver Extraordinaire by Frederic Malle — Perfume Shrine (2008)
+    url: https://perfumeshrine.blogspot.com/2008/10/vetiver-extraordinaire-by-frederic.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house lists five notes with no layer labels. The two press pieces list a longer pyramid (bergamot, pink pepper, nutmeg, myrrh and others); only the house notes are recorded.
+- The house page lists several possible stock statuses without showing which one applies; the Add to Bag button is present.

@@ -1,0 +1,76 @@
+id: le-labo-vetiver-46-edp
+house: le-labo
+name: Vetiver 46
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ll_v46
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vetiver
+    status: verified
+    sources:
+    - ll_v46
+  - note: pepper
+    status: verified
+    sources:
+    - ll_v46
+  - note: guaiac wood
+    display: Gaïac
+    status: verified
+    sources:
+    - ll_v46
+  - note: labdanum
+    status: verified
+    sources:
+    - ll_v46
+  - note: cedar
+    status: verified
+    sources:
+    - ll_v46
+  - note: olibanum
+    status: verified
+    sources:
+    - ll_v46
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ll_v46:
+    kind: official
+    title: VETIVER 46 Eau de Parfum — Le Labo
+    url: https://www.lelabofragrances.com/vetiver-46-151.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- House text names vetiver (from Haiti), pepper, gaïac, labdanum, cedar and olibanum, with no layer labels.
+- 'Launch year not verified: one Now Smell This review dated 2006-04-19 covers it, which suggests 2006 or earlier, but a second non-retailer source was not found. Perfumer not named.'
