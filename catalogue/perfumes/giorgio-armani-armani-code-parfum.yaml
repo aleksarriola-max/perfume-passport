@@ -75,3 +75,15 @@ review_notes:
 - Concentration "Parfum" comes from the product name and the ingredient list; the page shows no separate concentration line.
 - Layers come from the product description (bergamot; clary sage and iris; tonka bean and cedarwood). The same page's FAQ instead names green mandarin, lavandin and tonka bean, so the page is inconsistent; only the description is used. Please double-check.
 - 'Year and perfumer not verified: Now Smell This (Sep 2022) calls it the new Parfum version but gives no date or perfumer. The 150 ml refill is shown out of stock; the 75 ml appears available.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#0e0e10"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#0e0e10"
+  accent: "#c0c2c6"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e4e4e6"
+  source: "armani_code_parfum"
