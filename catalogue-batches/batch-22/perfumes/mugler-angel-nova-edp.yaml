@@ -1,0 +1,93 @@
+id: mugler-angel-nova-edp
+house: mugler
+name: Angel Nova
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_nova
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - mugler_nova
+  - nst_nova_2020
+  - nst_nova_2022
+perfumer:
+  value: Sonia Constant, Louise Turner and Quentin Bisch
+  status: verified
+  sources:
+  - mugler_nova
+  - nst_nova_2020
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    display: Raspberry Accord
+    status: verified
+    sources:
+    - mugler_nova
+  - note: lychee
+    status: verified
+    sources:
+    - mugler_nova
+  heart:
+  - note: rose
+    display: Damascena Rose
+    status: verified
+    sources:
+    - mugler_nova
+  base:
+  - note: akigalawood
+    status: verified
+    sources:
+    - mugler_nova
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_nova:
+    kind: official
+    title: Angel Nova Eau de Parfum — Mugler (US)
+    url: https://www.mugler.com/fragrance/womens-fragrances/angel/angel-nova/M020604168.html
+    accessed: '2026-12-20'
+  nst_nova_2020:
+    kind: press
+    title: Mugler Angel Nova ~ new perfume — Now Smell This (13 Jun 2020)
+    url: https://nstperfume.com/2020/06/13/mugler-angel-nova-new-perfume/
+    accessed: '2026-12-20'
+  nst_nova_2022:
+    kind: press
+    title: Mugler Angel Nova ~ fragrance review — Now Smell This (4 Feb 2022)
+    url: https://nstperfume.com/2022/02/04/mugler-angel-nova-fragrance-review/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- House page labels top (raspberry accord, with subtle lychee notes), heart (Damascena rose) and base (akigalawood). Lychee is placed in the top because the house text attaches it to the raspberry accord. Now Smell This (2020) also names benzoin, which the house page does not, so it is not recorded.
+- 'Launch year 2020: the house page says the fragrance was crafted in 2020, and Now Smell This (June 2020: ''launches later this month''; Feb 2022: released in 2020). Perfumers Sonia Constant, Louise Turner and Quentin Bisch from the house page and Now Smell This.'
+- The house fetch showed no plain add-to-bag button in the main product block (only a comparison-block link), so a reviewer may want to confirm it is on sale.

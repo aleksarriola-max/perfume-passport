@@ -1,0 +1,91 @@
+id: paco-rabanne-olympea-edp
+house: paco-rabanne
+name: Olympéa
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rabanne_olympea
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_olympea_2015
+  - ps_olympea_2015
+perfumer:
+  value: Loc Dong, Anne Flipo and Dominique Ropion
+  status: verified
+  sources:
+  - nst_olympea_2015
+  - ps_olympea_2015
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Water Jasmine
+    status: verified
+    sources:
+    - rabanne_olympea
+  - note: ginger flower
+    status: verified
+    sources:
+    - rabanne_olympea
+  - note: vanilla
+    status: verified
+    sources:
+    - rabanne_olympea
+  - note: mandarin
+    display: Green Tangerine
+    status: verified
+    sources:
+    - rabanne_olympea
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rabanne_olympea:
+    kind: official
+    title: Olympéa Eau de Parfum — Rabanne (worldwide, English)
+    url: https://www.rabanne.com/ww/en/fragrance/p/olympea--000000000065137847
+    accessed: '2026-12-20'
+  nst_olympea_2015:
+    kind: press
+    title: Paco Rabanne Olympea ~ new perfume — Now Smell This (2 Apr 2015)
+    url: https://nstperfume.com/2015/04/02/paco-rabanne-olympea-new-perfume/
+    accessed: '2026-12-20'
+  ps_olympea_2015:
+    kind: press
+    title: Paco Rabanne launch Olympéa — The Perfume Society (21 Jul 2015)
+    url: https://perfumesociety.org/paco-rabanne-olympea-oh-gods-simply-divine/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels one note per layer (jasmine top, ginger flower heart, vanilla base) and its description adds green tangerine and water jasmine. Per D-011 a pyramid with fewer than 4 notes is not used for layers, so the four house-named materials are one unlayered list. Green tangerine is recorded as mandarin (ruling 4); water jasmine as jasmine.
+- 'Launch year 2015: Now Smell This (Apr 2015, due ''this fall'') and The Perfume Society (Jul 2015, ''just launched''). Perfumers Loc Dong, Anne Flipo and Dominique Ropion: both press pieces; the house page names none.'
+- The house page fetch showed a 'Discover online' label rather than a plain add-to-bag button, so a reviewer may want to confirm it is on sale.
+- 'New vocabulary: ginger flower.'

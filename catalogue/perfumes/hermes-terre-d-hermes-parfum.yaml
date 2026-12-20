@@ -1,0 +1,92 @@
+id: hermes-terre-d-hermes-parfum
+house: hermes
+name: Terre d'Hermès
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - hermes_terre_parfum
+launch_year:
+  value: 2006
+  status: verified
+  sources:
+  - hermes_terre
+  - nst_terre_2006
+  - bdj_terre_2006
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - hermes_terre_parfum
+other_versions:
+- hermes-terre-d-hermes-edt
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    status: verified
+    sources:
+    - hermes_terre_parfum
+  - note: grapefruit
+    status: verified
+    sources:
+    - hermes_terre_parfum
+  - note: shiso
+    status: verified
+    sources:
+    - hermes_terre_parfum
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  hermes_terre_parfum:
+    kind: official
+    title: Terre d'Hermès Parfum 75 ml — Hermès (Belgium, English)
+    url: https://www.hermes.com/be/en/product/terre-d-hermes-parfum-V107757V0/
+    accessed: '2026-12-20'
+  hermes_terre:
+    kind: official
+    title: Terre d'Hermès Eau de Toilette — Hermès
+    url: https://www.hermes.com/us/en/product/terre-d-hermes-eau-de-toilette-V107748V0/
+    accessed: '2026-12-12'
+  nst_terre_2006:
+    kind: press
+    title: 'Fragrance review: Terre d''Hermès (Now Smell This, Mar 2006)'
+    url: https://nstperfume.com/2006/03/02/fragrance-review-terre-dhermes-by-hermes/
+    accessed: '2026-12-12'
+  bdj_terre_2006:
+    kind: press
+    title: Terre d'Hermès review — Bois de Jasmin (2006)
+    url: https://boisdejasmin.com/?p=870
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- 'Draft: the house page names three materials (cedar, grapefruit, shiso), with no layers. Perfume Shrine (Oct 2009) lists a longer pyramid for the Parfum, but it is the only press source read; Now Smell This (Aug 2009) lists notes quoted from a UK retailer''s description, which does not count as independent. So only the house''s three are verified.'
+- Launch year is the original Terre d'Hermès (2006, ruling 9), the same sources as the Eau de Toilette passport. The house Parfum page says 2009 for this concentration, and Perfume Shrine describes the Parfum as just launched in October 2009.
+- Perfumer Jean-Claude Ellena is named on the house Parfum page.
+- 'New vocabulary: shiso.'

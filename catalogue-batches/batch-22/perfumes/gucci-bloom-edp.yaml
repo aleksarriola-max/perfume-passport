@@ -1,0 +1,94 @@
+id: gucci-bloom-edp
+house: gucci
+name: Bloom
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gucci_bloom
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - nst_bloom_2017
+  - tfs_bloom_2017
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - gucci_bloom
+  - nst_bloom_2017
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tuberose
+    status: verified
+    sources:
+    - gucci_bloom
+    - gucci_bloom_qa
+  - note: jasmine
+    status: verified
+    sources:
+    - gucci_bloom
+  - note: rangoon creeper
+    status: verified
+    sources:
+    - gucci_bloom
+    - gucci_bloom_qa
+  - note: musk
+    status: verified
+    sources:
+    - gucci_bloom_qa
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gucci_bloom:
+    kind: official
+    title: Gucci Bloom 100ml eau de parfum — Gucci (US)
+    url: https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-bloom-100ml-eau-de-parfum-p-488830999990099
+    accessed: '2026-12-20'
+  gucci_bloom_qa:
+    kind: official
+    title: Master perfumer Alberto Morillas and Alessandro Michele discuss the natural ingredients inside new scent Gucci Bloom — Gucci Stories
+    url: https://www.gucci.com/us/en/st/stories/article/pre-fall-2017-bloom-fragrance-qa-alberto-morillas
+    accessed: '2026-12-20'
+  nst_bloom_2017:
+    kind: press
+    title: Gucci Bloom ~ new perfume — Now Smell This (1 May 2017)
+    url: https://nstperfume.com/2017/05/01/gucci-bloom-new-perfume/
+    accessed: '2026-12-20'
+  tfs_bloom_2017:
+    kind: press
+    title: Alessandro Michele Launches Gucci Bloom, His First Fragrance for Gucci — theFashionSpot (1 May 2017)
+    url: https://www.thefashionspot.com/beauty/745741-gucci-bloom-fragrance/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes: the house product page names tuberose, jasmine (bud extract) and Rangoon creeper, with no layers; the house''s own Gucci Stories interview with the perfumer adds musk. Both are house pages, so all four are verified. Orris is named by Now Smell This and theFashionSpot (press, 2017) but not by the house, so it is left out.'
+- The interview says it started from jasmine sambac; the product page says only jasmine, so the note is plain jasmine.
+- Launch year 2017 from Now Smell This and theFashionSpot (both 1 May 2017, pre-sale that week, general sale from August). Perfumer Alberto Morillas is named on the house page.
+- 'New vocabulary: rangoon creeper (a vine flower, first used in fragrance here per the house).'

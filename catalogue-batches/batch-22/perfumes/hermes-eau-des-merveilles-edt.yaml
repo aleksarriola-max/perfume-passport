@@ -1,0 +1,124 @@
+id: hermes-eau-des-merveilles-edt
+house: hermes
+name: Eau des Merveilles
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - hermes_merveilles
+launch_year:
+  value: 2004
+  status: verified
+  sources:
+  - hermes_merveilles
+  - nst_merveilles_2006
+  - cfb_merveilles
+perfumer:
+  value: Ralf Schwieger and Nathalie Feisthauer
+  status: verified
+  sources:
+  - hermes_merveilles
+  - nst_merveilles_2006
+  - cfb_merveilles
+notes:
+  basis: unlayered
+  unlayered:
+  - note: benzoin
+    status: verified
+    sources:
+    - hermes_merveilles
+    - cfb_merveilles
+  - note: elemi
+    status: verified
+    sources:
+    - hermes_merveilles
+    - nst_merveilles_2006
+    - cfb_merveilles
+  - note: bitter orange
+    display: Bigarade Orange
+    status: verified
+    sources:
+    - hermes_merveilles
+    - nst_merveilles_2006
+    - cfb_merveilles
+  - note: lemon
+    display: Italian Lemon
+    status: verified
+    sources:
+    - nst_merveilles_2006
+    - cfb_merveilles
+  - note: pepper
+    display: Indonesian Pepper
+    status: verified
+    sources:
+    - nst_merveilles_2006
+    - cfb_merveilles
+  - note: pink pepper
+    status: verified
+    sources:
+    - nst_merveilles_2006
+    - cfb_merveilles
+  - note: ambergris
+    display: Ambergris Accord
+    status: verified
+    sources:
+    - nst_merveilles_2006
+    - cfb_merveilles
+  - note: vetiver
+    status: verified
+    sources:
+    - nst_merveilles_2006
+    - cfb_merveilles
+  - note: peru balsam
+    display: Balsam of Peru
+    status: verified
+    sources:
+    - nst_merveilles_2006
+    - cfb_merveilles
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  hermes_merveilles:
+    kind: official
+    title: Eau des Merveilles Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/eau-des-merveilles-eau-de-toilette-V107290V0/
+    accessed: '2026-12-20'
+  nst_merveilles_2006:
+    kind: press
+    title: Hermes Eau des Merveilles & Parfum des Merveilles fragrances — Now Smell This (7 Sep 2006)
+    url: https://nstperfume.com/2006/09/07/hermes-eau-des-merveilles-parfum-des-merveilles-fragrances/
+    accessed: '2026-12-20'
+  cfb_merveilles:
+    kind: press
+    title: 'CaFleureBon Modern Masterpieces: Hermès Eau des Merveilles — CaFleureBon (31 Oct 2020)'
+    url: https://cafleurebon.com/cafleurebon-modern-masterpieces-hermes-eau-des-merveilles-ralf-schwieger-and-nathalie-feisthauer-2004/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes: the house page names benzoin, elemi and bigarade (bitter) orange, with no layers. Six more (lemon, pepper, pink pepper, ambergris accord, vetiver, Peru balsam) are named by both Now Smell This (2006) and CaFleureBon (2020), two different sites. Both press lists also name oak and cedar (and NST ''tears of Siam'', which CaFleureBon calls benzoin); those are left out because the house does not name them and the wording differs. Both press pieces describe the long-standing formula, so a reviewer may want to check the press notes against the current bottle.'
+- 'Launch year 2004 and perfumers Ralf Schwieger and Nathalie Feisthauer: house page names the year and perfumers; both press sources agree.'
+- '''Indonesian pepper'' is recorded as plain pepper, ruling 4.'

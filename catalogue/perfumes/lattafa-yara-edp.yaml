@@ -1,0 +1,95 @@
+id: lattafa-yara-edp
+house: lattafa
+name: Yara
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_yara_us
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - lattafa_yara_com
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Tangerine
+    status: verified
+    sources:
+    - lattafa_yara_com
+    - lattafa_yara_us
+  - note: heliotrope
+    status: verified
+    sources:
+    - lattafa_yara_com
+    - lattafa_yara_us
+  - note: orchid
+    status: verified
+    sources:
+    - lattafa_yara_com
+    - lattafa_yara_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_yara_com
+    - lattafa_yara_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_yara_com
+    - lattafa_yara_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_yara_com
+    - lattafa_yara_us
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_yara_com:
+    kind: official
+    title: Yara — lattafa.com
+    url: https://lattafa.com/product/yara/
+    accessed: '2026-12-20'
+  lattafa_yara_us:
+    kind: official
+    title: Lattafa Yara Women 10ML ROLL ON Edp Spray — Lattafa USA
+    url: https://www.lattafa-usa.com/products/yara
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Sources: lattafa-usa.com is Lattafa''s own US store; lattafa.com redirects to it. The two pages agree on the top and base notes. Both give a heart of ''gourmand accord'' and tropical fruits, which names no material, so the heart is left empty. Tangerine is recorded as mandarin (ruling 4).'
+- 'Concentration needs a look: lattafa.com gives no concentration, and the US page title and description say ''Edp Spray'', but the page fetched is the 10 ml roll-on, whose size selector says ''20ML pure concentrated perfume oil''. Eau de Parfum is the house''s own wording for Yara, but a reviewer should check the 100 ml product''s label.'
+- Launch year 2020 is stated on lattafa.com. No perfumer is named by the house; none was looked for elsewhere, so left unverified.
+- The US page marks every variant 'sold out or unavailable' while showing 'In stock' and an Add to cart button; lattafa.com shows Add to cart at AED 124 for 100 ml.

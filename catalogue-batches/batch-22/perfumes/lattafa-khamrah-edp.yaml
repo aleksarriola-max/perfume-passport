@@ -1,0 +1,130 @@
+id: lattafa-khamrah-edp
+house: lattafa
+name: Khamrah
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_khamrah_us
+launch_year:
+  value: 2022
+  status: verified
+  sources:
+  - lattafa_khamrah_us
+  - lattafa_khamrah_com
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: cinnamon
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: nutmeg
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  heart:
+  - note: dates
+    display: Dates Accord
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: praline
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: tuberose
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  base:
+  - note: tonka bean
+    display: Roasted Tonka
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: benzoin
+    display: Benzoin Laos
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: myrrh
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: akigalawood
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+  - note: amberwood
+    display: Amber Wood
+    status: verified
+    sources:
+    - lattafa_khamrah_us
+    - lattafa_khamrah_com
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_khamrah_us:
+    kind: official
+    title: Lattafa Khamrah Unisex 100ML EDP Spray — Lattafa USA
+    url: https://www.lattafa-usa.com/products/khamrah
+    accessed: '2026-12-20'
+  lattafa_khamrah_com:
+    kind: official
+    title: Khamrah — lattafa.com
+    url: https://lattafa.com/product/khamrah/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Sources: lattafa-usa.com is Lattafa''s own US store (''Direct from Lattafa''); lattafa.com redirects to it. Only the US store labels it Eau de Parfum (title and category); the lattafa.com product page gives no concentration. The two pages give slightly different note lists: lattafa.com lists lily of the valley in the heart, the US page lists ''mahonial''. Only notes both pages name, in the same layer, are recorded; lily of the valley and mahonial are left out. A third page (lattafa.com''s llms-full.txt) lists a different pyramid (cognac, oak, sandalwood...); it looks like generic site text and was not used.'
+- '''Dates accord'' is recorded as the note dates (accord suffix kept in display); ''roasted tonka'' is tonka bean; ''benzoin Laos'' is benzoin.'
+- Launch year 2022 is stated on both house pages ('Khamrah was launched in 2022'). No perfumer is named on either page and none was looked for beyond the house, so it is left unverified.
+- The US page shows an Add to cart button but marks the 100 ml variant 'sold out or unavailable'; a reviewer may want to confirm it is on sale.
+- 'New vocabulary: dates.'

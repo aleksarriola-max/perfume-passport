@@ -1,0 +1,106 @@
+id: xerjoff-alexandria-ii-perfume
+house: xerjoff
+name: Alexandria II
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xj_alex2
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - xj_alex2
+  - note: cinnamon
+    status: verified
+    sources:
+    - xj_alex2
+  - note: lavender
+    status: verified
+    sources:
+    - xj_alex2
+  - note: rosewood
+    status: verified
+    sources:
+    - xj_alex2
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - xj_alex2
+  - note: lily of the valley
+    status: verified
+    sources:
+    - xj_alex2
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - xj_alex2
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xj_alex2
+  - note: oud
+    display: Laotian Oud
+    status: verified
+    sources:
+    - xj_alex2
+  - note: musk
+    status: verified
+    sources:
+    - xj_alex2
+  - note: sandalwood
+    status: verified
+    sources:
+    - xj_alex2
+  - note: vanilla
+    status: verified
+    sources:
+    - xj_alex2
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xj_alex2:
+    kind: official
+    title: Alexandria II — Xerjoff (US, Oud Stars)
+    url: https://www.xerjoff.com/en-us/products/alexandria-ll-parfum
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Changed id and concentration: the assignment said Eau de Parfum, but the house page labels the product only as ''Type: Perfume'' (the URL slug says ''parfum'' and image file names say ''eau-de-parfum'', which are not labels). Per D-017 the concentration is Perfume, so the id is xerjoff-alexandria-ii-perfume.'
+- The house page lists top, heart and base notes; all twelve are recorded in those layers. The variants shown (50 ml and 100 ml) were marked sold out on the house page on 2026-12-20, so a reviewer may want to confirm it is still on sale.
+- 'Launch year and perfumer left unverified: only CaFleureBon (Nov 2020) gives 2012 and Chris Maurice; Now Smell This''s April 2012 Oud Stars post does not mention Alexandria II, and the house page names neither.'

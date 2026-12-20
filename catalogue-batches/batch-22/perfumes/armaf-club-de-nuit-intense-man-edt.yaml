@@ -1,0 +1,104 @@
+id: armaf-club-de-nuit-intense-man-edt
+house: armaf
+name: Club de Nuit Intense Man
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - armaf_cdni
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: bergamot
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: blackcurrant
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: pineapple
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: lemon
+    status: verified
+    sources:
+    - armaf_cdni
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: birch
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: jasmine
+    status: verified
+    sources:
+    - armaf_cdni
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: ambergris
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: patchouli
+    status: verified
+    sources:
+    - armaf_cdni
+  - note: vanilla
+    status: verified
+    sources:
+    - armaf_cdni
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - fresh
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  armaf_cdni:
+    kind: official
+    title: Club de Nuit Intense Man — Armaf
+    url: https://armaf.com/products/club-de-nuit-intense-man-4
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- House page labels top, middle and base notes; all twelve are recorded in those layers.
+- 'Concentration: the page''s product-specification field says Eau de Toilette and the page title says EDT, but the page''s meta description says EDP. The spec field is taken as the house''s label; a reviewer may want to confirm on the box.'
+- 'Launch year and perfumer not verified: the house page gives neither and no press source was read.'

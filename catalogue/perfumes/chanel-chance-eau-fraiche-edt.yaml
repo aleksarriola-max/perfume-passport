@@ -1,0 +1,106 @@
+id: chanel-chance-eau-fraiche-edt
+house: chanel
+name: Chance Eau Fraîche
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - chanel_cef
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+  - nst_cef_2007
+  - wiki_chance
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: citron
+    status: verified
+    sources:
+    - chanel_cef
+    - chanel_cef_cat
+    - nst_cef_2007
+    - wiki_chance
+  - note: jasmine
+    status: verified
+    sources:
+    - chanel_cef
+    - chanel_cef_cat
+    - nst_cef_2007
+    - wiki_chance
+  - note: teak
+    display: Teak Wood
+    status: verified
+    sources:
+    - chanel_cef
+    - chanel_cef_cat
+    - nst_cef_2007
+    - wiki_chance
+  - note: vetiver
+    status: verified
+    sources:
+    - nst_cef_2007
+    - wiki_chance
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - nst_cef_2007
+    - wiki_chance
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_cef:
+    kind: official
+    title: CHANCE EAU FRAÎCHE Eau de Toilette Spray 3.4 FL. OZ. — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/136420/chance-eau-fraiche-eau-de-toilette-spray/
+    accessed: '2026-12-20'
+  chanel_cef_cat:
+    kind: official
+    title: Chance Eau Fraîche — Chanel (US fragrance page)
+    url: https://www.chanel.com/us/fragrance/women/c/7x1x1x33/chance-eau-fraiche/
+    accessed: '2026-12-20'
+  nst_cef_2007:
+    kind: press
+    title: Chanel Chance Eau Fraiche ~ new fragrance — Now Smell This (23 Feb 2007)
+    url: https://nstperfume.com/2007/02/23/chanel-chance-eau-fraiche-new-fragrance/
+    accessed: '2026-12-20'
+  wiki_chance:
+    kind: reference
+    title: Chanel Chance — Wikipedia (Chance Eau Fraîche)
+    url: https://en.wikipedia.org/wiki/Chanel_Chance
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house names only three materials (citron, jasmine, teak wood), with no layers. Vetiver and white musk are added because both Now Smell This (2007) and Wikipedia's note list (cited there to The Perfume Society) name them. Other press-only items (water hyacinth versus hyacinth, 'amber patchouli', pink pepper, iris) differ between the two and are left out.
+- 'Launch year 2007: Now Smell This (Feb 2007: ''next month'') and Wikipedia (first marketed 2007).'
+- 'Perfumer not verified: Now Smell This credits Jacques Polge, but Wikipedia and Bois de Jasmin (2013) do not name one for this flanker, so only one source credits him.'
+- 'New vocabulary: teak. The ''chanel_cef_cat'' source (the house''s collection page, which gives the same three notes) is cited as context.'

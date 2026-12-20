@@ -1,0 +1,101 @@
+id: phlur-heavy-cream-edp
+house: phlur
+name: Heavy Cream
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - phlur_hc
+launch_year:
+  status: not_verified
+perfumer:
+  value: Gil Clavien
+  status: verified
+  sources:
+  - phlur_hc
+  - industry_hc_2026
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Sparkling Lemon
+    status: verified
+    sources:
+    - phlur_hc
+  - note: vanilla
+    display: Vanilla Mousse
+    status: verified
+    sources:
+    - phlur_hc
+  heart:
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - phlur_hc
+  - note: orchid
+    display: White Orchid
+    status: verified
+    sources:
+    - phlur_hc
+  - note: tiare
+    display: Tiare Flower
+    status: verified
+    sources:
+    - phlur_hc
+  base:
+  - note: amberwood
+    display: Amber Woods
+    status: verified
+    sources:
+    - phlur_hc
+  - note: musk
+    display: Creamy Musk
+    status: verified
+    sources:
+    - phlur_hc
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  phlur_hc:
+    kind: official
+    title: Heavy Cream Eau de Parfum 50mL — Phlur
+    url: https://phlur.com/products/heavy-cream-50ml
+    accessed: '2026-12-20'
+  industry_hc_2026:
+    kind: press
+    title: Phlur expands Heavy Cream fragrance with new Eau de Parfum and body butter — TheIndustry.beauty (12 Oct 2026)
+    url: https://theindustry.beauty/phlur-expands-heavy-cream-fragrance-with-new-eau-de-parfum-and-body-butter/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- House page labels top, heart and base notes. 'Orange flower' is orange blossom; 'Amber Woods' is amberwood.
+- 'Perfumer Gil Clavien: house page (''Heavy Cream Perfumer'') and TheIndustry.beauty.'
+- Launch year not verified. TheIndustry.beauty (12 Oct 2026) says the Eau de Parfum was due on 20 October 2026 and does not give the date of the original Heavy Cream mist, which is the launch year ruling 9 asks for.
+- The house page shows 'Join membership to purchase' above the add button, so a reviewer may want to confirm it can be bought outside membership.

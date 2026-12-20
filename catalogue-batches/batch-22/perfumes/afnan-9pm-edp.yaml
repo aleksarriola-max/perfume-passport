@@ -1,0 +1,110 @@
+id: afnan-9pm-edp
+house: afnan
+name: 9pm
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - afnan_9pm_us
+  - afnan_9pm_uae
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  - note: lavandin
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  - note: cinnamon
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  - note: apple
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  heart:
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  - note: orange blossom
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  - note: amber
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  - note: vanilla
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+  - note: tonka bean
+    status: verified
+    sources:
+    - afnan_9pm_us
+    - afnan_9pm_uae
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_9pm_us:
+    kind: official
+    title: 9PM — Afnan (US)
+    url: https://us.afnan.com/products/9-pm
+    accessed: '2026-12-20'
+  afnan_9pm_uae:
+    kind: official
+    title: 9 PM EDP — Afnan (UAE)
+    url: https://uae.afnan.com/products/9-pm
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The US and UAE house pages give the same structured top, heart and base list and the label Eau De Parfum. The UAE page's prose also mentions pear and lavender/mint, which conflicts with its own list, so only the structured 'Perfume Notes' list is used. 'Muguet' is lily of the valley.
+- 'Launch year and perfumer not verified: neither house page gives them and no reliable press source was found (only blogs and shops).'
