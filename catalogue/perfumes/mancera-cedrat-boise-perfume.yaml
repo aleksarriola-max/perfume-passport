@@ -74,3 +74,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - The house page calls the product 'Perfume' and names no concentration, so the concentration is Perfume (D-017); the assignment's Eau de Parfum is not used. The id was changed to mancera-cedrat-boise-perfume.
 - The house page lists only heart and base notes (no top notes) and gave 'woody notes' as a generic base entry, not recorded. The page was marked temporarily out of stock when read. Year and perfumer not stated.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0ee"
+  juice: "#e6d890"
+  cap: "cylinder"
+  cap_colour: "#1a1a1c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f4f2"
+  source: "man_cb"

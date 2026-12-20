@@ -96,3 +96,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Source is Lattafa's own US store (lattafa-usa.com, 'Direct from Lattafa'); the page title says 'Edp Spray'. The lattafa.com page for the same product could not be fetched.
 - Year and perfumer are not stated. The 100 ml variant was shown as sold out while the page header said in stock.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#16171a"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#b8bcc2"
+  accent: "#2a2b2e"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8dadd"
+  source: "lat_fb"
