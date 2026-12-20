@@ -1,0 +1,68 @@
+id: diptyque-ofresia-edt
+house: diptyque
+name: Ofrésia
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: freesia
+    display: White Freesia
+    status: verified
+    sources:
+    - h
+  - note: carnation
+    status: verified
+    sources:
+    - h
+  - note: guaiac wood
+    display: Guaiac Wood
+    status: verified
+    sources:
+    - h
+  - note: black pepper
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Ofrésia Eau de toilette — Diptyque (France)
+    url: https://diptyqueparis.com/en-fr/products/eau-de-toilette-ofresia-ofresia100v2
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not on the house page and were not verified.

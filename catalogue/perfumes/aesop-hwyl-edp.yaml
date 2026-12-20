@@ -1,0 +1,89 @@
+id: aesop-hwyl-edp
+house: aesop
+name: Hwyl
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: thyme
+    status: verified
+    sources:
+    - h
+  - note: elemi
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cypress
+    status: verified
+    sources:
+    - h
+  - note: suede
+    status: verified
+    sources:
+    - h
+  - note: geranium
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Hwyl Eau de Parfum — Aesop (US)
+    url: https://www.aesop.com/us/p/fragrance/woody/hwyl-eau-de-parfum/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not on the house page and were not verified.

@@ -1,0 +1,67 @@
+id: diptyque-oyedo-edt
+house: diptyque
+name: Oyedo
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: yuzu
+    status: verified
+    sources:
+    - h
+  - note: tangerine
+    display: Green Tangerine
+    status: verified
+    sources:
+    - h
+  - note: thyme
+    status: verified
+    sources:
+    - h
+  - note: raspberry
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Oyédo Eau de toilette — Diptyque (France)
+    url: https://diptyqueparis.com/en-fr/products/eau-de-toilette-oyedo-oyedo100v3
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not on the house page and were not verified.
