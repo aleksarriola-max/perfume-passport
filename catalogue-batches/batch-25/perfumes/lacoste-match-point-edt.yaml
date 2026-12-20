@@ -1,0 +1,65 @@
+id: lacoste-match-point-edt
+house: lacoste
+name: Match Point
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - l
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: basil
+    status: verified
+    sources:
+    - l
+  - note: gentian
+    status: verified
+    sources:
+    - l
+  - note: vetiver
+    display: Woody Vetiver
+    status: verified
+    sources:
+    - l
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  l:
+    kind: official
+    title: Match Point Eau De Toilette 100ml — Lacoste (Brazil)
+    url: https://www.lacoste.com/br/lacoste/masculino/acess%C3%B3rios/perfumes/99350031941.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The Brazil page's description names basil, gentian and woody vetiver as two contrasting accords. The Ireland, UK, Spain and Mexico pages returned only generic site content when fetched.
+- Launch year and perfumer not stated; not verified.

@@ -1,0 +1,68 @@
+id: ralph-lauren-polo-sport-edt
+house: ralph-lauren
+name: Polo Sport
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - r
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - r
+  - note: mint
+    status: verified
+    sources:
+    - r
+  - note: lavender
+    status: verified
+    sources:
+    - r
+  - note: oakmoss
+    status: verified
+    sources:
+    - r
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  r:
+    kind: official
+    title: Polo Sport Eau de Toilette — Ralph Lauren Fragrances
+    url: https://www.ralphlaurenfragrances.com/en_US/men/polo-sport/polo-sport-eau-de-toilette/RLFE022.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the house's 'key notes' line (lemon, mint, lavender, oakmoss). The page's separate top/mid/base tab appears to describe another product (it names tangerine and pineapple), so it was not used.
+- The house lists the olfactive family as Fresh, Citrus. Launch year and perfumer not stated; not verified.
+- ralphlauren.com returned a bot-check page and was not used.

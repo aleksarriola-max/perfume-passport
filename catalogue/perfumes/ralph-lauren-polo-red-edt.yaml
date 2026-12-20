@@ -1,0 +1,95 @@
+id: ralph-lauren-polo-red-edt
+house: ralph-lauren
+name: Polo Red
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - r
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - r
+  - note: cranberry
+    display: Cranberry Accord
+    status: verified
+    sources:
+    - r
+  - note: lemon
+    display: Lemon Oil
+    status: verified
+    sources:
+    - r
+  heart:
+  - note: lavender
+    display: Lavender Accord
+    status: verified
+    sources:
+    - r
+  - note: saffron
+    status: verified
+    sources:
+    - r
+  - note: sage
+    status: verified
+    sources:
+    - r
+  base:
+  - note: coffee
+    status: verified
+    sources:
+    - r
+  - note: cedar
+    display: Cedarwoods
+    status: verified
+    sources:
+    - r
+  - note: vanilla
+    status: verified
+    sources:
+    - r
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  r:
+    kind: official
+    title: Polo Red Eau de Toilette — Ralph Lauren Fragrances
+    url: https://www.ralphlaurenfragrances.com/en_US/men/polo-red/polo-red-eau-de-toilette/RLFE006.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house's headline key notes say 'Sparkling Red Grapefruit, Coffee, Sensual Redwood'; the layered list prints 'cedarwoods' in the base, which is what is recorded. Redwood is not a separate note here.
+- Launch year and perfumer not stated; not verified.
