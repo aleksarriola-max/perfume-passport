@@ -93,3 +93,15 @@ review_notes:
 - 'Concentration needs a look: lattafa.com gives no concentration, and the US page title and description say ''Edp Spray'', but the page fetched is the 10 ml roll-on, whose size selector says ''20ML pure concentrated perfume oil''. Eau de Parfum is the house''s own wording for Yara, but a reviewer should check the 100 ml product''s label.'
 - Launch year 2020 is stated on lattafa.com. No perfumer is named by the house; none was looked for elsewhere, so left unverified.
 - The US page marks every variant 'sold out or unavailable' while showing 'In stock' and an Add to cart button; lattafa.com shows Add to cart at AED 124 for 100 ml.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f0c4d0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#f0c4d0"
+  accent: "#c4c6ca"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#b8bab8"
+  source: "lattafa_yara_com"

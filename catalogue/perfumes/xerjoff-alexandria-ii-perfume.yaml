@@ -104,3 +104,15 @@ review_notes:
 - 'Changed id and concentration: the assignment said Eau de Parfum, but the house page labels the product only as ''Type: Perfume'' (the URL slug says ''parfum'' and image file names say ''eau-de-parfum'', which are not labels). Per D-017 the concentration is Perfume, so the id is xerjoff-alexandria-ii-perfume.'
 - The house page lists top, heart and base notes; all twelve are recorded in those layers. The variants shown (50 ml and 100 ml) were marked sold out on the house page on 2026-12-20, so a reviewer may want to confirm it is still on sale.
 - 'Launch year and perfumer left unverified: only CaFleureBon (Nov 2020) gives 2012 and Chris Maurice; Now Smell This''s April 2012 Oud Stars post does not mention Alexandria II, and the house page names neither.'
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#e8d8d0"
+  juice: "#5a1a18"
+  cap: "sculpted"
+  cap_colour: "#c8a070"
+  accent: "#c8a070"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c8a878"
+  source: "xj_alex2"

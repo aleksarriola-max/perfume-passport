@@ -102,3 +102,15 @@ review_notes:
 - House page labels top, middle and base notes; all twelve are recorded in those layers.
 - 'Concentration: the page''s product-specification field says Eau de Toilette and the page title says EDT, but the page''s meta description says EDP. The spec field is taken as the house''s label; a reviewer may want to confirm on the box.'
 - 'Launch year and perfumer not verified: the house page gives neither and no press source was read.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1c1c1e"
+  opaque: true
+  cap: "block"
+  cap_colour: "#161618"
+  accent: "#b8bab8"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d8d8d6"
+  source: "armaf_cdni"

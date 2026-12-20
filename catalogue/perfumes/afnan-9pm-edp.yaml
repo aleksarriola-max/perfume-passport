@@ -108,3 +108,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - The US and UAE house pages give the same structured top, heart and base list and the label Eau De Parfum. The UAE page's prose also mentions pear and lavender/mint, which conflicts with its own list, so only the structured 'Perfume Notes' list is used. 'Muguet' is lily of the valley.
 - 'Launch year and perfumer not verified: neither house page gives them and no reliable press source was found (only blogs and shops).'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eceef0"
+  juice: "#dcdee0"
+  cap: "sphere"
+  cap_colour: "#b4b6ba"
+  accent: "#b4b6ba"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1c1c1e"
+  source: "afnan_9pm_us"
