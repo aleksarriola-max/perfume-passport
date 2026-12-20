@@ -8,12 +8,27 @@ concentration:
   sources:
   - sl_fille_de_berlin
 launch_year:
-  status: not_verified
+  value: 2013
+  status: verified
+  sources:
+  - nst_fdb_2013
+  - bdj_fdb_2013
 perfumer:
-  status: not_verified
+  value: Christopher Sheldrake
+  status: verified
+  sources:
+  - nst_fdb_2013
+  - bdj_fdb_2013
 notes:
   basis: unlayered
-  unlayered: []
+  unlayered:
+  - note: rose
+    status: verified
+    sources: &h
+    - sl_fdb_uk
+  - note: pepper
+    status: verified
+    sources: *h
 family:
   value: Floral
   status: editorial
@@ -30,7 +45,8 @@ occasions:
 tags:
   value:
   - bold
-  - dark
+  - warm
+  - elegant
   status: editorial
 longevity:
   status: not_reported
@@ -39,6 +55,21 @@ sillage:
 image:
   status: placeholder
 sources:
+  sl_fdb_uk:
+    kind: official
+    title: La fille de Berlin Eau de parfum — Serge Lutens (UK)
+    url: https://sergelutens.co.uk/products/la-fille-de-berlin-eau-de-parfum-spray
+    accessed: '2026-12-20'
+  nst_fdb_2013:
+    kind: press
+    title: Serge Lutens La Fille de Berlin perfume review (Now Smell This, 28 Feb 2013)
+    url: https://nstperfume.com/2013/02/28/serge-lutens-fille-de-berlin-perfume-review
+    accessed: '2026-12-20'
+  bdj_fdb_2013:
+    kind: press
+    title: Serge Lutens La Fille de Berlin perfume review (Bois de Jasmin, 7 Feb 2013)
+    url: https://boisdejasmin.com/?p=14564
+    accessed: '2026-12-20'
   sl_fille_de_berlin:
     kind: official
     title: La fille de Berlin Eau de parfum — Serge Lutens
@@ -46,5 +77,6 @@ sources:
     accessed: '2026-12-16'
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
-- 'Draft: no verified notes. The current house page (Eau de parfum, 50 and 100 ml, add to cart) shows no note list in the text the fetch tool could read, only an ingredients (INCI) tab, which is ignored. With no notes read, the editorial values are only a rough placeholder, not based on any source, and should be redone once notes are in.'
-- 'Not finished: the UK house page and the press reviews found (Now Smell This, 28 Feb 2013; Bois de Jasmin; Kafkaesque, Feb 2013) could not be read because the fetch tool hit its usage limit mid-batch. Reading those should give the notes, launch year and perfumer; then this file can go live.'
+- 'Draft: the house describes it as a spicy rose eau de parfum with hints of pepper (UK page, Eau de parfum, 50 and 100 ml, add to cart; the US page agrees on the label). Only rose and pepper are named, with no layers; the ingredients tab is not readable and would be INCI anyway. Two notes, so not shipped.'
+- 'Not used: Kafkaesque (2013) quotes a Luckyscent list (rose, violet, pink and black pepper, musk); Luckyscent is a retailer. Now Smell This describes rose, violet and powdery, woody and musky tones as the reviewer''s impression, not a list.'
+- 'Launch year 2013 and perfumer Christopher Sheldrake: Now Smell This (Feb 2013) and Bois de Jasmin (Feb 2013); Kafkaesque agrees on 2013.'

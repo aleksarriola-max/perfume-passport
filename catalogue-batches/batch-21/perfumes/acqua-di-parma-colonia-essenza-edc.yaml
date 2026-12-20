@@ -1,0 +1,110 @@
+id: acqua-di-parma-colonia-essenza-edc
+house: acqua-di-parma
+name: Colonia Essenza
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - adp_essenza
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+other_versions:
+- acqua-di-parma-colonia-edc
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources: &h
+    - adp_essenza
+  - note: orange
+    status: verified
+    sources: *h
+  - note: bergamot
+    status: verified
+    sources: *h
+  - note: mandarin
+    status: verified
+    sources: *h
+  - note: grapefruit
+    status: verified
+    sources: *h
+  - note: neroli
+    status: verified
+    sources: *h
+  - note: petitgrain
+    status: verified
+    sources: *h
+  heart:
+  - note: rosemary
+    status: verified
+    sources: *h
+  - note: lily of the valley
+    status: verified
+    sources: *h
+  - note: rose
+    display: Rose Accord
+    status: verified
+    sources: *h
+  - note: jasmine
+    display: Jasmine Accord
+    status: verified
+    sources: *h
+  - note: clove
+    display: Cloves
+    status: verified
+    sources: *h
+  base:
+  - note: vetiver
+    status: verified
+    sources: *h
+  - note: patchouli
+    status: verified
+    sources: *h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources: *h
+  - note: amber
+    status: verified
+    sources: *h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_essenza:
+    kind: official
+    title: Colonia Essenza Eau de Cologne — Acqua di Parma (US)
+    url: https://www.acquadiparma.com/en/us/colonia-essenza/ESSENZAEDCRP.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page (Eau de Cologne, 50, 100 and 180 ml, add to cart, in stock) has a Tasting Notes section labelled top, heart and base, so basis is published. The house calls the family "citrus woody". Rose and jasmine are "accords" on the page, kept in display.'
+- 'Launch year and perfumer not verified: the house page gives neither, and no press source was read (one house fetch only; the passport rests on it).'
+- 'Colonia Essenza is a separate product from Colonia (1916), so it is its own passport, linked through other_versions.'

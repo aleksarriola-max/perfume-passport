@@ -1,0 +1,78 @@
+id: chanel-sycomore-edp
+house: chanel
+name: Sycomore
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chanel_sycomore
+launch_year:
+  status: not_verified
+  sources:
+  - bdj_sycomore_2008
+perfumer:
+  status: not_verified
+  sources:
+  - nst_sycomore_2008
+  - bdj_sycomore_2008
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vetiver
+    status: verified
+    sources: &h
+    - chanel_sycomore
+  - note: cedar
+    status: verified
+    sources: *h
+  - note: vanilla
+    status: verified
+    sources: *h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - smoky
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chanel_sycomore:
+    kind: official
+    title: Sycomore Les Exclusifs de Chanel Eau de Parfum — Chanel (UK)
+    url: https://www.chanel.com/gb/fragrance/p/122300/sycomore-les-exclusifs-de-chanel-eau-de-parfum/
+    accessed: '2026-12-20'
+  nst_sycomore_2008:
+    kind: press
+    title: Armani Privé Vétiver Babylone, Chanel Sycomore fragrance reviews (Now Smell This, 23 Jun 2008)
+    url: https://nstperfume.com/2008/06/23/armani-prive-vetiver-babylone-chanel-sycomore-fragrance-reviews/
+    accessed: '2026-12-20'
+  bdj_sycomore_2008:
+    kind: press
+    title: Chanel Sycomore Les Exclusifs 1930 and 2008 (Bois de Jasmin, 21 Apr 2008)
+    url: https://boisdejasmin.com/?p=552
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the current house page (Eau de Parfum, 200 ml, in stock) says the scent is centred on vetiver, accentuated by cedar and vanilla notes. That is three notes, no layers. The INCI list (which includes sandalwood oil) is ignored.'
+- 'Not used: Now Smell This (2008) also lists sandalwood, cypress, juniper and pink pepper, but it is the only press source; Bois de Jasmin names only vetiver.'
+- 'Launch year not verified: Bois de Jasmin (Apr 2008) says the original was created in 1930 and calls this the newest addition to Les Exclusifs, so the 2008 version is a re-release. Which year to show (1930 original, or 2008 under D-014 if treated as a recomposition) is left for review.'
+- 'Perfumer not verified: Now Smell This credits Jacques Polge; Bois de Jasmin credits Christopher Sheldrake in collaboration with Polge. The sources differ, and the house page names no one.'

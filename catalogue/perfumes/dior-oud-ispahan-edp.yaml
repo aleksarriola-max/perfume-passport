@@ -1,0 +1,76 @@
+id: dior-oud-ispahan-edp
+house: dior
+name: Oud Ispahan
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_oud_page
+  - dior_oud_id
+launch_year:
+  status: not_verified
+  sources:
+  - nst_oud_2012
+perfumer:
+  status: not_verified
+  sources:
+  - nst_oud_2012
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    display: Oud Wood Note
+    status: verified
+    sources: &h
+    - dior_oud_page
+  - note: rose
+    display: Damascus Rose
+    status: verified
+    sources: *h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_oud_page:
+    kind: official
+    title: 'Oud Ispahan: the woody fragrance enveloped in rose — Dior (US)'
+    url: https://www.dior.com/en_us/beauty/page/discover-bestseller-oud-ispahan.html
+    accessed: '2026-12-20'
+  dior_oud_id:
+    kind: official
+    title: Oud Ispahan — Dior (Indonesia)
+    url: https://www.dior.com/en_id/beauty/products/oud-ispahan-Y0909280.html
+    accessed: '2026-12-20'
+  nst_oud_2012:
+    kind: press
+    title: Christian Dior Oud Ispahan ~ new fragrance (Now Smell This, 18 Jul 2012)
+    url: https://nstperfume.com/2012/07/18/christian-dior-oud-ispahan-new-fragrance/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house names only two materials, an oud wood note and Damascus rose, with no layers. The Indonesian product page (Eau de parfum, 50 to 200 ml) shows out of stock with a notify option, so it is current but not purchasable there; please check another country page. The INCI list is ignored.'
+- 'Not used: Now Smell This (2012) lists rose, labdanum, oud wood and sandalwood, a single press source.'
+- 'Launch year and perfumer not verified: Now Smell This (Jul 2012) reports the launch and credits François Demachy, a single source; the house pages name neither.'

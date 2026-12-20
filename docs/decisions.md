@@ -60,3 +60,10 @@ Also added (D-020, 2026-12-16): Cologne Absolue (Atelier Cologne's label).
 Aleks asked to follow how people describe the note. Perfume references and writers describe melon and
 watermelon as both fruity and watery/aquatic (perfumery guides file them as "fruity aquatic"), so the
 mapping is kept. A perfume that lists two melon notes will lean fruity/aquatic; that reflects its house list.
+
+## D-022 Deo Parfum is a concentration; Mmmm... keeps its 9 notes (Aleks, 2026-12-20)
+Natura labels every Essencial product "Deo Parfum", so that is the house's own label and is added to
+lists.yaml (D-020: the concentration is always the house's label). The Essencial line (Masculino,
+Feminino and the others) gets one passport per product, from natura.com.br.
+Juliette Has a Gun Mmmm... keeps all 9 notes: the house's own "Perfume notes" text names the
+materials, and layer order is the only thing house_prose rules out (basis stays unlayered).

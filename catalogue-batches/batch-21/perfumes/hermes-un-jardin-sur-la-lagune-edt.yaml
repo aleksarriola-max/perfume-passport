@@ -1,0 +1,68 @@
+id: hermes-un-jardin-sur-la-lagune-edt
+house: hermes
+name: Un Jardin sur la Lagune
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - hermes_lagune
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - hermes_lagune
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - hermes_lagune
+notes:
+  basis: unlayered
+  unlayered:
+  - note: magnolia
+    status: verified
+    sources: &h
+    - hermes_lagune
+  - note: pittosporum
+    status: verified
+    sources: *h
+  - note: lily
+    display: Madonna Lily
+    status: verified
+    sources: *h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  hermes_lagune:
+    kind: official
+    title: Un Jardin sur la Lagune Eau de toilette 100 ml — Hermès (US)
+    url: https://www.hermes.com/us/en/product/un-jardin-sur-la-lagune-eau-de-toilette-V100082V0/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the current house page (Eau de toilette, add to cart, price shown) names only three materials (magnolia, pittosporum, Madonna lily) as its olfactory notes and main raw materials, with no layers. No second source with more notes was read. The house fetch worked this time.'
+- 'The page says "Created in 2019" and names Christine Nagel as Hermès perfumer, so year and perfumer rest on the house.'
+- 'New vocabulary: pittosporum (a white flower).'

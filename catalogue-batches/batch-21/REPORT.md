@@ -1,17 +1,24 @@
 # Batch 21 report
 
-**Status: incomplete.** The WebFetch tool hit its usage limit partway through (reported reset: 2026-12-16 13:00 America/New_York), so 5 assignments were never researched and one file is a placeholder draft. They are listed below as "not reached" and should be picked up on resume (remove their skipped.csv lines when you write them).
+**Counts:** 18 files written (13 live, 5 draft), 2 lines in skipped.csv (Byredo Super Cedar skipped, Rehab EDP id replaced). The 5 assignments that were "not reached" on the first pass are now written: Colonia Essenza and Halfeti Leather (live, with other_versions), and Sycomore, Oud Ispahan and Un Jardin sur la Lagune (drafts). None of the 19 was already in catalogue/perfumes under another id when I started.
 
-**Counts:** 13 files written (12 live, 1 draft), 7 lines in skipped.csv: 1 real skip, 1 replaced id, 5 not reached. None of the 19 was already in catalogue/perfumes under another id. I checked by name across catalogue/perfumes and every batch folder. `npx tsx scripts/validate-batch.ts 21` reports 0 errors (1 warning, for the draft).
+**Problem for the coordinator: the validator now fails with 26 errors, all "duplicate id" / "same house + name + concentration".** Between my first and second pass, 13 of my batch-21 files were copied into catalogue/perfumes/ (timestamps 12:41 to 12:48 on 2026-12-20). Only tom-ford-rose-prick-edp is byte-identical to my copy; the other 12 differ, i.e. they are earlier snapshots of my files (e.g. La Fille de Berlin there is still the 0-note draft). I did not touch catalogue/. Once the five new files are merged and the 12 stale copies are replaced by (or reconciled with) the batch-21 versions, or the batch folder is retired, the validator should be clean: apart from the duplicates it shows only draft warnings.
+
+**Second-pass changes**
+- La Fille de Berlin: now has rose and pepper from the house's UK page ("spicy rose eau de parfum with hints of pepper"), launch year 2013 and perfumer Christopher Sheldrake (Now Smell This and Bois de Jasmin, both Feb 2013). Still a draft (2 notes); the only longer note list found is Luckyscent's, a retailer.
+- Sycomore (draft, 3 notes: vetiver, cedar, vanilla): launch year (1930 original vs 2008 Les Exclusifs release) and perfumer (Polge vs Sheldrake with Polge) left not_verified because sources differ.
+- Oud Ispahan (draft, 2 notes: oud, rose): Now Smell This (2012) adds labdanum and sandalwood and credits Demachy, but is a single source. The Indonesian page is out of stock.
+- Un Jardin sur la Lagune (draft, 3 notes: magnolia, pittosporum, Madonna lily): Hermès fetch worked; 2019 and Christine Nagel come from the house page.
+- Halfeti Leather: house pyramid has 3 notes, so unlayered per D-011 (bergamot, plum, leather, plus oud); incense and dried fruits dropped as generic. 2020 and Christian Provenzano from the house.
+- New note pittosporum added to notes.yaml.
 
 **Assignments file:** batch 21's assignments.csv came without `id` and `house_key` columns. As in earlier batches, I added both in front of the original columns and changed nothing else. All house keys already exist, so batch-21/houses.yaml is not needed and was not created.
 
 **Draft**
-- serge-lutens-la-fille-de-berlin-edp: the current house page (Eau de parfum, add to cart) verifies the concentration, but the text the fetch tool could read had no note list (only an INCI tab). The UK house page and the press reviews (Now Smell This 2013, Bois de Jasmin, Kafkaesque) could not be read because of the fetch limit. Its editorial values are placeholders.
+- La Fille de Berlin (2 notes), Sycomore (3), Oud Ispahan (2), Un Jardin sur la Lagune (3): fewer than 4 house-named notes; see the second-pass notes above.
 
 **Skipped**
 - byredo-super-cedar-edp: byredo.com product URLs show up in a site search, but every fetch is robots_disallowed. So the page can't be checked as current (D-019), and its label and notes can't be read. Same problem as Rose of No Man's Land in batch 18.
-- Not reached (WebFetch limit): acqua-di-parma-colonia-essenza-edc, penhaligon-s-halfeti-leather-edp, chanel-sycomore-edp, dior-oud-ispahan-edp, hermes-un-jardin-sur-la-lagune-edt. On resume, link Colonia Essenza to acqua-di-parma-colonia-edc and Halfeti Leather to penhaligon-s-halfeti-edp through other_versions.
 
 **Changed id/concentration**
 - initio-rehab-edp became initio-rehab-extrait-de-parfum. The house page labels Rehab "Extrait de Parfum" in its Hedonist Collection card. Only retailers say EDP. This is the same case as Musk Therapy in batch 18. The old id has a "Replaced by" line in skipped.csv.

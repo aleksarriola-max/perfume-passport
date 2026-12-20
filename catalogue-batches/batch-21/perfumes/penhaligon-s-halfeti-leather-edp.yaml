@@ -1,0 +1,75 @@
+id: penhaligon-s-halfeti-leather-edp
+house: penhaligon-s
+name: Halfeti Leather
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pen_hl
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - pen_hl
+perfumer:
+  value: Christian Provenzano
+  status: verified
+  sources:
+  - pen_hl
+other_versions:
+- penhaligon-s-halfeti-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &h
+    - pen_hl
+  - note: plum
+    status: verified
+    sources: *h
+  - note: leather
+    status: verified
+    sources: *h
+  - note: oud
+    status: verified
+    sources: *h
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_hl:
+    kind: official
+    title: Halfeti Leather Eau de Parfum 100 ml — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/halfeti-leather-eau-de-parfum-100ml--000000000065225963
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page (Eau de Parfum, 100 ml, in stock, add to bag) labels a pyramid of only three notes (top bergamot, heart plum, base leather). That is fewer than 4, so per D-011 all house-named notes form one unlayered list: those three plus oud from the description.'
+- 'Left out as generic: "incense" (key notes line) and "dried fruits" (description).'
+- 'The page says "Created: 2020" and names Christian Provenzano, so launch year and perfumer rest on the house alone (one official source counts).'
+- 'Halfeti Leather is a separate fragrance from Halfeti, linked through other_versions.'
