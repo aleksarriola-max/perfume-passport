@@ -1,0 +1,101 @@
+id: maison-margiela-replica-flower-market-edt
+house: maison-margiela
+name: Replica Flower Market
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: green leaf
+    display: Green Leaves Accord
+    status: verified
+    sources:
+    - h
+  - note: freesia
+    display: Freesia Accord
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine sambac
+    display: Sambac Jasmine Absolute
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Grandiflorum Jasmine Absolute
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rose from Grasse Absolute
+    status: verified
+    sources:
+    - h
+  - note: tuberose
+    display: Tuberose Absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: peach
+    display: Peach Accord
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood Essence
+    status: verified
+    sources:
+    - h
+  - note: oakmoss
+    display: Oak Moss Accord
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eau de Toilette Replica Flower Market (Maison Margiela, worldwide site)
+    url: https://www.maisonmargiela.com/wx/eau-de-toilette-replica-flower-market-8054370646469.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are the house's own Top / Middle / Base specification. Launch year and perfumer are not on the house page
+  and were not verified.
+- Only the worldwide (wx) page was readable; the US and Gulf listings fetched did not show Flower Market, so check
+  it is still current.

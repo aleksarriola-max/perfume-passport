@@ -1,0 +1,70 @@
+id: diptyque-eau-duelle-edt
+house: diptyque
+name: Eau Duelle
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - h
+  - note: cypriol
+    status: verified
+    sources:
+    - h
+  - note: calamus
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eau Duelle Eau de toilette 50ml (Diptyque, UK)
+    url: https://uk.diptyqueparis.com/en-uk/products/eau-toilette-eau-duelle-50ml-1
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Renamed from the placeholder id diptyque-fleur-de-peau-eau-de-toilette-intense: the perfume is Eau Duelle, and
+  the house label is Eau de toilette (not Eau de Parfum), so the id is diptyque-eau-duelle-edt.'
+- The house lists four notes with no top/heart/base labels. No launch year or perfumer on the page; not verified.

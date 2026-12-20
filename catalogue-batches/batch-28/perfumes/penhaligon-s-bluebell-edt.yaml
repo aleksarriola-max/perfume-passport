@@ -1,0 +1,59 @@
+id: penhaligon-s-bluebell-edt
+house: penhaligon-s
+name: Bluebell
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: hyacinth
+    status: verified
+    sources:
+    - h
+  - note: clove
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Bluebell Eau de Toilette 100ml (Penhaligon's, UK)
+    url: https://www.penhaligons.com/uk/en/p/bluebell-eau-de-toilette-100ml--000000000065223836
+    accessed: '2026-12-20'
+review_notes:
+- 'Draft: fewer than 4 verified notes (2).'
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house names hyacinth and clove; "citrus accord" is generic and not recorded. No layers, launch year or perfumer
+  on the page.

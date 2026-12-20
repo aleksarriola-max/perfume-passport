@@ -1,0 +1,102 @@
+id: amouage-lyric-man-edp
+house: amouage
+name: Lyric Man
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: lime
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: angelica
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: galbanum
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Lyric Man (Amouage)
+    url: https://amouage.com/products/lyric-man
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are the house's own top / heart / base lists. The house page is inconsistent between its layered list and
+  its separate Perfume Notes section for pine, nutmeg and saffron (each is placed in a different layer in the two
+  lists), so those three are left out rather than guess a layer; please re-check against the live page. Frankincense
+  is recorded as the existing note olibanum.
+- No launch year or perfumer on the house page; not verified.

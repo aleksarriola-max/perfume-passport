@@ -1,0 +1,68 @@
+id: kenzo-world-edp
+house: kenzo
+name: World
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: peony
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: ambroxan
+    display: Ambroxan
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: KENZO WORLD collection page (Kenzo Parfums)
+    url: https://www.kenzoparfums.com/fr/en/kenzo-world-2/
+    accessed: '2026-12-20'
+review_notes:
+- 'Draft: fewer than 4 verified notes (3).'
+- Editorial values are a curator draft for Aleks to overwrite.
+- The only readable house page is the KENZO WORLD collection page, which names peony, jasmine and Ambroxan for the
+  Eau de Parfum and gives no layers, launch year or perfumer. The individual Eau de Parfum product page returned
+  an error when fetched.
+- Press (Now Smell This, 16 Aug 2016) lists Francis Kurkdjian and red fruits, peony, jasmine, ambroxan; one press
+  source cannot verify a perfumer or year, so both stay not verified.

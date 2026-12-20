@@ -1,0 +1,95 @@
+id: frederic-malle-cologne-indelebile-edp
+house: frederic-malle
+name: Cologne Indélébile
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_ci
+  - kafka_ci
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - h
+  - nst_ci
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: rosemary
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: narcissus
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cologne Indélébile (Editions de Parfums Frédéric Malle, EU site)
+    url: https://m.fredericmalle.eu/product/19566/50272/cologne-indelebile/by-dominique-ropion
+    accessed: '2026-12-20'
+  nst_ci:
+    kind: press
+    title: Frédéric Malle Cologne Indélébile ~ new fragrance (Now Smell This, 17 Feb 2015)
+    url: https://nstperfume.com/2015/02/17/frederic-malle-cologne-indelebile-new-fragrance
+    accessed: '2026-12-20'
+  kafka_ci:
+    kind: press
+    title: Frederic Malle Cologne Indelebile (Kafkaesque, 15 May 2015)
+    url: https://kafkaesqueblog.com/tag/malle-cologne-indelebile/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house names in its note list and description; the page gives no layers.
+- 'Launch year 2015 rests on press announcements (Now Smell This 17 Feb 2015: debut April 2015; Kafkaesque blog
+  15 May 2015: latest Malle release). Perfumer Dominique Ropion is on the house page and in both articles.'

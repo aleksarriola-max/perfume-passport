@@ -1,0 +1,79 @@
+id: mugler-alien-man-edt
+house: mugler
+name: Alien Man
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: dill
+    status: verified
+    sources:
+    - h
+  - note: beechwood
+    display: Smoked Beechwood
+    status: verified
+    sources:
+    - h
+  - note: cashmeran
+    status: verified
+    sources:
+    - h
+  - note: leather
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    status: verified
+    sources:
+    - h
+  - note: amber
+    display: White Amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Alien Man Eau de Toilette (Mugler, Belgium)
+    url: https://www.mugler.com/fr_BE/parfum/parfums-homme/alien-man/alien-man/M020604061.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page names these materials with no top/heart/base labels, so the list is unlayered. The page also carries
+  text about the Alien Eau de Parfum (aniseed, apricot), which was not used. No launch year or perfumer on the page;
+  not verified.
+- White Amber is recorded as amber (display White Amber); the INCI list is ignored.

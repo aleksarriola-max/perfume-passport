@@ -1,0 +1,111 @@
+id: amouage-honour-woman-edp
+house: amouage
+name: Honour Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    display: Black Pepper
+    status: verified
+    sources:
+    - h
+  - note: rhubarb
+    display: Rhubarb Leaves
+    status: verified
+    sources:
+    - h
+  - note: coriander
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: tuberose
+    status: verified
+    sources:
+    - h
+  - note: gardenia
+    status: verified
+    sources:
+    - h
+  - note: lily of the valley
+    status: verified
+    sources:
+    - h
+  - note: carnation
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: opoponax
+    status: verified
+    sources:
+    - h
+  - note: leather
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Honour Woman 100ml (Amouage)
+    url: https://amouage.com/products/honour-woman-100ml
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers are the house''s own top / heart / base lists. The house page is inconsistent with itself: the layered
+  list says "Pepper" and "Rhubarb Leaves" in the top and vetiver in the base, while the separate Perfume Notes section
+  says Black Pepper and Rhubarb and omits vetiver. Black Pepper and vetiver are kept; please re-check.'
+- Frankincense is recorded as the existing note olibanum. No launch year or perfumer on the house page; not verified.

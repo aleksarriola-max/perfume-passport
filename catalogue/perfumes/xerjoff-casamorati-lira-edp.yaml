@@ -1,0 +1,94 @@
+id: xerjoff-casamorati-lira-edp
+house: xerjoff
+name: Casamorati Lira
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    display: Blood Orange
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    display: Lavender Flowers
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cinnamon
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  base:
+  - note: caramel
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Lira, Casamorati collection (Xerjoff)
+    url: https://xerjoff.com/28-lira
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are the house's own top / heart / base specification. The house page is titled Lira in the Casamorati line;
+  the name Casamorati Lira follows the assignment. The page says it is based on a Casamorati perfume of the late
+  1800s but gives no launch year for this product, and names no perfumer.

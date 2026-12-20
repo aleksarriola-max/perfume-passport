@@ -1,0 +1,81 @@
+id: penhaligon-s-endymion-eau-de-cologne
+house: penhaligon-s
+name: Endymion
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavandin
+    status: verified
+    sources:
+    - h
+  - note: coffee
+    display: Coffee Accord
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: suede
+    status: verified
+    sources:
+    - h
+  - note: geranium
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Endymion Eau de Cologne 100ml (Penhaligon's, UK)
+    url: https://www.penhaligons.com/uk/en/p/endymion-eau-de-cologne-100ml--000000000065223841
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Renamed from "Endymion" Cologne: the house label is Eau de Cologne (list value Eau de Cologne). The Endymion
+  Concentré is a separate product.'
+- Key notes are lavandin, coffee accord and cedarwood; bergamot, suede, coffee and geranium come from the house
+  description. No layers. A listing card on the US site showed a different short list for Endymion, so double-check
+  the notes against the live page.

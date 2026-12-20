@@ -1,0 +1,101 @@
+id: maison-margiela-replica-coffee-break-edt
+house: maison-margiela
+name: Replica Coffee Break
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coffee
+    display: Coffee Accord
+    status: verified
+    sources:
+    - h
+  - note: apple
+    display: Red Apple Accord
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    display: Lemon Essence
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: lavender
+    display: Lavender Essence
+    status: verified
+    sources:
+    - h
+  - note: spearmint
+    display: Spearmint Essence
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    display: Orange Flower Absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: whipped cream
+    display: Milk Mousse Accord
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    display: Sandalwood Essence
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood Essence
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - cosy
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Replica Coffee Break eau de toilette (Maison Margiela, US)
+    url: https://www.maisonmargiela.com/en-us/replica-coffee-break-eau-de-toilette-S33YX0075S11917961.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are the house's own Top / Middle / Base specification. Launch year and perfumer are not on the house page
+  and were not verified.
+- '"Milk Mousse Accord" is recorded under the existing note whipped cream, the nearest vocabulary note for a milky
+  mousse; revisit if you prefer a separate note.'

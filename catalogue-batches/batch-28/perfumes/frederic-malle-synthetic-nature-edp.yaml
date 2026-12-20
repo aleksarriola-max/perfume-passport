@@ -1,0 +1,106 @@
+id: frederic-malle-synthetic-nature-edp
+house: frederic-malle
+name: Synthetic Nature
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - nst_sj
+  - tatler_sj
+perfumer:
+  value: Anne Flipo
+  status: verified
+  sources:
+  - h
+  - nst_sj
+notes:
+  basis: unlayered
+  unlayered:
+  - note: basil
+    status: verified
+    sources:
+    - h
+  - note: lily of the valley
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - h
+  - note: hyacinth
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant
+    status: verified
+    sources:
+    - h
+  - note: styrallyl acetate
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Synthetic Nature (Editions de Parfums Frédéric Malle, US site)
+    url: https://www.fredericmalle.com/synthetic-jungle-perfume
+    accessed: '2026-12-20'
+  nst_sj:
+    kind: press
+    title: Frédéric Malle Synthetic Jungle ~ new fragrance (Now Smell This, 17 Aug 2021)
+    url: https://nstperfume.com/2021/08/17/frederic-malle-synthetic-jungle-new-fragrance
+    accessed: '2026-12-20'
+  tatler_sj:
+    kind: press
+    title: 'Synthetic Jungle: Frédéric Malle and Anne Flipo (Tatler Asia, 1 Sep 2021)'
+    url: https://www.tatlerasia.com/style/beauty/synthetic-jungle-frederic-malle-anne-flipo
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Renamed from "Synthetic Jungle": the house page (URL still synthetic-jungle-perfume) is titled Synthetic Nature;
+  2021 press (Now Smell This, Tatler Asia) calls it Synthetic Jungle. Treated as the same perfume. Check the rename
+  is not a reformulation.'
+- The first four notes are the house key notes; ylang-ylang, hyacinth, blackcurrant and styrallyl acetate are named
+  in its description. The page gives no layers; its ingredient list (oakmoss etc.) is ignored.
+- Launch year 2021 from Now Smell This (17 Aug 2021) and Tatler Asia (1 Sep 2021), both calling it new; neither
+  states a launch date, so check.
