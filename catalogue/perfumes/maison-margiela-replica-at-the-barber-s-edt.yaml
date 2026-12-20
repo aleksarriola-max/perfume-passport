@@ -68,3 +68,15 @@ review_notes:
 - The house lists four notes with no top/middle/base labels, so the list is unlayered. Launch year and perfumer
   are not on the house page and were not verified.
 - The US listing page fetched did not show this perfume although its own page loaded; check it is still current.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2f0e8"
+  juice: "#e2dcb4"
+  cap: "cylinder"
+  cap_colour: "#f0efec"
+  accent: "#b8bcc2"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f2f0ea"
+  source: "h"
