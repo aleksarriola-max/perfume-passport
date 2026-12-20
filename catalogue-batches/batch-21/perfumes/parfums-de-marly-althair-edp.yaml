@@ -1,0 +1,101 @@
+id: parfums-de-marly-althair-edp
+house: parfums-de-marly
+name: Althaïr
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pdm_althair
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - nst_althair_2023
+  - beautypackaging_althair_2023
+perfumer:
+  status: not_verified
+  sources:
+  - nst_althair_2023
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &h
+    - pdm_althair
+  - note: mandarin
+    status: verified
+    sources: *h
+  - note: elemi
+    status: verified
+    sources: *h
+  heart:
+  - note: orange blossom
+    status: verified
+    sources: *h
+  - note: cinnamon
+    status: verified
+    sources: *h
+  - note: cardamom
+    status: verified
+    sources: *h
+  base:
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources: *h
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources: *h
+  - note: praline
+    status: verified
+    sources: *h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_althair:
+    kind: official
+    title: Althaïr Eau de Parfum — Parfums de Marly Official Website
+    url: https://parfums-de-marly.com/products/althair
+    accessed: '2026-12-16'
+  nst_althair_2023:
+    kind: press
+    title: Parfums de Marly Althaïr ~ new fragrance (Now Smell This, 29 Aug 2023)
+    url: https://nstperfume.com/2023/08/29/parfums-de-marly-althair-new-fragrance
+    accessed: '2026-12-16'
+  beautypackaging_althair_2023:
+    kind: press
+    title: Parfums de Marly launches Althaïr (Beauty Packaging, 28 Sep 2023)
+    url: https://www.beautypackaging.com/contents/view_breaking-news/2023-09-28/parfums-de-marley-launches-althair/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page (Eau de Parfum, 75 and 125 ml, add to cart for 125 ml; some sizes shown sold out) labels top, heart and base, so basis is published. The fetch tool served a stored copy dated 2026-12-16.'
+- 'Launch year 2023 from two press sources that both report it as launched (Aug and Sep 2023).'
+- 'Perfumer not verified: Now Smell This credits Hamid Merati-Kashani and Ilias Ermenidis, a single source; the house page names only the founder.'

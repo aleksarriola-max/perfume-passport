@@ -1,0 +1,50 @@
+id: serge-lutens-la-fille-de-berlin-edp
+house: serge-lutens
+name: La Fille de Berlin
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sl_fille_de_berlin
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl_fille_de_berlin:
+    kind: official
+    title: La fille de Berlin Eau de parfum — Serge Lutens
+    url: https://sergelutens.com/products/la-fille-de-berlin-eau-de-parfum-spray
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: no verified notes. The current house page (Eau de parfum, 50 and 100 ml, add to cart) shows no note list in the text the fetch tool could read, only an ingredients (INCI) tab, which is ignored. With no notes read, the editorial values are only a rough placeholder, not based on any source, and should be redone once notes are in.'
+- 'Not finished: the UK house page and the press reviews found (Now Smell This, 28 Feb 2013; Bois de Jasmin; Kafkaesque, Feb 2013) could not be read because the fetch tool hit its usage limit mid-batch. Reading those should give the notes, launch year and perfumer; then this file can go live.'

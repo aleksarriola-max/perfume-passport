@@ -1,0 +1,77 @@
+id: creed-millesime-imperial-edp
+house: creed
+name: Millésime Impérial
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_mi
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &h
+    - creed_mi
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources: *h
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources: *h
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *h
+  - note: musk
+    status: verified
+    sources: *h
+  - note: sandalwood
+    status: verified
+    sources: *h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_mi:
+    kind: official
+    title: Millésime Impérial — Creed Boutique
+    url: https://www.creedboutique.com/products/millesime-imperial
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page (Eau de Parfum, 50 to 980 ml, add to cart) labels head, heart and base notes; head is taken as top, so basis is published.'
+- 'Excluded: the head line reads "Blackcurrant & Violet Leaves", which could mean blackcurrant (fruit) or blackcurrant leaves, so blackcurrant is left out rather than guessed. The heart''s "Salty Marine Accord" is left out as a generic accord with no named material.'
+- 'Launch year and perfumer not verified: the house page gives neither, the one press article found (Esquire Australia) was blocked, and the other results were retailers or Parfumo.'

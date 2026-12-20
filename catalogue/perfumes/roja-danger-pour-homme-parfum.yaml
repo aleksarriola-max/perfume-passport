@@ -1,0 +1,137 @@
+id: roja-danger-pour-homme-parfum
+house: roja
+name: Danger Pour Homme
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - roja_dph_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: bergamot
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: lavender
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: tarragon
+    status: verified
+    sources:
+    - roja_dph_parfum
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: jasmine
+    display: Jasmin de Grasse
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: violet
+    status: verified
+    sources:
+    - roja_dph_parfum
+  base:
+  - note: rhubarb
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: galbanum
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: clove
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: cumin
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: patchouli
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: oakmoss
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: vetiver
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: vanilla
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: tonka bean
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: leather
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: ambergris
+    status: verified
+    sources:
+    - roja_dph_parfum
+  - note: musk
+    status: verified
+    sources:
+    - roja_dph_parfum
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_dph_parfum:
+    kind: official
+    title: Danger Pour Homme Parfum 50ml — Roja Parfums
+    url: https://rojaparfums.com/collections/sensual/products/danger-homme
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house page sells Danger Pour Homme as Parfum, 50 ml, with add to cart. It also says 0 left in stock and was served as an undated stored copy. The house also has a separate Danger Pour Homme Eau de Parfum page (rojaparfums.com/products/danger-edp). That one is not in the catalogue and would be its own passport (D-020).'
+- 'Pyramid as labelled on the house page. "Wood notes" in the base is generic and left out. Jasmin de Grasse is recorded as jasmine.'
+- 'Launch year and perfumer not verified. The house page quotes Roja Dove in its perfumer''s insight but doesn''t credit the composition. A Kafkaesque review (10 Apr 2014) came up in search, but the fetch tool hit its usage limit before it could be read.'

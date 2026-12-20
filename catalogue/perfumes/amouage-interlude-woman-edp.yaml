@@ -1,7 +1,7 @@
 id: amouage-interlude-woman-edp
 house: amouage
 name: Interlude Woman
-live: true
+live: false
 concentration:
   value: Eau de Parfum
   status: verified
@@ -134,3 +134,4 @@ review_notes:
 - 'The 100 ml size showed as sold out or unavailable, but the page is a current product page with no discontinued wording.'
 - 'Launch year 2012 and perfumer Karine Vinchon Spehner (of Robertet): Now Smell This (23 Jun 2012) announces the launch, and CaFleureBon (27 Jun 2012) gives September 2012 availability in North America. Both credit her (CaFleureBon spells it "Karin Vichon Spehner"). The catalogue credits Pierre Negrin for Interlude Man, a separate perfume.'
 - 'Interlude Man (amouage-interlude-man-edp) is a companion launch, not another version of this perfume, so it is not linked in other_versions.'
+- 'Refresh 05 (2026-12-16), D-019: set to draft because no current official page could be confirmed. The house URL was reported to redirect to the Amouage homepage. Live fetches of the global, en-us and en-ae Interlude collection pages failed, and the en-ae all-products listing (stored copy, 28 Nov 2026) does not show Interlude Woman. The fetch tool still served stored copies of the en-ae (16 Dec) and en-kw (15 Dec) product pages, both marking the 100 ml as sold out or unavailable, but a stored copy cannot show whether the live URL now redirects. If Aleks sees a live product page in a browser, set live back to true; the notes and sources are unchanged.'

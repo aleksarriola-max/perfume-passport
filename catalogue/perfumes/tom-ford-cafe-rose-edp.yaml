@@ -1,0 +1,98 @@
+id: tom-ford-cafe-rose-edp
+house: tom-ford
+name: Café Rose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_cafe_rose
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - nst_jardin_noir_2012
+  - bdj_cafe_rose_2012
+perfumer:
+  status: not_verified
+  sources:
+  - bdj_cafe_rose_2012
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Rose Essence and Rose Absolute
+    status: verified
+    sources: &h
+    - tf_cafe_rose
+  - note: ylang-ylang
+    display: Ylang Ylang Comoros Orpur
+    status: verified
+    sources: *h
+  - note: coffee
+    display: Coffee CO2 Extraction
+    status: verified
+    sources: *h
+  - note: coriander
+    display: Coriander Orpur
+    status: verified
+    sources: *h
+  - note: cardamom
+    display: Cardamom Accord
+    status: verified
+    sources: *h
+  - note: patchouli
+    display: Patchouli Indonesia Orpur
+    status: verified
+    sources: *h
+  - note: sandalwood
+    display: Sandalwood Accord
+    status: verified
+    sources: *h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_cafe_rose:
+    kind: official
+    title: Café Rose Eau de Parfum — Tom Ford Beauty
+    url: https://www.tomfordbeauty.com/product/cafe-rose-eau-de-parfum
+    accessed: '2026-12-16'
+  nst_jardin_noir_2012:
+    kind: press
+    title: Tom Ford Jardin Noir ~ new fragrances (Now Smell This, 28 Aug 2012)
+    url: https://nstperfume.com/2012/08/28/tom-ford-jardin-noir-new-fragrances
+    accessed: '2026-12-16'
+  bdj_cafe_rose_2012:
+    kind: press
+    title: Tom Ford Jardin Noir Café Rose perfume review (Bois de Jasmin, 10 Dec 2012)
+    url: https://boisdejasmin.com/2012/12/tom-ford-jardin-noir-cafe-rose-perfume-review.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page (Eau de Parfum, four sizes, add to bag) lists key notes without layers: rose essence, rose absolute, ylang ylang, coffee, coriander and patchouli. Its description also names cardamom and sandalwood accords, recorded with the "accord" word in display. Both roses are one note (rose). "Incense resin" is left out: it names no specific material.'
+- 'Launch year 2012: Now Smell This (Aug 2012) reports the Jardin Noir collection, including Café Rose, as available now; Bois de Jasmin (Dec 2012) files it under 2012 launches.'
+- 'Perfumer not verified: Bois de Jasmin credits Antoine Lie, a single source; the house names no perfumer.'

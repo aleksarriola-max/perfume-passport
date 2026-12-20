@@ -1,0 +1,129 @@
+id: amouage-jubilation-25-woman-edp
+house: amouage
+name: Jubilation 25 Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - amouage_j25w
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+  - nst_j25_2008
+  - kafka_j25_2012
+perfumer:
+  value: Lucas Sieuzac
+  status: verified
+  sources:
+  - nst_j25_2008
+  - kafka_j25_2012
+notes:
+  basis: published
+  top:
+  - note: tarragon
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: rose
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: lemon
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: ylang-ylang
+    display: Ylang-ylang
+    status: verified
+    sources:
+    - amouage_j25w
+  heart:
+  - note: davana
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: labdanum
+    display: Labdanum Ciste
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: rose
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - amouage_j25w
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: musk
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: vetiver
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: myrrh
+    status: verified
+    sources:
+    - amouage_j25w
+  - note: patchouli
+    status: verified
+    sources:
+    - amouage_j25w
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_j25w:
+    kind: official
+    title: Jubilation 25 Woman 100ml — Amouage
+    url: https://amouage.com/products/jubilation-25-woman
+    accessed: '2026-12-16'
+  nst_j25_2008:
+    kind: press
+    title: Amouage Jubilation 25 ~ perfume review — Now Smell This (21 Aug 2008)
+    url: https://nstperfume.com/2008/08/21/amouage-jubilation-25-perfume-review/
+    accessed: '2026-12-16'
+  kafka_j25_2012:
+    kind: press
+    title: 'Perfume Review – Amouage Jubilation 25: Scheherazade & Seduction — Kafkaesque (29 Dec 2012)'
+    url: https://kafkaesqueblog.com/2012/12/29/perfume-review-amouage-jubilation-25-scheherazade-seduction/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration changed from the assignment (rule 6): the assignment asked for an Extrait de Parfum, but no current Amouage page for a Jubilation 25 extrait was found. The current house page sells Jubilation 25 Woman as EDP (23% oil, 100 ml, variant marked sold out or unavailable, no discontinued wording). Now Smell This and Kafkaesque both review it as an eau de parfum. So the EDP is written, under the house''s name Jubilation 25 Woman, with the id suffix changed to -edp.'
+- Pyramid as labelled on the house page. Rose is listed in both top and heart by the house and is kept in both. Labdanum ciste is recorded as labdanum and frankincense as olibanum.
+- 'Launch year 2007 (the house''s 25th anniversary) and perfumer Lucas Sieuzac: Now Smell This (2008) and Kafkaesque (2012).'
+- 'Jubilation XXV (amouage-jubilation-xxv-edp) is the companion men''s perfume from the same anniversary launch, a different composition, so it is not linked in other_versions.'

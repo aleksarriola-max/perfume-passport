@@ -6,7 +6,7 @@ concentration:
   value: Eau de Parfum
   status: verified
   sources:
-  - ll_g10
+  - ll_g10_refill
 launch_year:
   status: not_verified
   sources:
@@ -22,6 +22,7 @@ notes:
     display: Gaiac Wood
     status: verified
     sources: &h
+    - ll_g10_refill
     - ll_g10
     - ll_g10_about
   - note: musk
@@ -61,9 +62,14 @@ sillage:
 image:
   status: placeholder
 sources:
+  ll_g10_refill:
+    kind: official
+    title: GAIAC 10 Eau de Parfum Refill 50ml — Le Labo (French-language page)
+    url: https://www.lelabofragrances.com/fr/refills/city-exclusive-collection/gaiac-10/50-ml.html
+    accessed: '2026-12-16'
   ll_g10:
     kind: official
-    title: GAIAC 10 Eau de Parfum — Le Labo
+    title: GAIAC 10 | Tokyo City Exclusive — Le Labo (editorial page)
     url: https://www.lelabofragrances.com/gaiac-10-135.html
     accessed: '2026-12-16'
   ll_g10_about:
@@ -78,6 +84,7 @@ sources:
     accessed: '2026-12-16'
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
-- 'Concentration: the house product page is titled "GAIAC 10 Eau de Parfum" (as are its French and EU versions; the EU URL ends in /eau-de-parfum), though the page body names no concentration. This is how the other Le Labo passports were verified. Now Smell This (2008) called the launch version a perfume extract, so the label may have changed. It is a Tokyo city exclusive, sold in Tokyo all year and elsewhere and online in August and September, with refills all year.'
+- 'Concentration: the current house product page is the refill page (ll_g10_refill, French-language page, 50 ml with format and quantity selectors), titled "GAIAC 10 Eau De Parfum Refill". The former product URL (ll_g10) now shows an editorial Tokyo City Exclusive page with no concentration label, so it backs only the notes. Now Smell This (2008) called the launch version a perfume extract, so the label may have changed. It is a Tokyo city exclusive, sold in Tokyo all year and elsewhere and online in August and September, with refills all year.'
 - 'Notes are the materials the house names: gaiac wood, four musks (one note), cedar and olibanum. The about page (ll_g10_about) names the same materials. No layers.'
 - 'Launch year and perfumer not verified: Now Smell This (30 Sep 2008) announces it as a new Tokyo exclusive and credits Annick Menardo. It is a single source, and the house names no perfumer.'
+- 'Refresh 05 (2026-12-16): the old product URL now leads to an editorial page, so the concentration now rests on the current refill product page, which labels it Eau de Parfum and names the same materials (gaiac wood, cedar, olibanum, four musks). The editorial page and the EU page name the same four materials. Notes and concentration are unchanged, and the file stays live.'

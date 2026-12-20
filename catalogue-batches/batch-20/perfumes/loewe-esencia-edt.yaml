@@ -1,0 +1,74 @@
+id: loewe-esencia-edt
+house: loewe
+name: Esencia
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - loewe_esencia_my
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vetiver
+    status: verified
+    sources:
+    - loewe_esencia_my
+    - loewe_esencia_us
+  - note: lavender
+    status: verified
+    sources:
+    - loewe_esencia_my
+    - loewe_esencia_us
+  - note: tarragon
+    status: verified
+    sources:
+    - loewe_esencia_my
+    - loewe_esencia_us
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  loewe_esencia_my:
+    kind: official
+    title: LOEWE Esencia Eau de Toilette 100ml — LOEWE Perfumes (Malaysia)
+    url: https://www.perfumesloewe.com/int/en_MY/fragrances/loewe-esencia/loewe-esencia-edt-100ml-LW70157.html
+    accessed: '2026-12-16'
+  loewe_esencia_us:
+    kind: official
+    title: LOEWE Esencia Eau de Toilette 50ml — LOEWE Perfumes (US)
+    url: https://www.perfumesloewe.com/int/en_US/men/loewe-esencia/loewe-esencia-edt-REBEsenciaEDT.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the current house pages (Malaysia and US, Eau de Toilette, 50 to 200 ml, add to basket) name only three notes, vetiver, lavender and tarragon, with no layers. No press or reference source with a fuller list was found within the lookup budget, and retailers and banned databases were not used, so it has 3 notes, under the minimum of 4.'
+- 'Launch year and perfumer not verified: the house pages give neither. Retailer copy (Selfridges) says 1988, which does not count.'
+- The INCI list on the US page is ignored (ruling 2).

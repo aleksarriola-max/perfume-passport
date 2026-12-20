@@ -1,0 +1,113 @@
+id: ormonde-jayne-ormonde-woman-edp
+house: ormonde-jayne
+name: Ormonde Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - oj_ow
+launch_year:
+  value: 2002
+  status: verified
+  sources:
+  - kafka_ow_2013
+  - cfb_ow_2017
+perfumer:
+  status: not_verified
+  sources:
+  - cfb_ow_2017
+  - kafka_ow_2013
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - oj_ow
+  - note: coriander
+    status: verified
+    sources:
+    - oj_ow
+  heart:
+  - note: hemlock
+    display: Black Hemlock
+    status: verified
+    sources:
+    - oj_ow
+  - note: violet
+    status: verified
+    sources:
+    - oj_ow
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - oj_ow
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - oj_ow
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - oj_ow
+  - note: amber
+    status: verified
+    sources:
+    - oj_ow
+  - note: sandalwood
+    status: verified
+    sources:
+    - oj_ow
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  oj_ow:
+    kind: official
+    title: Ormonde Woman Eau de Parfum — Ormonde Jayne (US)
+    url: https://ormondejayne.com/en-us/products/ormonde-woman
+    accessed: '2026-12-16'
+  kafka_ow_2013:
+    kind: press
+    title: 'Perfume Review – Ormonde Woman by Ormonde Jayne: The Dream Landscape — Kafkaesque (22 Jan 2013)'
+    url: https://kafkaesqueblog.com/2013/01/22/perfume-review-ormonde-woman-by-ormonde-jayne-the-dream-landscape/
+    accessed: '2026-12-16'
+  cfb_ow_2017:
+    kind: press
+    title: 'Perfumes Revisited: Ormonde Jayne Woman (Geza Schoen and Linda Pilkington) 2002 — CaFleureBon (18 Oct 2017)'
+    url: https://cafleurebon.com/perfumes-revisited-ormonde-jayne-woman-geza-schoen-and-linda-pilkington-2002-fragrance-review-into-the-woods-draw/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The current house page is headed Eau de Parfum (88 ml, 4 x 10 ml and 10 ml, all sold out, no discontinued wording). Its copy also calls the juice "new parfum strength", so please check whether the house now means a stronger EDP or a relabelled Parfum. The heading is used. Kafkaesque (2013) lists an EDP and a perfume extract.'
+- 'Pyramid as labelled by the house as head, heart and soul (soul read as base): head cardamom, coriander and grass oil; heart black hemlock, violet and jasmine absolute; soul vetiver, cedar wood, amber and sandalwood. "Grass oil" doesn''t say which grass and is left out rather than guessed.'
+- 'Launch year 2002: Kafkaesque (2013) and CaFleureBon (2017). Perfumer not verified: CaFleureBon''s title credits Geza Schoen and Linda Pilkington, while Kafkaesque names only founder Linda Pilkington as the brand''s nose. The joint credit has only one source.'
+- 'New vocabulary: hemlock (batch-20/notes.yaml).'

@@ -53,6 +53,7 @@ cashmeran:           {family: woody, layer_habit: base, primary: woody, secondar
 caviar lime:         {family: citrus, layer_habit: top, primary: citrus, secondary: fresh}
 cedar:              {family: woody,     layer_habit: base,  primary: woody}
 celery seed:         {family: aromatic, layer_habit: heart, primary: green, secondary: spicy}
+chamomile:           {family: aromatic, layer_habit: top, primary: aromatic, secondary: fruity}
 champaca:            {family: floral, layer_habit: heart, primary: floral, secondary: fruity}
 cherry blossom:      {family: floral, layer_habit: top, primary: floral, secondary: powdery}
 cherry:              {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
@@ -105,6 +106,7 @@ hay:                 {family: green, layer_habit: heart, primary: aromatic, seco
 hazelnut:            {family: gourmand, layer_habit: top, primary: sweet, secondary: woody}
 hedione:            {family: floral,    layer_habit: heart, primary: floral,   secondary: fresh}
 heliotrope:          {family: floral, layer_habit: heart, primary: powdery, secondary: sweet}
+hemlock:             {family: green, layer_habit: heart, primary: green, secondary: woody}
 hibiscus:            {family: floral, layer_habit: heart, primary: floral, secondary: fruity}
 honey:               {family: gourmand, layer_habit: heart, primary: sweet, secondary: amber}
 honeysuckle:         {family: floral, layer_habit: top, primary: floral, secondary: sweet}
@@ -116,6 +118,7 @@ jasmine sambac:     {family: floral,    layer_habit: heart, primary: floral}
 jasmine:            {family: floral,    layer_habit: heart, primary: floral}
 jonquil:             {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 juniper:             {family: aromatic, layer_habit: top, primary: aromatic, secondary: fresh}
+kalamansi:           {family: citrus, layer_habit: top, primary: citrus, secondary: fresh}
 karo karounde:       {family: floral, layer_habit: heart, primary: floral, secondary: green}
 kingwood:            {family: woody, layer_habit: base, primary: woody}
 kiwi:                {family: fruity, layer_habit: top, primary: fruity, secondary: fresh}
@@ -142,6 +145,7 @@ mango:               {family: fruity, layer_habit: top, primary: fruity, seconda
 maninka:             {family: fruity, layer_habit: heart, primary: fruity, secondary: sweet}
 marigold:            {family: floral, layer_habit: heart, primary: floral, secondary: green}
 marshmallow:         {family: gourmand, layer_habit: base, primary: sweet, secondary: powdery}
+mate:                {family: green, layer_habit: heart, primary: green, secondary: aromatic}
 melon:               {family: fruity, layer_habit: top, primary: fruity, secondary: aquatic}
 mimosa:              {family: floral, layer_habit: base, primary: powdery, secondary: floral}
 mint:               {family: aromatic,  layer_habit: top,   primary: aromatic, secondary: fresh}
@@ -221,11 +225,13 @@ tiare:               {family: floral, layer_habit: heart, primary: floral, secon
 tiramisu:            {family: gourmand, layer_habit: heart, primary: sweet}
 tobacco:             {family: amber, layer_habit: base, primary: smoky, secondary: sweet}
 toffee:              {family: gourmand, layer_habit: base, primary: sweet}
+tolu balsam:         {family: amber, layer_habit: base, primary: amber, secondary: sweet}
 tonka bean:         {family: gourmand,  layer_habit: base,  primary: sweet,    secondary: powdery}
 treemoss:            {family: green, layer_habit: base, primary: green, secondary: woody}
 truffle:             {family: gourmand, layer_habit: heart, primary: woody, secondary: musky}
 tuberose:            {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 turkish delight:     {family: gourmand, layer_habit: base, primary: sweet, secondary: floral}
+turmeric:            {family: spicy, layer_habit: heart, primary: spicy, secondary: woody}
 vanilla:            {family: gourmand,  layer_habit: base,  primary: sweet,    secondary: amber}
 verbena:             {family: aromatic, layer_habit: heart, primary: citrus, secondary: aromatic}
 vetiver:             {family: woody, layer_habit: base, primary: woody, secondary: smoky}

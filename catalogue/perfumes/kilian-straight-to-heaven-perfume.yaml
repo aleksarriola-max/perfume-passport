@@ -1,0 +1,85 @@
+id: kilian-straight-to-heaven-perfume
+house: kilian
+name: Straight to Heaven
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - kilian_sth
+launch_year:
+  status: not_verified
+  sources:
+  - nst_oeuvre_noire_2007
+perfumer:
+  value: Sidonie Lancesseur
+  status: verified
+  sources:
+  - kilian_sth
+  - nst_oeuvre_noire_2007
+notes:
+  basis: published
+  top:
+  - note: rum
+    status: verified
+    sources: &h
+    - kilian_sth
+  - note: nutmeg
+    status: verified
+    sources: *h
+  heart:
+  - note: patchouli
+    status: verified
+    sources: *h
+  base:
+  - note: vanilla
+    status: verified
+    sources: *h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_sth:
+    kind: official
+    title: Straight to Heaven, white cristal (The Cellars) — Kilian Paris
+    url: https://www.bykilian.com/product/19797/50772/perfume/straight-to-heaven-white-cristal/the-cellars
+    accessed: '2026-12-16'
+  nst_oeuvre_noire_2007:
+    kind: press
+    title: By Kilian L'Oeuvre Noire (The Black Masterpiece) ~ new fragrances (Now Smell This, 5 Aug 2007)
+    url: https://nstperfume.com/2007/08/05/by-kilian-loeuvre-noire-the-black-masterpiece-new-fragrances/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page "Straight to Heaven, white cristal" (The Cellars; 50 and 100 ml, carafe and refill; add to bag) calls the product only "perfume", so the concentration is Perfume (D-017). Retailers call it Eau de Parfum; not used. The house subtitle "white cristal" is left out of the name, as with the other Kilian passports.'
+- 'Notes: the house labels top (rum, nutmeg), heart (patchouli) and base (vanilla, cedarwood), so basis is published.'
+- 'Perfumer Sidonie Lancesseur: named on the house page and by Now Smell This (2007).'
+- 'Launch year not verified: Now Smell This (Aug 2007) says the L''Oeuvre Noire line, including Straight to Heaven, would debut in September 2007 in France and October in the US. That is a single, pre-launch source.'
+- 'Straight to Heaven Extreme (2017) is a separate product and would be its own passport.'

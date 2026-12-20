@@ -1,0 +1,80 @@
+id: initio-rehab-extrait-de-parfum
+house: initio
+name: Rehab
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - initio_rehab
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &h
+    - initio_rehab
+  - note: lavender
+    status: verified
+    sources: *h
+  - note: black pepper
+    status: verified
+    sources: *h
+  - note: hedione
+    status: verified
+    sources: *h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *h
+  - note: patchouli
+    status: verified
+    sources: *h
+  - note: sandalwood
+    status: verified
+    sources: *h
+  - note: musk
+    status: verified
+    sources: *h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  initio_rehab:
+    kind: official
+    title: REHAB — Initio Parfums Privés
+    url: https://initioparfums.com/products/rehab
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the house label "Extrait de Parfum": the current house page (90 ml, add to cart) labels Rehab so in its Hedonist Collection card, while the product block itself gives no concentration. The assignment said Eau de Parfum, which only retailers use, so the id suffix is -extrait-de-parfum, as for Musk Therapy.'
+- 'Notes are the seven main notes the house lists plus black pepper from its description. No layers, so unlayered. "A hint of spice" is generic and is not a note.'
+- 'Launch year and perfumer not verified: the house names neither, and a search found only retailers, Parfumo and party coverage with no launch facts.'

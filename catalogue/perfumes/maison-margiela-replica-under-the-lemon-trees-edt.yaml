@@ -1,0 +1,108 @@
+id: maison-margiela-replica-under-the-lemon-trees-edt
+house: maison-margiela
+name: Replica Under the Lemon Trees
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mm_lemon_trees
+launch_year:
+  status: not_verified
+  sources:
+  - nst_lemon_trees_2018
+  - pf_lemon_trees_2019
+perfumer:
+  status: not_verified
+  sources:
+  - pf_lemon_trees_2019
+notes:
+  basis: published
+  top:
+  - note: kalamansi
+    display: Kalamansi Lime Accord
+    status: verified
+    sources: &h
+    - mm_lemon_trees
+  - note: petitgrain
+    display: Petit Grain Essence
+    status: verified
+    sources: *h
+  - note: cardamom
+    display: Cardamom Essence
+    status: verified
+    sources: *h
+  heart:
+  - note: coriander
+    display: Coriander Essence
+    status: verified
+    sources: *h
+  - note: mate
+    display: Mate Absolute
+    status: verified
+    sources: *h
+  - note: tea
+    display: Green Tea Extract
+    status: verified
+    sources: *h
+  base:
+  - note: cedar
+    display: Cedarwood Essence
+    status: verified
+    sources: *h
+  - note: cistus
+    display: Cistus Absolute
+    status: verified
+    sources: *h
+  - note: musk
+    display: Musks
+    status: verified
+    sources: *h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_lemon_trees:
+    kind: official
+    title: Replica Under the Lemon Trees eau de toilette — Maison Margiela
+    url: https://www.maisonmargiela.com/en-us/replica-under-the-lemon-trees-eau-de-toilette-S33YX0058S11720961.html
+    accessed: '2026-12-16'
+  nst_lemon_trees_2018:
+    kind: press
+    title: Maison Martin Margiela Under the Lemon Trees ~ new fragrance (Now Smell This, 5 Dec 2018)
+    url: https://nstperfume.com/2018/12/05/maison-martin-margiela-under-the-lemon-trees-new-fragrance
+    accessed: '2026-12-16'
+  pf_lemon_trees_2019:
+    kind: press
+    title: '"Under The Lemon Trees" with Maison Margiela''s latest scent (Perfumer & Flavorist, 13 Feb 2019)'
+    url: https://www.perfumerflavorist.com/fragrance/fine-fragrance/news/21882895/under-the-lemon-trees-with-maison-margielas-latest-scent
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page (Eau de Toilette, 100 ml, add to bag, marked preorder) labels top, middle and base notes; middle is taken as heart, so basis is published. The house also sells a 30 ml size on a separate page.'
+- 'Launch year not verified: Now Smell This (5 Dec 2018) reports it as launched and on pre-order at Barneys; Perfumer & Flavorist (13 Feb 2019) reports it as just released. The two point to different years (late-2018 pre-order, 2019 release), so no year is shown. NST also calls the Barneys bottle Eau de Parfum, against the house''s Eau de Toilette label; the house label is used.'
+- 'Perfumer not verified: Perfumer & Flavorist credits Violaine Collas (Mane), a single source.'
+- 'New vocabulary: kalamansi (the kalamansi lime, a citrus distinct from lime, so kept separate) and mate.'

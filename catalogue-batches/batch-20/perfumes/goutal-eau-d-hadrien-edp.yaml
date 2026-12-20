@@ -1,0 +1,99 @@
+id: goutal-eau-d-hadrien-edp
+house: goutal
+name: 'Eau d''Hadrien'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - goutal_hadrien
+launch_year:
+  value: 1981
+  status: verified
+  sources:
+  - goutal_hadrien
+perfumer:
+  value: Annick Goutal
+  status: verified
+  sources:
+  - goutal_hadrien
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Sicilian Lemon
+    status: verified
+    sources:
+    - goutal_hadrien
+  - note: citron
+    status: verified
+    sources:
+    - goutal_hadrien
+  - note: grapefruit
+    status: verified
+    sources:
+    - goutal_hadrien
+  - note: bergamot
+    status: verified
+    sources:
+    - goutal_hadrien
+  heart:
+  - note: mandarin
+    display: Green Mandarin from Italy
+    status: verified
+    sources:
+    - goutal_hadrien
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - goutal_hadrien
+  base:
+  - note: cypress
+    status: verified
+    sources:
+    - goutal_hadrien
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - goutal_hadrien
+  - note: musk
+    status: verified
+    sources:
+    - goutal_hadrien
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  goutal_hadrien:
+    kind: official
+    title: 'Eau d''Hadrien - Eau de Parfum — Goutal Paris (US)'
+    url: https://us.goutalparis.com/products/eau-dhadrien-w-refillable-eau-de-parfum
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled on the current US house page (EDP; 100, 50 and 30 ml): top Sicilian lemon, citron, grapefruit, bergamot; heart green mandarin from Italy, juniper berries; base cypress, ylang-ylang, musk. The fetch tool served an undated stored copy of the page.'
+- 'Launch year 1981 and the perfumer: the house page says Annick Goutal founded the house and created Eau d''Hadrien that year. It is the year of the original (rule 9); the page doesn''t say when the EDP concentration came. Co-credits from press weren''t checked within the lookup budget; the search turned up only retailers, Parfumo (banned) and an uncited reference page.'

@@ -1,0 +1,88 @@
+id: tamburins-chamo-perfume
+house: tamburins
+name: Chamo
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - tamburins_chamo
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: clary sage
+    display: Clary Sage
+    status: verified
+    sources:
+    - tamburins_chamo
+    - tamburins_chamo_th
+  - note: chamomile
+    status: verified
+    sources:
+    - tamburins_chamo
+    - tamburins_chamo_th
+  heart:
+  - note: cypriol
+    status: verified
+    sources:
+    - tamburins_chamo
+    - tamburins_chamo_th
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - tamburins_chamo
+    - tamburins_chamo_th
+  - note: musk
+    status: verified
+    sources:
+    - tamburins_chamo
+    - tamburins_chamo_th
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tamburins_chamo:
+    kind: official
+    title: TAMBURINS PERFUME CHAMO 50mL — Tamburins (English site)
+    url: https://tamburins.com/en/item/1662462471
+    accessed: '2026-12-16'
+  tamburins_chamo_th:
+    kind: official
+    title: TAMBURINS PERFUME CHAMO 50mL — Tamburins (Thailand site)
+    url: https://www.tamburins.com/th/item/12001964
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells it only as "PERFUME" (product title and category), with no EDP or EDT label, so the concentration is Perfume (D-017).'
+- 'Pyramid as labelled on both house pages: top clary sage and chamomile, middle water and cypriol, base amber, musk and blond wood. "Water" and "blond wood" name no material and are left out, leaving 5 notes in the labelled layers (D-011).'
+- 'Both house pages came back as undated stored copies. The English page shows the 50 ml at 149,000 won; neither shows discontinued wording.'
+- 'Launch year and perfumer not verified: the house names neither (it lists only the manufacturer, COSMAX), and no press source was looked up within the budget.'
+- 'New vocabulary: chamomile (batch-20/notes.yaml).'

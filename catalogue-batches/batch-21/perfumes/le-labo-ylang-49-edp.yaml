@@ -1,0 +1,96 @@
+id: le-labo-ylang-49-edp
+house: le-labo
+name: Ylang 49
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lelabo_ylang49
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - nst_ylang49_2013
+  - shrine_ylang49_2013
+perfumer:
+  value: Frank Voelkl
+  status: verified
+  sources:
+  - nst_ylang49_2013
+  - shrine_ylang49_2013
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gardenia
+    display: Pua Noa Noa (Tahitian Gardenia)
+    status: verified
+    sources: &h
+    - lelabo_ylang49
+  - note: ylang-ylang
+    status: verified
+    sources: *h
+  - note: patchouli
+    status: verified
+    sources: *h
+  - note: oakmoss
+    status: verified
+    sources: *h
+  - note: vetiver
+    status: verified
+    sources: *h
+  - note: sandalwood
+    status: verified
+    sources: *h
+  - note: benzoin
+    display: Benjoin
+    status: verified
+    sources: *h
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lelabo_ylang49:
+    kind: official
+    title: YLANG 49 Eau de Parfum — Le Labo
+    url: https://www.lelabofragrances.com/ylang-49-152.html
+    accessed: '2026-12-16'
+  nst_ylang49_2013:
+    kind: press
+    title: Le Labo Ylang 49 & Lys 41 ~ new fragrances — Now Smell This (28 May 2013)
+    url: https://nstperfume.com/2013/05/28/le-labo-ylang-49-lys-41-new-fragrances
+    accessed: '2026-12-16'
+  shrine_ylang49_2013:
+    kind: press
+    title: Le Labo Lys 41 and Ylang 49 — Perfume Shrine (13 May 2013)
+    url: https://perfumeshrine.blogspot.com/2013/05/le-labo-lys-41-and-ylang-49-new.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page "YLANG 49 Eau de Parfum" with a quantity selector and shipping options; the fetch tool did not report a plain add-to-cart button for the main product, so a reviewer may want to confirm it is on sale. The house site also lists Ylang 49 refills and travel tubes.'
+- 'Notes are the materials named in the house description, with no layers. Pua noa noa is the house''s name for Tahitian gardenia, recorded as gardenia; "benjoin" is benzoin.'
+- 'Launch year 2013 and perfumer Frank Voelkl from Now Smell This and Perfume Shrine (both May 2013, release June 2013).'

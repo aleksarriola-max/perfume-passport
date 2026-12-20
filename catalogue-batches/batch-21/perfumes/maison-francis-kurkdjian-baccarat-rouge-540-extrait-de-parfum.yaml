@@ -1,0 +1,110 @@
+id: maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum
+house: maison-francis-kurkdjian
+name: Baccarat Rouge 540
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - mfk_br540x
+launch_year:
+  value: 2015
+  status: disputed
+  sources:
+  - afp_fashionnetwork_2015
+  - dazed_br540
+  other:
+    value: 2014 (250-bottle Baccarat limited edition) / 2016 (Wikipedia; Baccarat 'year of creation')
+    sources:
+    - nst_2014
+    - wiki_br540
+perfumer:
+  status: not_verified
+other_versions:
+- mfk-baccarat-rouge-540-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Grandiflorum Jasmine
+    status: verified
+    sources: &h
+    - mfk_br540x
+  - note: saffron
+    status: verified
+    sources: *h
+  - note: ethyl maltol
+    status: verified
+    sources: *h
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources: *h
+  - note: ambergris
+    display: Ambergris Accord
+    status: verified
+    sources: *h
+  - note: ambroxan
+    status: verified
+    sources: *h
+  - note: cashmeran
+    status: verified
+    sources: *h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_br540x:
+    kind: official
+    title: Baccarat Rouge 540 Extrait de parfum 2.4 fl.oz. — Maison Francis Kurkdjian
+    url: https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-extrait-de-parfum-RA142321.html
+    accessed: '2026-12-16'
+  afp_fashionnetwork_2015:
+    kind: press
+    title: 'Baccarat Rouge 540: new addition to the MFK range (AFP-Relaxnews, Dec 2015)'
+    url: https://bd.fashionnetwork.com/news/Baccarat-Rouge-540-new-addition-to-the-Maison-Francis-Kurkdjian-perfume-range,607000.html
+    accessed: '2026-12-12'
+  dazed_br540:
+    kind: press
+    title: Francis Kurkdjian interview — Dazed
+    url: https://www.dazeddigital.com/beauty/article/70709/1/baccarat-rouge-540-francis-kurkdjian-interview-perfume-fragrance-scent
+    accessed: '2026-12-12'
+  nst_2014:
+    kind: press
+    title: Baccarat Rouge 540 ~ new fragrance (Now Smell This, Oct 2014)
+    url: https://nstperfume.com/2014/10/03/baccarat-rouge-540-new-fragrance/
+    accessed: '2026-12-12'
+  wiki_br540:
+    kind: reference
+    title: Baccarat Rouge 540 — Wikipedia
+    url: https://en.wikipedia.org/wiki/Baccarat_Rouge_540
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page: "Baccarat Rouge 540 Extrait de parfum", 35, 70 and 200 ml plus refills, with an add-to-cart button (it also shows an out-of-stock label for the US store). The passport name is Baccarat Rouge 540, as on the Eau de Parfum passport; the concentration tells them apart.'
+- 'Notes: the description names Grandiflorum jasmine (called heart notes), ethyl maltol, bitter almond and an ambergris accord; the "Olfactory notes" section names Cashmeran, Ambroxan, Grandiflorum Jasmine and saffron. Only jasmine carries a tier word, so the list is unlayered. The "woody ambery musky accord" is generic and is not a note.'
+- 'Launch year follows ruling 9 (the original''s year) and is copied with its sources from mfk-baccarat-rouge-540-edp, where it is disputed (2015 against 2014/2016); those sources were checked for that passport on 2026-12-12, not re-read here. The Extrait''s own release year is not recorded.'
+- 'Perfumer not verified: the house page names no perfumer, and no press source for the Extrait was read within the lookup budget. The Eau de Parfum passport credits Francis Kurkdjian.'

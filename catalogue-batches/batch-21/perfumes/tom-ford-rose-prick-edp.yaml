@@ -1,0 +1,89 @@
+id: tom-ford-rose-prick-edp
+house: tom-ford
+name: Rose Prick
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf_rose_prick
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - nst_rose_prick_2020
+  - zoe_rose_prick_2020
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources: &h
+    - tf_rose_prick
+  - note: turmeric
+    display: Turmeric Extract
+    status: verified
+    sources: *h
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources: *h
+  - note: sichuan pepper
+    status: verified
+    sources: *h
+  - note: tonka bean
+    display: Roasted Tonka
+    status: verified
+    sources: *h
+  - note: tolu balsam
+    status: verified
+    sources: *h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf_rose_prick:
+    kind: official
+    title: Rose Prick Eau de Parfum — Tom Ford Beauty
+    url: https://www.tomfordbeauty.com/product/rose-prick-eau-de-parfum
+    accessed: '2026-12-16'
+  nst_rose_prick_2020:
+    kind: press
+    title: Tom Ford Rose Prick ~ new fragrance (Now Smell This, 1 Feb 2020)
+    url: https://nstperfume.com/2020/02/01/tom-ford-rose-prick-new-fragrance/
+    accessed: '2026-12-16'
+  zoe_rose_prick_2020:
+    kind: press
+    title: Tom Ford's new Rose Prick fragrance (The Zoe Report, 3 Feb 2020)
+    url: https://www.thezoereport.com/p/tom-fords-new-rose-prick-fragrance-is-the-flirty-valentines-day-perfume-youre-missing-21769979
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Current house page (Eau de Parfum, add to bag; the fetch tool served a stored copy dated 2026-12-16) lists six key notes with no layers, so the list is unlayered.'
+- 'Launch year 2020: Now Smell This (1 Feb 2020) and The Zoe Report (3 Feb 2020) both report it as just launched.'
+- 'Perfumer not verified: neither the house nor either press source names one.'
+- 'New vocabulary: turmeric and tolu balsam.'
