@@ -1,0 +1,101 @@
+id: chanel-cristalle-edp
+house: chanel
+name: Cristalle
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1974
+  status: verified
+  sources:
+  - bdj
+  - nst
+perfumer:
+  value: Henri Robert
+  status: disputed
+  sources:
+  - nst
+  - bdj
+  other:
+    value: Henri Robert and Edmond Roudnitska
+    sources:
+    - bdj
+formula_note:
+  value: The Eau de Parfum dates from 1993 and was created by Jacques Polge, using Henri Robert's 1974 Cristalle as the starting
+    point.
+  sources:
+  - bdj
+  - nst
+notes:
+  basis: unlayered
+  unlayered:
+  - note: hyacinth
+    status: verified
+    sources:
+    - h
+  - note: honeysuckle
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Iris from Florence
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cristalle Eau de Parfum Spray — Chanel (Australia)
+    url: https://www.chanel.com/au/fragrance/p/135690/cristalle-eau-de-parfum-spray/
+    accessed: '2026-12-20'
+  bdj:
+    kind: press
+    title: 'Chanel Cristalle EDT and EDP: Perfume Review — Bois de Jasmin'
+    url: https://boisdejasmin.com/2005/07/chanel-cristalle-perfume-review.html
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Chanel Cristalle fragrance review — Now Smell This
+    url: https://nstperfume.com/2006/07/11/chanel-cristalle-fragrance-review/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house text names hyacinth, honeysuckle, jasmine and iris and a fresh fruity opening without naming the fruit, so only
+  those four are listed; no layers on the page.
+- Launch year is the original Cristalle (1974, an Eau de Toilette). Both reviews say the Eau de Parfum is a 1993 version by
+  Jacques Polge built on the original.
+- 'Perfumer: Now Smell This credits Henri Robert; Bois de Jasmin credits Henri Robert and Edmond Roudnitska, so it is marked
+  disputed.'

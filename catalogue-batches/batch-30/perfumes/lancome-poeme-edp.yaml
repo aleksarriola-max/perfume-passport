@@ -1,0 +1,84 @@
+id: lancome-poeme-edp
+house: lancome
+name: Poême
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: poppy
+    display: Blue Himalayan Poppy
+    status: verified
+    sources:
+    - h
+  - note: lychee blossom
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: mimosa
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: datura
+    display: Desert Datura Flower
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Poême Eau de Parfum — Lancôme (UK)
+    url: https://www.lancome.co.uk/perfume/women-s-perfume/poeme/poeme/092025-LAC.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are labelled on the Lancôme UK page.
+- Bois de Jasmin credits Poême to Jacques Cavallier in 1995, but that is one source only, and the current house notes may
+  be a later version, so launch year and perfumer stay not verified.

@@ -1,0 +1,87 @@
+id: hugo-boss-boss-alive-edp
+house: hugo-boss
+name: Boss Alive
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Annick Ménardo
+  status: verified
+  sources:
+  - nst
+  - mdr
+notes:
+  basis: published
+  top:
+  - note: apple
+    display: Sparkling Apple
+    status: verified
+    sources:
+    - h
+  - note: plum
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: BOSS Alive eau de parfum 80ml — Hugo Boss (UK)
+    url: https://www.hugoboss.com/uk/boss-alive-eau-de-parfum-80ml/hbeu58087617_999.html
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Boss Alive by Hugo Boss new perfume (29 Jan 2020) — Now Smell This
+    url: https://nstperfume.com/2020/01/29/boss-alive-by-hugo-boss-new-perfume
+    accessed: '2026-12-20'
+  mdr:
+    kind: press
+    title: 'For women, by women: Coty introduces Boss Alive Eau de Parfum — Moodie Davitt Report'
+    url: https://moodiedavittreport.com/for-women-by-women-coty-introduces-boss-alive-eau-de-parfum
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The UK page labels top, heart and base; 'woody notes' in the base is generic and left out, which leaves exactly four notes
+  (the US page lists the same four unlabelled).
+- 'Launch year not verified: Now Smell This (29 Jan 2020) says it has launched, but travel retail may have come earlier and
+  the Moodie Davitt page is undated in the fetch.'

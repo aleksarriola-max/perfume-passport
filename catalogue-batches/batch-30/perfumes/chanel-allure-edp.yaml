@@ -1,0 +1,84 @@
+id: chanel-allure-edp
+house: chanel
+name: Allure
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1996
+  status: verified
+  sources:
+  - nst
+  - wp
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - nst
+  - wp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: May Rose
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Allure Eau de Parfum Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/112430/allure-eau-de-parfum-spray/
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Jacques Polge, perfumer page (lists Chanel Allure, 1996) — Now Smell This
+    url: https://nstperfume.com/perfumers-f-to-j/jacques-polge/
+    accessed: '2026-12-20'
+  wp:
+    kind: reference
+    title: Jacques Polge — Wikipedia (lists 1996 Allure)
+    url: https://en.wikipedia.org/wiki/Jacques_Polge
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the Chanel pages (US and UK) name only three notes (mandarin, rose/May rose, vanilla) and no layers, so the 4-note
+  minimum is not met.'
+- Launch year and perfumer are for the original Allure (1996), not specifically the Eau de Parfum; the EDP's own year is not
+  stated by the house or the sources read.

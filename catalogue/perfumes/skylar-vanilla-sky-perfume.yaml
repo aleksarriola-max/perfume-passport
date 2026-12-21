@@ -1,0 +1,99 @@
+id: skylar-vanilla-sky-perfume
+house: skylar
+name: Vanilla Sky
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Zest
+    status: verified
+    sources:
+    - h
+  - note: orange
+    display: Sweet Orange
+    status: verified
+    sources:
+    - h
+  - note: coffee
+    display: Cappuccino
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: vanilla
+    display: Pure Vanilla
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Jasmine Grandiflorum
+    status: verified
+    sources:
+    - h
+  - note: cinnamon
+    display: Cinnamon Bark
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Caramelized Cedar
+    status: verified
+    sources:
+    - h
+  - note: amber
+    display: Sheer Amber
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Vanilla Sky: Clean Vanilla Gourmand Perfume — Skylar'
+    url: https://skylar.com/products/vanilla-sky
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Replaced the assigned id skylar-vanilla-sky-edp: the house page calls it only ''perfume'' (D-017); retailer labels such
+  as EDP/EDT are not used.'
+- Top, Middle and Base are labelled on the house page. 'Cappuccino' is mapped to coffee by judgement.
+- No launch year or perfumer on the house page; not checked beyond it.

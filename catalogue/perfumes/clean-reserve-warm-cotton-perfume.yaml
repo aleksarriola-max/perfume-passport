@@ -1,0 +1,85 @@
+id: clean-reserve-warm-cotton-perfume
+house: clean-reserve
+name: Warm Cotton
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: aldehydes
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: mint
+    display: Green Mint
+    status: verified
+    sources:
+    - h
+  - note: pepper
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: incense
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: RESERVE Warm Cotton Perfume — CLEAN Beauty Collective (Clean)
+    url: https://www.cleanbeauty.com/products/clean-reserve-warm-cotton
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Replaced the assigned id clean-reserve-warm-cotton-edp: the house page calls it ''RESERVE Warm Cotton Perfume'' and gives
+  no EDP label (D-017), so the concentration is Perfume.'
+- Layers are labelled on the house page. 'Water accord' and 'floral accord' are generic and left out.
+- Now Smell This (Dec 2015) covers the Reserve Blend editions but names no perfumer; launch year of this Reserve blend not
+  verified from two sources.

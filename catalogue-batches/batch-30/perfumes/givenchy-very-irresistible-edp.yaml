@@ -1,0 +1,84 @@
+id: givenchy-very-irresistible-edp
+house: givenchy
+name: Very Irrésistible
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: star anise
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant bud
+    status: verified
+    sources:
+    - h
+  - note: violet leaf
+    display: Violet
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: magnolia
+    status: verified
+    sources:
+    - h
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Very Irrésistible Eau de Parfum — Givenchy Beauty (UK)
+    url: https://www.givenchybeauty.com/gb/p/very-irresistible-F10100069.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers (head, heart, base) are labelled on the Givenchy UK page. The page's detailed list gives violet leaf absolute and
+  blackcurrant bud absolute, so those are the notes used.
+- No launch year or perfumer on the house page; a Now Smell This perfumer page checked did not list this fragrance. Existing
+  passport givenchy-irresistible-edp is a different product (Irresistible).

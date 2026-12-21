@@ -1,0 +1,123 @@
+id: floral-street-neon-rose-edp
+house: floral-street
+name: Neon Rose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jérôme Epinette
+  status: verified
+  sources:
+  - nst
+  - cfb
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pear
+    status: verified
+    sources:
+    - h
+  - note: galbanum
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant
+    display: Cassis Kir
+    status: verified
+    sources:
+    - h
+  - note: apple blossom
+    status: verified
+    sources:
+    - h
+  - note: sichuan pepper
+    status: verified
+    sources:
+    - h
+  - note: cyclamen
+    status: verified
+    sources:
+    - h
+  - note: juniper
+    display: Juniper Berry
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: angelica
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: White Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: peach
+    display: Peach Nectar
+    status: verified
+    sources:
+    - h
+  - note: amber
+    display: Crisp Amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Neon Rose Eau de Parfum — Floral Street (US)
+    url: https://us.floralstreet.com/products/neon-rose-eau-de-parfum
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Floral Street new niche line (20 Oct 2017) — Now Smell This
+    url: https://nstperfume.com/2017/10/20/floral-street-new-niche-line
+    accessed: '2026-12-20'
+  cfb:
+    kind: press
+    title: Floral Street Neon Rose review (Jerome Epinette) — CaFleureBon
+    url: https://cafleurebon.com/?p=222283
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house lists 13 ingredients in one unsorted list, no layers. 'Cassis kir' is mapped to blackcurrant by judgement.
+- Now Smell This reports the Floral Street line (with Neon Rose) launching in October 2017; CaFleureBon gives no year, so
+  the launch year stays not verified (one source).

@@ -1,0 +1,71 @@
+id: kenzo-l-eau-kenzo-pour-femme-edt
+house: kenzo
+name: L'Eau Kenzo Pour Femme
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Olivier Cresp
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mint
+    display: Frosted Mint
+    status: verified
+    sources:
+    - h
+  - note: lotus
+    display: Lotus Flower
+    status: verified
+    sources:
+    - h
+  - note: peach
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: L'Eau Kenzo pour Femme (for women) — Kenzo Parfums (France, English)
+    url: https://www.kenzoparfums.com/fr/en/fragrance/femme/l-eau-kenzo-femme/l-eau-kenzo-pour-femme/K10100198.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the Kenzo pages name only lotus flower and peach (France page) plus frosted mint (US page), three notes in all,
+  and no layers.'
+- 'Replaced the assigned id kenzo-l-eau-par-kenzo-pour-femme-edt: the house page is L''Eau Kenzo pour Femme (the older name
+  L''Eau par Kenzo is a different, earlier line). The perfumer, Olivier Cresp, is named on the France page only; no launch
+  year found.'

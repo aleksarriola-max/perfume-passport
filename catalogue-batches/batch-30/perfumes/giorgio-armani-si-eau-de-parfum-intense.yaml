@@ -1,0 +1,92 @@
+id: giorgio-armani-si-eau-de-parfum-intense
+house: giorgio-armani
+name: Sì
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - nst
+  - trb
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackcurrant
+    display: Blackcurrant Nectar
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Damascena Rose
+    status: verified
+    sources:
+    - h
+  - note: davana
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources:
+    - h
+  - note: black tea
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Sì Eau de Parfum Intense — Giorgio Armani Beauty (Australia)
+    url: https://www.giorgioarmanibeauty.com.au/fragrances/womens-fragrances/si-eau-de-parfum-intense/ww-00745-arm.html
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Giorgio Armani Sì Intense new fragrance — Now Smell This
+    url: https://nstperfume.com/2014/07/28/giorgio-armani-si-intense-new-fragrance
+    accessed: '2026-12-20'
+  trb:
+    kind: press
+    title: Autumn roll-out for new Sì Intense EDP across Europe, Middle East and Africa — TR Business (14 Oct 2014)
+    url: https://www.trbusiness.com/regional-news/international/2014-10-14-09-37-47/66580
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are named on the Australian page with Top/Heart/Base tabs, but the Canadian page does not assign them to tiers, so
+  one unlayered list is used. The page also mentions Indonesian patchouli only as a sourcing note, so patchouli is left out.
+- Name is Sì (house line) with the house label Eau de Parfum Intense; the id was changed from giorgio-armani-si-intense-edp.
+- Launch year 2014 is the Sì Intense launch (Now Smell This August 2014; TR Business autumn 2014 roll-out); the TR Business
+  page itself does not state the year, only its URL date. No source read names the perfumers. The refillable bottle is from
+  2023 and the house text may describe the current formula.

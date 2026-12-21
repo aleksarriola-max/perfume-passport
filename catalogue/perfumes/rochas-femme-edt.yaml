@@ -1,0 +1,117 @@
+id: rochas-femme-edt
+house: rochas
+name: Femme
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1944
+  status: disputed
+  sources:
+  - ip
+  - cfb
+  - nst
+  other:
+    value: 1948
+    sources:
+    - h
+perfumer:
+  value: Edmond Roudnitska
+  status: verified
+  sources:
+  - cfb
+  - nst
+formula_note:
+  value: Now Smell This says Olivier Cresp reworked Femme in 1989.
+  sources:
+  - nst
+notes:
+  basis: published
+  top:
+  - note: plum
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - h
+  - note: cumin
+    status: verified
+    sources:
+    - h
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Femme — Rochas (official site, Eau de Toilette 100 ml)
+    url: https://www-p.rochas.com/en/perfumes/femme-rochas
+    accessed: '2026-12-20'
+  ip:
+    kind: official
+    title: Rochas Femme — Interparfums (Rochas licensee)
+    url: https://interparfumsinc.com/products/rochas-femme
+    accessed: '2026-12-20'
+  cfb:
+    kind: press
+    title: 'Vintage perfume review: Rochas Femme (Edmond Roudnitska) 1944 — CaFleureBon'
+    url: https://cafleurebon.com/vintage-perfume-review-rochas-femme-edmond-roudnitska-1944-foreword-by-michel-roudnitska-the-true-story-draw/
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: 'Perfume review: Rochas Femme, vintage and new — Now Smell This'
+    url: https://nstperfume.com/2006/12/18/perfume-review-rochas-femme-vintage-new/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The Rochas site sells Femme as an Eau de Toilette, so the id is rochas-femme-edt (assigned: rochas-femme-edp). The house
+  layers are labelled; ''chypre notes'' in the base is generic and left out.'
+- 'Launch year disputed: Rochas''s own heritage page says Marcel Rochas created Femme in 1948; Interparfums, CaFleureBon and
+  Now Smell This say 1944. 1944 is shown as most likely.'
+- The Interparfums page lists a different pyramid (peach, plum, jasmine, rose, patchouli, vanilla) and no concentration; it
+  is not used for notes. Now Smell This says Olivier Cresp retooled the scent in 1989.

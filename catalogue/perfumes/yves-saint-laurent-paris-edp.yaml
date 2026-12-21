@@ -1,0 +1,101 @@
+id: yves-saint-laurent-paris-edp
+house: yves-saint-laurent
+name: Paris
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1983
+  status: verified
+  sources:
+  - nst
+  - shrine
+perfumer:
+  value: Sophia Grojsman
+  status: verified
+  sources:
+  - nst
+  - shrine
+notes:
+  basis: house_prose
+  top:
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    display: May Rose
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Paris Eau de Parfum — YSL Beauty (Australia)
+    url: https://www.yslbeauty.com.au/fragrance/womens-perfume/paris-eau-de-parfum/291YSL.html
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Random musings on Yves Saint Laurent Paris — Now Smell This
+    url: https://nstperfume.com/2008/06/02/random-musings-on-yves-saint-laurent-paris
+    accessed: '2026-12-20'
+  shrine:
+    kind: press
+    title: Paris (YSL) — Perfume Shrine
+    url: https://perfumeshrine.blogspot.com/2008/06/paris.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house text gives the order in prose (opening with violet and bergamot, then may rose and iris, completing with sandalwood,
+  vetiver and vanilla), so basis is house_prose.
+- Launch year and perfumer are for the original Paris (1983); the sources do not separate the Eau de Parfum from the original.

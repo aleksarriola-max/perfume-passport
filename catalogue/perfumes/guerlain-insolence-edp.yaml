@@ -1,0 +1,95 @@
+id: guerlain-insolence-edp
+house: guerlain
+name: Insolence
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2006
+  status: verified
+  sources:
+  - nst
+  - shrine
+perfumer:
+  value: Maurice Roucel
+  status: verified
+  sources:
+  - nst
+  - bdj
+  - shrine
+notes:
+  basis: unlayered
+  unlayered:
+  - note: strawberry
+    display: Wild Strawberry
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Les Légendaires Insolence Eau de Parfum — Guerlain (UK)
+    url: https://www.guerlain.com/uk/en-uk/p/insolence-eau-de-parfum-P014323.html
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Guerlain Insolence perfume review (17 Aug 2006) — Now Smell This
+    url: https://nstperfume.com/2006/08/17/guerlain-insolence-perfume-review/
+    accessed: '2026-12-20'
+  bdj:
+    kind: press
+    title: 'Guerlain Insolence: Fragrance Review — Bois de Jasmin'
+    url: https://boisdejasmin.com/?p=645
+    accessed: '2026-12-20'
+  shrine:
+    kind: press
+    title: Guerlain Insolence fragrance review — Perfume Shrine
+    url: https://perfumeshrine.blogspot.com/2016/12/guerlain-insolence-fragrance-review.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page title is 'Les Légendaires Insolence' (Les Légendaires is a Guerlain collection name); other Guerlain regional
+  pages title it Insolence Eau de Parfum, so the name is Insolence.
+- The house also names 'red fruit', which is left out as not a specific material. No layers on the page.
+- Launch year 2006 comes from Now Smell This (review of the 'latest release', Aug 2006) and Perfume Shrine (10th anniversary
+  in 2016).

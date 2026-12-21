@@ -1,0 +1,88 @@
+id: chloe-love-story-edp
+house: chloe
+name: Love Story
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - nst
+  - mdr
+perfumer:
+  value: Anne Flipo
+  status: verified
+  sources:
+  - nst
+  - mdr
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: stephanotis
+    display: Stephanotis Jasmine
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Chloé Love Story Eau de Parfum 30 ml — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA64788116.html
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Chloé Love Story new perfume (3 Jul 2014) — Now Smell This
+    url: https://nstperfume.com/2014/07/03/chloe-love-story-new-perfume
+    accessed: '2026-12-20'
+  mdr:
+    kind: press
+    title: Coty and Chloé compose a new Parisian Love Story (3 Jul 2014) — Moodie Davitt Report
+    url: https://www.moodiedavittreport.com/coty-and-chloe-compose-a-new-parisian-love-story
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers are labelled on the Chloé UK page. 'Stephanotis jasmine' is mapped to stephanotis.
