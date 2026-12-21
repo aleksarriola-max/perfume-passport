@@ -1,0 +1,89 @@
+id: dior-miss-dior-parfum
+house: dior
+name: Miss Dior Parfum
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - lvmh
+  - mc
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - h
+  - lvmh
+  - mc
+other_versions:
+- dior-miss-dior-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Sparkling Mandarin
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Star Jasmine
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Miss Dior Parfum — Dior (international)
+    url: https://www.dior.com/en_int/beauty/products/Y0997166
+    accessed: '2026-12-20'
+  lvmh:
+    kind: press
+    title: Miss Dior 2024 by Francis Kurkdjian (LVMH news, Feb 2024)
+    url: https://www.lvmh.com/en/news-lvmh/miss-dior-2024-by-francis-kurkdjian-a-fragrance-that-embraces-tradition-and-modernity
+    accessed: '2026-12-20'
+  mc:
+    kind: press
+    title: Francis Kurkdjian just reinvented Miss Dior (Marie Claire UK, Jan 2024)
+    url: https://www.marieclaire.co.uk/beauty/fragrance/miss-dior-parfum
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2) or other ship-rule gap.'
+- 'Draft: the house page names mandarin and star jasmine, plus ''ambery woods'' (generic,
+  not a note), so only two notes are verified. Marie Claire also mentions strawberry,
+  but it is a single press source.'
+- 'Launch year 2024: it is a new Kurkdjian composition sold as Miss Dior Parfum (LVMH,
+  Feb 2024; Marie Claire, Jan 2024), treated as its own launch under D-014. The catalogue''s
+  other Miss Dior passports use 1947 for the original; reviewer to confirm which rule
+  Aleks prefers here.'
+- Perfumer Francis Kurkdjian is named on the house page and by both press sources.

@@ -1,0 +1,89 @@
+id: hermes-galop-d-hermes-parfum
+house: hermes
+name: Galop d'Hermès
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - h
+  - nst
+  - bdj
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst
+  - bdj
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: leather
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Galop d'Hermès Parfum — Hermès (US, English)
+    url: https://www.hermes.com/us/en/product/galop-d-hermes-parfum-V36824/
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Hermès Galop d'Hermès new perfume (Now Smell This, Jul 2016)
+    url: https://nstperfume.com/2016/07/26/hermes-galop-dhermes-new-perfume/
+    accessed: '2026-12-20'
+  bdj:
+    kind: press
+    title: Hermès Galop d'Hermès perfume review (Bois de Jasmin, Aug 2016)
+    url: https://boisdejasmin.com/?p=25020
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3) or other ship-rule gap.'
+- 'Replaced the assigned id hermes-galop-d-hermes-edp: the house page labels this
+  product ''Parfum'', not Eau de Parfum.'
+- The house page names three materials (rose, leather, saffron) and gives no layers.
+  Now Smell This also mentions quince, but only one press source says so and it is
+  not a house note, so it is left out.
+- Launch year 2016 and perfumer Christine Nagel come from the house page, confirmed
+  by Now Smell This and Bois de Jasmin.

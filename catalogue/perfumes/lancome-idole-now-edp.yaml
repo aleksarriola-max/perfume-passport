@@ -1,0 +1,88 @@
+id: lancome-idole-now-edp
+house: lancome
+name: Idôle Now
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - nst
+  - elle
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: orchid
+    display: Musky Orchid Accord
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - bright
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Idôle Now Eau de Parfum — Lancôme USA (Spanish)
+    url: https://es.lancome-usa.com/fragrance/fragrance-by-collection/idole/idole-now-eau-de-parfum/00772-LAC.html
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Lancôme Idôle Now new perfume (Now Smell This, May 2023)
+    url: https://nstperfume.com/2023/05/05/lancome-idole-now-new-perfume/
+    accessed: '2026-12-20'
+  elle:
+    kind: press
+    title: Lancôme apresenta nova versão de sua famosa fragrância Idôle (Elle Brasil,
+      Sep 2023)
+    url: https://elle.com.br/beleza/lancome-fragrancia-idole-now
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3) or other ship-rule gap.'
+- 'Draft: the house page names three key ingredients (rose, a Malaysian orchid accord,
+  Madagascar vanilla) and gives no pyramid. Now Smell This lists rose / orchid / vanilla
+  as top / heart / base and Elle Brasil adds pear and patchouli, but each is a single
+  press source, so neither is used.'
+- 'Concentration: the Lancôme Canada page labels it ''Eau de Parfum Florale''; the
+  US page says Eau de Parfum. Recorded as Eau de Parfum.'
+- 'Launch year 2023 from Now Smell This (May 2023, ''will launch'') and Elle Brasil
+  (Sep 2023, just in stores). Perfumers not verified: only Elle Brasil credits Shyamala
+  Maisondieu, Nadège le Garlantezec and Adriana Medina (as the Idôle team).'

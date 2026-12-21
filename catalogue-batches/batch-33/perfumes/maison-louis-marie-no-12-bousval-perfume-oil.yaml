@@ -1,0 +1,97 @@
+id: maison-louis-marie-no-12-bousval-perfume-oil
+house: maison-louis-marie
+name: No.12 Bousval
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: orange
+    display: Valencia Orange
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: heliotrope
+    display: Heliotrope Flower
+    status: verified
+    sources:
+    - h
+  - note: ginger flower
+    display: White Ginger
+    status: verified
+    sources:
+    - h
+  - note: petitgrain
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    display: Gilded Amber
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedar Noir
+    status: verified
+    sources:
+    - h
+  - note: myrrh
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: No.12 Bousval Perfume Oil — Maison Louis Marie
+    url: https://maisonlouismarie.com/products/no-12-bousval-perfume-oil
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house labels this product ''Perfume Oil'' (D-020: each concentration
+  is its own passport; D-023 for the Perfume Oils).'
+- 'Layers (top, middle, base) as labelled on the house page. Launch year and perfumer
+  not verified: the house page gives neither and no independent source for them was
+  found.'

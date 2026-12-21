@@ -1,0 +1,87 @@
+id: prada-candy-edp
+house: prada
+name: Candy
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+  - nst
+  - cfb
+perfumer:
+  value: Daniela Andrier
+  status: verified
+  sources:
+  - nst
+  - cfb
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+  - note: caramel
+    display: Caramel Accord
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Prada Candy EDP — Prada (worldwide)
+    url: https://www.prada.com/ww/en/pradasphere/fragrances/prada-candy/prada-candy-edp.html
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Prada Candy perfume review (Now Smell This, Aug 2011)
+    url: https://nstperfume.com/2011/08/17/prada-candy-perfume-review/
+    accessed: '2026-12-20'
+  cfb:
+    kind: press
+    title: 'Perfume Review: Prada Candy (2011) by Daniela Andrier (CaFleureBon)'
+    url: https://cafleurebon.com/perfume-review-prada-candy-2011-by-daniela-andrier-the-beauty-of-benzoin/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3) or other ship-rule gap.'
+- 'Draft: the house page names three materials (white musks, benzoin, a caramel accord)
+  and no layers.'
+- Launch year 2011 and perfumer Daniela Andrier from Now Smell This (Aug 2011) and
+  CaFleureBon; the house page gives neither. Concentration Eau de Parfum is labelled
+  on the house page.
