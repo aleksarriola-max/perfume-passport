@@ -99,3 +99,15 @@ review_notes:
 - The house page labels top, heart and base. Every size shows 'Variant sold out or unavailable' beside an Add to cart button,
   so current availability is unclear; the house still shows the page and links it from its menu.
 - Launch year not stated on the house page; not verified. Perfumer Sidonie Lancesseur is from the house page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f0f2f2"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  accent: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#141414"
+  source: "h"
