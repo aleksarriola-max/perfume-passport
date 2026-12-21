@@ -1,0 +1,78 @@
+id: montale-roses-musk-edp
+house: montale
+name: Roses Musk
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rose Petals
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Roses Musk Eau de Parfum — Montale
+    url: https://www.montaleparfums.com/en/floral/68-roses-musk-rose.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Pyramid as labelled by the house: top lemon and rose petals, heart rose, base amber and white musk. Rose appears in two
+  layers.'
+- The page shows a price and an add-to-cart button but also says the product is temporarily unavailable with a restock signup.
+  Treated as a current product (D-019); worth a re-check.
+- 'Launch year and perfumer not verified: the page names neither, and searches found only retailers and excluded databases.'

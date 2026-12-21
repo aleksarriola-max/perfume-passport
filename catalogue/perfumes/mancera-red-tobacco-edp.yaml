@@ -1,0 +1,101 @@
+id: mancera-red-tobacco-edp
+house: mancera
+name: Red Tobacco
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - caf
+  - undina
+perfumer:
+  status: not_credited
+notes:
+  basis: published
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  base:
+  - note: tobacco
+    display: Precious Tobacco
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla Pods
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Red Tobacco Eau de Parfum — Mancera
+    url: https://www.manceraparfums.com/en/oriental/67-red-tobacco.html
+    accessed: '2026-12-21'
+  caf:
+    kind: press
+    title: Mancera Red Tobacco fragrance review (ÇaFleureBon, 21 Dec 2017)
+    url: https://cafleurebon.com/mancera-red-tobacco-fragrance-review-smoking-hot-draw/
+    accessed: '2026-12-21'
+  undina:
+    kind: press
+    title: Mancera Red Tobacco 2017 (Undina's Looking Glass, 22 Jul 2020)
+    url: https://undina.com/2020/07/22/macera-red-tobacco/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house labels only heart and base (no top notes), so the passport has no top layer. The base also lists 'woody notes',
+  which is generic and left out.
+- 'Launch year 2017: ÇaFleureBon says it debuted in September 2017; Undina''s review is headed ''Mancera Red Tobacco 2017''.
+  Perfumer: the house and both reviews name no one, so not credited.'
+- The page shows an add-to-cart button for 120 ml and an 'instock' tag, but also a 'temporarily unavailable' restock notice.
+  Treated as a current product.

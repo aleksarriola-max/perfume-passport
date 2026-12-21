@@ -1,0 +1,95 @@
+id: ormonde-jayne-champaca-edp
+house: ormonde-jayne
+name: Champaca
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: bamboo
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: champaca
+    display: Champaca Absolute
+    status: verified
+    sources:
+    - h
+  - note: freesia
+    display: Freesia Absolute
+    status: verified
+    sources:
+    - h
+  - note: rice
+    display: Basmati
+    status: verified
+    sources:
+    - h
+  base:
+  - note: myrrh
+    status: verified
+    sources:
+    - h
+  - note: green tea
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Champaca Eau de Parfum — Ormonde Jayne
+    url: https://www.ormondejayne.com/products/champaca
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- Layers are the house's head, heart and soul (soul read as base), as in the existing Ormonde Jayne passports. Basmati is
+  rice, recorded as the note 'rice' with display 'Basmati'.
+- 'Launch year and perfumer not verified: the house page names neither; Now Smell This (29 Mar 2005) shows it already existed
+  by 2005 but gives no year or credit, and Wikipedia names Linda Pilkington and Geza Schoen for the house in general only.'

@@ -1,0 +1,86 @@
+id: cartier-baiser-vole-edp
+house: cartier
+name: Baiser Volé
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca
+launch_year:
+  value: 2011
+  status: disputed
+  sources:
+  - nst
+  other:
+    value: 2010
+    sources:
+    - ca
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - ca
+  - gb
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lily
+    display: Lily
+    status: verified
+    sources:
+    - ca
+    - gb
+  - note: orchid
+    display: Orchid
+    status: verified
+    sources:
+    - ca
+    - gb
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca:
+    kind: official
+    title: Baiser Volé Eau de Parfum — Cartier (Canada)
+    url: https://www.cartier.com/en-ca/fragrances/fragrances/baiser-vole-FP327040.html
+    accessed: '2026-12-21'
+  gb:
+    kind: official
+    title: Baiser Volé — Cartier (UK)
+    url: https://www.cartier.com/en-gb/baiser-vole-eau-de-parfum_cod1647597327109999.html
+    accessed: '2026-12-21'
+  nst:
+    kind: press
+    title: Cartier Baiser Volé perfume review (Now Smell This, 12 Jul 2011)
+    url: https://nstperfume.com/2011/07/12/cartier-baiser-vole-perfume-review/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Draft: the house names only lily and orchid (no pyramid), so there are fewer than four notes. The ingredient list is ignored.'
+- 'Launch year disputed: Cartier''s Canadian page says ''launched in 2010'' (in a paragraph that confusingly calls it an iris),
+  while Now Smell This (12 Jul 2011) says it ''debuts this month''. 2011 shown as the likelier year.'
+- 'Availability: the Canadian page says ''Unavailable online''; the UK page has a checkout. A current official page exists,
+  but check it is still on sale before publishing.'

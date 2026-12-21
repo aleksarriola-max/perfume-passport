@@ -1,0 +1,90 @@
+id: zadig-voltaire-this-is-her-edp
+house: zadig-voltaire
+name: This Is Her!
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - trb
+  - inmybag
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine sambac
+    display: Sambac Jasmine
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: chestnut
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: This is Her! Eau de Parfum — Zadig & Voltaire
+    url: https://zadig-et-voltaire.com/eu/en/p/HEREDT100F_BLAN/HEREDT100F_BLAN-19
+    accessed: '2026-12-21'
+  trb:
+    kind: press
+    title: BPI pins hopes on Zadig & Voltaire scent duo (TR Business, 21 Jun 2016)
+    url: https://www.trbusiness.com/regional-news/international/bpi-pins-hopes-on-zadig-voltaire-scent-duo/106641
+    accessed: '2026-12-21'
+  inmybag:
+    kind: press
+    title: 'Review: Zadig & Voltaire This Is Her! and This Is Him! (In My Bag, 17 Oct 2016)'
+    url: https://www.inmybag.co.za/2016/10/17/review-zadig-voltaire-this-is-her-this-is-him/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- Notes are the unlabelled list on the house page (no layers).
+- 'Launch year 2016 is inferred: TR Business (21 Jun 2016) says the pair launches on 29 August (no year written) and In My
+  Bag (17 Oct 2016) calls it new. Neither states ''2016'' outright.'
+- 'Perfumers not verified: only TR Business names Sidonie Lancesseur and Michel Almairac (Robertet).'
+- The saved house page shows a delivery window but no add-to-bag or stock text, so availability is inferred.

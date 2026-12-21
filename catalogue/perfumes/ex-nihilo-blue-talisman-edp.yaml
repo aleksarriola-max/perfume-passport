@@ -1,0 +1,96 @@
+id: ex-nihilo-blue-talisman-edp
+house: ex-nihilo
+name: Blue Talisman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jordi Fernández
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  - note: mandarin
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: georgywood
+    display: Georgywood
+    status: verified
+    sources:
+    - h
+  base:
+  - note: ambrofix
+    display: Ambrofix
+    status: verified
+    sources:
+    - h
+  - note: akigalawood
+    display: Akigalawood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Blue Talisman Eau de Parfum — Ex Nihilo
+    url: https://ex-nihilo-paris.com/products/blue-talisman-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- Pyramid and perfumer (Jordi Fernández) as given on the house page, which shows add to cart in three formats.
+- 'Launch year not verified: the house page gives none and only retailer-type pages turned up.'

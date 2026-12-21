@@ -1,0 +1,84 @@
+id: initio-oud-for-greatness-edp
+house: initio
+name: Oud for Greatness
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - coll
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    display: Oud
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: nutmeg
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Oud for Greatness — Initio Parfums Privés
+    url: https://initioparfums.com/products/oud-for-greatness
+    accessed: '2026-12-21'
+  coll:
+    kind: official
+    title: Eau de Parfum collection — Initio Parfums Privés
+    url: https://initioparfums.com/collections/eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- Notes are the house's unlabelled 'Main Notes' list. It names both 'Oud' and 'Agarwood Oil', the same material, so they are
+  one note (oud) with the display 'Oud'.
+- Concentration from the house's own Eau de Parfum collection page (the product page itself shows no concentration).
+- 'Launch year and perfumer not verified: ÇaFleureBon (28 Mar 2019) says the house launched it in 2018, but that is the only
+  source; no perfumer is credited for this perfume.'

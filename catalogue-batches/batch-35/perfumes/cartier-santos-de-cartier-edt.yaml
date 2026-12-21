@@ -1,0 +1,65 @@
+id: cartier-santos-de-cartier-edt
+house: cartier
+name: Santos de Cartier
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: basil
+    status: verified
+    sources:
+    - h
+  - note: clary sage
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Santos de Cartier Eau de Toilette — Cartier (international)
+    url: https://int.cartier.com/en/collections/fragrances/men-s-fragrances/santos-de-cartier/63417440-santos-de-cartier-eau-de-toilette.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Draft: the house''s description names three materials (basil, clary sage, cedar wood); ''amber'' is used only as an adjective
+  for the clary sage, so it is not a note.'
+- 'Launch year and perfumer not verified: the house page names neither and no independent source was found. Cartier''s US
+  and Indian pages for it could not be fetched.'
