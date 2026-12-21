@@ -74,3 +74,14 @@ review_notes:
 - 'Concentration: the product page gives only ''Fragrance''; the house help centre says every Imaginary Authors fragrance is an Eau de Parfum (18 to 22%), so the label is Eau de Parfum (same approach as Memoirs of a Trespasser).'
 - The house lists six items without layers; 'Grisalva' is not a recognised material and is left out.
 - 'Launch year and perfumer not verified: only one press source (ÇaFleureBon, 20 Jun 2017, ''releasing today'', perfumer Josh Meyer) was found, and two are needed.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e9efd8"
+  juice: "#e3e6a8"
+  cap: "cylinder"
+  cap_colour: "#c3c9d2"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c4dcb4"
+  source: "h"

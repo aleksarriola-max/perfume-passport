@@ -88,3 +88,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Layers as labelled on the house page. 'Grey Amber' is mapped to amber (it could mean ambergris; reviewer may want to check).
 - 'Launch year 2024: Beauty Packaging (27 Feb 2024) and Beauty News NYC (''launched in early 2024''). No perfumer is named by the house or by the sources checked; left not_verified rather than not_credited because only a few sources were searched.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eea320"
+  opaque: true
+  cap: "block"
+  cap_colour: "#b9bcc2"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f7d27a"
+  source: "h"
