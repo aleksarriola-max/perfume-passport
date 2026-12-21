@@ -73,3 +73,9 @@ materials, and layer order is the only thing house_prose rules out (basis stays 
 - Lancôme Ô d'Azur is dropped: no current official page (D-019).
 - Maison Louis Marie No.09 stays as Vallée de Farney.
 - Maison Louis Marie sells each number as Eau de Parfum and Perfume Oil; every concentration is its own passport (D-020), so all the oils are added too.
+
+## D-024 Miss Dior Parfum uses 1947 (Aleks, 2026-12-20)
+Aleks asked for consistency across the Miss Dior passports, so Miss Dior Parfum carries 1947 like the
+Eau de Parfum and the Originale (Dior's own page says Miss Dior was born in 1947). The 2024 Kurkdjian
+composition is recorded in review_notes. Note: this sits apart from D-014 (a recomposition sold under
+an old name is its own launch), which the Miss Dior Eau de Parfum passport also does not follow.

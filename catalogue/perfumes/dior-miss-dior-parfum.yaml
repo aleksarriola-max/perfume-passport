@@ -8,11 +8,10 @@ concentration:
   sources:
   - h
 launch_year:
-  value: 2024
+  value: 1947
   status: verified
   sources:
-  - lvmh
-  - mc
+  - dior_miss_dior_edp
 perfumer:
   value: Francis Kurkdjian
   status: verified
@@ -61,6 +60,11 @@ sillage:
 image:
   status: placeholder
 sources:
+  dior_miss_dior_edp:
+    kind: official
+    title: Miss Dior Eau de Parfum — Dior (says Miss Dior was born in 1947)
+    url: https://www.dior.com/en_int/beauty/products/miss-dior-eau-de-parfum-E000001556.html
+    accessed: '2026-12-16'
   h:
     kind: official
     title: Miss Dior Parfum — Dior (international)
@@ -82,8 +86,6 @@ review_notes:
 - 'Draft: the house page names mandarin and star jasmine, plus ''ambery woods'' (generic,
   not a note), so only two notes are verified. Marie Claire also mentions strawberry,
   but it is a single press source.'
-- 'Launch year 2024: it is a new Kurkdjian composition sold as Miss Dior Parfum (LVMH,
-  Feb 2024; Marie Claire, Jan 2024), treated as its own launch under D-014. The catalogue''s
-  other Miss Dior passports use 1947 for the original; reviewer to confirm which rule
-  Aleks prefers here.'
+- 'Launch year 1947 (Aleks, 2026-12-20: keep the Miss Dior passports consistent). The
+  Parfum itself is a 2024 Kurkdjian composition (LVMH, Feb 2024; Marie Claire, Jan 2024).'
 - Perfumer Francis Kurkdjian is named on the house page and by both press sources.
