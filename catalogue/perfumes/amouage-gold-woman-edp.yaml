@@ -117,3 +117,15 @@ review_notes:
   - Layers as labelled on the house page. Frankincense is mapped to olibanum, orris to iris.
   - 'Launch year 1983 and perfumer Guy Robert: Now Smell This states both; Candy Perfume Boy says Amouage hired Guy Robert in 1983 to create Gold Woman and Gold Man.'
   - The house page also gives a 25% oil concentration for the bottle; the label used is the Eau de Parfum.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#a8957a"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#cdb27a"
+  accent: "#cdb27a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d8bd80"
+  source: "am"
