@@ -75,3 +75,14 @@ review_notes:
 - The house page labels a three-note pyramid (seaweed, myrtle, cedarwood), which is fewer than 4, so under D-011 the pyramid is kept as published but the passport stays a draft.
 - The assignment called it 'Acqua e Sale'; the house name is 'Acqua di Sale' (see skipped.csv).
 - Launch year 1996 from the house page and a 2010 blog review (Scent for Thought). The house page is the main source; a second independent source for the year was not found beyond that blog. No perfumer is named by the house or by the sources read.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f0f0ee"
+  juice: "#e8d48a"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#3a3a3a"
+  source: "h"

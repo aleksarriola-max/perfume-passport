@@ -85,3 +85,15 @@ review_notes:
 - 'Concentration ''Perfume'' under D-017: the house page gives only ''20% perfume concentration'', as for X Masculine.'
 - The house names three materials (petitgrain, clary sage, cedarwood) in top / heart / base, which is fewer than 4. The two press articles list much longer pyramids, but they were copied from a database or are unlabelled, and are not used for notes.
 - Launch year 2001 and perfumer Geza Schoen are the same in both press articles (The Smell of Man, Vivir); the house page gives neither.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1f5a2c"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#c9a24a"
+  accent: "#c9a24a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d8c07a"
+  source: "h"

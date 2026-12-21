@@ -69,3 +69,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Draft, not shipped: only 3 verified notes (minimum 4). The current UK house page (Eau de Parfum, 30/50/100 ml, add to bag) labels a three-note pyramid: top blood orange, heart sage, base mahogany woods. That is fewer than 4, so it becomes one unlayered list (D-011), and it names no other materials. Now Smell This (Jan 2022) adds grapefruit, cardamom, cedar, juniper berry, Atlas cedar and tonka bean, and calls the sage clary sage, but it is a single press source, so none of these is used. All other results were retailers. A second independent source (or an Interparfums release, official under D-010) for those notes would let this ship.'
 - 'Launch year not verified: Now Smell This (18 Jan 2022) reports it as just launched, a single source. No perfumer is named by the house or NST. Not another version of montblanc-legend-edt (a separate flanker), so other_versions is empty.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#c0201e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b8bcc0"
+  accent: "#b8bcc0"
+  label: "none"
+  label_size: "small"
+  source: "mb_lr"
