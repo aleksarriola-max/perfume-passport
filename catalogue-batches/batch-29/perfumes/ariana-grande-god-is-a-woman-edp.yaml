@@ -1,0 +1,90 @@
+id: ariana-grande-god-is-a-woman-edp
+house: ariana-grande
+name: God Is a Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - r
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - r
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ambrette
+    status: verified
+    sources: &id001
+    - h
+    - r
+  - note: pear
+    display: Juicy Pear
+    status: verified
+    sources: *id001
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources: *id001
+  - note: rose
+    display: Turkish Rose Petals
+    status: verified
+    sources: *id001
+  base:
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Creamy Cedarwood
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: God Is A Woman — Ariana Grande Fragrances
+    url: https://www.arianagrandefragrances.com/products/god-is-a-woman
+    accessed: '2026-12-20'
+  r:
+    kind: official
+    title: Ariana Grande enters the clean beauty category with the launch of God is a Woman (LUXE Brands press release, 29
+      Jul 2021)
+    url: https://www.prnewswire.com/news-releases/grammy-award-winning-and-multi-platinum-artist-ariana-grande-enters-the-clean-beauty-category-with-the-launch-of-god-is-a-woman-a-new-fragrance-inspired-by-the-power-of-nature-301343900.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and launch year rest on the 2021 launch release from LUXE Brands, the licensee (D-010), which prices an Eau
+  de Parfum Spray and is dated 29 July 2021. The current house page gives sizes but no concentration word. The release lists
+  the same notes as the house page.
+- Launch year is the release date, the first public launch (Ulta.com, 29 Jul 2021). Perfumer not credited in the sources read;
+  not verified.

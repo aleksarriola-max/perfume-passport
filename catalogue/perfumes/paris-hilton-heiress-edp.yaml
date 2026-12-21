@@ -1,0 +1,72 @@
+id: paris-hilton-heiress-edp
+house: paris-hilton
+name: Heiress
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: passion fruit
+    status: verified
+    sources: &id001
+    - h
+  - note: peach
+    display: Peach Granita
+    status: verified
+    sources: *id001
+  heart:
+  - note: clary sage
+    status: verified
+    sources: *id001
+  base:
+  - note: violet leaf
+    status: verified
+    sources: *id001
+  - note: tonka bean
+    display: Tahitian Tonka
+    status: verified
+    sources: *id001
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Heiress Eau de Parfum — Paris Hilton Fragrances
+    url: https://parishiltonfragrances.com/products/heiress
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house pyramid has nine items; left out as unclear or generic: Champagne Mimosa (top), Sea Breeze and Dewberry Blossom
+  (heart), Blonde Woods (base). Layers are kept for the five named materials (D-011: pyramid has 4+ notes). No launch year
+  or perfumer on the house page; both not verified (no further lookup beyond the house page).'

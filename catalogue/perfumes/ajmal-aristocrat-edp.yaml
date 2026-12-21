@@ -1,0 +1,86 @@
+id: ajmal-aristocrat-edp
+house: ajmal
+name: Aristocrat
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: watermelon
+    status: verified
+    sources: &id001
+    - h
+    - i
+  - note: lime
+    status: verified
+    sources: *id001
+  - note: bergamot
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *id001
+  - note: amber
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Ajmal Aristocrat Eau de Parfum for Men 75ml — Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/aristocrat-perfume-2-53-fl-oz-75-ml-for-men
+    accessed: '2026-12-20'
+  i:
+    kind: official
+    title: Ajmal Aristocrat EDP 75ml for Men — Ajmal (official India store)
+    url: https://in.ajmal.com/products/aristocrat-eau-de-parfum-perfume-75ml-for-men
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Replaced the assigned id ajmal-aristocrat-for-him-edp: both house pages title it Aristocrat Eau de Parfum for Men (men''s
+  version of the Signature Aristocrat line), so the name is Aristocrat.'
+- 'The two house pages disagree on layers (UK description: bergamot, lemon, marine notes / lavender, blossom, warm musk /
+  tonka, vanilla, amber, cedarwood; India: watermelon, lime, bergamot / floral, musky / cedarwood, patchouli, amber, oud,
+  musk). The UK ingredient list matches the India list except for oud. Because the layers conflict, one unlayered list is
+  used, with only notes the UK list and India page share. Oud (India page only) and the UK description''s tonka bean, vanilla,
+  lemon are left out; please check against the live pages.'
+- No launch year or perfumer on the house page; both not verified (no further lookup beyond the house page).

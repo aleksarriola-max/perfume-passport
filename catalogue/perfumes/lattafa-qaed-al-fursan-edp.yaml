@@ -1,0 +1,77 @@
+id: lattafa-qaed-al-fursan-edp
+house: lattafa
+name: Qaed Al Fursan
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pineapple
+    status: verified
+    sources: &id001
+    - h
+  - note: saffron
+    status: verified
+    sources: *id001
+  heart:
+  - note: fir
+    display: Balsam Fir
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  base:
+  - note: amber
+    status: verified
+    sources: *id001
+  - note: cedar
+    status: verified
+    sources: *id001
+  - note: oud
+    display: Agarwood (Oud)
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Lattafa Qaed Al Fursan Unisex 90ML EDP Spray — Lattafa USA
+    url: https://www.lattafa-usa.com/products/qaed-al-fursan
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Launch year not verified: the page text as read said it was launched in 2016, but one house sentence is not enough to be
+  sure of a first release year, so it stays not verified. No perfumer named.'

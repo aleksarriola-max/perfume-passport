@@ -1,0 +1,116 @@
+id: elizabeth-arden-5th-avenue-edp
+house: elizabeth-arden
+name: 5th Avenue
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: magnolia
+    status: verified
+    sources: &id001
+    - h
+  - note: lilac
+    status: verified
+    sources: *id001
+  - note: linden blossom
+    status: verified
+    sources: *id001
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources: *id001
+  - note: mandarin
+    display: Exotic Mandarin
+    status: verified
+    sources: *id001
+  - note: bergamot
+    status: verified
+    sources: *id001
+  heart:
+  - note: violet
+    status: verified
+    sources: *id001
+  - note: rose
+    display: Rare Rose Bulgarian
+    status: verified
+    sources: *id001
+  - note: ylang-ylang
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: tuberose
+    display: Indian Tuberose
+    status: verified
+    sources: *id001
+  - note: peach
+    status: verified
+    sources: *id001
+  - note: clove
+    status: verified
+    sources: *id001
+  - note: nutmeg
+    status: verified
+    sources: *id001
+  base:
+  - note: amber
+    status: verified
+    sources: *id001
+  - note: musk
+    display: Tibetan Musk
+    status: verified
+    sources: *id001
+  - note: sandalwood
+    status: verified
+    sources: *id001
+  - note: iris
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 5th Avenue Eau de Parfum Spray — Elizabeth Arden
+    url: https://www.elizabetharden.com/products/5th-avenue-eau-de-parfum-spray
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page's spellings 'Ylang-Yang' and 'Turberose' are read as ylang-ylang and tuberose. No launch year or perfumer on the
+  house page; both not verified (no further lookup beyond the house page).

@@ -1,0 +1,92 @@
+id: al-haramain-detour-noir-edp
+house: al-haramain
+name: Detour Noir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources: &id001
+    - h
+  - note: lavender
+    status: verified
+    sources: *id001
+  - note: violet
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  heart:
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources: *id001
+  - note: bergamot
+    status: verified
+    sources: *id001
+  base:
+  - note: cardamom
+    status: verified
+    sources: *id001
+  - note: geranium
+    status: verified
+    sources: *id001
+  - note: pepper
+    status: verified
+    sources: *id001
+  - note: guaiac wood
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Haramain Detour Noir, 100ml, Eau De Parfum — Al Haramain Perfumes
+    url: https://shop.alharamainperfumes.com/default/detour-noir.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page's spec table and its description paragraph differ slightly. Sandalwood is in the table's base but missing from
+  the description's base, so sandalwood is left out. Notes follow the spec table. No launch year or perfumer on the house
+  page; both not verified (no further lookup beyond the house page).
