@@ -1,0 +1,81 @@
+id: goldfield-banks-bohemian-lime-edp
+house: goldfield-banks
+name: Bohemian Lime
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: finger lime
+    display: Australian Finger Lime
+    status: verified
+    sources:
+    - h
+  - note: coriander
+    display: Coriander Leaf
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Bohemian Lime Eau de Parfum — Goldfield & Banks
+    url: https://us.goldfieldandbanks.com/products/bohemian-lime
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Assigned as Perfume; the house sells it as Eau de Parfum (page title and the 20% essences wording), so the id was changed
+  from goldfield-banks-bohemian-lime-perfume (brief rule 6).
+- '''Aromatic Greens'' in the heart is too generic to be a note. The house gives top, heart (Summit) and base (Sunset) labels.
+  The house page names no perfumer (''French master perfumers'' in general terms) and gives no launch year, so neither is
+  verified.'
+- The product page showed an add-to-cart button and a price; its cart message was ambiguous ("all stock already in your cart").

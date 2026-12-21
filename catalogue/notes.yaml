@@ -121,6 +121,8 @@ fig leaf:            {family: green, layer_habit: top, primary: green, secondary
 fig sap:             {family: green, layer_habit: heart, primary: green, secondary: sweet}
 fig wood:            {family: woody, layer_habit: base, primary: woody, secondary: green}
 fig:                 {family: fruity, layer_habit: heart, primary: fruity, secondary: green}
+finger lime:         {family: citrus, layer_habit: top, primary: citrus, secondary: fresh}
+fir balsam:          {family: woody, layer_habit: base, primary: woody, secondary: green}
 fir:                 {family: woody, layer_habit: base, primary: woody, secondary: green}
 firsantol:           {family: woody, layer_habit: base, primary: woody, secondary: amber}
 flint:              {family: mineral,   layer_habit: heart, primary: fresh,    secondary: smoky}
@@ -331,6 +333,7 @@ white pepper:        {family: spicy, layer_habit: top, primary: spicy}
 white sage:          {family: aromatic, layer_habit: heart, primary: aromatic, secondary: green}
 white tea:           {family: aromatic, layer_habit: heart, primary: fresh, secondary: green}
 wine lees:           {family: gourmand, layer_habit: heart, primary: fruity, secondary: sweet}
+wood musk:           {family: musk, layer_habit: base, primary: musky, secondary: woody}
 ylang jasmine:       {family: floral, layer_habit: top, primary: floral, secondary: sweet}
 ylang-ylang:         {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 yuzu:                {family: citrus, layer_habit: top, primary: citrus, secondary: fresh}

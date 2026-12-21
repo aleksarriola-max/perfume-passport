@@ -1,0 +1,105 @@
+id: vera-wang-princess-edt
+house: vera-wang
+name: Princess
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    display: Lady Apple
+    status: verified
+    sources:
+    - h
+  - note: water lily
+    status: verified
+    sources:
+    - h
+  - note: apricot
+    display: Golden Apricot
+    status: verified
+    sources:
+    - h
+  - note: mandarin
+    display: Mandarin Meringue
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: guava
+    display: Ripe Pink Guava
+    status: verified
+    sources:
+    - h
+  - note: gardenia
+    display: Tahitian Gardenia
+    status: verified
+    sources:
+    - h
+  - note: tuberose
+    display: Wild Tuberose
+    status: verified
+    sources:
+    - h
+  - note: chocolate
+    display: Dark Chocolate
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    display: Vanilla Chiffon
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Fragrance (Princess) — Vera Wang
+    url: https://www.verawang.com/pages/fragrance
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Source is the house's fragrance page, which lists Princess as an Eau de Toilette with top, heart and base notes. Its shop
+  button links out to a retailer, so the page itself does not show a stock status; a reviewer should confirm D-019 is met.
+- The page also names 'woods' in the base; that is too generic to be a note. 'Mandarin Meringue' is stored as mandarin (display
+  keeps the house wording).
+- 'Launch year and perfumer not verified: the house page gives neither and no second source was reached in this batch.'
