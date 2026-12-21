@@ -85,3 +85,14 @@ review_notes:
 - Layers (top / middle / base) as labelled on the house's Korean product page. The page's prose places suede in the base while its note list places it in the middle; the labelled list is followed.
 - Launch year and perfumer not verified. The house page gives neither, and no second independent non-retailer source was found (a Marie Claire feature covers the scent but not the year or the nose; it gives only the brand's 2019 founding).
 - The 100 mL page (product_no=783) could not be fetched; the 50 mL page of the same product was read.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#eceeee"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#141416"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f4f2"
+  source: "h"
