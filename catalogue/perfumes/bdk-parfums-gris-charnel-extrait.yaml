@@ -1,0 +1,113 @@
+id: bdk-parfums-gris-charnel-extrait
+house: bdk-parfums
+name: Gris Charnel
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Bijaoui
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    display: Essence cardamome
+    status: verified
+    sources:
+    - h
+  - note: black tea
+    display: Extrait thé noir
+    status: verified
+    sources:
+    - h
+  - note: fig
+    display: Accord figue
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: iris
+    display: Absolu iris du Maroc
+    status: verified
+    sources:
+    - h
+  - note: cistus
+    display: Essence ciste
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    display: Vétiver bourbon de Madagascar
+    status: verified
+    sources:
+    - h
+  base:
+  - note: patchouli
+    display: Essence patchouli d'Indonésie
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Absolu vanille de Madagascar
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    display: Essence santal
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Essence cèdre des Etats-Unis
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    display: Absolu fève tonka du Brésil
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Gris Charnel Extrait — BDK Parfums
+    url: https://bdkparfums.com/products/gris-charnel-extrait
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page (French note names) labels top, heart and base; its notes differ from the Eau de Parfum passport, so they
+  are taken from this page only.
+- 'Launch year not verified: the house page gives none and the only year found (2019, Nez magazine) is a single press source.
+  Perfumer Mathilde Bijaoui is named on this page. The house page was read through a stored copy dated 2026-12-14.'

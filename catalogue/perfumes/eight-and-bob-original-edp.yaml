@@ -1,0 +1,90 @@
+id: eight-and-bob-original-edp
+house: eight-and-bob
+name: Original
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: labdanum
+    status: verified
+    sources:
+    - h
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    display: Ambar
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: The Original Perfume EDP 100 ml — Eight & Bob (official site)
+    url: https://eightandbob.com/products/the-original-perfume-100-ml
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house labels top, heart and base. The heart also lists 'Wood', which is a generic word and not recorded. The base lists
+  'Ambar' (read as amber).
+- The house page credits Albert Fouquet as creator of the original (1937 story) but names no perfumer for the current formula
+  and gives no launch year, so neither is verified. At the time of reading the page showed 'Out Of Stock!' with a Notify Me
+  button, though other signals said in stock; the house still lists the product.
