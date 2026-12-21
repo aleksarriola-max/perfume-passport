@@ -1,0 +1,87 @@
+id: clive-christian-1872-masculine-perfume
+house: clive-christian
+name: 1872 Masculine
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2001
+  status: verified
+  sources:
+  - tsom
+  - viv
+perfumer:
+  value: Geza Schoen
+  status: verified
+  sources:
+  - tsom
+  - viv
+notes:
+  basis: published
+  top:
+  - note: petitgrain
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: clary sage
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 1872 Masculine (Original Collection) — Clive Christian (US site)
+    url: https://us.clivechristian.com/products/1872-masculine
+    accessed: '2026-12-21'
+  tsom:
+    kind: press
+    title: Before you buy Clive Christian 1872 for Men (The Smell of Man, Jun 2025)
+    url: https://thesmellofman.com/2025/06/16/before-you-buy-clive-christian-1872-for-men-in-2025-the-royal-green-beast/
+    accessed: '2026-12-21'
+  viv:
+    kind: press
+    title: Clive Christian 1872 Men review (Vivir)
+    url: https://vivir.com/article/clive-christian-1872-men
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3) or other ship-rule gap.'
+- 'Name: the assignment says ''1872 for Men''; the house now sells it as ''1872 Masculine'' (Original Collection), so the house name is used and the id follows it (see skipped.csv).'
+- 'Concentration ''Perfume'' under D-017: the house page gives only ''20% perfume concentration'', as for X Masculine.'
+- The house names three materials (petitgrain, clary sage, cedarwood) in top / heart / base, which is fewer than 4. The two press articles list much longer pyramids, but they were copied from a database or are unlabelled, and are not used for notes.
+- Launch year 2001 and perfumer Geza Schoen are the same in both press articles (The Smell of Man, Vivir); the house page gives neither.

@@ -1,0 +1,77 @@
+id: profumum-roma-acqua-di-sale-edp
+house: profumum-roma
+name: Acqua di Sale
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1996
+  status: verified
+  sources:
+  - h
+  - sft
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: seaweed
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: myrtle
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Acqua di Sale Eau de Parfum — Profumum Roma (official site)
+    url: https://www.profumum.com/en/product/acqua-di-sale/
+    accessed: '2026-12-20'
+  sft:
+    kind: press
+    title: 'Review: Acqua di Sale, Profumum (Scent for Thought, Sep 2010)'
+    url: https://scentforthought.blogspot.com/2010/09/review-acqua-di-sale-profumum.html
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3) or other ship-rule gap.'
+- The house page labels a three-note pyramid (seaweed, myrtle, cedarwood), which is fewer than 4, so under D-011 the pyramid is kept as published but the passport stays a draft.
+- The assignment called it 'Acqua e Sale'; the house name is 'Acqua di Sale' (see skipped.csv).
+- Launch year 1996 from the house page and a 2010 blog review (Scent for Thought). The house page is the main source; a second independent source for the year was not found beyond that blog. No perfumer is named by the house or by the sources read.
