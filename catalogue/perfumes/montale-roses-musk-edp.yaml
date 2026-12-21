@@ -76,3 +76,15 @@ review_notes:
 - The page shows a price and an add-to-cart button but also says the product is temporarily unavailable with a restock signup.
   Treated as a current product (D-019); worth a re-check.
 - 'Launch year and perfumer not verified: the page names neither, and searches found only retailers and excluded databases.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#d81b8c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d9b24c"
+  accent: "#d9b24c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e8559e"
+  source: "h"

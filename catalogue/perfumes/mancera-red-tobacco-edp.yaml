@@ -99,3 +99,15 @@ review_notes:
   Perfumer: the house and both reviews name no one, so not credited.'
 - The page shows an add-to-cart button for 120 ml and an 'instock' tag, but also a 'temporarily unavailable' restock notice.
   Treated as a current product.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f1e4e0"
+  juice: "#a8321f"
+  cap: "cylinder"
+  cap_colour: "#111111"
+  accent: "#c9a45a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#141414"
+  source: "h"
