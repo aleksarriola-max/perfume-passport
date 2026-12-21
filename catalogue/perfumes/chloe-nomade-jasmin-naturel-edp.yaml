@@ -1,0 +1,88 @@
+id: chloe-nomade-jasmin-naturel-edp
+house: chloe
+name: Nomade Jasmin Naturel
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chloe_jasmin_naturel
+launch_year:
+  status: not_verified
+perfumer:
+  value: Caroline Dumur
+  status: verified
+  sources:
+  - chloe_jasmin_naturel
+  - nst_jasmin_intense_2023
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - chloe_jasmin_naturel
+  - note: bergamot
+    status: verified
+    sources:
+    - chloe_jasmin_naturel
+  heart:
+  - note: dates
+    display: Date Accord
+    status: verified
+    sources:
+    - chloe_jasmin_naturel
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - chloe_jasmin_naturel
+  - note: sandalwood
+    status: verified
+    sources:
+    - chloe_jasmin_naturel
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_jasmin_naturel:
+    kind: official
+    title: Nomade Jasmin Naturel Eau de Parfum, Chloé US
+    url: https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50053974.html
+    accessed: '2026-12-21'
+  nst_jasmin_intense_2023:
+    kind: press
+    title: Chloé Nomade Jasmin Naturel Intense new perfume, Now Smell This (Feb 2023)
+    url: https://nstperfume.com/2023/02/01/chloe-nomade-jasmin-naturel-intense-new-perfume
+    accessed: '2026-12-21'
+review_notes:
+- 'Launch year not_verified: the house page gives none, and Now Smell This (2023) suggests the EDP may be the 2022
+  Nomade Naturelle under a new name, which was not confirmed. Reviewer check.'
+- The Intense version is a separate product (Eau de Parfum Intense) and is not part of this passport. Now Smell
+  This lists pear for the Intense; the house EDP page names no pear.
+- Editorial values are a curator draft for Aleks to overwrite.

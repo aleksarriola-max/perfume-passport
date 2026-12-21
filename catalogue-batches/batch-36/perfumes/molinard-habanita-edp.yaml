@@ -1,0 +1,102 @@
+id: molinard-habanita-edp
+house: molinard
+name: Habanita
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - molinard_habanita
+launch_year:
+  value: 1921
+  status: verified
+  sources:
+  - molinard_habanita
+  - nst_habanita_2007
+perfumer:
+  status: not_credited
+notes:
+  basis: published
+  top:
+  - note: geranium
+    status: verified
+    sources:
+    - molinard_habanita
+  - note: petitgrain
+    status: verified
+    sources:
+    - molinard_habanita
+  - note: mastic
+    display: Lentisque
+    status: verified
+    sources:
+    - molinard_habanita
+  heart:
+  - note: vetiver
+    status: verified
+    sources:
+    - molinard_habanita
+  - note: heliotrope
+    status: verified
+    sources:
+    - molinard_habanita
+  - note: rose
+    display: Taif Rose
+    status: verified
+    sources:
+    - molinard_habanita
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - molinard_habanita
+  - note: patchouli
+    status: verified
+    sources:
+    - molinard_habanita
+  - note: sandalwood
+    status: verified
+    sources:
+    - molinard_habanita
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_habanita:
+    kind: official
+    title: Eau de Parfum Habanita 75 ml, Molinard
+    url: https://molinard.com/en/products/eau-de-parfum-habanita
+    accessed: '2026-12-21'
+  nst_habanita_2007:
+    kind: press
+    title: Molinard Habanita fragrance review, Now Smell This (2007)
+    url: https://nstperfume.com/2007/04/05/molinard-habanita-fragrance-review/
+    accessed: '2026-12-21'
+review_notes:
+- Pyramid is Molinard's own (Tête, Cœur, Fond). Now Smell This lists a longer, older-formula note list and says
+  the formula was reworked in the late 1980s; the current house list is used.
+- 'Perfumer not_credited: neither the house page nor the two sources opened names anyone. Some sources attribute
+  it to a named perfumer; not confirmed here.'
+- Editorial values are a curator draft for Aleks to overwrite.

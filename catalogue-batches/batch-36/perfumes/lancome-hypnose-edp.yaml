@@ -1,0 +1,94 @@
+id: lancome-hypnose-edp
+house: lancome
+name: Hypnôse
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lancome_hypnose_au
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+  - nst_hypnose_2005
+  - moodie_hypnose_2005
+perfumer:
+  value: Annick Ménardo and Thierry Wasser
+  status: verified
+  sources:
+  - nst_hypnose_2005
+  - bdj_hypnose_2006
+notes:
+  basis: published
+  top:
+  - note: passion flower
+    status: verified
+    sources:
+    - lancome_hypnose_au
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - lancome_hypnose_au
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - lancome_hypnose_au
+  - note: vanilla
+    status: verified
+    sources:
+    - lancome_hypnose_au
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lancome_hypnose_au:
+    kind: official
+    title: Hypnôse Eau de Parfum, Lancôme Australia
+    url: https://www.lancome.com.au/perfume/hypnose-eau-de-parfum/00247-LAC.html
+    accessed: '2026-12-21'
+  nst_hypnose_2005:
+    kind: press
+    title: Lancôme Hypnôse, Cacharel Promesse, Armani City Glam new fragrances, Now Smell This (July 2005)
+    url: https://nstperfume.com/2005/07/08/lancome-hypnose-cacharel-promesse-armani-city-glam-new-fragrances/
+    accessed: '2026-12-21'
+  moodie_hypnose_2005:
+    kind: press
+    title: Lancôme Hypnôse casts a fragrant spell in travel retail, Moodie Davitt Report (July 2005)
+    url: https://moodiedavittreport.com/lancome-hypnose-casts-a-fragrant-spell-in-travel-retail-080705/
+    accessed: '2026-12-21'
+  bdj_hypnose_2006:
+    kind: press
+    title: 'Lancome Hypnose: Perfume Review, Bois de Jasmin (Jan 2006)'
+    url: https://boisdejasmin.com/2006/01/fragrance_revie_7.html
+    accessed: '2026-12-21'
+review_notes:
+- The house page lists 'Sunny Notes' in the heart; too generic to be a note, left out. Only four materials are named,
+  which is the minimum to ship.
+- 'Launch year 2005: Moodie Davitt and Now Smell This both report the 2005 launch. Page fetched from the Australian
+  site only.'
+- Editorial values are a curator draft for Aleks to overwrite.

@@ -1,0 +1,117 @@
+id: dkny-be-delicious-edp
+house: dkny
+name: Be Delicious
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dkny_be_delicious
+launch_year:
+  value: 2004
+  status: verified
+  sources:
+  - marieclaire_dkny
+  - moodie_dkny_2005
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - dkny_be_delicious
+  - note: cucumber
+    status: verified
+    sources:
+    - dkny_be_delicious
+  - note: grapefruit
+    status: verified
+    sources:
+    - dkny_be_delicious
+  heart:
+  - note: magnolia
+    status: verified
+    sources:
+    - dkny_be_delicious
+  - note: tuberose
+    status: verified
+    sources:
+    - dkny_be_delicious
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - dkny_be_delicious
+  - note: rose
+    status: verified
+    sources:
+    - dkny_be_delicious
+  - note: violet
+    status: verified
+    sources:
+    - dkny_be_delicious
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - dkny_be_delicious
+  - note: amber
+    display: White Amber
+    status: verified
+    sources:
+    - dkny_be_delicious
+  - note: musk
+    status: verified
+    sources:
+    - dkny_be_delicious
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dkny_be_delicious:
+    kind: official
+    title: Be Delicious EDP 50 ml (DKNY)
+    url: https://www.dkny.com/collections/fragrance/products/95001c000
+    accessed: '2026-12-21'
+  marieclaire_dkny:
+    kind: press
+    title: DKNY Be Delicious, Marie Claire UK
+    url: https://marieclaire.co.uk/beauty/fragrance/dkny-be-delicious
+    accessed: '2026-12-21'
+  moodie_dkny_2005:
+    kind: press
+    title: DKNY Be Delicious extends its bite, Moodie Davitt Report (2005)
+    url: https://moodiedavittreport.com/?p=342537
+    accessed: '2026-12-21'
+review_notes:
+- The house page labels top/middle/base (middle read as heart). 'Blonde Woods' is left out because it names no single
+  material. The page's key-notes line (apple, magnolia, sandalwood) is a subset.
+- The DKNY fragrance index showed the 50 ml as out of stock while the product page offered Add to Bag (fetched copy
+  dated 2026-11-27); reviewer should confirm it is still sold.
+- 'Perfumer not_verified: no house or press source opened credits one.'
+- Editorial values are a curator draft for Aleks to overwrite.

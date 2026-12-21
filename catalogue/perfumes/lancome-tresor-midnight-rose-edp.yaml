@@ -1,0 +1,115 @@
+id: lancome-tresor-midnight-rose-edp
+house: lancome
+name: Trésor Midnight Rose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lancome_midnight_rose_uk
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+  - nst_midnight_2011
+  - osmoz_midnight
+perfumer:
+  value: Anne Flipo
+  status: verified
+  sources:
+  - nst_midnight_2011
+  - osmoz_midnight
+  - moodie_midnight
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+  - note: peony
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+  - note: blackcurrant
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+  - note: pink pepper
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+  heart:
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+  - note: raspberry
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+  base:
+  - note: cedar
+    display: Virginia Cedar Essence
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+  - note: vanilla
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+  - note: musk
+    status: verified
+    sources:
+    - lancome_midnight_rose_uk
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lancome_midnight_rose_uk:
+    kind: official
+    title: Trésor Midnight Rose, Lancôme UK
+    url: https://www.lancome.co.uk/perfume/women-s-perfume/tresor/tresor-midnight-rose/07213p-LAC.html
+    accessed: '2026-12-21'
+  nst_midnight_2011:
+    kind: press
+    title: Lancôme Trésor Midnight Rose new fragrance, Now Smell This (May 2011)
+    url: https://nstperfume.com/2011/05/11/lancome-tresor-midnight-rose-new-fragrance
+    accessed: '2026-12-21'
+  osmoz_midnight:
+    kind: reference
+    title: Trésor Midnight Rose, Osmoz
+    url: https://www.osmoz.com/perfumes/lancome/3581/tresor-midnight-rose
+    accessed: '2026-12-21'
+  moodie_midnight:
+    kind: press
+    title: Lancôme cultivates fragrance pillar with Trésor Midnight Rose, Moodie Davitt Report
+    url: https://moodiedavittreport.com/?p=360105
+    accessed: '2026-12-21'
+review_notes:
+- Launch year 2011 rests on one press post plus Osmoz (a perfume encyclopaedia). The house page does not state it.
+- Editorial values are a curator draft for Aleks to overwrite.

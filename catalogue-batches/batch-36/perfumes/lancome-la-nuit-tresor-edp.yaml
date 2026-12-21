@@ -1,0 +1,99 @@
+id: lancome-la-nuit-tresor-edp
+house: lancome
+name: La Nuit Trésor
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lancome_lnt_ca
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_lnt_2014
+  - moodie_lnt_2015
+perfumer:
+  value: Christophe Raynaud and Amandine Marie
+  status: verified
+  sources:
+  - nst_lnt_2014
+  - moodie_lnt_2015
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Black Rose Essence
+    status: verified
+    sources:
+    - lancome_lnt_ca
+  heart:
+  - note: vanilla
+    display: Vanilla Orchid Absolute
+    status: verified
+    sources:
+    - lancome_lnt_ca
+  base:
+  - note: incense
+    status: verified
+    sources:
+    - lancome_lnt_ca
+  - note: papyrus
+    display: Papyrus Essence
+    status: verified
+    sources:
+    - lancome_lnt_ca
+  - note: lychee
+    display: Lychee Praline
+    status: verified
+    sources:
+    - lancome_lnt_ca
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - sweet
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lancome_lnt_ca:
+    kind: official
+    title: La Nuit Trésor Eau de Parfum, Lancôme Canada
+    url: https://www.lancome.ca/en/fragrance/la-nuit-tresor/07210w-LAC.html
+    accessed: '2026-12-21'
+  nst_lnt_2014:
+    kind: press
+    title: Lancôme La Nuit Trésor new perfume, Now Smell This (Dec 2014)
+    url: https://nstperfume.com/2014/12/08/lancome-la-nuit-tresor-new-perfume
+    accessed: '2026-12-21'
+  moodie_lnt_2015:
+    kind: press
+    title: Lancôme celebrates Trésor anniversary with La Nuit Trésor, Moodie Davitt Report (Feb 2015)
+    url: https://moodiedavittreport.com/lancome-celebrates-tresor-anniversary-with-la-nuit-tresor/
+    accessed: '2026-12-21'
+review_notes:
+- The Canada page labels the pyramid as listed here, and Now Smell This names the same five materials. The UK page
+  for the same product shows a second, different pyramid (raspberry, lychee, bergamot / frankincense, rose / vanilla,
+  patchouli, papyrus) next to this one without explaining it; that list was not used. Reviewer check.
+- 'Launch year 2015: the UK launch was previewed in February 2015 per two press sources; the house page gives no
+  year. The house calls the perfumers ''two master perfumers'' and names no one.'
+- Editorial values are a curator draft for Aleks to overwrite.

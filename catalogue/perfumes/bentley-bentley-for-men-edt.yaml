@@ -1,0 +1,111 @@
+id: bentley-bentley-for-men-edt
+house: bentley
+name: Bentley for Men
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - bentley_for_men_shop
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - nst_bentley_2013
+  - arabnews_bentley_2013
+perfumer:
+  value: Nathalie Lorson
+  status: verified
+  sources:
+  - nst_bentley_2013
+  - arabnews_bentley_2013
+  - marketingweek_bentley
+notes:
+  basis: unlayered
+  unlayered:
+  - note: black pepper
+    status: verified
+    sources:
+    - nst_bentley_2013
+    - arabnews_bentley_2013
+  - note: bergamot
+    status: verified
+    sources:
+    - nst_bentley_2013
+    - arabnews_bentley_2013
+  - note: bay
+    display: Green Bay Leaves
+    status: verified
+    sources:
+    - nst_bentley_2013
+    - arabnews_bentley_2013
+  - note: clary sage
+    status: verified
+    sources:
+    - nst_bentley_2013
+    - arabnews_bentley_2013
+  - note: cinnamon
+    status: verified
+    sources:
+    - nst_bentley_2013
+    - arabnews_bentley_2013
+  - note: leather
+    status: verified
+    sources:
+    - nst_bentley_2013
+    - arabnews_bentley_2013
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bentley_for_men_shop:
+    kind: official
+    title: Bentley For Men Eau De Toilette, Bentley Motors shop
+    url: https://shop.bentleymotors.com/products/bentley-for-men
+    accessed: '2026-12-21'
+  nst_bentley_2013:
+    kind: press
+    title: Bentley for Men and Bentley for Men Intense, Now Smell This (Feb 2013)
+    url: https://nstperfume.com/2013/02/20/bentley-for-men-bentley-for-men-intense-lalique-for-bentley-crystal-edition-new-fragrances/
+    accessed: '2026-12-21'
+  arabnews_bentley_2013:
+    kind: press
+    title: Bentley introduces first fragrance for men, Arab News (Dec 2013)
+    url: https://www.arabnews.com/node/494856/amp
+    accessed: '2026-12-21'
+  marketingweek_bentley:
+    kind: press
+    title: Bentley launches first men’s fragrances, Marketing Week
+    url: https://www.marketingweek.com/bentley-launches-first-mens-fragrances/
+    accessed: '2026-12-21'
+review_notes:
+- The house page names no notes (only 'woody, fresh, leathery'), so notes rest on two press sources (Now Smell This,
+  Arab News) that agree on these six. Both also name rum (rumwood / natural rum essence, which differ), benzoin,
+  cedar and patchouli only in one source; those are left out. Arab News labels top and heart, Now Smell This does
+  not, so the list is unlayered.
+- Marketing Week names Nathalie Lorson but later credits Robertet in one passage; perfumer stays Lorson on three
+  sources. The house page is the UK shop, which ships only to the UK.
+- Editorial values are a curator draft for Aleks to overwrite.

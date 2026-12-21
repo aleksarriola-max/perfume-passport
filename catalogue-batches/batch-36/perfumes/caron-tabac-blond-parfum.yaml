@@ -1,0 +1,103 @@
+id: caron-tabac-blond-parfum
+house: caron
+name: Tabac Blond
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - caron_tabac_blond
+launch_year:
+  value: 1919
+  status: verified
+  sources:
+  - nst_tabac_blond_2007
+  - cfb_tabac_blond_2019
+  - wiki_caron
+perfumer:
+  value: Ernest Daltroff
+  status: verified
+  sources:
+  - nst_tabac_blond_2007
+  - cfb_tabac_blond_2019
+notes:
+  basis: published
+  top:
+  - note: clove
+    status: verified
+    sources:
+    - caron_tabac_blond
+  - note: carnation
+    status: verified
+    sources:
+    - caron_tabac_blond
+  heart:
+  - note: ylang-ylang
+    display: Ylang
+    status: verified
+    sources:
+    - caron_tabac_blond
+  - note: rose
+    status: verified
+    sources:
+    - caron_tabac_blond
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - caron_tabac_blond
+  - note: leather
+    status: verified
+    sources:
+    - caron_tabac_blond
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  caron_tabac_blond:
+    kind: official
+    title: Tabac Blond, Parfums Caron
+    url: https://www.parfumscaron.com/en/products/tabac-blond-1
+    accessed: '2026-12-21'
+  nst_tabac_blond_2007:
+    kind: press
+    title: Caron Tabac Blond perfume review, Now Smell This (2007)
+    url: https://nstperfume.com/2007/02/15/caron-tabac-blond-perfume-review/
+    accessed: '2026-12-21'
+  cfb_tabac_blond_2019:
+    kind: press
+    title: 'Caron Tabac Blond 1919-2019: Celebrating 100 Years of Decadence, CaFleureBon'
+    url: https://cafleurebon.com/caron-tabac-blond-1919-2019-celebrating-100-years-decadence/
+    accessed: '2026-12-21'
+  wiki_caron:
+    kind: reference
+    title: Caron (perfume house), Wikipedia
+    url: https://en.wikipedia.org/wiki/Caron_(perfume_house)
+    accessed: '2026-12-21'
+review_notes:
+- 'Renamed from the assigned Eau de Parfum: Parfums Caron''s own page sells Tabac Blond only as ''Parfum'' (30,
+  50, 100 ml), so the passport is Parfum (brief rule 6, D-020).'
+- The house page does not state a launch year or perfumer; both come from press (1919, Ernest Daltroff).
+- Editorial values are a curator draft for Aleks to overwrite.
