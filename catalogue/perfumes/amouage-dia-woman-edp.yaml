@@ -1,0 +1,134 @@
+id: amouage-dia-woman-edp
+house: amouage
+name: Dia Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - am
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: fig
+      status: verified
+      sources:
+        - am
+    - note: cyclamen
+      status: verified
+      sources:
+        - am
+    - note: bergamot
+      status: verified
+      sources:
+        - am
+    - note: tarragon
+      status: verified
+      sources:
+        - am
+    - note: sage
+      status: verified
+      sources:
+        - am
+    - note: violet leaf
+      display: Violet Leaves
+      status: verified
+      sources:
+        - am
+  heart:
+    - note: peach blossom
+      display: Bush Peach Blossom
+      status: verified
+      sources:
+        - am
+    - note: rose
+      display: Rose Oil
+      status: verified
+      sources:
+        - am
+    - note: orange blossom
+      display: Orange Flower
+      status: verified
+      sources:
+        - am
+    - note: peony
+      status: verified
+      sources:
+        - am
+    - note: iris
+      display: Orris
+      status: verified
+      sources:
+        - am
+  base:
+    - note: musk
+      display: White Musk
+      status: verified
+      sources:
+        - am
+    - note: olibanum
+      display: Frankincense
+      status: verified
+      sources:
+        - am
+    - note: vanilla
+      status: verified
+      sources:
+        - am
+    - note: heliotrope
+      status: verified
+      sources:
+        - am
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - am
+    - note: sandalwood
+      status: verified
+      sources:
+        - am
+    - note: guaiac wood
+      display: Gaiac Wood
+      status: verified
+      sources:
+        - am
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - formal
+  status: editorial
+tags:
+  value:
+    - elegant
+    - soft
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  am:
+    kind: official
+    title: Dia Woman 100ml — Amouage
+    url: https://www.amouage.com/dia-woman.html
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'The house page shows two note lists: the top/heart/base pyramid (used) and a separate ''Perfume Notes'' summary with small differences (clary sage and peach instead of tarragon and bush peach blossom). Only the pyramid is used.'
+  - 'Launch year and perfumer not verified: CaFleureBon (cafleurebon.com, Dia Woman review) alone says it was composed in 2002 by Jean-Claude Ellena; no second independent source was found.'

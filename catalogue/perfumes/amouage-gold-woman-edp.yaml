@@ -1,0 +1,119 @@
+id: amouage-gold-woman-edp
+house: amouage
+name: Gold Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - am
+launch_year:
+  value: 1983
+  status: verified
+  sources:
+    - nst_gold
+    - cpb_gold
+perfumer:
+  value: Guy Robert
+  status: verified
+  sources:
+    - nst_gold
+    - cpb_gold
+notes:
+  basis: published
+  top:
+    - note: rose
+      status: verified
+      sources:
+        - am
+    - note: lily of the valley
+      status: verified
+      sources:
+        - am
+    - note: olibanum
+      display: Frankincense
+      status: verified
+      sources:
+        - am
+  heart:
+    - note: myrrh
+      status: verified
+      sources:
+        - am
+    - note: iris
+      display: Orris
+      status: verified
+      sources:
+        - am
+    - note: jasmine
+      status: verified
+      sources:
+        - am
+  base:
+    - note: ambergris
+      status: verified
+      sources:
+        - am
+    - note: civet
+      status: verified
+      sources:
+        - am
+    - note: musk
+      status: verified
+      sources:
+        - am
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - am
+    - note: sandalwood
+      status: verified
+      sources:
+        - am
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - elegant
+    - dark
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  am:
+    kind: official
+    title: Gold Woman 100ml — Amouage
+    url: https://www.amouage.com/gold-woman.html
+    accessed: '2026-12-20'
+  nst_gold:
+    kind: press
+    title: Amouage Gold Woman, fragrance review (Now Smell This, 28 Jun 2012)
+    url: https://nstperfume.com/2012/06/28/amouage-gold-woman-fragrance-review/
+    accessed: '2026-12-20'
+  cpb_gold:
+    kind: press
+    title: 'Going for Gold: Amouage Gold Woman and Gold Man (Candy Perfume Boy, 20 Sep 2011)'
+    url: https://thecandyperfumeboy.com/2011/09/20/going-for-gold-amouage-gold-woman-gold-man-perfume-review/
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Layers as labelled on the house page. Frankincense is mapped to olibanum, orris to iris.
+  - 'Launch year 1983 and perfumer Guy Robert: Now Smell This states both; Candy Perfume Boy says Amouage hired Guy Robert in 1983 to create Gold Woman and Gold Man.'
+  - The house page also gives a 25% oil concentration for the bottle; the label used is the Eau de Parfum.

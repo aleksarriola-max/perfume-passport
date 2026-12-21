@@ -1,0 +1,133 @@
+id: floris-santal-intense-edp
+house: floris
+name: Santal Intense
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - fl
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+    - fl_blog
+    - nst_fl
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: bergamot
+      status: verified
+      sources:
+        - fl
+    - note: black pepper
+      status: verified
+      sources:
+        - fl
+    - note: cardamom
+      status: verified
+      sources:
+        - fl
+    - note: cut grass
+      display: Green Grass
+      status: verified
+      sources:
+        - fl
+    - note: lemon
+      status: verified
+      sources:
+        - fl
+  heart:
+    - note: clove
+      display: Clove Bud
+      status: verified
+      sources:
+        - fl
+    - note: lavender
+      status: verified
+      sources:
+        - fl
+    - note: nutmeg
+      status: verified
+      sources:
+        - fl
+  base:
+    - note: amber
+      status: verified
+      sources:
+        - fl
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - fl
+    - note: olibanum
+      display: Frankincense
+      status: verified
+      sources:
+        - fl
+    - note: musk
+      status: verified
+      sources:
+        - fl
+    - note: sandalwood
+      status: verified
+      sources:
+        - fl
+    - note: vanilla
+      status: verified
+      sources:
+        - fl
+    - note: vetiver
+      status: verified
+      sources:
+        - fl
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - formal
+  status: editorial
+tags:
+  value:
+    - warm
+    - elegant
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl:
+    kind: official
+    title: Santal Intense Eau de Parfum — Floris London (EU)
+    url: https://eu.florislondon.com/products/santal-intense-eau-de-parfum
+    accessed: '2026-12-20'
+  fl_blog:
+    kind: official
+    title: Santal Intense goes global — Floris London
+    url: https://www.florislondon.com/blogs/news/santal-intense-goes-global
+    accessed: '2026-12-20'
+  nst_fl:
+    kind: press
+    title: Floris Santal Intense, new fragrance (Now Smell This, 1 May 2024)
+    url: https://nstperfume.com/2024/05/01/floris-santal-intense-new-fragrance
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Layers (top, heart, base) as labelled on the house page. Green Grass is mapped to the cut grass note.
+  - 'Launch year 2024: the house blog says it first launched in select regions in 2024; Now Smell This announced it on 1 May 2024. Perfumer not verified: neither names one.'
+  - Floris describes it as inspired by its original Santal (1800s); that is not this product's launch year.

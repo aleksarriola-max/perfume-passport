@@ -1,0 +1,89 @@
+id: penhaligon-s-quercus-edc
+house: penhaligon-s
+name: Quercus
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+    - pe
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: mandarin
+      status: verified
+      sources:
+        - pe
+        - pe_q2
+    - note: lily of the valley
+      status: verified
+      sources:
+        - pe
+        - pe_q2
+    - note: oakmoss
+      status: verified
+      sources:
+        - pe
+        - pe_q2
+    - note: basil
+      status: verified
+      sources:
+        - pe
+        - pe_q2
+    - note: lemon
+      status: verified
+      sources:
+        - pe
+        - pe_q2
+    - note: jasmine
+      display: Sweet Jasmine
+      status: verified
+      sources:
+        - pe
+        - pe_q2
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+    - office
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pe:
+    kind: official
+    title: Quercus Eau de Cologne 100 ml — Penhaligon's (UK)
+    url: https://www.penhaligons.com/uk/en/p/quercus-eau-de-cologne-100-ml--000000000065223843
+    accessed: '2026-12-20'
+  pe_q2:
+    kind: official
+    title: Quercus — Penhaligon's (UK)
+    url: https://www.penhaligons.com/uk/en/product/quercus-000000000065168686
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Notes: the house names mandarin, lily of the valley and oakmoss as key notes and adds basil, lemon and sweet jasmine in its description; no layers are labelled, so the list is unlayered.'
+  - 'Launch year not verified: one article (Fragrance Weekly on Medium) says 1996, no second independent source was found. Perfumer not credited.'
+  - 'Reviewer: both house pages were read as stored copies.'

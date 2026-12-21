@@ -1,0 +1,80 @@
+id: tom-ford-white-suede-edp
+house: tom-ford
+name: White Suede
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - tf
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: saffron
+      status: verified
+      sources:
+        - tf
+    - note: thyme
+      status: verified
+      sources:
+        - tf
+    - note: mate
+      status: verified
+      sources:
+        - tf
+    - note: rose
+      status: verified
+      sources:
+        - tf
+    - note: suede
+      status: verified
+      sources:
+        - tf
+    - note: olibanum
+      status: verified
+      sources:
+        - tf
+    - note: musk
+      status: verified
+      sources:
+        - tf
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - elegant
+    - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: White Suede Eau de Parfum — Tom Ford Beauty
+    url: https://www.tomfordbeauty.com/product/white-suede-eau-de-parfum?size=30_ml
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The house page lists seven 'Key Notes' with no layers. 'Suede' is the house's own word and is mapped to the suede note.
+  - 'Launch year not verified: Now Smell This (nstperfume.com/2009/06/12/...white-musk-collection...) announced the White Musk Collection (including White Suede) for September 2009, and its October 2009 review calls it new, but that is one site and the year is not stated outright. Perfumer not credited by either.'

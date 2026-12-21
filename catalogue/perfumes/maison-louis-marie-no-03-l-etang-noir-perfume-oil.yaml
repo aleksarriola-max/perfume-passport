@@ -1,0 +1,89 @@
+id: maison-louis-marie-no-03-l-etang-noir-perfume-oil
+house: maison-louis-marie
+name: No.03 L'Etang Noir
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+    - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: aniseed
+      display: Anise
+      status: verified
+      sources:
+        - h
+    - note: nutmeg
+      status: verified
+      sources:
+        - h
+    - note: tobacco flower
+      status: verified
+      sources:
+        - h
+  heart:
+    - note: clove
+      status: verified
+      sources:
+        - h
+    - note: ginger
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      status: verified
+      sources:
+        - h
+  base:
+    - note: tonka bean
+      display: Tonka
+      status: verified
+      sources:
+        - h
+    - note: benzoin musk
+      status: verified
+      sources:
+        - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - dark
+    - warm
+    - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: No.03 L'Etang Noir Perfume Oil — Maison Louis Marie
+    url: https://maisonlouismarie.com/products/no-03-letang-noir-perfume-oil
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Concentration: the house labels this product ''Perfume Oil'' (D-020: each concentration is its own passport; D-023 for the Perfume Oils).'
+  - 'Layers (top, middle, base) as labelled on the house page. Launch year and perfumer not verified: the house page gives neither and no independent source for them was found.'
+  - Extra added under D-023 (a Maison Louis Marie number or concentration not yet in the catalogue).
+  - The house lists Vanilla in both the middle and the base; it is kept once, in the middle layer, to avoid a duplicate.

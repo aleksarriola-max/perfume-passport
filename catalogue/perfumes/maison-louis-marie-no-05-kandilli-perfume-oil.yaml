@@ -1,0 +1,74 @@
+id: maison-louis-marie-no-05-kandilli-perfume-oil
+house: maison-louis-marie
+name: No.05 Kandilli
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+    - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: ylang jasmine
+      display: Ylang Jasmine
+      status: verified
+      sources:
+        - h
+  heart:
+    - note: tuberose
+      display: Tropical Tuberose
+      status: verified
+      sources:
+        - h
+    - note: lily
+      display: White Lily
+      status: verified
+      sources:
+        - h
+  base:
+    - note: sandalwood
+      status: verified
+      sources:
+        - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - sweet
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: No.05 Kandilli Perfume Oil — Maison Louis Marie
+    url: https://maisonlouismarie.com/products/no-05-kandilli-perfume-oil
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Concentration: the house labels this product ''Perfume Oil'' (D-020: each concentration is its own passport; D-023 for the Perfume Oils).'
+  - 'Layers (top, middle, base) as labelled on the house page. Launch year and perfumer not verified: the house page gives neither and no independent source for them was found.'
+  - Extra added under D-023 (a Maison Louis Marie number or concentration not yet in the catalogue).
+  - The house's scent story also mentions warm amber, but only sandalwood is listed in the base, so amber is left out.

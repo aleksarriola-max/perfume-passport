@@ -1,0 +1,85 @@
+id: diptyque-do-son-edp
+house: diptyque
+name: Do Son
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - dp
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+    - nst_doson
+    - bdj_doson
+perfumer:
+  value: Fabrice Pellegrin
+  status: verified
+  sources:
+    - nst_doson
+    - bdj_doson
+notes:
+  basis: unlayered
+  unlayered:
+    - note: tuberose
+      status: verified
+      sources:
+        - dp
+    - note: orange blossom
+      status: verified
+      sources:
+        - dp
+    - note: jasmine
+      status: verified
+      sources:
+        - dp
+    - note: amberwood
+      status: verified
+      sources:
+        - dp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - elegant
+    - soft
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Do Son Eau de parfum — Diptyque (BE)
+    url: https://diptyqueparis.com/en-be/products/do-son-eau-de-parfum-dosonp75cv1
+    accessed: '2026-12-20'
+  nst_doson:
+    kind: press
+    title: Diptyque Do Son perfume review (Now Smell This, Nov 2005)
+    url: https://nstperfume.com/2005/11/07/diptyque-do-son-perfume-review/
+    accessed: '2026-12-20'
+  bdj_doson:
+    kind: press
+    title: Diptyque Do Son review (Bois de Jasmin, 2005)
+    url: https://boisdejasmin.com/?p=1083
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Notes are the four on the house page (tuberose, orange blossom, jasmine, amberwood), unlayered. Launch year 2005 and perfumer Fabrice Pellegrin are those of the original Eau de Toilette (rule 9); both press reviews date from 2005.
+  - 'Reviewer: the Eau de Toilette (diptyque-do-son-edt) is a separate passport. House page read as a stored copy (Belgian site).'

@@ -1,0 +1,79 @@
+id: penhaligon-s-halfeti-cedar-edp
+house: penhaligon-s
+name: Halfeti Cedar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - pe
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: peach
+      status: verified
+      sources:
+        - pe
+        - pe_uk
+    - note: cedar
+      display: Cedarwood Atlas
+      status: verified
+      sources:
+        - pe
+        - pe_uk
+    - note: rum
+      status: verified
+      sources:
+        - pe
+        - pe_uk
+    - note: vanilla
+      status: verified
+      sources:
+        - pe
+        - pe_uk
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - dark
+    - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pe:
+    kind: official
+    title: Halfeti Cedar Eau de Parfum 100 ml — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/product/halfeti-cedar-000000000065168144
+    accessed: '2026-12-20'
+  pe_uk:
+    kind: official
+    title: Halfeti Cedar EDP 100 ml — Penhaligon's (UK)
+    url: https://penhaligons.com/uk/en/categories/collections/trade-routes/halfeti-cedar-000000000065168144
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Replaces the assignment id penhaligon-s-lords-edt (name column 'Halfeti Cedar' is the perfume).
+  - 'D-011: the house labels only three notes (head peach, heart mineral accord, base cedarwood Atlas), fewer than 4, so one unlayered list is used: peach and cedarwood from the pyramid plus rum and vanilla, which the house description names. ''Mineral Accord'', ''dried fruits'' and ''spice'' are generic and left out.'
+  - 'Launch year not verified: only Now Smell This (nstperfume.com/2020/07/30/penhaligons-halfeti-cedar-new-fragrance, 30 Jul 2020, described as a new launch) was found; a second independent source would verify 2020. Perfumer not credited by the house or Now Smell This.'
+  - 'Reviewer: both house pages were read as stored copies; the guest review that adds rum and saffron as top notes is not used.'

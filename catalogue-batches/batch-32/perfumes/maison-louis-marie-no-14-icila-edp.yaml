@@ -1,0 +1,96 @@
+id: maison-louis-marie-no-14-icila-edp
+house: maison-louis-marie
+name: No.14 Icila
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: grapefruit
+      display: Ruby Pamplemousse
+      status: verified
+      sources:
+        - h
+    - note: mandarin leaf
+      status: verified
+      sources:
+        - h
+    - note: jasmine
+      status: verified
+      sources:
+        - h
+  heart:
+    - note: rose
+      display: Bulgarian Rose
+      status: verified
+      sources:
+        - h
+    - note: plum
+      display: Dark Plum
+      status: verified
+      sources:
+        - h
+    - note: osmanthus
+      status: verified
+      sources:
+        - h
+  base:
+    - note: patchouli
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      display: Vanilla Flower
+      status: verified
+      sources:
+        - h
+    - note: cherry blossom
+      display: Sakura Blossom
+      status: verified
+      sources:
+        - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - sweet
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: No.14 Icila Eau de Parfum — Maison Louis Marie
+    url: https://maisonlouismarie.com/products/no-14-icila-eau-de-parfum
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Concentration: the house labels this product ''Eau de Parfum'' (D-020: each concentration is its own passport; D-023 for the Perfume Oils).'
+  - 'Layers (top, middle, base) as labelled on the house page. Launch year and perfumer not verified: the house page gives neither and no independent source for them was found.'
+  - Extra added under D-023 (a Maison Louis Marie number or concentration not yet in the catalogue).
+  - '''Vanilla Flower'' is mapped to the vanilla note and ''Sakura Blossom'' to cherry blossom.'

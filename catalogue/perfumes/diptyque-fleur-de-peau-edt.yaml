@@ -1,0 +1,88 @@
+id: diptyque-fleur-de-peau-edt
+house: diptyque
+name: Fleur de Peau
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - dp
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+    - nst_fdp
+    - ae_fdp
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: iris
+      status: verified
+      sources:
+        - dp
+    - note: magnolia
+      status: verified
+      sources:
+        - dp
+    - note: musk
+      status: verified
+      sources:
+        - dp
+    - note: ambrette
+      display: Ambrette seed
+      status: verified
+      sources:
+        - dp
+    - note: pink pepper
+      display: Pink peppercorn
+      status: verified
+      sources:
+        - dp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+  status: editorial
+tags:
+  value:
+    - soft
+    - clean
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Fleur de Peau Eau de toilette — Diptyque (UK)
+    url: https://uk.diptyqueparis.com/en-uk/products/eau-de-toilette-fleur-de-peau-fleur
+    accessed: '2026-12-20'
+  nst_fdp:
+    kind: press
+    title: Diptyque Tempo and Fleur de Peau, new fragrances (Now Smell This, 1 Feb 2018)
+    url: https://nstperfume.com/2018/02/01/diptyque-tempo-fleur-de-peau-new-fragrances
+    accessed: '2026-12-20'
+  ae_fdp:
+    kind: press
+    title: Diptyque Tempo and Fleur de Peau (A&E World, 24 Feb 2018)
+    url: https://aeworld.com/?p=65245
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Replaces the assignment id diptyque-fleur-de-peau-edt-check. The house sells an Eau de Toilette and an Eau de Parfum of Fleur de Peau; each is its own passport (the Eau de Parfum is already in the catalogue).
+  - 'Notes: iris, magnolia and musk are listed by the house; ambrette and pink peppercorn are named in its description. Unlayered.'
+  - 'Launch year 2018 (original launch, rule 9): Now Smell This announces a March 2018 launch; A&E World reports it for Diptyque''s 50th anniversary. Perfumer not verified: only Now Smell This credits Olivier Pescheux.'

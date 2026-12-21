@@ -1,0 +1,90 @@
+id: diptyque-tam-dao-edp
+house: diptyque
+name: Tam Dao
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - dp
+launch_year:
+  value: 2003
+  status: verified
+  sources:
+    - nst_tamdao
+    - bdj_tamdao
+perfumer:
+  value: Daniel Molière
+  status: disputed
+  sources:
+    - nst_tamdao
+  other:
+    value: Daniel Molière and Fabrice Pellegrin
+    sources:
+      - bdj_tamdao
+notes:
+  basis: unlayered
+  unlayered:
+    - note: sandalwood
+      status: verified
+      sources:
+        - dp
+    - note: cedar
+      status: verified
+      sources:
+        - dp
+    - note: cypress
+      status: verified
+      sources:
+        - dp
+    - note: coriander
+      status: verified
+      sources:
+        - dp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+    - office
+  status: editorial
+tags:
+  value:
+    - warm
+    - soft
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Tam Dao Eau de parfum — Diptyque
+    url: https://diptyqueparis.com/en-mf/products/eau-de-parfum-tam-dao-tamdaop75cv1
+    accessed: '2026-12-20'
+  nst_tamdao:
+    kind: press
+    title: Diptyque Tam Dao fragrance review (Now Smell This, Mar 2005)
+    url: https://nstperfume.com/2005/03/17/diptyque-tam-dao-fragrance-review/
+    accessed: '2026-12-20'
+  bdj_tamdao:
+    kind: press
+    title: Diptyque Tam Dao review (Bois de Jasmin)
+    url: https://boisdejasmin.com/?p=986
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Notes are the four on the house page (sandalwood, cedar, cypress, coriander), unlayered.
+  - 'Perfumer disputed: Now Smell This credits Daniel Molière alone; Bois de Jasmin credits Daniel Molière and Fabrice Pellegrin. Diptyque names no one. Launch year 2003 is that of the original (rule 9); both reviews say 2003.'
+  - 'Reviewer: the Eau de Toilette (diptyque-tam-dao-edt) is a separate passport. House page read as a stored copy.'

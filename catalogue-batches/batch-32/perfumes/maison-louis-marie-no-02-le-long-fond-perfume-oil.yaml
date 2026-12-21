@@ -1,0 +1,73 @@
+id: maison-louis-marie-no-02-le-long-fond-perfume-oil
+house: maison-louis-marie
+name: No.02 Le Long Fond
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+    - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: hinoki
+      display: Hinoki Wood
+      status: verified
+      sources:
+        - h
+  heart:
+    - note: cedar
+      display: Cedarwood
+      status: verified
+      sources:
+        - h
+    - note: patchouli
+      status: verified
+      sources:
+        - h
+  base:
+    - note: musk
+      display: White Musk
+      status: verified
+      sources:
+        - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - warm
+    - soft
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: No.02 Le Long Fond Perfume Oil — Maison Louis Marie
+    url: https://maisonlouismarie.com/products/no-02-le-long-fond-perfume-oil
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Concentration: the house labels this product ''Perfume Oil'' (D-020: each concentration is its own passport; D-023 for the Perfume Oils).'
+  - 'Layers (top, middle, base) as labelled on the house page. Launch year and perfumer not verified: the house page gives neither and no independent source for them was found.'
+  - Sold as a roll-on perfume oil (15 ml and 3 ml sizes).

@@ -1,0 +1,80 @@
+id: serge-lutens-fils-de-joie-edp
+house: serge-lutens
+name: Fils de Joie
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - sl
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+    - nst_fdj
+    - per_fdj
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: jasmine
+      display: Night-blooming Jasmine
+      status: verified
+      sources:
+        - sl
+    - note: musk
+      status: verified
+      sources:
+        - sl
+    - note: civet
+      status: verified
+      sources:
+        - sl
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - dark
+    - bold
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl:
+    kind: official
+    title: Fils de Joie Eau de Parfum — Serge Lutens (Collection Noire)
+    url: https://sergelutens.com/collections/collection-noire/products/fils-de-joie-eau-de-parfum-spray
+    accessed: '2026-12-20'
+  nst_fdj:
+    kind: press
+    title: Serge Lutens Fils de Joie, new fragrance (Now Smell This, 7 Aug 2020)
+    url: https://nstperfume.com/2020/08/07/serge-lutens-fils-de-joie-new-fragrance/
+    accessed: '2026-12-20'
+  per_fdj:
+    kind: press
+    title: Serge Lutens Fils de Joie review (Persolaise, 20 Sep 2020)
+    url: https://persolaise.com/2020/09/serge-lutens-fils-de-joie-review-christopher-sheldrake-2020.html
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Draft: the house names only three notes (jasmine, musk, civet), below the 4-note minimum. The description centres on night-blooming jasmine. Ylang ylang appears in Now Smell This and Persolaise only, so it is not used.'
+  - 'Launch year 2020: Now Smell This (7 Aug 2020, available in September) and Persolaise (20 Sep 2020). Perfumer not verified: only the Persolaise title attributes it to Christopher Sheldrake; Now Smell This names no one.'
+  - 'Reviewer: the house URL sergelutens.com/products/fils-de-joie-eau-de-parfum-spray redirects to the shop home page when fetched; the page used is the Collection Noire path, read as a stored copy. Please check on the live site that the product is still listed (D-019).'
+  - 'D-023: Fils de Joie is a Serge Lutens perfume (the assignment''s Etat Libre d''Orange label was wrong).'

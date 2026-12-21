@@ -67,3 +67,9 @@ lists.yaml (D-020: the concentration is always the house's label). The Essencial
 Feminino and the others) gets one passport per product, from natura.com.br.
 Juliette Has a Gun Mmmm... keeps all 9 notes: the house's own "Perfume notes" text names the
 materials, and layer order is the only thing house_prose rules out (basis stays unlayered).
+
+## D-023 Answers on open items (Aleks, 2026-12-20)
+- Serge Lutens Fils de Joie is added (it is a Serge Lutens perfume; Etat Libre d'Orange's Fils de Dieu is not added for now).
+- Lancôme Ô d'Azur is dropped: no current official page (D-019).
+- Maison Louis Marie No.09 stays as Vallée de Farney.
+- Maison Louis Marie sells each number as Eau de Parfum and Perfume Oil; every concentration is its own passport (D-020), so all the oils are added too.

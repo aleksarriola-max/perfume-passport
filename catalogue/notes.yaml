@@ -36,6 +36,7 @@ basil:               {family: aromatic, layer_habit: heart, primary: aromatic, s
 bay:                 {family: aromatic, layer_habit: heart, primary: aromatic, secondary: spicy}
 beechwood:           {family: woody, layer_habit: base, primary: woody, secondary: smoky}
 beeswax:             {family: gourmand, layer_habit: base, primary: sweet, secondary: amber}
+benzoin musk:        {family: musk, layer_habit: base, primary: musky, secondary: amber}
 benzoin:             {family: amber, layer_habit: base, primary: amber, secondary: sweet}
 bergamot:           {family: citrus,    layer_habit: top,   primary: citrus,   secondary: fresh}
 birch:              {family: woody,     layer_habit: base,  primary: smoky,    secondary: leathery}
@@ -76,6 +77,7 @@ cinnamon leaf:       {family: spicy, layer_habit: heart, primary: spicy, seconda
 cinnamon:            {family: spicy, layer_habit: heart, primary: spicy, secondary: sweet}
 cistus:              {family: amber, layer_habit: heart, primary: amber, secondary: leathery}
 citron:              {family: citrus, layer_habit: top, primary: citrus, secondary: fresh}
+civet:               {family: animalic, layer_habit: base, primary: musky, secondary: leathery}
 civettone:           {family: musk, layer_habit: base, primary: musky}
 clary sage:          {family: aromatic, layer_habit: heart, primary: aromatic, secondary: amber}
 clearwood:           {family: woody, layer_habit: base, primary: woody}
@@ -288,6 +290,7 @@ teak:                {family: woody, layer_habit: base, primary: woody}
 thyme:               {family: aromatic, layer_habit: heart, primary: aromatic, secondary: spicy}
 tiare:               {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 tiramisu:            {family: gourmand, layer_habit: heart, primary: sweet}
+tobacco flower:      {family: floral, layer_habit: top, primary: floral, secondary: sweet}
 tobacco:             {family: amber, layer_habit: base, primary: smoky, secondary: sweet}
 toffee:              {family: gourmand, layer_habit: base, primary: sweet}
 tolu balsam:         {family: amber, layer_habit: base, primary: amber, secondary: sweet}
@@ -312,5 +315,6 @@ white chocolate:     {family: gourmand, layer_habit: heart, primary: sweet, seco
 white currant:       {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 white pepper:        {family: spicy, layer_habit: top, primary: spicy}
 wine lees:           {family: gourmand, layer_habit: heart, primary: fruity, secondary: sweet}
+ylang jasmine:       {family: floral, layer_habit: top, primary: floral, secondary: sweet}
 ylang-ylang:         {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 yuzu:                {family: citrus, layer_habit: top, primary: citrus, secondary: fresh}

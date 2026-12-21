@@ -1,0 +1,89 @@
+id: diptyque-eau-des-sens-edt
+house: diptyque
+name: Eau des Sens
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - dp
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+    - nst_eds
+    - cfb_eds
+perfumer:
+  value: Olivier Pescheux
+  status: verified
+  sources:
+    - nst_eds
+    - cfb_eds
+notes:
+  basis: unlayered
+  unlayered:
+    - note: orange blossom
+      display: Fleur d'oranger
+      status: verified
+      sources:
+        - dp
+    - note: angelica
+      display: Angélique racine
+      status: verified
+      sources:
+        - dp
+    - note: patchouli
+      status: verified
+      sources:
+        - dp
+    - note: juniper
+      display: Baie de genièvre
+      status: verified
+      sources:
+        - dp
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Eau des Sens Eau de toilette — Diptyque (FR)
+    url: https://diptyqueparis.com/fr-fr/products/eau-de-toilette-eau-des-sens-sens100v2
+    accessed: '2026-12-20'
+  nst_eds:
+    kind: press
+    title: Diptyque Eau des Sens, new fragrance (Now Smell This, 2 Feb 2016)
+    url: https://nstperfume.com/2016/02/02/diptyque-eau-de-sens-new-fragrance/
+    accessed: '2026-12-20'
+  cfb_eds:
+    kind: press
+    title: Diptyque Eau des Sens (Olivier Pescheux) review (CaFleureBon, 21 May 2016)
+    url: https://cafleurebon.com/new-perfume-review-diptyque-eau-des-sens-summer-orange-blossom-olivier-pescheux/eau-des-sens-diptyque
+    accessed: '2026-12-20'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Notes are the four on the house page (orange blossom, angelica root, patchouli, juniper berry), unlayered. The house describes a bitter-orange scent using the whole tree; 'bitter orange' is not listed as a note, so it is not added.
+  - 'Launch year 2016: Now Smell This (2 Feb 2016) says it launches in March; CaFleureBon reviewed it on 21 May 2016 (the review itself gives no year). Perfumer Olivier Pescheux is named by both.'
+  - 'Reviewer: house page read as a stored copy of the French site.'
