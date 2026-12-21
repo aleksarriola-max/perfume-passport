@@ -1,0 +1,95 @@
+id: vilhelm-parfumerie-mango-skin-edp
+house: vilhelm-parfumerie
+name: Mango Skin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackberry
+    display: Blackberries
+    status: verified
+    sources:
+    - vp
+  - note: mango
+    status: verified
+    sources:
+    - vp
+  - note: black pepper
+    status: verified
+    sources:
+    - vp
+  heart:
+  - note: iris
+    display: Wild Orris
+    status: verified
+    sources:
+    - vp
+  - note: lotus
+    display: Black Lotus
+    status: verified
+    sources:
+    - vp
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - vp
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - vp
+  - note: vanilla
+    status: verified
+    sources:
+    - vp
+  - note: sugar
+    display: Pink Sugar
+    status: verified
+    sources:
+    - vp
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vp:
+    kind: official
+    title: Mango Skin Eau de Parfum — Vilhelm Parfumerie
+    url: https://vilhelmparfumerie.com/products/mango-skin
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels top, heart and base notes. 'Wild Orris' is mapped to iris.
+- 'Launch year and perfumer not verified: the house page gives neither.'

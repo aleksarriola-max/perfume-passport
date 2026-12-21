@@ -1,0 +1,84 @@
+id: carner-barcelona-cuirs-edp
+house: carner-barcelona
+name: Cuirs
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - cb
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cumin
+    status: verified
+    sources:
+    - cb
+  - note: saffron
+    status: verified
+    sources:
+    - cb
+  heart:
+  - note: sandalwood
+    display: Australian Sandal Wood
+    status: verified
+    sources:
+    - cb
+  - note: cedar
+    display: Texas Cedar Wood
+    status: verified
+    sources:
+    - cb
+  base:
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - cb
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - cb
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cb:
+    kind: official
+    title: Cuirs Eau de Parfum — Carner Barcelona
+    url: https://carnerbarcelona.com/products/cuirs
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels Top, Mid and Base; Mid is shown as the heart.
+- 'Launch year and perfumer not verified: the house page gives neither. One blog review (Chemist in the Bottle, 2014) says
+  Sonia Constant created it in 2011; a single blog is not enough to verify.'
+- The page shows 'Variant sold out or unavailable' beside both sizes (Shopify text) yet also a price and an Add to Cart button;
+  treated as on sale. Reviewer may want to re-check stock.

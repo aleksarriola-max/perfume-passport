@@ -1,0 +1,106 @@
+id: bdk-parfums-pas-ce-soir-edp
+house: bdk-parfums
+name: Pas ce soir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bdk
+launch_year:
+  status: not_verified
+perfumer:
+  value: Violaine Collas
+  status: verified
+  sources:
+  - bdk
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    display: Poivre noir
+    status: verified
+    sources:
+    - bdk
+  - note: ginger
+    display: Gingembre
+    status: verified
+    sources:
+    - bdk
+  - note: mandarin
+    display: Mandarine
+    status: verified
+    sources:
+    - bdk
+  - note: pear
+    display: Poire
+    status: verified
+    sources:
+    - bdk
+  heart:
+  - note: jasmine
+    display: Jasmin du Maroc
+    status: verified
+    sources:
+    - bdk
+  - note: quince
+    display: Chutney de coing
+    status: verified
+    sources:
+    - bdk
+  - note: orange blossom
+    display: Fleur d'oranger
+    status: verified
+    sources:
+    - bdk
+  base:
+  - note: cashmeran
+    status: verified
+    sources:
+    - bdk
+  - note: patchouli
+    display: Patchouli de Singapour
+    status: verified
+    sources:
+    - bdk
+  - note: amberwood
+    display: Bois ambré
+    status: verified
+    sources:
+    - bdk
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bdk:
+    kind: official
+    title: Pas ce Soir Eau de Parfum — BDK Parfums
+    url: https://bdkparfums.com/products/pas-ce-soir
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page (French note names; 'Head' is the top) labels the layers.
+- 'Launch year not verified: no source found for the Eau de Parfum (Nez magazine dates only the Extrait, 2023). BDK also sells
+  Pas ce Soir Extrait de Parfum (not assigned in this batch).'

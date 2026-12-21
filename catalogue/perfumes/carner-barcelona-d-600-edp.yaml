@@ -1,0 +1,99 @@
+id: carner-barcelona-d-600-edp
+house: carner-barcelona
+name: D 600
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - cb
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    display: Madagascan Black Pepper
+    status: verified
+    sources:
+    - cb
+  - note: bergamot
+    display: Sicilian Bergamot
+    status: verified
+    sources:
+    - cb
+  - note: grapefruit
+    status: verified
+    sources:
+    - cb
+  heart:
+  - note: cardamom
+    display: Guatemalan Cardamom
+    status: verified
+    sources:
+    - cb
+  - note: iris
+    display: Italian Iris
+    status: verified
+    sources:
+    - cb
+  - note: jasmine
+    display: Egyptian Jasmine Absolut
+    status: verified
+    sources:
+    - cb
+  base:
+  - note: cedar
+    display: Virginian Cedar Wood
+    status: verified
+    sources:
+    - cb
+  - note: vanilla
+    display: Madagascan Vanilla Absolut
+    status: verified
+    sources:
+    - cb
+  - note: vetiver
+    display: Vetyver
+    status: verified
+    sources:
+    - cb
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cb:
+    kind: official
+    title: D600 Eau de Parfum — Carner Barcelona
+    url: https://carnerbarcelona.com/products/d600-perfume
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house sells it as 'D600'; the passport keeps the assigned name 'D 600'.
+- 'Launch year and perfumer not verified: the house page gives neither. One blog review (Chemist in the Bottle, 2013) says
+  it was introduced in 2010 and created by Christophe Reynaud of Givaudan; a single blog is not enough to verify.'
+- The page shows 'Variant sold out or unavailable' beside both sizes (Shopify text) yet also a price and an Add to Cart button;
+  treated as on sale.

@@ -1,0 +1,93 @@
+id: heeley-sel-marin-edp
+house: heeley
+name: Sel Marin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - hh
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - hh
+  heart:
+  - note: sea salt
+    status: verified
+    sources:
+    - hh
+  - note: moss
+    status: verified
+    sources:
+    - hh
+  - note: seaweed
+    display: Algae
+    status: verified
+    sources:
+    - hh
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - hh
+  - note: cedar
+    status: verified
+    sources:
+    - hh
+  - note: musk
+    display: Musc
+    status: verified
+    sources:
+    - hh
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: Sel Marin 50 ml Eau de Parfum — Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/eau-de-parfum/104-sel-marin.html
+    accessed: '2026-12-21'
+  hh:
+    kind: official
+    title: Sel Marin — Heeley Parfums (heeley.com)
+    url: https://www.heeley.com/en/products/sel-marin
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers: heeley.com labels Top, Heart and Bottom. ''Algae'' is mapped to seaweed.'
+- 'Launch year and perfumer not verified: neither house page states them and no second source was found.'

@@ -1,0 +1,93 @@
+id: bdk-parfums-gris-charnel-edp
+house: bdk-parfums
+name: Gris Charnel
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bdk
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Bijaoui
+  status: verified
+  sources:
+  - bdk
+notes:
+  basis: published
+  top:
+  - note: fig
+    display: Figue
+    status: verified
+    sources:
+    - bdk
+  - note: black tea
+    display: Thé noir
+    status: verified
+    sources:
+    - bdk
+  - note: cardamom
+    display: Essence de cardamome
+    status: verified
+    sources:
+    - bdk
+  heart:
+  - note: iris
+    display: Absolu d'iris
+    status: verified
+    sources:
+    - bdk
+  - note: vetiver
+    display: Vétiver bourbon
+    status: verified
+    sources:
+    - bdk
+  base:
+  - note: sandalwood
+    display: Santal d'Inde
+    status: verified
+    sources:
+    - bdk
+  - note: tonka bean
+    display: Absolu de fève tonka
+    status: verified
+    sources:
+    - bdk
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bdk:
+    kind: official
+    title: Gris Charnel Eau de Parfum — BDK Parfums
+    url: https://bdkparfums.com/products/gris-charnel
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page (French note names) labels top, heart and base.
+- 'Launch year not verified: Nez magazine says 2019 but it is the only source found, so it is a single press source and not
+  recorded as verified. BDK also sells Gris Charnel Extrait de Parfum (not assigned in this batch).'

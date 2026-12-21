@@ -1,0 +1,94 @@
+id: matiere-premiere-encens-suave-edp
+house: matiere-premiere
+name: Encens Suave
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Aurélien Guichard
+  status: verified
+  sources:
+  - sniff
+  - cfb
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    display: Encens (Oman Frankincense)
+    status: verified
+    sources:
+    - mp
+  - note: labdanum
+    display: Ciste Labdanum Absolu
+    status: verified
+    sources:
+    - mp
+  - note: benzoin
+    display: Benjoin Absolu
+    status: verified
+    sources:
+    - mp
+  - note: coffee
+    display: Café Extraction
+    status: verified
+    sources:
+    - mp
+  - note: vanilla
+    display: Vanille Absolu
+    status: verified
+    sources:
+    - mp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mp:
+    kind: official
+    title: Encens Suave Eau de Parfum — Matière Première
+    url: https://matiere-premiere.com/products/encens-suave
+    accessed: '2026-12-21'
+  sniff:
+    kind: press
+    title: Encens Suave by Matiere Premiere (The Sniff, Dec 2020)
+    url: https://the-sniff.com/2020/12/11/encens-suave-by-matiere-premiere/
+    accessed: '2026-12-21'
+  cfb:
+    kind: press
+    title: Matiere Premiere Encens Suave review (ÇaFleureBon)
+    url: https://cafleurebon.com/matiere-premiere-encens-suave-review-aurelien-guichard-plus-masterpiece-incense-giveaway/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page names five materials in one list with no top/heart/base labels, so the notes are unlayered.
+- 'Launch year not verified: ÇaFleureBon says only that it was composed in 2019 (a composition date, not a launch), and The
+  Sniff gives no year. Perfumer rests on two press sources; the house page shows a quote from Guichard but does not label
+  him perfumer.'
+- Every size shows the Shopify text 'Variant sold out or unavailable' on the product page, but the same page and the house
+  collection page show a price and an Add to cart button; treated as on sale. Reviewer may want to re-check stock.

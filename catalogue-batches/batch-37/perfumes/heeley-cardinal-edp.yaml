@@ -1,0 +1,101 @@
+id: heeley-cardinal-edp
+house: heeley
+name: Cardinal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: white linen
+    status: verified
+    sources:
+    - hh
+  - note: pink pepper
+    display: Baie Rose
+    status: verified
+    sources:
+    - hh
+  - note: black pepper
+    status: verified
+    sources:
+    - hh
+  heart:
+  - note: labdanum
+    status: verified
+    sources:
+    - hh
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - hh
+  - note: myrrh
+    status: verified
+    sources:
+    - hh
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - hh
+  - note: ambergris
+    display: Grey Amber
+    status: verified
+    sources:
+    - hh
+  - note: patchouli
+    status: verified
+    sources:
+    - hh
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: Cardinal 100 ml Eau de Parfum — Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/eau-de-parfum/44-cardinal.html
+    accessed: '2026-12-21'
+  hh:
+    kind: official
+    title: Cardinal — Heeley Parfums (heeley.com)
+    url: https://www.heeley.com/en/products/cardinal
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers: heeley.com labels the three lines Top, Heart and Bottom; the older jamesheeley.com page lists the same nine notes
+  without labels.'
+- '''Grey Amber'' is mapped to ambergris (grey amber is the perfumery name for ambergris); ''Baie Rose'' to pink pepper. ''White
+  Linen'' is a house-named note with no single material behind it, kept as a new vocabulary entry.'
+- 'Launch year and perfumer not verified: neither house page states them; a 2006 Now Smell This review calls it a ''recent
+  release'' without a year and credits no one.'
