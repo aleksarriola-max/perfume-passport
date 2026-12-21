@@ -83,3 +83,14 @@ review_notes:
   the concentration.'
 - The house page loads but shows the product as sold out. No launch year or perfumer on the house page; both not verified
   (no further lookup beyond the house page).
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#7a7676"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#b8bcc2"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d8d4d4"
+  source: "h"

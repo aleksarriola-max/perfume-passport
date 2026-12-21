@@ -90,3 +90,15 @@ review_notes:
 - The page's spec table and its description paragraph differ slightly. Sandalwood is in the table's base but missing from
   the description's base, so sandalwood is left out. Notes follow the spec table. No launch year or perfumer on the house
   page; both not verified (no further lookup beyond the house page).
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f2efe2"
+  juice: "#ebe08e"
+  cap: "flat"
+  cap_colour: "#151515"
+  accent: "#9a9ea4"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "h"
