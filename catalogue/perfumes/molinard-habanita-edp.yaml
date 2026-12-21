@@ -100,3 +100,14 @@ review_notes:
 - 'Perfumer not_credited: neither the house page nor the two sources opened names anyone. Some sources attribute
   it to a named perfumer; not confirmed here.'
 - Editorial values are a curator draft for Aleks to overwrite.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#141414"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#111111"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c0302a"
+  source: "molinard_habanita"
