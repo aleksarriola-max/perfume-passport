@@ -1,0 +1,88 @@
+id: penhaligon-s-sartorial-edt
+house: penhaligon-s
+name: Sartorial
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+  - cpb
+  - nst
+perfumer:
+  value: Bertrand Duchaufour
+  status: verified
+  sources:
+  - cpb
+  - nst
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cardamom
+    status: verified
+    sources: &id001
+    - h
+  - note: lavender
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: leather
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: tonka bean
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Sartorial Eau de Toilette — Penhaligon's (UK)
+    url: https://www.penhaligons.com/uk/en/product/sartorial-000000000065173485
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Penhaligon's Sartorial fragrance review (6 Oct 2010) — Now Smell This
+    url: https://nstperfume.com/2010/10/06/penhaligons-sartorial-fragrance-review/
+    accessed: '2026-12-20'
+  cpb:
+    kind: press
+    title: 'The scent of the modern gent: Penhaligon''s Sartorial (archive, 2012) — The Candy Perfume Boy'
+    url: https://thecandyperfumeboy.com/2012/11/08/from-the-candy-perfume-boy-archives-the-scent-of-the-modern-gent-penhaligons-sartorial-perfume-review/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house pages list 'key notes' (cardamom, lavender, patchouli) with no layers. The UK description also names leather, vanilla and tonka bean, so those are added as house-named notes, unlayered. 'Steam' is not a material and is left out. The press pyramids (Now Smell This) were not used for notes.
+- 'Launch year 2010: The Candy Perfume Boy says 2010; the Now Smell This review is dated October 2010 but does not state the year itself (comments call it a 2010 release). Perfumer Bertrand Duchaufour is named by both.'

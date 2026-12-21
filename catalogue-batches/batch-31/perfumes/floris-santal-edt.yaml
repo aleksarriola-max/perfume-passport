@@ -1,0 +1,103 @@
+id: floris-santal-edt
+house: floris
+name: Santal
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - h
+  - note: black pepper
+    status: verified
+    sources: *id001
+  - note: cardamom
+    status: verified
+    sources: *id001
+  - note: cut grass
+    display: Green Grass
+    status: verified
+    sources: *id001
+  - note: lemon
+    status: verified
+    sources: *id001
+  heart:
+  - note: clove
+    display: Clove Bud
+    status: verified
+    sources: *id001
+  - note: lavender
+    status: verified
+    sources: *id001
+  - note: nutmeg
+    status: verified
+    sources: *id001
+  base:
+  - note: amber
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *id001
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+  - note: sandalwood
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: vetiver
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Santal Eau de Toilette — Floris London
+    url: https://www.florislondon.com/products/santal-eau-de-toilette
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Replaces the assigned Santal Eau de Parfum: Floris sells Santal as an Eau de Toilette (and a separate Santal Intense Eau de Parfum, a different perfume, not written here). Layers are the house''s top, middle and base lists; ''Middle'' mapped to heart.'
+- The house says only that it draws on a sandalwood fragrance first created by Floris in the 19th century. No launch year or perfumer is given and none was found.

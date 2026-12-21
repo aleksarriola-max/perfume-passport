@@ -1,0 +1,69 @@
+id: maison-louis-marie-no-02-le-long-fond-edp
+house: maison-louis-marie
+name: No.02 Le Long Fond
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: hinoki
+    display: Hinoki Wood
+    status: verified
+    sources: &id001
+    - h
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: No.02 Le Long Fond Eau de Parfum — Maison Louis Marie
+    url: https://maisonlouismarie.com/products/no-02-le-long-fond-eau-de-parfum
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this scent as an Eau de Parfum and a Perfume Oil (D-020: each is its own passport); the assignment''s ''Perfume'' label does not exist on the house site. Only the Eau de Parfum is written here.'
+- 'Layers (top, middle, base) as labelled on the house page. Launch year and perfumer not verified: the house page gives neither and no independent source for them was found.'

@@ -1,0 +1,94 @@
+id: imaginary-authors-cape-heartache-edp
+house: imaginary-authors
+name: Cape Heartache
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - help
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - cfb
+  - nst
+perfumer:
+  value: Josh Meyer
+  status: verified
+  sources:
+  - cfb
+  - nst
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fir
+    display: Douglas Fir
+    status: verified
+    sources: &id001
+    - h
+  - note: pine
+    display: Pine Resin
+    status: verified
+    sources: *id001
+  - note: hemlock
+    display: Western Hemlock
+    status: verified
+    sources: *id001
+  - note: vanilla leaf
+    status: verified
+    sources: *id001
+  - note: strawberry
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - dark
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cape Heartache — Imaginary Authors
+    url: https://imaginaryauthors.com/products/cape-heartache
+    accessed: '2026-12-20'
+  help:
+    kind: official
+    title: What concentration are Imaginary Authors fragrances? — Imaginary Authors help centre
+    url: https://imaginary-authors.gorgias.help/en-US/what-concentration-are-imaginary-authors-fragrances-366378
+    accessed: '2026-12-20'
+  cfb:
+    kind: press
+    title: 'New Niche Perfume Review: Imaginary Authors Cape Heartache (18 Nov 2013) — ÇaFleureBon'
+    url: https://cafleurebon.com/new-niche-perfume-review-imaginary-authors-cape-heartache-a-forest-and-a-lost-love-heartbroken-bottle-draw/
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Imaginary Authors Cape Heartache fragrance review (9 Dec 2013) — Now Smell This
+    url: https://nstperfume.com/2013/12/09/imaginary-authors-cape-heartache-dawn-spencer-hurwitz-amouse-bouche-fragrance-review/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page gives only ''Fragrance''; the house help centre says every Imaginary Authors fragrance is an Eau de Parfum (18 to 22%), so the label is Eau de Parfum (same approach as Memoirs of a Trespasser).'
+- The house lists seven items without layers; 'Old Growth' and 'Mountain Fog' are not materials and are left out. 'Vanilla leaf' is kept as its own note (not vanilla).
+- 'Launch year 2013: ÇaFleureBon reviews it as new in November 2013 and Now Smell This reviews it in December 2013; neither states the year outright, so a reviewer may want to confirm. Both name Josh Meyer as the perfumer.'

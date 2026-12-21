@@ -1,0 +1,95 @@
+id: kilian-roses-on-ice-perfume
+house: kilian
+name: Roses on Ice
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - forbes
+  - nst
+  - pf
+perfumer:
+  value: Frank Voelkl
+  status: verified
+  sources:
+  - h
+  - nst
+  - forbes
+notes:
+  basis: published
+  top:
+  - note: cucumber
+    status: verified
+    sources: &id001
+    - h
+  heart:
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources: *id001
+  - note: rose
+    status: verified
+    sources: *id001
+  base:
+  - note: sandalwood
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Roses on Ice (The Liquors) — Kilian Paris
+    url: https://www.bykilian.com/product/19797/82907/perfume/roses-on-ice/the-liquors
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: By Kilian Roses on Ice & Angels' Share, new fragrances (17 Aug 2020) — Now Smell This
+    url: https://nstperfume.com/2020/08/17/by-kilian-roses-on-ice-angels-share-new-fragrances/
+    accessed: '2026-12-20'
+  forbes:
+    kind: press
+    title: 'Perfume as an art: Kilian Hennessy on Roses on Ice and Angels'' Share (30 Sep 2020) — Forbes'
+    url: https://www.forbes.com/sites/allysonportee/2020/09/30/perfume-as-an-art-kilian-hennessy-talks-his-luxury-brand-and-the-launch-ofroses-on-ice-and-angels-share/
+    accessed: '2026-12-20'
+  pf:
+    kind: press
+    title: Stoelzle x Kilian Paris debut The Liquors collection (16 Nov 2020) — Perfumer & Flavorist
+    url: https://www.perfumerflavorist.com/fragrance/fine-fragrance/news/21874614/stoelzle-x-kilian-paris-debut-the-liquors-collection
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house page files it under ''Perfume'' (50 ml perfume plus refills), so the label is Perfume (D-017); retailers'' ''Eau de Parfum'' is not used. Layers as labelled on the house page.'
+- 'Launch year 2020: Forbes (30 Sep 2020, ''launching this month'', Oct 2020), Now Smell This (Aug 2020, ''will launch'') and Perfumer & Flavorist (Nov 2020). Perfumer Frank Voelkl (spelled Franck in Forbes and P&F) is named by the house page and the three press pieces. Now Smell This also mentions lime, which the house page does not list; not used.'

@@ -1,0 +1,89 @@
+id: ormonde-jayne-tolu-edp
+house: ormonde-jayne
+name: Tolu
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: juniper
+    display: Juniper Berry
+    status: verified
+    sources: &id001
+    - h
+  - note: orange blossom
+    status: verified
+    sources: *id001
+  - note: clary sage
+    status: verified
+    sources: *id001
+  heart:
+  - note: orchid
+    status: verified
+    sources: *id001
+  - note: geranium
+    display: Egyptian Geranium
+    status: verified
+    sources: *id001
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources: *id001
+  base:
+  - note: tolu balsam
+    display: Tolu
+    status: verified
+    sources: *id001
+  - note: tonka bean
+    status: verified
+    sources: *id001
+  - note: olibanum
+    display: Golden Frankincense
+    status: verified
+    sources: *id001
+  - note: amber
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Tolu Eau de Parfum — Ormonde Jayne
+    url: https://ormondejayne.com/en-us/products/tolu
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Pyramid as labelled by the house as head, heart and soul (soul read as base). The house's separate 'Perfume notes' summary also names Moroccan rose, which is not in the labelled pyramid and is left out (D-011). The page copy mentions a 'new parfum strength'; the label Eau de Parfum is used.
+- Launch year and perfumer not verified. ÇaFleureBon's page gives 2002 and names Geza Schoen and Linda Pilkington; Now Smell This (2005) credits only Linda Pilkington; Kafkaesque names Schoen only in a comment. No two sources agree on the credit, and 2002 has a single source (the house was founded in 2002).

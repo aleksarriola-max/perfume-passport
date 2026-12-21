@@ -1,0 +1,76 @@
+id: imaginary-authors-saint-julep-edp
+house: imaginary-authors
+name: Saint Julep
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - help
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mint
+    display: Sweet Mint
+    status: verified
+    sources: &id001
+    - h
+  - note: tangerine
+    status: verified
+    sources: *id001
+  - note: magnolia
+    display: Southern Magnolia
+    status: verified
+    sources: *id001
+  - note: bourbon
+    status: verified
+    sources: *id001
+  - note: sugar
+    display: Sugarcube
+    status: verified
+    sources: *id001
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Saint Julep — Imaginary Authors
+    url: https://imaginaryauthors.com/products/saint-julep
+    accessed: '2026-12-20'
+  help:
+    kind: official
+    title: What concentration are Imaginary Authors fragrances? — Imaginary Authors help centre
+    url: https://imaginary-authors.gorgias.help/en-US/what-concentration-are-imaginary-authors-fragrances-366378
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page gives only ''Fragrance''; the house help centre says every Imaginary Authors fragrance is an Eau de Parfum (18 to 22%), so the label is Eau de Parfum (same approach as Memoirs of a Trespasser).'
+- The house lists six items without layers; 'Grisalva' is not a recognised material and is left out.
+- 'Launch year and perfumer not verified: only one press source (ÇaFleureBon, 20 Jun 2017, ''releasing today'', perfumer Josh Meyer) was found, and two are needed.'

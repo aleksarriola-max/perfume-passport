@@ -1,0 +1,83 @@
+id: sol-de-janeiro-cheirosa-39-mist
+house: sol-de-janeiro
+name: Cheirosa 39
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - h
+  - hb
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jérôme Epinette
+  status: verified
+  sources:
+  - hb
+notes:
+  basis: published
+  top:
+  - note: coconut
+    display: Coconut Cream
+    status: verified
+    sources: &id001
+    - h
+  heart:
+  - note: vanilla
+    display: Toasted Vanilla
+    status: verified
+    sources: *id001
+  - note: orchid
+    display: Tropical Orchid
+    status: verified
+    sources: *id001
+  base:
+  - note: sandalwood
+    display: Creamy Sandalwood
+    status: verified
+    sources: *id001
+  - note: praline
+    display: Warm Praline
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cheirosa 39 Perfume Mist — Sol de Janeiro
+    url: https://soldejaneiro.com/products/cheirosa-39-perfume-mist
+    accessed: '2026-12-20'
+  hb:
+    kind: official
+    title: 'Cheirosa 39: from limited edition to lasting obsession — Sol de Janeiro blog'
+    url: https://soldejaneiro.com/blogs/fragrance/cheirosa-39-from-limited-edition-to-lasting-obsession
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers from the house ''Fragrance Notes'' section (top, mid, dry). A card lower on the same page differs (mid: warm vanilla; dry: toasted vanilla, no praline); praline is also named in the house description, so the main section was used.'
+- Perfumer Jérôme Epinette is named on the house blog. The blog says it was first released as a limited edition, discontinued in 2023 and brought back as permanent; no launch year is given, so the year is not verified. '39' refers to 1939 (inspiration), not a date.

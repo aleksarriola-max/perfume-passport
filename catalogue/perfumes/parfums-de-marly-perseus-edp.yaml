@@ -1,0 +1,90 @@
+id: parfums-de-marly-perseus-edp
+house: parfums-de-marly
+name: Perseus
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - bp
+  - bn
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - h
+  - note: grapefruit
+    status: verified
+    sources: *id001
+  heart:
+  - note: geranium
+    status: verified
+    sources: *id001
+  - note: blackcurrant bud
+    status: verified
+    sources: *id001
+  base:
+  - note: vetiver
+    status: verified
+    sources: *id001
+  - note: amberwood
+    status: verified
+    sources: *id001
+  - note: amber
+    display: Grey Amber
+    status: verified
+    sources: *id001
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Perseus Eau de Parfum — Parfums de Marly
+    url: https://parfums-de-marly.com/products/perseus
+    accessed: '2026-12-20'
+  bp:
+    kind: press
+    title: Parfums de Marly launches Perseus scent (27 Feb 2024) — Beauty Packaging
+    url: https://www.beautypackaging.com/breaking-news/parfums-de-marly-launches-perseus-scent/
+    accessed: '2026-12-20'
+  bn:
+    kind: press
+    title: The latest from Parfums de Marly — Beauty News NYC
+    url: https://www.beautynewsnycofficial.com/beauty/fragrance/the-latest-from-parfums-de-marly/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers as labelled on the house page. 'Grey Amber' is mapped to amber (it could mean ambergris; reviewer may want to check).
+- 'Launch year 2024: Beauty Packaging (27 Feb 2024) and Beauty News NYC (''launched in early 2024''). No perfumer is named by the house or by the sources checked; left not_verified rather than not_credited because only a few sources were searched.'

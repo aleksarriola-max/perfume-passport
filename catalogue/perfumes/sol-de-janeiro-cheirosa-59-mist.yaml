@@ -1,0 +1,96 @@
+id: sol-de-janeiro-cheirosa-59-mist
+house: sol-de-janeiro
+name: Cheirosa 59
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - gci
+  - bp
+perfumer:
+  value: Jérôme Epinette
+  status: verified
+  sources:
+  - gci
+  - bp
+notes:
+  basis: published
+  top:
+  - note: plum
+    display: Velvet Plum
+    status: verified
+    sources: &id001
+    - h
+  - note: violet
+    display: Sugared Violet
+    status: verified
+    sources: *id001
+  heart:
+  - note: orchid
+    display: Vanilla Orchid
+    status: verified
+    sources: *id001
+  - note: amber
+    display: Whipped Amber
+    status: verified
+    sources: *id001
+  base:
+  - note: sandalwood
+    display: Sheer Sandalwood
+    status: verified
+    sources: *id001
+  - note: vetiver
+    display: Fresh Vetiver
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cheirosa 59 Perfume Mist — Sol de Janeiro
+    url: https://soldejaneiro.com/products/cheirosa-59-perfume-mist
+    accessed: '2026-12-20'
+  gci:
+    kind: press
+    title: Sol de Janeiro Launches Cheirosa 59 Perfume Mist (17 Jan 2024) — GCI Magazine
+    url: https://gcimagazine.com/brands-products/fragrance-home/news/22884052/sol-de-janeiro-launches-cheirosa-59-perfume-mist
+    accessed: '2026-12-20'
+  bp:
+    kind: press
+    title: Sol de Janeiro introduces new Cheirosa 59 Perfume Mist (11 Jan 2024) — Beauty Packaging
+    url: https://beautypackaging.com/contents/view_breaking-news/2024-01-11/sol-de-janeiro-introduces-new-cheirosa-59-perfume-mist/
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house labels top, 'mid' and 'dry' layers, mapped to top, heart and base. A second block lower on the same page lists vanilla orchid and whipped amber under 'Top'; the 'Fragrance Notes' section was used.
+- 'Launch year 2024: GCI is dated 17 Jan 2024 and Beauty Packaging 11 Jan 2024 (its body text says 2023, apparently a typo). Perfumer Jérôme Epinette is named by both. A separate Cheirosa 59 Intense exists and is not covered here.'

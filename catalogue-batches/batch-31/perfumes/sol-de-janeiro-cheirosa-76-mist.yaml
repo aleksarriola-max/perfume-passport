@@ -1,0 +1,93 @@
+id: sol-de-janeiro-cheirosa-76-mist
+house: sol-de-janeiro
+name: Cheirosa 76
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - hb
+perfumer:
+  value: Gino Percontino
+  status: verified
+  sources:
+  - hb
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources: &id001
+    - h
+  - note: pear
+    display: Pear Nectar
+    status: verified
+    sources: *id001
+  heart:
+  - note: jasmine
+    display: Midnight Jasmine
+    status: verified
+    sources: *id001
+  - note: vanilla
+    display: Vanilla Crème
+    status: verified
+    sources: *id001
+  - note: freesia
+    display: Lush Freesia
+    status: verified
+    sources: *id001
+  base:
+  - note: amberwood
+    display: Amber Woods
+    status: verified
+    sources: *id001
+  - note: patchouli
+    display: Caramelized Patchouli
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cheirosa 76 Perfume Mist — Sol de Janeiro
+    url: https://soldejaneiro.com/products/cheirosa-76-perfume-mist
+    accessed: '2026-12-20'
+  hb:
+    kind: official
+    title: Introducing NEW Cheirosa 76 (previously After Hours) Perfume Mist (29 Aug 2023) — Sol de Janeiro blog
+    url: https://soldejaneiro.com/blogs/fragrance/introducing-new-after-hours-perfume-mist
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers (top, mid, dry) from the house page, mapped to top, heart and base.
+- Cheirosa 76 was previously sold as After Hours. The house blog dated 29 Aug 2023 introduces it as a limited-edition fall mist (one official source for 2023); Perfumer & Flavorist (Sep 2024) reports it joining the permanent range. Perfumer Gino Percontino is named on the house blog.

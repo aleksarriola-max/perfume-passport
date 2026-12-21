@@ -1,0 +1,87 @@
+id: maison-louis-marie-no-13-nouvelle-vague-edp
+house: maison-louis-marie
+name: No.13 Nouvelle Vague
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources: &id001
+    - h
+  - note: coconut
+    display: Coconut Waters
+    status: verified
+    sources: *id001
+  - note: lemon
+    status: verified
+    sources: *id001
+  heart:
+  - note: fig
+    display: Tuscan Fig
+    status: verified
+    sources: *id001
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources: *id001
+  - note: agave
+    status: verified
+    sources: *id001
+  base:
+  - note: vetiver
+    status: verified
+    sources: *id001
+  - note: amber
+    status: verified
+    sources: *id001
+  - note: sandalwood
+    display: Santal
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: No.13 Nouvelle Vague Eau de Parfum — Maison Louis Marie
+    url: https://maisonlouismarie.com/products/no-13-nouvelle-vague-eau-de-parfum
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this scent as an Eau de Parfum and a Perfume Oil (D-020: each is its own passport); the assignment''s ''Perfume'' label does not exist on the house site. Only the Eau de Parfum is written here.'
+- 'Layers (top, middle, base) as labelled on the house page. Launch year and perfumer not verified: the house page gives neither and no independent source for them was found.'
+- '''Muguet'' is mapped to lily of the valley, ''Santal'' to sandalwood and ''Coconut Waters'' to coconut.'

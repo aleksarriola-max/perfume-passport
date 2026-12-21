@@ -1,0 +1,93 @@
+id: glossier-you-doux-edp
+house: glossier
+name: You Doux
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - nst
+  - zoe
+perfumer:
+  value: Frank Voelkl
+  status: verified
+  sources:
+  - nst
+  - zoe
+notes:
+  basis: published
+  top:
+  - note: violet
+    display: Sweet Violet
+    status: verified
+    sources: &id001
+    - h
+  heart:
+  - note: palo santo
+    status: verified
+    sources: *id001
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources: *id001
+  - note: myrrh
+    status: verified
+    sources: *id001
+  base:
+  - note: ambrette
+    status: verified
+    sources: *id001
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Glossier You Doux — Glossier
+    url: https://www.glossier.com/products/glossier-you-doux
+    accessed: '2026-12-20'
+  nst:
+    kind: press
+    title: Glossier You Doux & You Rêve new fragrances (26 Sep 2024) — Now Smell This
+    url: https://nstperfume.com/2024/09/26/glossier-you-doux-you-reve-new-fragrances/
+    accessed: '2026-12-20'
+  zoe:
+    kind: press
+    title: Glossier You Rêve + Doux are the brand's two new perfumes (26 Sep 2024) — The Zoe Report
+    url: https://www.thezoereport.com/beauty/glossier-you-reve-doux-fragrances
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers as labelled on the house page. The Zoe Report says 'sweet iris' as the top note; the house page says sweet violet, which is used.
+- Launch 2024 (on sale 3 Oct 2024 per The Zoe Report; Now Smell This says early October). Perfumer Frank Voelkl is named by both press sources.

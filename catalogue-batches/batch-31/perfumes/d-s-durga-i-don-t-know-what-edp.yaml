@@ -1,0 +1,75 @@
+id: d-s-durga-i-don-t-know-what-edp
+house: d-s-durga
+name: I Don't Know What
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Essence
+    status: verified
+    sources: &id001
+    - h
+  heart:
+  - note: iso e super
+    status: verified
+    sources: *id001
+  - note: vetiver
+    display: Vetiver Acetate
+    status: verified
+    sources: *id001
+  base:
+  - note: civettone
+    status: verified
+    sources: *id001
+  - note: firsantol
+    status: verified
+    sources: *id001
+  - note: ambroxan
+    display: Ambrox Super
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: I Don't Know What — D.S. & Durga
+    url: https://dsanddurga.com/products/i-dont-know-what
+    accessed: '2026-12-20'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers as labelled on the house page. The house's own tagline is 'transparent radiance & bergamot'; the listed items are fragrance materials (aroma chemicals), kept as the house names them. 'Vetiver Acetate' is mapped to vetiver and 'Ambrox Super' to ambroxan.
+- 'Launch year not verified: Now Smell This (25 May 2018) reports the brand ''has launched'' it, but no second source was found, and two press sources are needed. No perfumer is named.'
