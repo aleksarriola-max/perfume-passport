@@ -88,13 +88,13 @@ review_notes:
   - Extra added under D-023 (a Maison Louis Marie number or concentration not yet in the catalogue).
   - The house lists Vanilla in both the middle and the base; it is kept once, in the middle layer, to avoid a duplicate.
 bottle:
-  body: "square"
-  shoulders: "square"
-  glass: "#eceeee"
-  juice: "#f4f2e6"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eef0f0"
+  juice: "#eef0dc"
   cap: "tall-cylinder"
-  cap_colour: "#121214"
+  cap_colour: "#0c0c0e"
   label: "plate"
   label_size: "large"
-  label_colour: "#d8d8b4"
+  label_colour: "#d6d6b4"
   source: "h"
