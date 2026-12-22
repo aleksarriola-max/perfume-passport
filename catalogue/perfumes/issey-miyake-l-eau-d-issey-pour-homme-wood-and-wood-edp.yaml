@@ -95,3 +95,15 @@ review_notes:
   on the page and no press was searched, so it is not_verified. The page names no perfumer.
 - The house text labels top, middle and base notes; 'middle' is stored as heart. Two types of wood in the middle are named
   as cedarwood and sandalwood essences in the list below it.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#dcc3ac"
+  juice: "#c99a72"
+  cap: "block"
+  cap_colour: "#6a4034"
+  accent: "#6a4034"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#4a3228"
+  source: "im_page"
