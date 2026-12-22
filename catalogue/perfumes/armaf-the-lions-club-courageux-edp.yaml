@@ -1,0 +1,108 @@
+id: armaf-the-lions-club-courageux-edp
+house: armaf
+name: The Lion's Club Courageux
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tobacco
+    display: Tobacco Leaf
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    status: verified
+    sources:
+    - h
+  - note: cinnamon
+    status: verified
+    sources:
+    - h
+  - note: honey
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cashmeran
+    status: verified
+    sources:
+    - h
+  - note: ozone
+    display: Ozonic Accords
+    status: verified
+    sources:
+    - h
+  - note: geranium
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: apple
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    display: Dry Amber
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: The Lion's Club Courageux - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/the-lions-club-courageux
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Spicy Notes.'
+- 'Page wording read as the same material: Tobacco Leaf -> tobacco; Ozonic Accords -> ozone; Dry Amber
+  -> amber.'

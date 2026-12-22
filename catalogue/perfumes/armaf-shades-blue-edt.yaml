@@ -1,0 +1,121 @@
+id: armaf-shades-blue-edt
+house: armaf
+name: Shades Blue
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: lime
+    status: verified
+    sources:
+    - h
+  - note: pineapple
+    status: verified
+    sources:
+    - h
+  - note: plum
+    status: verified
+    sources:
+    - h
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cedar
+    display: Cedar wood
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    display: Sandal wood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar leaf
+    display: Cedar leaves
+    status: verified
+    sources:
+    - h
+  - note: geranium
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: rosemary
+    status: verified
+    sources:
+    - h
+  - note: sage
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Shades Blue - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/shades-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Mbergris.'
+- 'Page wording read as the same material: Violet leaves -> violet leaf; Cedar wood -> cedar; Sandal wood
+  -> sandalwood; White musk -> musk; Cedar leaves -> cedar leaf.'

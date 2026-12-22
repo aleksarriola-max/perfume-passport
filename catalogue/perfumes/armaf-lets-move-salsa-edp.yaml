@@ -1,0 +1,98 @@
+id: armaf-lets-move-salsa-edp
+house: armaf
+name: Let's Move Salsa
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: dragon fruit
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cherry
+    status: verified
+    sources:
+    - h
+  - note: peony
+    status: verified
+    sources:
+    - h
+  - note: frangipani
+    status: verified
+    sources:
+    - h
+  - note: almond
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    display: Solar Vanilla
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Let's Move Salsa - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/lets-move-salsa
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Woods.'
+- 'Page wording read as the same material: Solar Vanilla -> vanilla.'
+- This page gives no concentration field; the concentration comes from the house's own description line
+  ("Unisex Eau de Parfum"). The notes are in the house's own Top/Middle/Base bullet list. The page gives
+  no family, seasons or occasions, so those are editorial guesses.

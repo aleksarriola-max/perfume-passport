@@ -1,0 +1,73 @@
+id: armaf-island-breeze-edp
+house: armaf
+name: Island Breeze
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach
+    status: verified
+    sources:
+    - h
+  - note: berries
+    display: Wild Berries
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Island Breeze - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/island-breeze
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Page wording read as the same material: Wild Berries -> berries; White Musk -> musk.'
