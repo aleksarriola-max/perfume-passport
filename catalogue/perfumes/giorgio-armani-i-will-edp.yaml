@@ -1,0 +1,85 @@
+id: giorgio-armani-i-will-edp
+house: giorgio-armani
+name: I Will
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_iwill
+launch_year:
+  value: 2026
+  status: verified
+  sources:
+  - nst_iwill
+  - bp_iwill
+perfumer:
+  value: Alberto Morillas and Nathalie Lorson
+  status: verified
+  sources:
+  - nst_iwill
+  - bp_iwill
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - ca_iwill
+    - nst_iwill
+  - note: vanilla
+    display: Madagascar Vanilla Absolute
+    status: verified
+    sources:
+    - ca_iwill
+    - nst_iwill
+    - bp_iwill
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bp_iwill:
+    kind: press
+    title: Armani Beauty launches I Will Eau de Parfum (Beauty Packaging, Aug 2026)
+    url: https://www.beautypackaging.com/breaking-news/armani-beauty-launches-i-will-eau-de-parfum/
+    accessed: '2026-12-21'
+  ca_iwill:
+    kind: official
+    title: Giorgio Armani I Will Eau de Parfum — Armani Beauty Canada
+    url: https://www.armani-beauty.ca/en_CA/fragrances/men-s-fragrances/i-will/giorgio-armani-i-will-eau-de-parfum/ww-01105-arm.html
+    accessed: '2026-12-21'
+  nst_iwill:
+    kind: press
+    title: Giorgio Armani I Will new fragrance (Now Smell This, Jul 2026)
+    url: https://nstperfume.com/2026/07/22/giorgio-armani-i-will-new-fragrance/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house notes field gives bergamot, vanilla and ''woody leather''; leather is only a generic ''woody leather notes''
+  phrase, so 2 notes are usable.'
+- Press (Now Smell This) also names lavender, violet leaf and cardamom; each has a single press source so they are excluded
+  (D-011).
+- Launch year 2026 from two press posts (July and August 2026); both say it launches/launched in 2026, with no exact date.

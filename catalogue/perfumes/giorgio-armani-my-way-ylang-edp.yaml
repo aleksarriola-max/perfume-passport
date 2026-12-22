@@ -1,0 +1,95 @@
+id: giorgio-armani-my-way-ylang-edp
+house: giorgio-armani
+name: My Way Ylang
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_myway_ylang
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mango
+    display: Mango Accord
+    status: verified
+    sources:
+    - ca_myway_ylang
+  - note: bergamot
+    display: Bergamot Oil
+    status: verified
+    sources:
+    - ca_myway_ylang
+  heart:
+  - note: ylang-ylang
+    display: Ylang Ylang Essence
+    status: verified
+    sources:
+    - ca_myway_ylang
+  - note: coconut
+    display: Coconut Water Accord
+    status: verified
+    sources:
+    - ca_myway_ylang
+  - note: tuberose
+    display: Tuberose Heart Absolute
+    status: verified
+    sources:
+    - ca_myway_ylang
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - ca_myway_ylang
+  - note: vanilla
+    display: Vanilla Bourbon Infusion
+    status: verified
+    sources:
+    - ca_myway_ylang
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - ca_myway_ylang
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_myway_ylang:
+    kind: official
+    title: My Way Eau de Parfum Ylang — Armani Beauty Canada
+    url: https://www.armani-beauty.ca/en_CA/fragrances/women-s-fragrances/my-way-eau-de-parfum-ylang/ww-00920-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the Canadian house page, which labels Top, Heart and Base notes. 'White flowers' in the top is generic and left
+  out.
+- Launch year and perfumer are not on the house page; not_verified.

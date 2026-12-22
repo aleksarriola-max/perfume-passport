@@ -1,0 +1,88 @@
+id: giorgio-armani-prive-oud-nacre-edp
+house: giorgio-armani
+name: Armani Privé Oud Nacré
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - uk_prive_oudnacre
+launch_year:
+  status: not_verified
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - uk_prive_oudnacre
+  - nst_nacre
+notes:
+  basis: house_prose
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - uk_prive_oudnacre
+  heart:
+  - note: jasmine
+    display: Jasmine Grandiflorum
+    status: verified
+    sources:
+    - uk_prive_oudnacre
+  - note: oud
+    display: Oud Accord
+    status: verified
+    sources:
+    - uk_prive_oudnacre
+  base:
+  - note: patchouli
+    display: Guatemalan Patchouli Essence
+    status: verified
+    sources:
+    - uk_prive_oudnacre
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - uk_prive_oudnacre
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_nacre:
+    kind: press
+    title: Armani Privé Orange Méditerranée and Oud Nacré new fragrances (Now Smell This, Dec 2025)
+    url: https://nstperfume.com/2025/12/23/armani-prive-orange-mediterranee-oud-nacre-new-fragrances/
+    accessed: '2026-12-21'
+  uk_prive_oudnacre:
+    kind: official
+    title: Armani/Privé Oud Nacré Eau de Parfum — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/armani-prive/les-terres-precieuses/armani-prive-oud-nacre-eau-de-parfum/ww-01024-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Order taken from the house's 'Olfaction Story' prose, not labelled top/heart/base.
+- 'Perfumer Alberto Morillas is on the house page and in Now Smell This (Dec 2025). Launch year: only the Now Smell This post
+  (23 Dec 2025) exists, so it is not_verified.'

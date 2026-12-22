@@ -1,0 +1,82 @@
+id: giorgio-armani-prive-oud-royal-edp-intense
+house: giorgio-armani
+name: Armani Privé Oud Royal
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - ca_prive_oudroyal
+launch_year:
+  status: not_verified
+perfumer:
+  value: Evelyne Boulanger
+  status: verified
+  sources:
+  - ca_prive_oudroyal
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - ca_prive_oudroyal
+  - note: guaiac wood
+    status: verified
+    sources:
+    - ca_prive_oudroyal
+  - note: saffron
+    display: Saffron Accord
+    status: verified
+    sources:
+    - ca_prive_oudroyal
+  - note: amber
+    status: verified
+    sources:
+    - ca_prive_oudroyal
+  - note: myrrh
+    status: verified
+    sources:
+    - ca_prive_oudroyal
+  - note: incense
+    status: verified
+    sources:
+    - ca_prive_oudroyal
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_prive_oudroyal:
+    kind: official
+    title: Armani/Privé Oud Royal — Armani Beauty Canada
+    url: https://www.armani-beauty.ca/en_CA/armani-prive/les-mille-et-une-nuits/armani-prive-oud-royal/ww-00395-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Key notes on the page are oud wood, guaiac wood and saffron accord; the description also names amber, myrrh and incense,
+  which are kept. 'Spices' is generic. No layer labels.
+- Concentration 'Eau de Parfum Intense' is in the Canadian page title.
+- Perfumer Evelyne Boulanger is on the house page. Launch year is not on the page; not_verified.

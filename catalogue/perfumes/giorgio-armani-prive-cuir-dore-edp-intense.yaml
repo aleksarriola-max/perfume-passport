@@ -1,0 +1,91 @@
+id: giorgio-armani-prive-cuir-dore-edp-intense
+house: giorgio-armani
+name: Armani Privé Cuir Doré
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - uk_prive_dore
+launch_year:
+  status: not_verified
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - uk_prive_dore
+  - nst_cuirs
+notes:
+  basis: house_prose
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - uk_prive_dore
+  heart:
+  - note: saffron
+    display: Saffron Accord
+    status: verified
+    sources:
+    - uk_prive_dore
+  - note: labdanum
+    status: verified
+    sources:
+    - uk_prive_dore
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - uk_prive_dore
+  - note: amber
+    status: verified
+    sources:
+    - uk_prive_dore
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources:
+    - uk_prive_dore
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_cuirs:
+    kind: press
+    title: Armani Privé Cuir Doré and Cuir Rubis new perfumes (Now Smell This, Sep 2026)
+    url: https://nstperfume.com/2026/09/29/armani-prive-cuir-dore-cuir-rubis-new-perfumes/
+    accessed: '2026-12-21'
+  uk_prive_dore:
+    kind: official
+    title: Armani/Privé Cuir Doré — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/armani-prive/les-mille-et-une-nuits/armani-prive-cuir-dore/ww-01107-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Order taken from the house's 'Olfaction Story' (black pepper first, then saffron and labdanum, then leather with amber and
+  bourbon vanilla), not labelled top/heart/base.
+- Concentration from the page's description heading 'Cuir Doré Eau de Parfum Intense'; the title has no label.
+- 'Perfumer Dominique Ropion is on the house page and in Now Smell This (Sep 2026). Launch year: single press post, so not_verified.'

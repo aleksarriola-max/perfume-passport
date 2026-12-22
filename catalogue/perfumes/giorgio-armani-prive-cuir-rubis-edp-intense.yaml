@@ -1,0 +1,86 @@
+id: giorgio-armani-prive-cuir-rubis-edp-intense
+house: giorgio-armani
+name: Armani Privé Cuir Rubis
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - uk_prive_rubis
+launch_year:
+  status: not_verified
+perfumer:
+  value: Violaine Collas
+  status: verified
+  sources:
+  - uk_prive_rubis
+  - nst_cuirs
+notes:
+  basis: unlayered
+  unlayered:
+  - note: plum
+    display: Plum Accord
+    status: verified
+    sources:
+    - uk_prive_rubis
+  - note: licorice
+    display: Licorice Accord
+    status: verified
+    sources:
+    - uk_prive_rubis
+  - note: vanilla
+    display: Vanilla (Jungle Essence and Absolute)
+    status: verified
+    sources:
+    - uk_prive_rubis
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - uk_prive_rubis
+  - note: suede
+    status: verified
+    sources:
+    - uk_prive_rubis
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_cuirs:
+    kind: press
+    title: Armani Privé Cuir Doré and Cuir Rubis new perfumes (Now Smell This, Sep 2026)
+    url: https://nstperfume.com/2026/09/29/armani-prive-cuir-dore-cuir-rubis-new-perfumes/
+    accessed: '2026-12-21'
+  uk_prive_rubis:
+    kind: official
+    title: Armani/Privé Cuir Rubis — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/armani-prive/les-mille-et-une-nuits/armani-prive-cuir-rubis/ww-01108-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the page's description heading 'Cuir Rubis Eau de Parfum Intense'; the title has no label.
+- 'Perfumer Violaine Collas is on the house page and in Now Smell This (Sep 2026). Launch year: single press post (Sep 2026),
+  so not_verified.'

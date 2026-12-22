@@ -1,0 +1,71 @@
+id: giorgio-armani-prive-iris-bleu-edt
+house: giorgio-armani
+name: Armani Privé Iris Bleu
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - uk_prive_iris
+launch_year:
+  status: not_verified
+perfumer:
+  value: Dora Baghriche
+  status: verified
+  sources:
+  - uk_prive_iris
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    display: Iris (Orris Butter)
+    status: verified
+    sources:
+    - uk_prive_iris
+  - note: jasmine
+    display: Jasmine Grandiflorum
+    status: verified
+    sources:
+    - uk_prive_iris
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - uk_prive_iris
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_prive_iris:
+    kind: official
+    title: Armani/Privé Iris Bleu — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/armani-prive/les-eaux/armani-prive-iris-bleu/ww-00918-arm-1.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes on the house page, with no top/heart/base labels.'
+- Concentration is the 'Eau de Toilette' in the page title. The page says the Les Eaux range is being relabelled Eau de Parfum
+  and that bottles may ship under either label; the label on this page's title/description is used.
+- Launch year is not on the house page; not_verified.

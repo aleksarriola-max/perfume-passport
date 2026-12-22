@@ -1,0 +1,72 @@
+id: giorgio-armani-prive-rose-d-arabie-edp
+house: giorgio-armani
+name: Armani Privé Rose d'Arabie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_prive_rosearabie
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Damascena Rose
+    status: verified
+    sources:
+    - ca_prive_rosearabie
+  - note: saffron
+    status: verified
+    sources:
+    - ca_prive_rosearabie
+  - note: patchouli
+    status: verified
+    sources:
+    - ca_prive_rosearabie
+  - note: amber
+    display: Golden Amber
+    status: verified
+    sources:
+    - ca_prive_rosearabie
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_prive_rosearabie:
+    kind: official
+    title: Armani/Privé Rose d'Arabie — Armani Beauty Canada
+    url: https://www.armani-beauty.ca/en_CA/armani-prive/les-mille-et-une-nuits/armani-prive-rose-d-arabie/ww-00167-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page has no concentration in its title; its FAQ says the perfume is formulated in a 'high Eau de Parfum concentration',
+  which is used as the house's label. Please double-check.
+- Notes from the house description; no layer labels.
+- Launch year and perfumer are not on the house page; not_verified.

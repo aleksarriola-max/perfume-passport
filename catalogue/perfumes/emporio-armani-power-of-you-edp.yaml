@@ -1,0 +1,90 @@
+id: emporio-armani-power-of-you-edp
+house: emporio-armani
+name: Power of You
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - uk_poy_edp
+launch_year:
+  value: 2026
+  status: verified
+  sources:
+  - nst_poy
+  - jd_poy
+perfumer:
+  value: Nisrine Bouazzaoui Grillié and Nadège Le Garlantezec
+  status: verified
+  sources:
+  - nst_poy
+  - jd_poy
+notes:
+  basis: published
+  top:
+  - note: passion fruit
+    display: Maracuja Accord
+    status: verified
+    sources:
+    - uk_poy_edp
+  heart:
+  - note: frangipani
+    display: Frangipani Accord
+    status: verified
+    sources:
+    - uk_poy_edp
+  base:
+  - note: vanilla
+    display: Vanilla Bourbon Absolute
+    status: verified
+    sources:
+    - uk_poy_edp
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jd_poy:
+    kind: press
+    title: Kendall Jenner named Emporio Armani fragrance ambassador (Jing Daily, Jan 2026)
+    url: https://jingdaily.com/intels/2026-01/08/kendall-jenner-named-emporio-armani-fragrance-ambassador
+    accessed: '2026-12-21'
+  nst_poy:
+    kind: press
+    title: Giorgio Armani Power of You new fragrance (Now Smell This, Jan 2026)
+    url: https://nstperfume.com/2026/01/06/giorgio-armani-power-of-you-new-fragrance/
+    accessed: '2026-12-21'
+  uk_poy_edp:
+    kind: official
+    title: Emporio Armani Power of You Eau de Parfum — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/womens-perfumes/emporio-armani-for-her/emporio-armani-power-of-you-eau-de-parfum/ww-01050-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes. Now Smell This also names bitter orange, lemon, benzoin and cistus, each from one press source, so
+  they are excluded.'
+- 'Launch year 2026: Now Smell This (6 Jan 2026) says it launches later in January; Jing Daily (Jan 2026) says it launches
+  in Europe on January 20. Jing Daily''s text gives no year, only its URL date. Perfumers are named in both posts (Jing Daily
+  writes ''Nisrine Grillié'').'

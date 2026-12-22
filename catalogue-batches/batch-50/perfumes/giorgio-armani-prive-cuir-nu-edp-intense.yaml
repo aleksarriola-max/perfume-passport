@@ -1,0 +1,71 @@
+id: giorgio-armani-prive-cuir-nu-edp-intense
+house: giorgio-armani
+name: Armani Privé Cuir Nu
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - uk_prive_cuirnu
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - uk_prive_cuirnu
+  - note: coffee
+    display: Coffee Accord
+    status: verified
+    sources:
+    - uk_prive_cuirnu
+  - note: rose
+    status: verified
+    sources:
+    - uk_prive_cuirnu
+  - note: oud
+    display: Oud Accord
+    status: verified
+    sources:
+    - uk_prive_cuirnu
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_prive_cuirnu:
+    kind: official
+    title: Armani/Privé Cuir Nu — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/armani-prive/armani-prive-cuir-nu/ww-01017-arm-1.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the page's description heading 'Cuir Nu Eau de Parfum Intense'; the title has no label.
+- Now Smell This (10 Jul 2025, nstperfume.com/2025/07/10/armani-prive-cuir-nu-new-perfume/) credits Delphine Lebeau and dates
+  the launch to 2025, but each is a single press source, so perfumer and year are not_verified.

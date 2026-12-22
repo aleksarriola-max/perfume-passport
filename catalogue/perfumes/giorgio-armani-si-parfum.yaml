@@ -1,0 +1,78 @@
+id: giorgio-armani-si-parfum
+house: giorgio-armani
+name: Sì
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - uk_si_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    display: Blackcurrant Nectar
+    status: verified
+    sources:
+    - uk_si_parfum
+  - note: saffron
+    display: Saffron Accord
+    status: verified
+    sources:
+    - uk_si_parfum
+  heart:
+  - note: rose
+    display: Rose Damascena
+    status: verified
+    sources:
+    - uk_si_parfum
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - uk_si_parfum
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - uk_si_parfum
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_si_parfum:
+    kind: official
+    title: Sì Parfum — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/si-parfum/ww-01011-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the UK house page.
+- Launch year and perfumer are not on the house page; not_verified.

@@ -1,0 +1,75 @@
+id: giorgio-armani-prive-figuier-eden-edt
+house: giorgio-armani
+name: Armani Privé Figuier Eden
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - uk_prive_figuier
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - uk_prive_figuier
+  heart:
+  - note: fig
+    display: Velvety Green Fig Accord
+    status: verified
+    sources:
+    - uk_prive_figuier
+  - note: iris
+    display: Powdery Moroccan Iris
+    status: verified
+    sources:
+    - uk_prive_figuier
+  base:
+  - note: amberwood
+    display: Wood of Amber
+    status: verified
+    sources:
+    - uk_prive_figuier
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_prive_figuier:
+    kind: official
+    title: Armani/Privé Figuier Eden Eau de Toilette — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/armani-prive/les-eaux/figuier-eden-eau-de-toilette/AP30023.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Order from the UK house description (top citrus zest and pink pepper, heart fig and iris, base 'wood of amber'), not labelled
+  top/heart/base. 'Citrus zest' and 'spicy notes' are generic; 'wood of amber' is read as amberwood.
+- Concentration is the 'Eau de Toilette' in the page title. The page says the Les Eaux range is being relabelled Eau de Parfum
+  and that bottles may ship under either label; the label on this page's title/description is used.
+- Launch year and perfumer are not on the house page; not_verified.

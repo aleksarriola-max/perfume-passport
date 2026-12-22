@@ -1,0 +1,67 @@
+id: giorgio-armani-si-passione-eau-de-parfum-intense
+house: giorgio-armani
+name: Sì Passione
+live: false
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - ca_si_passione_intense
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pear
+    display: Pear Accord
+    status: verified
+    sources:
+    - ca_si_passione_intense
+  - note: jasmine
+    display: Jasmine Superinfusion
+    status: verified
+    sources:
+    - ca_si_passione_intense
+  - note: vanilla
+    status: verified
+    sources:
+    - ca_si_passione_intense
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_si_passione_intense:
+    kind: official
+    title: Sì Passione Eau de Parfum Intense — Armani Beauty Canada
+    url: https://www.armani-beauty.ca/en_CA/fragrances/women-s-fragrances/si-passione-eau-de-parfum-intense/ww-00893-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes. The page shows pear accord, jasmine superinfusion and vanilla under Top, Heart and Base headings but
+  does not pair them explicitly, so they are kept unlayered. Its FAQ names other Sì notes (blackcurrant nectar, bourbon vanilla)
+  that belong to other products, so they are not used.'
+- Launch year and perfumer are not on the house page; not_verified.

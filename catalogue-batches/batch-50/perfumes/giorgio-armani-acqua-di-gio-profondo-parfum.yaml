@@ -1,0 +1,83 @@
+id: giorgio-armani-acqua-di-gio-profondo-parfum
+house: giorgio-armani
+name: Acqua di Giò Profondo
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - uk_adg_profondo_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - uk_adg_profondo_parfum
+  heart:
+  - note: immortelle
+    display: Everlasting Essence
+    status: verified
+    sources:
+    - uk_adg_profondo_parfum
+  - note: violet leaf
+    display: Violet Leaf Absolute
+    status: verified
+    sources:
+    - uk_adg_profondo_parfum
+  - note: lavandin
+    status: verified
+    sources:
+    - uk_adg_profondo_parfum
+  base:
+  - note: cistus
+    display: Cistus Absolute
+    status: verified
+    sources:
+    - uk_adg_profondo_parfum
+  - note: patchouli
+    status: verified
+    sources:
+    - uk_adg_profondo_parfum
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_adg_profondo_parfum:
+    kind: official
+    title: Acqua di Giò Profondo Parfum — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/mens-perfumes/acqua-di-gio/acqua-di-gio-profondo-parfum/ww-00854-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the UK house page. The page text also names lemon essence and resinous vetiver without a clear layer, so they
+  are excluded (D-011); marine and woody-mineral accords are generic.
+- Launch year and perfumer are not on the house page; not_verified. The Profondo Eau de Parfum is a separate, existing passport.

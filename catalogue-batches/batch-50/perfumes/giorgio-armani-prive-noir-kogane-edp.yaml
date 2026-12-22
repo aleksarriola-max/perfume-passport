@@ -1,0 +1,60 @@
+id: giorgio-armani-prive-noir-kogane-edp
+house: giorgio-armani
+name: Armani Privé Noir Kogane
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - uk_prive_noir
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vetiver
+    status: verified
+    sources:
+    - uk_prive_noir
+  - note: saffron
+    status: verified
+    sources:
+    - uk_prive_noir
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_prive_noir:
+    kind: official
+    title: Armani/Privé Noir Kogane — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/armani-prive/les-terres-precieuses/armani-prive-noir-kogane/ww-00814-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the page names only vetiver and saffron.'
+- Concentration from the page subtitle 'woody leathery spicy eau de parfum'. The page mentions 2024 for Blanc Kogane and Noir
+  Kogane, but it is a marketing line, so launch year stays not_verified.

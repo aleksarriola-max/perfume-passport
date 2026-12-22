@@ -1,0 +1,79 @@
+id: giorgio-armani-acqua-di-gio-edp
+house: giorgio-armani
+name: Acqua di Giò
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - uk_adg_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - uk_adg_edp
+  heart:
+  - note: clary sage
+    status: verified
+    sources:
+    - uk_adg_edp
+  - note: lavandin
+    status: verified
+    sources:
+    - uk_adg_edp
+  - note: geranium
+    status: verified
+    sources:
+    - uk_adg_edp
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - uk_adg_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - uk_adg_edp
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_adg_edp:
+    kind: official
+    title: Acqua di Giò Eau de Parfum — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/mens-perfumes/acqua-di-gio/acqua-di-gio-eau-de-parfum/ww-00845-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the UK house page. 'Marine notes' in the top is generic and left out.
+- Launch year and perfumer are not on the house page; no second press source was found, so both are not_verified.

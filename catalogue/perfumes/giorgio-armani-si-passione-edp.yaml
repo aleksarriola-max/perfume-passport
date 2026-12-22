@@ -1,0 +1,83 @@
+id: giorgio-armani-si-passione-edp
+house: giorgio-armani
+name: Sì Passione
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - us_si_passione
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - us_si_passione
+  - note: blackcurrant
+    display: Blackcurrant Nectar Accord
+    status: verified
+    sources:
+    - us_si_passione
+  - note: cedar
+    display: Cedarwood Essence
+    status: verified
+    sources:
+    - us_si_passione
+  - note: pear
+    display: Sparkling Pear
+    status: verified
+    sources:
+    - us_si_passione
+  - note: rose
+    display: Rose Petal
+    status: verified
+    sources:
+    - us_si_passione
+  - note: vanilla
+    display: Woody Vanilla
+    status: verified
+    sources:
+    - us_si_passione
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  us_si_passione:
+    kind: official
+    title: Sì Passione Eau de Parfum — Armani Beauty US
+    url: https://www.giorgioarmanibeauty-usa.com/fragrances/womens-perfume/si/si-passione-eau-de-parfum/A2104.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page's key notes are jasmine, blackcurrant nectar and cedarwood; its description also names sparkling pear, rose petal
+  and woody vanilla, which are kept as notes. No top/heart/base labels, so unlayered.
+- Launch year and perfumer are not on the house page; not_verified.

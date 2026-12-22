@@ -1,0 +1,75 @@
+id: giorgio-armani-prive-musc-shamal-edp-intense
+house: giorgio-armani
+name: Armani Privé Musc Shamal
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - uk_prive_musc
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - uk_prive_musc
+  - note: rose
+    status: verified
+    sources:
+    - uk_prive_musc
+  - note: aldehydes
+    status: verified
+    sources:
+    - uk_prive_musc
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - uk_prive_musc
+  - note: vanilla
+    status: verified
+    sources:
+    - uk_prive_musc
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_prive_musc:
+    kind: official
+    title: Musc Shamal Eau de Parfum Intense — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/armani-prive/les-mille-et-une-nuits/musc-shamal/ww-00206-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house names this one 'Musc Shamal' (without the Armani/Privé prefix in the title); it sits in the Armani/Privé Les Mille
+  et Une Nuits listing, so the name here follows the line.
+- Notes from the page keywords and description (no layer labels); 'ambery woods' is generic.
+- Launch year and perfumer are not on the house page; not_verified.

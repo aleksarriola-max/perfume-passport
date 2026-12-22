@@ -1,0 +1,73 @@
+id: emporio-armani-he-edt
+house: emporio-armani
+name: He
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - uk_he_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: yuzu
+    display: Japanese Yuzu Accord
+    status: verified
+    sources:
+    - uk_he_edt
+  heart:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - uk_he_edt
+  base:
+  - note: cardamom
+    display: Cardamom Accord
+    status: verified
+    sources:
+    - uk_he_edt
+  - note: vetiver
+    status: verified
+    sources:
+    - uk_he_edt
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_he_edt:
+    kind: official
+    title: Emporio Armani He Eau de Toilette — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/mens-perfumes/stronger-with-you/emporio-armani-he-eau-de-toilette/ww-00409-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the UK house page.
+- Launch year and perfumer are not on the house page; not_verified.

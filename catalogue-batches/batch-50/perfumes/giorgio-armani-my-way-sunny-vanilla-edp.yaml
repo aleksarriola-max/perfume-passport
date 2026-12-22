@@ -1,0 +1,84 @@
+id: giorgio-armani-my-way-sunny-vanilla-edp
+house: giorgio-armani
+name: My Way Sunny Vanilla
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_myway_sunny
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pineapple
+    display: Pineapple Accord
+    status: verified
+    sources:
+    - ca_myway_sunny
+  - note: bergamot
+    display: Bergamot Essence
+    status: verified
+    sources:
+    - ca_myway_sunny
+  heart:
+  - note: tuberose
+    display: Tuberose Heart
+    status: verified
+    sources:
+    - ca_myway_sunny
+  - note: jasmine
+    display: Jasmine Superinfusion
+    status: verified
+    sources:
+    - ca_myway_sunny
+  base:
+  - note: vanilla
+    display: Vanilla Infusion
+    status: verified
+    sources:
+    - ca_myway_sunny
+  - note: musk
+    display: Creamy Musk Accord
+    status: verified
+    sources:
+    - ca_myway_sunny
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_myway_sunny:
+    kind: official
+    title: My Way Eau de Parfum Sunny Vanilla — Armani Beauty Canada
+    url: https://www.armani-beauty.ca/en_CA/fragrances/women-s-fragrances/my-way-eau-de-parfum-sunny-vanilla/ww-01022-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers from the Canadian house page.
+- Launch year and perfumer are not on the house page; not_verified.

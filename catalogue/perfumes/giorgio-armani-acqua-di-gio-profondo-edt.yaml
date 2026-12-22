@@ -1,0 +1,84 @@
+id: giorgio-armani-acqua-di-gio-profondo-edt
+house: giorgio-armani
+name: Acqua di Giò Profondo
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - uk_adg_profondo_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Lemon Essence
+    status: verified
+    sources:
+    - uk_adg_profondo_edt
+  - note: grapefruit
+    display: Grapefruit Essence
+    status: verified
+    sources:
+    - uk_adg_profondo_edt
+  heart:
+  - note: lavandin
+    display: Lavandin Essence
+    status: verified
+    sources:
+    - uk_adg_profondo_edt
+  - note: cypress
+    display: Cypress Essence
+    status: verified
+    sources:
+    - uk_adg_profondo_edt
+  - note: calone
+    status: verified
+    sources:
+    - uk_adg_profondo_edt
+  base:
+  - note: patchouli
+    display: Guatemalan Patchouli
+    status: verified
+    sources:
+    - uk_adg_profondo_edt
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_adg_profondo_edt:
+    kind: official
+    title: Acqua di Giò Profondo Eau de Toilette — Armani Beauty UK
+    url: https://www.armanibeauty.co.uk/perfume/mens-perfumes/acqua-di-gio/acqua-di-gio-profondo-eau-de-toilette/ww-00963-arm.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers from the ''Key Notes'' section of the UK house page. Left out: ''fresh spices'', ''aquatic accord'' and ''woody
+  mineral accord'' (generic).'
+- Launch year and perfumer are not on the house page; not_verified.
