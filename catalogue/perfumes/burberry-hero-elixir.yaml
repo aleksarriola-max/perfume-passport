@@ -67,3 +67,14 @@ review_notes:
   unless recorded above.
 - 'Draft: only 3 verified notes. House label is ''Elixir de Parfum''; the list value Elixir is used (as for Her Elixir, D-020).
   ''Leathery vanilla'' is recorded as vanilla, not as leather.'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#15100c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d9a860"
+  source: "bb"

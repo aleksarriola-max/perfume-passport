@@ -104,3 +104,15 @@ review_notes:
 - The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
   or not available online in the US; the product page is still current.
 - '''Mystikal'' in the base is a house trade name and is not recorded.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1f3a2c"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#f1eee6"
+  accent: "#c9a64a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9c9a0"
+  source: "amouage_page"

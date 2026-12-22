@@ -87,3 +87,15 @@ review_notes:
 - The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
   or not available online in the US; the product page is still current.
 - '''Mystikal'' in the heart is a house trade name and is not recorded.'
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#c8e6b8"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#f4f4f0"
+  accent: "#c9a85a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#ffffff"
+  source: "amouage_page"

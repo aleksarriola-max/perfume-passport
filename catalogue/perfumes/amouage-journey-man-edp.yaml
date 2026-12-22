@@ -112,3 +112,15 @@ review_notes:
 - The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
   or not available online in the US; the product page is still current.
 - The page's second notes section says 'Frankincense' where the first says 'Incense'; the first is used.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#6a0f1a"
+  opaque: true
+  cap: "flared"
+  cap_colour: "#c9a02e"
+  accent: "#c9a02e"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9a02e"
+  source: "amouage_page"

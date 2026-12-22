@@ -107,3 +107,15 @@ review_notes:
 - The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
   or not available online in the US; the product page is still current.
 - The page's second notes section moves patchouli to the base as well; the first section (used here) puts it in the top.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#b8421f"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#5a1a2c"
+  accent: "#c9a45a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#4a1a28"
+  source: "amouage_page"

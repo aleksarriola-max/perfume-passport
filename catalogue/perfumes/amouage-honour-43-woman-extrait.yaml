@@ -115,3 +115,15 @@ review_notes:
 - The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
   or not available online in the US; the product page is still current.
 - The house label is 'Exceptional Extrait' (43% oil); stored as Extrait, the closest entry in lists.yaml.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#f6f2ea"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#c9a02e"
+  accent: "#c9a02e"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#c9a02e"
+  source: "amouage_page"

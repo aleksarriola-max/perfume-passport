@@ -66,3 +66,14 @@ review_notes:
   unless recorded above.
 - 'Draft: only 3 verified notes; the page also says ''clean, musky trail'', which is generic and not recorded. The page gives
   no layers.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#d9cfe0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d9cfe0"
+  accent: "#c9a24a"
+  label: "none"
+  label_size: "small"
+  source: "bb"

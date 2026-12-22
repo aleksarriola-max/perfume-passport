@@ -135,3 +135,15 @@ review_notes:
 - The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
   or not available online in the US; the product page is still current.
 - The page also names an 'Infusion Patina' of sandalwood and oakwood; it is not a pyramid layer and is not recorded.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#e3d3c3"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#e3d3c3"
+  accent: "#c9a64a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#8a857d"
+  source: "amouage_page"

@@ -86,3 +86,15 @@ review_notes:
   a perfumer only where recorded above.
 - The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
   or not available online in the US; the product page is still current.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#eadbd0"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#f0e6e0"
+  accent: "#b9b9bf"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#dccfc6"
+  source: "amouage_page"
