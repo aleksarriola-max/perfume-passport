@@ -100,3 +100,15 @@ review_notes:
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Red fruit, Precious Woods.'
 - The page title says Parfum, but the concentration field on the same page says Eau de Parfum, which is
   used.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#1a1a1a"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#c8ccd0"
+  accent: "#d8dce0"
+  label: "band"
+  label_size: "large"
+  label_colour: "#d8dce0"
+  source: "h"

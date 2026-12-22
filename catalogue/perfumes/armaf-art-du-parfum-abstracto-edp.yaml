@@ -81,3 +81,14 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Citruses, Woody Notes.'
 - 'Page wording read as the same material: Cardamon -> cardamom.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#efe0b8"
+  opaque: true
+  cap: "block"
+  cap_colour: "#8e1a1f"
+  accent: "#d9b96a"
+  label: "printed"
+  label_size: "large"
+  source: "h"

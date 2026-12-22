@@ -106,3 +106,15 @@ review_notes:
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Spicy Notes.'
 - 'Page wording read as the same material: Tobacco Leaf -> tobacco; Ozonic Accords -> ozone; Dry Amber
   -> amber.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#a8201f"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#a8201f"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9b96a"
+  source: "h"

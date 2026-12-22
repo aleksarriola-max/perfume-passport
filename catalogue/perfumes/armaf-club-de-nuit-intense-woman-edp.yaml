@@ -97,3 +97,15 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop), which labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no other source was used, so both are not_verified.
 - "Agarwood (Oud) stored as oud. The page lists seasons Spring/Summer; the editorial seasons here follow the notes instead and are for Aleks to overwrite."
 - "Other slugs (-copy, -35721) repeat the same product and are not separate passports."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#18181a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d4b560"
+  accent: "#d4b560"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d4b560"
+  source: "h"

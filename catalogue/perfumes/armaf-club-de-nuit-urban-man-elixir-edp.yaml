@@ -115,3 +115,15 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop), which labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no other source was used, so both are not_verified.
 - "House typos read as: Berga mot = bergamot, Tagetus = tagetes, Pathouli = patchouli."
 - "Resolves the skipped item in batch 110 (standalone Elixir page now read). Other slugs for the same product (3-6, 8-6, gift set, sprays) are size or set listings and were not made into passports."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#3a3a3e"
+  opaque: true
+  cap: "block"
+  cap_colour: "#18181a"
+  accent: "#1c1c1e"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e8e8e8"
+  source: "h"

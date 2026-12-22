@@ -1,0 +1,90 @@
+id: maison-crivelli-ambre-chromatique-extrait-de-parfum
+house: maison-crivelli
+name: Ambre Chromatique
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    display: Incense Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: CO2 Extract of Pink Peppercorn
+    status: verified
+    sources:
+    - h
+  - note: davana
+    display: Davana Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    display: Osmanthus Absolute
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    display: Benzoin Absolute
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Bourbon Vanilla Absolute
+    status: verified
+    sources:
+    - h
+  - note: akigalawood
+    display: Akigala Wood
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Ambre Chromatique extrait de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/ambre-chromatique
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Extrait de parfum'.
+- Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
+- Launch year is not stated on the page and no press was searched, so it is not verified.

@@ -96,3 +96,15 @@ review_notes:
 - This page gives no concentration field; the concentration comes from the house's own description line
   ("Unisex Eau de Parfum"). The notes are in the house's own Top/Middle/Base bullet list. The page gives
   no family, seasons or occasions, so those are editorial guesses.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f0e4ec"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#d4a838"
+  accent: "#c8283a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c8283a"
+  source: "h"

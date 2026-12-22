@@ -1,0 +1,90 @@
+id: maison-crivelli-absinthe-boreale-edp
+house: maison-crivelli
+name: Absinthe Boréale
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Nathalie Feisthauer
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: juniper
+    display: Juniper Berries Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: eucalyptus
+    display: Eucalyptus Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: mint
+    display: Mint Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    display: Lemon Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    display: Lavender Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: artemisia
+    display: Artemisia Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - winter
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Absinthe Boréale eau de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/absinthe-boreale
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Eau de parfum'.
+- Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
+- Launch year is not stated on the page and no press was searched, so it is not verified.

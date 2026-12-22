@@ -96,3 +96,15 @@ review_notes:
 - "Source is the product detail panel on the house's own product list at rasasi.com (the site has no separate page per fragrance, so the panel opens on the list URL). Concentration and notes are as printed there. Launch year and perfumer are not stated, so both are not_verified."
 - "The house labels top, middle and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display."
 - "'Spices' (top) is generic and is not recorded. The prose title spells it 'Estethnay'; the list heading 'Esthetnay' is used."
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#6a4a2a"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#5a3a22"
+  accent: "#d4a840"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e0a830"
+  source: "r"

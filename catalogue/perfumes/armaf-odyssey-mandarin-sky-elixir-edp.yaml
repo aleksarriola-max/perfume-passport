@@ -97,3 +97,15 @@ review_notes:
   Launch year is not stated on the page and no press was searched, so it is not_verified.
 - The house labels the concentration Eau de Parfum; Elixir is part of the product
   name (same handling as batch 77 Romance Elixir).
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#f29a1c"
+  opaque: true
+  cap: "block"
+  cap_colour: "#2a4bc8"
+  accent: "#2a4bc8"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f3ecdd"
+  source: "h"

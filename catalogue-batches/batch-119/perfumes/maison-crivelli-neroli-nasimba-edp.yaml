@@ -1,0 +1,93 @@
+id: maison-crivelli-neroli-nasimba-edp
+house: maison-crivelli
+name: Neroli Nasimba
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Paul Guerlain
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tangerine
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: CO2 Extract of Pink Peppercorn
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    display: Cardamom Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    display: Orange Blossom Absolute
+    status: verified
+    sources:
+    - h
+  - note: neroli
+    display: Neroli Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: petitgrain
+    display: Petit Grain Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: leather
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    display: Vetiver Essence
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Neroli Nasimba eau de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/neroli-nasimba
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Eau de parfum'.
+- Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
+- Launch year is not stated on the page and no press was searched, so it is not verified.

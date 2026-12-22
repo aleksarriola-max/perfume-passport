@@ -1,0 +1,94 @@
+id: maison-crivelli-santal-volcanique-edp
+house: maison-crivelli
+name: Santal Volcanique
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Richard Ibanez
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ginger
+    display: Ginger Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    display: Cardamom Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: lime
+    display: Limette Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    display: Sandalwood Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedar Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    display: Ylang Ylang Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: coffee
+    display: Coffee Absolute
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Santal Volcanique eau de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/santal-volcanique
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Eau de parfum'.
+- Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
+- Launch year is not stated on the page and no press was searched, so it is not verified.

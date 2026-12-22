@@ -93,3 +93,15 @@ review_notes:
   Velvety Rose -> rose; Golden Benzoin -> benzoin; Sensual Musk -> musk.'
 - The page lists notes as one comma-separated line per layer; each layer is read as written. The page
   has no gender field and gives its seasons and occasions as free text.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#4aa828"
+  juice: "#4aa828"
+  cap: "flat"
+  cap_colour: "#1a1a1a"
+  accent: "#d9b53a"
+  label: "band"
+  label_size: "small"
+  label_colour: "#d9b53a"
+  source: "h"

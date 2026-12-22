@@ -1,0 +1,90 @@
+id: maison-crivelli-tubereuse-astrale-extrait-de-parfum
+house: maison-crivelli
+name: Tubéreuse Astrale
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cinnamon
+    display: Cinnamon Bark Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: tuberose
+    display: Tuberose Absolute
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    display: Osmanthus Absolute
+    status: verified
+    sources:
+    - h
+  - note: carrot seed
+    display: Carrot Seeds Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: cistus
+    display: Cistus Absolute
+    status: verified
+    sources:
+    - h
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Tubéreuse Astrale extrait de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/tubereuse-astrale
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Extrait de parfum'.
+- Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
+- Launch year is not stated on the page and no press was searched, so it is not verified.

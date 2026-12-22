@@ -136,3 +136,15 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Page wording read as the same material: wild berries -> berries; cedarwood -> cedar.'
 - The page lists notes as one comma-separated line per layer; each layer is read as written.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#d8173c"
+  juice: "#d8173c"
+  cap: "dome"
+  cap_colour: "#9c1f6e"
+  accent: "#d9a07a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f4e6e6"
+  source: "h"

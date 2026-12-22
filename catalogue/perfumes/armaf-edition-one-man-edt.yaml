@@ -71,3 +71,15 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Citrus accords, Age.'
 - 'Page wording read as the same material: Cedarwood -> cedar.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#2a2a2a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1c1c1c"
+  accent: "#c8cacf"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d0d2d6"
+  source: "h"

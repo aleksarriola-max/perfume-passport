@@ -89,3 +89,15 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Woody Notes.'
 - 'Page wording read as the same material: Violet Leaves -> violet leaf; Tonka Beans -> tonka bean.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#4a2a2a"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#4a2a2a"
+  accent: "#c8ccd0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a1818"
+  source: "h"
