@@ -1,0 +1,82 @@
+id: dior-escale-a-portofino-edt
+house: dior
+name: Escale à Portofino
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_escale_portofino
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - dior_escale_portofino
+  - note: citron
+    display: Italian Citron
+    status: verified
+    sources:
+    - dior_escale_portofino
+  - note: petitgrain
+    display: Sicilian Petitgrain
+    status: verified
+    sources:
+    - dior_escale_portofino
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - dior_escale_portofino
+  - note: orange blossom
+    status: verified
+    sources:
+    - dior_escale_portofino
+  - note: cypress
+    display: Mediterranean Cypress
+    status: verified
+    sources:
+    - dior_escale_portofino
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_escale_portofino:
+    kind: official
+    title: Escale à Portofino — Dior (international)
+    url: https://www.dior.com/en_int/beauty/products/escale-%C3%A0-portofino-Y0651230.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The international page shows no price or order button; the UK women''s listing shows "Escale à Portofino: Eau de toilette",
+  which is why it is treated as currently sold. A limited edition of the same name also exists on the house site and is not
+  a separate passport.'
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

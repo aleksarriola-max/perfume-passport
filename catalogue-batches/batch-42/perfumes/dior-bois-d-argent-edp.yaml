@@ -1,0 +1,63 @@
+id: dior-bois-d-argent-edp
+house: dior
+name: Bois d'Argent
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_dior_bois_d_argent_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    status: verified
+    sources:
+    - dior_dior_bois_d_argent_edp
+  - note: olibanum
+    display: Frankincense Note
+    status: verified
+    sources:
+    - dior_dior_bois_d_argent_edp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - formal
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dior_bois_d_argent_edp:
+    kind: official
+    title: Bois d'Argent Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/bois-dargent-Y0959160.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 2 usable note(s); at least 4 are needed to go live.'
+- The house page puts 2004 next to the La Collection Privée founding trio and names Francis Kurkdjian and Annick Ménardo as
+  working with Hédi Slimane on that trio, without saying who made Bois d'Argent. Year and perfumer are therefore left not_verified.
+- '"Wood accords" on the page is generic and left out.'
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

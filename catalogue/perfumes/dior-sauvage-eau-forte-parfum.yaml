@@ -1,0 +1,86 @@
+id: dior-sauvage-eau-forte-parfum
+house: dior
+name: Sauvage Eau Forte
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - dior_eau_forte
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_2015
+  - wiki_demachy
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - dior_eau_forte
+  - nst_eau_forte
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    display: Bleached Lavender
+    status: verified
+    sources:
+    - dior_eau_forte
+  - note: elemi
+    status: verified
+    sources:
+    - dior_eau_forte
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_eau_forte:
+    kind: official
+    title: Sauvage Eau Forte — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/sauvage-eau-forte-Y0998025.html
+    accessed: '2026-12-21'
+  nst_2015:
+    kind: press
+    title: Christian Dior Sauvage ~ new fragrance (Now Smell This, Aug 2015, citing WWD)
+    url: https://nstperfume.com/2015/08/09/christian-dior-sauvage-new-fragrance
+    accessed: '2026-12-21'
+  wiki_demachy:
+    kind: reference
+    title: François Demachy — Wikipedia
+    url: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Demachy
+    accessed: '2026-12-21'
+  nst_eau_forte:
+    kind: press
+    title: Dior Sauvage Eau Forte ~ new fragrance (Now Smell This, 2 Aug 2024)
+    url: https://nstperfume.com/2024/08/02/dior-sauvage-eau-forte-new-fragrance/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 2 usable note(s); at least 4 are needed to go live.'
+- Alcohol-free. The US page calls the product "Sauvage Eau Forte Parfum" and Now Smell This (2 Aug 2024) calls it Parfum,
+  so the concentration is Parfum. "Cool spices" and "musky woods" are generic and left out. Launch year is the original Sauvage
+  (2015).
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

@@ -1,0 +1,102 @@
+id: chanel-egoiste-edt
+house: chanel
+name: Égoïste
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1990
+  status: verified
+  sources:
+  - hist90
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - nst_egoiste
+  - wiki_polge
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources:
+    - h
+  - note: coriander
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Damask Rose
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: ambrette
+    display: Ambrette Seed
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: ÉGOÏSTE Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/114460/egoiste-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  hist90:
+    kind: official
+    title: The House of Chanel, 1990s (Égoïste, 1990) — Chanel
+    url: https://www.chanel.com/us/about-chanel/the-house-of-chanel/1990/
+    accessed: '2026-12-21'
+  nst_egoiste:
+    kind: press
+    title: Chanel Égoïste and Platinum Égoïste — Now Smell This (8 Jan 2009)
+    url: https://nstperfume.com/2009/01/08/chanel-egoiste-platinum-egoiste-fragrance-review/
+    accessed: '2026-12-21'
+  wiki_polge:
+    kind: reference
+    title: Jacques Polge — Wikipedia
+    url: https://en.wikipedia.org/wiki/Jacques_Polge
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Only mandarin and coriander are called top notes on the page, so the list is unlayered. Wikipedia notes the 1990 Égoïste
+  began as the 1987 limited edition 'Bois Noir'.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

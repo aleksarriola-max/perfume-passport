@@ -1,0 +1,71 @@
+id: guerlain-aqua-allegoria-pamplelune-edt
+house: guerlain
+name: Aqua Allegoria Pamplelune
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: grapefruit
+      status: verified
+      sources:
+        - h
+    - note: blackcurrant
+      display: Blackcurrant Bud
+      status: verified
+      sources:
+        - h
+    - note: patchouli
+      status: verified
+      sources:
+        - h
+    - note: bergamot
+      display: Calabrian Bergamot
+      status: verified
+      sources:
+        - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Aqua Allegoria Pamplelune Eau de Toilette — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/aqua-allegoria-pamplelune---eau-de-toilette-P014400.html
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Perfumer not verified: the house page only quotes Thierry Wasser, and Wikipedia credits Mathilde Laurent (1999); one source on each side, so nothing is recorded. Year 1999 is on Wikipedia only.'
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - 'Launch year not verified: not on the house page and no two independent sources found.'
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

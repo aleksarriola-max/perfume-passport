@@ -1,0 +1,82 @@
+id: hermes-h24-herbes-vives-edp
+house: hermes
+name: H24 Herbes Vives
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - nst_hv
+  - hb_hv
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_hv
+  - hb_hv
+other_versions:
+- hermes-h24-edt
+- hermes-h24-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pear
+    display: Pear Granita
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: H24 Herbes Vives Eau de parfum — Hermès (US)
+    url: https://www.hermes.com/us/en/product/h24-herbes-vives-eau-de-parfum-V113601V0/
+    accessed: '2026-12-21'
+  nst_hv:
+    kind: press
+    title: Hermès H24 Herbes Vives new fragrance (Now Smell This, 9 Jan 2024)
+    url: https://nstperfume.com/2024/01/09/hermes-h24-herbes-vives-new-fragrance/
+    accessed: '2026-12-21'
+  hb_hv:
+    kind: press
+    title: Hermès H24 Herbes Vives launch and perfumer interview (Hypebeast, Feb 2024)
+    url: https://hypebeast.com/2024/2/hermes-h24-herbes-vives-head-perfumer-interview
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (1).'
+- The house page names fresh herbs (generic), pear granita and Physcool (a cooling molecule, not added
+  to the vocabulary). The house page gives no top/heart/base labels and no explicit order, so the notes
+  are unlayered. The ingredient list (INCI) was ignored.
+- 'Launch year 2024: Now Smell This (9 Jan 2024, ''will launch'') and a Hypebeast interview from Feb 2024
+  that places it after H24 (2021); neither states an exact date.'

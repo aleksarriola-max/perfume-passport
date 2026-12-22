@@ -1,0 +1,76 @@
+id: dior-eau-sauvage-cologne
+house: dior
+name: Eau Sauvage
+live: false
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - dior_eau_sauvage_cologne
+launch_year:
+  value: 1966
+  status: verified
+  sources:
+  - dior_discover_eau_sauvage
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - dior_eau_sauvage_cologne
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - dior_eau_sauvage_cologne
+  - note: pink pepper
+    display: Pink Pepper from Reunion Island
+    status: verified
+    sources:
+    - dior_eau_sauvage_cologne
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_eau_sauvage_cologne:
+    kind: official
+    title: Eau Sauvage Cologne — Dior (UK)
+    url: https://www.dior.com/en_gb/beauty/products/eau-sauvage-cologne-Y0997220.html
+    accessed: '2026-12-21'
+  dior_discover_eau_sauvage:
+    kind: official
+    title: Discover Eau Sauvage — Dior
+    url: https://dior.com/en_si/beauty/discover-eau-sauvage/dlp-frag-eausauvage.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 3 usable note(s); at least 4 are needed to go live.'
+- The house page gives no concentration label; the product is named "Eau Sauvage Cologne", so the concentration is Cologne.
+  Launch year is the original Eau Sauvage (1966, rule 9).
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

@@ -1,0 +1,98 @@
+id: guerlain-shalimar-extrait
+house: guerlain
+name: Shalimar
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1925
+  status: verified
+  sources:
+    - history
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+    - h
+    - wiki
+notes:
+  basis: unlayered
+  unlayered:
+    - note: bergamot
+      status: verified
+      sources:
+        - h
+    - note: iris
+      status: verified
+      sources:
+        - h
+    - note: jasmine
+      status: verified
+      sources:
+        - h
+    - note: rose
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      status: verified
+      sources:
+        - h
+    - note: tonka bean
+      status: verified
+      sources:
+        - h
+    - note: balsam
+      display: Balsam Notes
+      status: verified
+      sources:
+        - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Shalimar Extrait — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/shalimar-extract-P012190.html
+    accessed: '2026-12-21'
+  history:
+    kind: official
+    title: History — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/c/history.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The house label is 'Extract' (Shalimar l'Extrait), recorded as Extrait. Launch year is the original Shalimar (1925).
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

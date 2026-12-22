@@ -1,0 +1,102 @@
+id: guerlain-nahema-edp
+house: guerlain
+name: Nahéma
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1979
+  status: verified
+  sources:
+    - nst_nahema
+    - bdj_nahema
+    - wiki
+perfumer:
+  value: Jean-Paul Guerlain
+  status: verified
+  sources:
+    - nst_nahema
+    - bdj_nahema
+notes:
+  basis: unlayered
+  unlayered:
+    - note: rose
+      status: verified
+      sources:
+        - h
+    - note: hyacinth
+      display: Hyacinth Accord
+      status: verified
+      sources:
+        - h
+    - note: peach
+      display: Peach Accord
+      status: verified
+      sources:
+        - h
+    - note: passion fruit
+      status: verified
+      sources:
+        - h
+    - note: sandalwood
+      status: verified
+      sources:
+        - h
+    - note: patchouli
+      status: verified
+      sources:
+        - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - elegant
+    - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Nahéma Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-nahema---eau-de-parfum-P014311.html
+    accessed: '2026-12-21'
+  nst_nahema:
+    kind: press
+    title: Guerlain Nahema perfume review — Now Smell This (Sep 2008)
+    url: https://nstperfume.com/2008/09/17/guerlain-nahema-perfume-review
+    accessed: '2026-12-21'
+  bdj_nahema:
+    kind: press
+    title: Guerlain Nahéma — Bois de Jasmin (May 2005)
+    url: https://boisdejasmin.com/2005/05/nahema.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The house labels a heart (hyacinth) and a base (sandalwood, patchouli) but not a top, so the notes stay in one list. Wikipedia adds Anne-Marie Saget as co-perfumer; the two press sources name only Jean-Paul Guerlain.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

@@ -1,0 +1,70 @@
+id: dior-la-colle-noire-edp
+house: dior
+name: La Colle Noire
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_dior_la_colle_noire_edp
+launch_year:
+  status: not_verified
+  sources:
+  - nst_colle_noire
+perfumer:
+  status: not_verified
+  sources:
+  - nst_colle_noire
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - dior_dior_la_colle_noire_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - dior_dior_la_colle_noire_edp
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dior_la_colle_noire_edp:
+    kind: official
+    title: La Colle Noire Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/la-colle-noire-Y0767550.html
+    accessed: '2026-12-21'
+  nst_colle_noire:
+    kind: press
+    title: Christian Dior La Colle Noire ~ new fragrance (Now Smell This, 19 Apr 2016)
+    url: https://nstperfume.com/2016/04/19/christian-dior-la-colle-noire-new-fragrance/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 2 usable note(s); at least 4 are needed to go live.'
+- Now Smell This (19 Apr 2016) credits François Demachy and lists clove, guaiac, sandalwood and white musk, but it is one
+  press source and is not used for notes; year and perfumer stay not_verified. A commenter there gives a February or May 2016
+  release.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

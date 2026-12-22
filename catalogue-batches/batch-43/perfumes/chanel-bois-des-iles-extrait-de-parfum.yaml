@@ -1,0 +1,80 @@
+id: chanel-bois-des-iles-extrait-de-parfum
+house: chanel
+name: Bois des Îles
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1928
+  status: verified
+  sources:
+  - hist20
+perfumer:
+  value: Ernest Beaux
+  status: verified
+  sources:
+  - hist20
+notes:
+  basis: unlayered
+  unlayered:
+  - note: sandalwood
+    display: New Caledonian Sandalwood
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - h
+  - note: ambrette
+    display: Ambrette Seed
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: BOIS DES ÎLES Extrait de Parfum – Case — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/120068/bois-des-iles-extrait-de-parfum-case-woody-ambery-spicy/
+    accessed: '2026-12-21'
+  hist20:
+    kind: official
+    title: The House of Chanel, 1920s (N°5, N°22, Gardénia, Cuir de Russie, Bois des Îles) — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/1920/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

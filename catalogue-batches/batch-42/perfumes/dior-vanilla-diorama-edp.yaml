@@ -1,0 +1,77 @@
+id: dior-vanilla-diorama-edp
+house: dior
+name: Vanilla Diorama
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_dior_vanilla_diorama_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    display: Orange Zests
+    status: verified
+    sources:
+    - dior_dior_vanilla_diorama_edp
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - dior_dior_vanilla_diorama_edp
+  - note: cocoa
+    display: Bitter Cocoa
+    status: verified
+    sources:
+    - dior_dior_vanilla_diorama_edp
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - dior_dior_vanilla_diorama_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - dior_dior_vanilla_diorama_edp
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dior_vanilla_diorama_edp:
+    kind: official
+    title: Vanilla Diorama Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/vanilla-diorama-Y0996344.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Layers follow the first FAQ answer on the house page (top orange and spice, heart vanilla and cocoa, base sandalwood and
+  patchouli). "Spice" alone is generic and left out. A second FAQ answer describes the heart as cocoa, cardamom and rum; cardamom
+  and rum are not in the passport because the two answers differ.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

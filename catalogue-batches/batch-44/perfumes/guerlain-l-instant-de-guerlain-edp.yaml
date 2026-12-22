@@ -1,0 +1,101 @@
+id: guerlain-l-instant-de-guerlain-edp
+house: guerlain
+name: L'Instant de Guerlain
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 2003
+  status: verified
+  sources:
+    - wiki
+    - blog_instant
+perfumer:
+  value: Maurice Roucel
+  status: verified
+  sources:
+    - wiki
+    - blog_instant
+notes:
+  basis: unlayered
+  unlayered:
+    - note: honey
+      display: Citrus Honey
+      status: verified
+      sources:
+        - h
+    - note: magnolia
+      display: Chinese Magnolia
+      status: verified
+      sources:
+        - h
+    - note: jasmine
+      display: Sambac Jasmine
+      status: verified
+      sources:
+        - h
+    - note: ylang-ylang
+      status: verified
+      sources:
+        - h
+    - note: amber
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      status: verified
+      sources:
+        - h
+    - note: balsam
+      status: verified
+      sources:
+        - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - soft
+    - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: L'Instant de Guerlain Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-linstant-de-guerlain---eau-de-parfum-P013280.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+  blog_instant:
+    kind: press
+    title: L'Instant de Guerlain 2003 — Guerlain Perfumes blog
+    url: https://guerlainperfumesblog.blogspot.com/2015/02/linstant-de-guerlain-2003.html
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The house page gives no year or perfumer. Wikipedia's table says 2003 but its text says 2004; the 2004 date on the house page belongs to L'Instant de Guerlain pour Homme. Year and perfumer rest on Wikipedia and a Guerlain fan blog, both reference-grade.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

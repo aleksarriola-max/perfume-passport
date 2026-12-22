@@ -1,0 +1,85 @@
+id: hermes-equipage-edt
+house: hermes
+name: Equipage
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1970
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_idx
+perfumer:
+  value: Guy Robert
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: marjoram
+    status: verified
+    sources:
+    - h
+  - note: tarragon
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Equipage Eau de toilette — Hermès (UK)
+    url: https://www.hermes.com/uk/en/product/equipage-eau-de-toilette-V107405V0/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_idx:
+    kind: reference
+    title: Hermès fragrance list (Perfume Intelligence, house page)
+    url: https://perfumeintelligence.co.uk/library/perfume/h/houses/Hermes.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists marjoram, tarragon and sandalwood as main raw materials. The house page gives no
+  top/heart/base labels and no explicit order, so the notes are unlayered. The ingredient list (INCI)
+  was ignored.
+- Opened on the UK site (the US page would not load). The house page names Guy Robert and 1970; Now Smell
+  This and Perfume Intelligence also give 1970.

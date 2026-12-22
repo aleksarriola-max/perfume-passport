@@ -1,0 +1,91 @@
+id: chanel-paris-edimbourg-edt
+house: chanel
+name: Paris-Édimbourg
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - time_edimbourg
+  - eauxsillage_eaux
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - time_edimbourg
+  - eauxsillage_eaux
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: juniper
+    display: Juniper Berry
+    status: verified
+    sources:
+    - h
+  - note: cypress
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: PARIS – ÉDIMBOURG Les Eaux de CHANEL Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/102747/paris-edimbourg-les-eaux-de-chanel-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  time_edimbourg:
+    kind: press
+    title: CHANEL introduces the new Les Eaux de Chanel Paris-Édimbourg — Time International (25 May 2021)
+    url: https://www.timeinternational.co.id/chanel-introduces-the-new-les-eaux-de-chanel-paris-edimbourg/
+    accessed: '2026-12-21'
+  eauxsillage_eaux:
+    kind: reference
+    title: 'Les Eaux de CHANEL: An Invitation to Travel — eauxSILLAGE'
+    url: https://eauxsillage.com/chanel-les-eaux/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- eauxSILLAGE quotes Olivier Polge about the collection as a whole.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

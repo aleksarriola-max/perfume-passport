@@ -1,0 +1,83 @@
+id: hermes-voyage-d-hermes-parfum
+house: hermes
+name: Voyage d'Hermès
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+  - nst_idx
+  - wp_ellena
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h
+other_versions:
+- hermes-voyage-d-hermes-edt
+notes:
+  basis: unlayered
+  unlayered:
+  - note: juniper
+    display: Juniper Berry
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Voyage d'Hermès Parfum — Hermès (US)
+    url: https://www.hermes.com/us/en/product/voyage-d-hermes-parfum-V107571V0/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  wp_ellena:
+    kind: reference
+    title: Jean-Claude Ellena (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jean-Claude_Ellena
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page lists juniper berry and sandalwood as main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored. (sandalwood
+  is not in the ingredient list but the page names it).
+- Launch year 2010 is the original Voyage d'Hermès (rule 9). The Parfum page says Ellena created it in
+  2011 and Now Smell This lists the Parfum in 2012; those dates are for this concentration.

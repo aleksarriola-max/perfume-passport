@@ -1,0 +1,101 @@
+id: dior-sauvage-extrait
+house: dior
+name: Sauvage
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - dior_sauvage_extrait
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_2015
+  - wiki_demachy
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - dior_sauvage_extrait
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - dior_sauvage_extrait
+  - note: lavender
+    display: Provence Lavender
+    status: verified
+    sources:
+    - dior_sauvage_extrait
+  - note: oud
+    display: Vietnamese Oud
+    status: verified
+    sources:
+    - dior_sauvage_extrait
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - dior_sauvage_extrait
+  - note: vetiver
+    display: Madagascan Vetiver
+    status: verified
+    sources:
+    - dior_sauvage_extrait
+  - note: cedar
+    display: Virginia Cedarwood
+    status: verified
+    sources:
+    - dior_sauvage_extrait
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_sauvage_extrait:
+    kind: official
+    title: Sauvage Extrait — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/sauvage-extrait-Y0000281.html
+    accessed: '2026-12-21'
+  nst_2015:
+    kind: press
+    title: Christian Dior Sauvage ~ new fragrance (Now Smell This, Aug 2015, citing WWD)
+    url: https://nstperfume.com/2015/08/09/christian-dior-sauvage-new-fragrance
+    accessed: '2026-12-21'
+  wiki_demachy:
+    kind: reference
+    title: François Demachy — Wikipedia
+    url: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Demachy
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'House text puts a fresh top accord of bergamot and lavender, oud as the heart and woods in the base, but without layer
+  labels, so notes are unlayered. Leather is mentioned in passing and left out. Concentration: the house calls it "Sauvage
+  Extrait", "an extrait de parfum"; recorded as Extrait. Launch year is the original Sauvage (2015, rule 9); Sauvage Extrait
+  itself is the 2026-era release.'
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

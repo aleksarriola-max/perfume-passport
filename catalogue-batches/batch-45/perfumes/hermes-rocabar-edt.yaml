@@ -1,0 +1,84 @@
+id: hermes-rocabar-edt
+house: hermes
+name: Rocabar
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1998
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_idx
+perfumer:
+  value: Gilles Romey
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    status: verified
+    sources:
+    - h
+  - note: cypress
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Rocabar Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/rocabar-eau-de-toilette-V107401V0/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_idx:
+    kind: reference
+    title: Hermès fragrance list (Perfume Intelligence, house page)
+    url: https://perfumeintelligence.co.uk/library/perfume/h/houses/Hermes.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists cedar and cypress as main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored. and
+  its description also names benzoin.
+- House page names Gilles Romey and 1998; Now Smell This and Perfume Intelligence also give 1998.

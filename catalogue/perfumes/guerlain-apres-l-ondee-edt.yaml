@@ -1,0 +1,92 @@
+id: guerlain-apres-l-ondee-edt
+house: guerlain
+name: Après l'Ondée
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1906
+  status: verified
+  sources:
+    - nst_apres
+    - wiki
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+    - nst_apres
+    - wiki
+notes:
+  basis: unlayered
+  unlayered:
+    - note: aniseed
+      display: Aniseed
+      status: verified
+      sources:
+        - h
+    - note: iris
+      status: verified
+      sources:
+        - h
+    - note: violet
+      status: verified
+      sources:
+        - h
+    - note: carnation
+      display: Carnation Accord
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      status: verified
+      sources:
+        - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - elegant
+    - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Après l'Ondée Eau de Toilette — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-apres-londee---eau-de-toilette-P014313.html
+    accessed: '2026-12-21'
+  nst_apres:
+    kind: press
+    title: Guerlain Après l'Ondée — Now Smell This (Mar 2006)
+    url: https://nstperfume.com/2006/03/27/on-guerlain-apres-londee
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The page's House Secrets note lists orange blossom, violet, clove and vanilla as an accord; only the materials in the main text are kept.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

@@ -1,0 +1,78 @@
+id: dior-eau-sauvage-extreme-edt-intense
+house: dior
+name: Eau Sauvage Extrême
+live: false
+concentration:
+  value: Eau de Toilette Intense
+  status: verified
+  sources:
+  - dior_es_extreme
+launch_year:
+  value: 1966
+  status: verified
+  sources:
+  - dior_discover_eau_sauvage
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Sicilian Lemon
+    status: verified
+    sources:
+    - dior_es_extreme
+  heart:
+  - note: lavender
+    display: Lavender of Vaucluse
+    status: verified
+    sources:
+    - dior_es_extreme
+  base:
+  - note: cedar
+    display: Virginian Cedarwood
+    status: verified
+    sources:
+    - dior_es_extreme
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_es_extreme:
+    kind: official
+    title: Eau Sauvage Extrême — Dior (international)
+    url: https://www.dior.com/en_int/beauty/products/eau-sauvage-extr%C3%AAme-Y0078000.html
+    accessed: '2026-12-21'
+  dior_discover_eau_sauvage:
+    kind: official
+    title: Discover Eau Sauvage — Dior
+    url: https://dior.com/en_si/beauty/discover-eau-sauvage/dlp-frag-eausauvage.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 3 usable note(s); at least 4 are needed to go live.'
+- House labels top, heart and base with one note each (three notes), below the four needed to go live. Launch year is the
+  original Eau Sauvage (1966, rule 9).
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

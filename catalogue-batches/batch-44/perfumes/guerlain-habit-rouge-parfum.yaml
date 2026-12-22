@@ -1,0 +1,84 @@
+id: guerlain-habit-rouge-parfum
+house: guerlain
+name: Habit Rouge
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1965
+  status: verified
+  sources:
+    - history
+    - nst_habit
+perfumer:
+  value: Delphine Jelk
+  status: verified
+  sources:
+    - h
+notes:
+  basis: unlayered
+  unlayered:
+    - note: rum
+      display: Rum Accord
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      display: Vanilla Tincture
+      status: verified
+      sources:
+        - h
+    - note: patchouli
+      status: verified
+      sources:
+        - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Habit Rouge Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/habit-rouge-de-guerlain-paris-parfum-P030521.html
+    accessed: '2026-12-21'
+  history:
+    kind: official
+    title: History — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/c/history.html
+    accessed: '2026-12-21'
+  nst_habit:
+    kind: press
+    title: Guerlain Habit Rouge fragrance review — Now Smell This (Jul 2009)
+    url: https://nstperfume.com/2009/07/08/guerlain-habit-rouge-fragrance-review
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Draft: only 3 materials named. Launch year is the original Habit Rouge (1965). The page names Delphine Jelk for this Parfum; the original was by Jean-Paul Guerlain.'
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.
+  - 'Draft: fewer than 4 notes the house names, or another ship-rule gap.'

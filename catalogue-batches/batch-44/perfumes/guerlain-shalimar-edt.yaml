@@ -1,0 +1,98 @@
+id: guerlain-shalimar-edt
+house: guerlain
+name: Shalimar
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1925
+  status: verified
+  sources:
+    - history
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+    - h
+    - wiki
+notes:
+  basis: unlayered
+  unlayered:
+    - note: bergamot
+      status: verified
+      sources:
+        - h
+    - note: iris
+      status: verified
+      sources:
+        - h
+    - note: jasmine
+      status: verified
+      sources:
+        - h
+    - note: rose
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      status: verified
+      sources:
+        - h
+    - note: tonka bean
+      status: verified
+      sources:
+        - h
+    - note: balsam
+      display: Balsam Notes
+      status: verified
+      sources:
+        - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Shalimar Eau de Toilette — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/shalimar-eau-de-toilette-P012202.html
+    accessed: '2026-12-21'
+  history:
+    kind: official
+    title: History — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/c/history.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Launch year is the original Shalimar (1925, Guerlain's history page). The house EDT page quotes Jacques Guerlain as the iconic house perfumer and gives no creation year.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

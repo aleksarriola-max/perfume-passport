@@ -1,0 +1,87 @@
+id: chanel-n19-poudre-edp
+house: chanel
+name: N°19 Poudré
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+  - hqa
+  - nst_n19
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    display: Iris Pallida
+    status: verified
+    sources:
+    - h
+  - note: galbanum
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: N°19 POUDRÉ Eau de Parfum Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/119490/n19-poudre-eau-de-parfum-spray/
+    accessed: '2026-12-21'
+  hqa:
+    kind: official_qa
+    title: Chanel staff answer in the product Q&A — N°19 POUDRÉ Eau de Parfum Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/119490/n19-poudre-eau-de-parfum-spray/
+    accessed: '2026-12-21'
+  nst_n19:
+    kind: press
+    title: Chanel No. 19 and No. 19 Poudre — Now Smell This (29 Aug 2011)
+    url: https://nstperfume.com/2011/08/29/chanel-no-19-and-no-19-poudre-fragrance-review/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Year 2011: a Chanel staff answer on the product page and Now Smell This (29 Aug 2011) agree.'
+- 'Perfumer not verified: Now Smell This (two pages, one site) credits Jacques Polge; no second site. The house page names
+  ''iris pallida-galbanum accord'' (listed as iris and galbanum).'
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

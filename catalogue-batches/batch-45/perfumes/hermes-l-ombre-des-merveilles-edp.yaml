@@ -1,0 +1,86 @@
+id: hermes-l-ombre-des-merveilles-edp
+house: hermes
+name: L'Ombre des Merveilles
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2020
+  status: verified
+  sources:
+  - nst_ombre
+  - mb_ombre
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_ombre
+  - mb_ombre
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: black tea
+    status: verified
+    sources:
+    - h
+  - note: incense
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: L'Ombre des Merveilles Eau de parfum — Hermès (US)
+    url: https://www.hermes.com/us/en/product/l-ombre-des-merveilles-eau-de-parfum-V101654V0/
+    accessed: '2026-12-21'
+  nst_ombre:
+    kind: press
+    title: Hermès L'Ombre des Merveilles new fragrance (Now Smell This, 28 Feb 2020)
+    url: https://nstperfume.com/2020/02/28/hermes-lombre-des-merveilles-new-fragrance/
+    accessed: '2026-12-21'
+  mb_ombre:
+    kind: press
+    title: Hermès unveils chiaroscuro scent made for both sexes (Manila Bulletin, 6 Nov 2020)
+    url: https://mb.com.ph/2020/11/6/hermes-unveils-chiaroscuro-scent-made-for-both-sexes
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists tonka bean, black tea and incense as main raw materials. The house page gives no
+  top/heart/base labels and no explicit order, so the notes are unlayered. The ingredient list (INCI)
+  was ignored.
+- 'Launch year 2020: Now Smell This (28 Feb 2020) and Manila Bulletin (6 Nov 2020, on shelves). House
+  page names the perfumer.'

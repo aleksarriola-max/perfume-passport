@@ -1,0 +1,83 @@
+id: hermes-iris-ukiyoe-edt
+house: hermes
+name: Iris Ukiyoé
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2010
+  status: verified
+  sources:
+  - nst_idx
+  - pi_ellena
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h
+  - pi_ellena
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Iris Ukiyoe Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/iris-ukiyoe-eau-de-toilette-V113487V0/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_ellena:
+    kind: reference
+    title: Jean-Claude Ellena creations (Perfume Intelligence)
+    url: https://www.perfumeintelligence.co.uk/library/perfume/bottlers/data/EllenaJC.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists iris, orange blossom and rose as main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- Launch year 2010 from Now Smell This and Perfume Intelligence. Hermessence collection (the house says
+  it began in 2004).

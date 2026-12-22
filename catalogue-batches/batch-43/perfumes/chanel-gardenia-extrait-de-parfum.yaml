@@ -1,0 +1,81 @@
+id: chanel-gardenia-extrait-de-parfum
+house: chanel
+name: Gardénia
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1925
+  status: verified
+  sources:
+  - hist20
+  - h
+perfumer:
+  value: Ernest Beaux
+  status: verified
+  sources:
+  - hist20
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: tuberose
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: GARDÉNIA Extrait de Parfum – Case — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/120074/gardenia-extrait-de-parfum-case-floral-bouquet-intense/
+    accessed: '2026-12-21'
+  hist20:
+    kind: official
+    title: The House of Chanel, 1920s (N°5, N°22, Gardénia, Cuir de Russie, Bois des Îles) — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/1920/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

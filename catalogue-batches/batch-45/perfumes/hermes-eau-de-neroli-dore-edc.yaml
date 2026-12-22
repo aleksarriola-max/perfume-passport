@@ -1,0 +1,86 @@
+id: hermes-eau-de-neroli-dore-edc
+house: hermes
+name: Eau de néroli doré
+live: false
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - wp_ellena
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h
+  - wp_ellena
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: petitgrain
+    display: Petitgrain Bigarade
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eau de néroli doré Eau de cologne — Hermès (UK)
+    url: https://www.hermes.com/uk/en/product/eau-de-neroli-dore-eau-de-cologne-V37066/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  wp_ellena:
+    kind: reference
+    title: Jean-Claude Ellena (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jean-Claude_Ellena
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists neroli, saffron and bitter-orange petitgrain as main raw materials. The house page
+  gives no top/heart/base labels and no explicit order, so the notes are unlayered. The ingredient list
+  (INCI) was ignored.
+- Opened on the UK site (the US page would not load).

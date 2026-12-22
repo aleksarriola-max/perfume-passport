@@ -1,0 +1,84 @@
+id: guerlain-les-colognes-du-coq-edc
+house: guerlain
+name: Eau de Cologne du Coq
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1894
+  status: verified
+  sources:
+    - h
+    - wiki
+perfumer:
+  value: Aimé Guerlain
+  status: verified
+  sources:
+    - h
+    - wiki
+notes:
+  basis: unlayered
+  unlayered:
+    - note: lemon
+      status: verified
+      sources:
+        - h
+    - note: bergamot
+      status: verified
+      sources:
+        - h
+    - note: orange
+      status: verified
+      sources:
+        - h
+    - note: rosemary
+      status: verified
+      sources:
+        - h
+    - note: lavender
+      status: verified
+      sources:
+        - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+    - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eau de Cologne du Coq Eau de Cologne — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-colognes-eau-de-cologne-du-coq-P021746.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

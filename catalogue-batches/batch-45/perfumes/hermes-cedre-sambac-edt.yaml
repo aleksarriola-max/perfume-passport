@@ -1,0 +1,80 @@
+id: hermes-cedre-sambac-edt
+house: hermes
+name: Cèdre Sambac
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - nst_nagel
+  - wall_2018
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_nagel
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    status: verified
+    sources:
+    - h
+  - note: jasmine sambac
+    display: Sambac Jasmine
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cedre Sambac Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/cedre-sambac-eau-de-toilette-V113485V0/
+    accessed: '2026-12-21'
+  nst_nagel:
+    kind: press
+    title: Christine Nagel, perfumer page (Now Smell This)
+    url: https://nstperfume.com/perfumers-l-to-s/christine-nagel/
+    accessed: '2026-12-21'
+  wall_2018:
+    kind: press
+    title: Five new Hermessences by Christine Nagel (Wallpaper, 27 Feb 2018)
+    url: https://www.wallpaper.com/lifestyle/christine-nagel-interview-hermessences-fragrance-range-by-hermes
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page lists cedar and sambac jasmine as main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- Launch year 2018 from Now Smell This and Wallpaper (27 Feb 2018).

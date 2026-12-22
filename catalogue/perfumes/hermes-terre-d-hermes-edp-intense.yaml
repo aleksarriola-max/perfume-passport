@@ -1,0 +1,94 @@
+id: hermes-terre-d-hermes-edp-intense
+house: hermes
+name: Terre d'Hermès
+live: false
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2006
+  status: verified
+  sources:
+  - nst_terre_2006
+  - bdj_terre_2006
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_terreint
+  - tenmag_terre
+other_versions:
+- hermes-terre-d-hermes-edt
+- hermes-terre-d-hermes-parfum
+- hermes-terre-d-hermes-eau-givree-edp
+- hermes-terre-d-hermes-eau-intense-vetiver-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Terre d'Hermès Eau de parfum intense — Hermès (US)
+    url: https://www.hermes.com/us/en/product/terre-d-hermes-eau-de-parfum-intense-V111231V0/
+    accessed: '2026-12-21'
+  nst_terre_2006:
+    kind: press
+    title: 'Fragrance review: Terre d''Hermès (Now Smell This, Mar 2006)'
+    url: https://nstperfume.com/2006/03/02/fragrance-review-terre-dhermes-by-hermes/
+    accessed: '2026-12-12'
+  bdj_terre_2006:
+    kind: press
+    title: Terre d'Hermès review — Bois de Jasmin (2006)
+    url: https://boisdejasmin.com/?p=870
+    accessed: '2026-12-12'
+  nst_terreint:
+    kind: press
+    title: Hermès Terre d'Hermès Intense new fragrance (Now Smell This, 6 Feb 2025)
+    url: https://nstperfume.com/2025/02/06/hermes-terre-dhermes-intense-new-fragrance/
+    accessed: '2026-12-21'
+  tenmag_terre:
+    kind: press
+    title: Christine Nagel on the new Terre d'Hermès Eau de Parfum Intense (10 Magazine, 4 Mar 2025)
+    url: https://10magazine.com/master-perfumer-christine-nagel-on-crafting-the-new-terre-dhermes-eau-de-parfum-intense/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (1).'
+- The house page names only bergamot as a material; 'warm wood' and 'lava stone' are generic or not materials.
+  The house page gives no top/heart/base labels and no explicit order, so the notes are unlayered. The
+  ingredient list (INCI) was ignored.
+- Launch year 2006 is the original Terre d'Hermès (rule 9), from the two sources cited on the existing
+  Terre passports. The Intense itself launched in 2025 (Now Smell This 6 Feb 2025, 10 Magazine 4 Mar 2025),
+  both of which credit Nagel.

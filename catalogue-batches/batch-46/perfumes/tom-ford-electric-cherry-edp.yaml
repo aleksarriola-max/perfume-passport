@@ -1,0 +1,95 @@
+id: tom-ford-electric-cherry-edp
+house: tom-ford
+name: Electric Cherry
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - nst_cherry_2023
+  - hype_cherry_2023
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cherry
+    display: Morello Cherry
+    status: verified
+    sources:
+    - tf
+  - note: pistachio
+    display: Pistachio Accord
+    status: verified
+    sources:
+    - tf
+  - note: ginger
+    display: Shimoga Ginger
+    status: verified
+    sources:
+    - tf
+  - note: jasmine sambac
+    display: Jasmine Sambac Absolute
+    status: verified
+    sources:
+    - tf
+  - note: sandalwood
+    display: Sandalwood Accord
+    status: verified
+    sources:
+    - tf
+  - note: ambrettolide
+    status: verified
+    sources:
+    - tf
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Electric Cherry Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/electric-cherry-eau-de-parfum
+    accessed: '2026-12-21'
+  hype_cherry_2023:
+    kind: press
+    title: Tom Ford Expands Its Cherry Fragrance Collection (Hypebeast, Jan 2023)
+    url: https://hypebeast.com/2023/1/tom-ford-electric-cherry-cherry-smoke-lost-cherry-collection-release-info
+    accessed: '2026-12-21'
+  nst_cherry_2023:
+    kind: press
+    title: Tom Ford Cherry Smoke & Electric Cherry ~ new fragrances (Now Smell This, 2 Jan 2023)
+    url: https://nstperfume.com/2023/01/02/tom-ford-cherry-smoke-electric-cherry-new-fragrances/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- 'Launch year 2023: Now Smell This 2 Jan 2023 says it has launched; the Hypebeast page carries no visible date, its URL is
+  dated 2023/1.'

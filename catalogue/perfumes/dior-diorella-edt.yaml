@@ -1,0 +1,85 @@
+id: dior-diorella-edt
+house: dior
+name: Diorella
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_dior_diorella_edt
+launch_year:
+  value: 1972
+  status: verified
+  sources:
+  - dior_dior_diorella_edt
+perfumer:
+  value: Edmond Roudnitska
+  status: verified
+  sources:
+  - dior_dior_diorella_edt
+  - dior_dior_diorella_edt
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cumin
+    status: verified
+    sources:
+    - dior_dior_diorella_edt
+  - note: jasmine
+    status: verified
+    sources:
+    - dior_dior_diorella_edt
+  - note: violet
+    status: verified
+    sources:
+    - dior_dior_diorella_edt
+  - note: peach
+    status: verified
+    sources:
+    - dior_dior_diorella_edt
+  - note: vetiver
+    status: verified
+    sources:
+    - dior_dior_diorella_edt
+  - note: oakmoss
+    status: verified
+    sources:
+    - dior_dior_diorella_edt
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dior_diorella_edt:
+    kind: official
+    title: Diorella Eau de Toilette — Dior
+    url: https://www.dior.com/en_us/beauty/products/diorella-Y0000415.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Les Dioriginals are restored formulas (the page credits Francis Kurkdjian with the restoration); the year and perfumer are
+  the original creation, as the house page states them. The US page also shows a waitlist option next to the order button
+  for some sizes.
+- The page has section headings (cumin; jasmine, violet and peach; vetiver and oakmoss) but does not call them top, heart
+  or base, so the notes are unlayered.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

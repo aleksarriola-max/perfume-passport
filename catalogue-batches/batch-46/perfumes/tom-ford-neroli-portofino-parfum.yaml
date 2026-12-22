@@ -1,0 +1,98 @@
+id: tom-ford-neroli-portofino-parfum
+house: tom-ford
+name: Neroli Portofino
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+  - bdj_np_2011
+  - cfb_np_2014
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - bdj_np_2011
+  - cfb_np_2014
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    display: Neroli Bud
+    status: verified
+    sources:
+    - tf
+  - note: bergamot
+    status: verified
+    sources:
+    - tf
+  - note: petitgrain
+    display: Petitgrain Bigarade
+    status: verified
+    sources:
+    - tf
+  - note: clary sage
+    status: verified
+    sources:
+    - tf
+  - note: jasmine
+    display: Jasmine Imperial Absolute
+    status: verified
+    sources:
+    - tf
+  - note: sylkolide
+    status: verified
+    sources:
+    - tf
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Neroli Portofino Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/neroli-portofino-parfum
+    accessed: '2026-12-21'
+  bdj_np_2011:
+    kind: press
+    title: 'Tom Ford Neroli Portofino: Perfume and Body Products Review — Bois de Jasmin (5 Apr 2011)'
+    url: https://boisdejasmin.com/?p=303
+    accessed: '2026-12-16'
+  cfb_np_2014:
+    kind: press
+    title: 'Perfume Review: Tom Ford Private Blend Mandarino di Amalfi, Costa Azzurra and Neroli Portofino — CaFleureBon (28
+      Jul 2014)'
+    url: https://cafleurebon.com/?p=62894
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- Year and perfumer follow the original Neroli Portofino as sourced for tom-ford-neroli-portofino-edp (rule 9); the Parfum
+  itself was not looked up.

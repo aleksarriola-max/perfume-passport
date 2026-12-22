@@ -1,0 +1,82 @@
+id: hermes-eau-de-pamplemousse-rose-edc
+house: hermes
+name: Eau de pamplemousse rose
+live: false
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2009
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_ellena
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h
+  - pi_ellena
+other_versions:
+- hermes-concentre-de-pamplemousse-rose-edt
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eau de pamplemousse rose Eau de cologne — Hermès (US)
+    url: https://www.hermes.com/us/en/product/eau-de-pamplemousse-rose-eau-de-cologne-V25602/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_ellena:
+    kind: reference
+    title: Jean-Claude Ellena creations (Perfume Intelligence)
+    url: https://www.perfumeintelligence.co.uk/library/perfume/bottlers/data/EllenaJC.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page names grapefruit and rose as the main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- 'House page: created 2009 by Ellena.'

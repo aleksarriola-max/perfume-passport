@@ -1,0 +1,93 @@
+id: chanel-no5-edt
+house: chanel
+name: N°5
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1921
+  status: verified
+  sources:
+  - hist20
+perfumer:
+  value: Ernest Beaux
+  status: verified
+  sources:
+  - hist20
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - h
+  - note: aldehydes
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: N°5 Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/105680/n5-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  hist20:
+    kind: official
+    title: The House of Chanel, 1920s (N°5, N°22, Gardénia, Cuir de Russie, Bois des Îles) — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/1920/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year is the original N°5 (1921, Ernest Beaux). The house page says the Eau de Toilette itself arrived in 1924 with
+  woodier notes.
+- The page says the scent opens with rose, jasmine and ylang-ylang lifted by aldehydes, with sandalwood and vetiver adding
+  depth; it gives no top/heart/base labels, so the notes are unlayered. Bergamot and others appear only in the ingredient
+  list and are ignored.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

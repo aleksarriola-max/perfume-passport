@@ -1,0 +1,90 @@
+id: tom-ford-tobacco-chocolat-edp
+house: tom-ford
+name: Tobacco Chocolat
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  status: not_verified
+perfumer:
+  value: Daniela Andrier
+  status: verified
+  sources:
+  - tf
+  - nst_tc_2026
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cocoa
+    display: Cocoa Smoke
+    status: verified
+    sources:
+    - tf
+  - note: orange
+    display: Orange Essence
+    status: verified
+    sources:
+    - tf
+  - note: peru balsam
+    status: verified
+    sources:
+    - tf
+  - note: chocolate
+    display: Chocolat Noir Grand Cru
+    status: verified
+    sources:
+    - tf
+  - note: patchouli
+    display: Patchouli Cœur Indonesia
+    status: verified
+    sources:
+    - tf
+  - note: ambrofix
+    status: verified
+    sources:
+    - tf
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Tobacco Chocolat Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/tobacco-chocolat-eau-de-parfum
+    accessed: '2026-12-21'
+  nst_tc_2026:
+    kind: press
+    title: Tom Ford Tobacco Chocolat ~ new fragrance (Now Smell This, 22 Jul 2026)
+    url: https://nstperfume.com/2026/07/22/tom-ford-tobacco-chocolat-new-fragrance/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- 'Launch year not verified: Now Smell This (22 Jul 2026) says it launches in August 2026 and the house page carries a ''New''
+  badge, but no second source states the year.'
+- 'Perfumer: the house page quotes Daniela Andrier under a perfumer credit and Now Smell This says she developed it.'

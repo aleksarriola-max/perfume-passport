@@ -1,0 +1,96 @@
+id: guerlain-chant-d-aromes-edt
+house: guerlain
+name: Chant d'Arômes
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1962
+  status: verified
+  sources:
+    - h
+    - wiki
+perfumer:
+  value: Jean-Paul Guerlain
+  status: verified
+  sources:
+    - h
+    - wiki
+notes:
+  basis: unlayered
+  unlayered:
+    - note: honeysuckle
+      display: Honeysuckle Accord
+      status: verified
+      sources:
+        - h
+    - note: gardenia
+      status: verified
+      sources:
+        - h
+    - note: jasmine
+      status: verified
+      sources:
+        - h
+    - note: ylang-ylang
+      display: Ylang-Ylang Floral Accord
+      status: verified
+      sources:
+        - h
+    - note: treemoss
+      display: Tree Moss
+      status: verified
+      sources:
+        - h
+    - note: sandalwood
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      status: verified
+      sources:
+        - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - elegant
+    - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Chant d'Arômes Eau de Toilette — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-chant-daromes---eau-de-toilette-P014314.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The page says 'In 1962 Chant d'Arômes was the first women's fragrance to be composed by Jean-Paul Guerlain'; Wikipedia lists 1962. It describes the notes in a sequence but gives no labels, so the notes stay unlayered.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

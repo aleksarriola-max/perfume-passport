@@ -1,0 +1,95 @@
+id: guerlain-heritage-edp
+house: guerlain
+name: Héritage
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1992
+  status: verified
+  sources:
+    - nst_heritage
+    - wiki
+perfumer:
+  value: Jean-Paul Guerlain
+  status: verified
+  sources:
+    - nst_heritage
+    - wiki
+notes:
+  basis: house_prose
+  top:
+    - note: lemon
+      status: verified
+      sources:
+        - h
+    - note: bergamot
+      status: verified
+      sources:
+        - h
+  heart:
+    - note: lavender
+      status: verified
+      sources:
+        - h
+    - note: coriander
+      status: verified
+      sources:
+        - h
+    - note: pink pepper
+      status: verified
+      sources:
+        - h
+  base:
+    - note: patchouli
+      status: verified
+      sources:
+        - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+  status: editorial
+tags:
+  value:
+    - fresh
+    - warm
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Héritage Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/heritage-eau-de-parfum-P030491.html
+    accessed: '2026-12-21'
+  nst_heritage:
+    kind: press
+    title: Guerlain Héritage fragrance review — Now Smell This (Jun 2011)
+    url: https://nstperfume.com/2011/06/29/guerlain-heritage-fragrance-review
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Layers are house_prose: the page labels top notes (lemon, bergamot) and a heart (lavender, coriander, pink pepper) and names patchouli at the end without calling it the base.'
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.

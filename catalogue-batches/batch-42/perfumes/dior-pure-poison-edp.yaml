@@ -1,0 +1,76 @@
+id: dior-pure-poison-edp
+house: dior
+name: Pure Poison
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_pure_poison
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange blossom
+    status: verified
+    sources:
+    - dior_pure_poison
+  - note: jasmine
+    status: verified
+    sources:
+    - dior_pure_poison
+  - note: gardenia
+    status: verified
+    sources:
+    - dior_pure_poison
+  - note: amber
+    status: verified
+    sources:
+    - dior_pure_poison
+  - note: sandalwood
+    status: verified
+    sources:
+    - dior_pure_poison
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - dior_pure_poison
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_pure_poison:
+    kind: official
+    title: Pure Poison Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/pure-poison-Y0083201.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page calls orange blossom the heart note but gives no other layers, so notes are unlayered.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

@@ -1,0 +1,93 @@
+id: dior-poison-girl-edt
+house: dior
+name: Poison Girl
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_poison_girl_edt
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - nst_poison_girl
+  - wl_poison_girl
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    display: Sicilian Sweet Orange
+    status: verified
+    sources:
+    - dior_poison_girl_edt
+  - note: bitter orange
+    display: Calabrian Bitter Orange
+    status: verified
+    sources:
+    - dior_poison_girl_edt
+  - note: neroli
+    status: verified
+    sources:
+    - dior_poison_girl_edt
+  - note: rose
+    display: Grasse and Damascena Roses
+    status: verified
+    sources:
+    - dior_poison_girl_edt
+  - note: tonka bean
+    status: verified
+    sources:
+    - dior_poison_girl_edt
+  - note: vanilla
+    status: verified
+    sources:
+    - dior_poison_girl_edt
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_poison_girl_edt:
+    kind: official
+    title: Poison Girl Eau de Toilette — Dior (UAE)
+    url: https://www.dior.com/en_ae/beauty/products/poison-girl-Y0263210.html
+    accessed: '2026-12-21'
+  nst_poison_girl:
+    kind: press
+    title: Christian Dior Poison Girl new fragrance (Now Smell This, Jan 2016)
+    url: https://nstperfume.com/2016/01/04/christian-dior-poison-girl-new-fragrance/
+    accessed: '2026-12-21'
+  wl_poison_girl:
+    kind: press
+    title: Dior Poison Girl perfume (Wonderland, Apr 2016)
+    url: https://www.wonderlandmagazine.com/2016/04/01/dior-poison-girl-perfume/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the UAE page title; Dior US uses the same product code for the Eau de Parfum page, so check the
+  product code before relying on it. Launch year is the original Poison Girl (2016).
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

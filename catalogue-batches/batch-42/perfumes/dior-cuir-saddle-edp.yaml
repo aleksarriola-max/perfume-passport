@@ -1,0 +1,74 @@
+id: dior-cuir-saddle-edp
+house: dior
+name: Cuir Saddle
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_dior_cuir_saddle_edp
+launch_year:
+  status: not_verified
+  sources:
+  - nst_cuir_saddle
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - dior_dior_cuir_saddle_edp
+  - nst_cuir_saddle
+notes:
+  basis: unlayered
+  unlayered:
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - dior_dior_cuir_saddle_edp
+  - note: cedar
+    status: verified
+    sources:
+    - dior_dior_cuir_saddle_edp
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dior_cuir_saddle_edp:
+    kind: official
+    title: Cuir Saddle Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/cuir-saddle-Y0000167.html
+    accessed: '2026-12-21'
+  nst_cuir_saddle:
+    kind: press
+    title: Christian Dior Cuir Saddle ~ new fragrance (Now Smell This, 30 Dec 2025)
+    url: https://nstperfume.com/2025/12/30/christian-dior-cuir-saddle-new-fragrance/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 2 usable note(s); at least 4 are needed to go live.'
+- House page names a leather accord with cedar; "white flowers" and "light woods" are generic and left out. The page also
+  shows an unlabelled "2026" in image paths only, which is not a launch statement.
+- 'Launch year not verified: Now Smell This (30 Dec 2025) says Dior "has launched" it, one source only.'
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

@@ -1,0 +1,84 @@
+id: chanel-n19-edt
+house: chanel
+name: N°19
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1970
+  status: disputed
+  sources:
+  - hist70
+  other:
+    value: 1971
+    sources:
+    - nst_n19
+perfumer:
+  value: Henri Robert
+  status: verified
+  sources:
+  - hist70
+  - nst_n19
+notes:
+  basis: unlayered
+  unlayered:
+  - note: galbanum
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Iris Pallida
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: N°19 Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/119690/n19-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  hist70:
+    kind: official
+    title: The House of Chanel, 1970s (N°19) — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/1970/
+    accessed: '2026-12-21'
+  nst_n19:
+    kind: press
+    title: Chanel No. 19 and No. 19 Poudre — Now Smell This (29 Aug 2011)
+    url: https://nstperfume.com/2011/08/29/chanel-no-19-and-no-19-poudre-fragrance-review/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Year disputed: Chanel''s history page dates N°19 to 1970; Now Smell This says 1971. A staff answer says the Eau de Parfum
+  adds rose, ylang-ylang and lily of the valley, which is not claimed for this concentration.'
+- 'Draft: only two house-named notes.'
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

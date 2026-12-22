@@ -1,0 +1,81 @@
+id: chanel-cristalle-edt
+house: chanel
+name: Cristalle
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1974
+  status: verified
+  sources:
+  - bdj_cristalle
+  - nst_cristalle_ev
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: hyacinth
+    display: Green Hyacinth
+    status: verified
+    sources:
+    - h
+  - note: honeysuckle
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - h
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: CRISTALLE Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/115690/cristalle-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  bdj_cristalle:
+    kind: press
+    title: Chanel Cristalle — Bois de Jasmin (2005)
+    url: https://boisdejasmin.com/2005/07/chanel-cristalle-perfume-review.html
+    accessed: '2026-12-21'
+  nst_cristalle_ev:
+    kind: press
+    title: Chanel Cristalle Eau Verte — Now Smell This (8 May 2009)
+    url: https://nstperfume.com/2009/05/08/chanel-cristalle-eau-verte-fragrance-review/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: three house-named notes (''citrus'' is too generic; oak moss and tree moss appear only in the ingredient list).
+  Perfumer not verified: Bois de Jasmin credits Henri Robert and Edmond Roudnitska; Now Smell This gives no name for the original.'
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

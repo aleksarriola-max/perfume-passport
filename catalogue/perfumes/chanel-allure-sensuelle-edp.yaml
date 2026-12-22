@@ -1,0 +1,67 @@
+id: chanel-allure-sensuelle-edp
+house: chanel
+name: Allure Sensuelle
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: May Rose
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Amber Patchouli
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: ALLURE SENSUELLE Eau de Parfum Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/129730/allure-sensuelle-eau-de-parfum-spray/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: three house-named notes. Frankincense is mapped to the existing note olibanum.'
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

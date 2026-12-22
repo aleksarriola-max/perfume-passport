@@ -1,0 +1,100 @@
+id: dior-j-adore-intense-parfum
+house: dior
+name: J'adore Intense
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - dior_jadore_intense
+launch_year:
+  value: 1999
+  status: verified
+  sources:
+  - wiki_jadore
+  - cfb_jadore
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - dior_jadore_intense
+  - nst_jadore_intense
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - dior_jadore_intense
+  - note: apricot
+    display: Apricot Accents
+    status: verified
+    sources:
+    - dior_jadore_intense
+  - note: rose
+    status: verified
+    sources:
+    - dior_jadore_intense
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - dior_jadore_intense
+  - note: sandalwood
+    status: verified
+    sources:
+    - dior_jadore_intense
+  - note: vanilla
+    status: verified
+    sources:
+    - dior_jadore_intense
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_jadore_intense:
+    kind: official
+    title: J'adore Intense — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/jadore-intense-Y0000179.html
+    accessed: '2026-12-21'
+  wiki_jadore:
+    kind: reference
+    title: J'adore (fragrance) — Wikipedia (citing Chandler Burr, The Perfect Scent, 2008)
+    url: https://en.wikipedia.org/wiki/J%27adore_(fragrance)
+    accessed: '2026-12-21'
+  cfb_jadore:
+    kind: press
+    title: 'ÇaFleureBon Modern Masterpiece: J''Adore by Christian Dior (Calice Becker) 1999'
+    url: https://cafleurebon.com/cafleurebon-modern-masterpiece-jadore-by-christian-dior-calice-becker-1999-hypnotizing-gold/
+    accessed: '2026-12-21'
+  nst_jadore_intense:
+    kind: press
+    title: Christian Dior J'Adore Intense ~ new perfume (Now Smell This, 26 Feb 2026)
+    url: https://nstperfume.com/2026/02/26/christian-dior-jadore-intense-new-perfume/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year is the original J'adore's (rule 9). The page says sandalwood and vanilla are "the base" but gives no other layers,
+  so the notes are unlayered. Now Smell This (26 Feb 2026) quotes Francis Kurkdjian on it and calls it a Parfum.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

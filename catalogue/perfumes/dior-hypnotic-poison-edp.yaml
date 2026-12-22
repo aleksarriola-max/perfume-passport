@@ -1,0 +1,88 @@
+id: dior-hypnotic-poison-edp
+house: dior
+name: Hypnotic Poison
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_hp_edp
+launch_year:
+  value: 1998
+  status: verified
+  sources:
+  - bdj_hypnotic
+  - nst_hypnotic_2006
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - dior_hp_edp
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - dior_hp_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - dior_hp_edp
+  - note: musk
+    display: Sensual Musks
+    status: verified
+    sources:
+    - dior_hp_edp
+  - note: tonka bean
+    status: verified
+    sources:
+    - dior_hp_edp
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_hp_edp:
+    kind: official
+    title: Hypnotic Poison Eau de Parfum — Dior (international)
+    url: https://www.dior.com/en_int/beauty/products/hypnotic-poison-eau-de-parfum-Y0083424.html
+    accessed: '2026-12-21'
+  bdj_hypnotic:
+    kind: press
+    title: 'Christian Dior Hypnotic Poison: perfume review (Bois de Jasmin)'
+    url: https://boisdejasmin.com/?p=1033
+    accessed: '2026-12-21'
+  nst_hypnotic_2006:
+    kind: press
+    title: 'The Christian Dior Poisons, part 2: Hypnotic Poison (Now Smell This, May 2006)'
+    url: https://nstperfume.com/2006/05/18/the-christian-dior-poisons-part-2-hypnotic-poison/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year is the original Hypnotic Poison (1998, rule 9). The page labels only tonka as a heart note and vanilla as the
+  base, so notes are unlayered; the perfumer of the Eau de Parfum is not named by the house.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

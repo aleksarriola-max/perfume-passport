@@ -1,0 +1,97 @@
+id: tom-ford-velvet-orchid-edp
+house: tom-ford
+name: Velvet Orchid
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - nst_vo_2014
+  - cfb_vo_2014
+perfumer:
+  value: Antoine Maisondieu, Shyamala Maisondieu, Calice Becker and Yann Vasnier
+  status: verified
+  sources:
+  - nst_vo_2014
+  - cfb_vo_2014
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - tf
+  - note: mandarin
+    status: verified
+    sources:
+    - tf
+  - note: orchid
+    display: Tom Ford Black Orchid
+    status: verified
+    sources:
+    - tf
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - tf
+  - note: sandalwood
+    status: verified
+    sources:
+    - tf
+  - note: myrrh
+    display: Myrrh Resinoid
+    status: verified
+    sources:
+    - tf
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Velvet Orchid Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/velvet-orchid-eau-de-parfum
+    accessed: '2026-12-21'
+  cfb_vo_2014:
+    kind: press
+    title: 'New Perfume Review: Tom Ford Velvet Orchid Eau de Parfum, Signature Fragrance 2014 (CaFleureBon, Aug 2014)'
+    url: https://cafleurebon.com/new-perfume-review-tom-ford-signature-fragrance-velvet-orchid-eau-de-parfum-signature-fragrance-2014/
+    accessed: '2026-12-21'
+  nst_vo_2014:
+    kind: press
+    title: Tom Ford Velvet Orchid ~ new perfume (Now Smell This, 10 Jan 2014)
+    url: https://nstperfume.com/2014/01/10/tom-ford-velvet-orchid-new-perfume
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- Perfumers as credited by both press sources (Givaudan perfumers).

@@ -1,0 +1,73 @@
+id: guerlain-mon-guerlain-eau-de-parfum-intense
+house: guerlain
+name: Mon Guerlain
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+    - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Delphine Jelk
+  status: verified
+  sources:
+    - h
+notes:
+  basis: unlayered
+  unlayered:
+    - note: vanilla
+      display: Vanilla Tincture and Tahitian Vanilla
+      status: verified
+      sources:
+        - h
+    - note: patchouli
+      status: verified
+      sources:
+        - h
+    - note: lavender
+      status: verified
+      sources:
+        - h
+    - note: sandalwood
+      status: verified
+      sources:
+        - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Mon Guerlain Eau de Parfum Intense — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/mon-guerlain-eau-de-parfum-intense-P013781.html
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Launch year not verified for this Intense version (the original Mon Guerlain is 2017).
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - 'Launch year not verified: not on the house page and no two independent sources found.'
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

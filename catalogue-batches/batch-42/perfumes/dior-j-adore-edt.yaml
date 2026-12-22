@@ -1,0 +1,80 @@
+id: dior-j-adore-edt
+house: dior
+name: J'adore
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dior_jadore_edt
+launch_year:
+  value: 1999
+  status: verified
+  sources:
+  - wiki_jadore
+  - cfb_jadore
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    display: Blood Orange Essence
+    status: verified
+    sources:
+    - dior_jadore_edt
+  - note: neroli
+    status: verified
+    sources:
+    - dior_jadore_edt
+  - note: rose
+    display: Damascus Rose Essence
+    status: verified
+    sources:
+    - dior_jadore_edt
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_jadore_edt:
+    kind: official
+    title: J'adore Eau de Toilette — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/jadore-eau-de-toilette-Y0615246.html
+    accessed: '2026-12-21'
+  wiki_jadore:
+    kind: reference
+    title: J'adore (fragrance) — Wikipedia (citing Chandler Burr, The Perfect Scent, 2008)
+    url: https://en.wikipedia.org/wiki/J%27adore_(fragrance)
+    accessed: '2026-12-21'
+  cfb_jadore:
+    kind: press
+    title: 'ÇaFleureBon Modern Masterpiece: J''Adore by Christian Dior (Calice Becker) 1999'
+    url: https://cafleurebon.com/cafleurebon-modern-masterpiece-jadore-by-christian-dior-calice-becker-1999-hypnotizing-gold/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 3 usable note(s); at least 4 are needed to go live.'
+- Launch year is the original J'adore's (rule 9).
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

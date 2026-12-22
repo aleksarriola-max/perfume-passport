@@ -1,0 +1,67 @@
+id: dior-j-adior-l-or-de-j-adore-solid-perfume
+house: dior
+name: J'adior L'Or de J'adore
+live: false
+concentration:
+  value: Solid Perfume
+  status: verified
+  sources:
+  - dior_jadior_lor
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange blossom
+    display: Orange Blossom Absolute
+    status: verified
+    sources:
+    - dior_jadior_lor
+  - note: jasmine
+    display: Jasmine Grandiflorum
+    status: verified
+    sources:
+    - dior_jadior_lor
+  - note: rose
+    display: Centifolia Rose
+    status: verified
+    sources:
+    - dior_jadior_lor
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_jadior_lor:
+    kind: official
+    title: J'adior Solid Perfume Stick - J'adore l'Or — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/jadior-solid-perfume-lor-de-jadore-Y0000098.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 3 usable note(s); at least 4 are needed to go live.'
+- Dior sells it as an alcohol-free perfume stick; concentration is Solid Perfume. The notes are the J'adore l'Or signature
+  the page names.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

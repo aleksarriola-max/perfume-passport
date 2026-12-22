@@ -1,0 +1,105 @@
+id: guerlain-vol-de-nuit-edt
+house: guerlain
+name: Vol de Nuit
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1933
+  status: verified
+  sources:
+    - nst_vol
+    - wiki
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+    - h
+    - nst_vol
+    - wiki
+notes:
+  basis: unlayered
+  unlayered:
+    - note: galbanum
+      status: verified
+      sources:
+        - h
+    - note: daffodil
+      status: verified
+      sources:
+        - h
+    - note: jasmine
+      status: verified
+      sources:
+        - h
+    - note: black pepper
+      status: verified
+      sources:
+        - h
+    - note: cardamom
+      status: verified
+      sources:
+        - h
+    - note: pink pepper
+      display: Pink Berries
+      status: verified
+      sources:
+        - h
+    - note: treemoss
+      display: Tree Moss Absolute
+      status: verified
+      sources:
+        - h
+    - note: bergamot
+      status: verified
+      sources:
+        - h
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - spring
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - elegant
+    - dark
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Vol de Nuit Eau de Toilette — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-vol-de-nuit---eau-de-toilette-P014312.html
+    accessed: '2026-12-21'
+  nst_vol:
+    kind: press
+    title: Guerlain Vol de Nuit fragrance review — Now Smell This (Jun 2007)
+    url: https://nstperfume.com/2007/06/28/guerlain-vol-de-nuit-fragrance-review
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'The house labels a head note (galbanum) and a heart (daffodil, jasmine) but no base: three labelled notes, fewer than four, so one list (D-011). The house page does not state 1933; it says the novel came two years before the perfume.'
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

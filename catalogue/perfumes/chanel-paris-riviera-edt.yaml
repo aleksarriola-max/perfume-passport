@@ -1,0 +1,91 @@
+id: chanel-paris-riviera-edt
+house: chanel
+name: Paris-Riviera
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - nst_riviera
+  - fm_riviera
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - nst_riviera
+  - fm_riviera
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    display: Sicilian Orange
+    status: verified
+    sources:
+    - h
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: PARIS – RIVIERA Les Eaux de CHANEL Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/102430/paris-riviera-les-eaux-de-chanel-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  nst_riviera:
+    kind: press
+    title: Chanel Paris-Riviera new fragrance — Now Smell This (15 Apr 2019)
+    url: https://nstperfume.com/2019/04/15/chanel-paris-riviera-new-fragrance/
+    accessed: '2026-12-21'
+  fm_riviera:
+    kind: press
+    title: Chanel Paris-Riviera — FASHION Magazine (3 Jun 2019)
+    url: https://fashionmagazine.com/beauty-grooming/chanel-paris-riviera-fragrance/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

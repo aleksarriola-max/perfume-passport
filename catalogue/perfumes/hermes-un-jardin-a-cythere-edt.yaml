@@ -1,0 +1,82 @@
+id: hermes-un-jardin-a-cythere-edt
+house: hermes
+name: Un Jardin à Cythère
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - nst_cyth
+  - wall_cyth
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_cyth
+  - wall_cyth
+notes:
+  basis: unlayered
+  unlayered:
+  - note: olive wood
+    status: verified
+    sources:
+    - h
+  - note: pistachio
+    display: Fresh Pistachio
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Un Jardin à Cythère Eau de Toilette — Hermès (UK)
+    url: https://www.hermes.com/uk/en/product/un-jardin-a-cythere-eau-de-toilette-V109288V0/
+    accessed: '2026-12-21'
+  nst_cyth:
+    kind: press
+    title: Hermès Un Jardin à Cythère new fragrance (Now Smell This, 15 Feb 2023)
+    url: https://nstperfume.com/2023/02/15/hermes-un-jardin-a-cythere-new-fragrance
+    accessed: '2026-12-21'
+  wall_cyth:
+    kind: press
+    title: Hermès Un Jardin à Cythère (Wallpaper, 24 Mar 2023)
+    url: https://www.wallpaper.com/fashion-beauty/hermes-un-jardin-a-cythere-fragrance-is-a-cinematic-exploration-of-a-greek-garden
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page lists 'grasses' (generic), olive wood and fresh pistachio as main raw materials. The
+  house page gives no top/heart/base labels and no explicit order, so the notes are unlayered. The ingredient
+  list (INCI) was ignored.
+- Opened on the UK site (the US page would not load).

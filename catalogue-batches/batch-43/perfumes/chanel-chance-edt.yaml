@@ -1,0 +1,78 @@
+id: chanel-chance-edt
+house: chanel
+name: Chance
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2002
+  status: verified
+  sources:
+  - hist00
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - hist00
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Amber Patchouli
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: CHANCE Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/126460/chance-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  hist00:
+    kind: official
+    title: The House of Chanel, 2000s (Coco Mademoiselle, Chance, Les Exclusifs) — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/2000/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: three house-named notes (pink pepper, jasmine, amber patchouli); a staff answer says the Eau de Parfum adds white
+  musk and vanilla, which are not claimed here.'
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

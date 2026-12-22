@@ -1,0 +1,69 @@
+id: dior-rouge-trafalgar-edp
+house: dior
+name: Rouge Trafalgar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_dior_rouge_trafalgar_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    status: verified
+    sources:
+    - dior_dior_rouge_trafalgar_edp
+  - note: blackcurrant leaf
+    status: verified
+    sources:
+    - dior_dior_rouge_trafalgar_edp
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - dior_dior_rouge_trafalgar_edp
+  - note: musk
+    status: verified
+    sources:
+    - dior_dior_rouge_trafalgar_edp
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dior_rouge_trafalgar_edp:
+    kind: official
+    title: Rouge Trafalgar Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/rouge-trafalgar-Y0996060.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house FAQ labels raspberry and blackcurrant leaf as top notes and patchouli and musks as the base, and mentions a floral
+  heart without naming it. Layers are kept as published, with no heart list.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

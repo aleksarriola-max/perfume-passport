@@ -1,0 +1,81 @@
+id: hermes-violette-volynka-edt
+house: hermes
+name: Violette Volynka
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2022
+  status: verified
+  sources:
+  - nst_voly
+  - office_voly
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_voly
+  - office_voly
+notes:
+  basis: unlayered
+  unlayered:
+  - note: leather
+    display: Volynka Leather
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Violette Volynka Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/violette-volynka-eau-de-toilette-V113581V0/
+    accessed: '2026-12-21'
+  nst_voly:
+    kind: press
+    title: Hermès Violette Volynka new fragrance (Now Smell This, 15 Aug 2022)
+    url: https://nstperfume.com/2022/08/15/hermes-violette-volynka-new-fragrance
+    accessed: '2026-12-21'
+  office_voly:
+    kind: press
+    title: Hermès Violette Volynka (Office Magazine, 5 Oct 2022)
+    url: https://officemagazine.net/node/5604
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page lists Volynka leather and violet as main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- 'Launch year 2022: Now Smell This (15 Aug 2022, September release) and Office Magazine (5 Oct 2022).'

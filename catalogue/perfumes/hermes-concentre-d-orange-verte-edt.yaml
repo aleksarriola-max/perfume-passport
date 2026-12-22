@@ -1,0 +1,87 @@
+id: hermes-concentre-d-orange-verte-edt
+house: hermes
+name: Concentré d'orange verte
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2004
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_idx
+perfumer:
+  value: Jean Guichard
+  status: verified
+  sources:
+  - h
+other_versions:
+- hermes-eau-d-orange-verte-edc
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Concentré d'orange verte Eau de toilette — Hermès (UK)
+    url: https://www.hermes.com/uk/en/product/concentre-d-orange-verte-eau-de-toilette-V24723/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_idx:
+    kind: reference
+    title: Hermès fragrance list (Perfume Intelligence, house page)
+    url: https://perfumeintelligence.co.uk/library/perfume/h/houses/Hermes.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists orange, patchouli and cedar as main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- Opened on the UK site (the US page would not load). Sold as an Eau de toilette 'intense version' of
+  Eau d'orange verte; 2004 from the house page, Now Smell This and Perfume Intelligence.

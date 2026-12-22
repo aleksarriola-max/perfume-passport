@@ -1,0 +1,83 @@
+id: tom-ford-rose-exposed-edp
+house: tom-ford
+name: Rose Exposed
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  value: 2025
+  status: verified
+  sources:
+  - nst_re_2024
+  - prezly_re
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Rose-on-Rose Co-Distillation
+    status: verified
+    sources:
+    - tf
+  - note: white pepper
+    status: verified
+    sources:
+    - tf
+  - note: leather
+    display: Black Leather Accord
+    status: verified
+    sources:
+    - tf
+  - note: cashmeran
+    status: verified
+    sources:
+    - tf
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Rose Exposed Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/rose-exposed-eau-de-parfum
+    accessed: '2026-12-21'
+  nst_re_2024:
+    kind: press
+    title: Tom Ford Rose Exposed ~ new fragrance (Now Smell This, 12 Nov 2024)
+    url: https://nstperfume.com/2024/11/12/tom-ford-rose-exposed-new-fragrance
+    accessed: '2026-12-21'
+  prezly_re:
+    kind: official
+    title: Tom Ford | Rose Exposed (Tom Ford press room, Jan 2025)
+    url: https://tom-ford.prezly.com/tom-ford--rose-exposed
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- House page lists several rose materials (co-distillation, essence, concentrate); recorded once as rose.

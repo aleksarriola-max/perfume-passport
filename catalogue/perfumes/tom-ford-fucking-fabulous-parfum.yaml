@@ -1,0 +1,94 @@
+id: tom-ford-fucking-fabulous-parfum
+house: tom-ford
+name: Fucking Fabulous
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - nst_ff_2017
+  - coveteur_ff_2017
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - tf
+  - note: tonka bean
+    display: Tonka Roasted Absolute
+    status: verified
+    sources:
+    - tf
+  - note: fir balsam
+    display: Fir Balsam Absolute
+    status: verified
+    sources:
+    - tf
+  - note: clary sage
+    display: Clary Sage Absolute France
+    status: verified
+    sources:
+    - tf
+  - note: iris
+    display: Orris Accord
+    status: verified
+    sources:
+    - tf
+  - note: cashmeran
+    status: verified
+    sources:
+    - tf
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Fucking Fabulous Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/fucking-fabulous-parfum
+    accessed: '2026-12-21'
+  coveteur_ff_2017:
+    kind: press
+    title: The story behind Tom Ford's Fucking Fabulous — Coveteur (11 Sep 2017)
+    url: https://coveteur.com/2017/09/11/tom-ford-fucking-fabulous-fragrance-story
+    accessed: '2026-12-16'
+  nst_ff_2017:
+    kind: press
+    title: Tom Ford Fucking Fabulous ~ new perfume — Now Smell This (1 Sep 2017)
+    url: https://nstperfume.com/2017/09/01/tom-ford-fucking-fabulous-new-perfume/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- Launch year 2017 is the original Fucking Fabulous (rule 9); the Parfum's own launch year was not looked up.

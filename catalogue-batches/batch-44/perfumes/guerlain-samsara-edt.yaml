@@ -1,0 +1,94 @@
+id: guerlain-samsara-edt
+house: guerlain
+name: Samsara
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1989
+  status: verified
+  sources:
+    - nst_samsara
+    - wiki
+perfumer:
+  value: Jean-Paul Guerlain
+  status: verified
+  sources:
+    - h
+    - nst_samsara
+notes:
+  basis: unlayered
+  unlayered:
+    - note: jasmine
+      status: verified
+      sources:
+        - h
+    - note: sandalwood
+      status: verified
+      sources:
+        - h
+    - note: ylang-ylang
+      status: verified
+      sources:
+        - h
+    - note: iris
+      status: verified
+      sources:
+        - h
+    - note: tonka bean
+      status: verified
+      sources:
+        - h
+    - note: vanilla
+      status: verified
+      sources:
+        - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - sweet
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Samsara Eau de Toilette — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-samsara---eau-de-toilette-P014317.html
+    accessed: '2026-12-21'
+  nst_samsara:
+    kind: press
+    title: Guerlain Samsara perfume review — Now Smell This (Jul 2010)
+    url: https://nstperfume.com/2010/07/05/guerlain-samsara-perfume-review/
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Wikipedia credits Jean-Paul Guerlain with Anne-Marie Saget; the house page and Now Smell This name only Jean-Paul Guerlain.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

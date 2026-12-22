@@ -1,0 +1,70 @@
+id: guerlain-les-colognes-fleurs-de-cedrat-edc
+house: guerlain
+name: Eau de Fleurs de Cédrat
+live: false
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1920
+  status: verified
+  sources:
+    - h
+    - wiki
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+    - h
+    - wiki
+notes:
+  basis: unlayered
+  unlayered:
+    - note: citron
+      status: verified
+      sources:
+        - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - bright
+    - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eau de Fleurs de Cédrat Eau de Cologne — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-colognes-eau-de-fleurs-de-cedrat---eau-de-cologne-P027211.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'Draft: only citron is named.'
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.
+  - 'Draft: fewer than 4 notes the house names, or another ship-rule gap.'

@@ -1,0 +1,80 @@
+id: tom-ford-noir-extreme-parfum
+house: tom-ford
+name: Noir Extreme
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    display: Neroli Oil North Africa
+    status: verified
+    sources:
+    - tf
+  - note: saffron
+    status: verified
+    sources:
+    - tf
+  - note: kulfi
+    display: Indian Kulfi
+    status: verified
+    sources:
+    - tf
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - tf
+  - note: sandalwood
+    status: verified
+    sources:
+    - tf
+  - note: vanilla
+    display: Vanilla Ember
+    status: verified
+    sources:
+    - tf
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Noir Extreme Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/noir-extreme-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- The house description also names cardamom, Shimoga ginger, tonka bean and guaiacwood; only the Key Notes list is recorded.
+- Launch year and perfumer not verified.

@@ -1,0 +1,67 @@
+id: hermes-musc-pallida-edp
+house: hermes
+name: Musc Pallida
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    display: Iris Pallida
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Musc Pallida Eau de parfum — Hermès (US)
+    url: https://www.hermes.com/us/en/product/musc-pallida-eau-de-parfum-V117337V0/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page lists powdery Iris Pallida and musk as main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- 'Launch year not_verified: Musc Pallida first appeared in 2018 as an essence de parfum (Wallpaper, Now
+  Smell This), and the Eau de parfum is described as a 2026 addition (Hypebeast, one source). Which year
+  the passport should carry is a reviewer decision.'

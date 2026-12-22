@@ -1,0 +1,100 @@
+id: chanel-misia-edp
+house: chanel
+name: Misia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - bdj_misia
+  - nst_misia
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - bdj_misia
+  - nst_misia
+  - wiki_olivier
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Iris Pallida
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: MISIA Eau de Parfum (Les Exclusifs de CHANEL) — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/122340/misia-eau-de-parfum-floral-powdery-ambery/
+    accessed: '2026-12-21'
+  bdj_misia:
+    kind: press
+    title: Chanel Les Exclusifs Misia — Bois de Jasmin (Jan 2015)
+    url: https://boisdejasmin.com/2015/01/chanel-les-exclusifs-misia-new-perfume.html
+    accessed: '2026-12-21'
+  nst_misia:
+    kind: press
+    title: Chanel Misia perfume review — Now Smell This (11 Mar 2015)
+    url: https://nstperfume.com/2015/03/11/chanel-misia-perfume-review/
+    accessed: '2026-12-21'
+  wiki_olivier:
+    kind: reference
+    title: Olivier Polge — Wikipedia
+    url: https://en.wikipedia.org/wiki/Olivier_Polge
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page names a 'rose-violet accord' (listed as rose and violet). Bois de Jasmin calls Misia the first Chanel fragrance
+  from Olivier Polge; the Eau de Toilette-strength wording there is not used.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

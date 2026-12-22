@@ -1,0 +1,99 @@
+id: tom-ford-vanille-fatale-edp
+house: tom-ford
+name: Vanille Fatale
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  value: 2017
+  status: disputed
+  sources:
+  - nst_vf_2017
+  other:
+    value: 2024
+    sources:
+    - prezly_vf
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: safraleine
+    status: verified
+    sources:
+    - tf
+  - note: frangipani
+    display: Frangipani Scenttrek
+    status: verified
+    sources:
+    - tf
+  - note: coffee
+    display: Coffee Absolute
+    status: verified
+    sources:
+    - tf
+  - note: mahogany
+    display: Mahogany Wood Accord
+    status: verified
+    sources:
+    - tf
+  - note: barley
+    display: Roasted Barley
+    status: verified
+    sources:
+    - tf
+  - note: vanilla
+    display: Vanilla Resinoid
+    status: verified
+    sources:
+    - tf
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Vanille Fatale Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/vanille-fatale-eau-de-parfum
+    accessed: '2026-12-21'
+  nst_vf_2017:
+    kind: press
+    title: Tom Ford Vanille Fatale ~ new fragrance (Now Smell This, 28 Dec 2017)
+    url: https://nstperfume.com/2017/12/28/tom-ford-vanille-fatale-new-fragrance
+    accessed: '2026-12-21'
+  prezly_vf:
+    kind: official
+    title: 'TOM FORD: NEW Vanille Fatale (Tom Ford press room, Jan 2024)'
+    url: https://tom-ford-beauty.prezly.com/tom-ford-new-vanille-fatale
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- 'Launch year disputed: Now Smell This announced Vanille Fatale as launched on 28 Dec 2017 (same note family), while the
+  Tom Ford press room headlines it ''NEW'' in January 2024 (available February 2024). Kept 2017 as the original; the 2024
+  page may be a relaunch or reformulation, which no source documents.'

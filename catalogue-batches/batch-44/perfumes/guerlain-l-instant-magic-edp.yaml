@@ -1,0 +1,75 @@
+id: guerlain-l-instant-magic-edp
+house: guerlain
+name: L'Instant Magic
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: bergamot
+      status: verified
+      sources:
+        - h
+    - note: rose
+      status: verified
+      sources:
+        - h
+    - note: musk
+      display: White Musks
+      status: verified
+      sources:
+        - h
+    - note: almond
+      display: Almond Accord
+      status: verified
+      sources:
+        - h
+    - note: sandalwood
+      status: verified
+      sources:
+        - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - elegant
+    - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: L'Instant Magic Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-linstant-magic---eau-de-parfum-P013314.html
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Now Smell This (Jun 2007) says it would launch that September and names Randa Hammami as perfumer; that is one source, so year and perfumer stay unverified.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - 'Launch year not verified: not on the house page and no two independent sources found.'
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

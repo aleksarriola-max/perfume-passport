@@ -1,0 +1,82 @@
+id: hermes-ginseng-biloba-edp
+house: hermes
+name: Ginseng Biloba
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2026
+  status: verified
+  sources:
+  - nst_gin
+  - nylon_gin
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_gin
+  - nylon_gin
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ginseng
+    display: Ginseng Root
+    status: verified
+    sources:
+    - h
+  - note: ginkgo
+    display: Ginkgo Biloba Leaf
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Ginseng Biloba Eau de parfum — Hermès (US)
+    url: https://www.hermes.com/us/en/product/ginseng-biloba-eau-de-parfum-V116173V0/
+    accessed: '2026-12-21'
+  nst_gin:
+    kind: press
+    title: Hermès Ginseng Biloba new fragrance (Now Smell This, 28 Jul 2026)
+    url: https://nstperfume.com/2026/07/28/hermes-ginseng-biloba-new-fragrance/
+    accessed: '2026-12-21'
+  nylon_gin:
+    kind: press
+    title: Hermessence introduces Ginseng Biloba (Nylon Singapore, 31 Jul 2026)
+    url: https://nylon.com.sg/the-hermes-hermessence-collection-introduces-the-new-ginseng-biloba-scent/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page names ginseng root and ginkgo biloba leaf. The house page gives no top/heart/base labels
+  and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- 'Launch year 2026: Now Smell This (28 Jul 2026) and Nylon Singapore (on sale from 1 Aug 2026).'

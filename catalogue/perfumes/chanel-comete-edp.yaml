@@ -1,0 +1,87 @@
+id: chanel-comete-edp
+house: chanel
+name: Comète
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - nst_comete
+  - wallpaper_comete
+perfumer:
+  value: Olivier Polge
+  status: verified
+  sources:
+  - nst_comete
+  - wallpaper_comete
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cherry blossom
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  - note: heliotrope
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: COMÈTE Eau de Parfum (Les Exclusifs de CHANEL) — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/122560/comete-eau-de-parfum-floral-powdery-musky/
+    accessed: '2026-12-21'
+  nst_comete:
+    kind: press
+    title: Chanel Comète new fragrance — Now Smell This (22 Feb 2024)
+    url: https://nstperfume.com/2024/02/22/chanel-comete-new-fragrance/
+    accessed: '2026-12-21'
+  wallpaper_comete:
+    kind: press
+    title: Chanel Comète — Wallpaper (3 May 2024)
+    url: https://www.wallpaper.com/fashion-beauty/fragrance/chanel-comete
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

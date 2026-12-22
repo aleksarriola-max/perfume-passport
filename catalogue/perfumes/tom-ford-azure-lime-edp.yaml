@@ -1,0 +1,86 @@
+id: tom-ford-azure-lime-edp
+house: tom-ford
+name: Azure Lime
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  value: 2010
+  status: disputed
+  sources:
+  - nst_az_2010
+  other:
+    value: 2023
+    sources:
+    - prezly_az
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lime
+    display: Lime Water Infusion
+    status: verified
+    sources:
+    - tf
+  - note: buchu
+    display: South African Buchu
+    status: verified
+    sources:
+    - tf
+  - note: sandalwood
+    display: Australian Sandalwood
+    status: verified
+    sources:
+    - tf
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Azure Lime Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/azure-lime-eau-de-parfum
+    accessed: '2026-12-21'
+  nst_az_2010:
+    kind: press
+    title: Tom Ford Azure Lime ~ new fragrance (Now Smell This, 22 Apr 2010)
+    url: https://nstperfume.com/2010/04/22/tom-ford-azure-lime-new-fragrance/
+    accessed: '2026-12-21'
+  prezly_az:
+    kind: official
+    title: TOM FORD AZURE LIME (Tom Ford press room, Jun 2023)
+    url: https://tom-ford-beauty.prezly.com/tom-ford-azure-lime
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- 'Draft: the house page names only three key notes (lime water infusion, South African buchu, Australian sandalwood), below
+  the four-note minimum.'
+- 'Launch year disputed: Now Smell This reported it as new on 22 Apr 2010; the Tom Ford press room page (Jun 2023, available
+  July 2023) presents it as a launch. Kept 2010.'

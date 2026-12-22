@@ -1,0 +1,85 @@
+id: guerlain-champs-elysees-edp
+house: guerlain
+name: Champs-Élysées
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1996
+  status: verified
+  sources:
+    - wiki
+    - blog_champs
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: blackcurrant
+      display: Blackcurrant Berries
+      status: verified
+      sources:
+        - h
+    - note: rose
+      status: verified
+      sources:
+        - h
+    - note: mimosa
+      display: Mimosa Flowers
+      status: verified
+      sources:
+        - h
+    - note: ambrette
+      display: Hibiscus Seeds
+      status: verified
+      sources:
+        - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - bright
+    - soft
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Champs-Élysées Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-champs-elysees---eau-de-parfum-P014321.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+  blog_champs:
+    kind: press
+    title: Champs-Élysées 1996 — Guerlain Perfumes blog
+    url: https://guerlainperfumesblog.blogspot.com/2014/09/champs-elysees-1996.html
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - 'The page also names almond wood, which is not clearly a perfume material and is left out. Perfumer not verified: Wikipedia credits Olivier Cresp, a Guerlain fan blog credits Jacques and Jean-Paul Guerlain, and the house page names no one. Year 1996 rests on Wikipedia and that blog (both reference-grade).'
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

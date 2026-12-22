@@ -1,0 +1,52 @@
+id: dior-musc-elixir-precieux-perfume-oil
+house: dior
+name: Musc Élixir Précieux
+live: false
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - dior_musc_elixir
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_musc_elixir:
+    kind: official
+    title: Musc Élixir Précieux — Dior (international)
+    url: https://www.dior.com/en_int/beauty/products/musc-%C3%A9lixir-pr%C3%A9cieux-Y0046330.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names no usable notes.'
+- The international page is labelled "Perfume Oil - Highly Concentrated Elixir". It names no notes, so the passport has none.
+  Stock status is not clear on the page.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

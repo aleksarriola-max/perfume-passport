@@ -1,0 +1,83 @@
+id: hermes-rouge-hermes-edt
+house: hermes
+name: Rouge Hermès
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2000
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_idx
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Rouge Hermès Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/rouge-hermes-eau-de-toilette-V108307V0/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_idx:
+    kind: reference
+    title: Hermès fragrance list (Perfume Intelligence, house page)
+    url: https://perfumeintelligence.co.uk/library/perfume/h/houses/Hermes.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists rose, vanilla and ylang-ylang as main raw materials. The house page gives no top/heart/base
+  labels and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- 'The house says it began as Parfum d''Hermès (1984, Akiko Kamei) and was reinterpreted and renamed Rouge
+  Hermès in 2000; 2000 is used because it is the first release under this name. Perfumer not_verified:
+  the house names Kamei only for the 1984 original, and Perfume Intelligence names Givaudan without a
+  person.'

@@ -1,0 +1,85 @@
+id: hermes-le-jardin-de-monsieur-li-edt
+house: hermes
+name: Le Jardin de Monsieur Li
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_idx
+  - wp_ellena
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h
+  - wp_ellena
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine sambac
+    display: Sambac Jasmine
+    status: verified
+    sources:
+    - h
+  - note: kumquat
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Le Jardin de Monsieur Li Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/le-jardin-de-monsieur-li-eau-de-toilette-V32121/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  wp_ellena:
+    kind: reference
+    title: Jean-Claude Ellena (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jean-Claude_Ellena
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists sambac jasmine, kumquat and bergamot as main raw materials. The house page gives
+  no top/heart/base labels and no explicit order, so the notes are unlayered. The ingredient list (INCI)
+  was ignored.
+- 'Launch year 2015: Now Smell This list and Wikipedia''s Ellena list.'

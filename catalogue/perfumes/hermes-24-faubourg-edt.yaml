@@ -1,0 +1,101 @@
+id: hermes-24-faubourg-edt
+house: hermes
+name: 24 Faubourg
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1995
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_idx
+perfumer:
+  value: Maurice Roucel
+  status: disputed
+  sources:
+  - h
+  other:
+    value: Bernard Bourgeois
+    sources:
+    - pi_idx
+other_versions:
+- hermes-24-faubourg-edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  - note: ambergris
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 24 Faubourg Eau de Toilette — Hermès (UK)
+    url: https://www.hermes.com/uk/en/product/24-faubourg-eau-de-toilette-V107377V0/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_idx:
+    kind: reference
+    title: Hermès fragrance list (Perfume Intelligence, house page)
+    url: https://perfumeintelligence.co.uk/library/perfume/h/houses/Hermes.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page calls it floral and amber and names orange blossom, jasmine and vanilla as main raw materials;
+  the text also names iris and ambergris. The page uses 'top/heart/sillage' wording loosely without labelling
+  named materials, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- 'Launch year 1995: the UK Eau de toilette page says composed in 1995 (the US Eau de parfum page says
+  both 1996 and 1995), and Now Smell This and Perfume Intelligence both give 1995.'
+- 'Perfumer disputed: Hermès names Maurice Roucel; Perfume Intelligence gives Bernard Bourgeois. The house
+  value is shown.'
+- Opened on the UK site (the US page would not load).

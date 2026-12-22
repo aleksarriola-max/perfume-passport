@@ -1,0 +1,91 @@
+id: hermes-l-ambre-des-merveilles-edp
+house: hermes
+name: L'Ambre des Merveilles
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2012
+  status: verified
+  sources:
+  - nst_ambre
+  - pi_ellena
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - nst_ambre
+  - pi_ellena
+notes:
+  basis: unlayered
+  unlayered:
+  - note: amber
+    display: Perfumer's Amber
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: peru balsam
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: L'Ambre des Merveilles Eau de parfum — Hermès (FR, French)
+    url: https://www.hermes.com/fr/fr/product/l-ambre-des-merveilles-eau-de-parfum-V107246V0/
+    accessed: '2026-12-21'
+  nst_ambre:
+    kind: press
+    title: Hermès L'Ambre des Merveilles review (Now Smell This, 28 Aug 2012)
+    url: https://nstperfume.com/2012/08/28/hermes-lambre-des-merveilles-fragrance-review/
+    accessed: '2026-12-21'
+  pi_ellena:
+    kind: reference
+    title: Jean-Claude Ellena creations (Perfume Intelligence)
+    url: https://www.perfumeintelligence.co.uk/library/perfume/bottlers/data/EllenaJC.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The French house page lists perfumer's amber, patchouli and Peru balsam as main materials; its one-line
+  description also names vanilla alongside amber and patchouli. No top/heart/base. The ingredient list
+  (INCI) was ignored.
+- Launch year 2012 and perfumer Ellena from Now Smell This (28 Aug 2012) and Perfume Intelligence's Ellena
+  list; the house page names neither.
+- 'Doubt for the reviewer: when opened (2026-12-21) the French page showed it as temporarily unavailable
+  online (''Me notifier''); the product page itself is current. Check it is still sold before release.'

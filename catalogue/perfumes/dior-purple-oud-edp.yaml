@@ -1,0 +1,68 @@
+id: dior-purple-oud-edp
+house: dior
+name: Purple Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_dior_purple_oud_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - dior_dior_purple_oud_edp
+  - note: pink pepper
+    status: verified
+    sources:
+    - dior_dior_purple_oud_edp
+  - note: orange
+    display: Sweet Orange
+    status: verified
+    sources:
+    - dior_dior_purple_oud_edp
+  - note: saffron
+    status: verified
+    sources:
+    - dior_dior_purple_oud_edp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dior_purple_oud_edp:
+    kind: official
+    title: Purple Oud Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/purple-oud-Y0786427.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

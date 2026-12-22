@@ -1,0 +1,86 @@
+id: hermes-eau-de-citron-noir-edc
+house: hermes
+name: Eau de citron noir
+live: false
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - h
+  - nst_idx
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_nagel
+notes:
+  basis: unlayered
+  unlayered:
+  - note: black lemon
+    status: verified
+    sources:
+    - h
+  - note: black tea
+    status: verified
+    sources:
+    - h
+  - note: guaiac wood
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eau de citron noir Eau de cologne — Hermès (FR, French)
+    url: https://www.hermes.com/fr/fr/product/eau-de-citron-noir-eau-de-cologne-V40408/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  nst_nagel:
+    kind: press
+    title: Christine Nagel, perfumer page (Now Smell This)
+    url: https://nstperfume.com/perfumers-l-to-s/christine-nagel/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- 'The house page lists black lemon, black tea and guaiac wood as main raw materials. The house page gives
+  no top/heart/base labels and no explicit order, so the notes are unlayered. The ingredient list (INCI)
+  was ignored. (house term: ''principal materials'').'
+- Opened on the French site (the US and UK pages would not load). The house page says 2018; Now Smell
+  This agrees.

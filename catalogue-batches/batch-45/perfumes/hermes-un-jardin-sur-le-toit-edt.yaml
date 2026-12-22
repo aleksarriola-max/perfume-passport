@@ -1,0 +1,81 @@
+id: hermes-un-jardin-sur-le-toit-edt
+house: hermes
+name: Un Jardin sur le Toit
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_ellena
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h
+  - pi_ellena
+notes:
+  basis: unlayered
+  unlayered:
+  - note: apple
+    status: verified
+    sources:
+    - h
+  - note: pear
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Un Jardin sur le Toit Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/un-jardin-sur-le-toit-eau-de-toilette-V28105/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_ellena:
+    kind: reference
+    title: Jean-Claude Ellena creations (Perfume Intelligence)
+    url: https://www.perfumeintelligence.co.uk/library/perfume/bottlers/data/EllenaJC.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page names apple tree and pear tree as the main raw materials (magnolia appears only in the
+  story text). The house page gives no top/heart/base labels and no explicit order, so the notes are unlayered.
+  The ingredient list (INCI) was ignored.
+- The house page says created in 2011; Now Smell This and Perfume Intelligence give 2011.

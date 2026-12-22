@@ -1,0 +1,74 @@
+id: hermes-hiris-edt
+house: hermes
+name: Hiris
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1999
+  status: verified
+  sources:
+  - h
+  - nst_idx
+perfumer:
+  value: Olivia Giacobetti
+  status: verified
+  sources:
+  - h
+  - pi_idx
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Hiris Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/hiris-eau-de-toilette-V107436V0/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_idx:
+    kind: reference
+    title: Hermès fragrance list (Perfume Intelligence, house page)
+    url: https://perfumeintelligence.co.uk/library/perfume/h/houses/Hermes.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (1).'
+- The house page names only iris as the main raw material. The house page gives no top/heart/base labels
+  and no explicit order, so the notes are unlayered. The ingredient list (INCI) was ignored.
+- Launch year 1999 from the house page and Now Smell This; perfumer from the house page and Perfume Intelligence.

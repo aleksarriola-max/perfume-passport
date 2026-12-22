@@ -1,0 +1,71 @@
+id: dior-dior-boheme-edp
+house: dior
+name: Dior Bohème
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_boheme
+launch_year:
+  status: not_verified
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - dior_boheme
+notes:
+  basis: unlayered
+  unlayered:
+  - note: patchouli
+    display: Patchouli Essence
+    status: verified
+    sources:
+    - dior_boheme
+  - note: saffron
+    display: Saffron Accord
+    status: verified
+    sources:
+    - dior_boheme
+  - note: passion fruit
+    status: verified
+    sources:
+    - dior_boheme
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_boheme:
+    kind: official
+    title: Dior Bohème — Dior (UK)
+    url: https://www.dior.com/en_gb/beauty/products/dior-boheme-Y0000463.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 3 usable note(s); at least 4 are needed to go live.'
+- The UK page says "Unisex eau de parfum" and shows both an Order button (£260, 50 ml) and "Coming Soon" / waitlist wording,
+  so whether it is on sale now is a doubt. The French site calls it upcoming.
+- The page says Francis Kurkdjian "imagined" it; that is taken as the perfumer credit.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

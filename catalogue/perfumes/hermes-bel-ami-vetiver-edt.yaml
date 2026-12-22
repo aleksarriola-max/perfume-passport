@@ -1,0 +1,88 @@
+id: hermes-bel-ami-vetiver-edt
+house: hermes
+name: Bel Ami Vétiver
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_ellena
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h
+  - pi_ellena
+other_versions:
+- hermes-bel-ami-edt
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: leather
+    status: verified
+    sources:
+    - h
+  - note: cistus
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Bel Ami Vetiver Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/bel-ami-vetiver-eau-de-toilette-V107386V0/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_ellena:
+    kind: reference
+    title: Jean-Claude Ellena creations (Perfume Intelligence)
+    url: https://www.perfumeintelligence.co.uk/library/perfume/bottlers/data/EllenaJC.htm
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page lists vetiver, leather and cistus labdanum as main raw materials. The house page gives
+  no top/heart/base labels and no explicit order, so the notes are unlayered. The ingredient list (INCI)
+  was ignored. ('wood' is also mentioned, generically).
+- The house page says Ellena added vetiver to Bel Ami in 2013; Now Smell This and Perfume Intelligence
+  also give 2013.

@@ -1,0 +1,92 @@
+id: hermes-un-jardin-en-mediterranee-edt
+house: hermes
+name: Un Jardin en Méditerranée
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2003
+  status: verified
+  sources:
+  - h
+  - nst_idx
+  - pi_idx
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - h
+  - wp_hermes
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fig
+    status: verified
+    sources:
+    - h
+  - note: lentisk
+    display: Green Lentisk
+    status: verified
+    sources:
+    - h
+  - note: oleander
+    display: Oleander
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Un Jardin en Méditerranée Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/un-jardin-en-mediterranee-eau-de-toilette-V712645/1/
+    accessed: '2026-12-21'
+  nst_idx:
+    kind: press
+    title: Hermès fragrance list with dates (Now Smell This, Hermès house page)
+    url: https://nstperfume.com/perfume-houses-h-to-j/hermes/
+    accessed: '2026-12-21'
+  pi_idx:
+    kind: reference
+    title: Hermès fragrance list (Perfume Intelligence, house page)
+    url: https://perfumeintelligence.co.uk/library/perfume/h/houses/Hermes.htm
+    accessed: '2026-12-21'
+  wp_hermes:
+    kind: reference
+    title: Hermès (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Herm%C3%A8s
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (3).'
+- The house page's olfactory notes are fig tree, green lentisk and oleander (its main-materials line says
+  pink laurel for the last). The house page gives no top/heart/base labels and no explicit order, so the
+  notes are unlayered. The ingredient list (INCI) was ignored.
+- Launch year 2003 from the house page, Now Smell This and Perfume Intelligence.

@@ -1,0 +1,80 @@
+id: hermes-un-jardin-sous-la-mer-edt
+house: hermes
+name: Un Jardin sous la Mer
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2026
+  status: verified
+  sources:
+  - nst_mer
+  - jdl_mer
+perfumer:
+  value: Christine Nagel
+  status: verified
+  sources:
+  - h
+  - nst_mer
+  - jdl_mer
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tiare
+    status: verified
+    sources:
+    - h
+  - note: tamanu
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Un Jardin sous la Mer Eau de toilette — Hermès (US)
+    url: https://www.hermes.com/us/en/product/un-jardin-sous-la-mer-eau-de-toilette-V117484V0/
+    accessed: '2026-12-21'
+  nst_mer:
+    kind: press
+    title: Hermès Un Jardin sous la Mer new fragrance (Now Smell This, 27 Jan 2026)
+    url: https://nstperfume.com/2026/01/27/hermes-un-jardin-sous-la-mer-new-fragrance/
+    accessed: '2026-12-21'
+  jdl_mer:
+    kind: press
+    title: Hermès nouveau parfum Un Jardin sous la Mer (Journal du Luxe, 30 Mar 2026)
+    url: https://www.journalduluxe.fr/fr/beaute/hermes-nouveau-parfum-jardin-sous-la-mer-2026
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (2).'
+- The house page lists tiare flower, tamanu nut and a mineral coral accord (the accord is not a material,
+  so it is not listed). The house page gives no top/heart/base labels and no explicit order, so the notes
+  are unlayered. The ingredient list (INCI) was ignored.
+- Launch year 2026 from Now Smell This (27 Jan 2026) and Journal du Luxe (30 Mar 2026).

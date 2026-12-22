@@ -1,0 +1,83 @@
+id: dior-j-adior-j-adore-solid-perfume
+house: dior
+name: J'adior J'adore Eau de Parfum
+live: true
+concentration:
+  value: Solid Perfume
+  status: verified
+  sources:
+  - dior_jadior_edp
+launch_year:
+  value: 1999
+  status: verified
+  sources:
+  - wiki_jadore
+  - cfb_jadore
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - dior_jadior_edp
+  - note: rose
+    display: Damascus Rose
+    status: verified
+    sources:
+    - dior_jadior_edp
+  - note: jasmine
+    display: Grasse Jasmine
+    status: verified
+    sources:
+    - dior_jadior_edp
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - dior_jadior_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_jadior_edp:
+    kind: official
+    title: J'adior Solid Perfume J'adore Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/j%E2%80%99adior-solid-perfume-j%E2%80%99adore-eau-de-parfum-Y0000097.html
+    accessed: '2026-12-21'
+  wiki_jadore:
+    kind: reference
+    title: J'adore (fragrance) — Wikipedia (citing Chandler Burr, The Perfect Scent, 2008)
+    url: https://en.wikipedia.org/wiki/J%27adore_(fragrance)
+    accessed: '2026-12-21'
+  cfb_jadore:
+    kind: press
+    title: 'ÇaFleureBon Modern Masterpiece: J''Adore by Christian Dior (Calice Becker) 1999'
+    url: https://cafleurebon.com/cafleurebon-modern-masterpiece-jadore-by-christian-dior-calice-becker-1999-hypnotizing-gold/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Dior sells it as an alcohol-free perfume stick ("solid perfume"); concentration is Solid Perfume. Launch year is the original
+  J'adore's (rule 9). The page also names "jasmine wax" as an ingredient, left out.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.

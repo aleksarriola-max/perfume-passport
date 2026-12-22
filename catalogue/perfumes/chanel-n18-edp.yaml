@@ -1,0 +1,89 @@
+id: chanel-n18-edp
+house: chanel
+name: N°18
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2007
+  status: verified
+  sources:
+  - hist00
+  - nst_exclusifs
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - hist00
+  - nst_exclusifs
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ambrette
+    display: Ambrette Seed
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+  - note: geranium
+    display: Rose Geranium
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: N°18 Eau de Parfum (Les Exclusifs de CHANEL) — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/122260/n18-eau-de-parfum-woody-floral-musky/
+    accessed: '2026-12-21'
+  hist00:
+    kind: official
+    title: The House of Chanel, 2000s (Coco Mademoiselle, Chance, Les Exclusifs) — Chanel
+    url: https://www.chanel.com/au/about-chanel/the-house-of-chanel/2000/
+    accessed: '2026-12-21'
+  nst_exclusifs:
+    kind: press
+    title: Les Exclusifs de Chanel introduction — Now Smell This (22 Dec 2006)
+    url: https://nstperfume.com/2006/12/22/les-exclusifs-de-chanel-the-thymes-azur-azzaro-now-new-fragrances/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

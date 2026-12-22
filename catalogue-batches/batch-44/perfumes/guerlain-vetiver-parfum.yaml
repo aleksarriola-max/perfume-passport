@@ -1,0 +1,90 @@
+id: guerlain-vetiver-parfum
+house: guerlain
+name: Vétiver
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1959
+  status: verified
+  sources:
+    - bdj_vetiver
+    - wiki
+perfumer:
+  value: Delphine Jelk
+  status: verified
+  sources:
+    - h
+notes:
+  basis: unlayered
+  unlayered:
+    - note: juniper
+      display: Juniper Berry
+      status: verified
+      sources:
+        - h
+    - note: vetiver
+      status: verified
+      sources:
+        - h
+    - note: tonka bean
+      status: verified
+      sources:
+        - h
+    - note: coriander
+      status: verified
+      sources:
+        - h
+    - note: licorice
+      status: verified
+      sources:
+        - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - office
+  status: editorial
+tags:
+  value:
+    - fresh
+    - smoky
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Vétiver Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/vetiver-de-guerlain-paris-parfum-P030523.html
+    accessed: '2026-12-21'
+  bdj_vetiver:
+    kind: press
+    title: Guerlain Vétiver and Christian Dior Vétiver review — Bois de Jasmin (Jan 2011)
+    url: https://boisdejasmin.com/2011/01/guerlain-vetiver-and-christian-dior-vetiver-fragrance-review.html
+    accessed: '2026-12-21'
+  wiki:
+    kind: reference
+    title: Guerlain — Wikipedia
+    url: https://en.wikipedia.org/wiki/Guerlain
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - Launch year is the original Vétiver (1959). Coriander and licorice come from the perfumer's quote on the page. The page names Delphine Jelk for this Parfum; the original was by Jean-Paul Guerlain.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

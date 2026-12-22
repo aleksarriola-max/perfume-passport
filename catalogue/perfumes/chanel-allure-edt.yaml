@@ -1,0 +1,84 @@
+id: chanel-allure-edt
+house: chanel
+name: Allure
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1996
+  status: verified
+  sources:
+  - nst_polge
+  - wiki_polge
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - nst_polge
+  - wiki_polge
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: May Rose
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: ALLURE Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/112460/allure-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  nst_polge:
+    kind: press
+    title: Jacques Polge (perfumer page) — Now Smell This
+    url: https://nstperfume.com/perfumers-f-to-j/jacques-polge/
+    accessed: '2026-12-21'
+  wiki_polge:
+    kind: reference
+    title: Jacques Polge — Wikipedia
+    url: https://en.wikipedia.org/wiki/Jacques_Polge
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: three house-named notes.'
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

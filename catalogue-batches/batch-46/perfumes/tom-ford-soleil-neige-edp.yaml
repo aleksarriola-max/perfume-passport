@@ -1,0 +1,93 @@
+id: tom-ford-soleil-neige-edp
+house: tom-ford
+name: Soleil Neige
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tf
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - nst_sn_2019
+  - zoe_sn_2019
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Bergamot Integrale
+    status: verified
+    sources:
+    - tf
+  - note: orange blossom
+    status: verified
+    sources:
+    - tf
+  - note: jasmine
+    display: Jasmine Grandiflorum Concrete
+    status: verified
+    sources:
+    - tf
+  - note: benzoin
+    display: Benzoin Resinoid
+    status: verified
+    sources:
+    - tf
+  - note: labdanum
+    display: Cistus Labdanum
+    status: verified
+    sources:
+    - tf
+  - note: musk
+    status: verified
+    sources:
+    - tf
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tf:
+    kind: official
+    title: Soleil Neige Eau de Parfum — Tom Ford Beauty (US)
+    url: https://www.tomfordbeauty.com/products/soleil-neige-eau-de-parfum
+    accessed: '2026-12-21'
+  nst_sn_2019:
+    kind: press
+    title: Tom Ford Soleil Neige ~ new fragrance (Now Smell This, 2 Sep 2019)
+    url: https://nstperfume.com/2019/09/02/tom-ford-soleil-neige-new-fragrance
+    accessed: '2026-12-21'
+  zoe_sn_2019:
+    kind: press
+    title: Tom Ford's Soleil Neige fragrance is the winter version of a fan favorite (The Zoe Report, Oct 2019)
+    url: https://www.thezoereport.com/p/tom-fords-soleil-neige-fragrance-is-the-winter-version-of-a-fan-favorite-18846001
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
+- 'Perfumer not verified: neither the house page nor the two press articles read name one.'

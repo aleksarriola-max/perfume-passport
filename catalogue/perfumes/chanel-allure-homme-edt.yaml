@@ -1,0 +1,104 @@
+id: chanel-allure-homme-edt
+house: chanel
+name: Allure Homme
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1999
+  status: disputed
+  sources:
+  - wiki_polge
+  other:
+    value: 1998
+    sources:
+    - nst_allurehomme
+    - nst_polge
+perfumer:
+  value: Jacques Polge
+  status: verified
+  sources:
+  - nst_allurehomme
+  - wiki_polge
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    display: Venezuelan Tonka Bean
+    status: verified
+    sources:
+    - h
+  - note: labdanum
+    display: Cistus Labdanum
+    status: verified
+    sources:
+    - h
+  - note: black pepper
+    display: Madagascar Black Pepper
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: ALLURE HOMME Eau de Toilette Spray — Chanel (US)
+    url: https://www.chanel.com/us/fragrance/p/121460/allure-homme-eau-de-toilette-spray/
+    accessed: '2026-12-21'
+  wiki_polge:
+    kind: reference
+    title: Jacques Polge — Wikipedia
+    url: https://en.wikipedia.org/wiki/Jacques_Polge
+    accessed: '2026-12-21'
+  nst_allurehomme:
+    kind: press
+    title: Chanel Allure Homme and Allure Homme Sport — Now Smell This (20 Mar 2008)
+    url: https://nstperfume.com/2008/03/20/chanel-allure-homme-allure-homme-sport-fragrance-reviews/
+    accessed: '2026-12-21'
+  nst_polge:
+    kind: press
+    title: Jacques Polge (perfumer page) — Now Smell This
+    url: https://nstperfume.com/perfumers-f-to-j/jacques-polge/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Year disputed: Wikipedia (Jacques Polge) says 1999; Now Smell This says 1998 on two pages. Only bergamot is labelled a
+  top note on the page, so the notes are unlayered.'
+- Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
+  to bag button then, so please confirm it is still on sale.

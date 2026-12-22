@@ -1,0 +1,106 @@
+id: guerlain-mitsouko-edp
+house: guerlain
+name: Mitsouko
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - h
+launch_year:
+  value: 1919
+  status: verified
+  sources:
+    - history
+perfumer:
+  value: Jacques Guerlain
+  status: verified
+  sources:
+    - h
+    - history
+notes:
+  basis: unlayered
+  unlayered:
+    - note: peach
+      status: verified
+      sources:
+        - h
+    - note: jasmine
+      status: verified
+      sources:
+        - h
+    - note: rose
+      display: May Rose
+      status: verified
+      sources:
+        - h
+    - note: black pepper
+      status: verified
+      sources:
+        - h
+    - note: cardamom
+      status: verified
+      sources:
+        - h
+    - note: pink pepper
+      display: Pink Berries
+      status: verified
+      sources:
+        - h
+    - note: patchouli
+      status: verified
+      sources:
+        - h
+    - note: vetiver
+      status: verified
+      sources:
+        - h
+    - note: moss
+      status: verified
+      sources:
+        - h
+    - note: bergamot
+      status: verified
+      sources:
+        - h
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - elegant
+    - dark
+    - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Mitsouko Eau de Parfum — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/p/les-legendaires-mitsouko---eau-de-parfum-P024104.html
+    accessed: '2026-12-21'
+  history:
+    kind: official
+    title: History — Guerlain UK
+    url: https://www.guerlain.com/uk/en-uk/c/history.html
+    accessed: '2026-12-21'
+review_notes:
+  - Editorial values are a curator draft for Aleks to overwrite.
+  - The house labels only the base (spicy notes, undergrowth, vetiver), which is under four labelled notes, so all named materials stay in one list. 'Undergrowth notes' is generic and left out.
+  - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
+  - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.

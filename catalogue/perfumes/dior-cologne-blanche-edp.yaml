@@ -1,0 +1,64 @@
+id: dior-cologne-blanche-edp
+house: dior
+name: Cologne Blanche
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dior_dior_cologne_blanche_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    status: verified
+    sources:
+    - dior_dior_cologne_blanche_edp
+  - note: violet
+    status: verified
+    sources:
+    - dior_dior_cologne_blanche_edp
+  - note: amber
+    status: verified
+    sources:
+    - dior_dior_cologne_blanche_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_dior_cologne_blanche_edp:
+    kind: official
+    title: Cologne Blanche Eau de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/cologne-blanche-Y0997035.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 3 usable note(s); at least 4 are needed to go live.'
+- The house page also shows a waitlist option next to the order button; availability by size may vary.
+- Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
