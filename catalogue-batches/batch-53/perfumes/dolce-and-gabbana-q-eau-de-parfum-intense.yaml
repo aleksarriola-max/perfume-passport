@@ -1,0 +1,66 @@
+id: dolce-and-gabbana-q-eau-de-parfum-intense
+house: dolce-and-gabbana
+name: Q
+live: false
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cherry
+    display: Dark Cherry
+    status: verified
+    sources:
+    - dg_page
+  - note: heliotrope
+    status: verified
+    sources:
+    - dg_page
+  - note: amber
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: Q by Dolce&Gabbana Eau de Parfum Intense — Dolce&Gabbana (UK)
+    url: https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/q-by-dolceandgabbana/q-by-dolceandgabbana-eau-de-parfum-intense---VT00KAVT0009V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified notes (minimum 4).'
+- 'Draft: only 3 notes named. The text calls heliotrope the heart and amber the base but gives no top, so the notes are kept
+  unlayered. Name used is ''Q''.'
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

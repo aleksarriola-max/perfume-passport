@@ -1,0 +1,77 @@
+id: prada-paradoxe-virtual-flower-edp
+house: prada
+name: Paradoxe Virtual Flower
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Vert de Bergamot
+    status: verified
+    sources:
+    - prada_page
+  - note: jasmine
+    display: Jasmine Accord
+    status: verified
+    sources:
+    - prada_page
+  - note: musk
+    display: Musk Accord
+    status: verified
+    sources:
+    - prada_page
+  - note: neroli
+    status: verified
+    sources:
+    - prada_page
+  - note: ambrette
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Paradoxe Virtual Flower EDP 90ml (Prada, US)
+    url: https://www.prada.com/us/en/p/paradoxe-virtual-flower-edp-90ml/1A1353_2HEG_F0Z99_P_ML090
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page's structured list labels only three notes (vert de bergamot top, jasmine accord heart, musk
+  accord base). Its description also names neroli (heart) and ambrette (base). Because the labelled pyramid
+  has fewer than 4 notes, all five house-named notes are listed unlayered (D-011).
+- Launch year and perfumer are not on the page.

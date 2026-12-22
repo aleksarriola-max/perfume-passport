@@ -1,0 +1,96 @@
+id: givenchy-gentleman-boisee-edp
+house: givenchy
+name: Gentleman Boisée
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - giv_page
+  - note: coriander
+    status: verified
+    sources:
+    - giv_page
+  - note: geranium
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - giv_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - giv_page
+  - note: cocoa
+    display: Cacao
+    status: verified
+    sources:
+    - giv_page
+  - note: peru balsam
+    display: Peru Balm
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: sandalwood
+    display: Santal
+    status: verified
+    sources:
+    - giv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Gentleman Boisée (Gentleman Givenchy Eau de Parfum Boisée) Eau de Parfum — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/gentleman-boisee-F10100127.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- Cedarwood and cacao appear only in the page's ingredients section and Peru balm only in its summary; all are labelled heart
+  there. 'Burning Wood' in the base names no material and is left out.

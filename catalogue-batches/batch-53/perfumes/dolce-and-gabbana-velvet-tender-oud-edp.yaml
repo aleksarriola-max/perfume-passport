@@ -1,0 +1,70 @@
+id: dolce-and-gabbana-velvet-tender-oud-edp
+house: dolce-and-gabbana
+name: Velvet Tender Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Damask Rose
+    status: verified
+    sources:
+    - dg_page
+  - note: oud
+    status: verified
+    sources:
+    - dg_page
+  - note: almond
+    status: verified
+    sources:
+    - dg_page
+  - note: suede
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: Velvet Tender Oud Eau de Parfum — Dolce&Gabbana (US)
+    url: https://www.dolcegabbana.com/en-us/beauty/velvet-collection/velvet-tender-oud-eau-de-parfum---VP6975VP2439V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house names damask rose and rose centifolia; both are one note, rose, shown as Damask Rose. Notes are unlayered (no
+  top/heart/base labels).
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

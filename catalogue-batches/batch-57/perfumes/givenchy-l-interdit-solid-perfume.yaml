@@ -1,0 +1,100 @@
+id: givenchy-l-interdit-solid-perfume
+house: givenchy
+name: L'Interdit
+live: true
+concentration:
+  value: Solid Perfume
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - nst_interdit_2018
+  - cfb_interdit_2018
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - giv_page
+  - note: ginger
+    display: Fresh Ginger
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - giv_page
+  - note: jasmine
+    display: Sambac Jasmine
+    status: verified
+    sources:
+    - giv_page
+  - note: tuberose
+    display: Tuberose Absolute
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - giv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: L'Interdit Solid Perfume Eau de Parfum – Solid Perfume — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/l%E2%80%99interdit-solid-perfume-F10100348.html
+    accessed: '2026-12-21'
+  nst_interdit_2018:
+    kind: press
+    title: Givenchy L'Interdit ~ new fragrance (Now Smell This, Sep 2018)
+    url: https://nstperfume.com/2018/09/12/givenchy-linterdit-new-fragrance
+    accessed: '2026-12-12'
+  cfb_interdit_2018:
+    kind: press
+    title: Givenchy L'Interdit 2018 Review (CaFleureBon)
+    url: https://cafleurebon.com/?p=107627
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year beyond what is cited unless recorded above.
+- Sold as a 2.7 g solid perfume (house label 'Eau de Parfum - Solid Perfume'); Solid Perfume is the concentration used. Launch
+  year is the original L'Interdit's.

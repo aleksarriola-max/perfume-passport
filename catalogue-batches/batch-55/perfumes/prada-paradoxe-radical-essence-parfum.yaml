@@ -1,0 +1,76 @@
+id: prada-paradoxe-radical-essence-parfum
+house: prada
+name: Paradoxe Radical Essence
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: neroli
+    display: Neroli Oil
+    status: verified
+    sources:
+    - prada_page
+  - note: orange blossom
+    display: Orange Flower Heart Absolute
+    status: verified
+    sources:
+    - prada_page
+  heart:
+  - note: pistachio
+    display: Salted Pistachio Accord
+    status: verified
+    sources:
+    - prada_page
+  base:
+  - note: sandalwood
+    display: Sandalwood Accord
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Paradoxe Radical Essence 90ml (Prada, US)
+    url: https://www.prada.com/us/en/p/paradoxe-radical-essence-90ml/1A1355_2H0P_F0Z99_P_ML090
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the page calls it a Parfum and gives no separate label; the Prada Beauty Paradoxe page
+  lists it as "Paradoxe Radical Essence Parfum". Taken as Parfum.'
+- Layers are the page's own top/heart/base labels. Launch year and perfumer are not on the page.

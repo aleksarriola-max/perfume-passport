@@ -1,0 +1,111 @@
+id: versace-eros-energy-edp
+house: versace
+name: Eros Energy
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vers_eros_energy_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: orange
+    display: Italian Red Orange Orpur
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: lime
+    display: Peruvian Lime Oil
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: mandarin
+    display: Italian Green Mandarin Orpur
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: grapefruit
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: lemon
+    display: Italian Lemon
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  heart:
+  - note: pink pepper
+    display: Pink Pepper CO2
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: blackcurrant
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: ambrofix
+    display: White Amber (Ambrofix)
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  base:
+  - note: patchouli
+    display: Indonesian Patchouli Orpur
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: musk
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+  - note: oakmoss
+    status: verified
+    sources:
+    - vers_eros_energy_edp
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_eros_energy_edp:
+    kind: official
+    title: Eros Energy EDP 100 ml — Versace (US)
+    url: https://www.versace.com/us/en/men/accessories/fragrances-body-care/eros-energy/eros-energy-edp-100-ml-yellow/R742010-R100MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The US page title says 100 ml but its product details list 50 ml, and the page showed as out of stock in the copy read. The house lists the product on its US, UK and other sitemaps, so it counts as a
+  current page.
+- No launch year or perfumer on the house page.

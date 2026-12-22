@@ -1,0 +1,83 @@
+id: givenchy-enflamme-edp
+house: givenchy
+name: Enflammé
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: labdanum
+    display: Labdanum Absolute
+    status: verified
+    sources:
+    - giv_page
+  - note: coffee
+    display: Coffee Absolute
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: tobacco
+    display: Tobacco Absolute
+    status: verified
+    sources:
+    - giv_page
+  - note: patchouli
+    display: Patchouli Prisma Essence
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: vanilla
+    display: Vanilla Surabsolu
+    status: verified
+    sources:
+    - giv_page
+  - note: tolu balsam
+    display: Tolu Balm Resinoid
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Enflammé (La Collection Particulière) Eau de Parfum — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/enflamme-F10100136.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.

@@ -1,0 +1,73 @@
+id: givenchy-sans-merci-edp
+house: givenchy
+name: Sans Merci
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: whisky
+    display: Whiskey Accord
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: davana
+    display: India Davana Essence
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: vetiver
+    display: Haïti Vetiver Essence
+    status: verified
+    sources:
+    - giv_page
+  - note: patchouli
+    display: Indonesia Patchouli Prisma Essence
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Sans Merci (La Collection Particulière) Eau de Parfum — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/sans-merci-F10100138.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.

@@ -1,0 +1,81 @@
+id: dolce-and-gabbana-velvet-amber-sage-edp
+house: dolce-and-gabbana
+name: Velvet Amber Sage
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: sage
+    status: verified
+    sources:
+    - dg_page
+  - note: amber
+    status: verified
+    sources:
+    - dg_page
+  - note: praline
+    display: Sweet Praline
+    status: verified
+    sources:
+    - dg_page
+  - note: cinnamon
+    display: Cinnamon Bark
+    status: verified
+    sources:
+    - dg_page
+  - note: tonka bean
+    display: Roasted Tonka Bean
+    status: verified
+    sources:
+    - dg_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: Velvet Amber Sage Eau de Parfum — Dolce&Gabbana (US)
+    url: https://www.dolcegabbana.com/en-us/beauty/velvet-collection/velvet-amber-sage-eau-de-parfum---VT03CDVT0009V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house text places praline and cinnamon bark in the heart and tonka bean and cedarwood in the base but has no top and
+  does not place sage or amber, so the notes are kept unlayered. 'Green aromatics' is generic and left out.
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

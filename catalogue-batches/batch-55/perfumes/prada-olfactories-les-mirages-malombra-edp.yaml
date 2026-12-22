@@ -1,0 +1,62 @@
+id: prada-olfactories-les-mirages-malombra-edp
+house: prada
+name: Olfactories Les Mirages Malombra
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: leather
+    display: Saffiano Leather Accord
+    status: verified
+    sources:
+    - prada_page
+  - note: oak
+    display: Oak Wood
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Olfactories Les Mirages Malombra EDP 100 ml (Prada, worldwide)
+    url: https://www.prada.com/ww/en/p/olfactories-les-mirages-malombra-edp-100-ml/1A1336_B00H_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 notes (saffiano leather accord top, oak wood heart). The base note on the page is "liquorous
+  notes", which names no material and is left out.'
+- Launch year and perfumer are not on the page.

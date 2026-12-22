@@ -1,0 +1,77 @@
+id: versace-patchouli-precieux-edp
+house: versace
+name: Patchouli Précieux
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vers_patchouli_precieux_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: nutmeg
+    status: verified
+    sources:
+    - vers_patchouli_precieux_edp
+  - note: saffron
+    status: verified
+    sources:
+    - vers_patchouli_precieux_edp
+  heart:
+  - note: amber
+    status: verified
+    sources:
+    - vers_patchouli_precieux_edp
+  - note: sandalwood
+    status: verified
+    sources:
+    - vers_patchouli_precieux_edp
+  base:
+  - note: akigalawood
+    status: verified
+    sources:
+    - vers_patchouli_precieux_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - vers_patchouli_precieux_edp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_patchouli_precieux_edp:
+    kind: official
+    title: Patchouli Précieux EDP 100 ml — Atelier Versace (Versace US)
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/atelier-versace-fragrances/patchouli-precieux-edp-100-ml-green/R712332-R100MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Base note "Patchulini" left out: it is a trade name and not mapped to patchouli on a guess. No launch year; perfumer not named.'
+- Atelier Versace line (house name used without the line prefix).

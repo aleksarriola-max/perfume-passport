@@ -1,0 +1,95 @@
+id: versace-eau-fraiche-extreme-edp
+house: versace
+name: Eau Fraîche Extrême
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vers_eau_fraiche_extreme_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+  - note: geranium
+    display: Bourbon geranium
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+  - note: orange blossom
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+  heart:
+  - note: pink pepper
+    display: Pink pepper (Madagascar and Brazil)
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+  - note: clary sage
+    display: Provence clary sage
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+  - note: lavender
+    display: Diva lavender
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+  base:
+  - note: cedar
+    display: Virginia cedarwood
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+  - note: musk
+    status: verified
+    sources:
+    - vers_eau_fraiche_extreme_edp
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_eau_fraiche_extreme_edp:
+    kind: official
+    title: Eau Fraîche Extrême EDP 100 ml — Versace (US)
+    url: https://www.versace.com/us/en/men/accessories/fragrances-body-care/eau-fraiche/eau-fraiche-extreme-edp-100-ml--blue/R501010-R100MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- No launch year or perfumer on the house page.

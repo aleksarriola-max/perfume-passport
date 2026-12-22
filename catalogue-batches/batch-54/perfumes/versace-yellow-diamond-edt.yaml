@@ -1,0 +1,101 @@
+id: versace-yellow-diamond-edt
+house: versace
+name: Yellow Diamond
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - vers_yellow_diamond_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: citron
+    display: Citron from Diamante
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  - note: pear
+    display: Pear sorbet
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  - note: neroli
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  - note: bergamot
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  heart:
+  - note: water lily
+    display: Nymphaea
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  - note: freesia
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  - note: orange blossom
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  - note: mimosa
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  base:
+  - note: amberwood
+    display: Amber wood
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  - note: palo santo
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+  - note: musk
+    status: verified
+    sources:
+    - vers_yellow_diamond_edt
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_yellow_diamond_edt:
+    kind: official
+    title: Yellow Diamond EDT 200 ml — Versace (US)
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/yellow-diamond/yellow-diamond-edt-200-ml-yellow/R520036-R200MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- '"Nymphaea" is the botanical name of the water lily; mapped to the water lily note.'
+- No launch year or perfumer on the house page.

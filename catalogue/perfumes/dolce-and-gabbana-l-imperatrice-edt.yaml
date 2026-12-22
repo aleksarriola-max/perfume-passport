@@ -1,0 +1,61 @@
+id: dolce-and-gabbana-l-imperatrice-edt
+house: dolce-and-gabbana
+name: L'Imperatrice
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: watermelon
+    status: verified
+    sources:
+    - dg_page
+  - note: cyclamen
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: L'Imperatrice Eau de Toilette — Dolce&Gabbana (US)
+    url: https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/limperatrice/limperatrice-eau-de-toilette---VP0024VP0009V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified notes (minimum 4).'
+- 'Draft: only 2 notes counted. The house also names ''blondwood'', which is a generic wood and is left out. Watermelon is
+  one of several ''exotic fruits'' the text lists.'
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

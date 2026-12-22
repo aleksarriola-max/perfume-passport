@@ -1,0 +1,102 @@
+id: versace-eros-najim-parfum
+house: versace
+name: Eros Najim
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - vers_eros_najim_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Yellow mandarin
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  - note: clary sage
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  - note: saffron
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  - note: cardamom
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  heart:
+  - note: oud
+    display: Oud accord
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  - note: caramel
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  base:
+  - note: patchouli
+    display: Indonesian patchouli
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  - note: vetiver
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  - note: incense
+    display: Incense accord
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+  - note: tonka bean
+    status: verified
+    sources:
+    - vers_eros_najim_parfum
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_eros_najim_parfum:
+    kind: official
+    title: Eros Najim Parfum 100 ml — Versace (US)
+    url: https://www.versace.com/us/en/men/accessories/fragrances-body-care/eros-najim-parfum-100-ml-brown/R740310-R100MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- No launch year or perfumer on the house page.

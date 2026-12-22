@@ -1,0 +1,69 @@
+id: prada-luna-rossa-ocean-le-parfum
+house: prada
+name: Luna Rossa Ocean Le Parfum
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    display: Lemon Essence
+    status: verified
+    sources:
+    - prada_page
+  - note: saffron
+    display: Saffron Accord
+    status: verified
+    sources:
+    - prada_page
+  - note: oak
+    display: Oakwood
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Luna Rossa Ocean Le Parfum 100 ml (Prada, US)
+    url: https://www.prada.com/us/en/p/luna-rossa-ocean-le-parfum-100-ml/2A1158_2HEF_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes labelled (lemon essence top, saffron accord heart, oakwood base).'
+- 'Concentration: the page gives no separate label; Parfum is taken from "Le Parfum" in the product name.
+  Launch year and perfumer are not on the page.'

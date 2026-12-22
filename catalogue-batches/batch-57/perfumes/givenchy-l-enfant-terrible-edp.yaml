@@ -1,0 +1,83 @@
+id: givenchy-l-enfant-terrible-edp
+house: givenchy
+name: L'Enfant Terrible
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Essence
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: black tea
+    display: Black Tea Extract
+    status: verified
+    sources:
+    - giv_page
+  - note: ginger
+    display: Ginger Extract
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: cedar
+    display: Virginia Cedarwood
+    status: verified
+    sources:
+    - giv_page
+  - note: labdanum
+    status: verified
+    sources:
+    - giv_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: L'Enfant Terrible (La Collection Particulière) Eau de Parfum — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/l-enfant-terrible-F10100222.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- The house labels the middle layer 'Middle'; recorded as heart. The description also names Ambrox outside the list; not recorded.

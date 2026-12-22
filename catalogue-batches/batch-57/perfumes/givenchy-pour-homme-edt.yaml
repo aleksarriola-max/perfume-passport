@@ -1,0 +1,71 @@
+id: givenchy-pour-homme-edt
+house: givenchy
+name: Givenchy Pour Homme
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: davana
+    status: verified
+    sources:
+    - giv_page
+  - note: olibanum
+    display: Oliban Wood
+    status: verified
+    sources:
+    - giv_page
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - giv_page
+  - note: cardamom
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Givenchy Pour Homme Eau de Toilette — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/givenchy-pour-homme-F10100031.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- The pyramid has three notes (head davana, heart oliban wood, base cedar wood); cardamom is named in the page text only,
+  so the four are one unlayered list (D-011).

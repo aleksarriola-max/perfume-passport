@@ -1,0 +1,74 @@
+id: givenchy-temeraire-edp
+house: givenchy
+name: Temeraire
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    display: Cardamom Essence
+    status: verified
+    sources:
+    - giv_page
+  - note: clove
+    display: Clove Leaf
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: tuberose
+    display: Tuberose Absolute
+    status: verified
+    sources:
+    - giv_page
+  - note: iris
+    display: Iris Concrete
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Temeraire (La Collection Particulière) Eau de Parfum — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/temeraire-F10100208.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- The base is 'Ink Accord' (built from woodleather, Atlas cedarwood essence and Java vetiver essence); the accord is a house
+  construct and is not recorded as a note. The page's text also names cade juniper and benzoin outside the list.

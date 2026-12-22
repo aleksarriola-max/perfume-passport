@@ -1,0 +1,71 @@
+id: prada-paradoxe-sweet-chemistry-edp
+house: prada
+name: Paradoxe Sweet Chemistry
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackcurrant
+    display: Blackcurrant Syrup Accord
+    status: verified
+    sources:
+    - prada_page
+  - note: orange blossom
+    display: Orange Blossom Absolute
+    status: verified
+    sources:
+    - prada_page
+  - note: neroli
+    display: Neroli Milk Accord
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Paradoxe Sweet Chemistry EDP 90ml (Prada, US)
+    url: https://www.prada.com/us/en/p/paradoxe-sweet-chemistry-edp-90ml/1A1356_B00A_F0Z99_P_ML090
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes are named. The page labels them top (blackcurrant syrup accord), heart (orange
+  blossom absolute) and base (neroli milk accord); with fewer than 4 notes the pyramid is not used and
+  the notes are listed unlayered (D-011).'
+- Concentration from the page title and product line (EDP). Launch year and perfumer are not on the page.
+  Page says it comes in the refillable Prada bottle.

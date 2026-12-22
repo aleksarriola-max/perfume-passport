@@ -1,0 +1,89 @@
+id: versace-crystal-noir-edt
+house: versace
+name: Crystal Noir
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - vers_crystal_noir_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+  - note: pepper
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+  - note: ginger
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+  - note: peony
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+  - note: orange blossom
+    display: Orange flower
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+  - note: sandalwood
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+  - note: musk
+    status: verified
+    sources:
+    - vers_crystal_noir_edt
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_crystal_noir_edt:
+    kind: official
+    title: Crystal Noir EDT 90 ml — Versace (US)
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/crystal-noir/crystal-noir-edt-90-ml-black/R07146-R090MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- No launch year or perfumer on the house page. The house names the top note only as "pepper", so it maps to the generic pepper note.

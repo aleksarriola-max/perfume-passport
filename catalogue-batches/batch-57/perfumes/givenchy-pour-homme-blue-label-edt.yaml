@@ -1,0 +1,62 @@
+id: givenchy-pour-homme-blue-label-edt
+house: givenchy
+name: Givenchy Pour Homme Blue Label
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: davana
+    status: verified
+    sources:
+    - giv_page
+  - note: olibanum
+    display: Oliban Wood
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Givenchy Pour Homme Blue Label Eau de Toilette — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/givenchy-pour-homme-blue-label-F10100033.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- 'Draft: the pyramid is top citrus (generic, not a note), heart davana, base oliban wood; only two notes.'

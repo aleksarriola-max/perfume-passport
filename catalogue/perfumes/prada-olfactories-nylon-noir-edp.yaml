@@ -1,0 +1,60 @@
+id: prada-olfactories-nylon-noir-edp
+house: prada
+name: Olfactories Nylon Noir
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - prada_page
+  - note: musk
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - soft
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Olfactories Nylon Noir EDP 100 ml (Prada, US)
+    url: https://www.prada.com/us/en/p/olfactories-nylon-noir-edp-100-ml/1A1329_B00F_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only jasmine (top) and musk (base) are real materials. The heart note on the page is a "nylon
+  accord", which is not a perfumery material and is not in the vocabulary, so it is left out.'
+- Launch year and perfumer are not on the page.

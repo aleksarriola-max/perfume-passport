@@ -1,0 +1,92 @@
+id: prada-paradigme-le-parfum
+house: prada
+name: Paradigme Le Parfum
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: geranium
+    display: Gourmand Geranium
+    status: verified
+    sources:
+    - prada_page
+  - note: leather
+    display: Leather-Vanilla
+    status: verified
+    sources:
+    - prada_page
+  - note: vanilla
+    display: Leather-Vanilla
+    status: verified
+    sources:
+    - prada_page
+  - note: amberever
+    status: verified
+    sources:
+    - prada_page
+  - note: peru balsam
+    status: verified
+    sources:
+    - prada_page
+  - note: benzoin
+    status: verified
+    sources:
+    - prada_page
+  - note: guaiac wood
+    display: Guaiac Resin
+    status: verified
+    sources:
+    - prada_page
+  - note: rose
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Paradigme Le Parfum 100 ml (Prada, worldwide)
+    url: https://www.prada.com/ww/en/p/paradigme-le-parfum-100-ml/2A1452_B00B_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page labels top gourmand geranium, heart leather-vanilla, base Amberever. "Leather-vanilla" is one
+  label naming two materials, so it is recorded as leather and vanilla (both display "Leather-Vanilla").
+  Peru balsam, benzoin, guaiac resin and rose are named in the description without a tier. Unlayered.
+  A reviewer may prefer to keep the three-step pyramid.
+- 'Concentration: no separate label; Parfum taken from "Le Parfum" in the product name. Launch year and
+  perfumer are not on the page.'

@@ -1,0 +1,73 @@
+id: prada-olfactories-les-mirages-troubled-midnight-edp
+house: prada
+name: Olfactories Les Mirages Troubled Midnight
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: musk
+    display: Musk and Incense Accord
+    status: verified
+    sources:
+    - prada_page
+  - note: incense
+    display: Musk and Incense Accord
+    status: verified
+    sources:
+    - prada_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - prada_page
+  base:
+  - note: dates
+    display: Date Accord
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Olfactories Les Mirages Troubled Midnight EDP 100 ml (Prada, worldwide)
+    url: https://www.prada.com/ww/en/p/olfactories-les-mirages-troubled-midnight-edp-100-ml/1A1337_B00I_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page's top note is one "musk and incense accord"; it is recorded as musk and incense, both with
+  that display. Layers are the page's own labels.
+- Launch year and perfumer are not on the page.

@@ -1,0 +1,84 @@
+id: versace-tabac-imperial-edp
+house: versace
+name: Tabac Impérial
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vers_tabac_imperial_edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Marie Salamagne
+  status: verified
+  sources:
+  - vers_tabac_imperial_edp
+notes:
+  basis: published
+  top:
+  - note: tobacco
+    display: Tobacco absolute
+    status: verified
+    sources:
+    - vers_tabac_imperial_edp
+  - note: honey
+    display: Provence honey
+    status: verified
+    sources:
+    - vers_tabac_imperial_edp
+  heart:
+  - note: immortelle
+    display: Everlasting absolute
+    status: verified
+    sources:
+    - vers_tabac_imperial_edp
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - vers_tabac_imperial_edp
+  - note: cypriol
+    status: verified
+    sources:
+    - vers_tabac_imperial_edp
+  - note: benzoin
+    display: Siam benzoin
+    status: verified
+    sources:
+    - vers_tabac_imperial_edp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_tabac_imperial_edp:
+    kind: official
+    title: Tabac Impérial EDP 100 ml — Atelier Versace (Versace US)
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/atelier-versace-fragrances/tabac-imperial-edp-100-ml-black/R711832-R100MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- No launch year.
+- Atelier Versace line (house name used without the line prefix).

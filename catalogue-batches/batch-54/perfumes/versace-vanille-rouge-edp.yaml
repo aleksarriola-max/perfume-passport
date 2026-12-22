@@ -1,0 +1,90 @@
+id: versace-vanille-rouge-edp
+house: versace
+name: Vanille Rouge
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vers_vanille_rouge_edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jordi Fernandez
+  status: verified
+  sources:
+  - vers_vanille_rouge_edp
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Rose water
+    status: verified
+    sources:
+    - vers_vanille_rouge_edp
+  - note: bitter orange
+    status: verified
+    sources:
+    - vers_vanille_rouge_edp
+  heart:
+  - note: praline
+    display: Praline accord
+    status: verified
+    sources:
+    - vers_vanille_rouge_edp
+  - note: lily of the valley
+    display: Lily of the valley accord
+    status: verified
+    sources:
+    - vers_vanille_rouge_edp
+  base:
+  - note: musk
+    display: Musk accord
+    status: verified
+    sources:
+    - vers_vanille_rouge_edp
+  - note: vanilla
+    display: Vanilla accord
+    status: verified
+    sources:
+    - vers_vanille_rouge_edp
+  - note: amber
+    display: White amber accord
+    status: verified
+    sources:
+    - vers_vanille_rouge_edp
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_vanille_rouge_edp:
+    kind: official
+    title: Vanille Rouge EDP 100 ml — Atelier Versace (Versace US)
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/atelier-versace-fragrances/vanille-rouge-edp-100-ml-black/R711632-R100MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Left out: tagetes (not in the vocabulary), and Turkish rose in the heart (rose is already in the top). No launch year.'
+- Atelier Versace line (house name used without the line prefix).

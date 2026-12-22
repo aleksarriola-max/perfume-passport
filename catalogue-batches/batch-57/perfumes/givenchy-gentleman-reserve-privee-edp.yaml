@@ -1,0 +1,90 @@
+id: givenchy-gentleman-reserve-privee-edp
+house: givenchy
+name: Gentleman Réserve Privée
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - giv_page
+  - note: whisky
+    display: Whisky Absolute
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: chestnut
+    status: verified
+    sources:
+    - giv_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - giv_page
+  - note: benzoin
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - giv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - giv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Gentleman Réserve Privée Eau de Parfum — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/gentleman-reserve-privee-F10100159.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- The page mentions 'two perfumers and a master whiskey distiller' without naming them.

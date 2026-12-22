@@ -1,0 +1,66 @@
+id: dolce-and-gabbana-the-one-gold-eau-de-parfum-intense
+house: dolce-and-gabbana
+name: The One Gold
+live: false
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: plum
+    status: verified
+    sources:
+    - dg_page
+  - note: rose
+    status: verified
+    sources:
+    - dg_page
+  - note: jasmine
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: The One Gold Eau de Parfum Intense — Dolce&Gabbana (UK)
+    url: https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-her/the-one/the-one-gold-eau-de-parfum-intense---VT00LWVT0009V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified notes (minimum 4).'
+- 'Draft: only 3 notes named.'
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

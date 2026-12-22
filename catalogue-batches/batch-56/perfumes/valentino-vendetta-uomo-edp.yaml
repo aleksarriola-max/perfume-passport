@@ -1,0 +1,71 @@
+id: valentino-vendetta-uomo-edp
+house: valentino
+name: Vendetta Uomo
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Marie Salamagne
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: ginger
+    display: Sparkling Ginger from Peru
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cinnamon
+    display: Exclusive Cinnamon Liquor Accord
+    status: verified
+    sources:
+    - h
+  base:
+  - note: patchouli
+    display: Patchouli Essence
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Vendetta Uomo — Valentino Beauty
+    url: https://www.valentino-beauty.co.uk/int/fragrances/men-fragrances/vendetta/vendetta-uomo/MPL03107.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 house-named notes (ginger, cinnamon, patchouli), ship rule needs 4.'
+- The page's description names it 'Vendetta Uomo Eau de Parfum' and no separate label field exists. The international site (.com) returned an error, so the UK-domain copy is the source. Launch year not stated (image names and footer suggest 2026).

@@ -1,0 +1,61 @@
+id: dolce-and-gabbana-intenso-edp
+house: dolce-and-gabbana
+name: Intenso
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    status: verified
+    sources:
+    - dg_page
+  - note: cypress
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: Intenso Eau de Parfum — Dolce&Gabbana (UK)
+    url: https://www.dolcegabbana.com/en-gb/collection-1/intenso-eau-de-parfum---VP2929VP2449V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified notes (minimum 4).'
+- 'Draft: only 2 notes named; ''citrus notes'' is generic and left out. The house also calls it Pour Homme Intenso in its
+  text; the product title is ''Intenso Eau de Parfum''.'
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

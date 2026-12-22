@@ -1,0 +1,69 @@
+id: prada-infusion-de-fleur-d-oranger-edp
+house: prada
+name: Infusion de Fleur d'Oranger
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - prada_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - prada_page
+  base:
+  - note: jasmine
+    status: verified
+    sources:
+    - prada_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Prada Infusion de Fleur d'Oranger EDP 100ml (Prada, US)
+    url: https://www.prada.com/us/en/p/prada-infusion-de-fleur-doranger-edp-100ml/1A1043_2HCJ_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not on the page.

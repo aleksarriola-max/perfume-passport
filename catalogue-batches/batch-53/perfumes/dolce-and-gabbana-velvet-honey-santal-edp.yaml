@@ -1,0 +1,64 @@
+id: dolce-and-gabbana-velvet-honey-santal-edp
+house: dolce-and-gabbana
+name: Velvet Honey Santal
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: honey
+    status: verified
+    sources:
+    - dg_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - dg_page
+  - note: amber
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: Velvet Honey Santal Eau de Parfum — Dolce&Gabbana (US)
+    url: https://www.dolcegabbana.com/en-us/beauty/velvet-collection/velvet-honey-santal-eau-de-parfum---VT02XVVT0009V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified notes (minimum 4).'
+- 'Draft: only 3 notes named.'
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

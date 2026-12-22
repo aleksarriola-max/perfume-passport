@@ -1,0 +1,105 @@
+id: givenchy-l-interdit-edt
+house: givenchy
+name: L'Interdit
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - nst_interdit_2018
+  - cfb_interdit_2018
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bitter orange
+    display: Bigarade Orange
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - giv_page
+  - note: tuberose
+    status: verified
+    sources:
+    - giv_page
+  - note: jasmine
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - giv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - giv_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - giv_page
+  - note: cistus
+    display: Cistus Flower
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: L'Interdit Eau de Toilette — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/l-interdit-F10100188.html
+    accessed: '2026-12-21'
+  nst_interdit_2018:
+    kind: press
+    title: Givenchy L'Interdit ~ new fragrance (Now Smell This, Sep 2018)
+    url: https://nstperfume.com/2018/09/12/givenchy-linterdit-new-fragrance
+    accessed: '2026-12-12'
+  cfb_interdit_2018:
+    kind: press
+    title: Givenchy L'Interdit 2018 Review (CaFleureBon)
+    url: https://cafleurebon.com/?p=107627
+    accessed: '2026-12-12'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year beyond what is cited unless recorded above.
+- Launch year is the 2018 L'Interdit (same name, see givenchy-l-interdit-edp). The description also names bergamot, mandarin
+  and sandalwood without a layer label; they are not recorded.

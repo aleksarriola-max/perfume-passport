@@ -1,0 +1,72 @@
+id: prada-infusion-de-vanille-edp
+house: prada
+name: Infusion de Vanille
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - prada_page
+  - note: bergamot
+    status: verified
+    sources:
+    - prada_page
+  heart:
+  - note: vanilla
+    display: Vanilla Infusion
+    status: verified
+    sources:
+    - prada_page
+  base:
+  - note: angelica
+    display: Angelica Seeds
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Prada Infusion de Vanille EDP 100ml (Prada, US)
+    url: https://www.prada.com/us/en/p/prada-infusion-de-vanille-edp-100ml/1A1050_2HDX_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not on the page.

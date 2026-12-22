@@ -1,0 +1,61 @@
+id: dolce-and-gabbana-k-eau-de-parfum-intense
+house: dolce-and-gabbana
+name: K
+live: false
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: saffron
+    status: verified
+    sources:
+    - dg_page
+  - note: fig
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: K by Dolce&Gabbana Eau de Parfum Intense — Dolce&Gabbana (UK)
+    url: https://www.dolcegabbana.com/en-gb/beauty/perfumes-for-him/k-by-dolceandgabbana/k-by-dolceandgabbana-eau-de-parfum-intense---VT00KBVT0009V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified notes (minimum 4).'
+- 'Draft: only 2 notes named; the ''leathery woody accord'' is generic. Name used is ''K'' (matching the existing K Eau de
+  Parfum passport).'
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

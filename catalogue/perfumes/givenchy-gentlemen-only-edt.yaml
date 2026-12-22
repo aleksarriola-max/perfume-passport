@@ -1,0 +1,86 @@
+id: givenchy-gentlemen-only-edt
+house: givenchy
+name: Gentlemen Only
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - giv_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - giv_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - giv_page
+  - note: birch
+    display: Birchleaf
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - giv_page
+  - note: patchouli
+    display: Heart of Patchouli
+    status: verified
+    sources:
+    - giv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Gentlemen Only Eau de Toilette — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/gentlemen-only-F10100028.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- '''Skin Accord'' in the base names no material and is left out.'

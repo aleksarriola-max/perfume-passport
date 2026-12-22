@@ -1,0 +1,67 @@
+id: dolce-and-gabbana-velvet-desert-oud-edp
+house: dolce-and-gabbana
+name: Velvet Desert Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    status: verified
+    sources:
+    - dg_page
+  - note: oud
+    status: verified
+    sources:
+    - dg_page
+  - note: tobacco
+    status: verified
+    sources:
+    - dg_page
+  - note: saffron
+    status: verified
+    sources:
+    - dg_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - smoky
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dg_page:
+    kind: official
+    title: Velvet Desert Oud Eau de Parfum — Dolce&Gabbana (US)
+    url: https://www.dolcegabbana.com/en-us/beauty/velvet-collection/velvet-desert-oud-eau-de-parfum---VP6974VP2439V000.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- '''Dark woods'' names no material and is left out. Notes are unlayered.'
+- Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.

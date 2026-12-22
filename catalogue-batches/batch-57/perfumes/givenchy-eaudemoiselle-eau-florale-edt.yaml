@@ -1,0 +1,68 @@
+id: givenchy-eaudemoiselle-eau-florale-edt
+house: givenchy
+name: Eaudemoiselle Eau Florale
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    display: Calabrian Lemon Essence
+    status: verified
+    sources:
+    - giv_page
+  - note: pear
+    display: Pear Accord
+    status: verified
+    sources:
+    - giv_page
+  - note: eglantine
+    display: Eglantine Accord
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: Eaudemoiselle Eau Florale Eau de Toilette — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/eaudemoiselle-eau-florale-F10100196.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- 'Draft: three notes only (head lemon, heart pear, base eglantine).'

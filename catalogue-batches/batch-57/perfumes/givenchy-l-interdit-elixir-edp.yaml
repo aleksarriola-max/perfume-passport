@@ -1,0 +1,99 @@
+id: givenchy-l-interdit-elixir-edp
+house: givenchy
+name: L'Interdit Elixir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    display: Black Cherry Accord
+    status: verified
+    sources:
+    - giv_page
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - giv_page
+  - note: jasmine
+    status: verified
+    sources:
+    - giv_page
+  - note: tuberose
+    status: verified
+    sources:
+    - giv_page
+  - note: oak
+    display: Pure Oakwood Extract
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: rum
+    display: Rum Absolute
+    status: verified
+    sources:
+    - giv_page
+  - note: davana
+    display: Davana Essence
+    status: verified
+    sources:
+    - giv_page
+  - note: vanilla
+    display: Vanilla Extract
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: L'Interdit Elixir Eau de Parfum — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/l-interdit-elixir-F10100350.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- 'Concentration: the product page labels it Eau de Parfum, while one listing grid shows ''Parfum''. The product page label
+  is used, so it is not recorded as Elixir (D-020); a reviewer may want to decide.'
+- Base note lines come from the house's 'Intoxicating Accord' (rum absolute, davana essence, vanilla extract); the accord
+  is a house construct, its three named materials are recorded.

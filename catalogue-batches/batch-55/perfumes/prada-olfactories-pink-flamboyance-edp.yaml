@@ -1,0 +1,67 @@
+id: prada-olfactories-pink-flamboyance-edp
+house: prada
+name: Olfactories Pink Flamboyance
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cherry
+    display: Cherry Accord
+    status: verified
+    sources:
+    - prada_page
+  - note: rose
+    status: verified
+    sources:
+    - prada_page
+  - note: neroli
+    display: Neroli Accord
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Olfactories Pink Flamboyance EDP 100 ml (Prada, US)
+    url: https://www.prada.com/us/en/p/olfactories-pink-flamboyance-edp-100-ml/1A1320_B00D_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes (cherry accord top, rose heart, neroli accord base); pyramid not used with fewer
+  than 4 notes (D-011).'
+- The page says it was formerly called Pink Flamingos. Launch year and perfumer are not on the page.

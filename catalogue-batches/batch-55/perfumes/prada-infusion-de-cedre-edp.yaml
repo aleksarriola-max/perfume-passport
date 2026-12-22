@@ -1,0 +1,73 @@
+id: prada-infusion-de-cedre-edp
+house: prada
+name: Infusion de Cèdre
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - prada_page
+  heart:
+  - note: mandarin
+    status: verified
+    sources:
+    - prada_page
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - prada_page
+  - note: incense
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Prada Infusion de Cèdre EDP 100ml (Prada, US)
+    url: https://www.prada.com/us/en/p/prada-infusion-de-cedre-edp-100ml/1A1042_2HCP_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The same product code was earlier sold as Infusion d'Iris Cèdre; the house page is now named Infusion
+  de Cèdre. The description also mentions musks and citrus, which are not tiered and are left out.
+- Launch year and perfumer are not on the page.

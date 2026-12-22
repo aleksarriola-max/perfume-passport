@@ -1,0 +1,73 @@
+id: versace-fleur-de-mate-edp
+house: versace
+name: Fleur de Maté
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vers_fleur_de_mate_edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Olivier Cresp
+  status: verified
+  sources:
+  - vers_fleur_de_mate_edp
+notes:
+  basis: published
+  top:
+  - note: mate
+    display: Maté absolute
+    status: verified
+    sources:
+    - vers_fleur_de_mate_edp
+  heart:
+  - note: cedar
+    display: Atlas cedarwood
+    status: verified
+    sources:
+    - vers_fleur_de_mate_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - vers_fleur_de_mate_edp
+  - note: cypriol
+    status: verified
+    sources:
+    - vers_fleur_de_mate_edp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_fleur_de_mate_edp:
+    kind: official
+    title: Fleur de Maté EDP 100 ml — Atelier Versace (Versace US)
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/atelier-versace-fragrances/fleur-de-mate-edp-100-ml-black/R711732-R100MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house labels only a top and a heart; cistus and incense are named in the description without a layer and are not placed in the pyramid (D-011). No launch year.
+- Atelier Versace line (house name used without the line prefix).

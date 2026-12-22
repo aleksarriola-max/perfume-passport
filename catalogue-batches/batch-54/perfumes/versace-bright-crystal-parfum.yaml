@@ -1,0 +1,90 @@
+id: versace-bright-crystal-parfum
+house: versace
+name: Bright Crystal
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - vers_bright_crystal_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: yuzu
+    status: verified
+    sources:
+    - vers_bright_crystal_parfum
+  - note: pomegranate
+    status: verified
+    sources:
+    - vers_bright_crystal_parfum
+  heart:
+  - note: peony
+    status: verified
+    sources:
+    - vers_bright_crystal_parfum
+  - note: magnolia
+    status: verified
+    sources:
+    - vers_bright_crystal_parfum
+  - note: lotus
+    display: Lotus flower
+    status: verified
+    sources:
+    - vers_bright_crystal_parfum
+  base:
+  - note: mahogany
+    display: Acajou
+    status: verified
+    sources:
+    - vers_bright_crystal_parfum
+  - note: amber
+    display: Vegetal amber
+    status: verified
+    sources:
+    - vers_bright_crystal_parfum
+  - note: musk
+    status: verified
+    sources:
+    - vers_bright_crystal_parfum
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vers_bright_crystal_parfum:
+    kind: official
+    title: Bright Crystal Parfum 90 ml — Versace (US)
+    url: https://www.versace.com/us/en/women/accessories/fragrances-body-care/bright-crystal/bright-crystal-parfum-90-ml-pink/R512032-R090MLS_RNUL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house also lists an "iced accord" in the top; it names no material, so it is left out.
+- '"Acajou" is French for mahogany; the existing Bright Crystal EDT passport maps it the same way.'
+- No launch year or perfumer on the house page.

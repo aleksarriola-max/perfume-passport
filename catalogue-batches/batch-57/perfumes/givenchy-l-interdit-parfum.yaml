@@ -1,0 +1,93 @@
+id: givenchy-l-interdit-parfum
+house: givenchy
+name: L'Interdit Parfum
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - giv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    display: Golden Nashi Pear
+    status: verified
+    sources:
+    - giv_page
+  - note: ginger
+    display: Ginger Extract
+    status: verified
+    sources:
+    - giv_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - giv_page
+  - note: mimosa
+    display: Mimosa Absolute
+    status: verified
+    sources:
+    - giv_page
+  - note: tuberose
+    display: Tuberose Absolute
+    status: verified
+    sources:
+    - giv_page
+  - note: jasmine
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - giv_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - giv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - giv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  giv_page:
+    kind: official
+    title: L'Interdit Parfum Parfum — Givenchy Beauty (International)
+    url: https://www.givenchybeauty.com/int/en/p/l-interdit-parfum-F10100342.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
+  no perfumer or launch year unless recorded above.
+- '''Opulent Balms'' in the base names no material and is left out. The page text only implies a 2025 launch through image
+  names, so no year is given.'

@@ -1,0 +1,97 @@
+id: prada-luna-rossa-sport-edt
+house: prada
+name: Luna Rossa Sport
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    status: verified
+    sources:
+    - prada_page
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - prada_page
+  - note: ginger
+    status: verified
+    sources:
+    - prada_page
+  - note: iris
+    display: Iris Accord
+    status: verified
+    sources:
+    - prada_page
+  - note: hay
+    status: verified
+    sources:
+    - prada_page
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - prada_page
+  - note: vanilla
+    status: verified
+    sources:
+    - prada_page
+  - note: heliotrope
+    status: verified
+    sources:
+    - prada_page
+  - note: musk
+    status: verified
+    sources:
+    - prada_page
+  - note: tobacco
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Luna Rossa Sport EDT 100 ml (Prada, worldwide)
+    url: https://www.prada.com/ww/en/p/luna-rossa-sport-edt-100-ml/2A1152_2HC9_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The notes list has no top/heart/base labels. Tobacco is named only in the description (with tonka and
+  vanilla as the base), so it is added from there. Unlayered.
+- 'Concentration: the page title says EDT; read as Eau de Toilette. The US men''s list marks this product
+  "Available Soon", so check it is on sale. Launch year and perfumer are not on the page.'

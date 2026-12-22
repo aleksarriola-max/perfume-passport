@@ -1,0 +1,69 @@
+id: prada-luna-rossa-ocean-edp
+house: prada
+name: Luna Rossa Ocean
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    display: Grapefruit Essence
+    status: verified
+    sources:
+    - prada_page
+  - note: incense
+    status: verified
+    sources:
+    - prada_page
+  - note: vanilla
+    display: Vanilla Bean Accord
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Luna Rossa Ocean EDP 100 ml (Prada, US)
+    url: https://www.prada.com/us/en/p/luna-rossa-ocean-edp-100-ml/2A1157_2HEB_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 notes labelled (grapefruit essence top, incense heart, vanilla bean accord base). The
+  page also names the AmberXtreme molecule but puts it in no note tier, so it is not counted as a note
+  here; counting it would make 4 (a reviewer may decide).'
+- Launch year and perfumer are not on the page.

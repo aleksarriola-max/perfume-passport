@@ -1,0 +1,85 @@
+id: prada-luna-rossa-edt
+house: prada
+name: Luna Rossa
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - prada_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Daniela Andrier
+  status: verified
+  sources:
+  - prada_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bitter orange
+    display: Bitter Orange Essence
+    status: verified
+    sources:
+    - prada_page
+  - note: lavender
+    status: verified
+    sources:
+    - prada_page
+  - note: clary sage
+    display: Aromatic Clary Sage
+    status: verified
+    sources:
+    - prada_page
+  - note: spearmint
+    display: Spearmint Nanah Essence
+    status: verified
+    sources:
+    - prada_page
+  - note: ambroxan
+    display: Signature Ambroxan
+    status: verified
+    sources:
+    - prada_page
+  - note: ambrette
+    status: verified
+    sources:
+    - prada_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  prada_page:
+    kind: official
+    title: Luna Rossa EDT 100 ml (Prada, US)
+    url: https://www.prada.com/us/en/p/luna-rossa-edt-100-ml/2A1151_2HC8_F0Z99_P_ML100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the page title says EDT; read as Eau de Toilette. The page groups the notes under headings
+  (bitter freshness, aromatic heart, woody ambery) and labels only the heart as such, so the list is unlayered.'
+- Launch year not on the page (the only year is the site footer copyright), so not recorded.
