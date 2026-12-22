@@ -1,0 +1,94 @@
+id: xerjoff-casamorati-harrods-perfume
+house: xerjoff
+name: Casamorati Harrods
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: basil
+    status: verified
+    sources:
+    - xer_page
+  - note: rosemary
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - xer_page
+  - note: cypress
+    status: verified
+    sources:
+    - xer_page
+  - note: cedar leaf
+    display: Cedar Leaves
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: myrrh
+    status: verified
+    sources:
+    - xer_page
+  - note: incense
+    status: verified
+    sources:
+    - xer_page
+  - note: benzoin
+    status: verified
+    sources:
+    - xer_page
+  - note: cypriol
+    display: Cypriol Heart
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - smoky
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Casamorati Harrods — Xerjoff
+    url: https://www.xerjoff.com/products/casamorati-harrods-eau-de-parfum-harrods
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Casamorati.'

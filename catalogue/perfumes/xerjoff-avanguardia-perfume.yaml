@@ -1,0 +1,92 @@
+id: xerjoff-avanguardia-perfume
+house: xerjoff
+name: Avanguardia
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - xer_page
+  - note: davana
+    status: verified
+    sources:
+    - xer_page
+  - note: cherry
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: violet
+    display: Black Violet
+    status: verified
+    sources:
+    - xer_page
+  - note: geranium
+    display: Rose Geraniol
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    display: Fractionated Patchouli Oil
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - xer_page
+  - note: styrax
+    status: verified
+    sources:
+    - xer_page
+  - note: olibanum
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Avanguardia — Xerjoff
+    url: https://www.xerjoff.com/products/avanguardia-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Blends.'

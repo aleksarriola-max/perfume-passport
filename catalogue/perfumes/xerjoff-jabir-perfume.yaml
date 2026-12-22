@@ -1,0 +1,92 @@
+id: xerjoff-jabir-perfume
+house: xerjoff
+name: Jabir
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peony
+    status: verified
+    sources:
+    - xer_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    display: Singaporean Patchouli
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources:
+    - xer_page
+  - note: oud
+    display: Laotian Buaya Oud
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Jabir — Xerjoff
+    url: https://www.xerjoff.com/products/jabir-perfume-extract
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: K Collection.'
+- 'Generic or non-material wordings in the house list were left out of the notes: Muguet Peony.'

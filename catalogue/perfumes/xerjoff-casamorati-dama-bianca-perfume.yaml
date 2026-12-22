@@ -1,0 +1,114 @@
+id: xerjoff-casamorati-dama-bianca-perfume
+house: xerjoff
+name: Casamorati Dama Bianca
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lime
+    status: verified
+    sources:
+    - xer_page
+  - note: kumquat
+    display: Chinese Kumquats
+    status: verified
+    sources:
+    - xer_page
+  - note: iris
+    display: Florentine Orris
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: jasmine
+    display: Egyptian Jasmine
+    status: verified
+    sources:
+    - xer_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - xer_page
+  - note: violet
+    status: verified
+    sources:
+    - xer_page
+  - note: lilac
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - xer_page
+  - note: malt
+    display: Burnt Malt
+    status: verified
+    sources:
+    - xer_page
+  - note: ambrette
+    display: Delicate Ambrette
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    display: Zanzibari Vanilla Bean
+    status: verified
+    sources:
+    - xer_page
+  - note: sandalwood
+    display: Indonesian Sandalwood
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Casamorati Dama Bianca — Xerjoff
+    url: https://www.xerjoff.com/products/dama-bianca-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Casamorati.'

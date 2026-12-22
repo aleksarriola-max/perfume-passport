@@ -1,0 +1,101 @@
+id: xerjoff-exclusive-one-dubai-perfume
+house: xerjoff
+name: Exclusive One Dubai
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: neroli
+    status: verified
+    sources:
+    - xer_page
+  - note: basil
+    status: verified
+    sources:
+    - xer_page
+  - note: lavender
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: coriander
+    status: verified
+    sources:
+    - xer_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - xer_page
+  - note: wormwood
+    status: verified
+    sources:
+    - xer_page
+  - note: thyme
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    status: verified
+    sources:
+    - xer_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Exclusive One Dubai — Xerjoff
+    url: https://www.xerjoff.com/products/exclusive-one-dubai
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: UAE exclusive.'

@@ -1,0 +1,95 @@
+id: xerjoff-p18-limited-edition-perfume
+house: xerjoff
+name: P.18 Limited Edition
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - xer_page
+  - note: violet
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - xer_page
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: jasmine
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: tobacco
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: P.18 Limited Edition — Xerjoff
+    url: https://www.xerjoff.com/products/p18-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Sketchbook.'

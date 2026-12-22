@@ -1,0 +1,94 @@
+id: xerjoff-casamorati-la-tosca-perfume
+house: xerjoff
+name: Casamorati La Tosca
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Cold-Pressed Italian Lemon
+    status: verified
+    sources:
+    - xer_page
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - xer_page
+  - note: eucalyptus
+    status: verified
+    sources:
+    - xer_page
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources:
+    - xer_page
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Casamorati La Tosca — Xerjoff
+    url: https://www.xerjoff.com/products/la-tosca-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Casamorati.'

@@ -1,0 +1,97 @@
+id: xerjoff-zafar-perfume
+house: xerjoff
+name: Zafar
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - xer_page
+  - note: rose
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: neroli
+    display: Moroccan Neroli
+    status: verified
+    sources:
+    - xer_page
+  - note: oud
+    display: Laotian Oud
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - xer_page
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - xer_page
+  - note: incense
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+  - note: oud
+    display: Oud Burmi
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Zafar — Xerjoff
+    url: https://www.xerjoff.com/products/zafar-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Oud Stars.'
+- 'Generic or non-material wordings in the house list were left out of the notes: White Flowers.'

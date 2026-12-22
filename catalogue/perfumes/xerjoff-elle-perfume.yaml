@@ -1,0 +1,103 @@
+id: xerjoff-elle-perfume
+house: xerjoff
+name: Elle
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: galbanum
+    display: Iranian Galbanum
+    status: verified
+    sources:
+    - xer_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - xer_page
+  - note: neroli
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - xer_page
+  - note: iris
+    display: Florentine Iris
+    status: verified
+    sources:
+    - xer_page
+  - note: jasmine sambac
+    display: Indian Jasmine Sambac
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: coumarin
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Elle — Xerjoff
+    url: https://www.xerjoff.com/products/elle-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: 17/17 Stone Label.'
+- 'Generic or non-material wordings in the house list were left out of the notes: Tonkiphora Balsam.'

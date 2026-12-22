@@ -1,0 +1,101 @@
+id: xerjoff-amphorae-48-attar
+house: xerjoff
+name: Amphorae 48
+live: true
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - xer_page
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: lemon
+    display: Amalfi Lemon
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - xer_page
+  - note: geranium
+    display: Egyptian Geranium
+    status: verified
+    sources:
+    - xer_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    display: Singaporean Patchouli
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources:
+    - xer_page
+  - note: benzoin
+    display: Siam Benzoin
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Amphorae 48 — Xerjoff
+    url: https://www.xerjoff.com/products/amphorae48-attar-oil
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Attar
+  & oil" (recorded as Attar). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Amphorae.'

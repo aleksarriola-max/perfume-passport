@@ -1,0 +1,104 @@
+id: xerjoff-exclusive-five-dubai-perfume
+house: xerjoff
+name: Exclusive Five Dubai
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coriander
+    status: verified
+    sources:
+    - xer_page
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - xer_page
+  - note: saffron
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: oud
+    status: verified
+    sources:
+    - xer_page
+  - note: rose
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - xer_page
+  - note: ambergris
+    status: verified
+    sources:
+    - xer_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    status: verified
+    sources:
+    - xer_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - xer_page
+  - note: moss
+    display: White Moss
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Exclusive Five Dubai — Xerjoff
+    url: https://www.xerjoff.com/products/exclusive-five-dubai
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: UAE exclusive.'
+- 'Generic or non-material wordings in the house list were left out of the notes: Dried Fruit.'

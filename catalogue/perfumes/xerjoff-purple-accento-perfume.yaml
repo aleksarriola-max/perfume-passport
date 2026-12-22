@@ -1,0 +1,106 @@
+id: xerjoff-purple-accento-perfume
+house: xerjoff
+name: Purple Accento
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: mandarin
+    status: verified
+    sources:
+    - xer_page
+  - note: hyacinth
+    status: verified
+    sources:
+    - xer_page
+  - note: pineapple
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: loganberry
+    status: verified
+    sources:
+    - xer_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - xer_page
+  - note: jasmine
+    status: verified
+    sources:
+    - xer_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    status: verified
+    sources:
+    - xer_page
+  - note: oud
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Purple Accento — Xerjoff
+    url: https://www.xerjoff.com/products/purple-accento-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Vibe.'

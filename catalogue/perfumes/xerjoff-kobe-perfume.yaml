@@ -1,0 +1,102 @@
+id: xerjoff-kobe-perfume
+house: xerjoff
+name: Kobe
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: orange
+    status: verified
+    sources:
+    - xer_page
+  - note: labdanum
+    status: verified
+    sources:
+    - xer_page
+  - note: cistus
+    display: Spanish Cistus
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - xer_page
+  - note: orange blossom
+    display: Orange Flowers
+    status: verified
+    sources:
+    - xer_page
+  - note: petitgrain
+    display: Paraguayan Petitgrain
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+  - note: rosewood
+    display: Palisander Wood
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Kobe — Xerjoff
+    url: https://www.xerjoff.com/products/kobe-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Shooting Stars.'
+- 'Generic or non-material wordings in the house list were left out of the notes: Fava.'

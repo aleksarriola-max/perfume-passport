@@ -1,0 +1,112 @@
+id: xerjoff-damarose-perfume
+house: xerjoff
+name: Damarose
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: freesia
+    status: verified
+    sources:
+    - xer_page
+  - note: lemon
+    status: verified
+    sources:
+    - xer_page
+  - note: red berries
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: rose
+    display: Bulgarian Rose / Damascus Rose Absolute
+    status: verified
+    sources:
+    - xer_page
+  - note: iris
+    display: Florentine Iris
+    status: verified
+    sources:
+    - xer_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    status: verified
+    sources:
+    - xer_page
+  - note: rosewood
+    status: verified
+    sources:
+    - xer_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    status: verified
+    sources:
+    - xer_page
+  - note: vetiver
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Damarose — Xerjoff
+    url: https://www.xerjoff.com/products/damarose-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: 17/17 Stone Label.'
