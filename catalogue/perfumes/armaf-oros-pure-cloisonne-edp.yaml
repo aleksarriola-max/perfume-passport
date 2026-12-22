@@ -1,6 +1,6 @@
-id: armaf-niche-platinum-edp
+id: armaf-oros-pure-cloisonne-edp
 house: armaf
-name: Niche Platinum
+name: Oros Pure Cloisonne
 live: true
 concentration:
   value: Eau de Parfum
@@ -13,34 +13,37 @@ perfumer:
   status: not_verified
 notes:
   basis: published
-  heart:
-  - note: cedar
+  top:
+  - note: cedar leaf
+    display: Cedar Leaves
     status: verified
     sources:
     - h
-  - note: patchouli
+  heart:
+  - note: passion fruit
+    status: verified
+    sources:
+    - h
+  - note: thyme
     status: verified
     sources:
     - h
   base:
-  - note: amber
+  - note: ambrocenide
     status: verified
     sources:
     - h
-  - note: cistus
+  - note: musk
     status: verified
     sources:
     - h
-  - note: myrrh
-    status: verified
-    sources:
-    - h
-  - note: labdanum
+  - note: cedar
+    display: Cedarwood
     status: verified
     sources:
     - h
 family:
-  value: Amber
+  value: Woody
   status: editorial
 seasons:
   value:
@@ -55,7 +58,7 @@ occasions:
 tags:
   value:
   - warm
-  - dark
+  - elegant
   - bold
   status: editorial
 longevity:
@@ -67,12 +70,10 @@ image:
 sources:
   h:
     kind: official
-    title: Niche Platinum - Armaf official US shop (armaf.com)
-    url: https://armaf.com/products/armaf-niche-platinum
+    title: Oros Pure Cloisonne - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/oros-pure-cloissone
     accessed: '2026-12-22'
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
-- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
-  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
-  stated on the page and no press was searched, so they are not_verified.
-- 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Picy accords.'
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
+- The top line "Amber Vanilla Bergamot" runs three materials together without separators and is left out as ambiguous.

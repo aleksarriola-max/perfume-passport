@@ -1,0 +1,97 @@
+id: armaf-odyssey-black-forest-edp
+house: armaf
+name: Odyssey Black Forest
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: caramel
+    status: verified
+    sources:
+    - h
+  - note: cherry
+    status: verified
+    sources:
+    - h
+  - note: cinnamon
+    status: verified
+    sources:
+    - h
+  - note: lactones
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: dates
+    status: verified
+    sources:
+    - h
+  - note: honey
+    status: verified
+    sources:
+    - h
+  - note: nutmeg
+    status: verified
+    sources:
+    - h
+  base:
+  - note: praline
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Odyssey Black Forest - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/odyssey-toffee-coffee-copy-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
+- The page slug (odyssey-toffee-coffee-copy-1) belongs to Odyssey Black Forest, not Toffee Coffee. "White Blossom" (top) and "Woody Notes" (base) are generic and left out.

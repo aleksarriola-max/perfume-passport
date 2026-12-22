@@ -1,0 +1,65 @@
+id: armaf-eter-desert-flower-edp
+house: armaf
+name: Eter Desert Flower
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: leather
+    display: Sweet Leather
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Musky Patchouli
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eter Desert Flower - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/eter-magical-oud-copy
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page gives one note list without layers, so the notes are unlayered. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
+- 'Draft: the house names only three materials (jasmine, leather, patchouli), below the 4-note minimum. The page slug (eter-magical-oud-copy) belongs to Eter Desert Flower, not Eter Magical Oud.'

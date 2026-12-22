@@ -1,6 +1,6 @@
-id: armaf-niche-pink-coral-edp
+id: armaf-odyssey-jalapeach-o-edp
 house: armaf
-name: Niche Pink Coral
+name: Odyssey Jalapeach-O
 live: true
 concentration:
   value: Eau de Parfum
@@ -14,59 +14,63 @@ perfumer:
 notes:
   basis: published
   top:
-  - note: orange
+  - note: timut pepper
+    display: Timur Pepper
     status: verified
     sources:
     - h
-  - note: bergamot
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: peach
     status: verified
     sources:
     - h
   heart:
-  - note: rose
+  - note: freesia
     status: verified
     sources:
     - h
-  - note: jasmine
+  - note: jalapeno
+    display: Living Jalapeno Accord
     status: verified
     sources:
     - h
   base:
-  - note: musk
-    status: verified
-    sources:
-    - h
   - note: patchouli
     status: verified
     sources:
     - h
-  - note: vetiver
+  - note: praline
     status: verified
     sources:
     - h
-  - note: vanilla
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
     status: verified
     sources:
     - h
 family:
-  value: Citrus
+  value: Amber
   status: editorial
 seasons:
   value:
-  - spring
   - summer
   status: editorial
 occasions:
   value:
   - day
   - casual
-  - office
   status: editorial
 tags:
   value:
-  - bright
-  - soft
-  - fresh
+  - playful
+  - sweet
+  - bold
   status: editorial
 longevity:
   status: not_reported
@@ -77,11 +81,9 @@ image:
 sources:
   h:
     kind: official
-    title: Niche Pink Coral - Armaf official US shop (armaf.com)
-    url: https://armaf.com/products/armaf-niche-pink-coral
+    title: Odyssey Jalapeach-O - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/odyssey-jalapeach-o
     accessed: '2026-12-22'
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
-- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
-  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
-  stated on the page and no press was searched, so they are not_verified.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
