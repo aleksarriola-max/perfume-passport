@@ -1,0 +1,73 @@
+id: viktor-and-rolf-flowerbomb-pretty-peony-edp
+house: viktor-and-rolf
+name: Flowerbomb Pretty Peony
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - peo
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: strawberry
+    status: verified
+    sources:
+    - peo
+  - note: peony
+    status: verified
+    sources:
+    - peo
+  heart:
+  - note: peony
+    status: verified
+    sources:
+    - peo
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - peo
+  - note: vanilla
+    status: verified
+    sources:
+    - peo
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  peo:
+    kind: official
+    title: Flowerbomb Pretty Peony Eau de Parfum - Viktor&Rolf (US)
+    url: https://us.viktor-rolf.com/womens-fragrance/flowerbomb-collection/flowerbomb-pretty-peony-eau-de-parfum-VKR_366.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.viktor-rolf.com, run by the licensee L'Oreal, so official per D-010).
+- The page labels top, middle and base notes, so layers are published (4 distinct notes). Peony appears in both the top and heart text of the house page and is kept in both layers. Launch year and perfumer are not stated on the page.

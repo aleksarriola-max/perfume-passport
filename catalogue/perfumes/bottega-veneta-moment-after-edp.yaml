@@ -1,0 +1,92 @@
+id: bottega-veneta-moment-after-edp
+house: bottega-veneta
+name: "Moment After"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - bv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "cardamom"
+    display: "Cardamom CO2 extract"
+    status: verified
+    sources:
+    - bv_page
+  - note: "pink pepper"
+    display: "Pink Pepper CO2 extract"
+    status: verified
+    sources:
+    - bv_page
+  heart:
+  - note: "mate"
+    display: "Mate Absolute"
+    status: verified
+    sources:
+    - bv_page
+  - note: "orcanox"
+    display: "Orcanox"
+    status: verified
+    sources:
+    - bv_page
+  base:
+  - note: "leather"
+    display: "Nappa Leather Accord"
+    status: verified
+    sources:
+    - bv_page
+  - note: "tonka bean"
+    display: "Tonka Bean Absolute"
+    status: verified
+    sources:
+    - bv_page
+  - note: "vanilla"
+    display: "Vanilla Bourbon Infusion / Vanilla Absolute"
+    status: verified
+    sources:
+    - bv_page
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bv_page:
+    kind: official
+    title: "Moment After Eau de Parfum - Bottega Veneta (US)"
+    url: https://www.bottegaveneta.com/en-us/moment-after---eau-de-parfum-50-ml-%7C-1.75-fl.-oz.-moment-after-A006YPVV5709980.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the top, heart and base notes come from the house's US product page (bottegaveneta.com), which labels the three layers. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+- "Page read on 2026-12-22 in Chrome; the page is live and listed in the house's perfume category (50 ml and 100 ml)."

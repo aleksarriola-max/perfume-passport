@@ -1,0 +1,70 @@
+id: marc-jacobs-perfect-intense-edp
+house: marc-jacobs
+name: "Perfect Intense"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "daffodil"
+    status: verified
+    sources:
+    - mj_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - mj_page
+  heart:
+  - note: "almond"
+    display: "Roasted Almonds"
+    status: verified
+    sources:
+    - mj_page
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - mj_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "date"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mj_page:
+    kind: official
+    title: "Perfect Intense Eau de Parfum 100 mL - Marc Jacobs (US)"
+    url: https://www.marcjacobs.com/us-en/perfect-intense-eau-de-parfum-100-ml/3616302779994-000.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (marcjacobs.com, US). The page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display."
+- "Launch year is not stated on the house page and no other source was used (house pages only), so it is not_verified."
+- "The house page names no perfumer, so it is not_verified."

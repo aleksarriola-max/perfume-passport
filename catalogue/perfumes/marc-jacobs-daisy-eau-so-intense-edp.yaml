@@ -1,0 +1,98 @@
+id: marc-jacobs-daisy-eau-so-intense-edp
+house: marc-jacobs
+name: "Daisy Eau So Intense"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mj_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - mj_page
+notes:
+  basis: published
+  top:
+  - note: "pear"
+    status: verified
+    sources:
+    - mj_page
+  - note: "strawberry"
+    status: verified
+    sources:
+    - mj_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - mj_page
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - mj_page
+  - note: "rose"
+    display: "Rose Buds"
+    status: verified
+    sources:
+    - mj_page
+  - note: "honey"
+    status: verified
+    sources:
+    - mj_page
+  base:
+  - note: "benzoin"
+    status: verified
+    sources:
+    - mj_page
+  - note: "moss"
+    status: verified
+    sources:
+    - mj_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - mj_page
+  - note: "musk"
+    display: "Musk"
+    status: verified
+    sources:
+    - mj_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mj_page:
+    kind: official
+    title: "Daisy Eau So Intense Eau de Parfum 50 mL - Marc Jacobs (US)"
+    url: https://www.marcjacobs.com/us-en/daisy-eau-so-intense-eau-de-parfum-50-ml/3616301776017-000.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (marcjacobs.com, US). The page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display."
+- "Launch year is not stated on the house page and no other source was used (house pages only), so it is not_verified."
+- "Perfumer is named on the house page."

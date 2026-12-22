@@ -1,0 +1,94 @@
+id: viktor-and-rolf-flowerbomb-extreme-edp
+house: viktor-and-rolf
+name: Flowerbomb Extreme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ext
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: raspberry
+    status: verified
+    sources:
+    - ext
+  - note: bergamot
+    status: verified
+    sources:
+    - ext
+  - note: tea
+    status: verified
+    sources:
+    - ext
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - ext
+  - note: jasmine
+    status: verified
+    sources:
+    - ext
+  - note: freesia
+    status: verified
+    sources:
+    - ext
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - ext
+  - note: patchouli
+    status: verified
+    sources:
+    - ext
+  - note: balsam
+    status: verified
+    sources:
+    - ext
+  - note: vanilla
+    display: Vanilla Bean Extract / Red Vanilla
+    status: verified
+    sources:
+    - ext
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ext:
+    kind: official
+    title: Flowerbomb Extreme Eau de Parfum - Viktor&Rolf (US)
+    url: https://us.viktor-rolf.com/flowerbomb/flowerbomb-extreme-eau-de-parfum-VKR_342.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.viktor-rolf.com, run by the licensee L'Oreal, so official per D-010).
+- 'Unlayered per D-011: the page labels only 3 key notes (raspberry top, rose absolute heart, red vanilla base), so they are not a usable pyramid. The list holds every note the house names, including the prose description (raspberry, bergamot and tea; then rose, jasmine, freesia, orange flower; then patchouli, balsam, vanilla bean extract). The vanilla entry merges ''vanilla bean extract'' and ''red vanilla''. Launch year and perfumer are not stated on the page.'

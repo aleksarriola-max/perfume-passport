@@ -1,0 +1,97 @@
+id: bottega-veneta-balliamo-edp
+house: bottega-veneta
+name: "Balliamo"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - bv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pomelo"
+    display: "Hand-Pressed Pomelo Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "citron"
+    display: "Cedrat Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "pepper"
+    display: "Fresh Pepper Essence"
+    status: verified
+    sources:
+    - bv_page
+  heart:
+  - note: "myrtle"
+    display: "Myrtle Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "lavender"
+    display: "Lavender Absolute"
+    status: verified
+    sources:
+    - bv_page
+  - note: "fig"
+    display: "Vitessence White Fig accord"
+    status: verified
+    sources:
+    - bv_page
+  base:
+  - note: "cedar"
+    display: "Cedarwood Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "vetiver"
+    display: "Vetiver Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "ambronova"
+    display: "Ambronova"
+    status: verified
+    sources:
+    - bv_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "playful"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bv_page:
+    kind: official
+    title: "Balliamo Eau de Parfum - Bottega Veneta (US)"
+    url: https://www.bottegaveneta.com/en-us/balliamo---eau-de-parfum-50-ml-%7C-1.75-fl.-oz.-balliamo-A006XVVV5709980.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the top, heart and base notes come from the house's US product page (bottegaveneta.com), which labels the three layers. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+- "Page read on 2026-12-22 in Chrome; the page is live and listed in the house's perfume category (50 ml and 100 ml)."

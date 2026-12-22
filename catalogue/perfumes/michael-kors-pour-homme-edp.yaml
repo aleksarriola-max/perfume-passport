@@ -1,0 +1,73 @@
+id: michael-kors-pour-homme-edp
+house: michael-kors
+name: Pour Homme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mk_page
+  heart:
+  - note: clary sage
+    display: Sea Accord of Clary Sage
+    status: verified
+    sources:
+    - mk_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - mk_page
+  - note: amber
+    display: Grey Amber
+    status: verified
+    sources:
+    - mk_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mk_page:
+    kind: official
+    title: Pour Homme Eau de Parfum, 3.4 oz - Michael Kors (US)
+    url: https://www.michaelkors.com/pour-homme-eau-de-parfum--3.4-oz/450310.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (michaelkors.com), read on 2026-12-22 in Chrome. Launch year and perfumer are not stated on the page and only house pages were used, so both
+  are not_verified.
+- 'Notes follow the order of the house''s own description (house_prose): bergamot opening, a sea accord of clary sage, vetiver and grey amber as the foundation.'
+- '''Grey amber'' is mapped to amber (not ambergris); reviewer to confirm.'
+- Product page was live and listed in the house site's fragrance search on 2026-12-22.

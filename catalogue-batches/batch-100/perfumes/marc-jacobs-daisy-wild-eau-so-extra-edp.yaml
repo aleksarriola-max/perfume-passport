@@ -1,0 +1,82 @@
+id: marc-jacobs-daisy-wild-eau-so-extra-edp
+house: marc-jacobs
+name: "Daisy Wild Eau So Extra"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "banana"
+    display: "Blue Banana Accord"
+    status: verified
+    sources:
+    - mj_page
+  - note: "chocolate daisy"
+    status: verified
+    sources:
+    - mj_page
+  heart:
+  - note: "jasmine sambac"
+    display: "Jasmine Sambac Absolute"
+    status: verified
+    sources:
+    - mj_page
+  - note: "orange blossom"
+    display: "Orange Flower Accord"
+    status: verified
+    sources:
+    - mj_page
+  base:
+  - note: "vanilla"
+    display: "Vanilla Accord"
+    status: verified
+    sources:
+    - mj_page
+  - note: "vetiver"
+    display: "Trio Vetiver"
+    status: verified
+    sources:
+    - mj_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "casual"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "playful"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mj_page:
+    kind: official
+    title: "Daisy Wild Eau So Extra Eau de Parfum 50 mL - Marc Jacobs (US)"
+    url: https://www.marcjacobs.com/us-en/daisy-wild-eau-so-extra-eau-de-parfum-50-ml/3616306701670-000.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (marcjacobs.com, US). The page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display."
+- "Launch year is not stated on the house page and no other source was used (house pages only), so it is not_verified."
+- "The house page names no perfumer, so it is not_verified."

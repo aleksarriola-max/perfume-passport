@@ -1,0 +1,93 @@
+id: bottega-veneta-velvet-steps-edp
+house: bottega-veneta
+name: "Velvet Steps"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - bv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "olibanum"
+    display: "Olibanum Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "plum"
+    display: "Plum Accord Italy"
+    status: verified
+    sources:
+    - bv_page
+  heart:
+  - note: "myrrh"
+    display: "Myrrh Absolu"
+    status: verified
+    sources:
+    - bv_page
+  - note: "ylang-ylang"
+    display: "Ylang Ylang Extra Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "cypriol"
+    display: "Cypriol Essence"
+    status: verified
+    sources:
+    - bv_page
+  base:
+  - note: "ambrocenide"
+    display: "Ambrocenide"
+    status: verified
+    sources:
+    - bv_page
+  - note: "cistus"
+    display: "Cistus Essence"
+    status: verified
+    sources:
+    - bv_page
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - bv_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "warm"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bv_page:
+    kind: official
+    title: "Velvet Steps Eau de Parfum - Bottega Veneta (US)"
+    url: https://www.bottegaveneta.com/en-us/velvet-steps---eau-de-parfum-50-ml-%7C-1.75-fl.-oz.-velvet-steps-A0074GVV5709980.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the top, heart and base notes come from the house's US product page (bottegaveneta.com), which labels the three layers. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+- "Page read on 2026-12-22 in Chrome; the page is live and listed in the house's perfume category (50 ml and 100 ml)."
