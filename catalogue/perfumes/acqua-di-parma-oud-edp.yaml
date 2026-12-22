@@ -1,0 +1,98 @@
+id: acqua-di-parma-oud-edp
+house: acqua-di-parma
+name: "Oud"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_oud_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - adp_oud_edp
+  - note: "orange"
+    status: verified
+    sources:
+    - adp_oud_edp
+  heart:
+  - note: "amyris"
+    display: "Haitian Amyris Oil"
+    status: verified
+    sources:
+    - adp_oud_edp
+  - note: "coriander"
+    display: "Russian Coriander"
+    status: verified
+    sources:
+    - adp_oud_edp
+  - note: "oud"
+    display: "Agarwood Oil (Oud)"
+    status: verified
+    sources:
+    - adp_oud_edp
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - adp_oud_edp
+  - note: "leather"
+    display: "Leather Accord"
+    status: verified
+    sources:
+    - adp_oud_edp
+  - note: "patchouli"
+    display: "Patchouli Oil"
+    status: verified
+    sources:
+    - adp_oud_edp
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - adp_oud_edp
+  - note: "musk"
+    status: verified
+    sources:
+    - adp_oud_edp
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_oud_edp:
+    kind: official
+    title: "Oud Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/oud/OUDEDPSPRAY.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

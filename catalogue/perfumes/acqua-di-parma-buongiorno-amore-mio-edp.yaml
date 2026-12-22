@@ -1,0 +1,89 @@
+id: acqua-di-parma-buongiorno-amore-mio-edp
+house: acqua-di-parma
+name: "Buongiorno Amore Mio"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_buongiorno_amore_mio_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Calabrian Bergamot"
+    status: verified
+    sources:
+    - adp_buongiorno_amore_mio_edp
+  - note: "aldehydes"
+    status: verified
+    sources:
+    - adp_buongiorno_amore_mio_edp
+  heart:
+  - note: "cotton"
+    display: "Fresh Cotton Accord"
+    status: verified
+    sources:
+    - adp_buongiorno_amore_mio_edp
+  - note: "iris"
+    display: "Orris Pallida Butter"
+    status: verified
+    sources:
+    - adp_buongiorno_amore_mio_edp
+  - note: "hedione"
+    status: verified
+    sources:
+    - adp_buongiorno_amore_mio_edp
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - adp_buongiorno_amore_mio_edp
+  - note: "ambrette"
+    display: "Ambrette Butter"
+    status: verified
+    sources:
+    - adp_buongiorno_amore_mio_edp
+  - note: "ambroxan"
+    display: "Ambroxe"
+    status: verified
+    sources:
+    - adp_buongiorno_amore_mio_edp
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "clean"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_buongiorno_amore_mio_edp:
+    kind: official
+    title: "Buongiorno Amore Mio Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/buongiorno-amore-mio/BUONGIORNOAMOREMIOEDP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

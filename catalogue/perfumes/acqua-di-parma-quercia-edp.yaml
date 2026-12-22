@@ -1,0 +1,93 @@
+id: acqua-di-parma-quercia-edp
+house: acqua-di-parma
+name: "Quercia"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_quercia_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  - note: "bergamot"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  - note: "petitgrain"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  heart:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  - note: "geranium"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  base:
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  - note: "patchouli"
+    status: verified
+    sources:
+    - adp_quercia_edp
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - adp_quercia_edp
+family:
+  value: "Chypre"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "fresh"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_quercia_edp:
+    kind: official
+    title: "Quercia Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/quercia/QUERCIAEDPSPRAY.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

@@ -1,0 +1,85 @@
+id: acqua-di-parma-colonia-club-edc
+house: acqua-di-parma
+name: "Colonia C.L.U.B."
+live: true
+concentration:
+  value: "Eau de Cologne"
+  status: verified
+  sources:
+  - adp_colonia_club_edc
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - adp_colonia_club_edc
+  - note: "lemon"
+    status: verified
+    sources:
+    - adp_colonia_club_edc
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - adp_colonia_club_edc
+  - note: "black pepper"
+    status: verified
+    sources:
+    - adp_colonia_club_edc
+  heart:
+  - note: "shiso"
+    status: verified
+    sources:
+    - adp_colonia_club_edc
+  - note: "rosemary"
+    status: verified
+    sources:
+    - adp_colonia_club_edc
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - adp_colonia_club_edc
+  - note: "musk"
+    status: verified
+    sources:
+    - adp_colonia_club_edc
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "playful"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_colonia_club_edc:
+    kind: official
+    title: "Colonia C.L.U.B. Eau de Cologne - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/colonia-c.l.u.b./C.L.U.B.EDCRP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

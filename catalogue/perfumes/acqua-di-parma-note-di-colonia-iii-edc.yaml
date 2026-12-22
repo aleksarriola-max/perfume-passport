@@ -1,0 +1,85 @@
+id: acqua-di-parma-note-di-colonia-iii-edc
+house: acqua-di-parma
+name: "Note di Colonia III"
+live: true
+concentration:
+  value: "Eau de Cologne"
+  status: verified
+  sources:
+  - adp_note_di_colonia_iii_edc
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    status: verified
+    sources:
+    - adp_note_di_colonia_iii_edc
+  - note: "ginger"
+    status: verified
+    sources:
+    - adp_note_di_colonia_iii_edc
+  heart:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - adp_note_di_colonia_iii_edc
+  - note: "olibanum"
+    status: verified
+    sources:
+    - adp_note_di_colonia_iii_edc
+  - note: "jasmine"
+    status: verified
+    sources:
+    - adp_note_di_colonia_iii_edc
+  base:
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - adp_note_di_colonia_iii_edc
+  - note: "myrrh"
+    status: verified
+    sources:
+    - adp_note_di_colonia_iii_edc
+  - note: "cistus"
+    display: "Ciste"
+    status: verified
+    sources:
+    - adp_note_di_colonia_iii_edc
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_note_di_colonia_iii_edc:
+    kind: official
+    title: "Note di Colonia III Eau de Cologne - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/note-di-colonia-iii/NDCIIIEDC.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

@@ -1,0 +1,101 @@
+id: acqua-di-parma-gelsomino-a-freddo-ambrosia-extrait
+house: acqua-di-parma
+name: "Gelsomino a Freddo Ambrosia"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - adp_gelsomino_a_freddo_ambrosia_extrait
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  - note: "lemon"
+    display: "Italian Lemon"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  - note: "olibanum"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  heart:
+  - note: "jasmine"
+    display: "Jasmine Enfleurage Extract"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  - note: "black tea"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  - note: "iris"
+    display: "Orris"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  - note: "myrrh"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  - note: "vetiver"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+  - note: "guaiac wood"
+    display: "Gaiacwood"
+    status: verified
+    sources:
+    - adp_gelsomino_a_freddo_ambrosia_extrait
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_gelsomino_a_freddo_ambrosia_extrait:
+    kind: official
+    title: "Gelsomino a Freddo Ambrosia Extrait de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/gelsomino-a-freddo-ambrosia/GELSOMINOAMBROSIAEDP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

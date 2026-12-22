@@ -1,0 +1,125 @@
+id: escentric-molecules-escentric-02-edt
+house: escentric-molecules
+name: "Escentric 02"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - em_faq
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "almdudler"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "juniper"
+    display: "Juniper Berry"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "mandarin"
+    display: "Mandarine"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "lime"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "bergamot"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  heart:
+  - note: "ginger"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "freesia"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "clary sage"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "hedione"
+    display: "Hedione (green jasmine bud)"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "iris"
+    display: "Orris"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  base:
+  - note: "musk"
+    display: "Muscone (Musk)"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "vetiver"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+    - em_escentric_02_100ml
+family:
+  value: "Fresh"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  em_escentric_02_100ml:
+    kind: official
+    title: "Escentric 02 100ml - Escentric Molecules (US)"
+    url: https://www.escentric.com/en-us/products/escentric-02-100ml
+    accessed: '2026-12-22'
+  em_faq:
+    kind: official
+    title: "FAQs - Escentric Molecules (US)"
+    url: https://www.escentric.com/en-us/pages/faqs
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration comes from the house FAQ, which says all its fragrances are Eau de Toilette except Escentric 02 Extrait de Parfum. Notes come from the house product page (escentric.com, US)."
+- "Launch year is not stated on the product page, so it is not_verified."
+- "This product page does not name a perfumer, so it is not_verified (the About page says Geza Schoen creates the house's scents, but not per fragrance)."
+- "The house labels top, middle and base notes, so layers are published. Wording is the house's; materials mapped to catalogue vocabulary with the house wording in display."

@@ -1,0 +1,140 @@
+id: escentric-molecules-escentric-03-edt
+house: escentric-molecules
+name: "Escentric 03"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - em_faq
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lime"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "mandarin"
+    display: "Mandarine"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "black pepper"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "ginger"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  heart:
+  - note: "freesia"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "rose"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "hedione"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "jasmine"
+    display: "Jasmin"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "iris"
+    display: "Orris"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "iso e super"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "leather"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "musk"
+    display: "Muscone (Musk)"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "amber"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+  - note: "costus"
+    status: verified
+    sources:
+    - em_escentric_03_100ml
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  em_escentric_03_100ml:
+    kind: official
+    title: "Escentric 03 100ml - Escentric Molecules (US)"
+    url: https://www.escentric.com/en-us/products/escentric-03-100ml
+    accessed: '2026-12-22'
+  em_faq:
+    kind: official
+    title: "FAQs - Escentric Molecules (US)"
+    url: https://www.escentric.com/en-us/pages/faqs
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration comes from the house FAQ, which says all its fragrances are Eau de Toilette except Escentric 02 Extrait de Parfum. Notes come from the house product page (escentric.com, US)."
+- "Launch year is not stated on the product page, so it is not_verified."
+- "This product page does not name a perfumer, so it is not_verified (the About page says Geza Schoen creates the house's scents, but not per fragrance)."
+- "The house labels top, middle and base notes, so layers are published. Wording is the house's; materials mapped to catalogue vocabulary with the house wording in display. Generic 'Green Notes' in Escentric 03 was dropped."

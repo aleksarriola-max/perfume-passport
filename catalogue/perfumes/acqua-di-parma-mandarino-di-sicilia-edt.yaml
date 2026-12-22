@@ -1,0 +1,90 @@
+id: acqua-di-parma-mandarino-di-sicilia-edt
+house: acqua-di-parma
+name: "Mandarino di Sicilia"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - adp_mandarino_di_sicilia_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "Green Mandarin"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+  - note: "bergamot"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+  - note: "lemon"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+  - note: "blood orange"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+  heart:
+  - note: "petitgrain"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+  - note: "spearmint"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+  - note: "musk"
+    status: verified
+    sources:
+    - adp_mandarino_di_sicilia_edt
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_mandarino_di_sicilia_edt:
+    kind: official
+    title: "Mandarino di Sicilia Eau de Toilette - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/mandarino-di-sicilia/MANDARINOEDT.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

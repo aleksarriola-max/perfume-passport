@@ -1,0 +1,98 @@
+id: acqua-di-parma-mirto-di-panarea-la-riserva-edp
+house: acqua-di-parma
+name: "Mirto di Panarea La Riserva"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_mirto_di_panarea_la_riserva_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "citron"
+    display: "Cedrat Essence"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+  - note: "sage"
+    display: "Sage Essence"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+  - note: "juniper"
+    display: "Juniper Berries Essence"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+  heart:
+  - note: "myrtle"
+    display: "Myrtle Essence"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+  - note: "lavender"
+    display: "Lavender Essence"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+  - note: "myrrh"
+    display: "Myrrh Absolute"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+  base:
+  - note: "patchouli"
+    display: "Patchouli Fraction"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+  - note: "labdanum"
+    display: "Labdanum Absolute"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+  - note: "lentiscus"
+    display: "Lentiscus Absolute"
+    status: verified
+    sources:
+    - adp_mirto_di_panarea_la_riserva_edp
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_mirto_di_panarea_la_riserva_edp:
+    kind: official
+    title: "Mirto di Panarea La Riserva Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/mirto-di-panarea-la-riserva/MIRTODIPANAREALARISERVAEDP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

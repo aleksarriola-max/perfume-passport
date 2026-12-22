@@ -1,0 +1,96 @@
+id: acqua-di-parma-arancia-di-capri-la-riserva-edp
+house: acqua-di-parma
+name: "Arancia di Capri La Riserva"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_arancia_di_capri_la_riserva_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blood orange"
+    display: "Italian Blood Orange Essence"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+  - note: "mandarin"
+    display: "Mandarin Essence"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+  - note: "petitgrain"
+    display: "Petitgrain Bigarade Essence"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+  heart:
+  - note: "rosemary"
+    display: "Rosemary Essence"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+  - note: "basil"
+    display: "Italian Basil Essence"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+  - note: "salty mineral"
+    display: "Salty Mineral Accord"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+  base:
+  - note: "cedar"
+    display: "Cedarwood Essence"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+  - note: "ambrettolide"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+  - note: "suede"
+    display: "Suede Accord"
+    status: verified
+    sources:
+    - adp_arancia_di_capri_la_riserva_edp
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_arancia_di_capri_la_riserva_edp:
+    kind: official
+    title: "Arancia di Capri La Riserva Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/arancia-di-capri-la-riserva/ARANCIADICAPRILARISERVAEDP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."
