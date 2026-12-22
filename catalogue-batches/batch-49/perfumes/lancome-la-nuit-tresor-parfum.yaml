@@ -1,0 +1,81 @@
+id: lancome-la-nuit-tresor-parfum
+house: lancome
+name: La Nuit Trésor
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources: &id001
+  - fr_lntp
+launch_year:
+  value: 2015
+  status: verified
+  sources:
+  - nst_lnt_2014
+  - moodie_lnt_2015
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Rose Damascena
+    status: verified
+    sources: *id001
+  heart:
+  - note: blackcurrant
+    display: Cassis Accord
+    status: verified
+    sources: *id001
+  base:
+  - note: cocoa
+    display: Cocoa Extract
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_lntp:
+    kind: official
+    title: La Nuit Trésor Le Parfum — Lancôme France
+    url: https://www.lancome.fr/parfum/parfum-femme/tresor-la-nuit-tresor/la-nuit-tresor-le-parfum/00905-LAC.html
+    accessed: '2026-12-21'
+  nst_lnt_2014:
+    kind: press
+    title: Lancôme La Nuit Trésor new perfume, Now Smell This (Dec 2014)
+    url: https://nstperfume.com/2014/12/08/lancome-la-nuit-tresor-new-perfume
+    accessed: '2026-12-21'
+  moodie_lnt_2015:
+    kind: press
+    title: Lancôme celebrates Trésor anniversary with La Nuit Trésor, Moodie Davitt Report (Feb 2015)
+    url: https://moodiedavittreport.com/lancome-celebrates-tresor-anniversary-with-la-nuit-tresor/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 3 verified notes or another ship-rule gap (see below).'
+- 'Draft: three notes. The France page names the product ''La Nuit Trésor Le Parfum'' and labels it Parfum.'
+- Launch year 2015 is the original La Nuit Trésor (same two press sources as the Eau de Parfum passport);
+  the Parfum's own year and perfumer were not found.

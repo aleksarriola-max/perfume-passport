@@ -1,0 +1,94 @@
+id: diptyque-34-boulevard-saint-germain-edt
+house: diptyque
+name: 34 boulevard Saint Germain
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dp
+launch_year:
+  value: 2011
+  status: verified
+  sources:
+  - nst_34
+  - bdj_34
+perfumer:
+  status: not_verified
+  sources:
+  - nst_34
+notes:
+  basis: unlayered
+  unlayered:
+  - note: amber
+    display: Amber/patchouli accord
+    status: verified
+    sources:
+    - dp
+  - note: patchouli
+    display: Amber/patchouli accord
+    status: verified
+    sources:
+    - dp
+  - note: rose
+    status: verified
+    sources:
+    - dp
+  - note: cinnamon
+    status: verified
+    sources:
+    - dp
+  - note: blackcurrant bud
+    display: Blackcurrant buds
+    status: verified
+    sources:
+    - dp
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: 34 boulevard Saint Germain Eau de toilette — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-toilette-34-boulevard-saint-germain-34bedt100v1
+    accessed: '2026-12-21'
+  bdj_34:
+    kind: press
+    title: Diptyque 34 Boulevard Saint Germain review (Bois de Jasmin, Feb 2011)
+    url: https://boisdejasmin.com/2011/02/diptyque-34-boulevard-saint-germain-fragrance-review.html
+    accessed: '2026-12-21'
+  nst_34:
+    kind: press
+    title: Diptyque 34 Boulevard Saint Germain review (Now Smell This, Apr 2011)
+    url: https://nstperfume.com/2011/04/13/diptyque-34-boulevard-saint-germain-fragrance-review
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house names an "amber/patchouli accord"; it is recorded as amber and patchouli, both with that display text.
+  Year 2011 (50th anniversary): Now Smell This and Bois de Jasmin. Perfumer Olivier Pescheux appears only in Now
+  Smell This, so it stays not_verified.'
+- A 34 boulevard Saint Germain Eau de Parfum exists at retailers; I found no current house page for it, so it is
+  not added.
+- House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.

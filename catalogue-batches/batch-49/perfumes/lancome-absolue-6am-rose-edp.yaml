@@ -1,0 +1,86 @@
+id: lancome-absolue-6am-rose-edp
+house: lancome
+name: Absolue 6AM Rose
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - uk_6am
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - nst_abs
+  - nb_abs
+perfumer:
+  value: Fanny Bal and Dominique Ropion
+  status: verified
+  sources:
+  - uk_6am
+  - nst_abs
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Jasmine of the Domaine
+    status: verified
+    sources:
+    - uk_6am
+  - note: lily of the valley
+    display: Muguet Accord
+    status: verified
+    sources:
+    - uk_6am
+  - note: rose
+    display: Rose Centifolia of the Domaine
+    status: verified
+    sources:
+    - uk_6am
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_abs:
+    kind: press
+    title: Lancôme Absolue Les Parfums new fragrances, Now Smell This (25 Jun 2024)
+    url: https://nstperfume.com/2024/06/25/lancome-absolue-les-parfums-new-fragrances/
+    accessed: '2026-12-21'
+  nb_abs:
+    kind: press
+    title: Lancôme Absolue Les Parfums rose fragrances, New Beauty (19 Sep 2024)
+    url: https://www.newbeauty.com/lancome-absolue-les-parfums-rose-fragrances-2024
+    accessed: '2026-12-21'
+  uk_6am:
+    kind: official
+    title: Absolue 6AM Rose — Lancôme UK
+    url: https://www.lancome.co.uk/perfume/by-scent-family/floral/6am-rose/00986-LAC.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 3 verified notes or another ship-rule gap (see below).'
+- The collection uses a 'Halo' construction instead of a top/heart/base pyramid, so notes are unlayered.
+- Concentration (Eau de Parfum) comes only from the house page's metadata keywords; the visible text states
+  none. Kept as a draft until a house page shows the label.

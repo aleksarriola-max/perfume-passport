@@ -1,0 +1,75 @@
+id: jo-malone-london-frangipani-flower-cologne
+house: jo-malone-london
+name: Frangipani Flower
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Jasmine Petals
+    status: verified
+    sources:
+    - h
+  - note: frangipani
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Frangipani Flower Cologne (Jo Malone London, UK)
+    url: https://www.jomalone.co.uk/product/25946/132461/colognes/frangipani-flower-cologne
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'House pyramid: top Jasmine Petals, heart Frangipani, base Sandalwood; lemon and ylang ylang are named in the house description.
+  Stored as one unlayered list of all house-named notes (D-011).'
+- Launch year and perfumer are not on the house page; year not verified. perfumer not verified.
+- Now Smell This (Mar 2019) points to an April 2019 launch and names no perfumer; one press source, so year not verified.

@@ -1,0 +1,60 @@
+id: lancome-la-vie-est-belle-rose-extraordinaire-edp
+house: lancome
+name: La Vie Est Belle Rose Extraordinaire
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - fr_re
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    status: verified
+    sources: *id001
+  - note: rose
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_re:
+    kind: official
+    title: La Vie Est Belle Rose Extraordinaire — Lancôme France
+    url: https://www.lancome.fr/parfum/parfum-femme/la-vie-est-belle/la-vie-est-belle-rose-extraordinaire/00920-LAC.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 2 verified notes or another ship-rule gap (see below).'
+- 'Draft: the France page names only iris and rose (plus a generic woody accord, not a note). Lancôme
+  Canada calls it ''Eau de Parfum Florale''; France says Eau de parfum.'
+- 'Year and perfumer not verified: Dominique Ropion and Anne Flipo are quoted on the page but not named
+  as perfumers. The 30 and 50 ml sizes show as out of stock on the France page.'

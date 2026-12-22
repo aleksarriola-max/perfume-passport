@@ -1,0 +1,70 @@
+id: dior-ambre-nuit-esprit-de-parfum
+house: dior
+name: Ambre Nuit
+live: true
+concentration:
+  value: Esprit de Parfum
+  status: verified
+  sources:
+  - dior_an_us
+launch_year: &id001
+  status: not_verified
+perfumer: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - dior_an_us
+  - note: cinnamon
+    status: verified
+    sources:
+    - dior_an_us
+  - note: cardamom
+    status: verified
+    sources:
+    - dior_an_us
+  - note: amber
+    display: Amber Accent
+    status: verified
+    sources:
+    - dior_an_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_an_us:
+    kind: official
+    title: Ambre Nuit Esprit de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/ambre-nuit-esprit-de-parfum-Y0997182.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page gives no launch year. The page names Francis Kurkdjian only as Perfume Creative Director of the Esprits de Parfum
+  line, not as this scent's composer, so the perfumer is not_verified.
+- '''An accord of spices'' is generic; only the named cinnamon and cardamom are notes. Unlayered: no order given.'
+- Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval dates), not live; the
+  page shows an order/add-to-bag button, which is treated as currently sold.

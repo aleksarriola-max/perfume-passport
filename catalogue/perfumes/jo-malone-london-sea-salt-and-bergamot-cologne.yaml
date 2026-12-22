@@ -1,0 +1,80 @@
+id: jo-malone-london-sea-salt-and-bergamot-cologne
+house: jo-malone-london
+name: Sea Salt & Bergamot
+live: false
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2026
+  status: verified
+  sources:
+  - nst_ssb
+  - walpole_ssb
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: sea salt
+    status: verified
+    sources:
+    - h
+  - note: driftwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Sea Salt & Bergamot Cologne (Jo Malone London, UK)
+    url: https://www.jomalone.co.uk/product/25946/145614/colognes/sea-salt-bergamot-cologne
+    accessed: '2026-12-21'
+  nst_ssb:
+    kind: press
+    title: Jo Malone Sea Salt & Bergamot, new fragrance (Now Smell This, 30 Jun 2026)
+    url: https://nstperfume.com/2026/06/30/jo-malone-sea-salt-bergamot-new-fragrance/
+    accessed: '2026-12-21'
+  walpole_ssb:
+    kind: press
+    title: Celine Roux on Jo Malone London Sea Salt & Bergamot Cologne (The Walpole, 4 Aug 2026)
+    url: https://www.thewalpole.co.uk/news/celine-roux-on-jo-malone-london-sea-salt-and-bergamot-cologne-interview
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'House pyramid: top Bergamot, heart Sea Salt, base Driftwood. Stored as one unlayered list of all house-named notes (D-011).'
+- 'Draft: the house names only three notes, below the 4-note minimum to ship.'
+- Launch year and perfumer are not on the house page; perfumer not verified.
+- Now Smell This calls it a Cologne Intense; the house page and The Walpole say Cologne, and the house label is used. The
+  Walpole mentions everlasting flower and moss in an interview, not on the house page, so they are not recorded.

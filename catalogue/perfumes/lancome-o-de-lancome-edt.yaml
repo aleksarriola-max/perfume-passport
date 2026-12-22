@@ -1,0 +1,110 @@
+id: lancome-o-de-lancome-edt
+house: lancome
+name: Ô de Lancôme
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: &id001
+  - uk_o
+launch_year:
+  value: 1969
+  status: verified
+  sources:
+  - nst_o
+  - ps_o
+perfumer:
+  value: Robert Gonnon
+  status: disputed
+  sources:
+  - nst_o
+  other:
+    value: René Gonnon
+    sources:
+    - ps_o
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources: *id001
+  - note: mandarin
+    status: verified
+    sources: *id001
+  - note: bergamot
+    status: verified
+    sources: *id001
+  heart:
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: honeysuckle
+    status: verified
+    sources: *id001
+  - note: basil
+    status: verified
+    sources: *id001
+  - note: rosemary
+    status: verified
+    sources: *id001
+  - note: coriander
+    status: verified
+    sources: *id001
+  base:
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources: *id001
+  - note: sandalwood
+    status: verified
+    sources: *id001
+  - note: vetiver
+    status: verified
+    sources: *id001
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  uk_o:
+    kind: official
+    title: Ô de Lancôme Eau de Toilette — Lancôme UK
+    url: https://www.lancome.co.uk/perfume/women-s-perfume/the-world-of-o/o-de-lancome/077035-LAC.html
+    accessed: '2026-12-21'
+  nst_o:
+    kind: press
+    title: Ô de Lancôme fragrance review, Now Smell This (27 May 2005)
+    url: https://nstperfume.com/2005/05/27/o-de-lancome-fragrance-review
+    accessed: '2026-12-21'
+  ps_o:
+    kind: press
+    title: Ô la la, how fresh, Perfume Shrine (May 2008)
+    url: https://perfumeshrine.blogspot.com/2008/05/o-la-la-how-fresh.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Perfumer''s first name disputed: Now Smell This says Robert Gonnon, Perfume Shrine says René Gonnon
+  (and uses both spellings). Same perfumer, 1969 in both.'
+- 'The house page''s top notes are written ''Citrus and Floral (Lemon, Mandarin, Bergamot)'': only the
+  three named fruits are kept.'

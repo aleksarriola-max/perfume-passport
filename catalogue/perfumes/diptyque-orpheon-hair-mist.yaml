@@ -1,0 +1,85 @@
+id: diptyque-orpheon-hair-mist
+house: diptyque
+name: Orphéon
+live: true
+concentration:
+  value: Hair Mist
+  status: verified
+  sources:
+  - dp
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - nst_orph
+  - moodie_orph
+perfumer:
+  value: Olivier Pescheux
+  status: verified
+  sources:
+  - nst_orph
+  - moodie_orph
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    status: verified
+    sources:
+    - dp
+  - note: tonka bean
+    status: verified
+    sources:
+    - dp
+  - note: juniper
+    display: Juniper berry
+    status: verified
+    sources:
+    - dp
+  - note: jasmine
+    status: verified
+    sources:
+    - dp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Orphéon Hair mist — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/hair-mist-orpheon-orphhmist
+    accessed: '2026-12-21'
+  moodie_orph:
+    kind: press
+    title: Diptyque launches new Orphéon fragrance to mark 60th anniversary (Moodie Davitt Report)
+    url: https://moodiedavittreport.com/diptyque-launches-new-orpheon-fragrance-to-mark-60th-anniversary/
+    accessed: '2026-12-21'
+  nst_orph:
+    kind: press
+    title: Diptyque Orphéon new fragrance (Now Smell This, Feb 2021)
+    url: https://nstperfume.com/2021/02/22/diptyque-orpheon-new-fragrance
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Hair mist 30 ml. Year and perfumer are those of the original fragrance (rule 9).
+- House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.

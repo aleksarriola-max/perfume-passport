@@ -1,0 +1,85 @@
+id: diptyque-fleur-de-peau-solid-perfume
+house: diptyque
+name: Fleur de Peau
+live: true
+concentration:
+  value: Solid Perfume
+  status: verified
+  sources:
+  - dp
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - nst_fdp
+  - aew_fdp
+perfumer:
+  status: not_verified
+  sources:
+  - nst_fdp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - dp
+  - note: iris
+    status: verified
+    sources:
+    - dp
+  - note: ambrette
+    status: verified
+    sources:
+    - dp
+  - note: pink pepper
+    display: Pink peppercorn
+    status: verified
+    sources:
+    - dp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Fleur de Peau Refillable Solid Perfume — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/refillable-solid-perfume-fleur-de-peau-solidfleur
+    accessed: '2026-12-21'
+  aew_fdp:
+    kind: press
+    title: Diptyque Fleur de Peau (Aesthetics & Elegance World)
+    url: https://aeworld.com/?p=65245
+    accessed: '2026-12-21'
+  nst_fdp:
+    kind: press
+    title: Diptyque Tempo and Fleur de Peau new fragrances (Now Smell This, Feb 2018)
+    url: https://nstperfume.com/2018/02/01/diptyque-tempo-fleur-de-peau-new-fragrances
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Refillable solid perfume, 3 g. Year and perfumer are those of the original fragrance (rule 9). The 2x3 g refills
+  are not a separate passport.
+- House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.

@@ -1,0 +1,100 @@
+id: diptyque-l-eau-papier-edt
+house: diptyque
+name: L'Eau Papier
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dp
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - nst_papier
+  - vogue_papier
+perfumer:
+  value: Fabrice Pellegrin
+  status: verified
+  sources:
+  - nst_papier
+  - moodie_papier
+  - vogue_papier
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: White musks
+    status: verified
+    sources:
+    - dp
+  - note: mimosa
+    status: verified
+    sources:
+    - dp
+  - note: rice
+    display: Rice steam accord
+    status: verified
+    sources:
+    - dp
+  - note: sesame
+    display: Roasted sesame seed extract
+    status: verified
+    sources:
+    - nst_papier
+    - vogue_papier
+    - moodie_papier
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: L'Eau Papier Eau de toilette — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-papier-papier100
+    accessed: '2026-12-21'
+  moodie_papier:
+    kind: press
+    title: 'An ode to creativity: Diptyque reveals L''Eau Papier (Moodie Davitt Report)'
+    url: https://moodiedavittreport.com/an-ode-to-creativity-diptyque-reveals-leau-papier
+    accessed: '2026-12-21'
+  nst_papier:
+    kind: press
+    title: Diptyque L'Eau Papier new fragrance (Now Smell This, Jan 2023)
+    url: https://nstperfume.com/2023/01/06/diptyque-leau-papier-new-fragrance/
+    accessed: '2026-12-21'
+  vogue_papier:
+    kind: press
+    title: Diptyque L'Eau Papier (Vogue Singapore, Mar 2023)
+    url: https://vogue.sg/diptyque-leau-papier/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page lists white musks, mimosa, a blonde woods accord and a rice steam accord. "Blonde woods accord"
+  is generic and left out. Sesame comes from three press pieces (Now Smell This, Vogue Singapore, Moodie Davitt)
+  that all name the sesame extract as the starting material.
+- 'Launch year 2023: Now Smell This is dated January 2023; Vogue Singapore is dated March 2023 (no separate launch
+  date).'
+- House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.

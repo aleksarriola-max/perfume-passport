@@ -1,0 +1,60 @@
+id: dior-jasmin-des-anges-esprit-de-parfum
+house: dior
+name: Jasmin des Anges
+live: false
+concentration:
+  value: Esprit de Parfum
+  status: verified
+  sources:
+  - dior_jda_us
+launch_year: &id001
+  status: not_verified
+perfumer: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Grandiflorum Jasmine
+    status: verified
+    sources:
+    - dior_jda_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_jda_us:
+    kind: official
+    title: Jasmin des Anges Esprit de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/jasmin-des-anges-esprit-de-parfum-Y0000268.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 1 usable note(s); at least 4 are needed to go live.'
+- The page gives no launch year. The page names Francis Kurkdjian only as Perfume Creative Director of the Esprits de Parfum
+  line, not as this scent's composer, so the perfumer is not_verified.
+- Only jasmine (Grandiflorum) is named as a material in the description; the ingredient list was ignored. Page also opened
+  on the Indonesia site (en_id).
+- Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval dates), not live; the
+  page shows an order/add-to-bag button, which is treated as currently sold.

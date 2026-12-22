@@ -1,0 +1,93 @@
+id: yves-saint-laurent-myslf-le-parfum
+house: yves-saint-laurent
+name: MYSLF Le Parfum
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - ysl_page
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - nst_myslf_2023
+  - luxus_myslf_2023
+perfumer:
+  value: Daniela Andrier
+  status: verified
+  sources:
+  - ysl_page
+notes:
+  basis: house_prose
+  top:
+  - note: black pepper
+    display: Black Pepper Essence
+    status: verified
+    sources:
+    - ysl_page
+  heart:
+  - note: orange blossom
+    display: Tunisian Orange Blossom Absolute
+    status: verified
+    sources:
+    - ysl_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - ysl_page
+  - note: vanilla
+    display: Bourbon Vanilla Infusion
+    status: verified
+    sources:
+    - ysl_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_page:
+    kind: official
+    title: MYSLF Le Parfum — YSL Beauty (UK)
+    url: https://www.yslbeauty.co.uk/fragrances/fragrances-for-him/myslf/myslf-le-parfum/WW-51213YSL.html
+    accessed: '2026-12-21'
+  nst_myslf_2023:
+    kind: press
+    title: Yves Saint Laurent MYSLF, new fragrance (Now Smell This, Jul 2023)
+    url: https://nstperfume.com/2023/07/01/yves-saint-laurent-myslf-new-fragrance/
+    accessed: '2026-12-15'
+  luxus_myslf_2023:
+    kind: press
+    title: MYSLF, Yves Saint Laurent Beauté's new fragrance for men (Luxus Plus, Aug 2023)
+    url: https://luxus-plus.com/en/myslf-yves-saint-laurent-beautes-new-fragrance-for-men-targets-millennials/
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house calls it "MYSLF Le Parfum" with no separate concentration line; "Parfum" is
+  taken from the product name (as for the other Le Parfum passports).'
+- The page orders the notes "at first", "at heart", "at last", so the order is house_prose. "Woods" names
+  no material and is left out. Perfumer from the quote on the page; launch year is the original MYSLF's
+  (2023, rule 9).

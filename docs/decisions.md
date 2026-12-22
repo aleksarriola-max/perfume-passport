@@ -79,3 +79,8 @@ Aleks asked for consistency across the Miss Dior passports, so Miss Dior Parfum 
 Eau de Parfum and the Originale (Dior's own page says Miss Dior was born in 1947). The 2024 Kurkdjian
 composition is recorded in review_notes. Note: this sits apart from D-014 (a recomposition sold under
 an old name is its own launch), which the Miss Dior Eau de Parfum passport also does not follow.
+
+## D-025 Esprit de Parfum and Essence de Parfum are concentrations (Aleks, 2026-12-21)
+Dior sells part of its Collection Privée as "Esprit de Parfum" and Hermès sells some perfumes as "Essence de parfum".
+Both labels are added to the concentration list, as Deo Parfum was (D-022). Hair Perfume and All Over Body Spray are
+not added for now, so those products stay out.

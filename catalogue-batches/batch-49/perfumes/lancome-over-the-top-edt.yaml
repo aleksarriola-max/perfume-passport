@@ -1,0 +1,64 @@
+id: lancome-over-the-top-edt
+house: lancome
+name: Ôver The Top
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - ca_ott
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - ca_ott
+  - note: tomato leaf
+    display: Tomato Leaf Accord
+    status: verified
+    sources:
+    - ca_ott
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_ott:
+    kind: official
+    title: Ôver The Top Eau de Toilette — Lancôme Canada
+    url: https://www.lancome.ca/en/fragrance/over-the-top-eau-de-toilette/01178-LAC.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 2 verified notes or another ship-rule gap (see below).'
+- 'Draft: the house page names two key ingredients and no layers.'
+- 'Launch year and perfumer not verified: Now Smell This (8 May 2025) credits the three Les Ô scents to
+  Pellegrin, Benaïm and Ropion but it is one source, and a July 2026 French article says the collection
+  launched in June, so the year is unclear.'

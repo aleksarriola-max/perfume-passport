@@ -1,0 +1,89 @@
+id: jo-malone-london-poppy-and-barley-cologne
+house: jo-malone-london
+name: Poppy & Barley
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Bijaoui
+  status: verified
+  sources:
+  - glass_pb
+  - cb_pb
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - h
+  - note: poppy
+    status: verified
+    sources:
+    - h
+  - note: barley
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - playful
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Poppy & Barley Cologne (Jo Malone London, UK)
+    url: https://www.jomalone.co.uk/product/25946/68606/colognes/poppy-barley-cologne
+    accessed: '2026-12-21'
+  glass_pb:
+    kind: press
+    title: Jo Malone London launches Poppy & Barley collection (The Glass Magazine, 25 Sep 2019)
+    url: https://theglassmagazine.com/jo-malone-london-launches-poppy-and-barley-collection/
+    accessed: '2026-12-21'
+  cb_pb:
+    kind: press
+    title: Jo Malone London adds to British-inspired fragrance collection (Cosmetics Business, 13 Aug 2019)
+    url: https://www.cosmeticsbusiness.com/news/article_page/Jo_Malone_London_adds_to_British-inspired_fragrance_collection/157150
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'House pyramid: top Blackcurrant, heart Poppy, base Barley; rose and violet are named in the house description. Stored as
+  one unlayered list of all house-named notes (D-011).'
+- 'Launch year and perfumer are not on the house page; year not verified. '
+- 'Launch year left unverified: Now Smell This (Dec 2017) lists Poppy & Barley in the English Fields limited editions for
+  early 2018, while the 2019 coverage (Glass Magazine, Cosmetics Business) describes the permanent-collection launch; I found
+  no second source for 2018.'

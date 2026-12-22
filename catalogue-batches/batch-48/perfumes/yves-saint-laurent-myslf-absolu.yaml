@@ -1,0 +1,92 @@
+id: yves-saint-laurent-myslf-absolu
+house: yves-saint-laurent
+name: MYSLF Absolu
+live: true
+concentration:
+  value: Absolu
+  status: verified
+  sources:
+  - ysl_page
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - nst_myslf_2023
+  - luxus_myslf_2023
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - ysl_page
+  - note: ginger
+    status: verified
+    sources:
+    - ysl_page
+  - note: cardamom
+    status: verified
+    sources:
+    - ysl_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - ysl_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - ysl_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_page:
+    kind: official
+    title: MYSLF Absolu — YSL Beauty (US)
+    url: https://www.yslbeautyus.com/fragrance/mens-fragrances/myslf/myslf-absolu/WW-51427YSL.html
+    accessed: '2026-12-21'
+  nst_myslf_2023:
+    kind: press
+    title: Yves Saint Laurent MYSLF, new fragrance (Now Smell This, Jul 2023)
+    url: https://nstperfume.com/2023/07/01/yves-saint-laurent-myslf-new-fragrance/
+    accessed: '2026-12-15'
+  luxus_myslf_2023:
+    kind: press
+    title: MYSLF, Yves Saint Laurent Beauté's new fragrance for men (Luxus Plus, Aug 2023)
+    url: https://luxus-plus.com/en/myslf-yves-saint-laurent-beautes-new-fragrance-for-men-targets-millennials/
+    accessed: '2026-12-15'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house names it "MYSLF Absolu" (UK: "MYSLF L''Absolu") and calls it an intense cologne;
+  "Absolu" is taken from the product name, no separate concentration line. A reviewer may want to confirm.'
+- Only the top is labelled; the page then places orange blossom "at the heart" and woods and patchouli
+  after it, so the order is house_prose. "Woods" names no material and is left out.
+- Launch year is the original MYSLF's (2023, rule 9); Absolu is a later flanker. No perfumer on the page.

@@ -1,0 +1,71 @@
+id: jo-malone-london-red-roses-cologne
+house: jo-malone-london
+name: Red Roses
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Red Roses Accord
+    status: verified
+    sources:
+    - h
+  - note: honey
+    display: Honeycomb
+    status: verified
+    sources:
+    - h
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Red Roses Cologne (Jo Malone London, UK)
+    url: https://www.jomalone.co.uk/product/25946/10066/colognes/red-roses-cologne
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'House pyramid: top Lemon, heart Red Roses Accord, base Honeycomb; violet leaves are named in the house description. Stored
+  as one unlayered list of all house-named notes (D-011).'
+- Launch year and perfumer are not on the house page; year not verified. perfumer not verified.

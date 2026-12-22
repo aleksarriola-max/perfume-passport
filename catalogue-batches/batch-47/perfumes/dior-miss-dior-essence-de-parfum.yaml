@@ -1,0 +1,100 @@
+id: dior-miss-dior-essence-de-parfum
+house: dior
+name: Miss Dior Essence
+live: true
+concentration:
+  value: Essence de Parfum
+  status: verified
+  sources:
+  - dior_mde_us
+launch_year:
+  value: 1947
+  status: verified
+  sources:
+  - dior_md_edp
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - dior_mde_us
+notes:
+  basis: house_prose
+  top:
+  - note: blackberry
+    display: Blackberry Accord
+    status: verified
+    sources:
+    - dior_mde_us
+    - dior_mde_ie
+  - note: elderflower
+    display: Elderflower Accord
+    status: verified
+    sources:
+    - dior_mde_us
+    - dior_mde_ie
+  heart:
+  - note: jasmine sambac
+    display: Jasmine Heart
+    status: verified
+    sources:
+    - dior_mde_us
+    - dior_mde_ie
+  base:
+  - note: oak
+    display: Oak Accords
+    status: verified
+    sources:
+    - dior_mde_us
+    - dior_mde_ie
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_mde_us:
+    kind: official
+    title: Miss Dior Essence — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/miss-dior-essence-Y0000088.html
+    accessed: '2026-12-21'
+  dior_mde_ie:
+    kind: official
+    title: Miss Dior Essence — Dior (Ireland)
+    url: https://www.dior.com/en_ie/beauty/products/miss-dior-essence-Y0000088.html
+    accessed: '2026-12-21'
+  dior_md_edp:
+    kind: official
+    title: Miss Dior Eau de Parfum — Dior (says Miss Dior was born in 1947)
+    url: https://www.dior.com/en_int/beauty/products/miss-dior-eau-de-parfum-E000001556.html
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year 1947 follows D-024 (Miss Dior passports kept consistent; Dior says Miss Dior was born in 1947). The Essence
+  itself is a later Kurkdjian composition and its year is not stated on the page.
+- 'Order from the house text: blackberry and elderflower accord on top, a jasmine heart (jasmine sambac in the FAQ), a base
+  of oak accords. The page does not use the words top/heart/base for every layer, so basis is house_prose, not published.'
+- Accessed 2026-12-21; the sy source was opened on 2026-12-16 for an earlier passport.
+- Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval dates), not live; the
+  page shows an order/add-to-bag button, which is treated as currently sold.

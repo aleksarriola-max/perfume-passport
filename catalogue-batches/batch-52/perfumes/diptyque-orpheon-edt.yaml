@@ -1,0 +1,83 @@
+id: diptyque-orpheon-edt
+house: diptyque
+name: Orphéon
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dp
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - nst_orph
+  - moodie_orph
+perfumer:
+  value: Olivier Pescheux
+  status: verified
+  sources:
+  - nst_orph
+  - moodie_orph
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Green mandarin
+    status: verified
+    sources:
+    - dp
+  - note: juniper
+    display: Juniper berries
+    status: verified
+    sources:
+    - dp
+  - note: cedar
+    status: verified
+    sources:
+    - dp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Orphéon Eau de toilette — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-toilette-orpheon-orphedt100
+    accessed: '2026-12-21'
+  moodie_orph:
+    kind: press
+    title: Diptyque launches new Orphéon fragrance to mark 60th anniversary (Moodie Davitt Report)
+    url: https://moodiedavittreport.com/diptyque-launches-new-orpheon-fragrance-to-mark-60th-anniversary/
+    accessed: '2026-12-21'
+  nst_orph:
+    kind: press
+    title: Diptyque Orphéon new fragrance (Now Smell This, Feb 2021)
+    url: https://nstperfume.com/2021/02/22/diptyque-orpheon-new-fragrance
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house names only three notes. The Eau de Toilette is tagged New on the house page; year 2021 and perfumer
+  are those of the original Eau de Parfum (rule 9).'
+- House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.

@@ -1,0 +1,95 @@
+id: jo-malone-london-english-oak-and-hazelnut-cologne
+house: jo-malone-london
+name: English Oak & Hazelnut
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - nst_eoh
+  - cfb_eoh
+perfumer:
+  value: Yann Vasnier
+  status: verified
+  sources:
+  - nst_eoh
+  - cfb_eoh
+  - ps_eoh
+notes:
+  basis: unlayered
+  unlayered:
+  - note: hazelnut
+    display: Green Hazelnut
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: oak
+    display: Roasted Oak
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: English Oak & Hazelnut Cologne (Jo Malone London, UK)
+    url: https://www.jomalone.co.uk/product/25946/51345/colognes/english-oak-hazelnut-cologne
+    accessed: '2026-12-21'
+  nst_eoh:
+    kind: press
+    title: Jo Malone English Oak & Redcurrant and English Oak & Hazelnut (Now Smell This, 21 Sep 2017)
+    url: https://nstperfume.com/2017/09/21/jo-malone-english-oak-redcurrant-and-english-oak-hazelnut-fragrance-reviews
+    accessed: '2026-12-21'
+  cfb_eoh:
+    kind: press
+    title: Jo Malone English Oak collection (CaFleureBon, 21 Jul 2017)
+    url: https://cafleurebon.com/?p=95987
+    accessed: '2026-12-21'
+  ps_eoh:
+    kind: press
+    title: Into the woods (Philippine Star, 11 Jul 2017)
+    url: https://www.philstar.com/lifestyle/fashion-and-beauty/2017/07/11/1718621/woods
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'House pyramid: top Green Hazelnut, heart Cedarwood, base Roasted Oak; vetiver is named in the house description. Stored
+  as one unlayered list of all house-named notes (D-011).'
+- 'Launch year and perfumer are not on the house page; '

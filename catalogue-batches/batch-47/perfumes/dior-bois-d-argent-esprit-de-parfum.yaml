@@ -1,0 +1,79 @@
+id: dior-bois-d-argent-esprit-de-parfum
+house: dior
+name: Bois d'Argent
+live: true
+concentration:
+  value: Esprit de Parfum
+  status: verified
+  sources:
+  - dior_ba_gb
+launch_year: &id001
+  status: not_verified
+perfumer: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - dior_ba_gb
+  - note: iris
+    display: Tuscan Iris
+    status: verified
+    sources:
+    - dior_ba_gb
+  - note: musk
+    status: verified
+    sources:
+    - dior_ba_gb
+  - note: ambroxan
+    status: verified
+    sources:
+    - dior_ba_gb
+  - note: ambergris
+    status: verified
+    sources:
+    - dior_ba_gb
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - dark
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_ba_gb:
+    kind: official
+    title: Bois d'Argent Esprit de Parfum — Dior (UK)
+    url: https://www.dior.com/en_gb/beauty/products/bois-dargent-esprit-de-parfum-Y0000089.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page gives no launch year. The page names Francis Kurkdjian only as Perfume Creative Director of the Esprits de Parfum
+  line, not as this scent's composer, so the perfumer is not_verified.
+- Notes come from the UK page (triple accord of frankincense, iris and musk, plus ambroxan and ambergris). The US page (Add
+  to bag, $495) was also opened and names frankincense, iris and musk. 'Frankincense honey' and 'vanilla-tinged' are phrases,
+  not clearly separate materials, so honey and vanilla are left out; a reviewer may want to confirm.
+- The earlier Eau de Parfum passport (batch 42) credits 2004 and two perfumers for the original; this page gives no year,
+  so none is claimed here.
+- Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval dates), not live; the
+  page shows an order/add-to-bag button, which is treated as currently sold.

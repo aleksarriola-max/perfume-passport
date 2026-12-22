@@ -1,0 +1,88 @@
+id: lancome-la-vie-est-belle-vanille-nude-edp
+house: lancome
+name: La vie est belle Vanille Nude
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - us_vn
+launch_year:
+  value: 2025
+  status: verified
+  sources:
+  - nst_vn
+  - glass_vn
+perfumer:
+  value: Anne Flipo, Dominique Ropion and Fanny Bal
+  status: verified
+  sources:
+  - us_vn
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Solar Grandiflorum Jasmine
+    status: verified
+    sources: *id001
+  - note: vanilla
+    display: Glazed Bourbon Vanilla
+    status: verified
+    sources: *id001
+  - note: musk
+    display: Creamy White Musk
+    status: verified
+    sources: *id001
+  - note: sandalwood
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  us_vn:
+    kind: official
+    title: La vie est belle Vanille Nude Eau de Parfum — Lancôme USA
+    url: https://www.lancome-usa.com/fragrance/fragrance-by-collection/la-vie-est-belle/la-vie-est-belle-vanille-nude-eau-de-parfum/01120-LAC.html
+    accessed: '2026-12-21'
+  nst_vn:
+    kind: press
+    title: Lancôme La Vie Est Belle Vanille Nude new fragrance, Now Smell This (1 Jul 2025)
+    url: https://nstperfume.com/2025/07/01/lancome-la-vie-est-belle-vanille-nude-new-fragrance/
+    accessed: '2026-12-21'
+  glass_vn:
+    kind: press
+    title: Lancôme launches La Vie Est Belle Vanille Nude, The Glass Magazine (1 Sep 2025)
+    url: https://theglassmagazine.com/lancomes-launches-la-vie-est-belle-vanille-nude-scent/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The US page labels jasmine / vanilla / white musk as top / heart / base and mentions sandalwood without
+  a position, so the pyramid has three labelled notes and the passport uses one unlayered list of all
+  four (D-011).
+- Lancôme Canada labels this product 'Eau de Parfum Sensuelle'; the US and France pages say Eau de Parfum.
+  Recorded as Eau de Parfum.
+- Launch year 2025 from Now Smell This (1 Jul 2025, 'has launched') and The Glass Magazine (1 Sep 2025,
+  'now available'); the house page gives no year.

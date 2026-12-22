@@ -1,0 +1,72 @@
+id: diptyque-lazulio-edp
+house: diptyque
+name: Lazulio
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - dp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rhubarb
+    status: verified
+    sources:
+    - dp
+  - note: benzoin
+    status: verified
+    sources:
+    - dp
+  - note: vetiver
+    status: verified
+    sources:
+    - dp
+  - note: rose
+    status: verified
+    sources:
+    - dp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Lazulio Eau de parfum — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-parfum-lazulio-prem06100
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes are the four on the house page, unlayered. Perfumer Quentin Bisch is named on the house page. Launch year
+  not verified: it is the last of the Les Essences range (a Hypebeast URL suggests September 2025) but only one
+  source turned up and its page could not be fetched (robots.txt).'
+- House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.

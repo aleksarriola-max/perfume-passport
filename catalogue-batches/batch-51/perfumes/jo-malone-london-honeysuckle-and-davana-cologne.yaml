@@ -1,0 +1,70 @@
+id: jo-malone-london-honeysuckle-and-davana-cologne
+house: jo-malone-london
+name: Honeysuckle & Davana
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: davana
+    status: verified
+    sources:
+    - h
+  - note: honeysuckle
+    display: English Honeysuckle
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Honeysuckle & Davana Cologne (Jo Malone London, UK)
+    url: https://www.jomalone.co.uk/product/25946/59947/colognes/honeysuckle-davana-cologne
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'House pyramid: top Davana, heart English Honeysuckle, base Moss; rose is named in the house description. Stored as one
+  unlayered list of all house-named notes (D-011).'
+- Launch year and perfumer are not on the house page; year not verified. perfumer not verified.
+- Now Smell This (Jul 2018) implies a 2018 launch and names Anne Flipo; one press source, so both stay not verified.

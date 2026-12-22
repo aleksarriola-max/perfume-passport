@@ -1,0 +1,71 @@
+id: lancome-idole-edt
+house: lancome
+name: Idôle
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: &id001
+  - us_edt
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - pr_idole
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: green tea
+    status: verified
+    sources: *id001
+  - note: rose
+    display: Rose Damascena
+    status: verified
+    sources: *id001
+  - note: bergamot
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  us_edt:
+    kind: official
+    title: Idôle Eau de Toilette — Lancôme USA
+    url: https://www.lancome-usa.com/fragrance/fragrance-by-collection/idole/idole-eau-de-toilette/00906-LAC.html
+    accessed: '2026-12-21'
+  pr_idole:
+    kind: official
+    title: Lancôme unveils Idôle (Lancôme press release via PR Newswire, 2 Jul 2019)
+    url: https://prnewswire.co.uk/news-releases/lancome-unveils-idole-a-feminine-fragrance-for-a-new-generation-832324648.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 3 verified notes or another ship-rule gap (see below).'
+- 'Draft: the US page lists three notes without layers. France calls it ''Idôle L''Eau de Toilette''.'
+- Launch year is the original Idôle (2019, Lancôme press release); the EDT is a later flanker and its
+  own year was not found. Perfumer not verified for this concentration.

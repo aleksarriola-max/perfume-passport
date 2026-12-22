@@ -1,0 +1,76 @@
+id: lancome-la-nuit-tresor-rouge-drama-edp-intense
+house: lancome
+name: La Nuit Trésor Rouge Drama
+live: false
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources: &id001
+  - fr_rd
+launch_year:
+  status: not_verified
+perfumer:
+  value: Amandine Clerc-Marie and Honorine Blanc
+  status: verified
+  sources:
+  - fr_rd
+  - nst_rd
+notes:
+  basis: published
+  top:
+  - note: strawberry
+    display: Strawberry Coulis Accord
+    status: verified
+    sources: *id001
+  heart:
+  - note: rose
+    display: Rose Damascena Absolute and Red Rose Accord
+    status: verified
+    sources: *id001
+  base:
+  - note: patchouli
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_rd:
+    kind: official
+    title: La Nuit Trésor Rouge Drama — Lancôme France
+    url: https://www.lancome.fr/parfum/parfum-femme/tresor-la-nuit-tresor/la-nuit-tresor-rouge-drama/01196-LAC.html
+    accessed: '2026-12-21'
+  nst_rd:
+    kind: press
+    title: Lancôme La Nuit Trésor Rouge Drama new fragrance, Now Smell This (7 Jan 2026)
+    url: https://nstperfume.com/2026/01/07/lancome-la-nuit-tresor-rouge-drama-new-fragrance/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 3 verified notes or another ship-rule gap (see below).'
+- 'Draft: three distinct notes (the heart lists two rose materials, kept as one note). France''s listing
+  page says ''Eau de Parfum'' but the product page says ''Eau de Parfum Intense''; the product page is
+  used.'
+- 'Launch year not verified: Now Smell This (7 Jan 2026) is the only press source found.'

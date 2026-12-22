@@ -1,0 +1,63 @@
+id: hermes-musc-pallida-essence-de-parfum
+house: hermes
+name: Musc Pallida
+live: false
+concentration:
+  value: Essence de Parfum
+  status: verified
+  sources:
+  - h_mp
+launch_year: &id001
+  status: not_verified
+perfumer: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    display: Powdery Iris
+    status: verified
+    sources:
+    - h_mp
+  - note: musk
+    status: verified
+    sources:
+    - h_mp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_mp:
+    kind: official
+    title: Musc Pallida Essence de parfum — Hermès (Netherlands)
+    url: https://www.hermes.com/nl/en/product/musc-pallida-essence-de-parfum-V107115V0/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 2 usable note(s); at least 4 are needed to go live.'
+- The house names powdery iris and musk as main raw materials; no perfumer or year on this page (Hermessence established 2004).
+  Batch 45 credits Christine Nagel on the Eau de Parfum page; not copied here.
+- Opened on the Netherlands site (price EUR 460, Add to cart); no bot check appeared. Dior and Hermès pages were read through
+  stored copies (WebFetch notes show Oct-Dec 2026 retrieval dates), not live; the page shows an order/add-to-bag button, which
+  is treated as currently sold.

@@ -1,0 +1,76 @@
+id: dior-rouge-trafalgar-esprit-de-parfum
+house: dior
+name: Rouge Trafalgar
+live: false
+concentration:
+  value: Esprit de Parfum
+  status: verified
+  sources:
+  - dior_rt_us
+launch_year:
+  status: not_verified
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - dior_rt_int
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pink pepper
+    status: verified
+    sources:
+    - dior_rt_us
+    - dior_rt_int
+  - note: rose
+    display: Turkish and Bulgarian Rose
+    status: verified
+    sources:
+    - dior_rt_us
+    - dior_rt_int
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_rt_us:
+    kind: official
+    title: Rouge Trafalgar Esprit de Parfum — Dior (US)
+    url: https://www.dior.com/en_us/beauty/products/rouge-trafalgar-esprit-de-parfum-C099800161.html
+    accessed: '2026-12-21'
+  dior_rt_int:
+    kind: official
+    title: Rouge Trafalgar Esprit de Parfum — Dior (international)
+    url: https://www.dior.com/en_int/beauty/products/rouge-trafalgar-esprit-de-parfum-C099800161.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 2 usable note(s); at least 4 are needed to go live.'
+- The page gives no launch year.
+- 'Perfumer: the international page says Kurkdjian revisits the original scent for this Esprit. The US page (with the Add
+  to bag button) credits him as line creative director.'
+- Pink pepper and Turkish and Bulgarian rose are named; a cherry-red colour and a red-fruit gourmand trail are described but
+  are not named materials, so they are left out.
+- Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval dates), not live; the
+  page shows an order/add-to-bag button, which is treated as currently sold.

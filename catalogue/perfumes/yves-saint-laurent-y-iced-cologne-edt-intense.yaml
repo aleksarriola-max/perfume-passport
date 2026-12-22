@@ -1,0 +1,81 @@
+id: yves-saint-laurent-y-iced-cologne-edt-intense
+house: yves-saint-laurent
+name: Y Iced Cologne
+live: true
+concentration:
+  value: Eau de Toilette Intense
+  status: verified
+  sources:
+  - ysl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: mint
+    display: Fresh Iced Mint
+    status: verified
+    sources:
+    - ysl_page
+  heart:
+  - note: mint
+    display: Living Mint
+    status: verified
+    sources:
+    - ysl_page
+  - note: sage
+    display: Blue Sage
+    status: verified
+    sources:
+    - ysl_page
+  base:
+  - note: ambroxan
+    status: verified
+    sources:
+    - ysl_page
+  - note: patchouli
+    display: Patchouli Essence
+    status: verified
+    sources:
+    - ysl_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_page:
+    kind: official
+    title: Y Iced Cologne — YSL Beauty (US)
+    url: https://www.yslbeautyus.com/fragrance/mens-fragrances/y/y-iced-cologne/WW-51510YSL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels it "Eau de Toilette Intense" while the product is named "Y Iced Cologne", so the
+  house's own label is used. Retail listings call it a cologne.
+- The page orders the notes "on top", "at the heart", "at last", so the order is house_prose. "Cooling
+  Arcticle" and "woody notes" name no material and are left out. Mint appears in both top and heart; it
+  is recorded once per layer.

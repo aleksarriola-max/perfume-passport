@@ -1,0 +1,97 @@
+id: diptyque-eau-capitale-hair-mist
+house: diptyque
+name: Eau Capitale
+live: true
+concentration:
+  value: Hair Mist
+  status: verified
+  sources:
+  - dp
+launch_year:
+  value: 2020
+  status: disputed
+  sources:
+  - nst_ec20
+  other:
+    value: 2019
+    sources:
+    - nst_ec19
+    - fragroom_ec
+perfumer:
+  value: Olivier Pescheux
+  status: verified
+  sources:
+  - nst_ec19
+  - fragroom_ec
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - dp
+  - note: bergamot
+    status: verified
+    sources:
+    - dp
+  - note: patchouli
+    status: verified
+    sources:
+    - dp
+  - note: pink pepper
+    display: Pink peppercorns
+    status: verified
+    sources:
+    - dp
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Eau Capitale Hair mist — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/hair-mist-eau-capitale-capihmist
+    accessed: '2026-12-21'
+  fragroom_ec:
+    kind: press
+    title: Interview with Olivier Pescheux, creator of Diptyque Eau Capitale (Fragroom)
+    url: https://fragroom.com/tag/diptyque-eau-capitale/
+    accessed: '2026-12-21'
+  nst_ec19:
+    kind: press
+    title: Diptyque Eau Capitale new fragrance (Now Smell This, Dec 2019)
+    url: https://nstperfume.com/2019/12/02/diptyque-eau-capitale-new-fragrance
+    accessed: '2026-12-21'
+  nst_ec20:
+    kind: press
+    title: Diptyque Eau Capitale fragrance review (Now Smell This, Feb 2020)
+    url: https://nstperfume.com/2020/02/06/diptyque-eau-capitale-fragrance-review/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Hair mist 30 ml. Year and perfumer are those of the original fragrance (rule 9).
+- 'Notes: rose, bergamot, patchouli are the house list; pink peppercorns are named in the house story text. Page
+  read on the EU (Bulgaria) site.'
+- House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.

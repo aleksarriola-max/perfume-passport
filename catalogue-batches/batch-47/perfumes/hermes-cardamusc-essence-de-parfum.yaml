@@ -1,0 +1,62 @@
+id: hermes-cardamusc-essence-de-parfum
+house: hermes
+name: Cardamusc
+live: false
+concentration:
+  value: Essence de Parfum
+  status: verified
+  sources:
+  - h_cm
+launch_year: &id001
+  status: not_verified
+perfumer: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - h_cm
+  - note: cardamom
+    status: verified
+    sources:
+    - h_cm
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_cm:
+    kind: official
+    title: Cardamusc Essence de parfum — Hermès (US)
+    url: https://www.hermes.com/us/en/product/cardamusc-essence-de-parfum-V107117V0/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 2 usable note(s); at least 4 are needed to go live.'
+- The house lists musk and cardamom as main raw materials and credits no perfumer; the page says only that the Hermessence
+  collection was established in 2004, so the launch year is not_verified.
+- The house calls it a pure perfume oil but labels it Essence de parfum (D-025).
+- No bot check appeared. Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval
+  dates), not live; the page shows an order/add-to-bag button, which is treated as currently sold.

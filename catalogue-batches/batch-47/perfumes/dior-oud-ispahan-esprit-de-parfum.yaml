@@ -1,0 +1,75 @@
+id: dior-oud-ispahan-esprit-de-parfum
+house: dior
+name: Oud Ispahan
+live: true
+concentration:
+  value: Esprit de Parfum
+  status: verified
+  sources:
+  - dior_oi_gb
+launch_year:
+  status: not_verified
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - dior_oi_gb
+notes:
+  basis: unlayered
+  unlayered:
+  - note: clove
+    status: verified
+    sources:
+    - dior_oi_gb
+  - note: cumin
+    status: verified
+    sources:
+    - dior_oi_gb
+  - note: rose
+    display: Honeyed Rose
+    status: verified
+    sources:
+    - dior_oi_gb
+  - note: oud
+    status: verified
+    sources:
+    - dior_oi_gb
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dior_oi_gb:
+    kind: official
+    title: Oud Ispahan Esprit de Parfum — Dior (UK)
+    url: https://www.dior.com/en_gb/beauty/products/oud-ispahan-esprit-de-parfum-C099800163.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page gives no launch year.
+- 'Perfumer: the page says the Esprit is reinterpreted by Francis Kurkdjian. The international page (en_int) showed no price
+  or button; the UK page shows a price and an order button.'
+- 'Unlayered: no order given.'
+- Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval dates), not live; the
+  page shows an order/add-to-bag button, which is treated as currently sold.

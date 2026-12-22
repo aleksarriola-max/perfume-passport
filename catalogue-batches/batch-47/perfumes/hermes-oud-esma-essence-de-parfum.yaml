@@ -1,0 +1,57 @@
+id: hermes-oud-esma-essence-de-parfum
+house: hermes
+name: Oud Esma
+live: false
+concentration:
+  value: Essence de Parfum
+  status: verified
+  sources:
+  - h_oe
+launch_year: &id001
+  status: not_verified
+perfumer: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    status: verified
+    sources:
+    - h_oe
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_oe:
+    kind: official
+    title: Oud Esma Essence de parfum — Hermès (US)
+    url: https://www.hermes.com/us/en/product/oud-esma-essence-de-parfum-V117057V0/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only 1 usable note(s); at least 4 are needed to go live.'
+- The house page names only oud as the main raw material and credits no perfumer or year. Now Smell This (2025-10-14, one
+  press source) credits Christine Nagel and a November 2025 release, which is one source, so both stay not_verified.
+- The house calls it a pure perfume oil but labels it Essence de parfum, which is the concentration used (D-025).
+- No bot check appeared. Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval
+  dates), not live; the page shows an order/add-to-bag button, which is treated as currently sold.

@@ -1,0 +1,83 @@
+id: diptyque-do-son-hair-mist
+house: diptyque
+name: Do Son
+live: false
+concentration:
+  value: Hair Mist
+  status: verified
+  sources:
+  - dp
+launch_year:
+  value: 2005
+  status: verified
+  sources:
+  - nst_doson
+  - bdj_doson
+perfumer:
+  value: Fabrice Pellegrin
+  status: verified
+  sources:
+  - nst_doson
+  - bdj_doson
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tuberose
+    status: verified
+    sources:
+    - dp
+  - note: orange blossom
+    status: verified
+    sources:
+    - dp
+  - note: jasmine
+    status: verified
+    sources:
+    - dp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dp:
+    kind: official
+    title: Do Son Hair mist — Diptyque (US)
+    url: https://us.diptyqueparis.com/en-us/products/hair-mist-do-son-doshmistv1
+    accessed: '2026-12-21'
+  bdj_doson:
+    kind: press
+    title: Diptyque Do Son review (Bois de Jasmin, 2005)
+    url: https://boisdejasmin.com/?p=1083
+    accessed: '2026-12-21'
+  nst_doson:
+    kind: press
+    title: Diptyque Do Son perfume review (Now Smell This, Nov 2005)
+    url: https://nstperfume.com/2005/11/07/diptyque-do-son-perfume-review/
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Hair mist 30 ml. Year and perfumer are those of the original fragrance (rule 9).
+- 'Draft: the house names tuberose, orange blossom, jasmine and a marine accord; the accord is generic, so three
+  notes.'
+- House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.

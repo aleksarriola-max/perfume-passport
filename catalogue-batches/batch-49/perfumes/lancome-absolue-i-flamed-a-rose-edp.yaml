@@ -1,0 +1,90 @@
+id: lancome-absolue-i-flamed-a-rose-edp
+house: lancome
+name: Absolue I Flamed a Rose
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - uk_ifr
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - nst_abs
+  - nb_abs
+perfumer:
+  value: Daphné Bugey
+  status: verified
+  sources:
+  - uk_ifr
+  - nst_abs
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Rose Essence
+    status: verified
+    sources:
+    - uk_ifr
+  - note: patchouli
+    status: verified
+    sources:
+    - uk_ifr
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - uk_ifr
+  - note: vetiver
+    status: verified
+    sources:
+    - uk_ifr
+    - nst_abs
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_abs:
+    kind: press
+    title: Lancôme Absolue Les Parfums new fragrances, Now Smell This (25 Jun 2024)
+    url: https://nstperfume.com/2024/06/25/lancome-absolue-les-parfums-new-fragrances/
+    accessed: '2026-12-21'
+  nb_abs:
+    kind: press
+    title: Lancôme Absolue Les Parfums rose fragrances, New Beauty (19 Sep 2024)
+    url: https://www.newbeauty.com/lancome-absolue-les-parfums-rose-fragrances-2024
+    accessed: '2026-12-21'
+  uk_ifr:
+    kind: official
+    title: Absolue I Flamed a Rose — Lancôme UK
+    url: https://www.lancome.co.uk/perfume/by-scent-family/floral/i-flamed-a-rose/00989-LAC.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 4 verified notes or another ship-rule gap (see below).'
+- The collection uses a 'Halo' construction instead of a top/heart/base pyramid, so notes are unlayered.
+- Concentration (Eau de Parfum) comes only from the house page's metadata keywords; the visible text states
+  none. Kept as a draft until a house page shows the label.

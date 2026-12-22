@@ -1,0 +1,83 @@
+id: lancome-absolue-le-parfum-edp
+house: lancome
+name: Absolue Le Parfum
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - us_lp
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - nst_abs
+  - nb_abs
+perfumer:
+  value: Aliénor Massenet and Karoline Buxton
+  status: verified
+  sources:
+  - us_lp
+  - nst_abs
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Centifolia Rose
+    status: verified
+    sources:
+    - us_lp
+  - note: white tea
+    display: White Tea Accord
+    status: verified
+    sources:
+    - us_lp
+  - note: musk
+    status: verified
+    sources:
+    - us_lp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nst_abs:
+    kind: press
+    title: Lancôme Absolue Les Parfums new fragrances, Now Smell This (25 Jun 2024)
+    url: https://nstperfume.com/2024/06/25/lancome-absolue-les-parfums-new-fragrances/
+    accessed: '2026-12-21'
+  nb_abs:
+    kind: press
+    title: Lancôme Absolue Les Parfums rose fragrances, New Beauty (19 Sep 2024)
+    url: https://www.newbeauty.com/lancome-absolue-les-parfums-rose-fragrances-2024
+    accessed: '2026-12-21'
+  us_lp:
+    kind: official
+    title: Absolue Le Parfum — Lancôme USA
+    url: https://www.lancome-usa.com/perfume/perfume-by-collection/absolue-les-parfums/le-parfum/00990-LAC.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 3 verified notes or another ship-rule gap (see below).'
+- The collection uses a 'Halo' construction instead of a top/heart/base pyramid, so notes are unlayered.

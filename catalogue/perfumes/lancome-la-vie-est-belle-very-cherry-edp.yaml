@@ -1,0 +1,75 @@
+id: lancome-la-vie-est-belle-very-cherry-edp
+house: lancome
+name: La vie est belle Very Cherry
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - us_vc
+launch_year:
+  status: not_verified
+perfumer:
+  value: Antoine Maisondieu and Christophe Raynaud
+  status: verified
+  sources: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cherry
+    display: Black Cherry Accord
+    status: verified
+    sources: *id001
+  - note: violet leaf
+    display: Violet Leaf Absolute
+    status: verified
+    sources: *id001
+  - note: oud
+    display: Oud Accord
+    status: verified
+    sources: *id001
+  - note: cocoa
+    display: Cocoa Butter Absolute
+    status: verified
+    sources: *id001
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  us_vc:
+    kind: official
+    title: La vie est belle Very Cherry Eau de Parfum — Lancôme USA
+    url: https://www.lancome-usa.com/fragrance/fragrance-by-collection/la-vie-est-belle/la-vie-est-belle-very-cherry-eau-de-parfum/01332-LAC.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Launch year not verified: only Now Smell This (26 May 2026, ''has launched'') gives a date, one press
+  source. Sephora France sells it as ''La Vie Est Belle L''Elixir Very Cherry''; the house (US, UK, France,
+  Canada) names it La vie est belle Very Cherry, as used here.'
+- The US page gives no top/heart/base labels, so one unlayered list.

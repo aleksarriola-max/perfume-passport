@@ -1,0 +1,73 @@
+id: lancome-idole-peach-n-roses-edp
+house: lancome
+name: Idôle Peach'N Roses
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - us_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: red berries
+    display: Red Berries Accord
+    status: verified
+    sources:
+    - ca_pnr
+  - note: peach
+    display: Peach Orpur
+    status: verified
+    sources:
+    - ca_pnr
+  - note: rose
+    display: Damascena Rose Absolute
+    status: verified
+    sources:
+    - ca_pnr
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  us_list:
+    kind: official
+    title: 'Fragrance — Lancôme USA (listing: Idôle Peach ''N Roses Eau de Parfum)'
+    url: https://www.lancome-usa.com/fragrance/
+    accessed: '2026-12-21'
+  ca_pnr:
+    kind: official
+    title: Idôle Peach'N Roses — Lancôme Canada
+    url: https://www.lancome.ca/en/fragrance/by-collection/idole-fragrance/idole-peach-n-roses/01195-LAC.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: 3 verified notes or another ship-rule gap (see below).'
+- 'Draft: three notes only. Concentration from the Lancôme USA listing title (''Eau de Parfum''); the
+  Canada and France product pages state none and the USA product page could not be opened.'
+- 'Launch year not verified: Now Smell This (10 Dec 2025, ''has launched'') is the only press source found.'

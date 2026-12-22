@@ -1,0 +1,87 @@
+id: yves-saint-laurent-muse-le-vestiaire-edp
+house: yves-saint-laurent
+name: Muse Le Vestiaire des Parfums
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ysl_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Marie Salamagne
+  status: verified
+  sources:
+  - ysl_page
+notes:
+  basis: published
+  top:
+  - note: incense
+    status: verified
+    sources:
+    - ysl_page
+  - note: lavender
+    display: Ourika Lavender
+    status: verified
+    sources:
+    - ysl_page
+  - note: clary sage
+    status: verified
+    sources:
+    - ysl_page
+  heart:
+  - note: iris
+    display: Orris Concrete
+    status: verified
+    sources:
+    - ysl_page
+  - note: ambrette
+    display: Ambrette Absolute
+    status: verified
+    sources:
+    - ysl_page
+  - note: vanilla
+    display: Vanilla Bourbon Absolute
+    status: verified
+    sources:
+    - ysl_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_page:
+    kind: official
+    title: Muse Eau de Parfum — YSL Beauty (UK)
+    url: https://www.yslbeauty.co.uk/fragrances/le-vestiaire-des-parfums/muse-eau-de-parfum/WW-51372YSL.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Le Vestiaire des Parfums: current composition from the house page; launch year not recorded because
+  the 2015 collection was reformulated and no press dates this version. Name kept as the house writes
+  it.'
+- The page also lists an ink accord and an ambery woods accord in the base; neither names a material,
+  so the base layer is empty and they are not recorded.

@@ -1,0 +1,83 @@
+id: yves-saint-laurent-l-homme-le-parfum
+house: yves-saint-laurent
+name: L'Homme Le Parfum
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - ysl_page
+launch_year:
+  value: 2006
+  status: verified
+  sources:
+  - nst_lh_2006
+  - bespoke_lh_2017
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cardamom
+    status: verified
+    sources:
+    - ysl_page
+  - note: basil
+    status: verified
+    sources:
+    - ysl_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - ysl_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - elegant
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ysl_page:
+    kind: official
+    title: L'Homme Le Parfum — YSL Beauty (US)
+    url: https://www.yslbeautyus.com/fragrance/mens-fragrances/lhomme/lhomme-le-parfum/2890YSL.html
+    accessed: '2026-12-21'
+  nst_lh_2006:
+    kind: press
+    title: L'Homme Yves Saint Laurent, Lancôme Miracle Forever ~ new fragrances — Now Smell This (6 Jul
+      2006)
+    url: https://nstperfume.com/2006/07/06/lhomme-yves-saint-laurent-lancome-miracle-forever-new-fragrances/
+    accessed: '2026-12-16'
+  bespoke_lh_2017:
+    kind: press
+    title: 'Yves Saint Laurent l''Homme Fragrance Review: A Safe Date Choice For Men — Bespoke Unit (2017,
+      updated 2021)'
+    url: https://bespokeunit.com/articles/fragrance/yves-saint-laurent-lhomme-review/
+    accessed: '2026-12-16'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes; see below.'
+- 'Draft: the page names only cardamom, basil and cedarwood (3 notes). The page gives no concentration
+  line; "Parfum" is taken from the product name. The 60 ml size is marked out of stock, the 100 ml is
+  selectable.'
+- Launch year is the original L'Homme's (2006, rule 9).
