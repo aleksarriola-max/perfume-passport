@@ -57,3 +57,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Draft: only 2 verified note(s); the ship rule needs 4.'
 - Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. A hair mist that the page says diffuses a light blend of the La Panthère Eau de Parfum. Only 2 notes named (gardenia, musk). The page gives no year or perfumer.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f4f1ea"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d9bd7a"
+  accent: "#d9bd7a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9bd7a"
+  source: "cartier_page"

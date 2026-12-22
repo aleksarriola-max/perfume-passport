@@ -77,3 +77,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. Layers are the house's own Top/Heart/Base labels.
 - 'Left out as generic: ''aquatic accord'' (heart) and ''white woods'' (base). ''Pink peppercorn'' is taken as pink pepper.'
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c4c7cc"
+  accent: "#c4c7cc"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "mb_page"

@@ -75,3 +75,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
 - Headline line names melon, rose, jasmine, plum and leather; the description adds cucumber. The house says it was created in the early 1950s for the perfumer's wife and later entrusted to Frédéric Malle; that is not a launch-year claim for this edition, so launch_year is not verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e8ecea"
+  juice: "#ecdd70"
+  cap: "block"
+  cap_colour: "#151515"
+  accent: "#c9ccce"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "malle_le_parfum_de_therese"

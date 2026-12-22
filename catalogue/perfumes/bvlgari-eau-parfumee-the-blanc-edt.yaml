@@ -63,3 +63,15 @@ review_notes:
 - 'Draft: only 2 verified note(s); the ship rule needs 4.'
 - Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
 - 'Launch year from the house page ("launched in 2003"). Perfumer not recorded: the page text mentions a master perfumer but I could not tie it to the original creation.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f6f6f4"
+  opaque: true
+  cap: "flared"
+  cap_colour: "#d8c9a0"
+  accent: "#d8c9a0"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f4f4"
+  source: "bvlgari_eau-parfumee-the-blanc"

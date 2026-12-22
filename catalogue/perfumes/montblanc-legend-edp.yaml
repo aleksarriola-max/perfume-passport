@@ -75,3 +75,14 @@ review_notes:
 - Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. Layers are the house's own Top/Heart/Base labels.
 - The product page title gives no concentration; the page description calls it 'Montblanc Legend Eau de Parfum' and the house's Eau de Parfum category lists it.
 - The pyramid also lists 'vibrant wood' (generic, not a note). Base 'moss' is plain moss (D-015).
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#14141a"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c0c3c8"
+  accent: "#c0c3c8"
+  label: "none"
+  label_size: "small"
+  source: "mb_page"

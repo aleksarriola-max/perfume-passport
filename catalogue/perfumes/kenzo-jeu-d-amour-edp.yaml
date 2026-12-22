@@ -82,3 +82,14 @@ review_notes:
 - No perfumer is named on the house page (or none is labelled as perfumer), so perfumer is not verified.
 - Order taken from the house text (opens with tea, mandarin, pomegranate; floral heart of tuberose and freesia; base of sandalwood and musks), so basis is house_prose.
 - The house page also carries stray Latin filler text under a "Le Jasmin" heading; ignored.
+bottle:
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#f8e3dc"
+  juice: "#f6cfc4"
+  cap: "dome"
+  cap_colour: "#ece3d3"
+  accent: "#ece3d3"
+  label: "none"
+  label_size: "small"
+  source: "kenzo_page"

@@ -67,3 +67,15 @@ review_notes:
 - Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. Layers are the house's own Top/Heart/Base labels.
 - 'House pyramid has 4 notes (D-011), kept as published. The house text also names iris (Iris Germanica) and vanilla as the ''magnetic duo'' of this version but places them in no layer; excluded_from_pyramid: iris, vanilla. Treat as a reviewer decision.'
 - The house spells it 'Lavander Essence'. A second page (MB137747M, 30 ml) is titled 'Eau de Parfum' with identical text; see skipped.csv.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#c4c8cc"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b8bcc2"
+  accent: "#e4e6ea"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "mb_page"
