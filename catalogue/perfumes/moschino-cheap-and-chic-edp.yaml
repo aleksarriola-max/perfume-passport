@@ -1,0 +1,149 @@
+id: moschino-cheap-and-chic-edp
+house: moschino
+name: "Cheap and Chic"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mb_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Calabrian Bergamot"
+    status: verified
+    sources:
+    - mb_page
+  - note: "yuzu"
+    display: "Yuzu Essence"
+    status: verified
+    sources:
+    - mb_page
+  - note: "petitgrain"
+    display: "Paraguayan Petitgrain"
+    status: verified
+    sources:
+    - mb_page
+  - note: "rosewood"
+    display: "Brazilian Rosewood"
+    status: verified
+    sources:
+    - mb_page
+  heart:
+  - note: "water lily"
+    display: "Living Water Lily"
+    status: verified
+    sources:
+    - mb_page
+  - note: "peony"
+    display: "Peony"
+    status: verified
+    sources:
+    - mb_page
+  - note: "rose"
+    display: "Living Wild Rose"
+    status: verified
+    sources:
+    - mb_page
+  - note: "cyclamen"
+    display: "Cyclamen"
+    status: verified
+    sources:
+    - mb_page
+  - note: "water flowers"
+    display: "Water Flowers"
+    status: verified
+    sources:
+    - mb_page
+  - note: "violet"
+    display: "Violet Flowers"
+    status: verified
+    sources:
+    - mb_page
+  - note: "jasmine"
+    display: "Egyptian Jasmine"
+    status: verified
+    sources:
+    - mb_page
+  base:
+  - note: "vanilla"
+    display: "Living Vaniglia"
+    status: verified
+    sources:
+    - mb_page
+  - note: "orchid"
+    display: "Living White Orchid"
+    status: verified
+    sources:
+    - mb_page
+  - note: "vetiver"
+    display: "Bourbon Vetiver"
+    status: verified
+    sources:
+    - mb_page
+  - note: "iris"
+    display: "Iris Concrete"
+    status: verified
+    sources:
+    - mb_page
+  - note: "tonka bean"
+    display: "Tonka Bean"
+    status: verified
+    sources:
+    - mb_page
+  - note: "sandalwood"
+    display: "Mysore Sandalwood"
+    status: verified
+    sources:
+    - mb_page
+  - note: "musk"
+    display: "Musk"
+    status: verified
+    sources:
+    - mb_page
+  - note: "ambergris"
+    display: "Grey Amber"
+    status: verified
+    sources:
+    - mb_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: "Cheap and Chic Eau de Parfum - Moschino Beauty (moschinobeauty.com, Euroitalia)"
+    url: https://www.moschinobeauty.com/products/cheap-and-chic
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the labelled top, heart and base notes come from the house's own Moschino Beauty product page (moschinobeauty.com, run by the licensee Euroitalia, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified."
+- "Supplier labels on the page (Orpur, MD) were dropped from the wording or kept only where part of the name."
+- "The page text runs the heart and base lists together without separators; they were split by comparing with the Eau de Toilette page, which lists the same names. The house page calls the olfactive family Oriental."

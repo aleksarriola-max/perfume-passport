@@ -1,0 +1,54 @@
+id: serge-lutens-point-du-jour-edp
+house: serge-lutens
+name: "Point du jour"
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - sl
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: "thyme"
+      status: verified
+      sources:
+        - sl
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - casual
+  status: editorial
+tags:
+  value:
+    - fresh
+    - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl:
+    kind: official
+    title: "Point du jour - Serge Lutens (official site)"
+    url: https://sergelutens.com/products/point-du-jour
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and notes come from the house product page (sergelutens.com) only. Notes are the materials the house names in its own description, unlayered (no layers on the page). The ingredient list was ignored. Launch year and perfumer are not stated on the page, and only house pages were used, so both are not_verified."
+  - "Draft: the house names 1 note(s), below the 4-note minimum."

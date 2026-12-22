@@ -1,0 +1,83 @@
+id: acqua-di-parma-bergamotto-di-calabria-edt
+house: acqua-di-parma
+name: "Bergamotto di Calabria"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - adp_bergamotto_di_calabria_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Calabrian Bergamot PDO"
+    status: verified
+    sources:
+    - adp_bergamotto_di_calabria_edt
+  - note: "citron"
+    status: verified
+    sources:
+    - adp_bergamotto_di_calabria_edt
+  heart:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - adp_bergamotto_di_calabria_edt
+  - note: "ginger"
+    display: "Red Ginger"
+    status: verified
+    sources:
+    - adp_bergamotto_di_calabria_edt
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - adp_bergamotto_di_calabria_edt
+  - note: "benzoin"
+    status: verified
+    sources:
+    - adp_bergamotto_di_calabria_edt
+  - note: "musk"
+    status: verified
+    sources:
+    - adp_bergamotto_di_calabria_edt
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_bergamotto_di_calabria_edt:
+    kind: official
+    title: "Bergamotto di Calabria Eau de Toilette - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/bergamotto-di-calabria/BERGAMOTTOEDTSPRAY.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

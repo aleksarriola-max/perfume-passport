@@ -1,0 +1,93 @@
+id: acqua-di-parma-colonia-il-profumo-edp
+house: acqua-di-parma
+name: "Colonia Il Profumo"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_colonia_il_profumo_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Italian Bergamot"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+  - note: "blood orange"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+  - note: "petitgrain"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+  heart:
+  - note: "rosemary"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+  - note: "orange leaves"
+    display: "Orange Leaves Absolute"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+  base:
+  - note: "vetiver"
+    display: "Vetiver Oil"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+  - note: "patchouli"
+    status: verified
+    sources:
+    - adp_colonia_il_profumo_edp
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "bright"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_colonia_il_profumo_edp:
+    kind: official
+    title: "Colonia Il Profumo Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/colonia-il-profumo/COLONIAEDPSPRAY.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

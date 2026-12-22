@@ -1,0 +1,63 @@
+id: serge-lutens-bois-de-violette-edp
+house: serge-lutens
+name: "Bois de violette"
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - sl
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: "cedar"
+      status: verified
+      sources:
+        - sl
+    - note: "violet"
+      status: verified
+      sources:
+        - sl
+    - note: "cardamom"
+      status: verified
+      sources:
+        - sl
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - soft
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl:
+    kind: official
+    title: "Bois de violette - Serge Lutens (official site)"
+    url: https://sergelutens.com/products/bois-de-violette-eau-de-parfum-without-spray
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and notes come from the house product page (sergelutens.com) only. Notes are the materials the house names in its own description, unlayered (no layers on the page). The ingredient list was ignored. Launch year and perfumer are not stated on the page, and only house pages were used, so both are not_verified."
+  - "Draft: the house names 3 note(s), below the 4-note minimum."
+  - "The page has a Notes line with these three materials."

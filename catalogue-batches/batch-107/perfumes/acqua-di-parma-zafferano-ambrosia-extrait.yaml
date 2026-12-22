@@ -1,0 +1,92 @@
+id: acqua-di-parma-zafferano-ambrosia-extrait
+house: acqua-di-parma
+name: "Zafferano Ambrosia"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - adp_zafferano_ambrosia_extrait
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "Italian Red Mandarin"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+  - note: "bergamot"
+    display: "Calabrian Bergamot"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+  - note: "ginger"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+  heart:
+  - note: "saffron"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+  - note: "orange blossom"
+    display: "Orange Flower"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+  - note: "patchouli"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+  - note: "amber"
+    display: "Amber Accord"
+    status: verified
+    sources:
+    - adp_zafferano_ambrosia_extrait
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_zafferano_ambrosia_extrait:
+    kind: official
+    title: "Zafferano Ambrosia Extrait de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/zafferano-ambrosia/ZAFFERANOAMBROSIAEDP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

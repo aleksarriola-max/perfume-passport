@@ -1,0 +1,67 @@
+id: serge-lutens-tarab-parfum
+house: serge-lutens
+name: "Tarab"
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+    - sl
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: "rose"
+      display: "Damask Rose"
+      status: verified
+      sources:
+        - sl
+    - note: "oud"
+      display: "Oud Essence"
+      status: verified
+      sources:
+        - sl
+    - note: "cedar"
+      display: "Cedarwood"
+      status: verified
+      sources:
+        - sl
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - bold
+    - warm
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl:
+    kind: official
+    title: "Tarab - Serge Lutens (official site)"
+    url: https://sergelutens.com/products/tarab-eau-de-parfums
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and notes come from the house product page (sergelutens.com) only. Notes are the materials the house names in its own description, unlayered (no layers on the page). The ingredient list was ignored. Launch year and perfumer are not stated on the page, and only house pages were used, so both are not_verified."
+  - "Draft: the house names 3 note(s), below the 4-note minimum."
+  - "The page lists Damask rose, a chypre accord and oud essence; the chypre accord is not a material and is left out, and cedarwood comes from the house description. It also mentions candied fruit, which is generic."

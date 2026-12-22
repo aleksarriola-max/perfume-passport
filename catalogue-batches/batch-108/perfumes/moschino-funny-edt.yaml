@@ -1,0 +1,103 @@
+id: moschino-funny-edt
+house: moschino
+name: "Funny!"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - mb_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bitter orange"
+    display: "Bitter Orange"
+    status: verified
+    sources:
+    - mb_page
+  - note: "pink pepper"
+    display: "Pink Pepper"
+    status: verified
+    sources:
+    - mb_page
+  - note: "red currant"
+    display: "Red Currant"
+    status: verified
+    sources:
+    - mb_page
+  heart:
+  - note: "jasmine"
+    display: "Jasmine"
+    status: verified
+    sources:
+    - mb_page
+  - note: "peony"
+    display: "Peony"
+    status: verified
+    sources:
+    - mb_page
+  - note: "violet"
+    display: "Violet"
+    status: verified
+    sources:
+    - mb_page
+  - note: "green tea"
+    display: "Green Tea"
+    status: verified
+    sources:
+    - mb_page
+  base:
+  - note: "amber"
+    display: "Amber"
+    status: verified
+    sources:
+    - mb_page
+  - note: "musk"
+    display: "Musk"
+    status: verified
+    sources:
+    - mb_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - mb_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "bright"
+  - "playful"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: "Funny! Eau de Toilette - Moschino Beauty (moschinobeauty.com, Euroitalia)"
+    url: https://www.moschinobeauty.com/products/funny
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the labelled top, heart and base notes come from the house's own Moschino Beauty product page (moschinobeauty.com, run by the licensee Euroitalia, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified."
+- "Supplier labels on the page (Orpur, MD) were dropped from the wording or kept only where part of the name."

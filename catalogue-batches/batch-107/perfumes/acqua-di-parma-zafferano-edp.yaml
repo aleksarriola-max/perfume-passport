@@ -1,0 +1,102 @@
+id: acqua-di-parma-zafferano-edp
+house: acqua-di-parma
+name: "Zafferano"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_zafferano_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "Mandarine"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "bergamot"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "coriander"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "orange"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  heart:
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "geranium"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "rose"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "saffron"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  base:
+  - note: "vanilla"
+    display: "Vaniglia"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+  - note: "patchouli"
+    status: verified
+    sources:
+    - adp_zafferano_edp
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_zafferano_edp:
+    kind: official
+    title: "Zafferano Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/zafferano/ZAFFERANOEDP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

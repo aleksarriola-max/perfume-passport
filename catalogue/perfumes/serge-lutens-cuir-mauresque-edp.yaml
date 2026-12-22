@@ -1,0 +1,56 @@
+id: serge-lutens-cuir-mauresque-edp
+house: serge-lutens
+name: "Cuir mauresque"
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - sl
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: "leather"
+      status: verified
+      sources:
+        - sl
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - dark
+    - elegant
+    - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl:
+    kind: official
+    title: "Cuir mauresque - Serge Lutens (official site)"
+    url: https://sergelutens.com/products/cuir-mauresque-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and notes come from the house product page (sergelutens.com) only. Notes are the materials the house names in its own description, unlayered (no layers on the page). The ingredient list was ignored. Launch year and perfumer are not stated on the page, and only house pages were used, so both are not_verified."
+  - "Draft: the house names 1 note(s), below the 4-note minimum."
+  - "Acacia bark is named only as how the leather was tanned, so it is not recorded as a note."

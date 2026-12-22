@@ -1,0 +1,94 @@
+id: acqua-di-parma-luce-di-rosa-edp
+house: acqua-di-parma
+name: "Luce di Rosa"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_luce_di_rosa_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+  - note: "longoza"
+    display: "Longoza Oil"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+  heart:
+  - note: "rose"
+    display: "Rose Bulgaria Oil"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+  - note: "geranium"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+  - note: "black pepper"
+    display: "Fresh Black Pepper"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+  base:
+  - note: "vetiver"
+    display: "Vetiver Oil"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+  - note: "guaiac wood"
+    display: "Gaiac Wood"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - adp_luce_di_rosa_edp
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_luce_di_rosa_edp:
+    kind: official
+    title: "Luce di Rosa Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/luce-di-rosa/LUCEDIROSAEDP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."

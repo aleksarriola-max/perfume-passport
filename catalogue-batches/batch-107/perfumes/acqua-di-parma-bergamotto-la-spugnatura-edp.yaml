@@ -1,0 +1,87 @@
+id: acqua-di-parma-bergamotto-la-spugnatura-edp
+house: acqua-di-parma
+name: "Bergamotto la Spugnatura"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - adp_bergamotto_la_spugnatura_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamotto \"Spugnato\" DOP"
+    status: verified
+    sources:
+    - adp_bergamotto_la_spugnatura_edp
+  - note: "mandarin"
+    status: verified
+    sources:
+    - adp_bergamotto_la_spugnatura_edp
+  - note: "bitter orange"
+    status: verified
+    sources:
+    - adp_bergamotto_la_spugnatura_edp
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - adp_bergamotto_la_spugnatura_edp
+  heart:
+  - note: "geranium"
+    status: verified
+    sources:
+    - adp_bergamotto_la_spugnatura_edp
+  - note: "galbanum"
+    status: verified
+    sources:
+    - adp_bergamotto_la_spugnatura_edp
+  base:
+  - note: "cedar"
+    display: "Cedrwood"
+    status: verified
+    sources:
+    - adp_bergamotto_la_spugnatura_edp
+  - note: "vetiver"
+    status: verified
+    sources:
+    - adp_bergamotto_la_spugnatura_edp
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  adp_bergamotto_la_spugnatura_edp:
+    kind: official
+    title: "Bergamotto la Spugnatura Eau de Parfum - Acqua di Parma (UK)"
+    url: https://www.acquadiparma.com/en/gb/bergamotto-la-spugnatura%20/BERGAMOTTOLASPUGNATURAEDP.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's UK product page (acquadiparma.com/en/gb). The page labels top, heart and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page names no perfumer; press was not searched, so perfumer is not_verified."
+- "House page presents it as a limited edition (La Caletta summer collection, designer Laura Gonzalez); it was live on the listing on 2026-12-22."

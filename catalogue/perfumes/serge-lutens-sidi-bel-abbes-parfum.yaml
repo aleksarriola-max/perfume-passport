@@ -1,0 +1,67 @@
+id: serge-lutens-sidi-bel-abbes-parfum
+house: serge-lutens
+name: "Sidi Bel-Abbès"
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+    - sl
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: "tobacco"
+      display: "Tobacco Accord"
+      status: verified
+      sources:
+        - sl
+    - note: "leather"
+      display: "Leather of Russia Accord"
+      status: verified
+      sources:
+        - sl
+    - note: "honey"
+      display: "Honey Accord"
+      status: verified
+      sources:
+        - sl
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - formal
+  status: editorial
+tags:
+  value:
+    - warm
+    - dark
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl:
+    kind: official
+    title: "Sidi Bel-Abbès - Serge Lutens (official site)"
+    url: https://sergelutens.com/products/sidi-bel-abbes-eau-de-parfums
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and notes come from the house product page (sergelutens.com) only. Notes are the materials the house names in its own description, unlayered (no layers on the page). The ingredient list was ignored. Launch year and perfumer are not stated on the page, and only house pages were used, so both are not_verified."
+  - "Draft: the house names 3 note(s), below the 4-note minimum."
+  - "The house labels this line Prestige; the page lists these three notes."

@@ -1,0 +1,68 @@
+id: serge-lutens-fleurs-doranger-edp
+house: serge-lutens
+name: "Fleurs d'oranger"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+    - sl
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+    - note: "orange blossom"
+      display: "Bitter Orange Blossom"
+      status: verified
+      sources:
+        - sl
+    - note: "jasmine"
+      display: "Egyptian Jasmine"
+      status: verified
+      sources:
+        - sl
+    - note: "rose"
+      status: verified
+      sources:
+        - sl
+    - note: "civet"
+      status: verified
+      sources:
+        - sl
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - summer
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - bright
+    - elegant
+    - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl:
+    kind: official
+    title: "Fleurs d'oranger - Serge Lutens (official site)"
+    url: https://sergelutens.com/products/fleurs-d-oranger-eau-de-parfum-spray
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and notes come from the house product page (sergelutens.com) only. Notes are the materials the house names in its own description, unlayered (no layers on the page). The ingredient list was ignored. Launch year and perfumer are not stated on the page, and only house pages were used, so both are not_verified."

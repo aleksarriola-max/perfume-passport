@@ -1,0 +1,65 @@
+id: escentric-molecules-molecule-01-clary-sage-edt
+house: escentric-molecules
+name: "Molecule 01 + Clary Sage"
+live: false
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - em_faq
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "iso e super"
+    status: verified
+    sources:
+    - em_molecule_01_clary_sage
+  - note: "clary sage"
+    status: verified
+    sources:
+    - em_molecule_01_clary_sage
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "clean"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  em_molecule_01_clary_sage:
+    kind: official
+    title: "Molecule 01 + Clary Sage - Escentric Molecules (US)"
+    url: https://www.escentric.com/en-us/products/molecule-01-clary-sage
+    accessed: '2026-12-22'
+  em_faq:
+    kind: official
+    title: "FAQs - Escentric Molecules (US)"
+    url: https://www.escentric.com/en-us/pages/faqs
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration comes from the house FAQ, which says all its fragrances are Eau de Toilette except Escentric 02 Extrait de Parfum. Notes come from the house product page (escentric.com, US)."
+- "Launch year is not stated on the product page, so it is not_verified."
+- "This product page does not name a perfumer, so it is not_verified (the About page says Geza Schoen creates the house's scents, but not per fragrance)."
+- "O-001 (single-molecule perfumes) is still open. Molecule + fragrances add one natural ingredient to Molecule 01; the two-item list is the house's own description (Iso E Super plus the named natural). Draft: fewer than 4 notes."
