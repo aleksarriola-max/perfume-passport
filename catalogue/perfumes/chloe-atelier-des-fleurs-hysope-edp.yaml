@@ -1,6 +1,6 @@
-id: chloe-atelier-des-fleurs-cedrus-edp
+id: chloe-atelier-des-fleurs-hysope-edp
 house: chloe
-name: Atelier des Fleurs Cedrus
+name: Atelier des Fleurs Hysope
 live: false
 concentration:
   value: Eau de Parfum
@@ -10,20 +10,29 @@ concentration:
 launch_year:
   status: not_verified
 perfumer:
-  value: Quentin Bisch
+  value: Mylène Alran
   status: verified
   sources:
   - chloe_page
 notes:
   basis: unlayered
   unlayered:
+  - note: hyssop
+    status: verified
+    sources:
+    - chloe_page
+  - note: rose
+    display: Rose Water
+    status: verified
+    sources:
+    - chloe_page
 family:
-  value: Woody
+  value: Citrus
   status: editorial
 seasons:
   value:
-  - autumn
   - spring
+  - summer
   status: editorial
 occasions:
   value:
@@ -32,8 +41,8 @@ occasions:
   status: editorial
 tags:
   value:
-  - soft
-  - warm
+  - fresh
+  - clean
   status: editorial
 longevity:
   status: not_reported
@@ -44,11 +53,11 @@ image:
 sources:
   chloe_page:
     kind: official
-    title: Atelier des Fleurs Cedrus Eau de Parfum — Chloé (UK)
-    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50217706.html
+    title: Atelier des Fleurs Hysope Eau de Parfum — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50217712.html
     accessed: '2026-12-22'
 review_notes:
 - "Editorial values are a curator draft for Aleks to overwrite."
 - "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."
-- 'The page names no material: it says ''tender, woody and musky notes'' only, which is generic, so no notes are recorded.'
-- 'Draft: only 0 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'
+- The page also mentions a 'citrusy accord', which is generic and not recorded.
+- 'Draft: only 2 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'

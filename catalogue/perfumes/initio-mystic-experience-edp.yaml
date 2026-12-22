@@ -79,3 +79,15 @@ review_notes:
 - Launch year and perfumer are not stated by the house and no press was searched,
   so both are not_verified.
 - '''Amber woods'' in the description is generic and not used.'
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#17171a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#dcdde0"
+  accent: "#c9c9cc"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c8aeb0"
+  source: "initio_page"

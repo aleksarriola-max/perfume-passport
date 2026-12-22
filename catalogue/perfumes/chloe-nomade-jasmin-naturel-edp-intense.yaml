@@ -1,0 +1,82 @@
+id: chloe-nomade-jasmin-naturel-edp-intense
+house: chloe
+name: Nomade Jasmin Naturel
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - chloe_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Caroline Dumur
+  status: verified
+  sources:
+  - chloe_page
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    status: verified
+    sources:
+    - chloe_page
+  - note: dates
+    display: Date Accord
+    status: verified
+    sources:
+    - chloe_page
+  - note: pear
+    display: Pear Accord
+    status: verified
+    sources:
+    - chloe_page
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - chloe_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - chloe_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - chloe_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_page:
+    kind: official
+    title: Chloé Nomade Jasmin Naturel Eau de Parfum Intense — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50153395.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."
+- The page's own Top/Heart/Base labels put vanilla and sandalwood in the heart and patchouli in the base, while its prose puts vanilla and sandalwood in the base. Layers follow the labelled list (published); a reviewer may want to check.

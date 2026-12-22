@@ -81,3 +81,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration and notes come from the house's own product page (narcisorodriguezparfums.com, English). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - Layers from the house's opens/heart/base text. 'Soft wood notes' and 'abstract florals' are generic and dropped.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4d4c8"
+  opaque: true
+  cap: "block"
+  cap_colour: "#f2c4b0"
+  accent: "#f2c4b0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f4d4c8"
+  source: "nr_page"

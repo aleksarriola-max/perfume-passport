@@ -96,3 +96,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration and notes come from the house's own product page (narcisorodriguezparfums.com, English). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - The cedar duo's position in the text is unclear, so notes are unlayered. 'Clean accord' and 'white flowers' are generic and dropped.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f0ecdc"
+  opaque: true
+  cap: "block"
+  cap_colour: "#eee8d6"
+  accent: "#eee8d6"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f0ecdc"
+  source: "nr_page"

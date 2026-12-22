@@ -1,26 +1,33 @@
-id: chloe-nomade-edt
+id: chloe-atelier-des-fleurs-neroli-edp
 house: chloe
-name: Nomade
+name: Atelier des Fleurs Neroli
 live: false
 concentration:
-  value: Eau de Toilette
+  value: Eau de Parfum
   status: verified
   sources:
   - chloe_page
 launch_year:
   status: not_verified
 perfumer:
-  status: not_verified
+  value: Sidonie Lancesseur
+  status: verified
+  sources:
+  - chloe_page
 notes:
   basis: unlayered
   unlayered:
+  - note: neroli
+    status: verified
+    sources:
+    - chloe_page
 family:
-  value: Chypre
+  value: Citrus
   status: editorial
 seasons:
   value:
   - spring
-  - autumn
+  - summer
   status: editorial
 occasions:
   value:
@@ -30,6 +37,7 @@ occasions:
 tags:
   value:
   - fresh
+  - bright
   - soft
   status: editorial
 longevity:
@@ -41,11 +49,11 @@ image:
 sources:
   chloe_page:
     kind: official
-    title: Chloé Nomade Eau de Toilette — Chloé (UK)
-    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-toilette/CHCA64500011.html
+    title: Atelier des Fleurs Neroli Eau de Parfum — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50217700.html
     accessed: '2026-12-22'
 review_notes:
 - "Editorial values are a curator draft for Aleks to overwrite."
 - "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."
-- 'The current house page has only a title and price: no description, notes or perfumer, so nothing beyond the concentration is verified. Family/tags are guesses from the Nomade line and should be overwritten.'
-- 'Draft: only 0 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'
+- Orange blossoms are mentioned only as the Seville memory behind the scent, so only neroli is recorded.
+- 'Draft: only 1 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'

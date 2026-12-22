@@ -86,3 +86,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration and notes come from the house's own product page (narcisorodriguezparfums.com, English). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - Layers from the house's text. The notes box repeats the plain For Her EDP list (rose, patchouli) that the text does not mention, so those are left out. 'White flowers' is generic and dropped.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#a01030"
+  juice: "#a8102c"
+  cap: "block"
+  cap_colour: "#b01a3a"
+  accent: "#1a1a1a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#a8102c"
+  source: "nr_page"

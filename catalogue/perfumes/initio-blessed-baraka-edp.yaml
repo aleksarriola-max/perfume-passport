@@ -79,3 +79,15 @@ review_notes:
   so both are not_verified.
 - '''White Flowers'' in the main-notes line is a generic family word, not a named
   material, so it is dropped; with it out the page names exactly 4 materials.'
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#17171a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#dcdde0"
+  accent: "#c9c9cc"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c8aeb0"
+  source: "initio_page"

@@ -1,0 +1,78 @@
+id: chloe-atelier-des-fleurs-orchidee-de-minuit-edp
+house: chloe
+name: Atelier des Fleurs Orchidée de Minuit
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chloe_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathieu Nardin and Cécile Matton
+  status: verified
+  sources:
+  - chloe_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orchid
+    status: verified
+    sources:
+    - chloe_page
+  - note: rum
+    status: verified
+    sources:
+    - chloe_page
+  - note: jasmine
+    status: verified
+    sources:
+    - chloe_page
+  - note: benzoin
+    status: verified
+    sources:
+    - chloe_page
+  - note: patchouli
+    status: verified
+    sources:
+    - chloe_page
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - chloe_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_page:
+    kind: official
+    title: Atelier des Fleurs Orchidée de Minuit Eau de Parfum — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50195366.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."

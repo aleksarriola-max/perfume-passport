@@ -101,3 +101,15 @@ review_notes:
   so both are not_verified.
 - The page itself calls it an Eau de Parfum (Black Gold Project collection). 'Precious
   woods' is generic and dropped.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#17171a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b96a"
+  source: "initio_page"

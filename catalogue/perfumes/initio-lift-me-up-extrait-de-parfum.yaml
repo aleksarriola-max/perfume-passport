@@ -89,3 +89,15 @@ review_notes:
 - Launch year and perfumer are not stated by the house and no press was searched,
   so both are not_verified.
 - The house sells the same name in a festive set; this passport is the 90 ml bottle.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f4f2ee"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1c1c1e"
+  accent: "#e0a58c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e0a58c"
+  source: "initio_page"

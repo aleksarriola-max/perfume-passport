@@ -82,3 +82,15 @@ review_notes:
 - Launch year and perfumer are not stated by the house and no press was searched,
   so both are not_verified.
 - Sold singly and as a layering set; this is the single 90 ml bottle.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#3a2748"
+  opaque: true
+  cap: "block"
+  cap_colour: "#e0c070"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b96a"
+  source: "initio_page"

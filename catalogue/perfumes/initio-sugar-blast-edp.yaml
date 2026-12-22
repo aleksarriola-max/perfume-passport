@@ -93,3 +93,15 @@ review_notes:
 - Launch year and perfumer are not stated by the house and no press was searched,
   so both are not_verified.
 - No notes were dropped.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#1f2230"
+  opaque: true
+  cap: "block"
+  cap_colour: "#2a2b2e"
+  accent: "#8a8f96"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#8f94a8"
+  source: "initio_page"

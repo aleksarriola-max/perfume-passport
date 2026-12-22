@@ -1,0 +1,79 @@
+id: chloe-rose-tangerine-edt
+house: chloe
+name: Rose Tangerine
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - chloe_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Sidonie Lancesseur and Michel Almairac
+  status: verified
+  sources:
+  - chloe_page
+notes:
+  basis: published
+  top:
+  - note: tangerine
+    display: Tangerine Essence
+    status: verified
+    sources:
+    - chloe_page
+  heart:
+  - note: rose
+    display: White Rose
+    status: verified
+    sources:
+    - chloe_page
+  - note: blackcurrant
+    display: Blackcurrant Absolute
+    status: verified
+    sources:
+    - chloe_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - chloe_page
+  - note: amber
+    status: verified
+    sources:
+    - chloe_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_page:
+    kind: official
+    title: Chloé Rose Tangerine Eau de Toilette — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50089433.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."
