@@ -1,0 +1,91 @@
+id: maison-crivelli-patchouli-magnetik-extrait-de-parfum
+house: maison-crivelli
+name: Patchouli Magnetik
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gardenia
+    display: Gardenia Accord
+    status: verified
+    sources:
+    - h
+  - note: peach
+    display: White Peach Accord
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Patchouli Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    display: Sandalwood Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    display: Benzoin Absolute
+    status: verified
+    sources:
+    - h
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Patchouli Magnetik extrait de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/patchouli-magnetik
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Extrait de parfum'.
+- Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
+- '''White peach accord'' mapped to peach.'
+- Launch year is not stated on the page and no press was searched, so it is not verified.

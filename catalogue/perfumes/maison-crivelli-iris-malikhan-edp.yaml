@@ -1,0 +1,100 @@
+id: maison-crivelli-iris-malikhan-edp
+house: maison-crivelli
+name: Iris Malikhân
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Marc Zini
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cypress
+    display: Cypress Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: mastic
+    display: Lentisque Essential Oil
+    status: verified
+    sources:
+    - h
+  - note: galbanum
+    display: Galbanum Absolute
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - h
+  - note: mimosa
+    display: Mimosa Absolute
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Iris Malikhân eau de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/iris-malikhan
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Eau de parfum'.
+- Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
+- '''Lentisque essential oil'' is read as mastic (the lentisk tree, Pistacia lentiscus); that is a translation by the curator, worth a check.'
+- '''Orris'' mapped to iris.'
+- Launch year is not stated on the page and no press was searched, so it is not verified.

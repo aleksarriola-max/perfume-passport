@@ -100,3 +100,15 @@ review_notes:
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Age.'
 - 'Page wording read as the same material: Andalwood -> sandalwood.'
 - The page lists the gender as Women although the name says Man; the gender is not stored.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#7a3c14"
+  opaque: true
+  cap: "block"
+  cap_colour: "#a8692a"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#7a3c14"
+  source: "h"

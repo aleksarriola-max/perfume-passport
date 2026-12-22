@@ -1,0 +1,117 @@
+id: swiss-arabian-shaghaf-oud-ahmar-perfume-oil
+house: swiss-arabian
+name: "Shaghaf Oud Ahmar"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - sa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - sa_page
+  - note: "iris"
+    status: verified
+    sources:
+    - sa_page
+  - note: "freesia"
+    status: verified
+    sources:
+    - sa_page
+  - note: "melon"
+    status: verified
+    sources:
+    - sa_page
+  - note: "peach"
+    status: verified
+    sources:
+    - sa_page
+  heart:
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+    - sa_page
+  - note: "amber"
+    status: verified
+    sources:
+    - sa_page
+  - note: "apple"
+    status: verified
+    sources:
+    - sa_page
+  - note: "rose"
+    status: verified
+    sources:
+    - sa_page
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - sa_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - sa_page
+  - note: "amber"
+    status: verified
+    sources:
+    - sa_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - sa_page
+  - note: "musk"
+    display: "Powdery Musk"
+    status: verified
+    sources:
+    - sa_page
+  - note: "oud"
+    status: verified
+    sources:
+    - sa_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sa_page:
+    kind: official
+    title: "Shaghaf Oud Ahmar - Swiss Arabian (global site)"
+    url: https://swissarabian.com/products/shaghaf-oud-ahmar-cpo
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page (swissarabian.com, global store). The page's notes block is labelled Top, Middle and Base, so layers are published."
+- "The page's Perfumer field is empty and no press was searched, so perfumer and launch year are not_verified."
+- "The page's own Fragrance Family line reads: Ambery, Woody, Gourmand. The editorial family, seasons, occasions and tags are curator drafts, not house claims."
+- "Concentration: the product title ends in 'CPO' and the page does not spell it out. Read as concentrated perfume oil because the house's Shaghaf Oud Azraq CPO page calls itself a 'perfume oil' and the house has a 'Concentrated Perfume Oils' collection. Reviewer to confirm."

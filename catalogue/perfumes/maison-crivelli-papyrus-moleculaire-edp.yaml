@@ -1,0 +1,61 @@
+id: maison-crivelli-papyrus-moleculaire-edp
+house: maison-crivelli
+name: Papyrus Moléculaire
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: papyrus
+    status: verified
+    sources:
+    - h
+  - note: tobacco
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Papyrus Moléculaire eau de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/papyrus-moleculaire
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Eau de parfum'.
+- 'Draft: the page has no raw-materials list. Only papyrus and tobacco are named in the description. The ingredients (INCI) list is not a note claim and was ignored.'
+- The page names no creator, so the perfumer is not verified.
+- Launch year is not stated on the page and no press was searched, so it is not verified.
+- 'Draft: fewer than 4 house-named notes.'

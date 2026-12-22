@@ -1,0 +1,111 @@
+id: maison-crivelli-cuir-infrarouge-extrait-de-parfum
+house: maison-crivelli
+name: Cuir Infrarouge
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jordi Fernandez
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Bergamot Oil from Italy
+    status: verified
+    sources:
+    - h
+  - note: cinnamon
+    display: Cinnamon from Laos
+    status: verified
+    sources:
+    - h
+  - note: raspberry
+    display: Raspberry Accord
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood Atlas
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Orris from Morocco
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    display: Osmanthus from China
+    status: verified
+    sources:
+    - h
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - h
+  - note: oud
+    display: Oud Accord
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Patchouli from Indonesia
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla CO2 from Madagascar
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    display: Tonka Bean from Venezuela
+    status: verified
+    sources:
+    - h
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - sweet
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cuir Infrarouge extrait de parfum | Maison Crivelli
+    url: https://maisoncrivelli.us/products/cuir-infrarouge
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and creator credit come from the house's current product page (maisoncrivelli.us, the site's US version). The page labels the concentration 'Extrait de parfum'.
+- Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
+- '''Orris'' mapped to iris.'
+- Launch year is not stated on the page and no press was searched, so it is not verified.

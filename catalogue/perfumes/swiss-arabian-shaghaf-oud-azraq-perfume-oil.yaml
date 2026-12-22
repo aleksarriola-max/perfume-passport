@@ -1,0 +1,84 @@
+id: swiss-arabian-shaghaf-oud-azraq-perfume-oil
+house: swiss-arabian
+name: "Shaghaf Oud Azraq"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - sa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "honey"
+    status: verified
+    sources:
+    - sa_page
+  - note: "oud"
+    display: "Agarwood"
+    status: verified
+    sources:
+    - sa_page
+  heart:
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - sa_page
+  - note: "amber"
+    status: verified
+    sources:
+    - sa_page
+  - note: "vanilla"
+    display: "Madagascar Vanilla"
+    status: verified
+    sources:
+    - sa_page
+  base:
+  - note: "leather"
+    status: verified
+    sources:
+    - sa_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - sa_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sa_page:
+    kind: official
+    title: "Shaghaf Oud Azraq - Swiss Arabian (global site)"
+    url: https://swissarabian.com/products/shaghaf-oud-azraq-cpo
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page (swissarabian.com, global store). The page's notes block is labelled Top, Middle and Base, so layers are published."
+- "The page's Perfumer field is empty and no press was searched, so perfumer and launch year are not_verified."
+- "The page's own Fragrance Family line reads: Amber, Vanilla, Oud. The editorial family, seasons, occasions and tags are curator drafts, not house claims."
+- "Title ends in 'CPO' and the description calls it a 'perfume oil'; stored as Perfume Oil."

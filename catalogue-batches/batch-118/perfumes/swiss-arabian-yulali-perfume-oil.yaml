@@ -1,0 +1,109 @@
+id: swiss-arabian-yulali-perfume-oil
+house: swiss-arabian
+name: "Yulali"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - sa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - sa_page
+  - note: "tangerine"
+    status: verified
+    sources:
+    - sa_page
+  - note: "apple"
+    status: verified
+    sources:
+    - sa_page
+  - note: "nectarine"
+    status: verified
+    sources:
+    - sa_page
+  heart:
+  - note: "magnolia"
+    status: verified
+    sources:
+    - sa_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - sa_page
+  - note: "freesia"
+    status: verified
+    sources:
+    - sa_page
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - sa_page
+  - note: "gardenia"
+    status: verified
+    sources:
+    - sa_page
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - sa_page
+  - note: "musk"
+    status: verified
+    sources:
+    - sa_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - sa_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - sa_page
+  - note: "amber"
+    status: verified
+    sources:
+    - sa_page
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sa_page:
+    kind: official
+    title: "Yulali - Swiss Arabian (global site)"
+    url: https://swissarabian.com/products/yulali
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page (swissarabian.com, global store). The page's notes block is labelled Top, Middle and Base, so layers are published."
+- "The page's Perfumer field is empty and no press was searched, so perfumer and launch year are not_verified."
+- "The page's own Fragrance Family line reads: Citrus, Floral, Fruity. The editorial family, seasons, occasions and tags are curator drafts, not house claims."

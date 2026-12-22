@@ -1,0 +1,92 @@
+id: swiss-arabian-rose-malaki-perfume-oil
+house: swiss-arabian
+name: "Rose Malaki"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - sa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - sa_page
+  - note: "ginger"
+    status: verified
+    sources:
+    - sa_page
+  - note: "raspberry"
+    status: verified
+    sources:
+    - sa_page
+  - note: "rose"
+    status: verified
+    sources:
+    - sa_page
+  heart:
+  - note: "rose"
+    display: "Turkish Rose"
+    status: verified
+    sources:
+    - sa_page
+  - note: "geranium"
+    status: verified
+    sources:
+    - sa_page
+  base:
+  - note: "rose"
+    status: verified
+    sources:
+    - sa_page
+  - note: "geranium"
+    status: verified
+    sources:
+    - sa_page
+  - note: "patchouli"
+    display: "Indonesian Patchouli"
+    status: verified
+    sources:
+    - sa_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sa_page:
+    kind: official
+    title: "Rose Malaki - Swiss Arabian (global site)"
+    url: https://swissarabian.com/products/rose-malaki
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page (swissarabian.com, global store). The page's notes block is labelled Top, Middle and Base, so layers are published."
+- "The page's Perfumer field is empty and no press was searched, so perfumer and launch year are not_verified."
+- "The page's own Fragrance Family line reads: Rose, Oud, Woody. The editorial family, seasons, occasions and tags are curator drafts, not house claims."
+- "Generic or unnamed items on the page were not kept as notes: Resins."

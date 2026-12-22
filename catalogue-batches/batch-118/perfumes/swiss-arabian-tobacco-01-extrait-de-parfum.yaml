@@ -1,0 +1,115 @@
+id: swiss-arabian-tobacco-01-extrait-de-parfum
+house: swiss-arabian
+name: "Tobacco 01"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - sa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "plum"
+    status: verified
+    sources:
+    - sa_page
+  - note: "apple"
+    status: verified
+    sources:
+    - sa_page
+  - note: "cumin"
+    status: verified
+    sources:
+    - sa_page
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - sa_page
+  - note: "licorice"
+    display: "Liquorice"
+    status: verified
+    sources:
+    - sa_page
+  heart:
+  - note: "labdanum"
+    status: verified
+    sources:
+    - sa_page
+  - note: "amber"
+    status: verified
+    sources:
+    - sa_page
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - sa_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - sa_page
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - sa_page
+  - note: "cashmere"
+    status: verified
+    sources:
+    - sa_page
+  - note: "honey"
+    status: verified
+    sources:
+    - sa_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - sa_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - sa_page
+  - note: "tobacco"
+    status: verified
+    sources:
+    - sa_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sa_page:
+    kind: official
+    title: "Tobacco 01 - Swiss Arabian (global site)"
+    url: https://swissarabian.com/products/tobacco-01
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page (swissarabian.com, global store). The page's notes block is labelled Top, Middle and Base, so layers are published."
+- "The page's Perfumer field is empty and no press was searched, so perfumer and launch year are not_verified."
+- "The page's own Fragrance Family line reads: Oriental, Woody. The editorial family, seasons, occasions and tags are curator drafts, not house claims."

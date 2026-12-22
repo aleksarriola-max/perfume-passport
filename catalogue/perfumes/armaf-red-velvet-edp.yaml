@@ -82,3 +82,14 @@ review_notes:
   Slice.'
 - 'Page wording read as the same material: Lemon Oil -> lemon; Straberry -> strawberry; Vanilla Bean ->
   vanilla.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#c8202a"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#c8202a"
+  accent: "#f3ecdd"
+  label: "none"
+  label_size: "small"
+  source: "h"
