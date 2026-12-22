@@ -107,3 +107,15 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2018'). Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Citruses, Woodsy Notes.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#15130f"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d9b160"
+  accent: "#d9b160"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e0a86a"
+  source: "lattafa_ejaazi_us"

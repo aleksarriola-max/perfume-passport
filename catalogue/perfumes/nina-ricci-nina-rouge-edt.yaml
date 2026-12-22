@@ -77,3 +77,15 @@ review_notes:
   published. Note wording is the house's; display keeps its names where they differ from the catalogue note.
 - No perfumer is named on the page and no press was searched, so perfumer is not_verified.
 - Launch year is not stated on the page and no press was searched, so it is not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#b3141f"
+  opaque: true
+  cap: "sphere"
+  cap_colour: "#b3141f"
+  accent: "#f2f2f2"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#efe8e8"
+  source: "nr_page"

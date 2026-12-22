@@ -70,3 +70,15 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Stored as one unlayered list (house gave fewer than 4 usable named notes, or no separate layers: D-011).'
 - 'Generic words on the page dropped as not notes: Citrus, Spices, Woody Notes.'
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#d9b45a"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#d9b45a"
+  accent: "#8e1a1a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e3c47a"
+  source: "lattafa_emeer_1_us"
