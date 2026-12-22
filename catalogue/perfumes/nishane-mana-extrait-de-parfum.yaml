@@ -1,0 +1,92 @@
+id: nishane-mana-extrait-de-parfum
+house: nishane
+name: Mana
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_mana
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - nishane_mana
+  - note: geranium
+    status: verified
+    sources:
+    - nishane_mana
+  - note: saffron
+    status: verified
+    sources:
+    - nishane_mana
+  heart:
+  - note: castoreum
+    status: verified
+    sources:
+    - nishane_mana
+  - note: oud
+    status: verified
+    sources:
+    - nishane_mana
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - nishane_mana
+  base:
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - nishane_mana
+  - note: labdanum
+    status: verified
+    sources:
+    - nishane_mana
+  - note: patchouli
+    status: verified
+    sources:
+    - nishane_mana
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_mana:
+    kind: official
+    title: Mana - Extrait de Parfum - NISHANE (house product page)
+    url: https://nishane.com/product/mana/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on nishane.com (euro store); the page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue
+  vocabulary with the house wording in display.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

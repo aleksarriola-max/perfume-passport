@@ -1,0 +1,51 @@
+id: chloe-nomade-edt
+house: chloe
+name: Nomade
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - chloe_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_page:
+    kind: official
+    title: Chloé Nomade Eau de Toilette — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-toilette/CHCA64500011.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."
+- 'The current house page has only a title and price: no description, notes or perfumer, so nothing beyond the concentration is verified. Family/tags are guesses from the Nomade line and should be overwritten.'
+- 'Draft: only 0 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'

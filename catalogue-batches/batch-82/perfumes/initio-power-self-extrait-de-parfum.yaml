@@ -1,0 +1,98 @@
+id: initio-power-self-extrait-de-parfum
+house: initio
+name: Power Self
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - initio_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: osmanthus
+    status: verified
+    sources:
+    - initio_page
+    - initio_list
+  - note: rose
+    display: White Rose
+    status: verified
+    sources:
+    - initio_page
+    - initio_list
+  - note: magnolia
+    status: verified
+    sources:
+    - initio_page
+    - initio_list
+  - note: pink pepper
+    status: verified
+    sources:
+    - initio_page
+    - initio_list
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - initio_page
+    - initio_list
+  - note: musk
+    status: verified
+    sources:
+    - initio_page
+    - initio_list
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - initio_page
+    - initio_list
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  initio_page:
+    kind: official
+    title: Power Self - Initio Parfums Privés (EU site)
+    url: https://initioparfums.com/products/power-self
+    accessed: '2026-12-22'
+  initio_list:
+    kind: official
+    title: Fragrances collection - Initio Parfums Privés (EU site)
+    url: https://initioparfums.com/collections/fragrances?page=2
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's Fragrances collection listing (the product
+  page text does not show it). Notes come from the 'Main notes' line on the product
+  page; the house gives no top/heart/base layers, so the list is unlayered.
+- Launch year and perfumer are not stated by the house and no press was searched,
+  so both are not_verified.
+- '''White Flowers'' is generic and dropped.'

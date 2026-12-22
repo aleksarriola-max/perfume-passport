@@ -1,0 +1,85 @@
+id: chloe-rose-naturelle-edp-intense
+house: chloe
+name: Rose Naturelle
+live: true
+concentration:
+  value: Eau de Parfum Intense
+  status: verified
+  sources:
+  - chloe_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Alexis Dadier
+  status: verified
+  sources:
+  - chloe_page
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Essence
+    status: verified
+    sources:
+    - chloe_page
+  - note: neroli
+    display: Neroli Essence
+    status: verified
+    sources:
+    - chloe_page
+  heart:
+  - note: rose
+    display: Organic Rose Essence
+    status: verified
+    sources:
+    - chloe_page
+  - note: oak
+    display: Oak Wood Essence
+    status: verified
+    sources:
+    - chloe_page
+  base:
+  - note: cedar
+    display: Cedar Essence
+    status: verified
+    sources:
+    - chloe_page
+  - note: sandalwood
+    display: Sandalwood Essence
+    status: verified
+    sources:
+    - chloe_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_page:
+    kind: official
+    title: Chloé Rose Naturelle Eau de Parfum Intense — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50133815.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."

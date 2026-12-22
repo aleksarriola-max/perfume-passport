@@ -1,0 +1,92 @@
+id: nishane-hold-me-closer-extrait-de-parfum
+house: nishane
+name: Hold Me Closer
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_hold_me_closer
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: angelica
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+  - note: pear
+    display: Pear Liqueur
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+  - note: pink pepper
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+  heart:
+  - note: chamomile
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+  - note: earth
+    display: Earth CO2
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+  - note: hawthorn
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+  base:
+  - note: papyrus
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+  - note: tonka bean
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+  - note: warm skin
+    status: verified
+    sources:
+    - nishane_hold_me_closer
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_hold_me_closer:
+    kind: official
+    title: Hold Me Closer - Extrait de Parfum - NISHANE (house product page)
+    url: https://nishane.com/product/hold-me-closer/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on nishane.com (euro store); the page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue
+  vocabulary with the house wording in display.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The description also names nutmeg in prose, but the Olfactive Notes list (used here) does not; nutmeg is not added.

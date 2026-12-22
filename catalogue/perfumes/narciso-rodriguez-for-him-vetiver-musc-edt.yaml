@@ -1,0 +1,99 @@
+id: narciso-rodriguez-for-him-vetiver-musc-edt
+house: narciso-rodriguez
+name: For Him Vetiver Musc
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - nr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: cardamom
+    display: Green Cardamom Pods
+    status: verified
+    sources:
+    - nr_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - nr_page
+  - note: cypress
+    display: Cypress Essential Oil
+    status: verified
+    sources:
+    - nr_page
+  heart:
+  - note: musk
+    display: Signature Musc
+    status: verified
+    sources:
+    - nr_page
+  - note: geranium
+    display: Geranium Bourbon
+    status: verified
+    sources:
+    - nr_page
+  - note: lavandin
+    status: verified
+    sources:
+    - nr_page
+  - note: red algae
+    display: Red Seaweed Essence
+    status: verified
+    sources:
+    - nr_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nr_page
+  - note: patchouli
+    status: verified
+    sources:
+    - nr_page
+  - note: vetiver
+    status: verified
+    sources:
+    - nr_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nr_page:
+    kind: official
+    title: For Him Vetiver Musc Eau de Toilette - Narciso Rodriguez Parfums
+    url: https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-for-him-vetiver-musc/for-him-vetiver-musc.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (narcisorodriguezparfums.com, English). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+- Layers from the house's opens/heart/base text. Red seaweed is mapped to the existing 'red algae' note.

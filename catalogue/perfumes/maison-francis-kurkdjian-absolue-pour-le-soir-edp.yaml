@@ -1,0 +1,81 @@
+id: maison-francis-kurkdjian-absolue-pour-le-soir-edp
+house: maison-francis-kurkdjian
+name: Absolue Pour le Soir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_absolue_pour_le_soir_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Rose-Honey accord
+    status: verified
+    sources:
+    - mfk_absolue_pour_le_soir_edp
+  - note: honey
+    display: Rose-Honey accord
+    status: verified
+    sources:
+    - mfk_absolue_pour_le_soir_edp
+  - note: amber
+    display: Vanilla Amber Accord
+    status: verified
+    sources:
+    - mfk_absolue_pour_le_soir_edp
+  - note: vanilla
+    display: Vanilla Amber Accord
+    status: verified
+    sources:
+    - mfk_absolue_pour_le_soir_edp
+  - note: labdanum
+    display: Ciste Labdanum
+    status: verified
+    sources:
+    - mfk_absolue_pour_le_soir_edp
+  - note: cumin
+    display: Cumin oil
+    status: verified
+    sources:
+    - mfk_absolue_pour_le_soir_edp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_absolue_pour_le_soir_edp:
+    kind: official
+    title: Absolue Pour le Soir Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/absolue-pour-le-soir-eau-de-parfum-RA120721.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.
+- Where the house writes an accord that names materials (e.g. vanilla amber, rose-honey, leathery amber), each material is its own note with the accord wording in display.

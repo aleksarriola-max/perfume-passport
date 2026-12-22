@@ -1,0 +1,74 @@
+id: maison-francis-kurkdjian-amyris-femme-extrait-de-parfum
+house: maison-francis-kurkdjian
+name: Amyris femme
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - mfk_amyris_femme_extrait_de_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - mfk_amyris_femme_extrait_de_parfum
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Grandiflorum Jasmine
+    status: verified
+    sources:
+    - mfk_amyris_femme_extrait_de_parfum
+  - note: pear
+    status: verified
+    sources:
+    - mfk_amyris_femme_extrait_de_parfum
+  - note: amyris
+    status: verified
+    sources:
+    - mfk_amyris_femme_extrait_de_parfum
+  - note: mandarin blossom
+    status: verified
+    sources:
+    - mfk_amyris_femme_extrait_de_parfum
+  - note: iris
+    status: verified
+    sources:
+    - mfk_amyris_femme_extrait_de_parfum
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_amyris_femme_extrait_de_parfum:
+    kind: official
+    title: Amyris femme Extrait de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/amyris-femme-extrait-de-parfum-RA141322.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The perfumer is named in the page's own description.

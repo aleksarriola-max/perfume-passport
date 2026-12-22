@@ -1,0 +1,73 @@
+id: azzaro-forever-wanted-elixir
+house: azzaro
+name: "Forever Wanted"
+live: false
+concentration:
+  value: "Elixir"
+  status: verified
+  sources:
+  - az_prod
+  - az_line
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "raspberry"
+    display: "Raspberry Extract"
+    status: verified
+    sources:
+    - az_line
+  - note: "cardamom"
+    display: "Cardamom Heart"
+    status: verified
+    sources:
+    - az_line
+  - note: "leather"
+    display: "Leather Accord"
+    status: verified
+    sources:
+    - az_line
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  az_prod:
+    kind: official
+    title: "Azzaro Forever Wanted Elixir product page - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-forever-wanted-elixir/eau-de-parfum
+    accessed: '2026-12-22'
+  az_line:
+    kind: official
+    title: "Azzaro Forever Wanted - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-forever-wanted-elixir
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own page (azzaro.com, EN). Launch year and perfumer are not stated on the pages and no press was searched, so both are not_verified."
+- "Concentration: the house names the product 'Forever Wanted Elixir' and calls it an extreme concentration, so Elixir (D-020). The product modal heading, however, reads 'Eau de toilette - FOREVER WANTED ELIXIR' and the URL ends in eau-de-parfum; the house is inconsistent. Reviewer to confirm."
+- "Three named materials only (raspberry extract, cardamom heart, leather accord), so this is a draft. The house gives no layers."

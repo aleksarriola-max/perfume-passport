@@ -1,0 +1,89 @@
+id: nishane-unutamam-extrait-de-parfum
+house: nishane
+name: Unutamam
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_unutamam
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: juniper
+    status: verified
+    sources:
+    - nishane_unutamam
+  - note: lavender
+    status: verified
+    sources:
+    - nishane_unutamam
+  - note: rosemary
+    status: verified
+    sources:
+    - nishane_unutamam
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - nishane_unutamam
+  - note: oregano
+    status: verified
+    sources:
+    - nishane_unutamam
+  - note: patchouli
+    status: verified
+    sources:
+    - nishane_unutamam
+  base:
+  - note: caramel
+    status: verified
+    sources:
+    - nishane_unutamam
+  - note: castoreum
+    status: verified
+    sources:
+    - nishane_unutamam
+  - note: oakmoss
+    status: verified
+    sources:
+    - nishane_unutamam
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_unutamam:
+    kind: official
+    title: Unutamam - Extrait de Parfum - NISHANE (house product page)
+    url: https://nishane.com/product/unutamam/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on nishane.com (euro store); the page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue
+  vocabulary with the house wording in display.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

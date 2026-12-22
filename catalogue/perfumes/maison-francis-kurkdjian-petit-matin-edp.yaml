@@ -1,0 +1,71 @@
+id: maison-francis-kurkdjian-petit-matin-edp
+house: maison-francis-kurkdjian
+name: Petit Matin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_petit_matin_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: litsea cubeba
+    status: verified
+    sources:
+    - mfk_petit_matin_edp
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - mfk_petit_matin_edp
+  - note: hawthorn
+    status: verified
+    sources:
+    - mfk_petit_matin_edp
+  - note: orange blossom
+    status: verified
+    sources:
+    - mfk_petit_matin_edp
+  - note: lavender
+    status: verified
+    sources:
+    - mfk_petit_matin_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_petit_matin_edp:
+    kind: official
+    title: Petit Matin Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/petit-matin-eau-de-parfum-RA122421.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.

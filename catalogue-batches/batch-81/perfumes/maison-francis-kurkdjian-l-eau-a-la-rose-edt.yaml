@@ -1,0 +1,68 @@
+id: maison-francis-kurkdjian-l-eau-a-la-rose-edt
+house: maison-francis-kurkdjian
+name: L'Eau À la rose
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mfk_l_eau_a_la_rose_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - mfk_l_eau_a_la_rose_edt
+  - note: peony
+    status: verified
+    sources:
+    - mfk_l_eau_a_la_rose_edt
+  - note: rose
+    display: Centifolia Rose / Damascena Rose
+    status: verified
+    sources:
+    - mfk_l_eau_a_la_rose_edt
+  - note: lychee
+    status: verified
+    sources:
+    - mfk_l_eau_a_la_rose_edt
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_l_eau_a_la_rose_edt:
+    kind: official
+    title: L'Eau À la rose Eau de Toilette — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/leau-a-la-rose-eau-de-toilette-RA133021.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.

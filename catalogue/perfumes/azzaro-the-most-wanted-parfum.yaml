@@ -1,0 +1,66 @@
+id: azzaro-the-most-wanted-parfum
+house: azzaro
+name: "The Most Wanted"
+live: false
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - az_prod
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "caramel"
+    display: "Caramel Accord"
+    status: verified
+    sources:
+    - az_home
+  - note: "vanilla"
+    display: "Bourbon Vanilla"
+    status: verified
+    sources:
+    - az_home
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  az_prod:
+    kind: official
+    title: "Azzaro The Most Wanted Parfum product page - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-the-most-wanted/parfum
+    accessed: '2026-12-22'
+  az_home:
+    kind: official
+    title: "Azzaro fragrances home page - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own page (azzaro.com, EN). Launch year and perfumer are not stated on the pages and no press was searched, so both are not_verified."
+- "The house's home-page text names a caramel accord and Bourbon vanilla, plus a generic 'woody accord' and 'spicy cocktail' (not notes). Two named notes, so draft. No layers."

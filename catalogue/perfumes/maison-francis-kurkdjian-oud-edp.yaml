@@ -1,0 +1,70 @@
+id: maison-francis-kurkdjian-oud-edp
+house: maison-francis-kurkdjian
+name: Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_oud_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: patchouli
+    status: verified
+    sources:
+    - mfk_oud_edp
+  - note: saffron
+    status: verified
+    sources:
+    - mfk_oud_edp
+  - note: cedar
+    status: verified
+    sources:
+    - mfk_oud_edp
+  - note: elemi
+    status: verified
+    sources:
+    - mfk_oud_edp
+  - note: oud
+    status: verified
+    sources:
+    - mfk_oud_edp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_oud_edp:
+    kind: official
+    title: Oud Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/oud-eau-de-parfum-RA121221.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.

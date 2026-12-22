@@ -1,0 +1,73 @@
+id: maison-francis-kurkdjian-aqua-celestia-cologne-forte-edp
+house: maison-francis-kurkdjian
+name: Aqua Celestia Cologne forte
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_aqua_celestia_cologne_forte_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mimosa
+    status: verified
+    sources:
+    - mfk_aqua_celestia_cologne_forte_edp
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - mfk_aqua_celestia_cologne_forte_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - mfk_aqua_celestia_cologne_forte_edp
+  - note: blackcurrant
+    display: Blackcurrant buds from Burgundy
+    status: verified
+    sources:
+    - mfk_aqua_celestia_cologne_forte_edp
+  - note: jasmine
+    display: Grandiflorum Jasmine
+    status: verified
+    sources:
+    - mfk_aqua_celestia_cologne_forte_edp
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_aqua_celestia_cologne_forte_edp:
+    kind: official
+    title: Aqua Celestia Cologne forte Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/aqua-celestia-cologne-forte-eau-de-parfum-RA123421.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.

@@ -1,0 +1,58 @@
+id: chloe-atelier-des-fleurs-verbena-edp
+house: chloe
+name: Atelier des Fleurs Verbena
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chloe_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mylène Alran
+  status: verified
+  sources:
+  - chloe_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: verbena
+    status: verified
+    sources:
+    - chloe_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_page:
+    kind: official
+    title: Atelier des Fleurs Verbena Eau de Parfum — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50217707.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."
+- '''Freshness of lemon'' describes the verbena, so lemon is not recorded as a separate note.'
+- 'Draft: only 1 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'

@@ -1,0 +1,74 @@
+id: maison-francis-kurkdjian-aqua-media-cologne-forte-edp
+house: maison-francis-kurkdjian
+name: Aqua Media Cologne forte
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_aqua_media_cologne_forte_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: verbena
+    display: Verbena accord
+    status: verified
+    sources:
+    - mfk_aqua_media_cologne_forte_edp
+  - note: fennel
+    display: Essence of sweet fennel
+    status: verified
+    sources:
+    - mfk_aqua_media_cologne_forte_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - mfk_aqua_media_cologne_forte_edp
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - mfk_aqua_media_cologne_forte_edp
+  - note: hedione
+    status: verified
+    sources:
+    - mfk_aqua_media_cologne_forte_edp
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_aqua_media_cologne_forte_edp:
+    kind: official
+    title: Aqua Media Cologne forte Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/aqua-media-cologne-forte-eau-de-parfum-RA12362.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.
+- Where the house writes an accord that names materials (e.g. vanilla amber, rose-honey, leathery amber), each material is its own note with the accord wording in display.

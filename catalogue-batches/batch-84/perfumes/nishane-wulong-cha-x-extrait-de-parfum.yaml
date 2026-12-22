@@ -1,0 +1,88 @@
+id: nishane-wulong-cha-x-extrait-de-parfum
+house: nishane
+name: Wūlóng Chá X
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_wulong_cha_x
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nishane_wulong_cha_x
+  - note: litsea cubeba
+    status: verified
+    sources:
+    - nishane_wulong_cha_x
+  - note: yuzu
+    status: verified
+    sources:
+    - nishane_wulong_cha_x
+  heart:
+  - note: green tea
+    status: verified
+    sources:
+    - nishane_wulong_cha_x
+  - note: magnolia
+    status: verified
+    sources:
+    - nishane_wulong_cha_x
+  - note: thyme
+    status: verified
+    sources:
+    - nishane_wulong_cha_x
+  base:
+  - note: fig
+    display: Mediterranean Fig
+    status: verified
+    sources:
+    - nishane_wulong_cha_x
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - nishane_wulong_cha_x
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_wulong_cha_x:
+    kind: official
+    title: Wūlóng Chá X - Extrait de Parfum - NISHANE (house product page)
+    url: https://nishane.com/product/wulong-cha-x/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on nishane.com (euro store); the page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue
+  vocabulary with the house wording in display.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

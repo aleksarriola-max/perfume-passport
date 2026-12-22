@@ -1,0 +1,97 @@
+id: narciso-rodriguez-narciso-radiante-edp
+house: narciso-rodriguez
+name: Narciso Radiante
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - nr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: aldehydes
+    display: White Aldehydes
+    status: verified
+    sources:
+    - nr_page
+  - note: lily of the valley
+    display: Lily of the Valley Accord
+    status: verified
+    sources:
+    - nr_page
+  heart:
+  - note: cotton
+    display: Cotton Flower
+    status: verified
+    sources:
+    - nr_page
+  - note: clove
+    display: Clove Blossom Accord
+    status: verified
+    sources:
+    - nr_page
+  - note: orange blossom
+    display: Orange Flower Absolute
+    status: verified
+    sources:
+    - nr_page
+  base:
+  - note: vetiver
+    display: White Vetiver
+    status: verified
+    sources:
+    - nr_page
+  - note: cedar
+    display: Virginian Cedar
+    status: verified
+    sources:
+    - nr_page
+  - note: amber
+    status: verified
+    sources:
+    - nr_page
+  - note: musk
+    display: Clean Airy Musks
+    status: verified
+    sources:
+    - nr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nr_page:
+    kind: official
+    title: Narciso Radiante Eau de Parfum - Narciso Rodriguez Parfums
+    url: https://www.narcisorodriguezparfums.com/en/narciso-rodriguez-narciso/Narciso-Radiante.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (narcisorodriguezparfums.com, English). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+- Layers from the house's opens/heart/base text. Clove blossom is mapped to the existing 'clove' note and cotton flower to 'cotton'.

@@ -1,0 +1,89 @@
+id: nishane-thorns-become-roses-extrait-de-parfum
+house: nishane
+name: Thorns Become Roses
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_thorns_become_roses
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lychee
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+  - note: raspberry
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+  - note: saffron
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+  heart:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+  - note: mimosa
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+  - note: rose
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+  base:
+  - note: aetoxylon
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+  - note: amberwood
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+  - note: patchouli
+    status: verified
+    sources:
+    - nishane_thorns_become_roses
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_thorns_become_roses:
+    kind: official
+    title: Thorns Become Roses - Extrait de Parfum - NISHANE (house product page)
+    url: https://nishane.com/product/thorns-become-roses/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on nishane.com (euro store); the page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue
+  vocabulary with the house wording in display.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

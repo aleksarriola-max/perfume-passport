@@ -1,0 +1,92 @@
+id: nishane-ani-x-extrait-de-parfum
+house: nishane
+name: Ani X
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_ani_x
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nishane_ani_x
+  - note: ginger
+    display: Blue Ginger
+    status: verified
+    sources:
+    - nishane_ani_x
+  - note: melon
+    display: Honeydew Melon
+    status: verified
+    sources:
+    - nishane_ani_x
+  heart:
+  - note: blackcurrant bud
+    status: verified
+    sources:
+    - nishane_ani_x
+  - note: lavender
+    status: verified
+    sources:
+    - nishane_ani_x
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - nishane_ani_x
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - nishane_ani_x
+  - note: cashmere wood
+    status: verified
+    sources:
+    - nishane_ani_x
+  - note: vanilla
+    status: verified
+    sources:
+    - nishane_ani_x
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_ani_x:
+    kind: official
+    title: Ani X - Extrait de Parfum - NISHANE (house product page)
+    url: https://nishane.com/product/ani-x/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on nishane.com (euro store); the page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue
+  vocabulary with the house wording in display.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

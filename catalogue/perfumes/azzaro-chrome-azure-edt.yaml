@@ -1,0 +1,66 @@
+id: azzaro-chrome-azure-edt
+house: azzaro
+name: "Chrome Azure"
+live: false
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - az_prod
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "bergamot"
+    display: "Italian Bergamot"
+    status: verified
+    sources:
+    - az_prod
+  - note: "lavender"
+    display: "French Lavender"
+    status: verified
+    sources:
+    - az_prod
+  - note: "marine"
+    display: "Marine Notes"
+    status: verified
+    sources:
+    - az_prod
+family:
+  value: "Fresh"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  az_prod:
+    kind: official
+    title: "Azzaro Chrome Azure - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-chrome-azure
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own page (azzaro.com, EN). Launch year and perfumer are not stated on the pages and no press was searched, so both are not_verified."
+- "Three named notes, so draft. The page is the product page for Chrome Azure and calls it an eau de toilette. No layers."

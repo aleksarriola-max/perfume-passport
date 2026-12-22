@@ -1,0 +1,64 @@
+id: maison-francis-kurkdjian-aqua-vitae-cologne-forte-edp
+house: maison-francis-kurkdjian
+name: Aqua Vitae Cologne forte
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_aqua_vitae_cologne_forte_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - mfk_aqua_vitae_cologne_forte_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - mfk_aqua_vitae_cologne_forte_edp
+  - note: mandarin
+    status: verified
+    sources:
+    - mfk_aqua_vitae_cologne_forte_edp
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_aqua_vitae_cologne_forte_edp:
+    kind: official
+    title: Aqua Vitae Cologne forte Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/aqua-vitae-cologne-forte-eau-de-parfum-RA12332.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.
+- 'Draft: only 3 usable house-named note(s), fewer than the 4 needed to ship.'

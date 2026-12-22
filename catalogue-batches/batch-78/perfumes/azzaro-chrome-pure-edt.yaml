@@ -1,0 +1,70 @@
+id: azzaro-chrome-pure-edt
+house: azzaro
+name: "Chrome Pure"
+live: false
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - az_prod
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "mandarin"
+    display: "Mandarin"
+    status: verified
+    sources:
+    - az_line
+  - note: "akigalawood"
+    display: "Akigalawood"
+    status: verified
+    sources:
+    - az_line
+  - note: "tonka bean"
+    display: "Tonka Bean"
+    status: verified
+    sources:
+    - az_line
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  az_prod:
+    kind: official
+    title: "Azzaro Chrome Pure Eau de Toilette product page - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-chrome-pure/eau-de-toilette
+    accessed: '2026-12-22'
+  az_line:
+    kind: official
+    title: "Azzaro Chrome Pure - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-chrome-pure
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own page (azzaro.com, EN). Launch year and perfumer are not stated on the pages and no press was searched, so both are not_verified."
+- "Three named notes, so draft. Not in the site menu but its page is live and linked from the Chrome Azure and Chrome Aqua pages."

@@ -1,0 +1,66 @@
+id: maison-francis-kurkdjian-aqua-universalis-cologne-forte-edp
+house: maison-francis-kurkdjian
+name: Aqua Universalis Cologne forte
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_aqua_universalis_cologne_forte_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - mfk_aqua_universalis_cologne_forte_edp
+  - note: rose
+    display: Damascena Rose
+    status: verified
+    sources:
+    - mfk_aqua_universalis_cologne_forte_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - mfk_aqua_universalis_cologne_forte_edp
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_aqua_universalis_cologne_forte_edp:
+    kind: official
+    title: Aqua Universalis Cologne forte Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/aqua-universalis-cologne-forte-eau-de-parfum-RA12322.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.
+- 'Draft: only 3 usable house-named note(s), fewer than the 4 needed to ship.'
+- The page also lists a 'bouquet of fresh white flowers', which names no flower, so it is left out.

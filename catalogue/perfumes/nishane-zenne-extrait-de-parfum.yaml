@@ -1,0 +1,90 @@
+id: nishane-zenne-extrait-de-parfum
+house: nishane
+name: Zenne
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_zenne
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - nishane_zenne
+  - note: grapefruit
+    status: verified
+    sources:
+    - nishane_zenne
+  - note: rhubarb
+    status: verified
+    sources:
+    - nishane_zenne
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - nishane_zenne
+  - note: rose
+    status: verified
+    sources:
+    - nishane_zenne
+  - note: sandalwood
+    status: verified
+    sources:
+    - nishane_zenne
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - nishane_zenne
+  - note: vanilla
+    status: verified
+    sources:
+    - nishane_zenne
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - nishane_zenne
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_zenne:
+    kind: official
+    title: Zenne - Extrait de Parfum - NISHANE (house product page)
+    url: https://nishane.com/product/zenne/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on nishane.com (euro store); the page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue
+  vocabulary with the house wording in display.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

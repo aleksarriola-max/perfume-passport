@@ -1,0 +1,80 @@
+id: maison-francis-kurkdjian-gentle-fluidity-silver-edp
+house: maison-francis-kurkdjian
+name: Gentle Fluidity Silver
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_gentle_fluidity_silver_edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - mfk_gentle_fluidity_silver_edp
+notes:
+  basis: unlayered
+  unlayered:
+  - note: nutmeg
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_silver_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_silver_edp
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_silver_edp
+  - note: amber woods
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_silver_edp
+  - note: coriander
+    display: Coriander seeds
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_silver_edp
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_silver_edp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_gentle_fluidity_silver_edp:
+    kind: official
+    title: Gentle Fluidity Silver Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/gentle-fluidity-silver-edition---eau-de-parfum-RA122921.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The perfumer is named in the page's own description.

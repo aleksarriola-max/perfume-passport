@@ -1,0 +1,66 @@
+id: azzaro-chrome-extreme-edp
+house: azzaro
+name: "Chrome Extreme"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - az_line
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "mandarin"
+    display: "Green Mandarin"
+    status: verified
+    sources:
+    - az_line
+  - note: "juniper"
+    display: "Juniper Berries"
+    status: verified
+    sources:
+    - az_line
+  - note: "amber"
+    display: "Amber Accord"
+    status: verified
+    sources:
+    - az_line
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  az_line:
+    kind: official
+    title: "Azzaro Chrome Extreme - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-chrome-extreme
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own page (azzaro.com, EN). Launch year and perfumer are not stated on the pages and no press was searched, so both are not_verified."
+- "Three named notes, so draft. The page calls it the first Eau de Parfum of the Chrome story. Not in the site menu but its page is live."

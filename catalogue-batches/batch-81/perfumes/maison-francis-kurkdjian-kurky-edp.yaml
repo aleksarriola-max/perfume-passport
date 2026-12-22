@@ -1,0 +1,52 @@
+id: maison-francis-kurkdjian-kurky-edp
+house: maison-francis-kurkdjian
+name: Kurky
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_kurky_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - casual
+  - day
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_kurky_edp:
+    kind: official
+    title: Kurky Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/kurky-eau-de-parfum-RA12402.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.
+- 'Draft: only 0 usable house-named note(s), fewer than the 4 needed to ship.'
+- The page's notes panel names only two accords ('gourmand musky accord' and 'tutti-frutti accord'), no material, so no notes are recorded (generic accords are not notes).

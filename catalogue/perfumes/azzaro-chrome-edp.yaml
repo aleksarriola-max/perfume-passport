@@ -1,0 +1,48 @@
+id: azzaro-chrome-edp
+house: azzaro
+name: "Chrome"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - az_prod
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  az_prod:
+    kind: official
+    title: "Azzaro Chrome Eau de Parfum product page - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-chrome/eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own page (azzaro.com, EN). Launch year and perfumer are not stated on the pages and no press was searched, so both are not_verified."
+- "The product modal text is cut off after 'woody notes' (generic) and names no materials. Draft with no notes; editorial values are placeholders."

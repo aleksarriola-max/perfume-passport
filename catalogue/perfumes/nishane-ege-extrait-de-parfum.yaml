@@ -1,0 +1,86 @@
+id: nishane-ege-extrait-de-parfum
+house: nishane
+name: Ege / ΑΙΓΑΙΟ
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - nishane_ege
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: star anise
+    status: verified
+    sources:
+    - nishane_ege
+  - note: violet leaf
+    status: verified
+    sources:
+    - nishane_ege
+  - note: yuzu
+    status: verified
+    sources:
+    - nishane_ege
+  heart:
+  - note: basil
+    status: verified
+    sources:
+    - nishane_ege
+  - note: cardamom
+    status: verified
+    sources:
+    - nishane_ege
+  - note: mint
+    status: verified
+    sources:
+    - nishane_ege
+  base:
+  - note: frankincense
+    status: verified
+    sources:
+    - nishane_ege
+  - note: licorice
+    display: Liquorice
+    status: verified
+    sources:
+    - nishane_ege
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nishane_ege:
+    kind: official
+    title: Ege / ΑΙΓΑΙΟ - Extrait de Parfum - NISHANE (house product page)
+    url: https://nishane.com/product/ege-%ce%b1%ce%b9%ce%b3%ce%b1%ce%b9%ce%bf/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on nishane.com (euro store); the page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue
+  vocabulary with the house wording in display.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

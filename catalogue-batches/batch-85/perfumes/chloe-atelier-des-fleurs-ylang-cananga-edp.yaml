@@ -1,0 +1,58 @@
+id: chloe-atelier-des-fleurs-ylang-cananga-edp
+house: chloe
+name: Atelier des Fleurs Ylang Cananga
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - chloe_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Serge de Oliveira
+  status: verified
+  sources:
+  - chloe_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - chloe_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  chloe_page:
+    kind: official
+    title: Atelier des Fleurs Ylang Cananga Eau de Parfum — Chloé (UK)
+    url: https://www.chloe.com/en-gb/p/fragrances/eau-de-parfum/CHCA50217710.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's UK product page (chloe.com/en-gb). The page gives no launch year and no press was searched, so launch year is not_verified."
+- The page names Serge de Oliveira as the perfumer inspired by the Nosy Be ylang-ylang fields; read as the perfumer credit.
+- 'Draft: only 1 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'

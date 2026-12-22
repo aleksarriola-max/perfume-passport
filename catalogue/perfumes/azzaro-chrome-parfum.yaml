@@ -1,0 +1,79 @@
+id: azzaro-chrome-parfum
+house: azzaro
+name: "Chrome"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - az_prod
+  - az_line
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "bergamot"
+    display: "Bergamot"
+    status: verified
+    sources:
+    - az_line
+  - note: "sage"
+    display: "Sage"
+    status: verified
+    sources:
+    - az_line
+  - note: "fir balsam"
+    display: "Fir Balsam"
+    status: verified
+    sources:
+    - az_line
+  - note: "lentisk"
+    display: "Lentisk"
+    status: verified
+    sources:
+    - az_line
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  az_prod:
+    kind: official
+    title: "Azzaro Chrome Parfum product page - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-chrome/azzaro-chrome-parfum
+    accessed: '2026-12-22'
+  az_line:
+    kind: official
+    title: "Azzaro Chrome - Azzaro (EN)"
+    url: https://www.azzaro.com/en/fragrances/azzaro-chrome
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own page (azzaro.com, EN). Launch year and perfumer are not stated on the pages and no press was searched, so both are not_verified."
+- "The house's ingredient list gives 'Fir Balsam and Lentisk' as one entry; its text names both materials ('accord of Fir Balsam and Lentisk'), so they are stored as two notes. No layers."

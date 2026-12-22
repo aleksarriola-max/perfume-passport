@@ -1,0 +1,80 @@
+id: maison-francis-kurkdjian-feminin-pluriel-edp
+house: maison-francis-kurkdjian
+name: Féminin Pluriel
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mfk_feminin_pluriel_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Grandiflorum Jasmine
+    status: verified
+    sources:
+    - mfk_feminin_pluriel_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - mfk_feminin_pluriel_edp
+  - note: vetiver
+    status: verified
+    sources:
+    - mfk_feminin_pluriel_edp
+  - note: rose
+    display: Centifolia Rose
+    status: verified
+    sources:
+    - mfk_feminin_pluriel_edp
+  - note: violet
+    status: verified
+    sources:
+    - mfk_feminin_pluriel_edp
+  - note: orange blossom
+    status: verified
+    sources:
+    - mfk_feminin_pluriel_edp
+  - note: iris
+    status: verified
+    sources:
+    - mfk_feminin_pluriel_edp
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_feminin_pluriel_edp:
+    kind: official
+    title: Féminin Pluriel Eau de Parfum — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/feminin-pluriel-eau-de-parfum-RA122021.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.

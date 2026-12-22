@@ -1,0 +1,77 @@
+id: maison-francis-kurkdjian-gentle-fluidity-gold-elixir
+house: maison-francis-kurkdjian
+name: Gentle Fluidity Gold
+live: true
+concentration:
+  value: Elixir
+  status: verified
+  sources:
+  - mfk_gentle_fluidity_gold_elixir
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: nutmeg
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_gold_elixir
+  - note: vanilla
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_gold_elixir
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_gold_elixir
+  - note: amber woods
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_gold_elixir
+  - note: coriander
+    display: Coriander seeds
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_gold_elixir
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - mfk_gentle_fluidity_gold_elixir
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mfk_gentle_fluidity_gold_elixir:
+    kind: official
+    title: Gentle Fluidity Gold Elixir — Maison Francis Kurkdjian (EU)
+    url: https://www.franciskurkdjian.com/eu-en/p/gentle-fluidity-gold-edition---precious-elixir-RA15283.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (franciskurkdjian.com/eu-en). The page's olfactory-notes panel lists the notes with no top/heart/base assignment, so they are unlayered.
+  The page states no launch year, so it is not_verified. The page does not credit a perfumer, so not_verified.
