@@ -1,0 +1,62 @@
+id: dior-dior-paradise-edp
+house: dior
+name: Dior Paradise
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources:
+    - h
+  - note: almond
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Dior Paradise Eau de Parfum — Dior (UAE)
+    url: https://www.dior.com/en_ae/beauty/products/dior-paradise-Y0000235.html
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the house page names only three materials (mandarin, almond, tonka bean) plus a ''woody floral accord'', which is generic and not recorded. Four are needed to go live.'
+- 'Perfumer not verified: the page names Francis Kurkdjian as Perfume Creative Director, not as this perfume''s creator. Launch year not stated (the page calls it new).'

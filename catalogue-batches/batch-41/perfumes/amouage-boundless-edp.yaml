@@ -1,0 +1,112 @@
+id: amouage-boundless-edp
+house: amouage
+name: Boundless
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    display: Blood Orange
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  - note: elemi
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: vanilla
+    display: Vanilla Bourbon
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: papyrus
+    status: verified
+    sources:
+    - h
+  - note: cocoa
+    status: verified
+    sources:
+    - h
+  - note: tobacco
+    status: verified
+    sources:
+    - h
+  - note: myrrh
+    status: verified
+    sources:
+    - h
+  - note: oakmoss
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Boundless 100ml — Amouage
+    url: https://amouage.com/products/boundless-100ml
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Top, heart and base are as labelled on the house page. Frankincense is recorded as olibanum with that display. Perfumer and launch year not stated.
+- 'Doubt: the Amouage page shows an ''Add to bag'' button but also marks the 100 ml variant ''sold out or unavailable'', so current sale is unclear (D-019). The page copy fetched was a stored copy.'

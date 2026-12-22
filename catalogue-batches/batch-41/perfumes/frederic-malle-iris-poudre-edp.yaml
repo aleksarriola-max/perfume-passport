@@ -1,0 +1,73 @@
+id: frederic-malle-iris-poudre-edp
+house: frederic-malle
+name: Iris Poudre
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Pierre Bourdon
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: aldehydes
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Iris Poudre — Frédéric Malle
+    url: https://www.fredericmalle.com/product/19566/50168/parfums/iris-poudre/by-pierre-bourdon
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Notes are the list on the house page, which has no head/heart/base labels. Launch year not stated on the page. Doubt: the page shows an add-to-bag button and also a generic list of stock statuses without saying which applies.'

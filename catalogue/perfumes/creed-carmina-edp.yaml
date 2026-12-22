@@ -1,0 +1,100 @@
+id: creed-carmina-edp
+house: creed
+name: Carmina
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    display: Black Cherry
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    display: Rose de Mai
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: cashmeran
+    display: Cashmere Wood
+    status: verified
+    sources:
+    - h
+  - note: peony
+    status: verified
+    sources:
+    - h
+  base:
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - h
+  - note: myrrh
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Carmina — Creed Boutique (US)
+    url: https://creedboutique.com/products/carmina
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Top, heart and base are as labelled on the house page. Perfumer and launch year not stated. Doubt: the page shows an add-to-cart button together with ''Email when available'' and a max-limit message, so stock is unclear (D-019).'
+- Cashmere Wood is recorded as cashmeran with that display; flag if a reviewer thinks they are not the same material.

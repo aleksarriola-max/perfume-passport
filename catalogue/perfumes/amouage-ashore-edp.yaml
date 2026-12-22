@@ -1,0 +1,93 @@
+id: amouage-ashore-edp
+house: amouage
+name: Ashore
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Pepper CO2
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    display: Cardamom Oil
+    status: verified
+    sources:
+    - h
+  - note: turmeric
+    display: Turmeric Leaf Oil
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine
+    display: Jasmine Sambac Absolute
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: ambergris
+    display: Ambergris Accord
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    display: Olibanum Hyperabsolute
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    display: Sandalwood Oil
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Ashore 100ml — Amouage
+    url: https://amouage.com/products/ashore-1
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Top, heart and base are as labelled on the house page. A 'Solar Accord' in the heart is not a named material and is not recorded.
+- 'Perfumer not verified: the page lists Mackenzie Reilly as a perfumer without tying her to Ashore. Launch year not stated.'
+- 'Doubt: the Amouage page shows an ''Add to bag'' button but also marks the 100 ml variant ''sold out or unavailable'', so current sale is unclear (D-019). The page copy fetched was a stored copy.'
