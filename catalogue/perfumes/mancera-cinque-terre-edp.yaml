@@ -104,3 +104,15 @@ review_notes:
   on the page and no press was searched, so both are not_verified.
 - The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
   notes, citrus fruits, spices, fresh herbs and similar) are not recorded.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#e6f1f5"
+  juice: "#2f9ad8"
+  cap: "cylinder"
+  cap_colour: "#d4aa4a"
+  accent: "#d4aa4a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f5f1e8"
+  source: "man"

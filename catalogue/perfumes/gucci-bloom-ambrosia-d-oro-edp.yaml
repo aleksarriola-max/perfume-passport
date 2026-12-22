@@ -98,3 +98,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration, notes and perfumer come from the house's US product page (gucci.com). Launch year is not stated on the page and no press was searched, so it is not_verified.
 - 'House labels an olfactive family of Floral Musky. The top also lists "Golden Globe NaturePrint" and the heart "Poison Charmer Nature Print", trade names with no stated material, so they are not added. Main ingredients mention a Golden Queen Accord and a jasmine absolute (not added: no material).'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f3eee0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#f3eee0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8d9a8"
+  source: "h"
