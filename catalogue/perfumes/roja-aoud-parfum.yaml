@@ -1,0 +1,138 @@
+id: roja-aoud-parfum
+house: roja
+name: "Aoud"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "verbena"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "geranium"
+    status: verified
+    sources:
+    - roja_page
+  - note: "rose"
+    display: "Rose de Mai"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    display: "Jasmin de Grasse"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "rhubarb"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "nutmeg"
+    status: verified
+    sources:
+    - roja_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "casmir wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "oud"
+    display: "Aoud"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "leather"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ambergris"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Aoud Parfum - ROJA London"
+    url: https://rojalondon.com/products/aoud-50ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."
+- "The same notes also appear on the page titled Amber Aoud Crystal, which the house sells as a crystal-bottle edition; this passport follows the standard Aoud parfum page."

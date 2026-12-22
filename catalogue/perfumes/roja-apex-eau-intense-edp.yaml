@@ -1,0 +1,154 @@
+id: roja-apex-eau-intense-edp
+house: roja
+name: "Apex Eau Intense"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "mandarin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lavender"
+    status: verified
+    sources:
+    - roja_page
+  - note: "clary sage"
+    status: verified
+    sources:
+    - roja_page
+  - note: "chlorophyll accord"
+    display: "ChlorophylAccord"
+    status: verified
+    sources:
+    - roja_page
+  - note: "mint"
+    status: verified
+    sources:
+    - roja_page
+  - note: "helvetolide"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "rose oxide"
+    status: verified
+    sources:
+    - roja_page
+  - note: "pomelo"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "cardamom"
+    display: "Cardamon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "pepper"
+    status: verified
+    sources:
+    - roja_page
+  - note: "grass"
+    status: verified
+    sources:
+    - roja_page
+  - note: "elemi"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "violet leaf"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cedar"
+    display: "Cedar Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    display: "Sandal Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cashmere wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "driftwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "myrrh"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - roja_page
+  - note: "velvione"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  - "clean"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Apex Eau Intense Eau de Parfum - ROJA London"
+    url: https://rojalondon.com/products/apex-eau-intense-edp
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."
+- "The house label is EDP; \"Eau Intense\" is part of the name."

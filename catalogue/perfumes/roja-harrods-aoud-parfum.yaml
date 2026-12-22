@@ -1,0 +1,132 @@
+id: roja-harrods-aoud-parfum
+house: roja
+name: "Harrods Aoud"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "aldehydes"
+    status: verified
+    sources:
+    - roja_page
+  - note: "artemisia"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "rose"
+    display: "Rose de Mai"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "elemi"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cypriol"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "guaiac wood"
+    display: "Guaiacwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "casmir wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "oud"
+    status: verified
+    sources:
+    - roja_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "frankincense"
+    status: verified
+    sources:
+    - roja_page
+  - note: "myrrh"
+    status: verified
+    sources:
+    - roja_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ambrette"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Harrods Aoud Parfum - ROJA London"
+    url: https://rojalondon.com/products/harrods-aoud
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."
+- "\"Citrus Notes\" is generic and left out."

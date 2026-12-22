@@ -1,0 +1,154 @@
+id: roja-espresso-aoud-parfum
+house: roja
+name: "Espresso Aoud"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  heart:
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - roja_page
+  - note: "rose"
+    status: verified
+    sources:
+    - roja_page
+  - note: "violet"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "coffee"
+    display: "Roasted Coffee Beans"
+    status: verified
+    sources:
+    - roja_page
+  - note: "pistachio"
+    status: verified
+    sources:
+    - roja_page
+  - note: "caramelised nuts"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "moss"
+    display: "Mosses"
+    status: verified
+    sources:
+    - roja_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - roja_page
+  - note: "coconut"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cedar"
+    display: "Cedar Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    display: "Sandal Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "oud"
+    display: "Aoud Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "dry woods"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cypriol"
+    status: verified
+    sources:
+    - roja_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "milk"
+    status: verified
+    sources:
+    - roja_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cashmeran"
+    status: verified
+    sources:
+    - roja_page
+  - note: "leather"
+    status: verified
+    sources:
+    - roja_page
+  - note: "birch"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Espresso Aoud Parfum - ROJA London"
+    url: https://rojalondon.com/products/espresso-aoud-50
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."
+- "The page labels only heart and base notes (no top); recorded as published."

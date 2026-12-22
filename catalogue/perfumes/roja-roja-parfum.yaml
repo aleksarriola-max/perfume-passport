@@ -1,0 +1,129 @@
+id: roja-roja-parfum
+house: roja
+name: "ROJA"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "rose"
+    display: "Rose de Mai"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    display: "Jasmin de Grasse"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "ginger"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "clove"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "amyris"
+    status: verified
+    sources:
+    - roja_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "iris"
+    display: "Orris"
+    status: verified
+    sources:
+    - roja_page
+  - note: "styrax"
+    status: verified
+    sources:
+    - roja_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ambergris"
+    status: verified
+    sources:
+    - roja_page
+  - note: "civet"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Chypre"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "elegant"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "ROJA Parfum - ROJA London"
+    url: https://rojalondon.com/products/roja
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."
