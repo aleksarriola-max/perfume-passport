@@ -63,3 +63,15 @@ review_notes:
 - 'Draft: only 3 verified notes (minimum 4).'
 - 'Draft: only 3 notes named; ''Floral Powdery'' is a family heading, not a note.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4f2ee"
+  juice: "#d9803a"
+  cap: "block"
+  cap_colour: "#141414"
+  accent: "#d4af5a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "dg_page"

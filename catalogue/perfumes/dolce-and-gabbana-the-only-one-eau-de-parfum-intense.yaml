@@ -66,3 +66,15 @@ review_notes:
 - 'Draft: only 3 verified notes (minimum 4).'
 - 'Draft: only 3 notes named.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0d0d0d"
+  opaque: true
+  cap: "block"
+  cap_colour: "#111111"
+  accent: "#c9a54f"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d4af5a"
+  source: "dg_page"

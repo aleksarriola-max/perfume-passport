@@ -62,3 +62,15 @@ review_notes:
 - 'Draft: only 3 verified notes (minimum 4).'
 - 'Draft: only 3 materials named. ''Mineral Woods'' names no material and is left out.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#edf1f0"
+  juice: "#cfdcd9"
+  cap: "cylinder"
+  cap_colour: "#7d8587"
+  accent: "#d4af5a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b867"
+  source: "dg_page"

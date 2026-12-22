@@ -88,3 +88,15 @@ review_notes:
 - Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
   no perfumer or launch year unless recorded above.
 - The page mentions 'two perfumers and a master whiskey distiller' without naming them.
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#141414"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  accent: "#b86a2a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d9a05a"
+  source: "giv_page"

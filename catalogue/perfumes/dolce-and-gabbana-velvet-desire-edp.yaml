@@ -64,3 +64,15 @@ review_notes:
 - 'Draft: only 3 verified notes (minimum 4).'
 - 'Draft: only 3 notes named (the house calls them a trio of white flowers).'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4f2ee"
+  juice: "#f0dc3a"
+  cap: "cylinder"
+  cap_colour: "#8e1a2a"
+  accent: "#d4af5a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b867"
+  source: "dg_page"

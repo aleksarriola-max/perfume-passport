@@ -92,3 +92,15 @@ review_notes:
 - Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
   no perfumer or launch year unless recorded above.
 - The ingredients section also names orris in the heart; it is not in the short list and is left out.
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#0e0e0e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  accent: "#c9a65a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8bd7a"
+  source: "giv_page"

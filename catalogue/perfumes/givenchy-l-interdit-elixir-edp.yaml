@@ -97,3 +97,15 @@ review_notes:
   is used, so it is not recorded as Elixir (D-020); a reviewer may want to decide.'
 - Base note lines come from the house's 'Intoxicating Accord' (rum absolute, davana essence, vanilla extract); the accord
   is a house construct, its three named materials are recorded.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#4a0f14"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#0e0e0e"
+  accent: "#1a1a1a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f2e4e0"
+  source: "giv_page"

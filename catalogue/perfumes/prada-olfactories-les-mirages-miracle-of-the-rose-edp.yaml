@@ -83,3 +83,15 @@ review_notes:
   names two materials, so the pyramid is not used and all house-named materials are listed unlayered.
   A reviewer may want to confirm leather and tobacco, which come from description prose only.
 - Launch year and perfumer are not on the page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0e0e10"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1a1a1c"
+  accent: "#b8bcc2"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#b4c8e6"
+  source: "prada_page"

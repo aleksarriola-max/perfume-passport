@@ -60,3 +60,15 @@ review_notes:
 - 'Draft: only 2 verified notes (minimum 4).'
 - 'Draft: only 2 notes named; ''woody notes'' is generic and left out.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef2e0"
+  juice: "#bcd850"
+  cap: "cylinder"
+  cap_colour: "#8cc83c"
+  accent: "#d4af5a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b867"
+  source: "dg_page"

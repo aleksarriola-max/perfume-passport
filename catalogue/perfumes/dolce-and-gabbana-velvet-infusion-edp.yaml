@@ -65,3 +65,15 @@ review_notes:
 - 'Draft: only 3 verified notes (minimum 4).'
 - 'Draft: only 3 notes named. ''Italian citruses'' is generic and left out; ''tea leaves'' is treated as the same black tea.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef3ee"
+  juice: "#c4e4c0"
+  cap: "cylinder"
+  cap_colour: "#7fa595"
+  accent: "#d4af5a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b867"
+  source: "dg_page"

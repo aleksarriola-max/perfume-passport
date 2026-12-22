@@ -59,3 +59,14 @@ review_notes:
 - 'Draft: only 2 notes counted. The house also names ''blondwood'', which is a generic wood and is left out. Watermelon is
   one of several ''exotic fruits'' the text lists.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f6ece8"
+  juice: "#f4d6cc"
+  cap: "block"
+  cap_colour: "#181818"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f6f6f4"
+  source: "dg_page"

@@ -71,3 +71,15 @@ review_notes:
 - No tier labels on the page. A second listing with another product code (1A1317) also appears in the
   worldwide list; taken as the same perfume.
 - Launch year and perfumer are not on the page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0e0e10"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1a1a1c"
+  accent: "#c9a45c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c9a45c"
+  source: "prada_page"

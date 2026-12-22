@@ -81,3 +81,15 @@ review_notes:
 - Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
   no perfumer or launch year unless recorded above.
 - The page says the fragrance was formerly named MMW.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0e0e0e"
+  opaque: true
+  cap: "block"
+  cap_colour: "#141414"
+  accent: "#b8bcc2"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8dadc"
+  source: "giv_page"

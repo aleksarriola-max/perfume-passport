@@ -78,3 +78,15 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - The page calls the product a hair mist and gives no other concentration label. 'Blond Wood' names no material and is left
   out.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#f6dfdc"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d9a69f"
+  accent: "#e8c4be"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#b9726c"
+  source: "giv_page"

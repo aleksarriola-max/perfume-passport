@@ -72,3 +72,15 @@ review_notes:
 - The text names the notes in prose without top/heart/base labels, so the notes are unlayered. The page heading names the
   family only.
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#241211"
+  juice: "#7a1f1a"
+  cap: "cylinder"
+  cap_colour: "#111111"
+  accent: "#d4af5a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b867"
+  source: "dg_page"

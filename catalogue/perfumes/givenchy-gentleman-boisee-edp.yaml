@@ -94,3 +94,15 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - Cedarwood and cacao appear only in the page's ingredients section and Peru balm only in its summary; all are labelled heart
   there. 'Burning Wood' in the base names no material and is left out.
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#141414"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  accent: "#c9a65a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c9a65a"
+  source: "giv_page"

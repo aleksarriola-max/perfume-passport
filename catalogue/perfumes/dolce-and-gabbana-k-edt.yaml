@@ -67,3 +67,15 @@ review_notes:
 - 'Draft: only 3 verified notes (minimum 4).'
 - 'Draft: only 3 notes named. Name used is ''K'' (matching the existing K Eau de Parfum passport).'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#dfe3f0"
+  juice: "#9aa6d0"
+  cap: "sculpted"
+  cap_colour: "#b08a3c"
+  accent: "#b08a3c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "dg_page"

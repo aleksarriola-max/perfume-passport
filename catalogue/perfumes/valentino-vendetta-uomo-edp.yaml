@@ -69,3 +69,13 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Draft: only 3 house-named notes (ginger, cinnamon, patchouli), ship rule needs 4.'
 - The page's description names it 'Vendetta Uomo Eau de Parfum' and no separate label field exists. The international site (.com) returned an error, so the UK-domain copy is the source. Launch year not stated (image names and footer suggest 2026).
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2f2f2"
+  juice: "#b5621a"
+  cap: "cylinder"
+  cap_colour: "#111111"
+  label: "none"
+  label_size: "small"
+  source: "h"

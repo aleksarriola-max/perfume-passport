@@ -77,3 +77,15 @@ review_notes:
 - Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
   no perfumer or launch year unless recorded above.
 - The heading says Eau de Parfum Intense; the body text says Eau de Parfum. The heading label is used.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0e0e0e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  accent: "#c9a65a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#0e0e0e"
+  source: "giv_page"

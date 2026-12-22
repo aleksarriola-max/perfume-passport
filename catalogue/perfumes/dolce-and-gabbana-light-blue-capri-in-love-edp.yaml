@@ -63,3 +63,15 @@ review_notes:
 - 'Draft: only 3 verified notes (minimum 4).'
 - 'Draft: only 3 notes named. New vocabulary entries jasmine tea and longoza were added for this passport.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4f6f8"
+  opaque: true
+  cap: "block"
+  cap_colour: "#2aa0dc"
+  accent: "#c0c4c8"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1f5fb8"
+  source: "dg_page"

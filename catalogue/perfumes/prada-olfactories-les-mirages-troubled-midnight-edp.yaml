@@ -71,3 +71,15 @@ review_notes:
 - The page's top note is one "musk and incense accord"; it is recorded as musk and incense, both with
   that display. Layers are the page's own labels.
 - Launch year and perfumer are not on the page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0e0e10"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1a1a1c"
+  accent: "#b8bcc2"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#b4c8e6"
+  source: "prada_page"

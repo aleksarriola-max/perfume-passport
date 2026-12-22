@@ -71,3 +71,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
   no perfumer or launch year unless recorded above.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0e0e0e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  accent: "#b8bcc2"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "giv_page"
