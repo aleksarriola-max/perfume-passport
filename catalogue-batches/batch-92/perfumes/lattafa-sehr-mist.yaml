@@ -1,0 +1,88 @@
+id: lattafa-sehr-mist
+house: lattafa
+name: Sehr
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - lattafa_sehr_perfume_mist_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - lattafa_sehr_perfume_mist_us
+  - note: cinnamon
+    status: verified
+    sources:
+    - lattafa_sehr_perfume_mist_us
+  heart:
+  - note: akigalawood
+    status: verified
+    sources:
+    - lattafa_sehr_perfume_mist_us
+  - note: pomarose
+    status: verified
+    sources:
+    - lattafa_sehr_perfume_mist_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_sehr_perfume_mist_us
+  base:
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - lattafa_sehr_perfume_mist_us
+  - note: tonka bean
+    status: verified
+    sources:
+    - lattafa_sehr_perfume_mist_us
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_sehr_perfume_mist_us
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_sehr_perfume_mist_us:
+    kind: official
+    title: Sehr - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/sehr-perfume-mist
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s product title says Perfume Mist.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

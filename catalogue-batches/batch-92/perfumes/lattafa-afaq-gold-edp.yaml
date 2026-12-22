@@ -1,0 +1,77 @@
+id: lattafa-afaq-gold-edp
+house: lattafa
+name: Afaq Gold
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_afaq_gold_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - lattafa_afaq_gold_us
+  - note: pear
+    status: verified
+    sources:
+    - lattafa_afaq_gold_us
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - lattafa_afaq_gold_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_afaq_gold_us
+  base:
+  - note: cashmeran
+    status: verified
+    sources:
+    - lattafa_afaq_gold_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_afaq_gold_us
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_afaq_gold_us:
+    kind: official
+    title: Afaq Gold - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/afaq-gold
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

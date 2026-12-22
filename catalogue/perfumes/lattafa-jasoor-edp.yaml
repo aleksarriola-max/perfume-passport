@@ -1,0 +1,106 @@
+id: lattafa-jasoor-edp
+house: lattafa
+name: Jasoor
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_untitled_sep7_12_04_us
+  - lattafa_edp_collection_us
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - lattafa_untitled_sep7_12_04_us
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  - note: cardamom
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  - note: pepper
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  - note: cinnamon
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  - note: geranium
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  - note: tobacco
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  base:
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  - note: vetiver
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  - note: leather
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+  - note: patchouli
+    status: verified
+    sources:
+    - lattafa_untitled_sep7_12_04_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_untitled_sep7_12_04_us:
+    kind: official
+    title: Jasoor - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/untitled-sep7_12-04
+    accessed: '2026-12-22'
+  lattafa_edp_collection_us:
+    kind: official
+    title: Eau de Parfum (EDP) collection - Lattafa USA
+    url: https://www.lattafa-usa.com/collections/eau-de-parfum-edp
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2023'). Perfumer is not named on the page, so not_verified.

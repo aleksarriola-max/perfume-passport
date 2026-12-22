@@ -1,0 +1,83 @@
+id: lattafa-queen-of-arabia-edp
+house: lattafa
+name: Queen of Arabia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_queen_of_arabia_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - lattafa_queen_of_arabia_us
+  - note: nutmeg
+    status: verified
+    sources:
+    - lattafa_queen_of_arabia_us
+  - note: grapefruit
+    display: Grapefruit Zest
+    status: verified
+    sources:
+    - lattafa_queen_of_arabia_us
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_queen_of_arabia_us
+  - note: rose
+    status: verified
+    sources:
+    - lattafa_queen_of_arabia_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_queen_of_arabia_us
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_queen_of_arabia_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_queen_of_arabia_us:
+    kind: official
+    title: Queen of Arabia - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/queen-of-arabia
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
+- 'Generic words on the page dropped as not notes: Soft Woods, White Florals.'

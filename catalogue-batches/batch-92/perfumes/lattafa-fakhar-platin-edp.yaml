@@ -1,0 +1,88 @@
+id: lattafa-fakhar-platin-edp
+house: lattafa
+name: Fakhar Platin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_fakhar_platin_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+  - note: pink pepper
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+  - note: cardamom
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+  heart:
+  - note: ginger
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+  - note: lavender
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+  - note: guava
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+  base:
+  - note: palo santo
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+  - note: incense
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_fakhar_platin_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_fakhar_platin_us:
+    kind: official
+    title: Fakhar Platin - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/fakhar-platin
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

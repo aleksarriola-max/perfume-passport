@@ -1,0 +1,87 @@
+id: lattafa-yara-candy-edp
+house: lattafa
+name: Yara Candy
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_yara_candy_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources:
+    - lattafa_yara_candy_us
+  - note: tangerine
+    display: Green Tangerine
+    status: verified
+    sources:
+    - lattafa_yara_candy_us
+  heart:
+  - note: strawberry
+    display: Strawberry Fizz Candy
+    status: verified
+    sources:
+    - lattafa_yara_candy_us
+  - note: gardenia
+    status: verified
+    sources:
+    - lattafa_yara_candy_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_yara_candy_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_yara_candy_us
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_yara_candy_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_yara_candy_us
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_yara_candy_us:
+    kind: official
+    title: Yara Candy - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/yara-candy
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

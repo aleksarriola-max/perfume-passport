@@ -1,0 +1,89 @@
+id: lattafa-play-edp
+house: lattafa
+name: Play
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_play_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ginger
+    status: verified
+    sources:
+    - lattafa_play_us
+  - note: mandarin
+    status: verified
+    sources:
+    - lattafa_play_us
+  - note: lemon
+    status: verified
+    sources:
+    - lattafa_play_us
+  heart:
+  - note: rhubarb
+    status: verified
+    sources:
+    - lattafa_play_us
+  - note: plum
+    status: verified
+    sources:
+    - lattafa_play_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_play_us
+  - note: violet
+    status: verified
+    sources:
+    - lattafa_play_us
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_play_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_play_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_play_us:
+    kind: official
+    title: Play - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/play
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
+- 'Generic words on the page dropped as not notes: Precious Woods.'

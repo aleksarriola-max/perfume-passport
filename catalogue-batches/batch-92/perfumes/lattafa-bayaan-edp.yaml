@@ -1,0 +1,93 @@
+id: lattafa-bayaan-edp
+house: lattafa
+name: Bayaan
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_bayaan_us
+launch_year:
+  value: 2023
+  status: verified
+  sources:
+  - lattafa_bayaan_us
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lychee
+    display: Litchi
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+  - note: pink pepper
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+  - note: praline
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+  - note: cardamom
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+  - note: moss
+    status: verified
+    sources:
+    - lattafa_bayaan_us
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_bayaan_us:
+    kind: official
+    title: Bayaan - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/bayaan
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2023'). Perfumer is not named on the page, so not_verified.

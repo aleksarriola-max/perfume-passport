@@ -1,0 +1,93 @@
+id: lattafa-angham-mist
+house: lattafa
+name: Angham
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - lattafa_angham_perfume_mist_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ginger
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  - note: mandarin
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  - note: pink pepper
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  - note: praline
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  - note: cocoa
+    display: Cacao
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_angham_perfume_mist_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_angham_perfume_mist_us:
+    kind: official
+    title: Angham - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/angham-perfume-mist
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s product title says Perfume Mist.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

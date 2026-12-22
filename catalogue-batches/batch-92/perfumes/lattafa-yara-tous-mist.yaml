@@ -1,0 +1,89 @@
+id: lattafa-yara-tous-mist
+house: lattafa
+name: Yara Tous
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - lattafa_yara_tous_perfume_mist_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mango
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+  - note: coconut
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+  - note: passion fruit
+    display: Passionfruit
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+  - note: orange blossom
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+  - note: heliotrope
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+  - note: cashmeran
+    status: verified
+    sources:
+    - lattafa_yara_tous_perfume_mist_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_yara_tous_perfume_mist_us:
+    kind: official
+    title: Yara Tous - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/yara-tous-perfume-mist
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s product title says Perfume Mist.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

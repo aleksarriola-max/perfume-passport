@@ -1,0 +1,94 @@
+id: lattafa-raneen-edp
+house: lattafa
+name: Raneen
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_raneen_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: dragon fruit
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  - note: pear
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  - note: freesia
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  - note: tonka bean
+    status: verified
+    sources:
+    - lattafa_raneen_us
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_raneen_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_raneen_us:
+    kind: official
+    title: Raneen - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/raneen
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

@@ -1,0 +1,97 @@
+id: lattafa-haya-mist
+house: lattafa
+name: Haya
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - lattafa_haya_perfume_mist_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: champagne
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  - note: strawberry
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  - note: tangerine
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  - note: blood orange
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  - note: rose
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  - note: vanilla
+    display: Vanilla Orchid
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+  - note: chestnut
+    status: verified
+    sources:
+    - lattafa_haya_perfume_mist_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_haya_perfume_mist_us:
+    kind: official
+    title: Haya - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/haya-perfume-mist
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s product title says Perfume Mist.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

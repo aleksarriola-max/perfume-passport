@@ -1,0 +1,88 @@
+id: lattafa-stop-wait-go-edp
+house: lattafa
+name: Stop Wait Go
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_stop_wait_go_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+  - note: pear
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+  - note: lavender
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+  heart:
+  - note: orchid
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+  - note: praline
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+  - note: coconut
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_stop_wait_go_us
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_stop_wait_go_us:
+    kind: official
+    title: Stop Wait Go - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/stop-wait-go
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

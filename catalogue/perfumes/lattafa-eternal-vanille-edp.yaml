@@ -1,0 +1,103 @@
+id: lattafa-eternal-vanille-edp
+house: lattafa
+name: Eternal Vanille
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_eternal_vanille_us
+  - lattafa_edp_collection_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackberry
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  heart:
+  - note: cocoapulse
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  - note: vanilla
+    display: Vanilla Caviar
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  - note: cocoa
+    display: Cacao
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  - note: akigalawood
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  - note: tonka bean
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  - note: ambrofix
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  - note: benzoin
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_eternal_vanille_us
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_eternal_vanille_us:
+    kind: official
+    title: Eternal Vanille - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/eternal-vanille
+    accessed: '2026-12-22'
+  lattafa_edp_collection_us:
+    kind: official
+    title: Eau de Parfum (EDP) collection - Lattafa USA
+    url: https://www.lattafa-usa.com/collections/eau-de-parfum-edp
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

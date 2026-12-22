@@ -1,0 +1,79 @@
+id: nina-ricci-nina-rouge-edt
+house: nina-ricci
+name: Nina Rouge
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - nr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: citron
+    status: verified
+    sources:
+    - nr_page
+  - note: raspberry
+    status: verified
+    sources:
+    - nr_page
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - nr_page
+  - note: ginger flower
+    status: verified
+    sources:
+    - nr_page
+  base:
+  - note: caramel
+    status: verified
+    sources:
+    - nr_page
+  - note: vanilla
+    status: verified
+    sources:
+    - nr_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nr_page:
+    kind: official
+    title: Nina Rouge Eau de Toilette - Nina Ricci (ninaricci.com, worldwide English)
+    url: https://www.ninaricci.com/en-ww/fragrance/product/nina-rouge
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and credits come from the house's own product page on ninaricci.com (Nina Ricci is a Puig licence; the house site is used). The page labels top, heart and base notes, so layers are
+  published. Note wording is the house's; display keeps its names where they differ from the catalogue note.
+- No perfumer is named on the page and no press was searched, so perfumer is not_verified.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.

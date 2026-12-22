@@ -1,0 +1,79 @@
+id: lattafa-mashmoon-oil
+house: lattafa
+name: Mashmoon
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - lattafa_mashmoon_oil_us
+launch_year:
+  value: 2025
+  status: verified
+  sources:
+  - lattafa_mashmoon_oil_us
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - lattafa_mashmoon_oil_us
+  - note: bergamot
+    status: verified
+    sources:
+    - lattafa_mashmoon_oil_us
+  heart:
+  - note: caramel
+    status: verified
+    sources:
+    - lattafa_mashmoon_oil_us
+  - note: peony
+    status: verified
+    sources:
+    - lattafa_mashmoon_oil_us
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_mashmoon_oil_us
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_mashmoon_oil_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_mashmoon_oil_us:
+    kind: official
+    title: Mashmoon - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/mashmoon-oil
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this as an ''Oil'' (its page text calls it an attar); stored as Perfume Oil under D-017.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2025'). Perfumer is not named on the page, so not_verified.

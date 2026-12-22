@@ -1,0 +1,87 @@
+id: nina-ricci-nina-le-parfum-edp
+house: nina-ricci
+name: Nina Le Parfum
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - nr_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Olivier Cresp and Ilias Ermenidis
+  status: verified
+  sources:
+  - nr_page
+notes:
+  basis: published
+  top:
+  - note: apple
+    display: Apple Trio
+    status: verified
+    sources:
+    - nr_page
+  - note: lemon
+    status: verified
+    sources:
+    - nr_page
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - nr_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - nr_page
+  - note: tuberose
+    status: verified
+    sources:
+    - nr_page
+  base:
+  - note: amber woods
+    display: Amber Wood
+    status: verified
+    sources:
+    - nr_page
+  - note: vanilla
+    status: verified
+    sources:
+    - nr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nr_page:
+    kind: official
+    title: Nina Le Parfum Eau de Parfum - Nina Ricci (ninaricci.com, worldwide English)
+    url: https://www.ninaricci.com/en-ww/fragrance/product/nina-le-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and credits come from the house's own product page on ninaricci.com (Nina Ricci is a Puig licence; the house site is used). The page labels top, heart and base notes, so layers are
+  published. Note wording is the house's; display keeps its names where they differ from the catalogue note.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.

@@ -1,0 +1,101 @@
+id: lattafa-blue-oud-edp
+house: lattafa
+name: Blue Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_blue_oud_us
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - lattafa_blue_oud_us
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: oud
+    display: Agarwood (Oud)
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  - note: black pepper
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  - note: apple
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  - note: bergamot
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  heart:
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  - note: saffron
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  - note: sage
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  - note: guaiac wood
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_blue_oud_us
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_blue_oud_us:
+    kind: official
+    title: Blue Oud - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/blue-oud
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2018'). Perfumer is not named on the page, so not_verified.
+- 'Generic words on the page dropped as not notes: Fruits.'

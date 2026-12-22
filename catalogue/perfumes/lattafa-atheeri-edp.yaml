@@ -1,0 +1,76 @@
+id: lattafa-atheeri-edp
+house: lattafa
+name: Atheeri
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_atheeri_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: passion flower
+    status: verified
+    sources:
+    - lattafa_atheeri_us
+  - note: dew drop
+    status: verified
+    sources:
+    - lattafa_atheeri_us
+  heart:
+  - note: orchid
+    status: verified
+    sources:
+    - lattafa_atheeri_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_atheeri_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_atheeri_us
+  - note: amberwood
+    status: verified
+    sources:
+    - lattafa_atheeri_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_atheeri_us:
+    kind: official
+    title: Atheeri - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/atheeri
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

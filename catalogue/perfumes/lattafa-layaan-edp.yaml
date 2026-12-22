@@ -1,0 +1,83 @@
+id: lattafa-layaan-edp
+house: lattafa
+name: Layaan
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_layaan_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    display: Green Pear
+    status: verified
+    sources:
+    - lattafa_layaan_us
+  - note: mandarin
+    status: verified
+    sources:
+    - lattafa_layaan_us
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - lattafa_layaan_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_layaan_us
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - lattafa_layaan_us
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - lattafa_layaan_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_layaan_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_layaan_us:
+    kind: official
+    title: Layaan - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/layaan
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

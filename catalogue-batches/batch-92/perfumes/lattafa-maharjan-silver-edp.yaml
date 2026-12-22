@@ -1,0 +1,85 @@
+id: lattafa-maharjan-silver-edp
+house: lattafa
+name: Maharjan Silver
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_maharjan_silver_us
+launch_year:
+  value: 2022
+  status: verified
+  sources:
+  - lattafa_maharjan_silver_us
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - lattafa_maharjan_silver_us
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - lattafa_maharjan_silver_us
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_maharjan_silver_us
+  - note: iris
+    status: verified
+    sources:
+    - lattafa_maharjan_silver_us
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_maharjan_silver_us
+  - note: vetiver
+    status: verified
+    sources:
+    - lattafa_maharjan_silver_us
+  - note: birch
+    status: verified
+    sources:
+    - lattafa_maharjan_silver_us
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_maharjan_silver_us:
+    kind: official
+    title: Maharjan Silver - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/maharjan-silver
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2022'). Perfumer is not named on the page, so not_verified.

@@ -1,0 +1,81 @@
+id: lattafa-rout-al-musk-edp
+house: lattafa
+name: Rout Al Musk
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_rout_al_musk_us
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - lattafa_rout_al_musk_us
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange blossom
+    status: verified
+    sources:
+    - lattafa_rout_al_musk_us
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - lattafa_rout_al_musk_us
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_rout_al_musk_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_rout_al_musk_us
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_rout_al_musk_us
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_rout_al_musk_us
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_rout_al_musk_us:
+    kind: official
+    title: Rout Al Musk - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/rout-al-musk
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2019'). Perfumer is not named on the page, so not_verified.
+- 'Generic words on the page dropped as not notes: Fruits, White Flowers.'

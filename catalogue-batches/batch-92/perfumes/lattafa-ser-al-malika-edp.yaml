@@ -1,0 +1,72 @@
+id: lattafa-ser-al-malika-edp
+house: lattafa
+name: Ser Al Malika
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_ser_al_malika_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: geranium
+    status: verified
+    sources:
+    - lattafa_ser_al_malika_us
+  heart:
+  - note: cardamom
+    status: verified
+    sources:
+    - lattafa_ser_al_malika_us
+  - note: pepper
+    status: verified
+    sources:
+    - lattafa_ser_al_malika_us
+  base:
+  - note: cedar
+    status: verified
+    sources:
+    - lattafa_ser_al_malika_us
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_ser_al_malika_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_ser_al_malika_us:
+    kind: official
+    title: Ser Al Malika - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/ser-al-malika
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

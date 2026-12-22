@@ -1,0 +1,99 @@
+id: lattafa-raed-silver-edp
+house: lattafa
+name: Raed Silver
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_raed_silver_us
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - lattafa_raed_silver_us
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  heart:
+  - note: cinnamon
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  - note: saffron
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  - note: leather
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  - note: ambergris
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+  - note: oud
+    display: Agarwood (Oud)
+    status: verified
+    sources:
+    - lattafa_raed_silver_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_raed_silver_us:
+    kind: official
+    title: Raed Silver - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/raed-silver
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2021'). Perfumer is not named on the page, so not_verified.
+- 'Generic words on the page dropped as not notes: Citruses, Spices.'

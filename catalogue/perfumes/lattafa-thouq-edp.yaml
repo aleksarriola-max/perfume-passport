@@ -1,0 +1,77 @@
+id: lattafa-thouq-edp
+house: lattafa
+name: Thouq
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_thouq_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lychee
+    display: Litchi
+    status: verified
+    sources:
+    - lattafa_thouq_us
+  - note: bergamot
+    status: verified
+    sources:
+    - lattafa_thouq_us
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - lattafa_thouq_us
+  - note: incense
+    status: verified
+    sources:
+    - lattafa_thouq_us
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_thouq_us
+  - note: vetiver
+    status: verified
+    sources:
+    - lattafa_thouq_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_thouq_us:
+    kind: official
+    title: Thouq - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/thouq
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

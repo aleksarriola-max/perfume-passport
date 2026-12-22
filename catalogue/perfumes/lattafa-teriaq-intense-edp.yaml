@@ -1,0 +1,81 @@
+id: lattafa-teriaq-intense-edp
+house: lattafa
+name: Teriaq Intense
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_teriaq_intense_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - lattafa_teriaq_intense_us
+  - note: bergamot
+    status: verified
+    sources:
+    - lattafa_teriaq_intense_us
+  heart:
+  - note: plum
+    display: Plum Liquor
+    status: verified
+    sources:
+    - lattafa_teriaq_intense_us
+  - note: cinnamon
+    status: verified
+    sources:
+    - lattafa_teriaq_intense_us
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_teriaq_intense_us
+  - note: tonka bean
+    status: verified
+    sources:
+    - lattafa_teriaq_intense_us
+  - note: benzoin
+    status: verified
+    sources:
+    - lattafa_teriaq_intense_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_teriaq_intense_us:
+    kind: official
+    title: Teriaq Intense - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/teriaq-intense
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

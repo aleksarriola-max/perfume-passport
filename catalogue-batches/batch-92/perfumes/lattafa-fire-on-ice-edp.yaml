@@ -1,0 +1,97 @@
+id: lattafa-fire-on-ice-edp
+house: lattafa
+name: Fire On Ice
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_fire_on_ice_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    display: Black Raspberry
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  - note: cinnamon
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  - note: cognac
+    display: Cognac (Liquor)
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  heart:
+  - note: rose
+    display: Frozen Rose Petals
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  - note: caramel
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  - note: moss
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  base:
+  - note: oak
+    display: Oakwood
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  - note: myrrh
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+  - note: ambroxan
+    status: verified
+    sources:
+    - lattafa_fire_on_ice_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_fire_on_ice_us:
+    kind: official
+    title: Fire On Ice - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/fire-on-ice
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

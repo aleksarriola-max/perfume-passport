@@ -1,0 +1,104 @@
+id: lattafa-teriaq-mist
+house: lattafa
+name: Teriaq
+live: true
+concentration:
+  value: Perfume Mist
+  status: verified
+  sources:
+  - lattafa_teriaq_perfume_mist_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: caramel
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: apricot
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: pink pepper
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  heart:
+  - note: honey
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: rhubarb
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: rose
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: vetiver
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+  - note: labdanum
+    status: verified
+    sources:
+    - lattafa_teriaq_perfume_mist_us
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_teriaq_perfume_mist_us:
+    kind: official
+    title: Teriaq - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/teriaq-perfume-mist
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s product title says Perfume Mist.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
+- 'Generic words on the page dropped as not notes: White Flowers.'

@@ -1,0 +1,85 @@
+id: nina-ricci-l-air-du-temps-edp
+house: nina-ricci
+name: L'Air du Temps
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - nr_page
+launch_year:
+  value: 1948
+  status: verified
+  sources:
+  - nr_page
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: carnation
+    status: verified
+    sources:
+    - nr_page
+  - note: gardenia
+    status: verified
+    sources:
+    - nr_page
+  heart:
+  - note: rose
+    display: Centifolia Rose
+    status: verified
+    sources:
+    - nr_page
+  - note: jasmine
+    display: Grasse Jasmine
+    status: verified
+    sources:
+    - nr_page
+  base:
+  - note: sandalwood
+    display: Mysore Sandalwood
+    status: verified
+    sources:
+    - nr_page
+  - note: iris
+    status: verified
+    sources:
+    - nr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nr_page:
+    kind: official
+    title: L'Air du Temps Eau de Parfum - Nina Ricci (ninaricci.com, worldwide English)
+    url: https://www.ninaricci.com/en-ww/fragrance/product/lair-du-temps-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and credits come from the house's own product page on ninaricci.com (Nina Ricci is a Puig licence; the house site is used). The page labels top, heart and base notes, so layers are
+  published. Note wording is the house's; display keeps its names where they differ from the catalogue note.
+- The house's prose also names bergamot (opening), which is not in its labelled pyramid, so it is left out of the notes (D-011); prose also says orris for the base, recorded as iris.
+- Launch year 1948 is the house's date for the original L'Air du Temps; the page does not say whether the Eau de Parfum is the original formula.
+- No perfumer is named on the page and no press was searched, so perfumer is not_verified.

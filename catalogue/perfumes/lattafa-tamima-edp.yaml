@@ -1,0 +1,93 @@
+id: lattafa-tamima-edp
+house: lattafa
+name: Tamima
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_tamima_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: kiwi
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  - note: red currant
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  - note: rhubarb
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  - note: pink pepper
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  heart:
+  - note: watermelon
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  - note: cyclamen
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  - note: cedar
+    status: verified
+    sources:
+    - lattafa_tamima_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_tamima_us
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_tamima_us:
+    kind: official
+    title: Tamima - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/tamima
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
+- 'Generic words on the page dropped as not notes: Woodsy Notes.'

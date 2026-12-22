@@ -1,0 +1,93 @@
+id: lattafa-yara-elixir-edp
+house: lattafa
+name: Yara Elixir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_yara_elixir_us
+  - lattafa_edp_collection_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: strawberry
+    display: Strawberry s'mores
+    status: verified
+    sources:
+    - lattafa_yara_elixir_us
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources:
+    - lattafa_yara_elixir_us
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - lattafa_yara_elixir_us
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - lattafa_yara_elixir_us
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_yara_elixir_us
+  - note: caramel
+    status: verified
+    sources:
+    - lattafa_yara_elixir_us
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_yara_elixir_us
+  - note: musk
+    status: verified
+    sources:
+    - lattafa_yara_elixir_us
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_yara_elixir_us:
+    kind: official
+    title: Yara Elixir - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/yara-elixir
+    accessed: '2026-12-22'
+  lattafa_edp_collection_us:
+    kind: official
+    title: Eau de Parfum (EDP) collection - Lattafa USA
+    url: https://www.lattafa-usa.com/collections/eau-de-parfum-edp
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

@@ -1,0 +1,85 @@
+id: lattafa-oud-mood-elixir-edp
+house: lattafa
+name: Oud Mood Elixir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lattafa_oud_mood_elixir_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - lattafa_oud_mood_elixir_us
+  - note: nutmeg
+    status: verified
+    sources:
+    - lattafa_oud_mood_elixir_us
+  - note: cinnamon
+    status: verified
+    sources:
+    - lattafa_oud_mood_elixir_us
+  heart:
+  - note: oud
+    display: Agarwood (Oud)
+    status: verified
+    sources:
+    - lattafa_oud_mood_elixir_us
+  - note: suede
+    status: verified
+    sources:
+    - lattafa_oud_mood_elixir_us
+  - note: sandalwood
+    status: verified
+    sources:
+    - lattafa_oud_mood_elixir_us
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - lattafa_oud_mood_elixir_us
+  - note: vanilla
+    status: verified
+    sources:
+    - lattafa_oud_mood_elixir_us
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lattafa_oud_mood_elixir_us:
+    kind: official
+    title: Oud Mood Elixir - Lattafa USA product page
+    url: https://www.lattafa-usa.com/products/oud-mood-elixir
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
+- Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.

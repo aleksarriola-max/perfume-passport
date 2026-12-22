@@ -76,3 +76,15 @@ review_notes:
 - "Editorial values are a curator draft for Aleks to overwrite."
 - "Concentration and the top/heart/base notes (published layers) come from the house's global product page (global.lacoste.com). Launch year and perfumer are not on the page and no press was searched, so both are not_verified."
 - "The page's detail line calls it Eau de Parfum Intense; the product name carries only Intense. Concentration taken from that line."
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#8a1a4a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#f4f4f4"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#ffffff"
+  source: "lacoste_page"
