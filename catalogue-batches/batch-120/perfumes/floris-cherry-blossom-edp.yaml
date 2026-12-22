@@ -1,0 +1,97 @@
+id: floris-cherry-blossom-edp
+house: floris
+name: Cherry Blossom
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fl_page
+  - note: orange
+    status: verified
+    sources:
+    - fl_page
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: cherry blossom
+    status: verified
+    sources:
+    - fl_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - fl_page
+  - note: peony
+    status: verified
+    sources:
+    - fl_page
+  - note: rose
+    status: verified
+    sources:
+    - fl_page
+  - note: cherry
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - fl_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: Cherry Blossom Eau de Parfum - Floris London (US)
+    url: https://us.florislondon.com/products/cherry-blossom-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.
+- Cherry Blossom Eau de Parfum, Cherry Blossom Intense and the Hair Mist show identical
+  note lists on the house pages; recorded as published. Reviewer to confirm.

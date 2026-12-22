@@ -1,0 +1,115 @@
+id: diesel-only-desire-edp
+house: diesel
+name: Only Desire
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - diesel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot oil
+    status: verified
+    sources:
+    - diesel_page
+  - note: aldehydes
+    status: verified
+    sources:
+    - diesel_page
+  - note: pear
+    display: Pear accord
+    status: verified
+    sources:
+    - diesel_page
+  - note: banana
+    display: Fineflavor banana
+    status: verified
+    sources:
+    - diesel_page
+  heart:
+  - note: cumin
+    display: Cumin oil
+    status: verified
+    sources:
+    - diesel_page
+  - note: vanilla orchid
+    display: Living vanilla orchid
+    status: verified
+    sources:
+    - diesel_page
+  - note: jasmine
+    display: Superinfusion jasmine grandiflorum India
+    status: verified
+    sources:
+    - diesel_page
+  - note: rum
+    display: Rum absolute
+    status: verified
+    sources:
+    - diesel_page
+  base:
+  - note: vanilla
+    display: Infusion vanilla bourbon premium madagascar
+    status: verified
+    sources:
+    - diesel_page
+  - note: praline
+    display: Praline accord
+    status: verified
+    sources:
+    - diesel_page
+  - note: amber woods
+    display: Ambery woods
+    status: verified
+    sources:
+    - diesel_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  diesel_page:
+    kind: official
+    title: Only Desire 50ml Eau de Parfum - Diesel (US)
+    url: https://diesel.com/en-us/only-desire-fragrance/diesel-only-desire-edp-50ml-lf794300-red/PL072900PRO01.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (diesel.com/en-us),
+  which labels top, middle and base notes, so layers are published. Launch year and
+  perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Page was reachable and listed on the house's fragrance category page on 2026-12-22.
+- Concentration is the house's label on the page. Women's section. The house also
+  lists a 10 ml and an 80 ml of the same fragrance; one passport covers the Eau de
+  Parfum.
+- Generic description text is ignored; notes are the page's 'Sensorial notes'. 'Living
+  vanilla orchid' is a new note vanilla orchid (kept separate from vanilla and orchid,
+  not a guess at their equivalence).

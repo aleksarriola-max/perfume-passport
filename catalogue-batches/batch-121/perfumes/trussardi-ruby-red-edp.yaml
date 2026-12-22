@@ -1,0 +1,87 @@
+id: trussardi-ruby-red-edp
+house: trussardi
+name: "Ruby Red"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "red fruits"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "ginger"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "orchid"
+    display: "Vanilla Orchid"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "Ruby Red - Trussardi Official Store"
+    url: https://trussardi.com/products/trussardi-ruby-red-eau-de-parfum-90ml-white-o011e200221n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house's prose names the Orcanox molecule in the heart; it is not in the labelled list and not recorded as a note. Read from the 90ml page; 60ml and 30ml are the same product. 'Vanilla Orchid' is stored as the orchid note."

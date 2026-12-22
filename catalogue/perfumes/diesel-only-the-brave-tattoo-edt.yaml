@@ -1,0 +1,100 @@
+id: diesel-only-the-brave-tattoo-edt
+house: diesel
+name: Only the Brave Tattoo
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - diesel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    display: Apple (Granny Smith)
+    status: verified
+    sources:
+    - diesel_page
+  heart:
+  - note: bourbon pepper
+    status: verified
+    sources:
+    - diesel_page
+  - note: sage
+    status: verified
+    sources:
+    - diesel_page
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - diesel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - diesel_page
+  - note: tobacco
+    display: Tobacco leave
+    status: verified
+    sources:
+    - diesel_page
+  - note: amber woods
+    display: Amber wood
+    status: verified
+    sources:
+    - diesel_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  diesel_page:
+    kind: official
+    title: Only the Brave Tattoo 50ml Eau de Toilette - Diesel (US)
+    url: https://diesel.com/en-us/only-the-brave/only-the-brave-tattoo-50-ml-black/PL025000PRO01.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (diesel.com/en-us),
+  which labels top, middle and base notes, so layers are published. Launch year and
+  perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Page was reachable and listed on the house's fragrance category page on 2026-12-22.
+- 'Men''s section. Page family: Woody Oriental. The page''s text list says ''Granny
+  Smith'' and the labelled list says ''Apple''; both wordings are in the display.'
+- Bourbon pepper is a new note, kept apart from plain pepper.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#161616"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c9ced3"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e8e8e8"
+  source: "diesel_page"

@@ -1,0 +1,90 @@
+id: trussardi-behind-the-curtain-piazza-alla-scala-edp
+house: trussardi
+name: "Behind the Curtain Piazza alla Scala"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "clove"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "juniper"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "dark"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "Behind the Curtain Piazza alla Scala - Trussardi Official Store"
+    url: https://trussardi.com/products/behind-the-curtain-piazza-alla-scala-eau-de-parfum-100ml-white-o005e000206n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house's description also names leather in the heart, but the labelled note list omits it and has cedarwood in the base instead; the labelled list is used, leather is not recorded. Page showed 'Sold out' on 2026-12-22 (stock, page is live)."

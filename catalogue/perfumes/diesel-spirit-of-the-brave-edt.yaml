@@ -1,0 +1,106 @@
+id: diesel-spirit-of-the-brave-edt
+house: diesel
+name: Spirit of the Brave
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - diesel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - diesel_page
+  - note: galbanum
+    status: verified
+    sources:
+    - diesel_page
+  - note: artemisia
+    status: verified
+    sources:
+    - diesel_page
+  heart:
+  - note: clary sage
+    status: verified
+    sources:
+    - diesel_page
+  - note: elemi
+    status: verified
+    sources:
+    - diesel_page
+  - note: cypress
+    status: verified
+    sources:
+    - diesel_page
+  base:
+  - note: fir balsam
+    display: Balsam Fir
+    status: verified
+    sources:
+    - diesel_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - diesel_page
+  - note: labdanum
+    status: verified
+    sources:
+    - diesel_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  diesel_page:
+    kind: official
+    title: Spirit of the Brave 75ml Eau de Toilette - Diesel (US)
+    url: https://diesel.com/en-us/only-the-brave/spirit-of-the-brave-75ml-black/PL048100PRO01.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (diesel.com/en-us),
+  which labels top, middle and base notes, so layers are published. Launch year and
+  perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Page was reachable and listed on the house's fragrance category page on 2026-12-22.
+- Men's section; the page showed 'notify me when available' (out of stock) but is
+  listed and current. Page text says it was co-created with Neymar Jr; no perfumer
+  is named.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#121212"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d4af37"
+  accent: "#d4af37"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d4af37"
+  source: "diesel_page"

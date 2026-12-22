@@ -1,0 +1,87 @@
+id: trussardi-pure-jasmine-edp
+house: trussardi
+name: "Pure Jasmine"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bright Bergamot"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "pistachio"
+    display: "Salted Pistachio"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "neroli"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "champaca"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "sweet"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "Pure Jasmine - Trussardi Official Store"
+    url: https://trussardi.com/products/trussardi-pure-jasmine-eau-de-parfum-60ml-white-o009e100215n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "Read from the 60ml page; the 30ml size is the same product. Page showed 'Sold out' on 2026-12-22 (stock, page is live)."

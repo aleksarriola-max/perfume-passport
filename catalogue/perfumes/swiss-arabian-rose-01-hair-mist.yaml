@@ -89,3 +89,15 @@ review_notes:
 - "The page's Perfumer field is empty and no press was searched, so perfumer and launch year are not_verified."
 - "The page's own Fragrance Family line reads: Rose, Floral, Fruity. The editorial family, seasons, occasions and tags are curator drafts, not house claims."
 - "The page title is just 'Rose 01'; the description introduces it as 'Rose 01 Hair Mist', which gives the concentration. The house sells Rose 01 under several other product pages; only this one is described as a hair mist."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2f4f0"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9a020"
+  source: "sa_page"

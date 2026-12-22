@@ -1,0 +1,102 @@
+id: trussardi-walking-in-porta-venezia-edp
+house: trussardi
+name: "Walking in Porta Venezia"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "star anise"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "black pepper"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "violet"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "absinthe"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "geranium"
+    display: "Geranium Oil"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "casual"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "Walking in Porta Venezia - Trussardi Official Store"
+    url: https://trussardi.com/products/walking-in-porta-venezia-eau-de-parfum-100ml-white-o007e100211n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house's prose also names artemisia and violet leaves, which the labelled list leaves out; the labelled list is used."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#b9b9c4"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d4b25a"
+  accent: "#e6e6ec"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f4f1"
+  source: "trussardi_page"

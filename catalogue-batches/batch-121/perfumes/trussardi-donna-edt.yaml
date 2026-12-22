@@ -1,0 +1,93 @@
+id: trussardi-donna-edt
+house: trussardi
+name: "Donna"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Nathalie Lorson"
+  status: verified
+  sources:
+  - trussardi_page
+notes:
+  basis: published
+  top:
+  - note: "yuzu"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "water fruits"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "jasmine tea"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "water lily"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "patchouli"
+    display: "White Patchouli"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "Donna - Trussardi Official Store"
+    url: https://trussardi.com/products/trussardi-donna-eau-de-toilette-100ml-white-o017e000231n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page credits the perfumer (Nathalie Lorson). It does not give the launch year, so that is not_verified."

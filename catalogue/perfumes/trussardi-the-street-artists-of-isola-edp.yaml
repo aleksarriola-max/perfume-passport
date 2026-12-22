@@ -1,0 +1,93 @@
+id: trussardi-the-street-artists-of-isola-edp
+house: trussardi
+name: "The Street Artists of Isola"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "ambrette"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "water lily"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "cyclamen"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "fennel"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "iris"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "white wood"
+    display: "White Woods"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Fresh"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "clean"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "The Street Artists of Isola - Trussardi Official Store"
+    url: https://trussardi.com/products/the-street-artists-of-isola-eau-de-parfum-100ml-white-o016e000230n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house page's description text and headline describe Walking on Via Fiori Oscuri (mandarin, bergamot, mimosa, tonka, vanilla), apparently pasted in error. The labelled Top/Heart/Base list on the same page is different (ambrette, water lily, cyclamen, fennel, iris, musk, white woods) and is the only list used. Reviewer to confirm which is right."
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#eef5f3"
+  juice: "#c2e4de"
+  cap: "sculpted"
+  cap_colour: "#c8ccd0"
+  accent: "#8fc0b6"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f4f1"
+  source: "trussardi_page"

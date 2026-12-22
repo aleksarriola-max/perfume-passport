@@ -1,0 +1,97 @@
+id: diesel-d-red-edp
+house: diesel
+name: D Red
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - diesel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    display: Grapefruit Essence
+    status: verified
+    sources:
+    - diesel_page
+  - note: geranium
+    status: verified
+    sources:
+    - diesel_page
+  heart:
+  - note: lavender
+    display: Lavander
+    status: verified
+    sources:
+    - diesel_page
+  - note: aldehydes
+    status: verified
+    sources:
+    - diesel_page
+  base:
+  - note: sandalwood
+    display: Sandalwood Accord
+    status: verified
+    sources:
+    - diesel_page
+  - note: amber woods
+    display: Ambery Woods Accord
+    status: verified
+    sources:
+    - diesel_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  diesel_page:
+    kind: official
+    title: D Red 50ml Eau de Parfum - Diesel (US)
+    url: https://diesel.com/en-us/d-by-diesel/d-red-50-ml-red/PL068900PRO01.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (diesel.com/en-us),
+  which labels top, middle and base notes, so layers are published. Launch year and
+  perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Page was reachable and listed on the house's fragrance category page on 2026-12-22.
+- 'Men''s section; the house names the product line ''D by Diesel''. Page family:
+  Fougere.'
+bottle:
+  body: "sculpted"
+  shoulders: "square"
+  glass: "#f5dcdc"
+  juice: "#d0101e"
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  accent: "#c9ced3"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f0b8b8"
+  source: "diesel_page"

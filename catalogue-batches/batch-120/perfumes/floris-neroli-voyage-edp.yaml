@@ -1,0 +1,98 @@
+id: floris-neroli-voyage-edp
+house: floris
+name: Neroli Voyage
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - fl_page
+  - note: lemon
+    status: verified
+    sources:
+    - fl_page
+  - note: marine
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - fl_page
+  - note: jasmine
+    display: Jasmine Flower
+    status: verified
+    sources:
+    - fl_page
+  - note: ginger
+    status: verified
+    sources:
+    - fl_page
+  - note: fennel
+    display: Fennel Seed
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: oak
+    display: Oak Wood
+    status: verified
+    sources:
+    - fl_page
+  - note: amber
+    status: verified
+    sources:
+    - fl_page
+  - note: musk
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: Neroli Voyage Eau de Parfum - Floris London (US)
+    url: https://us.florislondon.com/products/neroli-voyage-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.

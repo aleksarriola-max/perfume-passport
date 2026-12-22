@@ -1,0 +1,91 @@
+id: trussardi-the-italian-artists-of-via-solferino-edp
+house: trussardi
+name: "The Italian Artists of Via Solferino"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mineral"
+    display: "Mineral Accord"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "mate"
+    display: "Maté"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "yuzu"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "magnolia"
+    display: "Star Magnolia"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "ginger"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "peony"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "heliotrope"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "suede"
+    display: "Suede Accord"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "The Italian Artists of Via Solferino - Trussardi Official Store"
+    url: https://trussardi.com/products/the-italian-artists-of-via-solferino-eau-de-parfum-100ml-white-o008e000212n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."

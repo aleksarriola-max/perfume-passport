@@ -79,3 +79,15 @@ review_notes:
 - "Concentration and notes come from the house's own product page (swissarabian.com, global store). The page's notes block is labelled Top, Middle and Base, so layers are published."
 - "The page's Perfumer field is empty and no press was searched, so perfumer and launch year are not_verified."
 - "The page's own Fragrance Family line reads: Oud, Gourmand. The editorial family, seasons, occasions and tags are curator drafts, not house claims."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2f4e4"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9a020"
+  source: "sa_page"

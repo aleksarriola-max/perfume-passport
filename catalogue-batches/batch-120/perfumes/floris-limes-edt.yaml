@@ -1,0 +1,80 @@
+id: floris-limes-edt
+house: floris
+name: Limes
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - fl_page
+  - note: petitgrain
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fl_page
+  - note: lime blossom
+    status: verified
+    sources:
+    - fl_page
+  - note: neroli
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: Limes Eau de Toilette - Floris London (US)
+    url: https://us.florislondon.com/products/limes-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.

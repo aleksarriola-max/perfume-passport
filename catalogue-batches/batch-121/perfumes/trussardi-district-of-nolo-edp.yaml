@@ -1,0 +1,88 @@
+id: trussardi-district-of-nolo-edp
+house: trussardi
+name: "District of Nolo"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "pear"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "violet leaf"
+    display: "Violet Leaves"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "iris"
+    display: "Iris Absolute"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "rose"
+    display: "Rose Absolute"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "pear"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "clean"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "District of Nolo - Trussardi Official Store"
+    url: https://trussardi.com/products/district-of-nolo-eau-de-parfum-100ml-white-o015e000229n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The house's prose also names ambroxan and hedione, which the labelled list leaves out; the labelled list is used. Page showed 'Sold out' on 2026-12-22 (stock, page is live)."

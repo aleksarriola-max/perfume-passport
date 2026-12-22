@@ -1,0 +1,95 @@
+id: diesel-fuel-for-life-man-edt
+house: diesel
+name: Fuel for Life Man
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - diesel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: star anise
+    status: verified
+    sources:
+    - diesel_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - diesel_page
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - diesel_page
+  - note: raspberry
+    status: verified
+    sources:
+    - diesel_page
+  base:
+  - note: heliotrope
+    status: verified
+    sources:
+    - diesel_page
+  - note: dry woods
+    display: Dry wood
+    status: verified
+    sources:
+    - diesel_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  diesel_page:
+    kind: official
+    title: Fuel for Life Man 125ml Eau de Toilette - Diesel (US)
+    url: https://diesel.com/en-us/fuel-for-life/fuel-for-life-man-125ml-brown/PL010800PRO01.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (diesel.com/en-us),
+  which labels top, middle and base notes, so layers are published. Launch year and
+  perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Page was reachable and listed on the house's fragrance category page on 2026-12-22.
+- Men's section, 125 ml listed (50 ml also on the listing page). The house's page
+  family is 'Musky Citrus'. The description also mentions 'ambery wood', but the labelled
+  base list says dry wood; the labelled list is used.
+- The women's Fuel for Life is not on the current US women's listing, so it is not
+  added.
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f4f5ef"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#b8963c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8e4cc"
+  source: "diesel_page"

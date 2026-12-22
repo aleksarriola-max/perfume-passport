@@ -1,0 +1,82 @@
+id: trussardi-i-vicoli-via-fiori-chiari-edp
+house: trussardi
+name: "I Vicoli Via Fiori Chiari"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "star anise"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "cardamom"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "black pepper"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "vanilla"
+    display: "Vanilla Bean"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "liqueur"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "I Vicoli Via Fiori Chiari - Trussardi Official Store"
+    url: https://trussardi.com/products/i-vicoli-via-fiori-chiari-eau-de-parfum-100ml-brown-o500e100239n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The page is marked COMING SOON and the variant shows as sold out on 2026-12-22. It is a current official product page (D-019) but not yet on sale; reviewer to confirm it should ship."

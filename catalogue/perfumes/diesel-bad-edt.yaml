@@ -1,0 +1,121 @@
+id: diesel-bad-edt
+house: diesel
+name: Bad
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - diesel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - diesel_page
+  - note: cardamom
+    status: verified
+    sources:
+    - diesel_page
+  - note: violet leaf
+    status: verified
+    sources:
+    - diesel_page
+  - note: lavender
+    display: Lavander
+    status: verified
+    sources:
+    - diesel_page
+  heart:
+  - note: caviar
+    display: Caviar accord
+    status: verified
+    sources:
+    - diesel_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - diesel_page
+  - note: sage
+    status: verified
+    sources:
+    - diesel_page
+  - note: saline
+    display: Saline accord
+    status: verified
+    sources:
+    - diesel_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - diesel_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - diesel_page
+  - note: tobacco
+    status: verified
+    sources:
+    - diesel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - diesel_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - bold
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  diesel_page:
+    kind: official
+    title: Bad 50ml Eau de Toilette - Diesel (US)
+    url: https://diesel.com/en-us/bad/bad-50ml-black/PL040300PRO01.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (diesel.com/en-us),
+  which labels top, middle and base notes, so layers are published. Launch year and
+  perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Page was reachable and listed on the house's fragrance category page on 2026-12-22.
+- 'Men''s section; 50 ml and 100 ml listed. Page family: Woody. ''Orris'' mapped to
+  iris (the catalogue''s existing practice).'
+- '''Saline accord'' is a new note (saline), kept apart from salt and sea salt.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1c1c1c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1c1c1c"
+  accent: "#b87333"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#3a3a3a"
+  source: "diesel_page"

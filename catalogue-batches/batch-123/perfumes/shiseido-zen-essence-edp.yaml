@@ -1,0 +1,74 @@
+id: shiseido-zen-essence-edp
+house: shiseido
+name: "Zen Essence"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - shi_zen_essence_uk
+launch_year:
+  status: not_verified
+perfumer:
+  value: Floran Gallo
+  status: verified
+  sources:
+  - shi_zen_essence_uk
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - shi_zen_essence_uk
+  - note: "jasmine"
+    status: verified
+    sources:
+    - shi_zen_essence_uk
+  - note: "iris"
+    status: verified
+    sources:
+    - shi_zen_essence_uk
+  - note: "cedar"
+    status: verified
+    sources:
+    - shi_zen_essence_uk
+  - note: "vanilla"
+    status: verified
+    sources:
+    - shi_zen_essence_uk
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  shi_zen_essence_uk:
+    kind: official
+    title: "Zen Essence Eau De Parfum - Shiseido (UK)"
+    url: https://www.shiseido.co.uk/gb/en/shiseido-zen-essence-eau-de-parfum-768614231981.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Live: concentration (Eau de Parfum), perfumer Floran Gallo and the notes all come from the house's UK product page."
+- "The page lists six olfactory notes. Five are recorded; 'musky mineral accord' is left out because it names no single material (the house's wording, not a note). The page also describes an order (opens with jasmine and bergamot, then cedar and vanilla) but iris and the accord are not placed, so the basis is unlayered."
+- "Launch year is not on the page and no press was searched, so it is not_verified. The page shows 30, 50 and 100 ml for sale."

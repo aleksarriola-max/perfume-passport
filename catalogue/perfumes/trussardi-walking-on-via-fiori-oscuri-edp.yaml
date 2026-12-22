@@ -1,0 +1,97 @@
+id: trussardi-walking-on-via-fiori-oscuri-edp
+house: trussardi
+name: "Walking on Via Fiori Oscuri"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - trussardi_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - trussardi_page
+  heart:
+  - note: "mimosa"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "magnolia"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "rose"
+    status: verified
+    sources:
+    - trussardi_page
+  base:
+  - note: "rice"
+    display: "Rice Powder"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - trussardi_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - trussardi_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "sweet"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  trussardi_page:
+    kind: official
+    title: "Walking on Via Fiori Oscuri - Trussardi Official Store"
+    url: https://trussardi.com/products/walking-on-via-fiori-oscuri-eau-de-parfum-100ml-white-o008e100213n0p1
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#f8f2e8"
+  juice: "#f3dfb0"
+  cap: "sculpted"
+  cap_colour: "#c8ccd0"
+  accent: "#d9a830"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f4f1"
+  source: "trussardi_page"

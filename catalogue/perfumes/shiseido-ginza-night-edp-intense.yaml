@@ -1,0 +1,50 @@
+id: shiseido-ginza-night-edp-intense
+house: shiseido
+name: "Ginza Night"
+live: false
+concentration:
+  value: "Eau de Parfum Intense"
+  status: verified
+  sources:
+  - shi_ginza_night_fr
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  shi_ginza_night_fr:
+    kind: official
+    title: "Ginza Night Eau De Parfum Intense - Shiseido (FR)"
+    url: https://www.shiseido.fr/fr/fr/shiseido-ginza-night-eau-de-parfum-intense-768614212522.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft: the house pages (FR and UK) give a one-line description and no notes, so there are no verified notes. Editorial values are a thin guess from the product name and one-line house tagline only (family Floral from the house page title or wording), to be overwritten."
+- "Concentration comes from the product name on the house page. Launch year and perfumer are not on the page; no press was searched."

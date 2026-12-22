@@ -1,0 +1,93 @@
+id: floris-mulberry-fig-edp
+house: floris
+name: Mulberry Fig
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: fig
+    status: verified
+    sources:
+    - fl_page
+  - note: cardamom
+    status: verified
+    sources:
+    - fl_page
+  - note: violet leaf
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - fl_page
+  - note: vetiver
+    status: verified
+    sources:
+    - fl_page
+  - note: coconut
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - fl_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fl_page
+  - note: amber
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: Mulberry Fig Eau de Parfum - Floris London (US)
+    url: https://us.florislondon.com/products/mulberry-fig
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.

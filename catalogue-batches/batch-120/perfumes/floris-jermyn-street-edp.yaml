@@ -1,0 +1,107 @@
+id: floris-jermyn-street-edp
+house: floris
+name: Jermyn Street
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fl_page
+  - note: mandarin
+    status: verified
+    sources:
+    - fl_page
+  - note: vetiver
+    display: Green Vetiver
+    status: verified
+    sources:
+    - fl_page
+  - note: violet
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: coriander
+    status: verified
+    sources:
+    - fl_page
+  - note: vetiver
+    status: verified
+    sources:
+    - fl_page
+  - note: artemisia
+    display: Armoise
+    status: verified
+    sources:
+    - fl_page
+  - note: juniper
+    display: Juniper Berry
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fl_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fl_page
+  - note: musk
+    status: verified
+    sources:
+    - fl_page
+  - note: vetiver
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: Jermyn Street Eau de Parfum - Floris London (US)
+    url: https://us.florislondon.com/products/jermyn-street
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.
