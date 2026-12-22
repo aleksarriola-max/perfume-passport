@@ -1,0 +1,97 @@
+id: zara-bogoss-vibrant-leather-elixir
+house: zara
+name: "Bogoss Vibrant Leather"
+live: true
+concentration:
+  value: "Elixir"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - z_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - z_page
+  - note: "pineapple"
+    status: verified
+    sources:
+    - z_page
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - z_page
+  heart:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - z_page
+  base:
+  - note: "leather"
+    display: "Leather Accord"
+    status: verified
+    sources:
+    - z_page
+  - note: "cedar"
+    display: "Cedar Accord"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Bogoss Vibrant Leather Elixir - Zara (US)"
+    url: https://www.zara.com/us/en/bogoss-vibrant-leather-elixir-100ml--3-38-fl--oz--p25210002.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "Layers follow the order in the house's own text (opening, heart and base wording); every named material is placed that way."
+- "Zara's title says 'Elixir' or 'Elixir Parfum'; recorded as the Elixir concentration."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#1d3fa0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c8ccd0"
+  accent: "#c8ccd0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8eef8"
+  source: "z_page"

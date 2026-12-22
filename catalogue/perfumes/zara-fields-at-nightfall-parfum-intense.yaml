@@ -1,0 +1,79 @@
+id: zara-fields-at-nightfall-parfum-intense
+house: zara
+name: "Fields at Nightfall"
+live: false
+concentration:
+  value: "Parfum Intense"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "coconut"
+    display: "Coconut Water"
+    status: verified
+    sources:
+    - z_page
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - z_page
+  - note: "vanilla"
+    display: "Bourbon Vanilla"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Fields at Nightfall Intense Parfum - Zara (US)"
+    url: https://www.zara.com/us/en/fields-at-nightfall-intense-parfum-100ml--3-4-fl--oz---p20130165.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "Zara's title says 'Intense Parfum'; recorded as Parfum Intense."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f6e3d0"
+  juice: "#f0b898"
+  cap: "block"
+  cap_colour: "#cbb26a"
+  accent: "#c9a54a"
+  label: "printed"
+  label_size: "small"
+  source: "z_page"

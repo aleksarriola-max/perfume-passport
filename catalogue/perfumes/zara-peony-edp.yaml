@@ -1,0 +1,79 @@
+id: zara-peony-edp
+house: zara
+name: "Peony"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - z_page
+  heart:
+  - note: "peony"
+    status: verified
+    sources:
+    - z_page
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Chypre"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "dark"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Peony EDP - Zara (US)"
+    url: https://www.zara.com/us/en/peony-edp-90ml--3-04-fl--oz--p20120831.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "Layers follow the order in the house's own text (opening, heart and base wording); every named material is placed that way."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f9d8e8"
+  juice: "#f06aa8"
+  cap: "dome"
+  cap_colour: "#e8509a"
+  accent: "#e8509a"
+  label: "printed"
+  label_size: "small"
+  source: "z_page"

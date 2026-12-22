@@ -1,0 +1,91 @@
+id: zara-tobacco-01-frosted-woods-edt
+house: zara
+name: "Tobacco 01 Frosted Woods"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "rum"
+    display: "Rum Accord"
+    status: verified
+    sources:
+    - z_page
+  - note: "ginger"
+    status: verified
+    sources:
+    - z_page
+  heart:
+  - note: "coffee"
+    status: verified
+    sources:
+    - z_page
+  - note: "ginger lily"
+    status: verified
+    sources:
+    - z_page
+  - note: "rose"
+    display: "Rose Absolute"
+    status: verified
+    sources:
+    - z_page
+  base:
+  - note: "cedar"
+    status: verified
+    sources:
+    - z_page
+  - note: "vanilla"
+    display: "Bourbon Vanilla"
+    status: verified
+    sources:
+    - z_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "office"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "elegant"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Tobacco 01 Frosted Woods EDT - Zara (US)"
+    url: https://www.zara.com/us/en/tobacco-01-frosted-woods-edt-100ml--3-38-fl--oz--p20210184.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "Layers follow the order in the house's own text (opening, heart and base wording); every named material is placed that way."
+- "Part of Zara's Tobacco collection."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."

@@ -1,0 +1,79 @@
+id: zara-red-zara-temptation-elixir
+house: zara
+name: "Red Zara Temptation"
+live: true
+concentration:
+  value: "Elixir"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "bitter orange"
+    status: verified
+    sources:
+    - z_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - z_page
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - z_page
+  - note: "praline"
+    status: verified
+    sources:
+    - z_page
+  base:
+  - note: "amberwood"
+    status: verified
+    sources:
+    - z_page
+  - note: "musk"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Red Zara Temptation Elixir - Zara (US)"
+    url: https://www.zara.com/us/en/red-zara-temptation-elixir-parfum-80ml--2-71-fl--oz---p20110829.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "Layers follow the order in the house's own text (opening, heart and base wording); every named material is placed that way."
+- "Zara's title says 'Elixir' or 'Elixir Parfum'; recorded as the Elixir concentration."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."

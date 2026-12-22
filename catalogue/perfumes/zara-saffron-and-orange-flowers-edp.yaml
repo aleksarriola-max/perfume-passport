@@ -1,0 +1,80 @@
+id: zara-saffron-and-orange-flowers-edp
+house: zara
+name: "Saffron & Orange Flowers"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - z_page
+  - note: "orange"
+    status: verified
+    sources:
+    - z_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - z_page
+  - note: "musk"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  - "clean"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Saffron & Orange Flowers EDP - Zara (US)"
+    url: https://www.zara.com/us/en/saffron---orange-flowers-edp-3-38-fl--oz--p20210437.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "The page says the collection was created by Ms. Jo Malone CBE, founder of Jo Loves. It does not name a perfumer, so the perfumer stays not_verified."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#e8c890"
+  juice: "#c8781c"
+  cap: "flared"
+  cap_colour: "#1a1a1c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8eaed"
+  source: "z_page"

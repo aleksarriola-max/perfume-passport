@@ -1,0 +1,100 @@
+id: floris-white-rose-edt
+house: floris
+name: White Rose
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: aldehydes
+    display: Aldehydic
+    status: verified
+    sources:
+    - fl_page
+  - note: carnation
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: iris
+    status: verified
+    sources:
+    - fl_page
+  - note: rose
+    status: verified
+    sources:
+    - fl_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fl_page
+  - note: violet
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fl_page
+  - note: musk
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: White Rose Eau de Toilette - Floris London (US)
+    url: https://us.florislondon.com/products/white-rose-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#eef0e2"
+  juice: "#dfe2b4"
+  cap: "cylinder"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f2ee"
+  source: "fl_page"

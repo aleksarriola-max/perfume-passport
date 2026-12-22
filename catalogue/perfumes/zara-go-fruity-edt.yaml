@@ -1,0 +1,76 @@
+id: zara-go-fruity-edt
+house: zara
+name: "Go Fruity"
+live: false
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "rose"
+    status: verified
+    sources:
+    - z_page
+  - note: "iris"
+    status: verified
+    sources:
+    - z_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "playful"
+  - "sweet"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Go Fruity EDT - Zara (US)"
+    url: https://www.zara.com/us/en/go-fruity-edt-90-ml--3-04-fl--oz---p20120692.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#eef4f6"
+  juice: "#d8ecf0"
+  cap: "cylinder"
+  cap_colour: "#f2f2f0"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f3ecdd"
+  source: "z_page"

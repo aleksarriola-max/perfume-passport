@@ -1,0 +1,97 @@
+id: zara-navy-black-edt
+house: zara
+name: "Navy Black"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "nectarine"
+    status: verified
+    sources:
+    - z_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - z_page
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - z_page
+  - note: "sage"
+    status: verified
+    sources:
+    - z_page
+  - note: "coffee"
+    status: verified
+    sources:
+    - z_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - z_page
+  - note: "amber"
+    status: verified
+    sources:
+    - z_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Navy Black EDT - Zara (US)"
+    url: https://www.zara.com/us/en/navy-black-edt-100ml--3-38-fl--oz--p20210928.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#1e2a78"
+  opaque: true
+  cap: "block"
+  cap_colour: "#14161a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#8a94c8"
+  source: "z_page"

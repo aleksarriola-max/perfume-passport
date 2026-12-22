@@ -1,0 +1,78 @@
+id: zara-gracefully-me-edp
+house: zara
+name: "Gracefully Me"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - z_page
+  - note: "tuberose"
+    status: verified
+    sources:
+    - z_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "soft"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Gracefully Me EDP - Zara (US)"
+    url: https://www.zara.com/us/en/gracefully-me-edp-100-ml--3-4-fl--oz---p20113036.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f6e6c8"
+  juice: "#f0c070"
+  cap: "sphere"
+  cap_colour: "#1a1a1a"
+  accent: "#c9a55a"
+  label: "band"
+  label_size: "small"
+  label_colour: "#f1ebe0"
+  source: "z_page"

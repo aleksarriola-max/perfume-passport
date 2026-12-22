@@ -1,0 +1,71 @@
+id: zara-red-eclipse-edp
+house: zara
+name: "Red Eclipse"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - z_set
+  - note: "sage"
+    status: verified
+    sources:
+    - z_set
+  - note: "leather"
+    status: verified
+    sources:
+    - z_set
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Red Eclipse EDP - Zara (US)"
+    url: https://www.zara.com/us/en/red-eclipse-edp-100ml--3-38-fl--oz--p20220329.html
+    accessed: '2026-12-22'
+  z_set:
+    kind: official
+    title: "Blue Zenith + Red Eclipse EDP duo set - Zara (US)"
+    url: https://www.zara.com/us/en/blue-zenith-red-eclipse-edp-2x100ml--3-4-fl-oz--p20220382.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "The single-product page names no materials. The notes come from the house's own duo-set page (Blue Zenith + Red Eclipse), which names three materials for this fragrance."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."

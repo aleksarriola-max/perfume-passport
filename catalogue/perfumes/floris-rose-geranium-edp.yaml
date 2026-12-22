@@ -1,0 +1,94 @@
+id: floris-rose-geranium-edp
+house: floris
+name: Rose Geranium
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: citronella
+    status: verified
+    sources:
+    - fl_page
+  - note: geranium
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: palmarosa
+    status: verified
+    sources:
+    - fl_page
+  - note: rose
+    status: verified
+    sources:
+    - fl_page
+  - note: rosewood
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: Rose Geranium Eau de Parfum - Floris London (US)
+    url: https://us.florislondon.com/products/rose-geranium-limited-edition
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.
+- The house page is titled 'Limited Edition Eau de Parfum'; the same notes appear
+  on the matching Ledger Series page, which names no concentration.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#eef2ee"
+  juice: "#e0e4d0"
+  cap: "cylinder"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#20a67c"
+  source: "fl_page"

@@ -1,0 +1,70 @@
+id: zara-amber-affogato-parfum
+house: zara
+name: "Amber Affogato"
+live: false
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Jordi Fernández"
+  status: verified
+  sources:
+  - z_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "coffee"
+    status: verified
+    sources:
+    - z_page
+  - note: "amber"
+    status: verified
+    sources:
+    - z_page
+  - note: "ice cream"
+    display: "Vanilla Ice Cream"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Amber Affogato Parfum - Zara (US)"
+    url: https://www.zara.com/us/en/amber-affogato-parfum-100ml--3-4-fl--oz---p20110883.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."

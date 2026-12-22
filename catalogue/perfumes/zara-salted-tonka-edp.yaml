@@ -1,0 +1,79 @@
+id: zara-salted-tonka-edp
+house: zara
+name: "Salted Tonka"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "sea salt"
+    display: "Sea Salt Crystals"
+    status: verified
+    sources:
+    - z_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - z_page
+  - note: "coffee"
+    display: "Mocha Foam"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Salted Tonka EDP - Zara (US)"
+    url: https://www.zara.com/us/en/salted-tonka-edp-50ml--1-7-fl--oz---p20110380.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#efe0d0"
+  juice: "#c89a78"
+  cap: "tall-cylinder"
+  cap_colour: "#c9a85a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "z_page"

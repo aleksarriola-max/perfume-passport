@@ -1,0 +1,80 @@
+id: zara-oud-vibrant-leather-edp
+house: zara
+name: "Oud Vibrant Leather"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Jérôme Epinette"
+  status: verified
+  sources:
+  - z_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - z_page
+  - note: "kumquat"
+    status: verified
+    sources:
+    - z_page
+  - note: "apple"
+    status: verified
+    sources:
+    - z_page
+  - note: "incense"
+    status: verified
+    sources:
+    - z_page
+  - note: "oud"
+    display: "Agarwood"
+    status: verified
+    sources:
+    - z_page
+  - note: "oak"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Oud Vibrant Leather EDP - Zara (US)"
+    url: https://www.zara.com/us/en/oud-vibrant-leather-edp-100ml--3-38-fl--oz--p25210003.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."

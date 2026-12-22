@@ -1,0 +1,116 @@
+id: floris-bouquet-de-la-reine-edt
+house: floris
+name: Bouquet de La Reine
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fl_page
+  - note: blackcurrant bud
+    display: Blackcurrant Buds
+    status: verified
+    sources:
+    - fl_page
+  - note: peach
+    status: verified
+    sources:
+    - fl_page
+  - note: violet leaf
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - fl_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fl_page
+  - note: rose
+    status: verified
+    sources:
+    - fl_page
+  - note: tuberose
+    status: verified
+    sources:
+    - fl_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - fl_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fl_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: Bouquet de La Reine Eau de Toilette - Floris London (US)
+    url: https://us.florislondon.com/products/bouquet-de-la-reine-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#eef2f0"
+  juice: "#eef0e6"
+  cap: "cylinder"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f6cfae"
+  source: "fl_page"

@@ -1,0 +1,107 @@
+id: floris-71-72-edp
+house: floris
+name: 71/72
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - fl_page
+  - note: bergamot
+    status: verified
+    sources:
+    - fl_page
+  - note: juniper
+    status: verified
+    sources:
+    - fl_page
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - fl_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fl_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - fl_page
+  - note: oud
+    status: verified
+    sources:
+    - fl_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - fl_page
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - fl_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fl_page:
+    kind: official
+    title: 71/72 Eau de Parfum - Floris London (US)
+    url: https://us.florislondon.com/products/71-72-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.florislondon.com).
+  The page labels top, middle and base notes, so layers are published; note wording
+  is the house's, mapped to the catalogue vocabulary with the house wording in display
+  where it differs. Launch year and perfumer are not stated on the page and no press
+  was searched, so both are not_verified.
+- Frankincense is stored as olibanum with display Frankincense, as in the existing
+  Floris Santal passports.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#eeeccc"
+  juice: "#d8c070"
+  cap: "cylinder"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1f2a52"
+  source: "fl_page"

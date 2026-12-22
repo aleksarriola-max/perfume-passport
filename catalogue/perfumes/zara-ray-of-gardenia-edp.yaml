@@ -1,0 +1,79 @@
+id: zara-ray-of-gardenia-edp
+house: zara
+name: "Ray of Gardenia"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "passion fruit"
+    status: verified
+    sources:
+    - z_page
+  - note: "orchid"
+    status: verified
+    sources:
+    - z_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - z_page
+  - note: "praline"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "playful"
+  - "sweet"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Ray of Gardenia EDP - Zara (US)"
+    url: https://www.zara.com/us/en/ray-of-gardenia-edp-90-ml--3-04-fl--oz---p20120605.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f4ece6"
+  juice: "#e98a63"
+  cap: "dome"
+  cap_colour: "#5a1a4a"
+  accent: "#c9bc9b"
+  label: "printed"
+  label_size: "large"
+  source: "z_page"

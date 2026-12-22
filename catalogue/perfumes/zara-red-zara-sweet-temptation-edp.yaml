@@ -1,0 +1,82 @@
+id: zara-red-zara-sweet-temptation-edp
+house: zara
+name: "Red Zara Sweet Temptation"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - z_page
+  heart:
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - z_page
+  base:
+  - note: "moss"
+    status: verified
+    sources:
+    - z_page
+  - note: "amberwood"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Red Zara Sweet Temptation EDP - Zara (US)"
+    url: https://www.zara.com/us/en/red-zara-sweet-temptation-edp-80-ml--2-71-fl--oz---p20110705.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "Layers follow the order in the house's own text (opening, heart and base wording); every named material is placed that way."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#eef0e0"
+  juice: "#c9cc9a"
+  cap: "cylinder"
+  cap_colour: "#c9a85a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d9c98a"
+  source: "z_page"

@@ -1,0 +1,67 @@
+id: zara-into-red-zaraillusion-parfum
+house: zara
+name: "Into Red ZaraIllusion"
+live: false
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "plum"
+    status: verified
+    sources:
+    - z_page
+  - note: "tonka bean"
+    display: "Candied Tonka Bean"
+    status: verified
+    sources:
+    - z_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Into Red ZaraIllusion Parfum - Zara (US)"
+    url: https://www.zara.com/us/en/into-red-zaraillusion-parfum-80ml--2-72-fl--oz---p20110532.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "Into Red is a limited edition that reinterprets the named fragrance; the page names only some of its materials, so the list is partial. 'Wild fruits' (where used) is generic and not recorded."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."

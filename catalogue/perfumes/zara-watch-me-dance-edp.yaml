@@ -1,0 +1,79 @@
+id: zara-watch-me-dance-edp
+house: zara
+name: "Watch Me Dance"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - z_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "red fruits"
+    display: "Red Fruit Syrup"
+    status: verified
+    sources:
+    - z_page
+  - note: "tiger lily"
+    display: "Tiger Lily Orchid"
+    status: verified
+    sources:
+    - z_page
+  - note: "caramel"
+    status: verified
+    sources:
+    - z_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  z_page:
+    kind: official
+    title: "Watch Me Dance EDP - Zara (US)"
+    url: https://www.zara.com/us/en/watch-me-dance-edp-100ml--3-4-fl--oz---p20120311.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from Zara's US product page (zara.com/us). Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer."
+- "The page names materials without a stated top/heart/base order, so notes are unlayered."
+- "Draft: the page names only 3 materials; 4 are needed to ship."
+- "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#e8c8d4"
+  juice: "#b0285a"
+  cap: "cylinder"
+  cap_colour: "#4a1428"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e8c9d8"
+  source: "z_page"
