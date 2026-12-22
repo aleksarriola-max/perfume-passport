@@ -1,0 +1,97 @@
+id: afnan-9-am-dive-edp
+house: afnan
+name: "9 AM Dive"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_9_am_dive_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  - note: "mint"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  - note: "blackcurrant"
+    display: "Black Currant"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  heart:
+  - note: "apple"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  - note: "incense"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  - note: "cedar"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  - note: "jasmine"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  - note: "ginger"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - afnan_9_am_dive_us
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_9_am_dive_us:
+    kind: official
+    title: "9 AM Dive - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/9-am-dive
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

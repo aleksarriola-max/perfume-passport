@@ -1,0 +1,83 @@
+id: coach-blue-edt
+house: coach
+name: Coach Blue
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - coach_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: lime
+    status: verified
+    sources:
+    - coach_page
+  - note: absinthe
+    status: verified
+    sources:
+    - coach_page
+  heart:
+  - note: black pepper
+    status: verified
+    sources:
+    - coach_page
+  - note: ozone
+    display: Ozonic Accord
+    status: verified
+    sources:
+    - coach_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - coach_page
+  - note: amber
+    status: verified
+    sources:
+    - coach_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  coach_page:
+    kind: official
+    title: Coach Blue Eau de Toilette 100 ml - Coach (US)
+    url: https://www.coach.com/products/coach-blue-eau-de-toilette-100ml/B1087.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (coach.com; Coach
+  fragrance is made under licence by Interparfums, D-010). Launch year and perfumer
+  are not on the page and no press was searched, so both are not_verified.
+- The page gives an order in prose (opens with, then, drying down to), so layers are
+  house_prose.
+- Generic wording (citrus, woods, musky notes) was dropped; only named materials are
+  kept, with the house wording in display.

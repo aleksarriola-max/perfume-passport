@@ -1,0 +1,94 @@
+id: afnan-souvenir-floral-bouquet-edp
+house: afnan
+name: "Souvenir Floral Bouquet"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_souvenir_floral_bouquet_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lychee"
+    display: "Litchi"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  - note: "rhubarb"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  - note: "lily of the valley"
+    display: "Muguet"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  - note: "peony"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  - note: "cashmere wood"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_souvenir_floral_bouquet_us
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_souvenir_floral_bouquet_us:
+    kind: official
+    title: "Souvenir Floral Bouquet - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/souvenir-floral-bouquet
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

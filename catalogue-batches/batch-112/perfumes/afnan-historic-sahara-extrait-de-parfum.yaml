@@ -1,0 +1,98 @@
+id: afnan-historic-sahara-extrait-de-parfum
+house: afnan
+name: "Historic Sahara"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - afnan_historic_sahara_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  - note: "cardamom"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  heart:
+  - note: "elemi"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  - note: "sugar"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  - note: "almond"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  - note: "praline"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - afnan_historic_sahara_us
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "cosy"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_historic_sahara_us:
+    kind: official
+    title: "Historic Sahara - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/historic-sahara
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

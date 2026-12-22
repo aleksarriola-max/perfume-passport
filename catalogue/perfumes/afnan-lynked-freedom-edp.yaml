@@ -1,0 +1,85 @@
+id: afnan-lynked-freedom-edp
+house: afnan
+name: "Lynked Freedom"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_lynked_freedom_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_lynked_freedom_us
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - afnan_lynked_freedom_us
+  - note: "sage"
+    status: verified
+    sources:
+    - afnan_lynked_freedom_us
+  heart:
+  - note: "lavender"
+    status: verified
+    sources:
+    - afnan_lynked_freedom_us
+  - note: "cardamom"
+    status: verified
+    sources:
+    - afnan_lynked_freedom_us
+  - note: "juniper"
+    display: "Juniper Berry"
+    status: verified
+    sources:
+    - afnan_lynked_freedom_us
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - afnan_lynked_freedom_us
+  - note: "caramel"
+    status: verified
+    sources:
+    - afnan_lynked_freedom_us
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_lynked_freedom_us:
+    kind: official
+    title: "Lynked Freedom - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/lynked-freedom
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

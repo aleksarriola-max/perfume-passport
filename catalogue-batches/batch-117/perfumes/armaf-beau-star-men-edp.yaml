@@ -1,0 +1,83 @@
+id: armaf-beau-star-men-edp
+house: armaf
+name: Beau Star Men
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: marine
+    display: Marine note
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: bay
+    display: Bay Leaf
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Beau Star Men - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/beau-star-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Generic terms on the page left out as not notes: Woody Notes.'
+- 'Page wording read as the same material: Marine note -> marine; Bay Leaf -> bay; is Sandal -> sandalwood.'

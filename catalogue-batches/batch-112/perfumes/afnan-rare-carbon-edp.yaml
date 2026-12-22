@@ -1,0 +1,99 @@
+id: afnan-rare-carbon-edp
+house: afnan
+name: "Rare Carbon"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_rare_carbon_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "leather"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  - note: "violet leaf"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  - note: "cinnamon"
+    display: "Cinnamon Bark"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  - note: "nutmeg"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  - note: "violet"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  - note: "oud"
+    display: "Oud Wood"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_rare_carbon_us
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_rare_carbon_us:
+    kind: official
+    title: "Rare Carbon - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/rare-carbon
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

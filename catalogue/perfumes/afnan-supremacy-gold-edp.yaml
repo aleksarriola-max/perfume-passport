@@ -1,0 +1,85 @@
+id: afnan-supremacy-gold-edp
+house: afnan
+name: "Supremacy Gold"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_supremacy_gold_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - afnan_supremacy_gold_us
+  - note: "neroli"
+    status: verified
+    sources:
+    - afnan_supremacy_gold_us
+  heart:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - afnan_supremacy_gold_us
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - afnan_supremacy_gold_us
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_supremacy_gold_us
+  base:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - afnan_supremacy_gold_us
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_supremacy_gold_us
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - afnan_supremacy_gold_us
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_supremacy_gold_us:
+    kind: official
+    title: "Supremacy Gold - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/supremacy-gold
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

@@ -1,0 +1,74 @@
+id: rasasi-true-nature-edp
+house: rasasi
+name: "True Nature"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - r
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "mandarin"
+    status: verified
+    sources:
+    - r
+  - note: "kiwi"
+    status: verified
+    sources:
+    - r
+  heart:
+  - note: "clary sage"
+    status: verified
+    sources:
+    - r
+  base:
+  - note: "rose"
+    status: verified
+    sources:
+    - r
+  - note: "musk"
+    status: verified
+    sources:
+    - r
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  r:
+    kind: official
+    title: "Rasasi, Occidental products list: True Nature (rasasi.com)"
+    url: https://www.rasasi.com/product/OCCIDENTAL
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Source is the product detail panel on the house's own product list at rasasi.com (the site has no separate page per fragrance, so the panel opens on the list URL). Concentration and notes are as printed there. Launch year and perfumer are not stated, so both are not_verified."
+- "This fragrance sits on the house's Occidental list, which looks like a legacy catalogue (old text, spelling slips, some entries with no description). It is on the house site, so it is added; reviewer to confirm it is still current (D-019)."
+- "Layers come from the house's own prose order (basis house_prose)."
+- "The house text gives an explicit order (opening, heart, base). 'Aqueous cactus', 'resin notes' and 'exotic woods' are generic or not matched to a vocabulary note and are not recorded."

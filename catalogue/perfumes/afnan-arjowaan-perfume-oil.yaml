@@ -1,0 +1,64 @@
+id: afnan-arjowaan-perfume-oil
+house: afnan
+name: "Arjowaan"
+live: false
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - afnan_arjowaan_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_arjowaan_us
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_arjowaan_us
+  - note: "oud"
+    display: "Agarwood"
+    status: verified
+    sources:
+    - afnan_arjowaan_us
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_arjowaan_us:
+    kind: official
+    title: "Arjowaan - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/arjowaan
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "Draft: fewer than 4 house-named materials, so it cannot ship live. The house page gives top, middle and base lists, but the named materials are too few to keep a pyramid (D-011); stored as one unlayered list."
+- "Sold by the house as a concentrated oil; stored as Perfume Oil (D-017)."

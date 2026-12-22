@@ -1,0 +1,100 @@
+id: afnan-cherry-bouquet-edp
+house: afnan
+name: "Cherry Bouquet"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_cherry_bouquet_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "cherry"
+    display: "Black Cherry / Cherry Liqueur / Sour Cherry"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  - note: "almond"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  heart:
+  - note: "plum"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  - note: "rose"
+    display: "Damask Rose"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  - note: "raspberry"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  base:
+  - note: "clove"
+    display: "Cloves"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  - note: "cedar"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  - note: "patchouli"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  - note: "vetiver"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_cherry_bouquet_us
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "office"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_cherry_bouquet_us:
+    kind: official
+    title: "Cherry Bouquet - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/cherry-bouquet
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."
+- "Black cherry, cherry liqueur and sour cherry on the page are merged into one cherry note, both wordings in display."

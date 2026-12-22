@@ -1,0 +1,79 @@
+id: armaf-oros-pure-cloisonne-edp
+house: armaf
+name: Oros Pure Cloisonne
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cedar leaf
+    display: Cedar Leaves
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: passion fruit
+    status: verified
+    sources:
+    - h
+  - note: thyme
+    status: verified
+    sources:
+    - h
+  base:
+  - note: ambrocenide
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Oros Pure Cloisonne - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/oros-pure-cloissone
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
+- The top line "Amber Vanilla Bergamot" runs three materials together without separators and is left out as ambiguous.

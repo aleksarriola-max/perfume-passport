@@ -1,0 +1,105 @@
+id: tiffany-and-co-rose-gold-intense-edp
+house: tiffany-and-co
+name: Rose Gold Intense
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pg
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: pink pepper
+    display: Pink Pepper Extract
+    status: verified
+    sources:
+    - pg
+    - coll
+  heart:
+  - note: orange blossom
+    display: Orange Flower Accord
+    status: verified
+    sources:
+    - pg
+    - coll
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - pg
+    - coll
+  - note: rose
+    display: Turkish Rose Oil
+    status: verified
+    sources:
+    - pg
+    - coll
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - pg
+    - coll
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - pg
+    - coll
+  - note: sugar
+    display: Pink Sugar
+    status: verified
+    sources:
+    - pg
+    - coll
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - pg
+    - coll
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pg:
+    kind: official
+    title: Rose Gold Intense Eau de Parfum 1.6 oz. - Tiffany & Co. (US)
+    url: https://www.tiffany.com/home-accessories/fragrances/fragrance-glass-fragrances-3951383025.html
+    accessed: '2026-12-22'
+  coll:
+    kind: official
+    title: Tiffany Eau de Parfum collection - Tiffany & Co. (US)
+    url: https://www.tiffany.com/world-of-tiffany/collections/tiffany-eau-de-parfum.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any perfumer come from the house's own US product page (tiffany.com). Fragrance is made under licence by Coty (D-010); no Coty page was used.
+- The house describes the scent in order (opening, heart, base), so layers are house_prose. Generic words ('sparkling citrus and fruits', 'warm woods') are not notes and are left out. Orris butter is mapped
+  to iris. Launch year and perfumer are not stated on the page.

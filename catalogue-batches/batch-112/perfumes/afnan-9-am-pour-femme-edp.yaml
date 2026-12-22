@@ -1,0 +1,85 @@
+id: afnan-9-am-pour-femme-edp
+house: afnan
+name: "9 AM Pour Femme"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_9_am_pour_femme_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    status: verified
+    sources:
+    - afnan_9_am_pour_femme_us
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_9_am_pour_femme_us
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - afnan_9_am_pour_femme_us
+  heart:
+  - note: "blackcurrant"
+    display: "Black Currant"
+    status: verified
+    sources:
+    - afnan_9_am_pour_femme_us
+  - note: "raspberry"
+    status: verified
+    sources:
+    - afnan_9_am_pour_femme_us
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_9_am_pour_femme_us
+  - note: "orange"
+    status: verified
+    sources:
+    - afnan_9_am_pour_femme_us
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_9_am_pour_femme_us
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_9_am_pour_femme_us:
+    kind: official
+    title: "9 AM Pour Femme - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/9-am-pour-femme
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

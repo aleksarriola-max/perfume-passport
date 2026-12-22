@@ -1,0 +1,86 @@
+id: armaf-odyssey-limoni-edp
+house: armaf
+name: Odyssey Limoni
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: orange
+    display: Sweet Orange
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: mandarin
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Odyssey Limoni - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/armaf-odyssey-limoni-fresh-edition
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
+- Same name on other pages (odyssey-limoni-3-4, odyssey-limoni-311929, size listings); one passport. "Marine Notes" (heart) is generic and "Blue Tea" (base) is not a clearly identified material, so both are left out.

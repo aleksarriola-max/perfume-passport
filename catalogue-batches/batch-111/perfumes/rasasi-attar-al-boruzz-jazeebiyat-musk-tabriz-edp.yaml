@@ -1,0 +1,113 @@
+id: rasasi-attar-al-boruzz-jazeebiyat-musk-tabriz-edp
+house: rasasi
+name: "Attar Al Boruzz Jazeebiyat Musk Tabriz"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - r
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - r
+  - note: "mandarin"
+    display: "Italian mandarin"
+    status: verified
+    sources:
+    - r
+  - note: "coconut"
+    status: verified
+    sources:
+    - r
+  - note: "peach"
+    status: verified
+    sources:
+    - r
+  - note: "blackcurrant"
+    display: "Blackcurrant and French cassis"
+    status: verified
+    sources:
+    - r
+  heart:
+  - note: "tuberose"
+    display: "Indian tuberose"
+    status: verified
+    sources:
+    - r
+  - note: "rose"
+    display: "Indian rose"
+    status: verified
+    sources:
+    - r
+  - note: "iris"
+    display: "Tuscan orris"
+    status: verified
+    sources:
+    - r
+  - note: "orange blossom"
+    display: "Tunisian orange blossom"
+    status: verified
+    sources:
+    - r
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - r
+  - note: "musk"
+    status: verified
+    sources:
+    - r
+  - note: "vanilla"
+    display: "Madagascan vanilla"
+    status: verified
+    sources:
+    - r
+  - note: "oud"
+    display: "Indian oudh"
+    status: verified
+    sources:
+    - r
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  r:
+    kind: official
+    title: "Rasasi, Oriental products list: Attar Al Boruzz Jazeebiyat Musk Tabriz (rasasi.com)"
+    url: https://www.rasasi.com/product/ORIENTAL
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Source is the product detail panel on the house's own product list at rasasi.com (the site has no separate page per fragrance, so the panel opens on the list URL). Concentration and notes are as printed there. Launch year and perfumer are not stated, so both are not_verified."
+- "The house labels top, middle and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display."
+- "The page names both blackcurrant and French cassis in the top; they are one material and are merged into one entry with both wordings in display."

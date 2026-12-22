@@ -1,0 +1,55 @@
+id: afnan-silver-musk-perfume-oil
+house: afnan
+name: "Silver Musk"
+live: false
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - afnan_silver_musk_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_silver_musk_us
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_silver_musk_us:
+    kind: official
+    title: "Silver Musk - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/silver-musk
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "Draft: fewer than 4 house-named materials, so it cannot ship live. The house page gives top, middle and base lists, but the named materials are too few to keep a pyramid (D-011); stored as one unlayered list."
+- "The page describes it as a concentrated perfume oil; stored as Perfume Oil."

@@ -1,0 +1,90 @@
+id: afnan-highness-iv-edp
+house: afnan
+name: "Highness IV"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_highness_iv_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+  - note: "saffron"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+  - note: "rose"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+  heart:
+  - note: "oud"
+    display: "Oud Wood"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+  - note: "patchouli"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+  base:
+  - note: "amber"
+    display: "Dry Amber"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_highness_iv_us
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "office"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_highness_iv_us:
+    kind: official
+    title: "Highness IV - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/highness-iv
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

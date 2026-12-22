@@ -1,0 +1,109 @@
+id: afnan-9-pm-night-out-extrait-de-parfum
+house: afnan
+name: "9 PM Night Out"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - afnan_9pm_night_out_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "dragon fruit"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "cognac"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "lavender"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "apple"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  heart:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "mahonial"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "suede"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "toffee"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "cedar"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  base:
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "akigalawood"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "ambrofix"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+  - note: "patchouli"
+    status: verified
+    sources:
+    - afnan_9pm_night_out_us
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "cosy"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_9pm_night_out_us:
+    kind: official
+    title: "9 PM Night Out - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/9pm-night-out
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

@@ -1,0 +1,103 @@
+id: afnan-delicious-bouquet-edp
+house: afnan
+name: "Delicious Bouquet"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_delicious_bouquet_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  heart:
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "sugar"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "rum"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "panna cotta"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "honey"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  base:
+  - note: "tonka bean"
+    display: "Tonka Beans"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "caramel"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_delicious_bouquet_us
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "cosy"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_delicious_bouquet_us:
+    kind: official
+    title: "Delicious Bouquet - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/delicious-bouquet
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."
+- "\"Panna cotta\" is recorded as its own note as the house names it."

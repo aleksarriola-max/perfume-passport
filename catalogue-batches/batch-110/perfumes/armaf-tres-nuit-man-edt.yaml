@@ -1,0 +1,83 @@
+id: armaf-tres-nuit-man-edt
+house: armaf
+name: Tres Nuit Man
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: verbena
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Tres Nuit Man - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/tres-nuit
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's
+  official shop). The page lists top, middle and base notes, so layers are published.
+  Launch year is not stated on the page and no press was searched, so it is not_verified.
+- '''Spicy accords'' in the heart is generic and dropped.'

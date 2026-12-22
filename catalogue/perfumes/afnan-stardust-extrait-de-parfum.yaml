@@ -1,0 +1,109 @@
+id: afnan-stardust-extrait-de-parfum
+house: afnan
+name: "Stardust"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - afnan_stardust_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "mandarin"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "orange"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "aldehydes"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  heart:
+  - note: "caramel"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "cognac"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "myrrh"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "tonka bean"
+    display: "Tonka Beans"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "oak"
+    status: verified
+    sources:
+    - afnan_stardust_us
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_stardust_us
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_stardust_us:
+    kind: official
+    title: "Stardust - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/stardust
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

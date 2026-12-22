@@ -1,0 +1,98 @@
+id: tiffany-and-co-tiffany-and-love-for-her-edp
+house: tiffany-and-co
+name: Tiffany & Love for Her
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pg
+launch_year:
+  status: not_verified
+perfumer:
+  value: Honorine Blanc and Marie Salamagne
+  status: verified
+  sources:
+  - pg
+notes:
+  basis: house_prose
+  top:
+  - note: basil
+    display: Blue Basil
+    status: verified
+    sources:
+    - pg
+  - note: blackcurrant
+    status: verified
+    sources:
+    - pg
+  - note: grapefruit
+    status: verified
+    sources:
+    - pg
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - pg
+  - note: jasmine
+    status: verified
+    sources:
+    - pg
+  - note: tuberose
+    display: Tuberose Flower
+    status: verified
+    sources:
+    - pg
+  - note: sequoia
+    display: Blue Sequoia
+    status: verified
+    sources:
+    - pg
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - pg
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - pg
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pg:
+    kind: official
+    title: Tiffany & Love Eau de Parfum for Her 1.6 oz. - Tiffany & Co. (US)
+    url: https://www.tiffany.com/home-accessories/fragrances/fragrance-glass-fragrances-3951368473.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any perfumer come from the house's own US product page (tiffany.com). Fragrance is made under licence by Coty (D-010); no Coty page was used.
+- The page labels top and middle notes; its text puts blue sequoia in the heart and vetiver and cedarwood in the base, so layers are house_prose. Blue basil is mapped to basil and blue sequoia to sequoia,
+  with the house wording in display. Launch year not stated on the page.

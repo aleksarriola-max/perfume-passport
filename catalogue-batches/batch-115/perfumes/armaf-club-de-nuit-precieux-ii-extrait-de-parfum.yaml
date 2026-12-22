@@ -1,0 +1,110 @@
+id: armaf-club-de-nuit-precieux-ii-extrait-de-parfum
+house: armaf
+name: "Club de Nuit Precieux II"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - h
+  - note: "lavender"
+    status: verified
+    sources:
+    - h
+  - note: "saffron"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "nutmeg"
+    status: verified
+    sources:
+    - h
+  - note: "cardamom"
+    status: verified
+    sources:
+    - h
+  - note: "licorice"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+  - note: "caramel"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+  - note: "labdanum"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "oud"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Club de Nuit Precieux II - Armaf official US shop (armaf.com)"
+    url: https://armaf.com/products/club-de-nuit-precieux-ii
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop), which labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no other source was used, so both are not_verified.
+- "'Smoky notes' in the heart is generic and dropped."

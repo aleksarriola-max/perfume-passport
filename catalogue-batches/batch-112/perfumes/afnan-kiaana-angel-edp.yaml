@@ -1,0 +1,93 @@
+id: afnan-kiaana-angel-edp
+house: afnan
+name: "Kiaana Angel"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_kiaana_angel_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pistachio"
+    display: "Pistachio Gelato"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+  - note: "bergamot"
+    display: "Italian Bergamot"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+  - note: "raspberry"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+  - note: "peach"
+    display: "White Peach"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+  - note: "pear"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+    - afnan_kiaana_angel_us
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "playful"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_kiaana_angel_us:
+    kind: official
+    title: "Kiaana Angel - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/kiaana-angel
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

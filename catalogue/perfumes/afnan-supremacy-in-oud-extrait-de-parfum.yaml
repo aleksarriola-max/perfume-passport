@@ -1,0 +1,77 @@
+id: afnan-supremacy-in-oud-extrait-de-parfum
+house: afnan
+name: "Supremacy in Oud"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - afnan_supremacy_oud_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "saffron"
+    status: verified
+    sources:
+    - afnan_supremacy_oud_us
+  - note: "lavender"
+    status: verified
+    sources:
+    - afnan_supremacy_oud_us
+  - note: "nutmeg"
+    status: verified
+    sources:
+    - afnan_supremacy_oud_us
+  heart:
+  - note: "oud"
+    display: "Agarwood"
+    status: verified
+    sources:
+    - afnan_supremacy_oud_us
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_supremacy_oud_us
+  - note: "patchouli"
+    status: verified
+    sources:
+    - afnan_supremacy_oud_us
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_supremacy_oud_us:
+    kind: official
+    title: "Supremacy in Oud - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/supremacy-oud
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

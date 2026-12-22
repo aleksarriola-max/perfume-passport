@@ -1,0 +1,71 @@
+id: afnan-zabarjad-perfume-oil
+house: afnan
+name: "Zabarjad"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - afnan_zarberjad_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_zarberjad_us
+  heart:
+  - note: "peach"
+    status: verified
+    sources:
+    - afnan_zarberjad_us
+  base:
+  - note: "honey"
+    status: verified
+    sources:
+    - afnan_zarberjad_us
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - afnan_zarberjad_us
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "cosy"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_zarberjad_us:
+    kind: official
+    title: "Zabarjad - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/zarberjad
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."
+- "The page calls it an oil (oil notes, CPC 25 ML); stored as Perfume Oil. Page title spells it Zabarjad."

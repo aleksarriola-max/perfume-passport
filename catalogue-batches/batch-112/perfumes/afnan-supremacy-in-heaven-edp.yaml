@@ -1,0 +1,77 @@
+id: afnan-supremacy-in-heaven-edp
+house: afnan
+name: "Supremacy in Heaven"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_supremacy_in_heaven_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_supremacy_in_heaven_us
+  - note: "mandarin"
+    status: verified
+    sources:
+    - afnan_supremacy_in_heaven_us
+  heart:
+  - note: "green tea"
+    status: verified
+    sources:
+    - afnan_supremacy_in_heaven_us
+  - note: "blackcurrant"
+    display: "Black Currant"
+    status: verified
+    sources:
+    - afnan_supremacy_in_heaven_us
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_supremacy_in_heaven_us
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - afnan_supremacy_in_heaven_us
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_supremacy_in_heaven_us:
+    kind: official
+    title: "Supremacy in Heaven - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/supremacy-in-heaven
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

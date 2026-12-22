@@ -1,0 +1,83 @@
+id: coach-dreams-edp
+house: coach
+name: Dreams
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - coach_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bitter orange
+    status: verified
+    sources:
+    - coach_page
+  - note: pear
+    status: verified
+    sources:
+    - coach_page
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - coach_page
+  - note: cactus flower
+    status: verified
+    sources:
+    - coach_page
+  base:
+  - note: joshua tree
+    status: verified
+    sources:
+    - coach_page
+  - note: ambroxan
+    display: Ambroxan musk
+    status: verified
+    sources:
+    - coach_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  coach_page:
+    kind: official
+    title: Dreams Eau de Parfum 90 ml - Coach (US)
+    url: https://www.coach.com/products/dreams-eau-de-parfum-90ml/B1085.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (coach.com; Coach
+  fragrance is made under licence by Interparfums, D-010). Launch year and perfumer
+  are not on the page and no press was searched, so both are not_verified.
+- The page gives an order in prose (opens with, then, drying down to), so layers are
+  house_prose.
+- Generic wording (citrus, woods, musky notes) was dropped; only named materials are
+  kept, with the house wording in display.

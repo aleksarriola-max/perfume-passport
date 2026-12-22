@@ -1,0 +1,85 @@
+id: afnan-kiaana-vibes-edp
+house: afnan
+name: "Kiaana Vibes"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_kiaana_vibes_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "dragon fruit"
+    display: "Pitahaya"
+    status: verified
+    sources:
+    - afnan_kiaana_vibes_us
+  - note: "pear"
+    status: verified
+    sources:
+    - afnan_kiaana_vibes_us
+  heart:
+  - note: "peony"
+    status: verified
+    sources:
+    - afnan_kiaana_vibes_us
+  - note: "frangipani"
+    status: verified
+    sources:
+    - afnan_kiaana_vibes_us
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_kiaana_vibes_us
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - afnan_kiaana_vibes_us
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_kiaana_vibes_us
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_kiaana_vibes_us
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_kiaana_vibes_us:
+    kind: official
+    title: "Kiaana Vibes - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/kiaana-vibes
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

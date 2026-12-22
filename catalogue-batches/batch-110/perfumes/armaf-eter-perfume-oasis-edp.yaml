@@ -1,0 +1,110 @@
+id: armaf-eter-perfume-oasis-edp
+house: armaf
+name: Eter Perfume Oasis
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: pineapple
+    status: verified
+    sources:
+    - h
+  - note: peach
+    status: verified
+    sources:
+    - h
+  - note: passion fruit
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: freesia
+    status: verified
+    sources:
+    - h
+  - note: violet leaf
+    display: Violet leaves
+    status: verified
+    sources:
+    - h
+  - note: cashmere wood
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eter Perfume Oasis - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/eter-perfume-oasis
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's
+  official shop). The page lists top, middle and base notes, so layers are published.
+  Launch year is not stated on the page and no press was searched, so it is not_verified.
+- The house's top line also lists 'Pear Plum'; it is ambiguous (pear or plum) so it
+  is left out rather than guessed.

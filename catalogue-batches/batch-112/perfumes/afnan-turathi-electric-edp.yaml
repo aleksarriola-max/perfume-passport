@@ -1,0 +1,100 @@
+id: afnan-turathi-electric-edp
+house: afnan
+name: "Turathi Electric"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_turathi_electric_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  - note: "grapefruit"
+    display: "Pink Grapefruit"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  - note: "pear"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  - note: "mandarin"
+    display: "Mandarin Orange"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  heart:
+  - note: "apple"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  - note: "amber"
+    display: "Amber Dry"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - afnan_turathi_electric_us
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_turathi_electric_us:
+    kind: official
+    title: "Turathi Electric - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/turathi-electric
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

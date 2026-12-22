@@ -1,0 +1,93 @@
+id: afnan-supremacy-incense-edp
+house: afnan
+name: "Supremacy Incense"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_supremacy_incense_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  - note: "oregano"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  - note: "pepper"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  heart:
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  - note: "labdanum"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  - note: "opoponax"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  base:
+  - note: "leather"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  - note: "patchouli"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+  - note: "oud"
+    status: verified
+    sources:
+    - afnan_supremacy_incense_us
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_supremacy_incense_us:
+    kind: official
+    title: "Supremacy Incense - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/supremacy-incense
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."
+- "The house page lists exactly the same notes as Supremacy Noir; kept as the house gives them, reviewer may want to confirm."

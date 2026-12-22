@@ -1,0 +1,92 @@
+id: afnan-kiaana-crush-edp
+house: afnan
+name: "Kiaana Crush"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_kiaana_crush_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "saffron"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+  heart:
+  - note: "passion fruit"
+    display: "Passionfruit"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+  - note: "patchouli"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+  - note: "oud"
+    display: "Agarwood"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+  base:
+  - note: "vanilla"
+    display: "Madagascar Vanilla"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+  - note: "incense"
+    status: verified
+    sources:
+    - afnan_kiaana_crush_us
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_kiaana_crush_us:
+    kind: official
+    title: "Kiaana Crush - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/kiaana-crush
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

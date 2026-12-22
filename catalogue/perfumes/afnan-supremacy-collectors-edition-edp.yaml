@@ -1,0 +1,89 @@
+id: afnan-supremacy-collectors-edition-edp
+house: afnan
+name: "Supremacy Collectors Edition"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_supremacy_collectors_edition_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pineapple"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+  - note: "bergamot"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+  - note: "apple"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+  heart:
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+  - note: "birch"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+  - note: "amber"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+  base:
+  - note: "oakmoss"
+    display: "Oak Moss"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+  - note: "musk"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+  - note: "ambergris"
+    status: verified
+    sources:
+    - afnan_supremacy_collectors_edition_us
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_supremacy_collectors_edition_us:
+    kind: official
+    title: "Supremacy Collectors Edition - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/supremacy-collectors-edition
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."

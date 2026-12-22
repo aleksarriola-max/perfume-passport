@@ -1,0 +1,103 @@
+id: armaf-connoisseur-man-edp
+house: armaf
+name: Connoisseur Man
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    display: Green Apple
+    status: verified
+    sources:
+    - h
+  - note: grapefruit
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  - note: aldehydes
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    status: verified
+    sources:
+    - h
+  - note: sage
+    status: verified
+    sources:
+    - h
+  base:
+  - note: olibanum
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Connoisseur Man - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/connoisseur-spr-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Page wording read as the same material: Green Apple -> apple.'

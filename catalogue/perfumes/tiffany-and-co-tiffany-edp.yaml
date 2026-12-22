@@ -1,0 +1,79 @@
+id: tiffany-and-co-tiffany-edp
+house: tiffany-and-co
+name: Tiffany
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pg
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Vert de Mandarine
+    status: verified
+    sources:
+    - pg
+    - coll
+  heart:
+  - note: iris
+    display: Noble Iris
+    status: verified
+    sources:
+    - pg
+    - coll
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - pg
+    - coll
+  - note: musk
+    status: verified
+    sources:
+    - pg
+    - coll
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pg:
+    kind: official
+    title: Tiffany Eau de Parfum 1.6 oz. - Tiffany & Co. (US)
+    url: https://www.tiffany.com/home-accessories/fragrances/glass-fragrances-3951317415.html
+    accessed: '2026-12-22'
+  coll:
+    kind: official
+    title: Tiffany Eau de Parfum collection - Tiffany & Co. (US)
+    url: https://www.tiffany.com/world-of-tiffany/collections/tiffany-eau-de-parfum.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any perfumer come from the house's own US product page (tiffany.com). Fragrance is made under licence by Coty (D-010); no Coty page was used.
+- The product page labels top and middle notes; the base (patchouli, musk) is named on the house's Tiffany Eau de Parfum collection page. Launch year and perfumer are not stated on either page.

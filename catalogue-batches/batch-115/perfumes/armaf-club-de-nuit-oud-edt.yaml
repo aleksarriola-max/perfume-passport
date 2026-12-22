@@ -1,0 +1,94 @@
+id: armaf-club-de-nuit-oud-edt
+house: armaf
+name: "Club de Nuit Oud"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  - note: "pineapple"
+    status: verified
+    sources:
+    - h
+  - note: "peach"
+    status: verified
+    sources:
+    - h
+  - note: "passion fruit"
+    status: verified
+    sources:
+    - h
+  - note: "pear"
+    status: verified
+    sources:
+    - h
+  - note: "plum"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  - note: "freesia"
+    status: verified
+    sources:
+    - h
+  - note: "violet leaf"
+    display: "Violet Leaves"
+    status: verified
+    sources:
+    - h
+  - note: "cashmere wood"
+    display: "Cashmere Wood"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Club de Nuit Oud - Armaf official US shop (armaf.com)"
+    url: https://armaf.com/products/club-de-nuit-oud
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop), which labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no other source was used, so both are not_verified.
+- "D-011: the page labels top and heart notes only (10 notes). Its text also names 'rich leather and precious oud' without a layer; those two are excluded, not guessed into the base."

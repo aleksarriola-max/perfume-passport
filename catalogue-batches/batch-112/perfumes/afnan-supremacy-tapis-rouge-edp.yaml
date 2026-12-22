@@ -1,0 +1,97 @@
+id: afnan-supremacy-tapis-rouge-edp
+house: afnan
+name: "Supremacy Tapis Rouge"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - afnan_supremacy_tapis_rouge_us
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "cherry"
+    display: "Black Cherry"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  - note: "peach"
+    display: "White Peach"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  - note: "lychee"
+    display: "Litchi"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  heart:
+  - note: "plum"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  - note: "rose"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  - note: "mahonia"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  - note: "jasmine"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  base:
+  - note: "clove"
+    display: "Cloves"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  - note: "vetiver"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+  - note: "peony"
+    status: verified
+    sources:
+    - afnan_supremacy_tapis_rouge_us
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "playful"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  afnan_supremacy_tapis_rouge_us:
+    kind: official
+    title: "Supremacy Tapis Rouge - Afnan Perfumes (US)"
+    url: https://us.afnan.com/products/supremacy-tapis-rouge
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (us.afnan.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified."
+- "The house page labels top, middle and base notes; generic words with no material (such as woody, sweet, musky, powder) are not recorded as notes."
+- "Sold under the Luxury Collection line; the page title adds \"Luxury Collection\", not part of the name used here."
