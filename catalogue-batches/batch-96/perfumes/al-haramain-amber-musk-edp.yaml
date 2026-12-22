@@ -1,0 +1,93 @@
+id: al-haramain-amber-musk-edp
+house: al-haramain
+name: "Amber Musk"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - ah_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "amber"
+    status: verified
+    sources:
+    - ah_page
+  - note: "oud"
+    status: verified
+    sources:
+    - ah_page
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - ah_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - ah_page
+  - note: "raspberry"
+    status: verified
+    sources:
+    - ah_page
+  - note: "birch"
+    status: verified
+    sources:
+    - ah_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - ah_page
+  base:
+  - note: "benzoin"
+    status: verified
+    sources:
+    - ah_page
+  - note: "amberwood"
+    status: verified
+    sources:
+    - ah_page
+  - note: "geranium"
+    status: verified
+    sources:
+    - ah_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_page:
+    kind: official
+    title: "Amber Musk Eau de Parfum - Al Haramain Perfumes (official shop)"
+    url: https://shop.alharamainperfumes.com/default/al-haramain-amber-musk.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."

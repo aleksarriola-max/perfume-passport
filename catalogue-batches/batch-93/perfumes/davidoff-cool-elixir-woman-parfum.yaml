@@ -1,0 +1,67 @@
+id: davidoff-cool-elixir-woman-parfum
+house: davidoff
+name: "Cool Elixir Woman"
+live: false
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - dav_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "oakmoss"
+    display: "Oakmoss Absolute"
+    status: verified
+    sources:
+    - dav_page
+  - note: "jasmine"
+    display: "Jasmine"
+    status: verified
+    sources:
+    - dav_page
+  - note: "vanilla"
+    display: "Vanilla"
+    status: verified
+    sources:
+    - dav_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dav_page:
+    kind: official
+    title: "Cool Elixir Parfum Woman - Davidoff"
+    url: https://www.zinodavidoff.com/fragrances/cool-elixir-parfum-woman-50-ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's product page on zinodavidoff.com, read in Chrome. The page states no launch year or perfumer and no press was searched, so both are not_verified."
+- "Draft: fewer than 4 house-named notes, so it cannot ship live."
+- "Notes follow the labelled pyramid and the description (oakmoss absolute top, jasmine heart, vanilla base). The FAQ further down the same page gives a different list (lavandin, rose oxide, oud accord, amber), which matches the Man version and contradicts the pyramid; it was not used. Reviewer to confirm. One note per layer, fewer than 4, so unlayered (D-011)."
+- "Product page was current and listed on the house fragrance listing (11 products) on 2026-12-22."

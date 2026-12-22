@@ -1,0 +1,50 @@
+id: al-haramain-layl-perfume-oil
+house: al-haramain
+name: "Layl"
+live: false
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - ah_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_page:
+    kind: official
+    title: "Layl Perfume Oil - Al Haramain Perfumes (official shop)"
+    url: https://shop.alharamainperfumes.com/default/haramain-layl-12ml-concentrated-perfume-oil.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
+- "Draft: the house page lists no notes, so the passport has none. Family, seasons, occasions and tags are placeholders."

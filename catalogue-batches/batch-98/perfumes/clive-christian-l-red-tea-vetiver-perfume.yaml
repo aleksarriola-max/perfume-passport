@@ -1,0 +1,77 @@
+id: clive-christian-l-red-tea-vetiver-perfume
+house: clive-christian
+name: L Red Tea Vetiver
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_l_red_tea_vetiver
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    display: Lemon Primofiore
+    status: verified
+    sources:
+    - cc_l_red_tea_vetiver
+  - note: bergamot
+    status: verified
+    sources:
+    - cc_l_red_tea_vetiver
+  - note: vetiver
+    status: verified
+    sources:
+    - cc_l_red_tea_vetiver
+  - note: rooibos
+    status: verified
+    sources:
+    - cc_l_red_tea_vetiver
+  - note: musk
+    status: verified
+    sources:
+    - cc_l_red_tea_vetiver
+  - note: sandalwood
+    status: verified
+    sources:
+    - cc_l_red_tea_vetiver
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_l_red_tea_vetiver:
+    kind: official
+    title: L Red Tea Vetiver - Clive Christian
+    url: https://www.clivechristian.com/products/l-red-tea-vetiver
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is ''Perfume'' under D-017: the house page gives only a ''% perfume concentration''. Launch year and perfumer are not on the house page and no other source was used (house pages only), so both are not_verified.'
+- Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Page cards label only three notes (lemon, rooibos, sandalwood), so all house-named notes from the text are listed unlayered.

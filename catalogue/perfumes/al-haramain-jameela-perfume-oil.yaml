@@ -1,0 +1,73 @@
+id: al-haramain-jameela-perfume-oil
+house: al-haramain
+name: "Jameela"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - ah_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - ah_page
+  - note: "plum"
+    display: "Red Plum"
+    status: verified
+    sources:
+    - ah_page
+  heart:
+  - note: "strawberry"
+    status: verified
+    sources:
+    - ah_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - ah_page
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - ah_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "playful"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_page:
+    kind: official
+    title: "Jameela Perfume Oil - Al Haramain Perfumes (official shop)"
+    url: https://shop.alharamainperfumes.com/default/al-haramain-jameela-10ml.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."

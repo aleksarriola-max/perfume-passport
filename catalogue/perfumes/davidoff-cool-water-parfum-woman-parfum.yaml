@@ -1,0 +1,67 @@
+id: davidoff-cool-water-parfum-woman-parfum
+house: davidoff
+name: "Cool Water Parfum Woman"
+live: false
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - dav_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "rose"
+    display: "Rose"
+    status: verified
+    sources:
+    - dav_page
+  - note: "vetiver"
+    display: "Vetiver Oil"
+    status: verified
+    sources:
+    - dav_page
+  - note: "tonka bean"
+    display: "Tonka Bean"
+    status: verified
+    sources:
+    - dav_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dav_page:
+    kind: official
+    title: "Cool Water Parfum Woman - Davidoff"
+    url: https://www.zinodavidoff.com/fragrances/cool-water-parfum-woman-50-ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's product page on zinodavidoff.com, read in Chrome. The page states no launch year or perfumer and no press was searched, so both are not_verified."
+- "Draft: fewer than 4 house-named notes, so it cannot ship live."
+- "Page labels top (rose), heart (vetiver oil) and base (tonka bean): one note per layer, fewer than 4, so unlayered (D-011)."
+- "Product page was current and listed on the house fragrance listing (11 products) on 2026-12-22."

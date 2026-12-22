@@ -1,0 +1,125 @@
+id: roja-sweetie-aoud-parfum
+house: roja
+name: "Sweetie Aoud"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "artemisia"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "rose"
+    display: "Rose de Mai"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cistus"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patisserie accord"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cumin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "gurjun balsam"
+    display: "Gurjum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cypriol"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "guaiac wood"
+    display: "Guaiacwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "oud"
+    display: "Aoud Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "juniper"
+    status: verified
+    sources:
+    - roja_page
+  - note: "amyris"
+    status: verified
+    sources:
+    - roja_page
+  - note: "frankincense"
+    status: verified
+    sources:
+    - roja_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Sweetie Aoud Parfum - ROJA London"
+    url: https://rojalondon.com/products/sweetie-aoud-50ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."

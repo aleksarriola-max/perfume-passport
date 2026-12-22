@@ -1,0 +1,118 @@
+id: roja-neiman-marcus-exclusive-parfum
+house: roja
+name: "Neiman Marcus Exclusive"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "saffron"
+    display: "Greek Saffron Extract"
+    status: verified
+    sources:
+    - roja_page
+  - note: "blackcurrant"
+    display: "Cassis"
+    status: verified
+    sources:
+    - roja_page
+  - note: "raspberry"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "osmanthus"
+    display: "Osmanthus Absolute"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    display: "Jasmine Absolute"
+    status: verified
+    sources:
+    - roja_page
+  - note: "honey"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "suede"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    display: "Patchouli Cyclescent"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "caramelised sugar"
+    display: "Caramelized Sugar"
+    status: verified
+    sources:
+    - roja_page
+  - note: "scone"
+    display: "Scone Accord"
+    status: verified
+    sources:
+    - roja_page
+  - note: "iris"
+    display: "Orris Butter"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Neiman Marcus Exclusive Parfum - ROJA London"
+    url: https://rojalondon.com/products/neiman-marcus-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."
+- "The page is titled \"Neiman Marcus Exclusive Perfume\" with a 50ml Parfum option; concentration Parfum."

@@ -1,0 +1,67 @@
+id: davidoff-cool-water-intense-man-edp
+house: davidoff
+name: "Cool Water Intense Man"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - dav_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "mandarin"
+    display: "Green Mandarin"
+    status: verified
+    sources:
+    - dav_page
+  - note: "coconut"
+    display: "Coconut Water"
+    status: verified
+    sources:
+    - dav_page
+  - note: "amber"
+    display: "Amber Accord"
+    status: verified
+    sources:
+    - dav_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "summer"
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dav_page:
+    kind: official
+    title: "Cool Water Intense Eau de Parfum - Davidoff"
+    url: https://www.zinodavidoff.com/fragrances/cool-water-intense-eau-de-parfum-75-ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's product page on zinodavidoff.com, read in Chrome. The page states no launch year or perfumer and no press was searched, so both are not_verified."
+- "Draft: fewer than 4 house-named notes, so it cannot ship live."
+- "Page labels top (green mandarin), heart (coconut water) and base (amber accord): one note per layer, fewer than 4, so unlayered (D-011)."
+- "Product page was current and listed on the house fragrance listing (11 products) on 2026-12-22."

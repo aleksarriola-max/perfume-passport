@@ -1,0 +1,81 @@
+id: ajmal-evoke-edp
+house: ajmal
+name: Evoke
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - aj_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - aj_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - aj_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aj_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - aj_page
+  - note: moss
+    status: verified
+    sources:
+    - aj_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Evoke Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/ajmal-evoke-eau-de-parfum-for-women-75-ml-long-lasting-vanilla-peppery-powdery-fragrance-made-in-dubai
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is not stated on the page, so it is not_verified.
+- Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.

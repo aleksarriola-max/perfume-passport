@@ -1,0 +1,155 @@
+id: roja-elysium-pour-homme-parfum
+house: roja
+name: "Elysium Pour Homme"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lime"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lavender"
+    status: verified
+    sources:
+    - roja_page
+  - note: "thyme"
+    status: verified
+    sources:
+    - roja_page
+  - note: "artemisia"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - roja_page
+  - note: "rose"
+    display: "Rose de Mai"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    display: "Jasmin de Grasse"
+    status: verified
+    sources:
+    - roja_page
+  - note: "apple"
+    status: verified
+    sources:
+    - roja_page
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "galbanum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cypriol"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "juniper"
+    display: "Juniper Berry"
+    status: verified
+    sources:
+    - roja_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "leather"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ambergris"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Elysium Pour Homme Parfum - ROJA London"
+    url: https://rojalondon.com/products/elysium-homme-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."

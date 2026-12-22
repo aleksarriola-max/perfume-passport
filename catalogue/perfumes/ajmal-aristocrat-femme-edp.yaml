@@ -1,0 +1,89 @@
+id: ajmal-aristocrat-femme-edp
+house: ajmal
+name: Aristocrat Femme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tagetes
+    status: verified
+    sources:
+    - aj_page
+  - note: orange
+    status: verified
+    sources:
+    - aj_page
+  - note: bergamot
+    status: verified
+    sources:
+    - aj_page
+  heart:
+  - note: saffron
+    status: verified
+    sources:
+    - aj_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aj_page
+  - note: sugar
+    status: verified
+    sources:
+    - aj_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - aj_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - aj_page
+  - note: musk
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Aristocrat Femme Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/aristocrat-femme-eau-de-parfum-for-women-75-ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is not stated on the page, so it is not_verified.
+- The house labels top/middle/base notes, so layers are published.

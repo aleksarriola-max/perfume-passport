@@ -1,0 +1,123 @@
+id: al-haramain-attar-al-kaaba-perfume-oil
+house: al-haramain
+name: "Attar Al Kaaba"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - ah_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - ah_page
+  - note: "orange"
+    status: verified
+    sources:
+    - ah_page
+  - note: "bergamot"
+    display: "Green Bergamot"
+    status: verified
+    sources:
+    - ah_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - ah_page
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - ah_page
+  - note: "apricot"
+    status: verified
+    sources:
+    - ah_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - ah_page
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - ah_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - ah_page
+  - note: "iris"
+    status: verified
+    sources:
+    - ah_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - ah_page
+  - note: "caramel"
+    status: verified
+    sources:
+    - ah_page
+  base:
+  - note: "oud"
+    display: "Agar Wood"
+    status: verified
+    sources:
+    - ah_page
+  - note: "amber"
+    status: verified
+    sources:
+    - ah_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - ah_page
+  - note: "musk"
+    status: verified
+    sources:
+    - ah_page
+  - note: "moss"
+    status: verified
+    sources:
+    - ah_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_page:
+    kind: official
+    title: "Attar Al Kaaba Perfume Oil - Al Haramain Perfumes (official shop)"
+    url: https://shop.alharamainperfumes.com/default/haramain-attar-al-kaaba-25ml.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."

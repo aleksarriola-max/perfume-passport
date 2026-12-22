@@ -1,0 +1,81 @@
+id: clive-christian-crab-apple-blossom-perfume
+house: clive-christian
+name: Crab Apple Blossom
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_crab_apple_blossom
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: apple blossom
+    status: verified
+    sources:
+    - cc_crab_apple_blossom
+  - note: bergamot
+    display: Marine Bergamot
+    status: verified
+    sources:
+    - cc_crab_apple_blossom
+  heart:
+  - note: rhubarb
+    display: Green Rhubarb
+    status: verified
+    sources:
+    - cc_crab_apple_blossom
+  - note: mint
+    status: verified
+    sources:
+    - cc_crab_apple_blossom
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - cc_crab_apple_blossom
+  - note: driftwood
+    status: verified
+    sources:
+    - cc_crab_apple_blossom
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_crab_apple_blossom:
+    kind: official
+    title: Crab Apple Blossom - Clive Christian
+    url: https://www.clivechristian.com/products/crab-apple-blossom
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is ''Perfume'' under D-017: the house page gives only a ''% perfume concentration''. Launch year and perfumer are not on the house page and no other source was used (house pages only), so both are not_verified.'
+- Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Layers are the order given in the house's own text (house_prose), not a labelled pyramid.
+- House text describes the opening, heart and base in order (house_prose). It traces the original to 1886; launch year left not_verified because this is a current reformulation (D-014 versus rule 9). 'Sugar accord' is dropped.

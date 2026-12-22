@@ -1,0 +1,93 @@
+id: ajmal-orbiter-edp
+house: ajmal
+name: Orbiter
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - aj_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - aj_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - aj_page
+  heart:
+  - note: cinnamon
+    status: verified
+    sources:
+    - aj_page
+  - note: cardamom
+    status: verified
+    sources:
+    - aj_page
+  - note: lavender
+    status: verified
+    sources:
+    - aj_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - aj_page
+  - note: vetiver
+    status: verified
+    sources:
+    - aj_page
+  - note: amber
+    status: verified
+    sources:
+    - aj_page
+  - note: musk
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Orbiter Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/ajmal-orbiter-eau-de-parfum-100-ml-unisex-spicy-woody-luxury-fragrance-aeu-citrus-cinnamon-patchouli-dubai-made
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is not stated on the page, so it is not_verified.
+- Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.

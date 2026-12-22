@@ -1,0 +1,65 @@
+id: ajmal-alcheme-edp
+house: ajmal
+name: Alcheme
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - aj_page
+  - note: iris
+    status: verified
+    sources:
+    - aj_page
+  - note: amber
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Alcheme Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/alcheme_edp_90ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is not stated on the page, so it is not_verified.
+- The page gives no usable layer order, so notes are one unlayered list (D-011).
+- Only 3 materials named, so draft.
+- 'Draft: fewer than 4 house-named notes.'

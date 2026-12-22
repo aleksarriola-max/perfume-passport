@@ -1,0 +1,109 @@
+id: al-haramain-aura-gold-extrait-de-parfum
+house: al-haramain
+name: "Aura Gold"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - ah_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "orange"
+    display: "Brazilian Orange"
+    status: verified
+    sources:
+    - ah_page
+  - note: "bergamot"
+    display: "Calabrian Bergamot"
+    status: verified
+    sources:
+    - ah_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - ah_page
+  - note: "ginger"
+    status: verified
+    sources:
+    - ah_page
+  heart:
+  - note: "melon"
+    status: verified
+    sources:
+    - ah_page
+  - note: "pear"
+    status: verified
+    sources:
+    - ah_page
+  - note: "apple"
+    display: "Green Apple"
+    status: verified
+    sources:
+    - ah_page
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - ah_page
+  - note: "cardamom"
+    status: verified
+    sources:
+    - ah_page
+  base:
+  - note: "clove"
+    display: "Cloves"
+    status: verified
+    sources:
+    - ah_page
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - ah_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - ah_page
+  - note: "amber"
+    status: verified
+    sources:
+    - ah_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_page:
+    kind: official
+    title: "Aura Gold Extrait de Parfum - Al Haramain Perfumes (official shop)"
+    url: https://shop.alharamainperfumes.com/default/haramain-aura-gold-100ml-extrait-de-parfum.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."

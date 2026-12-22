@@ -1,0 +1,86 @@
+id: ajmal-blu-edp
+house: ajmal
+name: Blu
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  value: 2013
+  status: verified
+  sources:
+  - aj_page
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - aj_page
+  - note: lavender
+    status: verified
+    sources:
+    - aj_page
+  - note: watermelon
+    status: verified
+    sources:
+    - aj_page
+  - note: lotus
+    status: verified
+    sources:
+    - aj_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aj_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - aj_page
+  - note: amber
+    status: verified
+    sources:
+    - aj_page
+  - note: musk
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Blu Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/blu_edp_90ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is stated on the house page.
+- The page gives no usable layer order, so notes are one unlayered list (D-011).

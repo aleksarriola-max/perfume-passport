@@ -1,0 +1,156 @@
+id: roja-harrods-pour-homme-parfum
+house: roja
+name: "Harrods Pour Homme"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lime"
+    status: verified
+    sources:
+    - roja_page
+  - note: "orange"
+    status: verified
+    sources:
+    - roja_page
+  - note: "bitter orange"
+    status: verified
+    sources:
+    - roja_page
+  - note: "litsea cubeba"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lavender"
+    status: verified
+    sources:
+    - roja_page
+  - note: "thyme"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "geranium"
+    status: verified
+    sources:
+    - roja_page
+  - note: "rose"
+    display: "Rose de Mai"
+    status: verified
+    sources:
+    - roja_page
+  - note: "neroli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    display: "Jasmin de Grasse"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - roja_page
+  - note: "violet"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "galbanum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - roja_page
+  - note: "juniper"
+    status: verified
+    sources:
+    - roja_page
+  - note: "casmir wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "iris"
+    display: "Orris Sur Cèdre / Orris"
+    status: verified
+    sources:
+    - roja_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ambrarome"
+    display: "Ambrarome Absolute"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Chypre"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "fresh"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Harrods Pour Homme Parfum - ROJA London"
+    url: https://rojalondon.com/products/harrods-homme
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."

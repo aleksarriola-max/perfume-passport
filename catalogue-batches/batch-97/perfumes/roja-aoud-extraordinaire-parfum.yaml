@@ -1,0 +1,162 @@
+id: roja-aoud-extraordinaire-parfum
+house: roja
+name: "Aoud Extraordinaire"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "mandarin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - roja_page
+  - note: "apple"
+    status: verified
+    sources:
+    - roja_page
+  - note: "pear"
+    status: verified
+    sources:
+    - roja_page
+  - note: "mango"
+    status: verified
+    sources:
+    - roja_page
+  - note: "peach"
+    status: verified
+    sources:
+    - roja_page
+  - note: "plum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "pineapple"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - roja_page
+  - note: "geranium"
+    status: verified
+    sources:
+    - roja_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - roja_page
+  - note: "rose"
+    display: "Red Roses"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    display: "Transparent Jasmine"
+    status: verified
+    sources:
+    - roja_page
+  - note: "heliotrope"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cyclamen"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - roja_page
+  - note: "dry woods"
+    status: verified
+    sources:
+    - roja_page
+  - note: "oud"
+    display: "A garwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "amber"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cotton candy"
+    display: "Candyfloss"
+    status: verified
+    sources:
+    - roja_page
+  - note: "toffee"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "leather"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cashmere"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "bold"
+  - "playful"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Aoud Extraordinaire Parfum - ROJA London"
+    url: https://rojalondon.com/products/aoud-extraordinaire
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."
+- "The page spells one base note \"A garwood\"; read as agarwood (oud). \"Cashmere\" is kept as its own note."

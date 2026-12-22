@@ -1,0 +1,143 @@
+id: roja-serenity-blend-edp
+house: roja
+name: "Serenity Blend"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "orange"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - roja_page
+  - note: "litsea cubeba"
+    status: verified
+    sources:
+    - roja_page
+  - note: "clary sage"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "rhubarb"
+    status: verified
+    sources:
+    - roja_page
+  - note: "chamomile"
+    status: verified
+    sources:
+    - roja_page
+  - note: "magnolia"
+    status: verified
+    sources:
+    - roja_page
+  - note: "gardenia"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - roja_page
+  - note: "violet"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "ginger"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cardamom"
+    display: "Cardamon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "black tea"
+    status: verified
+    sources:
+    - roja_page
+  - note: "mate"
+    display: "Maté Tea"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cashmere wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    display: "Sandal Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "coumarin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "clean"
+  - "fresh"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Serenity Blend Eau de Parfum - ROJA London"
+    url: https://rojalondon.com/products/serenity-blend
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."

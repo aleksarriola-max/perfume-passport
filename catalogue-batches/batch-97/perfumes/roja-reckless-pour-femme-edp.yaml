@@ -1,0 +1,113 @@
+id: roja-reckless-pour-femme-edp
+house: roja
+name: "Reckless Pour Femme"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "mandarin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "orange"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "geranium"
+    status: verified
+    sources:
+    - roja_page
+  - note: "rose"
+    display: "Rose de Mai"
+    status: verified
+    sources:
+    - roja_page
+  - note: "neroli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    display: "Jasmin de Grasse"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "coriander"
+    status: verified
+    sources:
+    - roja_page
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "styrax"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Reckless Pour Femme Eau de Parfum - ROJA London"
+    url: https://rojalondon.com/products/reckless-femme-edp
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."

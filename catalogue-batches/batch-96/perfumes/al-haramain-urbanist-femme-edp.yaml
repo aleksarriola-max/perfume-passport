@@ -1,0 +1,89 @@
+id: al-haramain-urbanist-femme-edp
+house: al-haramain
+name: "Urbanist Femme"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - ah_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "apple"
+    status: verified
+    sources:
+    - ah_page
+  - note: "orange"
+    status: verified
+    sources:
+    - ah_page
+  - note: "pineapple"
+    status: verified
+    sources:
+    - ah_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - ah_page
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - ah_page
+  - note: "iris"
+    status: verified
+    sources:
+    - ah_page
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - ah_page
+  - note: "musk"
+    status: verified
+    sources:
+    - ah_page
+  - note: "amber"
+    display: "Dry Amber"
+    status: verified
+    sources:
+    - ah_page
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "bright"
+  - "fresh"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_page:
+    kind: official
+    title: "Urbanist Femme Eau de Parfum - Al Haramain Perfumes (official shop)"
+    url: https://shop.alharamainperfumes.com/default/al-haramain-urbanist-femme-spray.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."

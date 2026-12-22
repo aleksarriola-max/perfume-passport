@@ -1,0 +1,86 @@
+id: ajmal-chapter-ii-edp
+house: ajmal
+name: Chapter II
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: black tea
+    status: verified
+    sources:
+    - aj_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aj_page
+  heart:
+  - note: almond
+    status: verified
+    sources:
+    - aj_page
+  - note: heliotrope
+    status: verified
+    sources:
+    - aj_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - aj_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - aj_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aj_page
+  - note: musk
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Chapter II Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/chapter-ii_edp_50ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is not stated on the page, so it is not_verified.
+- Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.

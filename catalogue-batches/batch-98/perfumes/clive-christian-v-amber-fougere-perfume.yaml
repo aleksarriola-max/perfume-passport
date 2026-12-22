@@ -1,0 +1,77 @@
+id: clive-christian-v-amber-fougere-perfume
+house: clive-christian
+name: V Amber Fougere
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_v_amber_fougere
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: elemi
+    display: Elemi
+    status: verified
+    sources:
+    - cc_v_amber_fougere
+  - note: white pepper
+    status: verified
+    sources:
+    - cc_v_amber_fougere
+  - note: frankincense
+    status: verified
+    sources:
+    - cc_v_amber_fougere
+  - note: fir balsam
+    status: verified
+    sources:
+    - cc_v_amber_fougere
+  - note: vetiver
+    status: verified
+    sources:
+    - cc_v_amber_fougere
+  - note: amber
+    status: verified
+    sources:
+    - cc_v_amber_fougere
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_v_amber_fougere:
+    kind: official
+    title: V Amber Fougere - Clive Christian
+    url: https://www.clivechristian.com/products/v-amber-fougere
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is ''Perfume'' under D-017: the house page gives only a ''% perfume concentration''. Launch year and perfumer are not on the house page and no other source was used (house pages only), so both are not_verified.'
+- Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Page cards label three notes only, so the notes named in the text are listed unlayered. The house mentions 'a trio of peppers' but names only white pepper (black pepper only in contrast), so only white pepper is listed.

@@ -225,6 +225,7 @@ guaiac wood:         {family: woody, layer_habit: base, primary: woody, secondar
 guava:               {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 gunpowder:           {family: mineral, layer_habit: heart, primary: smoky, secondary: spicy}
 gurjun balsam:       {family: amber, layer_habit: base, primary: amber, secondary: woody}
+gurjun:              {family: woody, layer_habit: heart, primary: woody, secondary: smoky}
 hawthorn:            {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 hay:                 {family: green, layer_habit: heart, primary: aromatic, secondary: sweet}
 hazelnut leaf:       {family: green, layer_habit: heart, primary: green, secondary: woody}
@@ -317,6 +318,7 @@ marshmallow:         {family: gourmand, layer_habit: base, primary: sweet, secon
 massoia:             {family: gourmand, layer_habit: base, primary: sweet, secondary: woody}
 mastic:              {family: green, layer_habit: top, primary: green, secondary: amber}
 matcha:              {family: green, layer_habit: heart, primary: green, secondary: sweet}
+mate tea:            {family: green, layer_habit: heart, primary: green, secondary: smoky}
 mate:                {family: green, layer_habit: heart, primary: green, secondary: aromatic}
 melon:               {family: fruity, layer_habit: top, primary: fruity, secondary: aquatic}
 meringue:            {family: gourmand, layer_habit: heart, primary: sweet}
@@ -412,6 +414,8 @@ rhubarb:             {family: fruity, layer_habit: top, primary: fruity, seconda
 rice straw:          {family: green, layer_habit: heart, primary: green, secondary: sweet}
 rice:                {family: gourmand, layer_habit: heart, primary: powdery, secondary: sweet}
 romandolide:         {family: musk, layer_habit: base, primary: musky, secondary: sweet}
+rooibos:             {family: aromatic, layer_habit: heart, primary: sweet, secondary: aromatic}
+rose oxide:          {family: floral, layer_habit: top, primary: floral, secondary: green}
 rose:               {family: floral,    layer_habit: heart, primary: floral}
 rosemary:            {family: aromatic, layer_habit: top, primary: aromatic, secondary: fresh}
 rosewood:            {family: woody, layer_habit: heart, primary: woody, secondary: floral}
@@ -461,6 +465,7 @@ sunflower:           {family: floral, layer_habit: heart, primary: floral, secon
 sweet pea:           {family: floral, layer_habit: top, primary: floral, secondary: fresh}
 sycamore:            {family: woody, layer_habit: base, primary: woody, secondary: green}
 sylkolide:           {family: floral, layer_habit: heart, primary: floral, secondary: fruity}
+tagetes:             {family: green, layer_habit: top, primary: green, secondary: fruity}
 tamanu:              {family: gourmand, layer_habit: base, primary: sweet, secondary: woody}
 tamarind:            {family: fruity, layer_habit: heart, primary: fruity, secondary: sweet}
 tangerine:           {family: citrus, layer_habit: top, primary: citrus, secondary: fruity}
@@ -471,6 +476,7 @@ thanaka wood:        {family: woody, layer_habit: base, primary: woody, secondar
 thuja:               {family: woody, layer_habit: heart, primary: woody, secondary: green}
 thyme:               {family: aromatic, layer_habit: heart, primary: aromatic, secondary: spicy}
 tiare:               {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
+timberwood:          {family: woody, layer_habit: heart, primary: woody}
 timut pepper:        {family: spicy, layer_habit: top, primary: spicy, secondary: citrus}
 tiramisu:            {family: gourmand, layer_habit: heart, primary: sweet}
 tobacco flower:      {family: floral, layer_habit: top, primary: floral, secondary: sweet}

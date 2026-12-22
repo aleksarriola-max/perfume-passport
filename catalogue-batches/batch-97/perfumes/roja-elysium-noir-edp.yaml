@@ -1,0 +1,123 @@
+id: roja-elysium-noir-edp
+house: roja
+name: "Elysium Noir"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "mandarin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "orange"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lavender"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - roja_page
+  - note: "blackberry"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "juniper"
+    display: "Juniper Berry"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cypress"
+    status: verified
+    sources:
+    - roja_page
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cardamom"
+    display: "Cardamon"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cypriol"
+    status: verified
+    sources:
+    - roja_page
+  - note: "frankincense"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    display: "Sandal Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "leather"
+    display: "Soft Leather"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Elysium Noir Eau de Parfum - ROJA London"
+    url: https://rojalondon.com/products/elysium-noir
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."

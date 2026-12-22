@@ -1,0 +1,76 @@
+id: clive-christian-rock-rose-perfume
+house: clive-christian
+name: Rock Rose
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_rock_rose
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    display: Tarocco Orange
+    status: verified
+    sources:
+    - cc_rock_rose
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - cc_rock_rose
+  - note: violet
+    status: verified
+    sources:
+    - cc_rock_rose
+  - note: cistus
+    display: Rock Rose
+    status: verified
+    sources:
+    - cc_rock_rose
+  base:
+  - note: saffron
+    status: verified
+    sources:
+    - cc_rock_rose
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_rock_rose:
+    kind: official
+    title: Rock Rose - Clive Christian
+    url: https://www.clivechristian.com/products/queen-anne-rock-rose-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is ''Perfume'' under D-017: the house page gives only a ''% perfume concentration''. Launch year and perfumer are not on the house page and no other source was used (house pages only), so both are not_verified.'
+- Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- The page labels top, heart and base notes with text under each, so layers are published.
+- The overview also names bergamot, black pepper and clary sage without a layer; kept out of the labelled pyramid (excluded, D-011). 'Aromatic herbs' is generic. Rock rose is mapped to cistus.

@@ -1,0 +1,84 @@
+id: ajmal-kuro-edp
+house: ajmal
+name: Kuro
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - aj_page
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - aj_page
+  - note: pepper
+    status: verified
+    sources:
+    - aj_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - aj_page
+  - note: lavender
+    status: verified
+    sources:
+    - aj_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - aj_page
+  - note: vetiver
+    status: verified
+    sources:
+    - aj_page
+  - note: ambergris
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Kuro Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/kuro-eau-de-parfum-90ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is stated on the house page.
+- Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.

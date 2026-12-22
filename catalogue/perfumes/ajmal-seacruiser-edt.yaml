@@ -1,0 +1,82 @@
+id: ajmal-seacruiser-edt
+house: ajmal
+name: SeaCruiser
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - aj_page
+  - note: peach
+    status: verified
+    sources:
+    - aj_page
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - aj_page
+  - note: black pepper
+    status: verified
+    sources:
+    - aj_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - aj_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - aj_page
+  - note: musk
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: SeaCruiser Eau de Toilette - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/seacruiser-edt-for-boys-50ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is not stated on the page, so it is not_verified.
+- The page gives no usable layer order, so notes are one unlayered list (D-011).
+- Sold as a kids' fragrance. The page names a base but no heart, so notes are one unlayered list.

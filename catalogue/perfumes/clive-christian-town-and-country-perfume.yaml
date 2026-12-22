@@ -1,0 +1,65 @@
+id: clive-christian-town-and-country-perfume
+house: clive-christian
+name: Town & Country
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_town_and_country
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: clary sage
+    status: verified
+    sources:
+    - cc_town_and_country
+  - note: sandalwood
+    status: verified
+    sources:
+    - cc_town_and_country
+  - note: amber
+    display: Grey Amber
+    status: verified
+    sources:
+    - cc_town_and_country
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_town_and_country:
+    kind: official
+    title: Town & Country - Clive Christian
+    url: https://www.clivechristian.com/products/town-and-country
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is ''Perfume'' under D-017: the house page gives only a ''% perfume concentration''. Launch year and perfumer are not on the house page and no other source was used (house pages only), so both are not_verified.'
+- Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- 'DRAFT: the house names only three materials (clary sage, sandalwood, grey amber), under the 4-note minimum. Its text mentions ''elegant herbs'' without naming them.'
+- The house says the original dates from 1925 and was famously worn by Winston Churchill, and that this is a reimagining; launch year left not_verified (see D-014 versus rule 9).

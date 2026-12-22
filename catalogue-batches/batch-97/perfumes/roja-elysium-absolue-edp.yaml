@@ -1,0 +1,125 @@
+id: roja-elysium-absolue-edp
+house: roja
+name: "Elysium Absolue"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "fig"
+    status: verified
+    sources:
+    - roja_page
+  - note: "lychee"
+    status: verified
+    sources:
+    - roja_page
+  - note: "raspberry"
+    status: verified
+    sources:
+    - roja_page
+  - note: "blackcurrant"
+    display: "Cassis"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - roja_page
+  - note: "neroli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "tuberose"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - roja_page
+  - note: "iris"
+    display: "Orris Butter"
+    status: verified
+    sources:
+    - roja_page
+  - note: "elemodor cyclescent"
+    status: verified
+    sources:
+    - roja_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    display: "Sandal Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "ambergris"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Elysium Absolue Eau de Parfum - ROJA London"
+    url: https://rojalondon.com/products/elysium-absolue
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."
+- "Elemodor Cyclescent is the house's own name for an Elemi gum and orange oil co-distillation; kept as its own note."

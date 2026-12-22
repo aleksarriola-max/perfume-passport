@@ -1,0 +1,107 @@
+id: clive-christian-inox-perfume
+house: clive-christian
+name: Inox
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_inox
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - cc_inox
+  - note: bergamot
+    status: verified
+    sources:
+    - cc_inox
+  - note: pepper
+    display: Pepper Oil
+    status: verified
+    sources:
+    - cc_inox
+  - note: saffron
+    status: verified
+    sources:
+    - cc_inox
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - cc_inox
+  - note: gurjun
+    status: verified
+    sources:
+    - cc_inox
+  - note: ozone
+    display: Ozonic Accord
+    status: verified
+    sources:
+    - cc_inox
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - cc_inox
+  - note: oud
+    display: Cambodian Oud
+    status: verified
+    sources:
+    - cc_inox
+  - note: oakmoss
+    status: verified
+    sources:
+    - cc_inox
+  - note: sandalwood
+    status: verified
+    sources:
+    - cc_inox
+  - note: musk
+    status: verified
+    sources:
+    - cc_inox
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_inox:
+    kind: official
+    title: Inox - Clive Christian
+    url: https://www.clivechristian.com/products/inox
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is ''Perfume'' under D-017: the house page gives only a ''% perfume concentration''. Launch year and perfumer are not on the house page and no other source was used (house pages only), so both are not_verified.'
+- Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Layers are the order given in the house's own text (house_prose), not a labelled pyramid.
+- 30% perfume concentration. The house shows it as 'collect in store only' (not shipped online) on 2026-12-22; its page is current. Layers are house_prose from the house text (opens with, at its heart, the base settles into).

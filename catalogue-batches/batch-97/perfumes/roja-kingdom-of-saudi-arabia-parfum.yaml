@@ -1,0 +1,158 @@
+id: roja-kingdom-of-saudi-arabia-parfum
+house: roja
+name: "Kingdom of Saudi Arabia"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - roja_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - roja_page
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - roja_page
+  - note: "aldehydes"
+    status: verified
+    sources:
+    - roja_page
+  heart:
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - roja_page
+  - note: "strawberry"
+    status: verified
+    sources:
+    - roja_page
+  - note: "apple"
+    display: "Red Apple"
+    status: verified
+    sources:
+    - roja_page
+  - note: "rose"
+    status: verified
+    sources:
+    - roja_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - roja_page
+  base:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - roja_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - roja_page
+  - note: "moss"
+    display: "Mosses"
+    status: verified
+    sources:
+    - roja_page
+  - note: "oud"
+    display: "Aoud Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "suede"
+    display: "Suede Accord"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cashmeran"
+    status: verified
+    sources:
+    - roja_page
+  - note: "musk"
+    status: verified
+    sources:
+    - roja_page
+  - note: "sandalwood"
+    display: "Sandal Wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "guaiac wood"
+    status: verified
+    sources:
+    - roja_page
+  - note: "birch"
+    status: verified
+    sources:
+    - roja_page
+  - note: "frankincense"
+    status: verified
+    sources:
+    - roja_page
+  - note: "cypriol"
+    status: verified
+    sources:
+    - roja_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - roja_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - roja_page
+  - note: "iris"
+    display: "Orris"
+    status: verified
+    sources:
+    - roja_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  roja_page:
+    kind: official
+    title: "Kingdom of Saudi Arabia Parfum - ROJA London"
+    url: https://rojalondon.com/products/kingdom-of-saudi-arabia
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on rojalondon.com. The page labels the notes, so layers are published. Launch year and perfumer are not stated on the page, so both are not_verified; no press was searched."

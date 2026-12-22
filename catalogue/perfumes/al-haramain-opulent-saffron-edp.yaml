@@ -1,0 +1,77 @@
+id: al-haramain-opulent-saffron-edp
+house: al-haramain
+name: "Opulent Saffron"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - ah_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "raspberry"
+    status: verified
+    sources:
+    - ah_page
+  heart:
+  - note: "saffron"
+    status: verified
+    sources:
+    - ah_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - ah_page
+  base:
+  - note: "leather"
+    status: verified
+    sources:
+    - ah_page
+  - note: "raspberry"
+    display: "Raspberry Smoothie"
+    status: verified
+    sources:
+    - ah_page
+  - note: "amber"
+    status: verified
+    sources:
+    - ah_page
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_page:
+    kind: official
+    title: "Opulent Saffron Eau de Parfum - Al Haramain Perfumes (official shop)"
+    url: https://shop.alharamainperfumes.com/default/al-haramain-opulent-saffron-100ml.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."

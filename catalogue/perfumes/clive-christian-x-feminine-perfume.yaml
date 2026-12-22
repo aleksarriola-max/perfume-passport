@@ -1,0 +1,117 @@
+id: clive-christian-x-feminine-perfume
+house: clive-christian
+name: X Feminine
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_x_feminine
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: rhubarb
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: mandarin
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: bergamot
+    status: verified
+    sources:
+    - cc_x_feminine
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: rose
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: narcissus
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: lily of the valley
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: tuberose
+    status: verified
+    sources:
+    - cc_x_feminine
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: cashmeran
+    display: Cashmeran Musk
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: patchouli
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: rum
+    status: verified
+    sources:
+    - cc_x_feminine
+  - note: sandalwood
+    status: verified
+    sources:
+    - cc_x_feminine
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_x_feminine:
+    kind: official
+    title: X Feminine - Clive Christian
+    url: https://www.clivechristian.com/products/x-feminine-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is ''Perfume'' under D-017: the house page gives only a ''% perfume concentration''. Launch year and perfumer are not on the house page and no other source was used (house pages only), so both are not_verified.'
+- Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- The page labels top, heart and base notes with text under each, so layers are published.
+- Layers follow the labelled top, heart and base text. The card calls the base note 'Cashmere Musk'; the text names 'Cashmeran Musk', mapped to cashmeran.

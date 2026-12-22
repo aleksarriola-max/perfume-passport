@@ -1,0 +1,85 @@
+id: ajmal-oakwood-edp
+house: ajmal
+name: Oakwood
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: apple
+    status: verified
+    sources:
+    - aj_page
+  - note: white pepper
+    status: verified
+    sources:
+    - aj_page
+  - note: lavender
+    status: verified
+    sources:
+    - aj_page
+  - note: cardamom
+    status: verified
+    sources:
+    - aj_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - aj_page
+  - note: cedar
+    status: verified
+    sources:
+    - aj_page
+  - note: amberwood
+    status: verified
+    sources:
+    - aj_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Oakwood Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/ajmal-oakwood-eau-de-parfum-100-ml-perfume-for-men-women-long-lasting-woody-amber-fragrance-made-in-dubai-warm-sandalwood-spicy-notes-luxury-everyday-scent
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is not stated on the page, so it is not_verified.
+- The page gives no usable layer order, so notes are one unlayered list (D-011).
+- The page's note sentence is partly garbled ('...amber wood, ... nd patchouli'); patchouli is read as the last item.

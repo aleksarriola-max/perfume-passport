@@ -1,0 +1,103 @@
+id: al-haramain-detour-nasr-edp
+house: al-haramain
+name: "Detour Nasr"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - ah_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - ah_page
+  - note: "cardamom"
+    status: verified
+    sources:
+    - ah_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - ah_page
+  heart:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - ah_page
+  - note: "vanilla"
+    display: "Bourbon Vanilla"
+    status: verified
+    sources:
+    - ah_page
+  - note: "elemi"
+    status: verified
+    sources:
+    - ah_page
+  base:
+  - note: "praline"
+    status: verified
+    sources:
+    - ah_page
+  - note: "musk"
+    status: verified
+    sources:
+    - ah_page
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - ah_page
+  - note: "guaiac wood"
+    status: verified
+    sources:
+    - ah_page
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+    - ah_page
+  - note: "almond"
+    display: "Candied Almond"
+    status: verified
+    sources:
+    - ah_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ah_page:
+    kind: official
+    title: "Detour Nasr Eau de Parfum - Al Haramain Perfumes (official shop)"
+    url: https://shop.alharamainperfumes.com/default/haramain-detour-nasr-100ml-eau-de-parfum.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."

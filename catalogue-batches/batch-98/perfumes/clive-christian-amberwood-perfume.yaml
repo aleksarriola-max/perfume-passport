@@ -1,0 +1,84 @@
+id: clive-christian-amberwood-perfume
+house: clive-christian
+name: Amberwood
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cc_amberwood
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: angelica
+    display: Angelica Seed
+    status: verified
+    sources:
+    - cc_amberwood
+  - note: timberwood
+    status: verified
+    sources:
+    - cc_amberwood
+  - note: sage
+    display: Sage Absolute
+    status: verified
+    sources:
+    - cc_amberwood
+  - note: bergamot
+    status: verified
+    sources:
+    - cc_amberwood
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - cc_amberwood
+  - note: tobacco
+    status: verified
+    sources:
+    - cc_amberwood
+  - note: amber
+    display: Grey Amber
+    status: verified
+    sources:
+    - cc_amberwood
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cc_amberwood:
+    kind: official
+    title: Amberwood - Clive Christian
+    url: https://www.clivechristian.com/products/art-deco-amberwood
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is ''Perfume'' under D-017: the house page gives only a ''% perfume concentration''. Launch year and perfumer are not on the house page and no other source was used (house pages only), so both are not_verified.'
+- Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Page cards label three notes only, so the notes named in the text are listed unlayered. 'Rich woods' is generic and dropped.

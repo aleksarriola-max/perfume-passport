@@ -1,9 +1,20 @@
-# Batch 93 - Davidoff (house sweep)
+# Batch 93 - Davidoff (house sweep, second attempt)
 
-**Counts:** 0 files written, 0 live, 0 draft, 12 assignments all skipped (see skipped.csv).
+**Counts:** 9 files written, 0 live, 9 draft, 3 skipped (2 already in catalogue, Cool Water Wave not current). validate-batch 93 result is in the final message.
 
-**Source site:** the Davidoff brand site, https://www.zinodavidoff.com (Zino Davidoff SA). Its listing (/category/fragrances/all) shows 9 current fragrances: Cool Water Man EDT and Woman EDT (already in catalogue), Cool Water Intense Man EDP, Cool Water Parfum Man and Woman (Parfum), Cool Water Reborn Man and Woman (EDT), Cool Elixir Man, Woman, Floral Vanilla Woman and Safran Mineral (Parfum). No perfume oils or other concentrations listed.
+**Source:** official product pages on https://www.zinodavidoff.com, read in Chrome (WebFetch not used; no block or captcha met). The listing /category/fragrances/all shows 11 products: the 9 below plus Cool Water Man EDT and Cool Water Woman EDT (both already in catalogue). Nothing else is listed (no oils, no other concentrations).
 
-**Why nothing was added:** the listing pages loaded, but every product page fetch returned a permission block ("user did not answer an earlier permission request in time; do not retry"). I did not retry or switch tools to get round it. Without product pages there are no house notes, and the schema requires family/seasons/occasions/tags (editorial values need notes), so even drafts cannot be written. The 9 new fragrances are skipped for this reason; rerun once product pages are reachable. URLs follow /fragrances/<slug>-<size> as listed above.
+**Drafts, all because the house names fewer than 4 materials** (one per layer, so unlayered per D-011):
+Cool Water Intense Man EDP (3), Cool Water Parfum Man (3), Cool Water Parfum Woman (3), Cool Water Reborn Man EDT (3), Cool Water Reborn Woman EDT (2: heart is only "sweet and floral", no material), Cool Elixir Man (3), Cool Elixir Woman (3), Cool Elixir Floral Vanilla Woman (3), Cool Elixir Safran Mineral (3).
 
-**Other:** Cool Water Wave is not on the current listing (stale product page only): skipped under D-019. Cool Water EDT and Woman EDT already exist.
+**Skipped:** Cool Water Wave EDT (not on the current listing, D-019); Cool Water EDT and Cool Water Woman EDT (already exist).
+
+**Notes added:** rose oxide (floral, top; floral + green). Mapped to existing notes: green mandarin to mandarin, coconut water to coconut, accords (amber, saffron, apple) and "extract/absolute/oil" forms to the base material with the house wording in display.
+
+**Doubts:**
+- Cool Elixir Woman: the page's labelled pyramid (oakmoss absolute, jasmine, vanilla) contradicts the FAQ lower on the same page (lavandin, rose oxide, oud accord, amber, which matches the Man page). Used the pyramid and description; reviewer to confirm.
+- Cool Elixir Man's FAQ mentions a warm amber base without labelling it a note; amber left out.
+- Cool Water Parfum Woman and Man pages describe themselves in the same wording; heart is vetiver oil in both.
+- Launch year and perfumer not_verified everywhere (not on the pages; no press searched). Cool Water Parfum, Reborn and Intense are flankers of the 1988 original, so launch year would need its own source.
+- Product pages exist per size; one size URL per perfume is cited.
+- Chrome: I worked in my own new tab and closed it. Other tabs in the group belong to other sessions and were not touched.

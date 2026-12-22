@@ -1,0 +1,91 @@
+id: ajmal-chapter-i-edp
+house: ajmal
+name: Chapter I
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aj_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - aj_page
+  - note: amber
+    status: verified
+    sources:
+    - aj_page
+  heart:
+  - note: fig
+    display: Fig Pulp
+    status: verified
+    sources:
+    - aj_page
+  - note: cypriol
+    status: verified
+    sources:
+    - aj_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aj_page
+  base:
+  - note: cashmere wood
+    status: verified
+    sources:
+    - aj_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - aj_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - aj_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - aj_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aj_page:
+    kind: official
+    title: Chapter I Eau de Parfum - Ajmal (official UK store)
+    url: https://uk.ajmal.com/products/chapter-i_edp_50ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own UK store page (uk.ajmal.com), read on 2026-12-22. Perfumer is not credited on the page and no other source was used, so it is not_verified. Launch year
+  is not stated on the page, so it is not_verified.
+- Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.
