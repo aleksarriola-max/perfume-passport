@@ -1,0 +1,94 @@
+id: mancera-wild-python-edp
+house: mancera
+name: Wild Python
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tuberose
+    display: Intense Tuberose from India
+    status: verified
+    sources:
+    - man
+  - note: osmanthus
+    status: verified
+    sources:
+    - man
+  - note: peach
+    status: verified
+    sources:
+    - man
+  - note: bergamot
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - man
+  - note: orange blossom
+    status: verified
+    sources:
+    - man
+  - note: patchouli
+    display: Leaves of Patchouli
+    status: verified
+    sources:
+    - man
+  base:
+  - note: vanilla
+    display: Vanilla Pods
+    status: verified
+    sources:
+    - man
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - man
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Wild Python - Osmanthus Leather Eau de Parfum | Mancera
+    url: https://www.manceraparfums.com/en/floral/69-wild-python.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Eau de Parfum'. Launch year and perfumer are not stated
+  on the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

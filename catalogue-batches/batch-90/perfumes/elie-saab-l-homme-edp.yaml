@@ -1,0 +1,55 @@
+id: elie-saab-l-homme-edp
+house: elie-saab
+name: "L'Homme"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - es_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "vetiver"
+    display: "Woody Vetiver"
+    status: verified
+    sources:
+    - es_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  es_page:
+    kind: official
+    title: "L'Homme - ELIE SAAB"
+    url: https://eliesaab.com/pages/lhomme
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft: the house page names only one material, so the 4-note minimum is not met. Launch year and perfumer are not stated on the page and no press was searched."
+- "elie-saab-l-homme-edp1"

@@ -1,0 +1,92 @@
+id: montale-powder-flowers-edp
+house: montale
+name: "Powder Flowers"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "geranium"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - h
+  - note: "heliotrope"
+    display: "Heliotrope Flower"
+    status: verified
+    sources:
+    - h
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    status: verified
+    sources:
+    - h
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  - note: "benzoin"
+    status: verified
+    sources:
+    - h
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Powder Flowers: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/floral/61-powder-flowers-or-mat.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

@@ -1,0 +1,76 @@
+id: lacoste-booster-edt
+house: lacoste
+name: "Booster"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - lacoste_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mint"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "orange"
+    status: verified
+    sources:
+    - lacoste_page
+  heart:
+  - note: "lavender"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "basil"
+    status: verified
+    sources:
+    - lacoste_page
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - lacoste_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lacoste_page:
+    kind: official
+    title: "Booster Eau de Toilette 125ml - Lacoste (global)"
+    url: https://global.lacoste.com/en/lacoste/men/accessories/fragrance/LC010A01.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the top/heart/base notes (published layers) come from the house's global product page (global.lacoste.com). Launch year and perfumer are not on the page and no press was searched, so both are not_verified."

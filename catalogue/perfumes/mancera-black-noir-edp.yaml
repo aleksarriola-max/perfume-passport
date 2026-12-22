@@ -1,0 +1,106 @@
+id: mancera-black-noir-edp
+house: mancera
+name: Black Noir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - man
+  - note: black pepper
+    status: verified
+    sources:
+    - man
+  - note: lavender
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: oud
+    display: Cambodian Oud
+    status: verified
+    sources:
+    - man
+  - note: patchouli
+    display: Patchouli Leaves
+    status: verified
+    sources:
+    - man
+  - note: tobacco
+    display: Cuban Tobacco Leaves
+    status: verified
+    sources:
+    - man
+  - note: tiare
+    display: Tiare Blossom
+    status: verified
+    sources:
+    - man
+  base:
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - man
+  - note: vanilla
+    display: Vanilla Pods
+    status: verified
+    sources:
+    - man
+  - note: amber
+    display: Grey Amber
+    status: verified
+    sources:
+    - man
+  - note: vetiver
+    display: Vetiver Roots
+    status: verified
+    sources:
+    - man
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Black Noir - Dark Woody Amber Eau de Parfum | Mancera
+    url: https://www.manceraparfums.com/en/oriental/121-black-noir.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Eau de Parfum'. Launch year and perfumer are not stated
+  on the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

@@ -1,0 +1,72 @@
+id: montale-mukhallat-edp
+house: montale
+name: "Mukhallat"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "strawberry"
+    status: verified
+    sources:
+    - h
+  - note: "almond"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "balsam"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Mukhallat: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/gourmand/56-mukhalat-blanc.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

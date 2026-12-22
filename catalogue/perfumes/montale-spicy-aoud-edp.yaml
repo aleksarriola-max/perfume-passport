@@ -1,0 +1,93 @@
+id: montale-spicy-aoud-edp
+house: montale
+name: "Spicy Aoud"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "orange"
+    status: verified
+    sources:
+    - h
+  - note: "mandarin"
+    status: verified
+    sources:
+    - h
+  - note: "oud"
+    status: verified
+    sources:
+    - h
+  - note: "saffron"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "patchouli"
+    display: "Patchouli Leaves"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+  - note: "leather"
+    status: verified
+    sources:
+    - h
+  - note: "myrrh"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Spicy Aoud: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/oriental/218-aoud-spicy-musk-limited-edition.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

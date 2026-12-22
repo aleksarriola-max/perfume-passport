@@ -1,0 +1,77 @@
+id: lacoste-original-for-her-edp
+house: lacoste
+name: "Original For Her"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lacoste_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pear"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "ginger"
+    status: verified
+    sources:
+    - lacoste_page
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "solar accord"
+    display: "Solar Accord"
+    status: verified
+    sources:
+    - lacoste_page
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "amber"
+    status: verified
+    sources:
+    - lacoste_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lacoste_page:
+    kind: official
+    title: "Lacoste Original For Her 100ml - Lacoste (global)"
+    url: https://global.lacoste.com/en/lacoste/women/accessories/fragrance/LC017A01.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the top/heart/base notes (published layers) come from the house's global product page (global.lacoste.com). Launch year and perfumer are not on the page and no press was searched, so both are not_verified."
+- "Product is named Original For Her; the house text calls it an Eau de Parfum. Solar accord is a new vocabulary note."

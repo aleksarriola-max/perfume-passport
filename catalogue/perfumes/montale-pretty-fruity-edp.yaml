@@ -1,0 +1,87 @@
+id: montale-pretty-fruity-edp
+house: montale
+name: "Pretty Fruity"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - h
+  - note: "pear"
+    status: verified
+    sources:
+    - h
+  - note: "apple"
+    status: verified
+    sources:
+    - h
+  - note: "orange"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - h
+  - note: "raspberry"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+  - note: "peach"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "bright"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Pretty Fruity: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/fruity/62-pretty-fruity-rose.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

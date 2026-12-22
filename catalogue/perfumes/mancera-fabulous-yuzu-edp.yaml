@@ -1,0 +1,101 @@
+id: mancera-fabulous-yuzu-edp
+house: mancera
+name: Fabulous Yuzu
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: yuzu
+    display: Japanese Yuzu
+    status: verified
+    sources:
+    - man
+  - note: mandarin
+    status: verified
+    sources:
+    - man
+  - note: lemon
+    status: verified
+    sources:
+    - man
+  - note: cinnamon
+    display: Hint of Cinnamon
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: vetiver
+    display: Vetiver Roots
+    status: verified
+    sources:
+    - man
+  - note: jasmine
+    display: French Jasmine
+    status: verified
+    sources:
+    - man
+  - note: mimosa
+    display: Touch of Mimosa
+    status: verified
+    sources:
+    - man
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - man
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - man
+  - note: sandalwood
+    display: Sandalwood from Mysore
+    status: verified
+    sources:
+    - man
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Fabulous Yuzu - Fresh Yuzu Eau de Parfum | Mancera
+    url: https://www.manceraparfums.com/en/fruity/109-fabulous-yuzu.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Eau de Parfum'. Launch year and perfumer are not stated
+  on the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

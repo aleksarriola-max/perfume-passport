@@ -1,0 +1,81 @@
+id: montale-musk-to-musk-edp
+house: montale
+name: "Musk To Musk"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "nutmeg"
+    status: verified
+    sources:
+    - h
+  - note: "lavender"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "lotus"
+    display: "Lotus Flower"
+    status: verified
+    sources:
+    - h
+  - note: "oud"
+    status: verified
+    sources:
+    - h
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Musk To Musk: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/woody/57-musk-to-musk-argent.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

@@ -1,0 +1,82 @@
+id: montale-rendez-vous-a-paris-edp
+house: montale
+name: "Rendez-vous à Paris"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pear"
+    status: verified
+    sources:
+    - h
+  - note: "rhubarb"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    display: "Rose Petals"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+  - note: "ginger"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vanilla"
+    display: "Vanilla Sugar"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    display: "Grey Amber"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Rendez-vous à Paris: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/floral/328-rendez-vous-a-paris.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

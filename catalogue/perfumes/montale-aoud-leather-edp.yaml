@@ -1,0 +1,102 @@
+id: montale-aoud-leather-edp
+house: montale
+name: "Aoud Leather"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  - note: "lemon"
+    status: verified
+    sources:
+    - h
+  - note: "nutmeg"
+    status: verified
+    sources:
+    - h
+  - note: "black pepper"
+    status: verified
+    sources:
+    - h
+  - note: "rosemary"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - h
+  - note: "violet"
+    status: verified
+    sources:
+    - h
+  - note: "leather"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "guaiac wood"
+    display: "Guaiacwood"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - h
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Aoud Leather: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/leathery/17-aoud-leather-or-brillant.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

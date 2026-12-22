@@ -1,0 +1,99 @@
+id: mancera-royal-vanilla-edp
+house: mancera
+name: Royal Vanilla
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Rose Water
+    status: verified
+    sources:
+    - man
+  - note: rhubarb
+    display: Pink Rhubarb Leaves
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: caramel
+    status: verified
+    sources:
+    - man
+  - note: rose
+    display: Rose Petals
+    status: verified
+    sources:
+    - man
+  - note: violet
+    status: verified
+    sources:
+    - man
+  - note: orange blossom
+    status: verified
+    sources:
+    - man
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - man
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - man
+  - note: vanilla
+    status: verified
+    sources:
+    - man
+  - note: patchouli
+    display: Patchouli leaves
+    status: verified
+    sources:
+    - man
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Royal Vanilla - Vanilla Amber Eau de Parfum | Mancera
+    url: https://www.manceraparfums.com/en/gourmand/91-royal-vanilla.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Eau de Parfum'. Launch year and perfumer are not stated
+  on the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

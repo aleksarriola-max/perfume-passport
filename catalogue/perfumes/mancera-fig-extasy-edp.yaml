@@ -1,0 +1,118 @@
+id: mancera-fig-extasy-edp
+house: mancera
+name: Fig Extasy
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: fig milk
+    status: verified
+    sources:
+    - man
+  - note: incense
+    display: Indian Incense
+    status: verified
+    sources:
+    - man
+  - note: ginger
+    status: verified
+    sources:
+    - man
+  - note: black pepper
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: fig leaf
+    display: Green Fig Leaf
+    status: verified
+    sources:
+    - man
+  - note: sandalwood
+    display: Sandal from Mysore
+    status: verified
+    sources:
+    - man
+  - note: leather
+    status: verified
+    sources:
+    - man
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - man
+  - note: lavender
+    status: verified
+    sources:
+    - man
+  - note: thyme
+    status: verified
+    sources:
+    - man
+  base:
+  - note: vanilla
+    display: Vanilla Pods
+    status: verified
+    sources:
+    - man
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - man
+  - note: benzoin
+    display: Benzoin from Siam
+    status: verified
+    sources:
+    - man
+  - note: styrax
+    display: Balsamic Styrax
+    status: verified
+    sources:
+    - man
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Fig Extasy - Fig Lavender Eau de Parfum | Mancera
+    url: https://www.manceraparfums.com/en/fruity/99-fig-extasy.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Eau de Parfum'. Launch year and perfumer are not stated
+  on the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

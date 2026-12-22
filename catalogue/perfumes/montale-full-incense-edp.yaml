@@ -1,0 +1,103 @@
+id: montale-full-incense-edp
+house: montale
+name: "Full Incense"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "incense"
+    display: "Incense Oil"
+    status: verified
+    sources:
+    - h
+  - note: "elemi"
+    status: verified
+    sources:
+    - h
+  - note: "clove"
+    status: verified
+    sources:
+    - h
+  - note: "chamomile"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  - note: "aldehydes"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "incense"
+    display: "Incense Resin"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "cistus"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Full Incense: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/oriental/47-full-incense-marron.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
