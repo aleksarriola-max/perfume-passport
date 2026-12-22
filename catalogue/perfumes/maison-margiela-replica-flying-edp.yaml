@@ -1,0 +1,101 @@
+id: maison-margiela-replica-flying-edp
+house: maison-margiela
+name: "Replica Flying"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mm_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Marie Salamagne"
+  status: verified
+  sources:
+  - mm_page
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - mm_page
+  - note: "petitgrain"
+    display: "Petit Grain Essence"
+    status: verified
+    sources:
+    - mm_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - mm_page
+  heart:
+  - note: "almond blossom"
+    display: "Almond Flower"
+    status: verified
+    sources:
+    - mm_page
+  - note: "bitter orange"
+    display: "Bigarade"
+    status: verified
+    sources:
+    - mm_page
+  - note: "ylang-ylang"
+    display: "Ylang Extra Essence"
+    status: verified
+    sources:
+    - mm_page
+  - note: "neroli"
+    display: "Neroli Essence"
+    status: verified
+    sources:
+    - mm_page
+  base:
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - mm_page
+  - note: "moss"
+    status: verified
+    sources:
+    - mm_page
+family:
+  value: "Citrus"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_page:
+    kind: official
+    title: "Replica Flying — Maison Margiela Fragrances (US)"
+    url: https://www.maisonmargiela-fragrances.us/fragrances/collections/replica-flying-eau-de-parfum/MM161.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers published on the Notes tab. Left out as not a single material: 'Flower absolute' (top) and 'Aerial accord' (base). The page's description builds the Ozonic Cloud accord from musk, moss and petitgrain."
+- "Bigarade is mapped to bitter orange."
+- "Source is the house's US fragrance site (maisonmargiela-fragrances.us). Launch year is not stated on the house page, so it is not verified."

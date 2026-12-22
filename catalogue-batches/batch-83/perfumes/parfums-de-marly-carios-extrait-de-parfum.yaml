@@ -1,0 +1,102 @@
+id: parfums-de-marly-carios-extrait-de-parfum
+house: parfums-de-marly
+name: "Carios"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - pdm_carios
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "bergamot"
+      status: verified
+      sources:
+        - pdm_carios
+    - note: "pink pepper"
+      display: "Pink Peppercorn"
+      status: verified
+      sources:
+        - pdm_carios
+    - note: "mandarin"
+      display: "Red Mandarin"
+      status: verified
+      sources:
+        - pdm_carios
+    - note: "saffron"
+      status: verified
+      sources:
+        - pdm_carios
+  heart:
+    - note: "geranium"
+      status: verified
+      sources:
+        - pdm_carios
+    - note: "thyme"
+      display: "Red Thyme"
+      status: verified
+      sources:
+        - pdm_carios
+    - note: "black pepper"
+      status: verified
+      sources:
+        - pdm_carios
+  base:
+    - note: "cedar"
+      display: "Cedarwood"
+      status: verified
+      sources:
+        - pdm_carios
+    - note: "ambroxan"
+      display: "Ambrox"
+      status: verified
+      sources:
+        - pdm_carios
+    - note: "vetiver"
+      status: verified
+      sources:
+        - pdm_carios
+    - note: "tonka bean"
+      display: "Roasted Tonka Bean"
+      status: verified
+      sources:
+        - pdm_carios
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+    - "autumn"
+    - "winter"
+  status: editorial
+occasions:
+  value:
+    - "night"
+    - "date"
+  status: editorial
+tags:
+  value:
+    - "warm"
+    - "bold"
+    - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_carios:
+    kind: official
+    title: "Carios — Parfums de Marly (official site)"
+    url: https://parfums-de-marly.com/products/carios
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and the top/heart/base pyramid come from the house's own product page (parfums-de-marly.com, EU store); the page labels the three layers itself. No launch year or perfumer is stated on the page, so both stay unverified."

@@ -1,0 +1,102 @@
+id: ralph-lauren-ralphs-club-new-york-edp
+house: ralph-lauren
+name: "Ralph's Club New York"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - rl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant"
+    display: "Blackcurrant Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "wrinkled leaves"
+    display: "Wrinkled Leaves Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "mandarin"
+    display: "Green Italian Mandarin"
+    status: verified
+    sources:
+    - rl_page
+  - note: "bergamot"
+    display: "Bergamot Calabria Heart"
+    status: verified
+    sources:
+    - rl_page
+  heart:
+  - note: "lavender"
+    status: verified
+    sources:
+    - rl_page
+  - note: "geranium"
+    display: "Geranium Oil Madagascar"
+    status: verified
+    sources:
+    - rl_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - rl_page
+  base:
+  - note: "moss"
+    display: "Moss Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "fir balsam"
+    display: "Fir Balsam Duo (Resinoid and Absolute)"
+    status: verified
+    sources:
+    - rl_page
+  - note: "vanilla"
+    display: "Bourbon Vanilla Madagascar"
+    status: verified
+    sources:
+    - rl_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rl_page:
+    kind: official
+    title: "Ralph's Club New York Eau de Parfum - Ralph Lauren (US)"
+    url: https://www.ralphlauren.com/men-accessories-fragrance/ralph%E2%80%99s-club-new-york-eau-de-parfum/100080766.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (ralphlauren.com). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display."
+- "Product page was live and listed on the house category page on 2026-12-22; sizes showed as unavailable at the time for most items (stock, not page status)."
+- "The house labels the olfactive family 'fougere ambery'."

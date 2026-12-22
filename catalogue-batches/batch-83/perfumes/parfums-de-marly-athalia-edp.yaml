@@ -1,0 +1,80 @@
+id: parfums-de-marly-athalia-edp
+house: parfums-de-marly
+name: "Athalia"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - pdm_athalia
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "bitter orange"
+      status: verified
+      sources:
+        - pdm_athalia
+    - note: "incense"
+      status: verified
+      sources:
+        - pdm_athalia
+  heart:
+    - note: "orange blossom"
+      status: verified
+      sources:
+        - pdm_athalia
+    - note: "iris"
+      status: verified
+      sources:
+        - pdm_athalia
+  base:
+    - note: "amber"
+      status: verified
+      sources:
+        - pdm_athalia
+    - note: "suede"
+      status: verified
+      sources:
+        - pdm_athalia
+    - note: "vanilla"
+      status: verified
+      sources:
+        - pdm_athalia
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+    - "autumn"
+    - "winter"
+  status: editorial
+occasions:
+  value:
+    - "night"
+    - "date"
+  status: editorial
+tags:
+  value:
+    - "warm"
+    - "elegant"
+    - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_athalia:
+    kind: official
+    title: "Athalia — Parfums de Marly (official site)"
+    url: https://parfums-de-marly.com/products/athalia
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and the top/heart/base pyramid come from the house's own product page (parfums-de-marly.com, EU store); the page labels the three layers itself. No launch year or perfumer is stated on the page, so both stay unverified."

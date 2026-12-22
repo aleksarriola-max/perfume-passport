@@ -1,0 +1,87 @@
+id: maison-margiela-scentsorium-fit-of-folly-parfum
+house: maison-margiela
+name: "Scentsorium Fit of Folly"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - mm_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Suzy Le Helley and Philippe Paparella"
+  status: verified
+  sources:
+  - mm_page
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Calabrian Bergamot Heart Essence"
+    status: verified
+    sources:
+    - mm_page
+  heart:
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - mm_page
+  - note: "sandalwood"
+    display: "Sandalwood Essence"
+    status: verified
+    sources:
+    - mm_page
+  base:
+  - note: "patchouli"
+    display: "Patchouli Essence"
+    status: verified
+    sources:
+    - mm_page
+  - note: "amber"
+    display: "Ambery Wood Accord"
+    status: verified
+    sources:
+    - mm_page
+  - note: "vetiver"
+    display: "Vetiver Heart"
+    status: verified
+    sources:
+    - mm_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "clean"
+  - "elegant"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_page:
+    kind: official
+    title: "Scentsorium Fit of Folly — Maison Margiela Fragrances (US)"
+    url: https://www.maisonmargiela-fragrances.us/fragrances/scentsorium-eau-de-parfum/scentsorium-fit-of-folly-parfum/MM190.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Chapter 6 of the Scentsorium collection. The page calls it 'Parfum' (the URL path says eau de parfum); the house label Parfum is used. Layers published on the Notes tab."
+- "'Ambery wood accord' is mapped to the note amber."
+- "Source is the house's US fragrance site (maisonmargiela-fragrances.us). Launch year is not stated on the house page, so it is not verified."

@@ -1,0 +1,104 @@
+id: ralph-lauren-polo-blue-edt
+house: ralph-lauren
+name: "Polo Blue"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - rl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "melon"
+    display: "Cantaloupe Melon Accord, Watery Melon Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "cucumber"
+    display: "Cucumber Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "bergamot"
+    display: "Bergamot Oil"
+    status: verified
+    sources:
+    - rl_page
+  heart:
+  - note: "aquatic"
+    display: "Aquatic Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "clary sage"
+    display: "Clary Sage Oil"
+    status: verified
+    sources:
+    - rl_page
+  - note: "geranium"
+    display: "Geranium Oil"
+    status: verified
+    sources:
+    - rl_page
+  - note: "verbena"
+    display: "Basil Verbena Oil"
+    status: verified
+    sources:
+    - rl_page
+  base:
+  - note: "suede"
+    display: "Washed Suede Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "patchouli"
+    display: "Patchouli Heart"
+    status: verified
+    sources:
+    - rl_page
+  - note: "musk"
+    display: "Sheer Musk Accord"
+    status: verified
+    sources:
+    - rl_page
+family:
+  value: "Fresh"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rl_page:
+    kind: official
+    title: "Polo Blue Eau de Toilette - Ralph Lauren (US)"
+    url: https://www.ralphlauren.com/men-accessories-fragrance/polo-blue-eau-de-toilette/111518.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (ralphlauren.com). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display."
+- "Product page was live and listed on the house category page on 2026-12-22; sizes showed as unavailable at the time for most items (stock, not page status)."
+- "D-018 says Ralph Lauren discontinued Polo Blue EDT, but the house page and category listing still show it (all sizes unavailable when checked). Reviewer to confirm. The house lists two melon wordings (cantaloupe and watery melon); merged into one note per the one-id-per-layer rule, both wordings in display."

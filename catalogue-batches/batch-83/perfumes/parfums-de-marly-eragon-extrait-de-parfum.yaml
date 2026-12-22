@@ -1,0 +1,98 @@
+id: parfums-de-marly-eragon-extrait-de-parfum
+house: parfums-de-marly
+name: "Eragon"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - pdm_eragon
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "bergamot"
+      status: verified
+      sources:
+        - pdm_eragon
+    - note: "pink pepper"
+      display: "Pink Peppercorn"
+      status: verified
+      sources:
+        - pdm_eragon
+    - note: "cardamom"
+      status: verified
+      sources:
+        - pdm_eragon
+    - note: "mandarin"
+      status: verified
+      sources:
+        - pdm_eragon
+  heart:
+    - note: "cinnamon"
+      status: verified
+      sources:
+        - pdm_eragon
+    - note: "davana"
+      status: verified
+      sources:
+        - pdm_eragon
+    - note: "cypriol"
+      status: verified
+      sources:
+        - pdm_eragon
+  base:
+    - note: "leather"
+      status: verified
+      sources:
+        - pdm_eragon
+    - note: "tonka bean"
+      status: verified
+      sources:
+        - pdm_eragon
+    - note: "vanilla"
+      display: "Vanilla Bean"
+      status: verified
+      sources:
+        - pdm_eragon
+    - note: "patchouli"
+      status: verified
+      sources:
+        - pdm_eragon
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+    - "autumn"
+    - "winter"
+  status: editorial
+occasions:
+  value:
+    - "night"
+    - "date"
+  status: editorial
+tags:
+  value:
+    - "warm"
+    - "bold"
+    - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_eragon:
+    kind: official
+    title: "Eragon — Parfums de Marly (official site)"
+    url: https://parfums-de-marly.com/products/eragon
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and the top/heart/base pyramid come from the house's own product page (parfums-de-marly.com, EU store); the page labels the three layers itself. No launch year or perfumer is stated on the page, so both stay unverified."

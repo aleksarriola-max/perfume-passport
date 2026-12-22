@@ -1,0 +1,91 @@
+id: parfums-de-marly-delina-la-rosee-edp
+house: parfums-de-marly
+name: "Delina La Rosée"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - pdm_delina_la_rosee
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "bergamot"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+    - note: "pink pepper"
+      display: "Pink Peppercorn"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+    - note: "lychee"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+    - note: "pear"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+  heart:
+    - note: "rose"
+      display: "Damascena Rose"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+    - note: "peony"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+  base:
+    - note: "musk"
+      display: "White Musks"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+    - note: "vanilla"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+    - note: "vetiver"
+      status: verified
+      sources:
+        - pdm_delina_la_rosee
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+    - "spring"
+    - "summer"
+  status: editorial
+occasions:
+  value:
+    - "day"
+    - "casual"
+  status: editorial
+tags:
+  value:
+    - "fresh"
+    - "soft"
+    - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_delina_la_rosee:
+    kind: official
+    title: "Delina La Rosée — Parfums de Marly (official site)"
+    url: https://parfums-de-marly.com/products/delina-la-rosee
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and the top/heart/base pyramid come from the house's own product page (parfums-de-marly.com, EU store); the page labels the three layers itself. No launch year or perfumer is stated on the page, so both stay unverified."

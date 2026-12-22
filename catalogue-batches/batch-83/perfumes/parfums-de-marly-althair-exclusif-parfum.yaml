@@ -1,0 +1,95 @@
+id: parfums-de-marly-althair-exclusif-parfum
+house: parfums-de-marly
+name: "Althaïr Exclusif"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+    - pdm_althair_exclusif
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "bergamot"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+    - note: "amaretto"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+    - note: "saffron"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+  heart:
+    - note: "cinnamon"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+    - note: "orange blossom"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+    - note: "cardamom"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+    - note: "praline"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+  base:
+    - note: "vanilla"
+      display: "Bourbon Vanilla"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+    - note: "guaiac wood"
+      display: "Guaicwood"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+    - note: "ambroxan"
+      display: "Ambrox"
+      status: verified
+      sources:
+        - pdm_althair_exclusif
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+    - "autumn"
+    - "winter"
+  status: editorial
+occasions:
+  value:
+    - "night"
+    - "date"
+  status: editorial
+tags:
+  value:
+    - "warm"
+    - "sweet"
+    - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_althair_exclusif:
+    kind: official
+    title: "Althaïr Exclusif — Parfums de Marly (official site)"
+    url: https://parfums-de-marly.com/products/althair-exclusif
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and the top/heart/base pyramid come from the house's own product page (parfums-de-marly.com, EU store); the page labels the three layers itself. No launch year or perfumer is stated on the page, so both stay unverified."

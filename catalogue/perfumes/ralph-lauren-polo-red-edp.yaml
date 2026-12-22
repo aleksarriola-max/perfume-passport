@@ -1,0 +1,114 @@
+id: ralph-lauren-polo-red-edp
+house: ralph-lauren
+name: "Polo Red"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - rl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "ginger"
+    display: "Ginger Oil"
+    status: verified
+    sources:
+    - rl_page
+  - note: "grapefruit"
+    display: "Red Grapefruit Oil"
+    status: verified
+    sources:
+    - rl_page
+  - note: "cranberry"
+    display: "Cranberry Accord"
+    status: verified
+    sources:
+    - rl_page
+  heart:
+  - note: "lavender"
+    display: "Lavender Oil"
+    status: verified
+    sources:
+    - rl_page
+  - note: "clary sage"
+    display: "Clary Sage Oil"
+    status: verified
+    sources:
+    - rl_page
+  - note: "cistus"
+    display: "Cistus Absolute"
+    status: verified
+    sources:
+    - rl_page
+  - note: "elemi"
+    display: "Elemi Resinoid"
+    status: verified
+    sources:
+    - rl_page
+  base:
+  - note: "guaiac wood"
+    display: "Guaiacwood Oil"
+    status: verified
+    sources:
+    - rl_page
+  - note: "cedar"
+    display: "Cedarwood Oil"
+    status: verified
+    sources:
+    - rl_page
+  - note: "benzoin"
+    display: "Benzoin Resinoid"
+    status: verified
+    sources:
+    - rl_page
+  - note: "opoponax"
+    display: "Opoponax Resinoid"
+    status: verified
+    sources:
+    - rl_page
+  - note: "musk"
+    display: "Musk Accord"
+    status: verified
+    sources:
+    - rl_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rl_page:
+    kind: official
+    title: "Polo Red Eau de Parfum - Ralph Lauren (US)"
+    url: https://www.ralphlauren.com/men-accessories-fragrance/polo-red-eau-de-parfum/556296.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (ralphlauren.com). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display."
+- "Product page was live and listed on the house category page on 2026-12-22; sizes showed as unavailable at the time for most items (stock, not page status)."
+- "The page's 'rich woods accord' lists guaiacwood oil and cedarwood oil; both are kept as notes and the generic 'woods accord' is dropped."

@@ -1,0 +1,93 @@
+id: parfums-de-marly-haltane-edp
+house: parfums-de-marly
+name: "Haltane"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - pdm_haltane
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "bergamot"
+      status: verified
+      sources:
+        - pdm_haltane
+    - note: "pink pepper"
+      display: "Pink Peppercorn"
+      status: verified
+      sources:
+        - pdm_haltane
+  heart:
+    - note: "saffron"
+      status: verified
+      sources:
+        - pdm_haltane
+    - note: "praline"
+      status: verified
+      sources:
+        - pdm_haltane
+    - note: "lavender"
+      status: verified
+      sources:
+        - pdm_haltane
+    - note: "clary sage"
+      status: verified
+      sources:
+        - pdm_haltane
+  base:
+    - note: "oud"
+      status: verified
+      sources:
+        - pdm_haltane
+    - note: "patchouli"
+      status: verified
+      sources:
+        - pdm_haltane
+    - note: "vetiver"
+      status: verified
+      sources:
+        - pdm_haltane
+    - note: "leather"
+      status: verified
+      sources:
+        - pdm_haltane
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+    - "autumn"
+    - "winter"
+  status: editorial
+occasions:
+  value:
+    - "night"
+    - "date"
+  status: editorial
+tags:
+  value:
+    - "warm"
+    - "bold"
+    - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_haltane:
+    kind: official
+    title: "Haltane — Parfums de Marly (official site)"
+    url: https://parfums-de-marly.com/products/haltane
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and the top/heart/base pyramid come from the house's own product page (parfums-de-marly.com, EU store); the page labels the three layers itself. No launch year or perfumer is stated on the page, so both stay unverified."

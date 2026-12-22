@@ -1,0 +1,81 @@
+id: parfums-de-marly-cassili-edp
+house: parfums-de-marly
+name: "Cassili"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - pdm_cassili
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "plum"
+      status: verified
+      sources:
+        - pdm_cassili
+    - note: "peach"
+      status: verified
+      sources:
+        - pdm_cassili
+  heart:
+    - note: "rose"
+      status: verified
+      sources:
+        - pdm_cassili
+    - note: "mimosa"
+      status: verified
+      sources:
+        - pdm_cassili
+  base:
+    - note: "sandalwood"
+      status: verified
+      sources:
+        - pdm_cassili
+    - note: "tonka bean"
+      status: verified
+      sources:
+        - pdm_cassili
+    - note: "vanilla"
+      status: verified
+      sources:
+        - pdm_cassili
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+    - "spring"
+    - "summer"
+  status: editorial
+occasions:
+  value:
+    - "day"
+    - "casual"
+  status: editorial
+tags:
+  value:
+    - "playful"
+    - "sweet"
+    - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_cassili:
+    kind: official
+    title: "Cassili — Parfums de Marly (official site)"
+    url: https://parfums-de-marly.com/products/cassili
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and the top/heart/base pyramid come from the house's own product page (parfums-de-marly.com, EU store); the page labels the three layers itself. No launch year or perfumer is stated on the page, so both stay unverified."
+  - "The house lists 'Currant' without saying which; it is left out rather than guessed. 'White Flowers' is generic and not a note."

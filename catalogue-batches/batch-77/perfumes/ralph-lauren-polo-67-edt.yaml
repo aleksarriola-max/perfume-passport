@@ -1,0 +1,97 @@
+id: ralph-lauren-polo-67-edt
+house: ralph-lauren
+name: "Polo 67"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - rl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - rl_page
+  - note: "aquatic"
+    display: "Aquatic Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "lavandin"
+    display: "Lavandin Heart"
+    status: verified
+    sources:
+    - rl_page
+  heart:
+  - note: "geranium"
+    status: verified
+    sources:
+    - rl_page
+  - note: "sunflower seeds"
+    display: "Sunflower Seeds Accord"
+    status: verified
+    sources:
+    - rl_page
+  - note: "clary sage"
+    display: "Clary Sage Essence Heart"
+    status: verified
+    sources:
+    - rl_page
+  base:
+  - note: "vetiver"
+    display: "Haitian Vetiver"
+    status: verified
+    sources:
+    - rl_page
+  - note: "sandalwood"
+    display: "Sandalwood Essence"
+    status: verified
+    sources:
+    - rl_page
+  - note: "patchouli"
+    display: "Patchouli Sustain Heart"
+    status: verified
+    sources:
+    - rl_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rl_page:
+    kind: official
+    title: "Polo 67 Eau de Toilette - Ralph Lauren (US)"
+    url: https://www.ralphlauren.com/men-accessories-fragrance/polo-67-eau-de-toilette/100037847.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's US product page (ralphlauren.com). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+- "The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display."
+- "Product page was live and listed on the house category page on 2026-12-22; sizes showed as unavailable at the time for most items (stock, not page status)."

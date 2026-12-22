@@ -1,0 +1,76 @@
+id: maison-margiela-scentsorium-silent-fury-parfum
+house: maison-margiela
+name: "Scentsorium Silent Fury"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - mm_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Tanguy Guesnet"
+  status: verified
+  sources:
+  - mm_page
+notes:
+  basis: published
+  top:
+  - note: "cardamom"
+    display: "Cardamom Heart Guatemala"
+    status: verified
+    sources:
+    - mm_page
+  heart:
+  - note: "tobacco"
+    display: "Tobacco Accord"
+    status: verified
+    sources:
+    - mm_page
+  base:
+  - note: "cedar"
+    display: "Virginia Cedarwood Essence"
+    status: verified
+    sources:
+    - mm_page
+  - note: "cistus"
+    display: "Cistus Absolute"
+    status: verified
+    sources:
+    - mm_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "dark"
+  - "smoky"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_page:
+    kind: official
+    title: "Scentsorium Silent Fury — Maison Margiela Fragrances (US)"
+    url: https://www.maisonmargiela-fragrances.us/fragrances/scentsorium-eau-de-parfum/scentsorium-silent-fury-parfum/MM186.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Chapter 2 of the Scentsorium collection. Layers published on the Notes tab (4 notes). The house's prose also names patchouli in the base; it is not in the Notes tab pyramid, so per D-011 it is left out here (excluded: patchouli)."
+- "The page's description text calls it 'cologne' once; the product title and every other line say Parfum."
+- "Source is the house's US fragrance site (maisonmargiela-fragrances.us). Launch year is not stated on the house page, so it is not verified."

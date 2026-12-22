@@ -1,0 +1,78 @@
+id: maison-margiela-mutiny-edp
+house: maison-margiela
+name: "Mutiny"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mm_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "tuberose"
+    status: verified
+    sources:
+    - mm_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - mm_page
+  - note: "orange blossom"
+    display: "Orange Flower"
+    status: verified
+    sources:
+    - mm_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - mm_page
+  - note: "oud"
+    status: verified
+    sources:
+    - mm_page
+  - note: "vanilla"
+    display: "Vanilla Beans"
+    status: verified
+    sources:
+    - mm_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "dark"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_page:
+    kind: official
+    title: "Mutiny — Maison Margiela Fragrances (US)"
+    url: https://www.maisonmargiela-fragrances.us/fragrances/mutiny-perfume-collection/mutiny-eau-de-parfum/MM048.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Unlayered on purpose: the page's Notes tab shows a top/heart/base list identical to (untitled) Eau de Parfum (box tree green, galbanum, ... cedar), which does not match the description, so it looks like a copy-paste error on the house page and is not used. Notes come from the description: tuberose, jasmine, orange flower, saffron, oud, vanilla beans. 'Citrus' and 'leathery accord' name no single material and are not used."
+- "Created under John Galliano's creative direction per the page; no perfumer or year is named."
+- "Source is the house's US fragrance site (maisonmargiela-fragrances.us). Launch year is not stated on the house page, so it is not verified."

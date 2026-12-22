@@ -1,0 +1,71 @@
+id: maison-margiela-replica-lost-eden-edp
+house: maison-margiela
+name: "Replica Lost Eden"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mm_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Honorine Blanc"
+  status: verified
+  sources:
+  - mm_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "apple"
+    display: "Candied Red Apple Accord"
+    status: verified
+    sources:
+    - mm_page
+  - note: "vanilla"
+    display: "Vanilla Infusion"
+    status: verified
+    sources:
+    - mm_page
+  - note: "oud"
+    display: "Smoky Oud Accord"
+    status: verified
+    sources:
+    - mm_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "dark"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_page:
+    kind: official
+    title: "Replica Lost Eden — Maison Margiela Fragrances (US)"
+    url: https://www.maisonmargiela-fragrances.us/fragrances/replica-eau-de-parfum/replica-lost-eden-eau-de-parfum/MM192.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "FAILS 5.1: fewer than 4 verified notes, so this is a draft."
+- "Draft: the house gives one note per layer (candied red apple accord top, vanilla infusion heart, smoky oud accord base). Fewer than 4 notes, so per D-011 they are kept as one unlayered list; the house's own top/heart/base order is as just stated."
+- "REPLICA Fantasies collection; the page describes it as a unisex gourmand woody fragrance. The 10 ml size is on sale and the 100 ml showed out of stock on the day."
+- "Source is the house's US fragrance site (maisonmargiela-fragrances.us). Launch year is not stated on the house page, so it is not verified."

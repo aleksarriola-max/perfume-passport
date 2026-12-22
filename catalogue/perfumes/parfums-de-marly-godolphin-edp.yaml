@@ -1,0 +1,86 @@
+id: parfums-de-marly-godolphin-edp
+house: parfums-de-marly
+name: "Godolphin"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - pdm_godolphin
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "thyme"
+      status: verified
+      sources:
+        - pdm_godolphin
+    - note: "saffron"
+      status: verified
+      sources:
+        - pdm_godolphin
+    - note: "raspberry"
+      status: verified
+      sources:
+        - pdm_godolphin
+  heart:
+    - note: "rose"
+      status: verified
+      sources:
+        - pdm_godolphin
+    - note: "iris"
+      status: verified
+      sources:
+        - pdm_godolphin
+    - note: "jasmine"
+      status: verified
+      sources:
+        - pdm_godolphin
+  base:
+    - note: "leather"
+      status: verified
+      sources:
+        - pdm_godolphin
+    - note: "ambroxan"
+      display: "Ambrox"
+      status: verified
+      sources:
+        - pdm_godolphin
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+    - "autumn"
+    - "winter"
+  status: editorial
+occasions:
+  value:
+    - "night"
+    - "formal"
+  status: editorial
+tags:
+  value:
+    - "bold"
+    - "dark"
+    - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pdm_godolphin:
+    kind: official
+    title: "Godolphin — Parfums de Marly (official site)"
+    url: https://parfums-de-marly.com/products/godolphin
+    accessed: '2026-12-22'
+review_notes:
+  - "Editorial values are a curator draft for Aleks to overwrite."
+  - "Concentration and the top/heart/base pyramid come from the house's own product page (parfums-de-marly.com, EU store); the page labels the three layers itself. No launch year or perfumer is stated on the page, so both stay unverified."
+  - "'Blond Woods' in the base is generic and not recorded as a note."
