@@ -1,0 +1,64 @@
+id: montblanc-collection-black-meisterstuck-edp
+house: montblanc
+name: Collection Black Meisterstück
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mb_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    status: verified
+    sources: &id001
+    - mb_page
+  - note: ambrofix
+    status: verified
+    sources: *id001
+  - note: vetiver
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: Collection Black Meisterstück EDP 125 ml — Montblanc (US)
+    url: https://www.montblanc.com/en-us/montblanc-collection-black-meisterstuck-edp-125-ml--MB133455.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. No usable top/heart/base layers, so one unlayered list.
+- Main incense; secondary Ambrofix, vetiver and patchouli. 'Warm spices' and 'precious woods' in the description are generic.

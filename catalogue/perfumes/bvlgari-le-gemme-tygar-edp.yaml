@@ -1,0 +1,61 @@
+id: bvlgari-le-gemme-tygar-edp
+house: bvlgari
+name: Le Gemme Tygar
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bvlgari_le-gemme-tygar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    display: Grapefruit Accord
+    status: verified
+    sources:
+    - bvlgari_le-gemme-tygar
+  - note: ambergris
+    display: Ambergris Accord
+    status: verified
+    sources:
+    - bvlgari_le-gemme-tygar
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bvlgari_le-gemme-tygar:
+    kind: official
+    title: Bvlgari Le Gemme Tygar Eau De Parfum - Bvlgari (US)
+    url: https://www.bulgari.com/en-us/product/LE-GEMME-TYGAR
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.

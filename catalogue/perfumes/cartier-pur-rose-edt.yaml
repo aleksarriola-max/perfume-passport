@@ -1,0 +1,55 @@
+id: cartier-pur-rose-edt
+house: cartier
+name: Pur Rose
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: Pur Rose Eau de Toilette - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/pur-rose-CRFG075010.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 1 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Épures de Parfum. Only the rose is named. The page does not credit a perfumer.

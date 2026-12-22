@@ -79,3 +79,15 @@ sources:
 review_notes:
 - "Editorial values are a curator draft for Aleks to overwrite."
 - "Concentration, perfumer and notes come from the house product page (bykilian.com). Size options are labelled 'perfume' (D-017). The page lists key notes plus materials named in its story text, with no top/heart/base labels, so the notes are unlayered. Launch year is not stated on the house page."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#141414"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1c1c1e"
+  accent: "#4a4a4e"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#5a5a60"
+  source: "kilian_page"

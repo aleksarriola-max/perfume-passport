@@ -1,0 +1,76 @@
+id: kenzo-le-rouge-flower-edp
+house: kenzo
+name: Le Rouge Flower
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kenzo_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Alberto Morillas with Marie Salamagne
+  status: verified
+  sources:
+  - kenzo_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - kenzo_page
+  - note: rice
+    display: Rice Steam
+    status: verified
+    sources:
+    - kenzo_page
+  - note: rose
+    status: verified
+    sources:
+    - kenzo_page
+  - note: amberever
+    display: Amberever®
+    status: verified
+    sources:
+    - kenzo_page
+  - note: vanilla
+    status: verified
+    sources:
+    - kenzo_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kenzo_page:
+    kind: official
+    title: Le Rouge Flower (Eau de Parfum) - Kenzo Parfums
+    url: https://www.kenzoparfums.com/fr/en/fragrance/femme/flower-by-kenzo-femme/le-rouge-flower-eau-de-parfum/MS004405.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on kenzoparfums.com (fr/en site), listed in its All products page on 2026-12-22. The page gives no launch year, so launch year is not verified.
+- The house text gives an order (musks and rice steam first, then rose, then Amberever and vanilla) but not as labelled layers, so unlayered.

@@ -1,0 +1,69 @@
+id: cartier-i-lheure-promise-edt
+house: cartier
+name: I L'Heure Promise
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: petitgrain
+    status: verified
+    sources:
+    - cartier_page
+  - note: iris
+    status: verified
+    sources:
+    - cartier_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - cartier_page
+  - note: musk
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: I L'Heure Promise Eau de Toilette - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/i-lheure-promise-CRFC075007.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. The page is a prose text; notes are the materials it names (petitgrain, iris, sandalwood, musk; "fresh herbs" is generic). Live on 4 notes taken from poetic text, a reviewer may want to confirm.

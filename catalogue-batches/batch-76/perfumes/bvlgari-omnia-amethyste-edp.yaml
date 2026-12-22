@@ -1,0 +1,87 @@
+id: bvlgari-omnia-amethyste-edp
+house: bvlgari
+name: Omnia Amethyste
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bvlgari_42856
+launch_year:
+  status: not_verified
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - bvlgari_42856
+notes:
+  basis: published
+  top:
+  - note: iris
+    display: Iris Petal Accord
+    status: verified
+    sources:
+    - bvlgari_42856
+  - note: ambrette
+    display: Ambrette Accord
+    status: verified
+    sources:
+    - bvlgari_42856
+  heart:
+  - note: iris
+    display: Iris Absolute
+    status: verified
+    sources:
+    - bvlgari_42856
+  - note: rose
+    display: Rose Damascena Absolute
+    status: verified
+    sources:
+    - bvlgari_42856
+  base:
+  - note: vanilla
+    display: Vanilla Bourbon SFE
+    status: verified
+    sources:
+    - bvlgari_42856
+  - note: labdanum
+    display: Cistus Labdanum Absolute
+    status: verified
+    sources:
+    - bvlgari_42856
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bvlgari_42856:
+    kind: official
+    title: Omnia Amethyste Eau De Parfum - Bvlgari (US)
+    url: https://www.bulgari.com/en-us/product/42856
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
+- House labels top, heart and dry-down notes. Two iris wordings sit in different layers, so both layers keep the note. Page says the EDP is a new composition expanding the original Omnia Amethyste EDT (not
+  read for year).

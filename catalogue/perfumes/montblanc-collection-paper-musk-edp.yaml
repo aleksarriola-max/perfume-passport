@@ -1,0 +1,65 @@
+id: montblanc-collection-paper-musk-edp
+house: montblanc
+name: Collection Paper Musk
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mb_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: Five musks
+    status: verified
+    sources: &id001
+    - mb_page
+  - note: sandalwood
+    status: verified
+    sources: *id001
+  - note: ambroxan
+    display: Ambrox Super
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - cosy
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: Collection Paper Musk Eau de Parfum 125 ml — Montblanc (US)
+    url: https://www.montblanc.com/en-us/montblanc-collection-paper-musk-eau-de-parfum-125ml-MB138803.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. No usable top/heart/base layers, so one unlayered list.
+- The page has no note list; the description names a blend of five musks, sandalwood and Ambrox Super (3 materials).

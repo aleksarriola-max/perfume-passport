@@ -1,0 +1,71 @@
+id: cartier-ii-lheure-convoitee-edp
+house: cartier
+name: II L'Heure Convoitée
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: chestnut
+    display: Crème de Marron
+    status: verified
+    sources:
+    - cartier_page
+  - note: iris
+    status: verified
+    sources:
+    - cartier_page
+  - note: clove
+    status: verified
+    sources:
+    - cartier_page
+  - note: rose
+    display: Red Rose
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: II L'Heure Convoitée Eau de Parfum - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/ii-lheure-convoitee-CRFC075008.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. Notes are the materials the prose labels (crème de marron, iris, clove, red rose); strawberry and carnation appear only as imagery and are not counted. Live on 4 notes from poetic text; a reviewer may want to confirm. Crème de marron is read as chestnut.

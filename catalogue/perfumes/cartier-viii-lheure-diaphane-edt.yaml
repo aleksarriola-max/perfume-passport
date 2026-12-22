@@ -1,0 +1,70 @@
+id: cartier-viii-lheure-diaphane-edt
+house: cartier
+name: VIII L'Heure Diaphane
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: peony
+    status: verified
+    sources:
+    - cartier_page
+  - note: rose
+    status: verified
+    sources:
+    - cartier_page
+  - note: lychee
+    status: verified
+    sources:
+    - cartier_page
+  - note: amberwood
+    display: Amber Wood
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: VIII L'Heure Diaphane Eau de Toilette - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/viii-lheure-diaphane-CRFC075013.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. Notes are the materials the prose names (peony, rose, lychee, amber wood). It also mentions ionones, which is not in the vocabulary and is not counted. Live on 4 notes from poetic text.

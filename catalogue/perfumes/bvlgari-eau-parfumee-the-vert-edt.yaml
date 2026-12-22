@@ -1,0 +1,65 @@
+id: bvlgari-eau-parfumee-the-vert-edt
+house: bvlgari
+name: Eau Parfumée Thé Vert
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - bvlgari_eau-parfumee-the-vert
+launch_year:
+  value: 1992
+  status: verified
+  sources:
+  - bvlgari_eau-parfumee-the-vert
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    display: Neroli Petals Accord
+    status: verified
+    sources:
+    - bvlgari_eau-parfumee-the-vert
+  - note: green tea
+    display: Green Tea Extract
+    status: verified
+    sources:
+    - bvlgari_eau-parfumee-the-vert
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bvlgari_eau-parfumee-the-vert:
+    kind: official
+    title: Eau Parfumée Thé Vert Eau De Toilette - Bvlgari (US)
+    url: https://www.bulgari.com/en-us/product/EAU-PARFUMEE-THE-VERT
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
+- Launch year from the house page ("launched in 1992").

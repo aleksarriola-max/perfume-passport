@@ -1,0 +1,65 @@
+id: bvlgari-allegra-baciami-edp
+house: bvlgari
+name: Allegra Baciami
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bvlgari_allegra-baciami
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jacques Cavallier
+  status: verified
+  sources:
+  - bvlgari_allegra-baciami
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gardenia
+    display: Gardenia Accord
+    status: verified
+    sources:
+    - bvlgari_allegra-baciami
+  - note: vanilla
+    display: Vanilla Essence
+    status: verified
+    sources:
+    - bvlgari_allegra-baciami
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bvlgari_allegra-baciami:
+    kind: official
+    title: Bvlgari Allegra Baciami Eau De Parfum - Bvlgari (US)
+    url: https://www.bulgari.com/en-us/product/ALLEGRA-BACIAMI
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
+- 'House pyramid shows only one line, labelled "Top Notes": gardenia accord and vanilla essence; fewer than 4 notes, so unlayered.'

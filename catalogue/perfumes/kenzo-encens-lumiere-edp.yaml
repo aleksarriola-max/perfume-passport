@@ -1,0 +1,67 @@
+id: kenzo-encens-lumiere-edp
+house: kenzo
+name: Encens Lumière
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kenzo_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Karine Dubreuil-Sereni
+  status: verified
+  sources:
+  - kenzo_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    status: verified
+    sources:
+    - kenzo_page
+  - note: freesia
+    status: verified
+    sources:
+    - kenzo_page
+  - note: saffron
+    display: Saffron Flowers
+    status: verified
+    sources:
+    - kenzo_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - smoky
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kenzo_page:
+    kind: official
+    title: Encens Lumière (Eau de Parfum) - Kenzo Parfums
+    url: https://www.kenzoparfums.com/fr/en/memori_collection/encens-lumiere/K10100208.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on kenzoparfums.com (fr/en site), listed in its All products page on 2026-12-22. The page gives no launch year, so launch year is not verified.
+- 'Draft (not live): fewer than 4 notes named by the house.'
+- 'Draft: only three materials named (incense, freesia, saffron flowers). The worn-leather image in the story is not given as a note.'

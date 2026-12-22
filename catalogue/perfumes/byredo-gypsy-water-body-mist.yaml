@@ -90,3 +90,14 @@ review_notes:
 - "Editorial values are a curator draft for Aleks to overwrite."
 - "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
 - "Body Mist is a separate product from the Eau de Parfum of the same name (D-020); the notes listed are those on the Body Mist page."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f1f2ee"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#14141a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f6f6f3"
+  source: "byredo_page"

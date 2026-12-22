@@ -1,0 +1,86 @@
+id: bvlgari-omnia-crystalline-edp
+house: bvlgari
+name: Omnia Crystalline
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bvlgari_omnia-crystalline-edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - bvlgari_omnia-crystalline-edp
+notes:
+  basis: published
+  top:
+  - note: pear
+    display: Nashi Pear Accord
+    status: verified
+    sources:
+    - bvlgari_omnia-crystalline-edp
+  - note: mandarin
+    display: Organic Green Mandarin Essence
+    status: verified
+    sources:
+    - bvlgari_omnia-crystalline-edp
+  heart:
+  - note: lotus
+    display: Green Tea Lotus Accord
+    status: verified
+    sources:
+    - bvlgari_omnia-crystalline-edp
+  - note: jasmine
+    display: Jasmine Flower Absolute
+    status: verified
+    sources:
+    - bvlgari_omnia-crystalline-edp
+  base:
+  - note: musk
+    display: Luminous Musk Accord
+    status: verified
+    sources:
+    - bvlgari_omnia-crystalline-edp
+  - note: sandalwood
+    display: Sandalwood Essence
+    status: verified
+    sources:
+    - bvlgari_omnia-crystalline-edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bvlgari_omnia-crystalline-edp:
+    kind: official
+    title: Omnia Crystalline Eau De Parfum - Bvlgari (US)
+    url: https://www.bulgari.com/en-us/product/OMNIA-CRYSTALLINE-EDP
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
+- House labels top, heart and dry-down notes. The heart accord is "green tea lotus accord", recorded as lotus (the tea is not a separate house-named note).

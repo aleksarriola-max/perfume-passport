@@ -1,0 +1,66 @@
+id: cartier-la-panthere-perfume
+house: cartier
+name: La Panthère
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - cartier_page
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gardenia
+    status: verified
+    sources:
+    - cartier_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - cartier_page
+  - note: musk
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: La Panthère Perfume - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/signatures/la-panthere-FS100017.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. House page calls it a more intense, more sensual version of La Panthère, built on a chypre heart with gardenia, osmanthus and musk. Only 3 notes named. Perfumer of this flanker not stated (the page credits Mathilde Laurent for the 2014 original), so not_verified. Launch year is the original's (2014, stated on the page).

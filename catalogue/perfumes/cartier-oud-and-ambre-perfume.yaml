@@ -1,0 +1,62 @@
+id: cartier-oud-and-ambre-perfume
+house: cartier
+name: Oud & Ambre
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    status: verified
+    sources:
+    - cartier_page
+  - note: amber
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: Oud & Ambre Perfume - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/oud-%26-ambre-CRFV075014.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures Voyageuses. Only 2 notes named (oud, amber).

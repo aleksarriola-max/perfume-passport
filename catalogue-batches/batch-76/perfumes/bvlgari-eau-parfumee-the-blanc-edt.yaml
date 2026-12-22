@@ -1,0 +1,65 @@
+id: bvlgari-eau-parfumee-the-blanc-edt
+house: bvlgari
+name: Eau Parfumée Thé Blanc
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - bvlgari_eau-parfumee-the-blanc
+launch_year:
+  value: 2003
+  status: verified
+  sources:
+  - bvlgari_eau-parfumee-the-blanc
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: white tea
+    display: China White Tea SFE Extract
+    status: verified
+    sources:
+    - bvlgari_eau-parfumee-the-blanc
+  - note: musk
+    display: White Musks Accord
+    status: verified
+    sources:
+    - bvlgari_eau-parfumee-the-blanc
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bvlgari_eau-parfumee-the-blanc:
+    kind: official
+    title: Eau Parfumée Thé Blanc Eau De Toilette - Bvlgari (US)
+    url: https://www.bulgari.com/en-us/product/EAU-PARFUMEE-THE-BLANC
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
+- 'Launch year from the house page ("launched in 2003"). Perfumer not recorded: the page text mentions a master perfumer but I could not tie it to the original creation.'

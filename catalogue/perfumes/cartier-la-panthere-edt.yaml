@@ -1,0 +1,62 @@
+id: cartier-la-panthere-edt
+house: cartier
+name: La Panthère
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  value: 2014
+  status: verified
+  sources:
+  - cartier_page
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gardenia
+    status: verified
+    sources:
+    - cartier_page
+  - note: musk
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: La Panthère Eau de Toilette - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/signatures/la-panthere-FS100016.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Only 2 notes named (airy gardenia, a lighter musk). Perfumer of this version not stated, so not_verified; launch year is the original's (2014).

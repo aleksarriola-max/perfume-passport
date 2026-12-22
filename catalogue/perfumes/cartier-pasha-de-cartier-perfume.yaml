@@ -1,0 +1,59 @@
+id: cartier-pasha-de-cartier-perfume
+house: cartier
+name: Pasha de Cartier
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fern
+    status: verified
+    sources:
+    - cartier_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: Pasha de Cartier Perfume - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/signatures/pasha-de-cartier-65100036.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Only 2 notes named (a fern/fougère accord, sandalwood). The page credits no perfumer for it and gives no launch year (it says only that Pasha was created twenty years ago).

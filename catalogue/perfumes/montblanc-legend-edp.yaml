@@ -1,0 +1,77 @@
+id: montblanc-legend-edp
+house: montblanc
+name: Legend
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mb_page
+  - mb_edp_category
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - mb_page
+  - note: violet
+    status: verified
+    sources: *id001
+  heart:
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: geranium
+    status: verified
+    sources: *id001
+  base:
+  - note: moss
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: Legend Eau de Parfum 50 ml — Montblanc (US)
+    url: https://www.montblanc.com/en-us/montblanc-legend-50-ml-MB127069.html
+    accessed: '2026-12-22'
+  mb_edp_category:
+    kind: official
+    title: Eau de Parfum category — Montblanc (US)
+    url: https://www.montblanc.com/en-us/fragrances/eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. Layers are the house's own Top/Heart/Base labels.
+- The product page title gives no concentration; the page description calls it 'Montblanc Legend Eau de Parfum' and the house's Eau de Parfum category lists it.
+- The pyramid also lists 'vibrant wood' (generic, not a note). Base 'moss' is plain moss (D-015).
