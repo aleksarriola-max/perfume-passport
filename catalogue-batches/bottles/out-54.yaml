@@ -1,0 +1,218 @@
+dior-dune-pour-homme-edt:
+  body: rectangle
+  shoulders: square
+  glass: '#eef2e4'
+  juice: '#e2e8b0'
+  cap: faceted
+  cap_colour: '#e6ecee'
+  accent: '#bfc3c8'
+  label: plate
+  label_size: large
+  label_colour: '#f2f0ee'
+  source: dior_dior_dune_pour_homme_edt
+
+dior-eau-fraiche-edt:
+  body: rectangle
+  shoulders: square
+  glass: '#f2f2e0'
+  juice: '#ecea9a'
+  cap: faceted
+  cap_colour: '#e8ecee'
+  accent: '#c8a45a'
+  label: plate
+  label_size: large
+  label_colour: '#f2f0ee'
+  source: dior_dior_eau_fraiche_edt
+
+dior-eau-noire-edp:
+  body: rectangle
+  shoulders: square
+  glass: '#f0ece4'
+  juice: '#e0a040'
+  cap: cylinder
+  cap_colour: '#16130f'
+  accent: '#16130f'
+  label: plate
+  label_size: large
+  label_colour: '#f4f2ee'
+  source: dior_dior_eau_noire_edp
+
+dior-eden-roc-edp:
+  body: rectangle
+  shoulders: square
+  glass: '#f2ece6'
+  juice: '#f2c0a0'
+  cap: cylinder
+  cap_colour: '#16130f'
+  accent: '#16130f'
+  label: plate
+  label_size: large
+  label_colour: '#f4f2ee'
+  source: dior_dior_eden_roc_edp
+
+dior-holy-peony-edp:
+  body: rectangle
+  shoulders: square
+  glass: '#f2eaec'
+  juice: '#f0b4c4'
+  cap: cylinder
+  cap_colour: '#16130f'
+  accent: '#16130f'
+  label: plate
+  label_size: large
+  label_colour: '#f4f2ee'
+  source: dior_holy_peony
+
+dior-eau-sauvage-cologne:
+  body: rectangle
+  shoulders: rounded
+  glass: '#dfeadf'
+  juice: '#c4d8b8'
+  cap: cylinder
+  cap_colour: '#eceeec'
+  accent: '#f0f0ee'
+  label: band
+  label_size: large
+  label_colour: '#e6e8e6'
+  source: dior_eau_sauvage_cologne
+
+dior-forever-and-ever-edt:
+  body: rectangle
+  shoulders: square
+  glass: '#f6e4e6'
+  juice: '#f2b8c0'
+  cap: faceted
+  cap_colour: '#e8ecee'
+  accent: '#c8a45a'
+  label: plate
+  label_size: large
+  label_colour: '#f2f0ee'
+  source: dior_dior_forever_and_ever_edt
+
+dior-higher-edt:
+  body: rectangle
+  shoulders: square
+  glass: '#eef0e8'
+  juice: '#e0e6cc'
+  cap: faceted
+  cap_colour: '#e6ecee'
+  accent: '#bfc3c8'
+  label: plate
+  label_size: large
+  label_colour: '#f2f0ee'
+  source: dior_dior_higher_edt
+
+dior-higher-energy-edt:
+  body: rectangle
+  shoulders: square
+  glass: '#eef0dc'
+  juice: '#dfe6a8'
+  cap: faceted
+  cap_colour: '#e6ecee'
+  accent: '#bfc3c8'
+  label: plate
+  label_size: large
+  label_colour: '#f2f0ee'
+  source: dior_dior_higher_energy_edt
+
+dior-eau-sauvage-extreme-edt-intense:
+  body: rectangle
+  shoulders: rounded
+  glass: '#14161a'
+  opaque: true
+  cap: cylinder
+  cap_colour: '#c4c8cc'
+  accent: '#c4c8cc'
+  label: band
+  label_size: large
+  label_colour: '#c8ccd0'
+  source: dior_es_extreme
+dior-escale-a-portofino-edt:
+  body: cylinder
+  shoulders: rounded
+  glass: '#f4ecd8'
+  juice: '#f0d8a0'
+  cap: faceted
+  cap_colour: '#c4c8cc'
+  accent: '#a8acb0'
+  label: plate
+  label_size: small
+  label_colour: '#f8f4ee'
+  source: dior_escale_portofino
+dior-fahrenheit-parfum:
+  body: sculpted
+  shoulders: rounded
+  glass: '#2a0a06'
+  juice: '#c8300c'
+  cap: tall-cylinder
+  cap_colour: '#141214'
+  label: printed
+  label_size: large
+  label_colour: '#e8e0d8'
+  source: dior_fahrenheit_parfum
+dior-hypnotic-poison-edp:
+  body: round
+  shoulders: rounded
+  glass: '#2a0810'
+  juice: '#7a0f1a'
+  cap: sculpted
+  cap_colour: '#111111'
+  accent: '#d8c08a'
+  label: printed
+  label_size: large
+  label_colour: '#d8c08a'
+  source: dior_hp_edp
+dior-j-adior-j-adore-solid-perfume:
+  body: rectangle
+  shoulders: square
+  glass: '#f2f0ec'
+  opaque: true
+  cap: tall-cylinder
+  cap_colour: '#d4b86c'
+  accent: '#d4b86c'
+  label: printed
+  label_size: large
+  label_colour: '#d4b86c'
+  source: dior_jadior_edp
+dior-j-adior-l-or-de-j-adore-solid-perfume:
+  body: rectangle
+  shoulders: square
+  glass: '#d8c280'
+  opaque: true
+  cap: tall-cylinder
+  cap_colour: '#d4b86c'
+  accent: '#d4b86c'
+  label: printed
+  label_size: large
+  label_colour: '#e8d8a0'
+  source: dior_jadior_lor
+dior-j-adore-edt:
+  body: sculpted
+  shoulders: rounded
+  glass: '#f8e6e4'
+  juice: '#f4c4c0'
+  cap: sphere
+  cap_colour: '#f2f0f0'
+  accent: '#d4b86c'
+  label: none
+  source: dior_jadore_edt
+dior-j-adore-intense-parfum:
+  body: sculpted
+  shoulders: rounded
+  glass: '#faecd0'
+  juice: '#e8a838'
+  cap: sphere
+  cap_colour: '#f2f0ee'
+  accent: '#d4b86c'
+  label: none
+  source: dior_jadore_intense
+dior-j-adore-parfum-d-eau-edp:
+  body: sculpted
+  shoulders: rounded
+  glass: '#f6f4ee'
+  opaque: true
+  cap: sphere
+  cap_colour: '#f4f2ee'
+  accent: '#d4b86c'
+  label: none
+  source: dior_jadore_pde

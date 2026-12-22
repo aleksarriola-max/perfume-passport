@@ -81,3 +81,15 @@ review_notes:
 - Dior sells it as an alcohol-free perfume stick ("solid perfume"); concentration is Solid Perfume. Launch year is the original
   J'adore's (rule 9). The page also names "jasmine wax" as an ingredient, left out.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2f0ec"
+  opaque: true
+  cap: "tall-cylinder"
+  cap_colour: "#d4b86c"
+  accent: "#d4b86c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d4b86c"
+  source: "dior_jadior_edp"

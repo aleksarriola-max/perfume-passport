@@ -74,3 +74,15 @@ review_notes:
 - The house page gives no concentration label; the product is named "Eau Sauvage Cologne", so the concentration is Cologne.
   Launch year is the original Eau Sauvage (1966, rule 9).
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#dfeadf"
+  juice: "#c4d8b8"
+  cap: "cylinder"
+  cap_colour: "#eceeec"
+  accent: "#f0f0ee"
+  label: "band"
+  label_size: "large"
+  label_colour: "#e6e8e6"
+  source: "dior_eau_sauvage_cologne"

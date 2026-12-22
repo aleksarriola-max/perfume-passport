@@ -75,3 +75,15 @@ review_notes:
 - The product page itself gives no concentration label; the house collection page lists Holy Peony under La Collection Privée
   "Eau de Parfum, 3.4 oz", which is the source for the concentration. "Woods" on the page is generic and left out.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2eaec"
+  juice: "#f0b4c4"
+  cap: "cylinder"
+  cap_colour: "#16130f"
+  accent: "#16130f"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f2ee"
+  source: "dior_holy_peony"

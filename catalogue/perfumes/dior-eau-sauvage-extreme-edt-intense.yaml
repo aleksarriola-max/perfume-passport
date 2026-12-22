@@ -76,3 +76,15 @@ review_notes:
 - House labels top, heart and base with one note each (three notes), below the four needed to go live. Launch year is the
   original Eau Sauvage (1966, rule 9).
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#14161a"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c4c8cc"
+  accent: "#c4c8cc"
+  label: "band"
+  label_size: "large"
+  label_colour: "#c8ccd0"
+  source: "dior_es_extreme"
