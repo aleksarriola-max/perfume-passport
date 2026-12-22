@@ -1,0 +1,78 @@
+id: lacoste-original-pour-femme-intense-edpi
+house: lacoste
+name: "Original Pour Femme Intense"
+live: true
+concentration:
+  value: "Eau de Parfum Intense"
+  status: verified
+  sources:
+  - lacoste_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "raspberry"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "pomegranate milk"
+    display: "Pomegranate Milk"
+    status: verified
+    sources:
+    - lacoste_page
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "rose"
+    display: "Rose Petal Accord"
+    status: verified
+    sources:
+    - lacoste_page
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - lacoste_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lacoste_page:
+    kind: official
+    title: "Lacoste Original Pour Femme Intense 100 ml - Lacoste (global)"
+    url: https://global.lacoste.com/en/lacoste/women/accessories/fragrance/LC025A01.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the top/heart/base notes (published layers) come from the house's global product page (global.lacoste.com). Launch year and perfumer are not on the page and no press was searched, so both are not_verified."
+- "The page's detail line calls it Eau de Parfum Intense; the product name carries only Intense. Concentration taken from that line."

@@ -1,0 +1,76 @@
+id: lacoste-l-homme-edt
+house: lacoste
+name: "L'Homme"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - lacoste_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "rhubarb"
+    status: verified
+    sources:
+    - lacoste_page
+  heart:
+  - note: "black pepper"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "ginger"
+    status: verified
+    sources:
+    - lacoste_page
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - lacoste_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lacoste_page:
+    kind: official
+    title: "L'Homme Eau de Toilette 100ml - Lacoste (global)"
+    url: https://global.lacoste.com/en/lacoste/men/accessories/fragrance/LC013A01.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the top/heart/base notes (published layers) come from the house's global product page (global.lacoste.com). Launch year and perfumer are not on the page and no press was searched, so both are not_verified."

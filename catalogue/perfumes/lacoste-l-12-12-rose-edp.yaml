@@ -1,0 +1,80 @@
+id: lacoste-l-12-12-rose-edp
+house: lacoste
+name: "L.12.12 Rose"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lacoste_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "Green Mandarin"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "mint"
+    status: verified
+    sources:
+    - lacoste_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "musk"
+    status: verified
+    sources:
+    - lacoste_page
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - lacoste_page
+  - note: "ambroxan"
+    display: "Ambrox"
+    status: verified
+    sources:
+    - lacoste_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lacoste_page:
+    kind: official
+    title: "L.12.12 Rose Eau de Parfum 100ml - Lacoste (global)"
+    url: https://global.lacoste.com/en/lacoste/women/accessories/fragrance/LC007A01.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and the top/heart/base notes (published layers) come from the house's global product page (global.lacoste.com). Launch year and perfumer are not on the page and no press was searched, so both are not_verified."
+- "Green Mandarin stored as mandarin (display keeps house wording)."
