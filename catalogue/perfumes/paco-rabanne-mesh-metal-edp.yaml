@@ -1,0 +1,77 @@
+id: paco-rabanne-mesh-metal-edp
+house: paco-rabanne
+name: Mesh Metal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - p
+launch_year:
+  status: not_verified
+perfumer:
+  value: Fanny Bal
+  status: verified
+  sources:
+  - p
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lime
+    display: Electric Lime
+    status: verified
+    sources:
+    - p
+  - note: petitgrain
+    status: verified
+    sources:
+    - p
+  - note: orange blossom
+    status: verified
+    sources:
+    - p
+  - note: lentisk
+    status: verified
+    sources:
+    - p
+  - note: ambergris
+    display: Bespoke Ambergris
+    status: verified
+    sources:
+    - p
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  p:
+    kind: official
+    title: Mesh Metal — Rabanne (UK)
+    url: https://www.rabanne.com/uk/en_GB/fragrance/p/mesh-metal--000000000065199577
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own Rabanne product page; the page gives no launch year unless recorded
+  above.
+- 'House pyramid: one flat list on the page; lentisk is in the opening tagline.'

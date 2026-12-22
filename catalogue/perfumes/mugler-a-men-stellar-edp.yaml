@@ -1,0 +1,90 @@
+id: mugler-a-men-stellar-edp
+house: mugler
+name: A*Men Stellar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  value: 2025
+  status: verified
+  sources:
+  - mugler_page
+perfumer:
+  value: Louise Turner and Jacques Huclier
+  status: verified
+  sources:
+  - mugler_page
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mugler_page
+  - note: lavandin
+    status: verified
+    sources:
+    - mugler_page
+  heart:
+  - note: pistachio
+    display: Pistachio Accord
+    status: verified
+    sources:
+    - mugler_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - mugler_page
+  - note: coffee
+    status: verified
+    sources:
+    - mugler_page
+  - note: rum
+    status: verified
+    sources:
+    - mugler_page
+  - note: cognac
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: A*Men Stellar Eau de Parfum — Mugler (UK)
+    url: https://www.mugler.co.uk/fragrance/mens-fragrances/amen-stellar-eau-de-parfum/M020604375.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- Order taken from the house's description prose (top notes, heart, base), not a labelled pyramid. Amber, coffee, rum and
+  cognac are listed by the house as accents in the base; the generic 'woody accord' is left out.

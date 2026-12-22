@@ -1,0 +1,74 @@
+id: mugler-cologne-edt
+house: mugler
+name: Mugler Cologne
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Alberto Morillas
+  status: verified
+  sources:
+  - mugler_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mugler_page
+  - note: neroli
+    status: verified
+    sources:
+    - mugler_page
+  - note: petitgrain
+    status: verified
+    sources:
+    - mugler_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: Mugler Cologne Eau de Toilette — Mugler (UK)
+    url: https://www.mugler.co.uk/fragrance/unisex/mugler-cologne/mugler-cologne-eau-de-toilette/M020604028.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- Bergamot and petitgrain are called top notes in the house prose; neroli and white musk are listed without a layer, so one
+  unlayered list. The 'S molecule' is not a note and is left out.
+- Unisex fragrance; the house sells it only as Eau de Toilette.

@@ -1,0 +1,76 @@
+id: mugler-alien-hypersense-edp
+house: mugler
+name: Alien Hypersense
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - mugler_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - mugler_page
+  - note: pear
+    display: Pear Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: jasmine
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - mugler_page
+  - note: cashmeran
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: Alien Hypersense Eau de Parfum — Mugler (US)
+    url: https://www.mugler.com/fragrance/womens-fragrances/alien/alien-hypersense-eau-de-parfum/M020604329.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- 'Unlayered: the house''s comparison table (jasmine sambac top, green mandarin and pear middle, cashmeran base) contradicts
+  its description (jasmine sambac in the heart), so no layers are used.'
+- Launch year is not on the house page.

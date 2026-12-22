@@ -1,0 +1,75 @@
+id: mugler-les-exceptions-ambre-redoutable-edp
+house: mugler
+name: Les Exceptions Ambre Redoutable
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jean-Christophe Hérault
+  status: verified
+  sources:
+  - mugler_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: amber
+    display: Amber Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: gentian
+    display: Gentian Root Extract
+    status: verified
+    sources:
+    - mugler_page
+  - note: labdanum
+    display: Labdanum Resinoid
+    status: verified
+    sources:
+    - mugler_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: Ambre Redoutable Eau de Parfum, Les Exceptions — Mugler (US)
+    url: https://www.mugler.com/fragrance/unisex-fragrances/les-exceptions/ambre-redoutable-eau-de-parfum/M020604180.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- Les Exceptions line. Only labdanum is placed (base), so one unlayered list. Vanillin and coumarin are named but are not
+  recorded as vanilla or tonka.

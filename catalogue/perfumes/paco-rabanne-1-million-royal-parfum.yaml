@@ -1,0 +1,67 @@
+id: paco-rabanne-1-million-royal-parfum
+house: paco-rabanne
+name: 1 Million Royal
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - p
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - p
+  - note: lavender
+    status: verified
+    sources:
+    - p
+  - note: benzoin
+    status: verified
+    sources:
+    - p
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  p:
+    kind: official
+    title: 1 Million Royal Parfum — Rabanne (US)
+    url: https://www.rabanne.com/us/en_US/fragrance/p/1-million-royal--000000000065190440
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and perfumer come from the house's own Rabanne product page; the page gives no launch year unless recorded
+  above.
+- 'House pyramid: top cedarwood, heart lavender, base benzoin (D-011: recorded here; notes kept as one unlayered list).'
+- Page is the US site; the UK site had no listing in the sitemap reached, UK/FR/WW sitemaps carry the same slug.

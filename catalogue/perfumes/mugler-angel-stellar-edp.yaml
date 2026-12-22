@@ -1,0 +1,75 @@
+id: mugler-angel-stellar-edp
+house: mugler
+name: Angel Stellar
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  value: 2025
+  status: verified
+  sources:
+  - mugler_page
+perfumer:
+  value: Louise Turner and Jacques Huclier
+  status: verified
+  sources:
+  - mugler_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mugler_page
+  - note: pistachio
+    display: Pistachio Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: vanilla
+    display: Bourbon Vanilla Accord
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: Angel Stellar Eau de Parfum Lumineuse — Mugler (UK)
+    url: https://www.mugler.co.uk/fragrance/women/angel-stellar/angel-stellar-eau-de--parfum-lumineuse/M020604373.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- House label is 'Eau de Parfum Lumineuse'; stored as Eau de Parfum.
+- 'Draft: only 3 house-named notes (bergamot top, pistachio heart, bourbon vanilla base); woody accord is generic. The UK
+  page showed a server-error banner, so currency was checked against the international Angel listing.'

@@ -1,0 +1,71 @@
+id: jean-paul-gaultier-ambre-tatouage-edp
+house: jean-paul-gaultier
+name: "Ambre Tatouage"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - jpg_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Marie Salamagne"
+  status: verified
+  sources:
+  - jpg_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "fig"
+    display: "Candied Fig"
+    status: verified
+    sources:
+    - jpg_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - jpg_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - jpg_page
+  - note: "amber"
+    status: verified
+    sources:
+    - jpg_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jpg_page:
+    kind: official
+    title: "Ambre Tatouage Eau de Parfum — Jean Paul Gaultier (UK)"
+    url: https://www.jeanpaulgaultier.com/uk/en/p/range-les-ateliers-gaultier/ambre-tatouage-eau-de-parfum-000000000065222176
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and any perfumer come from the house's UK product page (jeanpaulgaultier.com/uk/en). The page has top/heart/base headings with no notes assigned to them, so the notes are unlayered. It states no launch year unless recorded above."
+- "Part of Les Ateliers Gaultier, labelled unisex. Headline line names candied fig, benzoin and patchouli; amber is named as a material in the page's description ('a warm amber'), which is the fourth note and the reason this is live. Reviewer may want to confirm that amber counts as a note here."

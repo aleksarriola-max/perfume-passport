@@ -1,0 +1,60 @@
+id: carolina-herrera-good-girl-body-mist
+house: carolina-herrera
+name: Good Girl
+live: false
+concentration:
+  value: Body Mist
+  status: verified
+  sources:
+  - ch_good_girl_body_mist
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - ch_good_girl_body_mist
+  - note: cocoa
+    status: verified
+    sources:
+    - ch_good_girl_body_mist
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ch_good_girl_body_mist:
+    kind: official
+    title: Good Girl Body Mist — Carolina Herrera (Worldwide)
+    url: https://www.carolinaherrera.com/ww/en/p-fragrance/goodgirl-bodymist-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and layers come from the house's own product page (carolinaherrera.com); the page names no perfumer
+  or launch year unless recorded above.
+- The house gives no concentration; "Body Mist" is the product type (D-020). The page names only jasmine and cocoa; its ingredient
+  list is not a note claim.

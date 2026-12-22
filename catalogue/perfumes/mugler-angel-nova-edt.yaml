@@ -1,0 +1,88 @@
+id: mugler-angel-nova-edt
+house: mugler
+name: Angel Nova
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Sonia Constant, Louise Turner and Quentin Bisch
+  status: verified
+  sources:
+  - mugler_page
+notes:
+  basis: house_prose
+  top:
+  - note: lychee
+    display: Lychee Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: bergamot
+    status: verified
+    sources:
+    - mugler_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - mugler_page
+  - note: magnolia
+    status: verified
+    sources:
+    - mugler_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - mugler_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: Angel Nova Eau de Toilette — Mugler (US)
+    url: https://www.mugler.com/fragrance/womens-fragrances/angel-nova-eau-de-toilette-perfume/M020604228.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- Order from the house description (opening, heart, base), not a labelled pyramid. Magnolia and musk come from the description
+  text; the key-notes line names lychee accord, bergamot, rose and cedarwood.
+- The page says this EDT launched in 2021; the original Angel Nova is 2020 (existing passport mugler-angel-nova-edp), so launch
+  year is left not_verified here.
+- 'Both sizes were out of stock on the captured page; the page is live and not marked discontinued (D-019: a reviewer may
+  want to confirm).'

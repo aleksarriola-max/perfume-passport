@@ -1,0 +1,85 @@
+id: mugler-a-men-fantasm-edp
+house: mugler
+name: A*Men Fantasm
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - mugler_page
+perfumer:
+  value: Jacques Huclier and Louise Turner
+  status: verified
+  sources:
+  - mugler_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mugler_page
+  - note: chocolate
+    display: Dark Chocolate Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: clary sage
+    status: verified
+    sources:
+    - mugler_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mugler_page
+  - note: coffee
+    status: verified
+    sources:
+    - mugler_page
+  - note: vanilla
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: A*Men Fantasm — Mugler (International)
+    url: https://inter.mugler.com/default/fragrance/men-s-fragrances/a-men-fantasm/M020604345.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- 'Unlayered: the description (bergamot top; chocolate and clary sage middle; patchouli base) and the comparison table (coffee,
+  patchouli, vanilla) disagree, so every house-named note is listed once.'
+- 'Concentration: page text says eau de parfum; one image alt text says Eau de Toilette. Eau de Parfum used.'

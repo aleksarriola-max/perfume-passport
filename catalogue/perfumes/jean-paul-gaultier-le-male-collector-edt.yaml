@@ -1,0 +1,65 @@
+id: jean-paul-gaultier-le-male-collector-edt
+house: jean-paul-gaultier
+name: "Le Male Collector"
+live: false
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - jpg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "mint"
+    status: verified
+    sources:
+    - jpg_page
+  - note: "lavender"
+    status: verified
+    sources:
+    - jpg_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - jpg_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jpg_page:
+    kind: official
+    title: "Le Male Collector Eau de Toilette — Jean Paul Gaultier (UK)"
+    url: https://www.jeanpaulgaultier.com/uk/en/p/range-le-male/le-male-collector-eau-de-toilette-000000000065243533
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft: only 3 verified note(s); the ship rule needs 4."
+- "Concentration, notes and any perfumer come from the house's UK product page (jeanpaulgaultier.com/uk/en). The page has top/heart/base headings with no notes assigned to them, so the notes are unlayered. It states no launch year unless recorded above."
+- "Draft: only 3 notes named."

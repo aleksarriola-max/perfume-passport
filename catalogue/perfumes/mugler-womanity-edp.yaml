@@ -1,0 +1,69 @@
+id: mugler-womanity-edp
+house: mugler
+name: Womanity
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fig wood
+    display: Fig Wood
+    status: verified
+    sources:
+    - mugler_page
+  - note: fig leaf
+    display: Fig Leaves Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: caviar
+    display: Caviar Accord
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: Womanity Eau de Parfum — Mugler (UK)
+    url: https://www.mugler.co.uk/fragrance/women/womanity/womanity-eau-de-parfum/M01090105.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- 'Draft: only 3 house-named notes (fig wood, fig leaves accord, caviar accord). ''Wood'' alone is generic.'
+- The page gives no launch year (a customer review mentions 2010, which is not a house claim).

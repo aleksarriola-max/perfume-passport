@@ -1,0 +1,80 @@
+id: carolina-herrera-oud-couture-edp
+house: carolina-herrera
+name: Oud Couture
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_oud_couture_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Rose Taif
+    status: verified
+    sources:
+    - ch_oud_couture_edp
+  - note: black pepper
+    status: verified
+    sources:
+    - ch_oud_couture_edp
+  heart:
+  - note: rose
+    display: Damask Rose
+    status: verified
+    sources:
+    - ch_oud_couture_edp
+  - note: saffron
+    status: verified
+    sources:
+    - ch_oud_couture_edp
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - ch_oud_couture_edp
+  - note: olibanum
+    status: verified
+    sources:
+    - ch_oud_couture_edp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ch_oud_couture_edp:
+    kind: official
+    title: Oud Couture Eau de Parfum — Carolina Herrera (Worldwide)
+    url: https://www.carolinaherrera.com/ww/en/p-fragrance/confidential-oud-couture
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (carolinaherrera.com); the page names no perfumer
+  or launch year unless recorded above.
+- Despite the name, the house pyramid names no oud material; none is recorded.

@@ -1,0 +1,69 @@
+id: paco-rabanne-phantom-elixir-parfum-intense
+house: paco-rabanne
+name: Phantom Elixir
+live: false
+concentration:
+  value: Parfum Intense
+  status: verified
+  sources:
+  - p
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - p
+  - note: oud
+    display: Mineral Oud
+    status: verified
+    sources:
+    - p
+  - note: vanilla
+    display: Vanilla Bean
+    status: verified
+    sources:
+    - p
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  p:
+    kind: official
+    title: Phantom Elixir — Rabanne (UK)
+    url: https://www.rabanne.com/uk/en_GB/fragrance/p/phantom-elixir--000000000065215600
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and perfumer come from the house's own Rabanne product page; the page gives no launch year unless recorded
+  above.
+- 'House pyramid: top marine accord, heart mineral oud, base vanilla bean (D-011: recorded here; notes kept as one unlayered
+  list).'

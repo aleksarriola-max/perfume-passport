@@ -1,0 +1,82 @@
+id: mugler-les-exceptions-naughty-fruity-edp
+house: mugler
+name: Les Exceptions Naughty Fruity
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: plum
+    display: Mirabelle Plum Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: olibanum
+    status: verified
+    sources:
+    - mugler_page
+  heart:
+  - note: osmanthus
+    display: Osmanthus Absolute
+    status: verified
+    sources:
+    - mugler_page
+  base:
+  - note: suede
+    status: verified
+    sources:
+    - mugler_page
+  - note: tobacco
+    display: Tobacco Absolute
+    status: verified
+    sources:
+    - mugler_page
+  - note: ambergris
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: Naughty Fruity Eau de Parfum, Les Exceptions — Mugler (US)
+    url: https://www.mugler.com/fragrance/unisex-fragrances/les-exceptions/naughty-fruity-eau-de-parfum/M020604090.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- Les Exceptions line. Order from the house description (top, heart, base words in prose). The page quotes the line's perfumer
+  only generally and names no perfumer for this scent.

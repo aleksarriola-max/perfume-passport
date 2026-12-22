@@ -1,0 +1,80 @@
+id: mugler-les-exceptions-chyprissime-edp
+house: mugler
+name: Les Exceptions Chyprissime
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mugler_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jean-Christophe Hérault
+  status: verified
+  sources:
+  - mugler_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Damask Rose
+    status: verified
+    sources:
+    - mugler_page
+  - note: pear
+    display: Pear Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: lavender
+    display: Lavender Accord
+    status: verified
+    sources:
+    - mugler_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mugler_page
+  - note: moss
+    display: Mineral Moss
+    status: verified
+    sources:
+    - mugler_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mugler_page:
+    kind: official
+    title: Chyprissime Eau de Parfum, Les Exceptions — Mugler (US)
+    url: https://www.mugler.com/fragrance/unisex-fragrances/les-exceptions/chyprissime-eau-de-parfum/M011001001.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page; the house site is the only source, and the page was a stored
+  copy.
+- Les Exceptions line. Layers are only partly given (rose, pear and lavender as top; patchouli as heart), so one unlayered
+  list.

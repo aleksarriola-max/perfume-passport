@@ -1,0 +1,78 @@
+id: paco-rabanne-silver-skin-edp
+house: paco-rabanne
+name: Silver Skin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - p
+launch_year:
+  status: not_verified
+perfumer:
+  value: Fabrice Pellegrin
+  status: verified
+  sources:
+  - p
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    display: Iris Pallida
+    status: verified
+    sources:
+    - p
+  - note: pink pepper
+    status: verified
+    sources:
+    - p
+  - note: vanilla
+    display: Vanilla Surabsolute
+    status: verified
+    sources:
+    - p
+  - note: benzoin
+    status: verified
+    sources:
+    - p
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - p
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  p:
+    kind: official
+    title: Silver Skin — Rabanne (UK)
+    url: https://www.rabanne.com/uk/en_GB/fragrance/p/silver-skin--000000000065199578
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own Rabanne product page; the page gives no launch year unless recorded
+  above.
+- 'House pyramid: one flat list on the page.'

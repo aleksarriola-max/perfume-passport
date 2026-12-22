@@ -1,0 +1,75 @@
+id: paco-rabanne-fame-parfum
+house: paco-rabanne
+name: Fame
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - p
+launch_year:
+  value: 2022
+  status: verified
+  sources:
+  - rabanne_fame
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    status: verified
+    sources:
+    - p
+  - note: musk
+    status: verified
+    sources:
+    - p
+  - note: jasmine
+    display: Jasmine Trio
+    status: verified
+    sources:
+    - p
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  p:
+    kind: official
+    title: Fame Parfum — Rabanne (UK)
+    url: https://www.rabanne.com/uk/en_GB/fragrance/p/fame-parfum--000000000065188744
+    accessed: '2026-12-22'
+  rabanne_fame:
+    kind: official
+    title: Fame Eau de Parfum — Rabanne (worldwide, English)
+    url: https://www.rabanne.com/ww/en/fragrance/p/fame--000000000065170087
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and perfumer come from the house's own Rabanne product page; the page gives no launch year unless recorded
+  above.
+- 'House pyramid: top incense, heart musk, base jasmine trio (D-011: recorded here; notes kept as one unlayered list).'
+- Launch year is the original Fame's (2022, rule 9), on the house page used for paco-rabanne-fame-edp.

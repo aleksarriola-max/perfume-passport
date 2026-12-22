@@ -1,0 +1,67 @@
+id: jean-paul-gaultier-la-belle-edp
+house: jean-paul-gaultier
+name: "La Belle"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - jpg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - jpg_page
+  - note: "pear"
+    display: "Green Pear"
+    status: verified
+    sources:
+    - jpg_page
+  - note: "vanilla"
+    display: "Vanilla Pod"
+    status: verified
+    sources:
+    - jpg_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "playful"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jpg_page:
+    kind: official
+    title: "La Belle Eau de Parfum — Jean Paul Gaultier (UK)"
+    url: https://www.jeanpaulgaultier.com/uk/en/p/range-la-belle/la-belle-eau-de-parfum-000000000065132212
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft: only 3 verified note(s); the ship rule needs 4."
+- "Concentration, notes and any perfumer come from the house's UK product page (jeanpaulgaultier.com/uk/en). The page has top/heart/base headings with no notes assigned to them, so the notes are unlayered. It states no launch year unless recorded above."
+- "Draft: only 3 notes named. House olfactive family is Amber Green (a family label, not a note)."

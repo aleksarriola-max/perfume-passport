@@ -1,0 +1,74 @@
+id: paco-rabanne-armure-mara-edp
+house: paco-rabanne
+name: Armure Mara
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - p
+launch_year:
+  status: not_verified
+perfumer:
+  value: Aliénor Massenet
+  status: verified
+  sources:
+  - p
+notes:
+  basis: unlayered
+  unlayered:
+  - note: strawberry
+    display: Strawberry (Mara des Bois)
+    status: verified
+    sources:
+    - p
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - p
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources:
+    - p
+  - note: patchouli
+    status: verified
+    sources:
+    - p
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  p:
+    kind: official
+    title: Armure Mara — Rabanne (UK)
+    url: https://www.rabanne.com/uk/en_GB/fragrance/p/armure-mara--000000000065199583
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own Rabanne product page; the page gives no launch year unless recorded
+  above.
+- 'House pyramid: the description names notes in an order but has no top/heart/base labels, so one unlayered list.'

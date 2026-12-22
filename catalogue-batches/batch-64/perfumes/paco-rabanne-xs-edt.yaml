@@ -1,0 +1,79 @@
+id: paco-rabanne-xs-edt
+house: paco-rabanne
+name: XS
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - p
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mint
+    display: Iced Mint / Wild Mint
+    status: verified
+    sources:
+    - p
+  - note: bergamot
+    status: verified
+    sources:
+    - p
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - p
+  - note: geranium
+    status: verified
+    sources:
+    - p
+  - note: cedar
+    status: verified
+    sources:
+    - p
+  - note: sandalwood
+    status: verified
+    sources:
+    - p
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  p:
+    kind: official
+    title: XS Eau de Toilette — Rabanne (worldwide)
+    url: https://www.rabanne.com/ww/en/fragrance/p/xs--000000000065150128
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own Rabanne product page; the page gives no launch year unless recorded
+  above.
+- 'House pyramid: the page has no labelled pyramid; ''spices'' and ''sensual woods'' are generic and left out.'
+- Only the worldwide page was found for this product (not in the UK/US/FR sitemaps reached).
