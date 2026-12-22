@@ -1,0 +1,98 @@
+id: frederic-malle-promise-edp
+house: frederic-malle
+name: Promise
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_promise
+launch_year:
+  status: not_verified
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - malle_promise
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - malle_promise
+  - note: rosemary
+    display: Rosemary Oil
+    status: verified
+    sources:
+    - malle_promise
+  - note: apple
+    display: Apple Accord
+    status: verified
+    sources:
+    - malle_promise
+  heart:
+  - note: rose
+    display: Bulgarian Rose Oil; Turkish Rose Absolute
+    status: verified
+    sources:
+    - malle_promise
+  - note: clove
+    display: Clove Oil
+    status: verified
+    sources:
+    - malle_promise
+  base:
+  - note: patchouli
+    display: Patchouli Heart
+    status: verified
+    sources:
+    - malle_promise
+  - note: ambroxan
+    status: verified
+    sources:
+    - malle_promise
+  - note: labdanum
+    status: verified
+    sources:
+    - malle_promise
+  - note: cypriol
+    display: Cypriol Heart
+    status: verified
+    sources:
+    - malle_promise
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_promise:
+    kind: official
+    title: Promise — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/54296/parfums/promise
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Desert Gems Collection. The house labels top, middle and base notes. Its two rose entries (Bulgarian rose oil and Turkish rose absolute) are both the note rose in the middle layer, merged into one entry with both wordings in display.

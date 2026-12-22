@@ -1,0 +1,80 @@
+id: byredo-mixed-emotions-edp
+house: byredo
+name: "Mixed Emotions"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "mate"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "violet leaf"
+    display: "Violet Leaves"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "black tea"
+    display: "Ceylon Black Tea"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "birch"
+    display: "Birch Woods"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "papyrus"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Mixed Emotions Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/mixed-emotion-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "Product page shows 'sold out' on 2026-12-22 but is still a current house page."

@@ -1,0 +1,90 @@
+id: frederic-malle-uncut-gem-edp
+house: frederic-malle
+name: Uncut Gem
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_uncut_gem
+launch_year:
+  status: not_verified
+perfumer:
+  value: Maurice Roucel
+  status: verified
+  sources:
+  - malle_uncut_gem
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ginger
+    status: verified
+    sources:
+    - malle_uncut_gem
+  - note: bergamot
+    status: verified
+    sources:
+    - malle_uncut_gem
+  - note: mandarin
+    status: verified
+    sources:
+    - malle_uncut_gem
+  - note: angelica
+    display: Angelica Root
+    status: verified
+    sources:
+    - malle_uncut_gem
+  - note: vetiver
+    status: verified
+    sources:
+    - malle_uncut_gem
+  - note: incense
+    status: verified
+    sources:
+    - malle_uncut_gem
+  - note: musk
+    status: verified
+    sources:
+    - malle_uncut_gem
+  - note: amberwood
+    display: Amber Woods
+    status: verified
+    sources:
+    - malle_uncut_gem
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_uncut_gem:
+    kind: official
+    title: Uncut Gem — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/109418/parfums/uncut-gem
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names ginger, bergamot, angelica root, vetiver, musk and amber woods; the description adds mandarin and incense. It gives an order (bergamot and mandarin first) but no labelled layers.

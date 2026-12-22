@@ -1,0 +1,92 @@
+id: frederic-malle-outrageous-edt
+house: frederic-malle
+name: Outrageous!
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - malle_outrageous
+launch_year:
+  status: not_verified
+perfumer:
+  value: Sophia Grojsman
+  status: verified
+  sources:
+  - malle_outrageous
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    status: verified
+    sources:
+    - malle_outrageous
+  - note: bergamot
+    status: verified
+    sources:
+    - malle_outrageous
+  - note: mandarin
+    status: verified
+    sources:
+    - malle_outrageous
+  - note: apple
+    display: Green Apple
+    status: verified
+    sources:
+    - malle_outrageous
+  - note: orange blossom
+    status: verified
+    sources:
+    - malle_outrageous
+  - note: cinnamon
+    status: verified
+    sources:
+    - malle_outrageous
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - malle_outrageous
+  - note: ambroxan
+    status: verified
+    sources:
+    - malle_outrageous
+  - note: cedar
+    status: verified
+    sources:
+    - malle_outrageous
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_outrageous:
+    kind: official
+    title: Outrageous! — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50288/parfums/outrageous
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names neroli, bergamot, apple, orange blossom and white musk; the description and details text add mandarin, cinnamon, ambroxan and cedar wood. The page's own texts do not fully agree; all materials the house names are kept. Page labels it Eau de Toilette. House writes the name 'Outrageous!'. No labelled layers.

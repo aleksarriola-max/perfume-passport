@@ -1,0 +1,84 @@
+id: kenzo-jeu-d-amour-edp
+house: kenzo
+name: Kenzo Jeu d'Amour
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kenzo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: tea
+    status: verified
+    sources:
+    - kenzo_page
+  - note: mandarin
+    status: verified
+    sources:
+    - kenzo_page
+  - note: pomegranate
+    status: verified
+    sources:
+    - kenzo_page
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - kenzo_page
+  - note: freesia
+    status: verified
+    sources:
+    - kenzo_page
+  base:
+  - note: sandalwood
+    display: Creamy Sandalwood
+    status: verified
+    sources:
+    - kenzo_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - kenzo_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  - day
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kenzo_page:
+    kind: official
+    title: Kenzo Jeu d'Amour (Eau de Parfum) - Kenzo Parfums
+    url: https://www.kenzoparfums.com/fr/en/fragrance/femme/kenzo-jeu-d-amour-femme/kenzo-jeu-d-amour-eau-de-parfum/K87175000.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on kenzoparfums.com (fr/en site), listed in its All products page on 2026-12-22. The page gives no launch year, so launch year is not verified.
+- No perfumer is named on the house page (or none is labelled as perfumer), so perfumer is not verified.
+- Order taken from the house text (opens with tea, mandarin, pomegranate; floral heart of tuberose and freesia; base of sandalwood and musks), so basis is house_prose.
+- The house page also carries stray Latin filler text under a "Le Jasmin" heading; ignored.

@@ -1,0 +1,98 @@
+id: calvin-klein-defy-edt
+house: calvin-klein
+name: "Defy"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "bergamot oil"
+    status: verified
+    sources:
+    - ch_page
+  - note: "mandarin"
+    display: "mandarin oil"
+    status: verified
+    sources:
+    - ch_page
+  - note: "cedar leaf"
+    display: "cedar leaf oil"
+    status: verified
+    sources:
+    - ch_page
+  heart:
+  - note: "lavender"
+    display: "lavender absolute"
+    status: verified
+    sources:
+    - ch_page
+  - note: "clary sage"
+    display: "sage clary oil"
+    status: verified
+    sources:
+    - ch_page
+  - note: "violet leaf"
+    display: "notes of violet leaf"
+    status: verified
+    sources:
+    - ch_page
+  base:
+  - note: "vetiver"
+    display: "vetiver oil"
+    status: verified
+    sources:
+    - ch_page
+  - note: "amber"
+    display: "notes of amber"
+    status: verified
+    sources:
+    - ch_page
+  - note: "musk"
+    display: "musk note"
+    status: verified
+    sources:
+    - ch_page
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bold"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: "Defy Eau De Toilette — Calvin Klein (US)"
+    url: https://www.calvinklein.us/en/men/fragrance/fragrance/defy-eau-de-toilette/YS99350D-000.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house US product page (calvinklein.us). The page gives no launch year or perfumer. Fragrances are made and sold under licence; the house site is the source (D-010)."
+- "Notes are layered as the house labels them top, middle (mid) and base (end)."

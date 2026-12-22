@@ -1,0 +1,68 @@
+id: kenzo-nuage-cerisier-edp
+house: kenzo
+name: Nuage Cerisier
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kenzo_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Suzy Le Helley
+  status: verified
+  sources:
+  - kenzo_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cherry blossom
+    display: Sakura
+    status: verified
+    sources:
+    - kenzo_page
+  - note: mandarin
+    display: Mandarin from Madagascar
+    status: verified
+    sources:
+    - kenzo_page
+  - note: musk
+    display: Muscs
+    status: verified
+    sources:
+    - kenzo_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kenzo_page:
+    kind: official
+    title: Nuage Cerisier (Eau de Parfum) - Kenzo Parfums
+    url: https://www.kenzoparfums.com/fr/en/memori_collection/nuage-ceriser/K000109.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on kenzoparfums.com (fr/en site), listed in its All products page on 2026-12-22. The page gives no launch year, so launch year is not verified.
+- 'Draft (not live): fewer than 4 notes named by the house.'
+- 'Draft: sakura and mandarin come from the description, musks from the perfumer quote on the same page. The house URL spells the slug "nuage-ceriser".'

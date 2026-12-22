@@ -1,0 +1,71 @@
+id: montblanc-collection-neroli-letters-edp
+house: montblanc
+name: Collection Neroli Letters
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mb_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Bergamote Essence
+    status: verified
+    sources: &id001
+    - mb_page
+  - note: orange
+    display: Orange Florida Essence
+    status: verified
+    sources: *id001
+  - note: neroli
+    display: Neroli Absolute
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources: *id001
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: Collection Neroli Letters Eau de Parfum 125 ml — Montblanc (US)
+    url: https://www.montblanc.com/en-us/montblanc-collection-neroli-letters-eau-de-parfum-125-ml-MB137707.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. No usable top/heart/base layers, so one unlayered list.
+- The house labels the first line 'Main Note' instead of 'Top Note', so no layers are taken. 'Ambrox' is read as ambroxan.

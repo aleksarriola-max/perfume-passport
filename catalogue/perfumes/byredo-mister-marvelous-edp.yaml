@@ -1,0 +1,82 @@
+id: byredo-mister-marvelous-edp
+house: byredo
+name: "Mister Marvelous"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "mandarin leaf"
+    display: "Mandarin Leaves"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "neroli"
+    display: "Neroli Flower"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "bamboo"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "lavender"
+    display: "Green Lavender"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "amber"
+    display: "Black Amber"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "cedar"
+    display: "White Cedarwood"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Mister Marvelous Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/mister-marvelous-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "The page shows no top/heart/base list; the layer order comes from the house's own prose (opening, heart, final dash), so basis is house_prose. Page describes this as the limited-edition reissue of the original."

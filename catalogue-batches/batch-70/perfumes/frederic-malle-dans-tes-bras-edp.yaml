@@ -1,0 +1,74 @@
+id: frederic-malle-dans-tes-bras-edp
+house: frederic-malle
+name: Dans Tes Bras
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_dans_tes_bras
+launch_year:
+  status: not_verified
+perfumer:
+  value: Maurice Roucel
+  status: verified
+  sources:
+  - malle_dans_tes_bras
+notes:
+  basis: unlayered
+  unlayered:
+  - note: violet
+    status: verified
+    sources:
+    - malle_dans_tes_bras
+  - note: cashmeran
+    status: verified
+    sources:
+    - malle_dans_tes_bras
+  - note: heliotrope
+    status: verified
+    sources:
+    - malle_dans_tes_bras
+  - note: sandalwood
+    status: verified
+    sources:
+    - malle_dans_tes_bras
+  - note: musk
+    status: verified
+    sources:
+    - malle_dans_tes_bras
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_dans_tes_bras:
+    kind: official
+    title: Dans Tes Bras — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50228/parfums/dans-tes-bras
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names violet, cashmeran, heliotrope and sandalwood; the description adds musk. No labelled layers.

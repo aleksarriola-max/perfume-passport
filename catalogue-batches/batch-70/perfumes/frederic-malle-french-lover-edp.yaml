@@ -1,0 +1,90 @@
+id: frederic-malle-french-lover-edp
+house: frederic-malle
+name: French Lover
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_french_lover
+launch_year:
+  status: not_verified
+perfumer:
+  value: Pierre Bourdon
+  status: verified
+  sources:
+  - malle_french_lover
+notes:
+  basis: unlayered
+  unlayered:
+  - note: angelica
+    status: verified
+    sources:
+    - malle_french_lover
+  - note: capsicum
+    status: verified
+    sources:
+    - malle_french_lover
+  - note: galbanum
+    status: verified
+    sources:
+    - malle_french_lover
+  - note: incense
+    status: verified
+    sources:
+    - malle_french_lover
+  - note: vetiver
+    status: verified
+    sources:
+    - malle_french_lover
+  - note: patchouli
+    status: verified
+    sources:
+    - malle_french_lover
+  - note: iris
+    status: verified
+    sources:
+    - malle_french_lover
+  - note: cedar
+    status: verified
+    sources:
+    - malle_french_lover
+  - note: musk
+    status: verified
+    sources:
+    - malle_french_lover
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_french_lover:
+    kind: official
+    title: French Lover — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50222/parfums/french-lover
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names angelica, capsicum, galbanum, incense, vetiver and patchouli; the description adds iris, cedar and white musk. No labelled layers.

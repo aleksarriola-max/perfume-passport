@@ -1,0 +1,92 @@
+id: byredo-pulp-edp
+house: byredo
+name: "Pulp"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "cardamom"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "fig"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "apple"
+    display: "Red Apple"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "tiare"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "peach blossom"
+    display: "Peach Flower"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "praline"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Pulp Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/pulp-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "Product page shows 'sold out' on 2026-12-22 but is still a current house page (online exclusive 100 ml). 'Peach Flower' read as peach blossom."

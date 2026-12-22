@@ -1,0 +1,90 @@
+id: byredo-flowerhead-edp
+house: byredo
+name: "Flowerhead"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "angelica"
+    display: "Angelica Seeds"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "lingonberry"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "lemon"
+    display: "Sicilian Lemon"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "tuberose"
+    display: "Dewy Tuberose"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "rose"
+    display: "Rose Petals"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "jasmine sambac"
+    display: "Wild Jasmine Sambac"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "amber"
+    display: "Fresh Amber"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "suede"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - bright
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Flowerhead Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/flowerhead-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."

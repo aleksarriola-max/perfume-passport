@@ -1,0 +1,76 @@
+id: frederic-malle-lys-mediterranee-edp
+house: frederic-malle
+name: Lys Méditerranée
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_lys_mediterranee
+launch_year:
+  status: not_verified
+perfumer:
+  value: Edouard Fléchier
+  status: verified
+  sources:
+  - malle_lys_mediterranee
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lily
+    status: verified
+    sources:
+    - malle_lys_mediterranee
+  - note: angelica
+    status: verified
+    sources:
+    - malle_lys_mediterranee
+  - note: orange blossom
+    status: verified
+    sources:
+    - malle_lys_mediterranee
+  - note: marine
+    display: Marine Blend
+    status: verified
+    sources:
+    - malle_lys_mediterranee
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - malle_lys_mediterranee
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_lys_mediterranee:
+    kind: official
+    title: Lys Méditerranée — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50162/parfums/lys-mediterranee
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names angelica, orange blossom, marine blend and white musk; the description names lilies. Product page showed 'Sold out' next to the buy button on 2026-12-22; kept because the page is still listed.

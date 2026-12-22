@@ -1,0 +1,85 @@
+id: frederic-malle-l-eau-d-hiver-edt
+house: frederic-malle
+name: L'Eau d'Hiver
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - malle_l_eau_d_hiver
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - malle_l_eau_d_hiver
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - malle_l_eau_d_hiver
+  - note: hedione
+    status: verified
+    sources:
+    - malle_l_eau_d_hiver
+  - note: hawthorn
+    status: verified
+    sources:
+    - malle_l_eau_d_hiver
+  - note: heliotrope
+    status: verified
+    sources:
+    - malle_l_eau_d_hiver
+  - note: hay
+    status: verified
+    sources:
+    - malle_l_eau_d_hiver
+  - note: almond
+    display: Sweet Almond
+    status: verified
+    sources:
+    - malle_l_eau_d_hiver
+  - note: honey
+    status: verified
+    sources:
+    - malle_l_eau_d_hiver
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - winter
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_l_eau_d_hiver:
+    kind: official
+    title: L'Eau d'Hiver — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/49921/parfums/leau-dhiver
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names bergamot, hedione, hawthorn, heliotrope and hay; the description adds sweet almond and honey (mimosa is only a comparison, not counted). Page labels it Eau de Toilette. No labelled layers.

@@ -1,0 +1,70 @@
+id: le-labo-jasmin-17-edp
+house: le-labo
+name: "Jasmin 17"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lelabo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "jasmine"
+    display: "Natural Jasmine"
+    status: verified
+    sources:
+    - lelabo_page
+  - note: "musk"
+    status: verified
+    sources:
+    - lelabo_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - lelabo_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - lelabo_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "date"
+  - "night"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "warm"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lelabo_page:
+    kind: official
+    title: "JASMIN 17 Eau de Parfum — Le Labo (US)"
+    url: https://www.lelabofragrances.com/jasmin-17-137.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (lelabofragrances.com), read from the house description text only; the page's ingredient list (INCI) is not a note claim and was ignored. The house assigns no notes to top/heart/base, so the notes are unlayered. The page states no launch year or perfumer, so both are left unverified (no press searched)."
+- "Jasmine, musk, sandalwood and vanilla are named in the house text (the musk, sandalwood and vanilla as a chord with the jasmine)."

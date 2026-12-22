@@ -1,0 +1,51 @@
+id: le-labo-labdanum-18-edp
+house: le-labo
+name: "Labdanum 18"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lelabo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "soft"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lelabo_page:
+    kind: official
+    title: "LABDANUM 18 Eau de Parfum — Le Labo (US)"
+    url: https://www.lelabofragrances.com/labdanum-18-138.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (lelabofragrances.com), read from the house description text only; the page's ingredient list (INCI) is not a note claim and was ignored. The house assigns no notes to top/heart/base, so the notes are unlayered. The page states no launch year or perfumer, so both are left unverified (no press searched)."
+- "Draft: the house text names no material ('ambery and musky notes' are adjectives); the labdanum in the name is not a note claim. The page's ingredient list is INCI and is ignored."

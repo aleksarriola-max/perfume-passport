@@ -1,0 +1,86 @@
+id: frederic-malle-eau-de-magnolia-edt
+house: frederic-malle
+name: Eau de Magnolia
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - malle_eau_de_magnolia
+launch_year:
+  status: not_verified
+perfumer:
+  value: Carlos Benaïm
+  status: verified
+  sources:
+  - malle_eau_de_magnolia
+notes:
+  basis: unlayered
+  unlayered:
+  - note: magnolia
+    status: verified
+    sources:
+    - malle_eau_de_magnolia
+  - note: bergamot
+    status: verified
+    sources:
+    - malle_eau_de_magnolia
+  - note: lemon
+    status: verified
+    sources:
+    - malle_eau_de_magnolia
+  - note: grapefruit
+    status: verified
+    sources:
+    - malle_eau_de_magnolia
+  - note: peach
+    status: verified
+    sources:
+    - malle_eau_de_magnolia
+  - note: apricot
+    status: verified
+    sources:
+    - malle_eau_de_magnolia
+  - note: oakmoss
+    status: verified
+    sources:
+    - malle_eau_de_magnolia
+  - note: patchouli
+    status: verified
+    sources:
+    - malle_eau_de_magnolia
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_eau_de_magnolia:
+    kind: official
+    title: Eau de Magnolia — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50256/parfums/eau-de-magnolia
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line gives only 'citrus, oakmoss, patchouli' (citrus is generic, not a note); the description names magnolia, bergamot, lemon, grapefruit, peach and apricot. Page labels it Eau de Toilette. No labelled layers.

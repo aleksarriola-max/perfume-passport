@@ -1,0 +1,83 @@
+id: byredo-bibliotheque-edp
+house: byredo
+name: "Bibliothèque"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "plum"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "leather"
+    display: "Leather Accord"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "violet"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "birch"
+    display: "Birch Woods"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Bibliothèque Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/bibliotheque-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "Described by the house as a scent of old leather-bound books; it is the Eau de Parfum of the Bibliothèque candle."

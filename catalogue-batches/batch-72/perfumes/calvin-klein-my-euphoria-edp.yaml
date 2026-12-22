@@ -1,0 +1,84 @@
+id: calvin-klein-my-euphoria-edp
+house: calvin-klein
+name: "My Euphoria"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - ch_page
+  heart:
+  - note: "sesame"
+    display: "black sesame"
+    status: verified
+    sources:
+    - ch_page
+  - note: "orchid"
+    status: verified
+    sources:
+    - ch_page
+  - note: "tuberose"
+    status: verified
+    sources:
+    - ch_page
+  base:
+  - note: "oud"
+    display: "agarwood"
+    status: verified
+    sources:
+    - ch_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - ch_page
+  - note: "bamboo"
+    status: verified
+    sources:
+    - ch_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "sweet"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: "My Euphoria Eau De Parfum For Women — Calvin Klein (US)"
+    url: https://www.calvinklein.us/en/women/fragrance/fragrance/my-euphoria-eau-de-parfum-for-women/LX000714-000.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house US product page (calvinklein.us). The page gives no launch year or perfumer. Fragrances are made and sold under licence; the house site is the source (D-010)."
+- "Notes are layered as the house labels them top, middle (mid) and base (end)."
+- "The house list says agarwood; the description says oud. Both are one note (oud), with the house wording as display."

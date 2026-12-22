@@ -1,0 +1,84 @@
+id: byredo-blanche-body-mist
+house: byredo
+name: "Blanche"
+live: true
+concentration:
+  value: "Body Mist"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "violet"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "rose"
+    display: "Rose Centifolia"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "peony"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "violet"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "birch"
+    display: "Birch Woods"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Blanche Body Mist — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/blanche-body-mist-100ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "Body Mist is a separate product from the Eau de Parfum of the same name (D-020); the notes listed are those on the Body Mist page."

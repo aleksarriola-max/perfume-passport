@@ -1,0 +1,86 @@
+id: kilian-bamboo-harmony-perfume
+house: kilian
+name: "Bamboo Harmony"
+live: true
+concentration:
+  value: "Perfume"
+  status: verified
+  sources:
+  - kilian_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Calice Becker"
+  status: verified
+  sources:
+  - kilian_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "bitter orange"
+    display: "Bigarade"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "mimosa"
+    display: "Mimosa / Green Mimosa"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "white tea"
+    display: "White Tea Leaves"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "neroli"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "fig leaf"
+    display: "Fig Leaves"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "moss"
+    display: "Soft Green Moss"
+    status: verified
+    sources:
+    - kilian_page
+family:
+  value: "Fresh"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_page:
+    kind: official
+    title: "Bamboo Harmony — Kilian Paris (official product page)"
+    url: https://www.bykilian.com/product/19797/52767/perfume/bamboo-harmony/the-fresh
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house product page (bykilian.com). Size options are labelled 'perfume' (D-017). The page lists key notes plus materials named in its story text, with no top/heart/base labels, so the notes are unlayered. Launch year is not stated on the house page."

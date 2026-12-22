@@ -1,0 +1,77 @@
+id: frederic-malle-le-parfum-de-therese-edp
+house: frederic-malle
+name: Le Parfum de Thérèse
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_le_parfum_de_therese
+launch_year:
+  status: not_verified
+perfumer:
+  value: Edmond Roudnitska
+  status: verified
+  sources:
+  - malle_le_parfum_de_therese
+notes:
+  basis: unlayered
+  unlayered:
+  - note: melon
+    status: verified
+    sources:
+    - malle_le_parfum_de_therese
+  - note: cucumber
+    status: verified
+    sources:
+    - malle_le_parfum_de_therese
+  - note: rose
+    status: verified
+    sources:
+    - malle_le_parfum_de_therese
+  - note: jasmine
+    status: verified
+    sources:
+    - malle_le_parfum_de_therese
+  - note: plum
+    status: verified
+    sources:
+    - malle_le_parfum_de_therese
+  - note: leather
+    status: verified
+    sources:
+    - malle_le_parfum_de_therese
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_le_parfum_de_therese:
+    kind: official
+    title: Le Parfum de Thérèse — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50136/parfums/le-parfum-de-therese
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names melon, rose, jasmine, plum and leather; the description adds cucumber. The house says it was created in the early 1950s for the perfumer's wife and later entrusted to Frédéric Malle; that is not a launch-year claim for this edition, so launch_year is not verified.

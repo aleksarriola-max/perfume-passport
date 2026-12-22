@@ -1,0 +1,102 @@
+id: byredo-bal-d-afrique-body-mist
+house: byredo
+name: "Bal d'Afrique"
+live: true
+concentration:
+  value: "Body Mist"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "marigold"
+    display: "African Marigold"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "jasmine"
+    display: "Jasmine Petals"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "violet"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "amber"
+    display: "Black Amber"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "tonka bean"
+    display: "Tonka Beans"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Bal d'Afrique Body Mist — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/bal-dafrique-body-mist-100ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "Body Mist is a separate product from the Eau de Parfum of the same name (D-020); the notes listed are those on the Body Mist page."

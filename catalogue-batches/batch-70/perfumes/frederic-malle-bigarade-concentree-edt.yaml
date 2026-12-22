@@ -1,0 +1,71 @@
+id: frederic-malle-bigarade-concentree-edt
+house: frederic-malle
+name: Bigarade Concentrée
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - malle_bigarade_concentree
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - malle_bigarade_concentree
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bitter orange
+    status: verified
+    sources:
+    - malle_bigarade_concentree
+  - note: cardamom
+    status: verified
+    sources:
+    - malle_bigarade_concentree
+  - note: pink pepper
+    status: verified
+    sources:
+    - malle_bigarade_concentree
+  - note: cedar
+    status: verified
+    sources:
+    - malle_bigarade_concentree
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_bigarade_concentree:
+    kind: official
+    title: Bigarade Concentrée — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50181/parfums/bigarade-concentree
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names bitter orange, cardamom, pink peppercorn and cedar wood. Page labels it Eau de Toilette. Also sold as 10, 50 and 100 ml. No labelled layers.

@@ -1,0 +1,92 @@
+id: frederic-malle-dawn-edp
+house: frederic-malle
+name: Dawn
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_dawn
+launch_year:
+  status: not_verified
+perfumer:
+  value: Carlos Benaïm
+  status: verified
+  sources:
+  - malle_dawn
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Turkish Rose Oil
+    status: verified
+    sources:
+    - malle_dawn
+  - note: pink pepper
+    status: verified
+    sources:
+    - malle_dawn
+  heart:
+  - note: rose
+    display: Turkish Rose Absolute
+    status: verified
+    sources:
+    - malle_dawn
+  - note: olibanum
+    display: Olibanum
+    status: verified
+    sources:
+    - malle_dawn
+  base:
+  - note: oakmoss
+    display: Oak-Moss
+    status: verified
+    sources:
+    - malle_dawn
+  - note: vetiver
+    status: verified
+    sources:
+    - malle_dawn
+  - note: labdanum
+    status: verified
+    sources:
+    - malle_dawn
+  - note: oud
+    status: verified
+    sources:
+    - malle_dawn
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_dawn:
+    kind: official
+    title: Dawn — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/62947/parfums/dawn
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- 'Desert Gems Collection. The house labels top, middle and base notes. excluded (named outside the pyramid): amber wood and cedar wood from the headline line and description. Rose appears once in top and once in middle, which is allowed (different layers). Price band note on page not recorded.'

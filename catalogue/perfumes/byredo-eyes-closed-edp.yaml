@@ -1,0 +1,81 @@
+id: byredo-eyes-closed-edp
+house: byredo
+name: "Eyes Closed"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "carrot"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "ginger"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "iris"
+    display: "Orris Butter"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "papyrus"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Eyes Closed Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/eyes-closed-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."

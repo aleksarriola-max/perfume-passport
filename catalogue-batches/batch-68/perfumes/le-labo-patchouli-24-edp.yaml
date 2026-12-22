@@ -1,0 +1,63 @@
+id: le-labo-patchouli-24-edp
+house: le-labo
+name: "Patchouli 24"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lelabo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - lelabo_page
+  - note: "birch"
+    status: verified
+    sources:
+    - lelabo_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - lelabo_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "smoky"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lelabo_page:
+    kind: official
+    title: "PATCHOULI 24 Eau de Parfum — Le Labo (US)"
+    url: https://www.lelabofragrances.com/patchouli-24-145.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house product page (lelabofragrances.com), read from the house description text only; the page's ingredient list (INCI) is not a note claim and was ignored. The house assigns no notes to top/heart/base, so the notes are unlayered. The page states no launch year or perfumer, so both are left unverified (no press searched)."
+- "Draft: only 3 notes named (patchouli, birch, vanilla)."

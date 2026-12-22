@@ -1,0 +1,69 @@
+id: montblanc-explorer-infinite-edp
+house: montblanc
+name: Explorer Infinite
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mb_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - mb_page
+  - note: patchouli
+    display: Sulawesi patchouli
+    status: verified
+    sources: *id001
+  - note: vetiver
+    status: verified
+    sources: *id001
+  - note: sage
+    display: Aromatic sage
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: Explorer Infinite Eau de Parfum 60 ml — Montblanc (US)
+    url: https://www.montblanc.com/en-us/montblanc-explorer-infinite-eau-de-parfum-60ml-MB138802.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. No usable top/heart/base layers, so one unlayered list.
+- The house pyramid has only 3 notes (top bergamot, heart patchouli, base vetiver), so under D-011 one unlayered list is used with sage and musk from the house description.

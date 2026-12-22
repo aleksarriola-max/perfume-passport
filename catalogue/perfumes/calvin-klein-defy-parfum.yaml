@@ -1,0 +1,93 @@
+id: calvin-klein-defy-parfum
+house: calvin-klein
+name: "Defy"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "mandarin oil"
+    status: verified
+    sources:
+    - ch_page
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - ch_page
+  - note: "cardamom"
+    display: "cardamom oil"
+    status: verified
+    sources:
+    - ch_page
+  heart:
+  - note: "lavender"
+    status: verified
+    sources:
+    - ch_page
+  - note: "geranium"
+    status: verified
+    sources:
+    - ch_page
+  - note: "ginger"
+    display: "fresh ginger"
+    status: verified
+    sources:
+    - ch_page
+  base:
+  - note: "cocoa"
+    display: "cocoa shell"
+    status: verified
+    sources:
+    - ch_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - ch_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - ch_page
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: "Defy Parfum — Calvin Klein (US)"
+    url: https://www.calvinklein.us/en/men/fragrance/fragrance/defy-parfum/LX000315-000.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house US product page (calvinklein.us). The page gives no launch year or perfumer. Fragrances are made and sold under licence; the house site is the source (D-010)."
+- "Notes are layered as the house labels them top, middle (mid) and base (end)."

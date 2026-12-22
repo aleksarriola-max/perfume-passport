@@ -1,0 +1,81 @@
+id: kilian-her-majesty-perfume
+house: kilian
+name: "Her Majesty"
+live: true
+concentration:
+  value: "Perfume"
+  status: verified
+  sources:
+  - kilian_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Caroline Dumur"
+  status: verified
+  sources:
+  - kilian_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "peach"
+    display: "White Peach"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "rose"
+    display: "Rose Damascena Absolute"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "ambrette"
+    display: "Ambrette Seeds"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "rum"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "papyrus"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - kilian_page
+family:
+  value: "Chypre"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "date"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "soft"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_page:
+    kind: official
+    title: "Her Majesty — Kilian Paris (official product page)"
+    url: https://www.bykilian.com/product/19797/141917/perfume/her-majesty/the-narcotics
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house product page (bykilian.com). Size options are labelled 'perfume' (D-017). The page lists key notes plus materials named in its story text, with no top/heart/base labels, so the notes are unlayered. Launch year is not stated on the house page."
+- "The house calls it a modern floral chypre; the family value is a curator draft."

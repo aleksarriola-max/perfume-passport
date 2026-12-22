@@ -1,0 +1,75 @@
+id: byredo-m-mink-edp
+house: byredo
+name: "M/Mink"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "adoxal"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "incense"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "honey"
+    display: "Clover Honey"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "patchouli"
+    display: "Patchouli Leaf"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "M/Mink Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/m-mink-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "Collaboration with the creative studio M/M (Paris), per the house page. Online-exclusive 100 ml."

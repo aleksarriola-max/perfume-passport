@@ -1,0 +1,69 @@
+id: kenzo-reve-lotus-edp
+house: kenzo
+name: Rêve Lotus
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kenzo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mimosa
+    status: verified
+    sources:
+    - kenzo_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - kenzo_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - kenzo_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - kenzo_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kenzo_page:
+    kind: official
+    title: Rêve Lotus (Eau de Parfum) - Kenzo Parfums
+    url: https://www.kenzoparfums.com/fr/en/memori_collection/reve-lotus/K025001.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on kenzoparfums.com (fr/en site), listed in its All products page on 2026-12-22. The page gives no launch year, so launch year is not verified.
+- No perfumer is named on the house page (or none is labelled as perfumer), so perfumer is not verified.
+- '"Cottony flowers" and the lotus of the inspiration quote are not named as notes, so they are left out.'
+- The page credits Shyamala Maisondieu ("imagined by") and quotes Quentin Bisch; neither is labelled "perfumer" outright, so the perfumer is left unverified.

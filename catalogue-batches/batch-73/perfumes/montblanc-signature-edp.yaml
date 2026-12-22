@@ -1,0 +1,84 @@
+id: montblanc-signature-edp
+house: montblanc
+name: Signature
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mb_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: clementine
+    status: verified
+    sources: &id001
+    - mb_page
+  - note: peony
+    status: verified
+    sources: *id001
+  - note: orchid
+    status: verified
+    sources: *id001
+  heart:
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: magnolia
+    status: verified
+    sources: *id001
+  - note: ylang-ylang
+    display: Ylang-Ylang
+    status: verified
+    sources: *id001
+  base:
+  - note: musk
+    status: verified
+    sources: *id001
+  - note: amber
+    status: verified
+    sources: *id001
+  - note: benzoin
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: Signature Eau de Parfum 90 ml — Montblanc (US)
+    url: https://www.montblanc.com/en-us/montblanc-signature-eau-de-parfum-90-ml-MB127068.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. Layers are the house's own Top/Heart/Base labels.
+- The 50 ml and 90 ml pages carry the same pyramid; the 90 ml page is cited.

@@ -1,0 +1,83 @@
+id: frederic-malle-une-fleur-de-cassie-edp
+house: frederic-malle
+name: Une Fleur de Cassie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_une_fleur_de_cassie
+launch_year:
+  status: not_verified
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - malle_une_fleur_de_cassie
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cassia
+    status: verified
+    sources:
+    - malle_une_fleur_de_cassie
+  - note: mimosa
+    status: verified
+    sources:
+    - malle_une_fleur_de_cassie
+  - note: jasmine
+    status: verified
+    sources:
+    - malle_une_fleur_de_cassie
+  - note: sandalwood
+    status: verified
+    sources:
+    - malle_une_fleur_de_cassie
+  - note: vanilla
+    status: verified
+    sources:
+    - malle_une_fleur_de_cassie
+  - note: musk
+    status: verified
+    sources:
+    - malle_une_fleur_de_cassie
+  - note: aldehydes
+    status: verified
+    sources:
+    - malle_une_fleur_de_cassie
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_une_fleur_de_cassie:
+    kind: official
+    title: Une Fleur de Cassie — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/49915/parfums/une-fleur-de-cassie
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names cassia, mimosa, sandalwood and vanilla; the description adds jasmine, musk and aldehydes. No labelled layers, so unlayered.

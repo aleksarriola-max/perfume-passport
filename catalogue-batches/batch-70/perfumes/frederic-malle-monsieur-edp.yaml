@@ -1,0 +1,79 @@
+id: frederic-malle-monsieur-edp
+house: frederic-malle
+name: Monsieur.
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_monsieur
+launch_year:
+  status: not_verified
+perfumer:
+  value: Bruno Jovanovic
+  status: verified
+  sources:
+  - malle_monsieur
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources:
+    - malle_monsieur
+  - note: patchouli
+    status: verified
+    sources:
+    - malle_monsieur
+  - note: rum
+    display: Rum Absolute
+    status: verified
+    sources:
+    - malle_monsieur
+  - note: incense
+    status: verified
+    sources:
+    - malle_monsieur
+  - note: cedar
+    status: verified
+    sources:
+    - malle_monsieur
+  - note: musk
+    status: verified
+    sources:
+    - malle_monsieur
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_monsieur:
+    kind: official
+    title: Monsieur. — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/49934/parfums/monsieur
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- House styles the name 'MONSIEUR.' with a full stop; stored without it. Headline line names mandarin, patchouli, rum, incense and cedar; the description adds musk. The description gives an order (top mandarin, then patchouli and rum) but not labelled layers, so unlayered.

@@ -1,0 +1,90 @@
+id: byredo-alto-astral-edp
+house: byredo
+name: "Alto Astral"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "aldehydes"
+    display: "Aldehyde"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "coconut"
+    display: "Coconut Water"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "incense"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "jasmine"
+    display: "Jasmine Petals"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "musk"
+    display: "Milky Musks"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "cashmere wood"
+    display: "Cashmere Woods"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "amber"
+    display: "Salted Amber"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Alto Astral Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/alto-astral-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."

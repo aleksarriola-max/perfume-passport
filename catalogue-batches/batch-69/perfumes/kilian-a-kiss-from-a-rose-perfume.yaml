@@ -1,0 +1,77 @@
+id: kilian-a-kiss-from-a-rose-perfume
+house: kilian
+name: "A Kiss From a Rose"
+live: true
+concentration:
+  value: "Perfume"
+  status: verified
+  sources:
+  - kilian_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Alberto Morillas"
+  status: verified
+  sources:
+  - kilian_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "rose"
+    display: "Rose de Mai / Rose"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "cypriol"
+    display: "Cypriol Essence"
+    status: verified
+    sources:
+    - kilian_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  - "fresh"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_page:
+    kind: official
+    title: "A Kiss From a Rose — Kilian Paris (official product page)"
+    url: https://www.bykilian.com/product/19797/90387/perfume/a-kiss-from-a-rose/the-narcotics
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house product page (bykilian.com). Size options are labelled 'perfume' (D-017). The page lists key notes plus materials named in its story text, with no top/heart/base labels, so the notes are unlayered. Launch year is not stated on the house page."
+- "The house's 'vegetal accord' is not a material and is left out."

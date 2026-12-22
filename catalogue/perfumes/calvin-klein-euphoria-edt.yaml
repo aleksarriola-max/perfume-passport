@@ -1,0 +1,67 @@
+id: calvin-klein-euphoria-edt
+house: calvin-klein
+name: "Euphoria"
+live: false
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "plum"
+    display: "sparkling plum"
+    status: verified
+    sources:
+    - ch_page
+  - note: "orchid"
+    display: "orchid accord"
+    status: verified
+    sources:
+    - ch_page
+  - note: "vanilla"
+    display: "addictive vanilla trail"
+    status: verified
+    sources:
+    - ch_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "sweet"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: "Euphoria Eau De Toilette For Women — Calvin Klein (US)"
+    url: https://www.calvinklein.us/en/women/fragrance/fragrance/euphoria-eau-de-toilette-for-women/LX000747-000.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Draft: only 3 verified note(s); the ship rule needs 4."
+- "Concentration and notes come from the house US product page (calvinklein.us). The page gives no launch year or perfumer. Fragrances are made and sold under licence; the house site is the source (D-010)."
+- "The house page names one note per layer; fewer than 4, so one unlayered list (D-011). The page I read is the 10 ml size listing of the Eau de Toilette."

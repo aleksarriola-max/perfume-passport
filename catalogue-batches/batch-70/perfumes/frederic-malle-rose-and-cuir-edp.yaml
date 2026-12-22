@@ -1,0 +1,79 @@
+id: frederic-malle-rose-and-cuir-edp
+house: frederic-malle
+name: Rose & Cuir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_rose_and_cuir
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - malle_rose_and_cuir
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - malle_rose_and_cuir
+  - note: timut pepper
+    display: Pepper (Timut pepper)
+    status: verified
+    sources:
+    - malle_rose_and_cuir
+  - note: rose
+    status: verified
+    sources:
+    - malle_rose_and_cuir
+  - note: leather
+    status: verified
+    sources:
+    - malle_rose_and_cuir
+  - note: vetiver
+    status: verified
+    sources:
+    - malle_rose_and_cuir
+  - note: geranium
+    status: verified
+    sources:
+    - malle_rose_and_cuir
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_rose_and_cuir:
+    kind: official
+    title: Rose & Cuir — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/71255/parfums/rose-cuir
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names blackcurrant, pepper, rose, leather and vetiver; the description says the pepper is Timut pepper and adds bourbon geranium. The two pepper wordings are one note. No labelled layers.

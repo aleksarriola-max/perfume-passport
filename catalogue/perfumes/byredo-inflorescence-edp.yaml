@@ -1,0 +1,75 @@
+id: byredo-inflorescence-edp
+house: byredo
+name: "Inflorescence"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "freesia"
+    display: "Pink Freesia"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "rose"
+    display: "Rose Petals"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "magnolia"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "jasmine"
+    display: "Fresh Jasmine"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Inflorescence Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/inflorescence-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."

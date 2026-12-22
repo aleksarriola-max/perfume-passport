@@ -1,0 +1,92 @@
+id: byredo-gypsy-water-body-mist
+house: byredo
+name: "Gypsy Water"
+live: true
+concentration:
+  value: "Body Mist"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "juniper"
+    display: "Juniper Berries"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "incense"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "iris"
+    display: "Orris Butter"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "pine"
+    display: "Pine Needle"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Gypsy Water Body Mist — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/gypsy-water-body-mist-100ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "Body Mist is a separate product from the Eau de Parfum of the same name (D-020); the notes listed are those on the Body Mist page."

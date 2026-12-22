@@ -1,0 +1,62 @@
+id: montblanc-explorer-extreme-parfum
+house: montblanc
+name: Explorer Extreme
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - mb_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: &id001
+    - mb_page
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: amber
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mb_page:
+    kind: official
+    title: Explorer Extreme Parfum 60 ml — Montblanc (US)
+    url: https://www.montblanc.com/en-us/montblanc-explorer-extreme-parfum-60ml-MB134815.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. No usable top/heart/base layers, so one unlayered list.
+- The page lists top bergamot, heart patchouli, base amber (3 notes). 'Leathery accords' in the description is generic, so not a note.

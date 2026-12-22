@@ -1,0 +1,54 @@
+id: cartier-oud-absolu-perfume
+house: cartier
+name: Oud Absolu
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_page
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: Oud Absolu Perfume - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/oud-absolu-CRFV045019.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 0 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures Voyageuses. The page names no material beyond the collection's oud theme, so no notes.

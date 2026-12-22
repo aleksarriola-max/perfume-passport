@@ -1,0 +1,63 @@
+id: cartier-declaration-edp
+house: cartier
+name: Déclaration
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  value: 1998
+  status: verified
+  sources:
+  - cartier_page
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - cartier_page
+  - note: ginger
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: Déclaration Eau de Parfum - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/signatures/declaration-66100039.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Only 2 notes named (cloves, ginger); the page describes the original accord brought to a high temperature in a milky cloud. Created 1998 per the page; perfumer not credited.

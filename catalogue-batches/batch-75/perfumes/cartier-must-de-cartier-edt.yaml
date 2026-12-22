@@ -1,0 +1,63 @@
+id: cartier-must-de-cartier-edt
+house: cartier
+name: Must de Cartier
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: galbanum
+    status: verified
+    sources:
+    - cartier_page
+  - note: jasmine
+    status: verified
+    sources:
+    - cartier_page
+  - note: vanilla
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: Must de Cartier Eau de Toilette - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/signatures/must-de-cartier/must-de-cartier-69817440.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Only 3 notes named (galbanum, jasmine, vanilla). No year or perfumer on the page.

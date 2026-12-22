@@ -1,0 +1,99 @@
+id: byredo-future-memories-edp
+house: byredo
+name: "Future Memories"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "aldehydes"
+    display: "Fresh Aldehydes"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "galbanum"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "labdanum"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "iris"
+    display: "Iris Butter"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "vanilla"
+    display: "White Vanilla"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "vanilla"
+    display: "Madagascar Vanilla / Vanilla Liquor Accord"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "ambrofix"
+    display: "Ambrofix"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Future Memories Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/future-memories-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "House labels it new, unisex, 'Ambery et Green'. Base lists both Madagascar Vanilla and Vanilla Liquor Accord; merged into one vanilla entry because one note id may appear only once per layer."

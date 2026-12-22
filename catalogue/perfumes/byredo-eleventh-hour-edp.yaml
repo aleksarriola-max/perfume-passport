@@ -1,0 +1,85 @@
+id: byredo-eleventh-hour-edp
+house: byredo
+name: "Eleventh Hour"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - byredo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "ban timmur"
+    status: verified
+    sources:
+    - byredo_page
+  heart:
+  - note: "rum"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "carrot"
+    display: "Carrot Seeds"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "fig"
+    display: "Wild Fig"
+    status: verified
+    sources:
+    - byredo_page
+  base:
+  - note: "tonka bean"
+    display: "Tonka Beans"
+    status: verified
+    sources:
+    - byredo_page
+  - note: "cashmere wood"
+    display: "Cashmere Woods"
+    status: verified
+    sources:
+    - byredo_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  byredo_page:
+    kind: official
+    title: "Eleventh Hour Eau de Parfum — Byredo (US)"
+    url: https://www.byredo.com/us_en/p/eleventh-hour-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Layers are the labelled top/heart/base lists on the house's own product page (byredo.com US). Launch year and perfumer are not stated on the page, so they are left not_verified."
+- "Product page shows 'sold out' on 2026-12-22 but is still a current house page. 'Ban Timmur' is kept as its own note (not assumed to be timut pepper)."

@@ -1,0 +1,71 @@
+id: kilian-rolling-in-love-perfume
+house: kilian
+name: "Rolling in Love"
+live: true
+concentration:
+  value: "Perfume"
+  status: verified
+  sources:
+  - kilian_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Pascal Gaurin"
+  status: verified
+  sources:
+  - kilian_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "almond"
+    display: "Almond Milk"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "iris"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "musk"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "ambrette"
+    display: "Ambrette Seeds"
+    status: verified
+    sources:
+    - kilian_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "sweet"
+  - "cosy"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_page:
+    kind: official
+    title: "Rolling in Love — Kilian Paris (official product page)"
+    url: https://www.bykilian.com/product/19797/70563/perfume/rolling-in-love/the-narcotics
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house product page (bykilian.com). Size options are labelled 'perfume' (D-017). The page lists key notes plus materials named in its story text, with no top/heart/base labels, so the notes are unlayered. Launch year is not stated on the house page."

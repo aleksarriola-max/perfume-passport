@@ -1,0 +1,88 @@
+id: cartier-iv-lheure-fougueuse-edt
+house: cartier
+name: IV L'Heure Fougueuse
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - cartier_page
+  - note: horsehair
+    status: verified
+    sources:
+    - cartier_page
+  - note: vetiver
+    status: verified
+    sources:
+    - cartier_page
+  - note: leather
+    display: Matt Tanned Leather
+    status: verified
+    sources:
+    - cartier_page
+  - note: musk
+    status: verified
+    sources:
+    - cartier_page
+  - note: lavender
+    status: verified
+    sources:
+    - cartier_page
+  - note: coumarin
+    display: Coumarine
+    status: verified
+    sources:
+    - cartier_page
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: IV L'Heure Fougueuse Eau de Toilette - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/iv-lheure-fougueuse-CRFC075010.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and any year or perfumer come from the house''s own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. Notes are the materials named in the prose (lucerne, magnolia and warm hay appear only as imagery and are not counted). Kept unlayered: the text is a story, not a labelled pyramid. The Épures/Heures pages list this product as Eau de Toilette.'

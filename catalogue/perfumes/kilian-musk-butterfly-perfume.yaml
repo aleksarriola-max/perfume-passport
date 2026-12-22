@@ -1,0 +1,85 @@
+id: kilian-musk-butterfly-perfume
+house: kilian
+name: "Musk Butterfly"
+live: true
+concentration:
+  value: "Perfume"
+  status: verified
+  sources:
+  - kilian_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Mathieu Nardin"
+  status: verified
+  sources:
+  - kilian_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "rose"
+    display: "Rose / Damascena Rose / Rose Super Essence"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "aldehydes"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "musk"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "geranium"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "violet leaf"
+    display: "Violet Leaves"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "ambrette"
+    display: "Ambrette Absolute"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - kilian_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "clean"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_page:
+    kind: official
+    title: "Musk Butterfly — Kilian Paris (official product page)"
+    url: https://www.bykilian.com/product/19797/90383/perfume/musk-butterfly/the-narcotics
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house product page (bykilian.com). Size options are labelled 'perfume' (D-017). The page lists key notes plus materials named in its story text, with no top/heart/base labels, so the notes are unlayered. Launch year is not stated on the house page."
+- "The house page offers only a 100 ml refill (no 50 ml bottle); concentration still read as Perfume from the house's product naming. Reviewer to confirm it is currently sold."

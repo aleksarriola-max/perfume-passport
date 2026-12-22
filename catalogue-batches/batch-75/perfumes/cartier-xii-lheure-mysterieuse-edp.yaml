@@ -1,0 +1,81 @@
+id: cartier-xii-lheure-mysterieuse-edp
+house: cartier
+name: XII L'Heure Mystérieuse
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - cartier_page
+  - note: patchouli
+    status: verified
+    sources:
+    - cartier_page
+  - note: elemi
+    status: verified
+    sources:
+    - cartier_page
+  - note: coriander
+    status: verified
+    sources:
+    - cartier_page
+  - note: incense
+    status: verified
+    sources:
+    - cartier_page
+  - note: frankincense
+    status: verified
+    sources:
+    - cartier_page
+  - note: juniper
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: XII L'Heure Mystérieuse Eau de Parfum - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/xii-lheure-mysterieuse-CRFC075016.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and any year or perfumer come from the house''s own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. Notes are the materials the prose names. Kept unlayered: the text is a story, not a labelled pyramid. Incense and frankincense are both named by the house and kept as separate notes.'

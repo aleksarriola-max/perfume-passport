@@ -1,0 +1,72 @@
+id: frederic-malle-en-passant-edp
+house: frederic-malle
+name: En Passant
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_en_passant
+launch_year:
+  status: not_verified
+perfumer:
+  value: Olivia Giacobetti
+  status: verified
+  sources:
+  - malle_en_passant
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lilac
+    status: verified
+    sources:
+    - malle_en_passant
+  - note: cucumber
+    status: verified
+    sources:
+    - malle_en_passant
+  - note: cedar
+    status: verified
+    sources:
+    - malle_en_passant
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - malle_en_passant
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_en_passant:
+    kind: official
+    title: En Passant — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/49919/parfums/en-passant
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names lilac, cedar wood and white musk; the description adds cucumber. No labelled layers, so unlayered.

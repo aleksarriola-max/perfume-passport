@@ -1,0 +1,86 @@
+id: frederic-malle-the-moon-edp
+house: frederic-malle
+name: The Moon
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_the_moon
+launch_year:
+  status: not_verified
+perfumer:
+  value: Julien Rasquinet
+  status: verified
+  sources:
+  - malle_the_moon
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    status: verified
+    sources:
+    - malle_the_moon
+  - note: lychee
+    status: verified
+    sources:
+    - malle_the_moon
+  - note: saffron
+    status: verified
+    sources:
+    - malle_the_moon
+  heart:
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - malle_the_moon
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - malle_the_moon
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - malle_the_moon
+  - note: leather
+    status: verified
+    sources:
+    - malle_the_moon
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_the_moon:
+    kind: official
+    title: The Moon — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/71158/parfums/the-moon
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- 'Desert Gems Collection. The house labels top, middle and base notes. excluded (named outside the pyramid): nutmeg (headline line), blackberry and redcurrant (description). Page showed ''Temporarily out of stock'' on 2026-12-22.'

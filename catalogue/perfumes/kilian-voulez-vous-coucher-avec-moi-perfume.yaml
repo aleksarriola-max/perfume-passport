@@ -1,0 +1,86 @@
+id: kilian-voulez-vous-coucher-avec-moi-perfume
+house: kilian
+name: "Voulez-Vous Coucher Avec Moi"
+live: true
+concentration:
+  value: "Perfume"
+  status: verified
+  sources:
+  - kilian_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Alberto Morillas"
+  status: verified
+  sources:
+  - kilian_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "gardenia"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "tuberose"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "neroli"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "mandarin"
+    display: "Mandarin Essence"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - kilian_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "summer"
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_page:
+    kind: official
+    title: "Voulez-Vous Coucher Avec Moi — Kilian Paris (official product page)"
+    url: https://www.bykilian.com/product/19797/50765/perfume/voulez-vous-coucher-avec-moi/the-narcotics
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house product page (bykilian.com). Size options are labelled 'perfume' (D-017). The page lists key notes plus materials named in its story text, with no top/heart/base labels, so the notes are unlayered. Launch year is not stated on the house page."

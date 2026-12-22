@@ -1,0 +1,77 @@
+id: frederic-malle-angeliques-sous-la-pluie-edp
+house: frederic-malle
+name: Angéliques sous la Pluie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_angeliques_sous_la_pluie
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jean-Claude Ellena
+  status: verified
+  sources:
+  - malle_angeliques_sous_la_pluie
+notes:
+  basis: unlayered
+  unlayered:
+  - note: juniper
+    status: verified
+    sources:
+    - malle_angeliques_sous_la_pluie
+  - note: angelica
+    status: verified
+    sources:
+    - malle_angeliques_sous_la_pluie
+  - note: pink pepper
+    status: verified
+    sources:
+    - malle_angeliques_sous_la_pluie
+  - note: cedar
+    status: verified
+    sources:
+    - malle_angeliques_sous_la_pluie
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - malle_angeliques_sous_la_pluie
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_angeliques_sous_la_pluie:
+    kind: official
+    title: Angéliques sous la Pluie — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/50174/parfums/angeliques-sous-la-pluie
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Headline line names juniper, angelica, pink peppercorn, cedar and white musk. No labelled layers.

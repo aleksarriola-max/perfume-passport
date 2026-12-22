@@ -1,0 +1,70 @@
+id: cartier-vi-lheure-brillante-edt
+house: cartier
+name: VI L'Heure Brillante
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - cartier_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mathilde Laurent
+  status: verified
+  sources:
+  - cartier_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - cartier_page
+  - note: lime
+    display: Sweet Lime
+    status: verified
+    sources:
+    - cartier_page
+  - note: gin
+    status: verified
+    sources:
+    - cartier_page
+  - note: aldehydes
+    status: verified
+    sources:
+    - cartier_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cartier_page:
+    kind: official
+    title: VI L'Heure Brillante Eau de Toilette - Cartier (US)
+    url: https://www.cartier.com/en-us/fragrances/vi-lheure-brillante-CRFC075011.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. Notes are the materials the prose names (lemon, sweet lime, gin, aldehydes). Live on 4 notes from poetic text; a reviewer may want to confirm that gin counts as a note.

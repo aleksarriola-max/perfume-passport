@@ -1,0 +1,73 @@
+id: kilian-smoking-hot-perfume
+house: kilian
+name: "Smoking Hot"
+live: true
+concentration:
+  value: "Perfume"
+  status: verified
+  sources:
+  - kilian_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Mathieu Nardin"
+  status: verified
+  sources:
+  - kilian_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "tobacco"
+    display: "Kentucky Tobacco Absolute"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "vanilla"
+    display: "Bourbon Vanilla"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "cinnamon"
+    display: "Cinnamon Bark Essence"
+    status: verified
+    sources:
+    - kilian_page
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - kilian_page
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "sweet"
+  - "smoky"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kilian_page:
+    kind: official
+    title: "Smoking Hot — Kilian Paris (official product page)"
+    url: https://www.bykilian.com/product/19797/119317/perfume/smoking-hot/the-smokes
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house product page (bykilian.com). Size options are labelled 'perfume' (D-017). The page lists key notes plus materials named in its story text, with no top/heart/base labels, so the notes are unlayered. Launch year is not stated on the house page."
+- "The house's 'hookah flavor', apple hookah flavour and Orcanox are not mapped (flavour concept / aroma molecule) and are left out."

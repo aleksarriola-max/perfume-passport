@@ -1,0 +1,78 @@
+id: frederic-malle-hope-edp
+house: frederic-malle
+name: Hope
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - malle_hope
+launch_year:
+  status: not_verified
+perfumer:
+  value: Dominique Ropion
+  status: verified
+  sources:
+  - malle_hope
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    status: verified
+    sources:
+    - malle_hope
+  - note: vetiver
+    status: verified
+    sources:
+    - malle_hope
+  - note: incense
+    status: verified
+    sources:
+    - malle_hope
+  - note: pink pepper
+    status: verified
+    sources:
+    - malle_hope
+  - note: cypress
+    status: verified
+    sources:
+    - malle_hope
+  - note: juniper
+    status: verified
+    sources:
+    - malle_hope
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  malle_hope:
+    kind: official
+    title: Hope — Frédéric Malle (US)
+    url: https://www.fredericmalle.com/product/19566/127736/parfums/hope
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
+- Desert Gems Collection. Headline line names oud, vetiver and incense; the description adds pink peppercorn, cypress and juniper. No labelled layers.
