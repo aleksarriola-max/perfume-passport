@@ -81,3 +81,15 @@ review_notes:
 - Launch year and perfumer are not on the house page; year not verified. perfumer not verified.
 - Now Smell This (Dec 2012) says Christine Nagel developed the Sugar & Spice fragrances and points to a March 2013 launch;
   that is one press source, so year and perfumer stay not verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#c98a55"
+  opaque: true
+  cap: "block"
+  cap_colour: "#f2f0ea"
+  accent: "#3a3a3a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f6e8d6"
+  source: "h"

@@ -77,3 +77,15 @@ review_notes:
 - 'Layers from the UK house page. Left out: ''sparkling citrus'' and ''aquatic accord'' (generic) and Yodanol (a molecule,
   not in the vocabulary).'
 - Launch year and perfumer are not on the house page; not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#111111"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#111111"
+  accent: "#c8c8c8"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f2f2f2"
+  source: "uk_adg_intense"

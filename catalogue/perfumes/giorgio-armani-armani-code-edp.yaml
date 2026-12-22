@@ -67,3 +67,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Draft: the house page names only 3 notes; at least 4 are needed to go live.'
 - Launch year and perfumer are not on the house page (it only calls it new); not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#0e0e0e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#0e0e0e"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f2f2f2"
+  source: "uk_code_edp"

@@ -77,3 +77,15 @@ review_notes:
 - 'Concentration: the UK page title carries no label; "Eau de Parfum" comes from its meta description
   (and the sister "6 Place Saint Sulpice" and "37 Rue de Bellechasse" pages carry the label in the title).
   A reviewer may want to confirm. Couture Edition, 125 ml only.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0e0e0e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  accent: "#b8bcc2"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "ysl_page"

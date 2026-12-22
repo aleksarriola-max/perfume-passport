@@ -113,3 +113,15 @@ review_notes:
 - The UK page shows a server-error banner and gives no stock status; it is a priced product page listing
   50 and 90 ml, but a reviewer may want to confirm it is still sold. It appears on the UK women's listing
   only; the US Libre category does not list it.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f4eee8"
+  juice: "#f6d2bc"
+  cap: "block"
+  cap_colour: "#0e0e0e"
+  accent: "#c9a24a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c9a24a"
+  source: "ysl_page"

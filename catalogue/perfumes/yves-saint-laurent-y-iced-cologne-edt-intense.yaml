@@ -79,3 +79,15 @@ review_notes:
 - The page orders the notes "on top", "at the heart", "at last", so the order is house_prose. "Cooling
   Arcticle" and "woody notes" name no material and are left out. Mint appears in both top and heart; it
   is recorded once per layer.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#e8eef6"
+  juice: "#3a6fd0"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  accent: "#b8bbc0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c4c6ca"
+  source: "ysl_page"

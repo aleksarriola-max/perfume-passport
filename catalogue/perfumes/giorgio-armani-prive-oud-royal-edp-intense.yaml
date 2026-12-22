@@ -80,3 +80,14 @@ review_notes:
   which are kept. 'Spices' is generic. No layer labels.
 - Concentration 'Eau de Parfum Intense' is in the Canadian page title.
 - Perfumer Evelyne Boulanger is on the house page. Launch year is not on the page; not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0e0e0e"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#0e0e0e"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c8a24a"
+  source: "ca_prive_oudroyal"

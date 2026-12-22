@@ -74,3 +74,14 @@ review_notes:
   Stored as one unlayered list of all house-named notes (D-011).'
 - Launch year and perfumer are not on the house page; year not verified. perfumer not verified.
 - Part of the vegetable-themed 30ml series; the page shows a price but no stock status, so confirm it is still sold.
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f0935e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#f0935e"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#fbeadb"
+  source: "h"
