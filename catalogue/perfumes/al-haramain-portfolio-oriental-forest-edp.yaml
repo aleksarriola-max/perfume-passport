@@ -96,3 +96,15 @@ review_notes:
 - "Editorial values are a curator draft for Aleks to overwrite."
 - "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
 - "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#303034"
+  opaque: true
+  cap: "block"
+  cap_colour: "#5a5a60"
+  accent: "#5a5a60"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#6e6a66"
+  source: "ah_page"

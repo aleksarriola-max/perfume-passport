@@ -68,3 +68,14 @@ review_notes:
   is not stated on the page, so it is not_verified.
 - Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.
 - '''Warm woods'' in the base is generic and not recorded.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f0f0f2"
+  opaque: true
+  cap: "block"
+  cap_colour: "#dcb03a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e0b020"
+  source: "aj_page"

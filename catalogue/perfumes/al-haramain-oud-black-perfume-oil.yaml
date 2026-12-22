@@ -93,3 +93,14 @@ review_notes:
 - "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
 - "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."
 - "Page name says \"Pure Perfume\"; the Type field reads Concentrated Perfume Oil, used as the concentration."
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#1e1e20"
+  opaque: true
+  cap: "block"
+  cap_colour: "#26262a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#3a3a3e"
+  source: "ah_page"

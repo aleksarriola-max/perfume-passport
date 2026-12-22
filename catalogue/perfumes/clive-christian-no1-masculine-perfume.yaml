@@ -128,3 +128,15 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - The page labels top, heart and base notes with text under each, so layers are published.
 - The house labels Tonka as the heart note on the card, but its base text also names tonka bean, so tonka is listed in both. Vetiver in the base comes from the overview paragraph. Nutmeg sits in the top and heart per the card text.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#d9b96a"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f3ecdd"
+  source: "cc_no1_masculine"

@@ -81,3 +81,14 @@ review_notes:
   is not stated on the page, so it is not_verified.
 - Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.
 - '''Red fruits'' in the opening is generic and not recorded.'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#1c2030"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1c1a18"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#3a3d4a"
+  source: "aj_page"

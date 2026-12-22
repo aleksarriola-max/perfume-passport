@@ -63,3 +63,15 @@ review_notes:
 - The page gives no usable layer order, so notes are one unlayered list (D-011).
 - Only 3 materials named, so draft.
 - 'Draft: fewer than 4 house-named notes.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1f3a22"
+  opaque: true
+  cap: "block"
+  cap_colour: "#e6ecef"
+  accent: "#c0c4c6"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d8e8d8"
+  source: "aj_page"

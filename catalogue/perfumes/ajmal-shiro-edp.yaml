@@ -70,3 +70,14 @@ review_notes:
   is not stated on the page, so it is not_verified.
 - The page gives no usable layer order, so notes are one unlayered list (D-011).
 - The page also names a 'spicy aquatic woody' heart, generic and not recorded; no heart materials are named, so notes are one unlayered list.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e4e6ea"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d8dadf"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#8a8d92"
+  source: "aj_page"

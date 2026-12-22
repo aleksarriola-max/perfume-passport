@@ -74,3 +74,15 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - The page labels top, heart and base notes with text under each, so layers are published.
 - The overview also names bergamot, black pepper and clary sage without a layer; kept out of the labelled pyramid (excluded, D-011). 'Aromatic herbs' is generic. Rock rose is mapped to cistus.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#2a1c1e"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#2a1a1c"
+  accent: "#c98b6a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c8203a"
+  source: "cc_rock_rose"

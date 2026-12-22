@@ -79,3 +79,15 @@ review_notes:
 - "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
 - "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."
 - "The house note \"Grenadine\" was not mapped (no single material)."
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#9a1822"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#d8bc7a"
+  accent: "#d8bc7a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1214"
+  source: "ah_page"

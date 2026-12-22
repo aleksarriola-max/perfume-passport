@@ -109,3 +109,15 @@ review_notes:
   is stated on the house page.
 - The page gives no usable layer order, so notes are one unlayered list (D-011).
 - The page also lists 'red fruits' (generic, not recorded). The page's URL slug says 'aurum-elixir' but the title and text are Aurum Summer.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#2aa6b8"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#2aa6b8"
+  accent: "#c9a24a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9a24a"
+  source: "aj_page"

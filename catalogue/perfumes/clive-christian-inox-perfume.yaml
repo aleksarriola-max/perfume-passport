@@ -105,3 +105,15 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - Layers are the order given in the house's own text (house_prose), not a labelled pyramid.
 - 30% perfume concentration. The house shows it as 'collect in store only' (not shipped online) on 2026-12-22; its page is current. Layers are house_prose from the house text (opens with, at its heart, the base settles into).
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#c9ccd2"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d4d6da"
+  accent: "#d4d6da"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#3a3d44"
+  source: "cc_inox"
