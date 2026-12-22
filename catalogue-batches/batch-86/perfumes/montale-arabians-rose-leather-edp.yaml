@@ -1,0 +1,90 @@
+id: montale-arabians-rose-leather-edp
+house: montale
+name: "Arabians Rose Leather"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "leather"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    display: "Taïf Rose"
+    status: verified
+    sources:
+    - h
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "oud"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "labdanum"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "Black Musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Arabians Rose Leather: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/leathery/358-arabians-rose-leather.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

@@ -1,0 +1,96 @@
+id: montale-soleil-de-capri-edp
+house: montale
+name: "Soleil de Capri"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - h
+  - note: "lime"
+    status: verified
+    sources:
+    - h
+  - note: "apple"
+    status: verified
+    sources:
+    - h
+  - note: "pear"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  - note: "violet"
+    status: verified
+    sources:
+    - h
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - h
+  - note: "peach"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "bright"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Soleil de Capri: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/fruity/74-soleil-de-capri-argent.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

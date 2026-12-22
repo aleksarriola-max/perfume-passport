@@ -1,0 +1,67 @@
+id: issey-miyake-l-eau-d-issey-solar-violet-edti
+house: issey-miyake
+name: L'Eau d'Issey Solar Violet
+live: false
+concentration:
+  value: Eau de Toilette Intense
+  status: verified
+  sources:
+  - im_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pear
+    status: verified
+    sources:
+    - im_page
+  - note: violet leaf
+    display: Violet Leaves Absolute
+    status: verified
+    sources:
+    - im_page
+  - note: iris
+    display: Iris Accord
+    status: verified
+    sources:
+    - im_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  im_page:
+    kind: official
+    title: L'Eau d'Issey Solar Violet Eau de Toilette Intense - Issey Miyake Parfums
+    url: https://www.isseymiyakeparfums.com/en/issey-miyake-l-eau-d-issey-solar-violet-eau-de-toilette-intense-LEDISVEDTI.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (isseymiyakeparfums.com, English site). Launch year is not
+  on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- 'Draft: 3 notes only. Violet itself is only named in prose, not as a listed note, so it is not added.'
+- 'Draft: fewer than 4 house-named notes, so it cannot ship live.'

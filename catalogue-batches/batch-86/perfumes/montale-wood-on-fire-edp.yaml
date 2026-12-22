@@ -1,0 +1,93 @@
+id: montale-wood-on-fire-edp
+house: montale
+name: "Wood On Fire"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "incense"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  - note: "oud"
+    status: verified
+    sources:
+    - h
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  - note: "toffee"
+    status: verified
+    sources:
+    - h
+  - note: "labdanum"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Wood On Fire: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/oriental/311-wood-on-fire.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

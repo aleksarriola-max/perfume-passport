@@ -1,0 +1,72 @@
+id: issey-miyake-l-eau-d-issey-pivoine-edti
+house: issey-miyake
+name: L'Eau d'Issey Pivoine
+live: false
+concentration:
+  value: Eau de Toilette Intense
+  status: verified
+  sources:
+  - im_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Marie Salamagne
+  status: verified
+  sources:
+  - im_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: peony
+    display: Peony Accord
+    status: verified
+    sources:
+    - im_page
+  - note: raspberry
+    display: White Raspberry Accord
+    status: verified
+    sources:
+    - im_page
+  - note: cedar
+    display: Cedarwood Essence
+    status: verified
+    sources:
+    - im_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  im_page:
+    kind: official
+    title: L'Eau d'Issey Pivoine Eau de Toilette Intense - Issey Miyake Parfums
+    url: https://www.isseymiyakeparfums.com/en/issey-miyake-l-eau-d-issey-pivoine-eau-de-toilette-intense-LEDIPEDTI.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (isseymiyakeparfums.com, English site). Launch year is not
+  on the page and no press was searched, so it is not_verified.
+- 'The house says the peony scent was recomposed for the house by perfumer Marie Salamagne; she is shown as perfumer. White
+  raspberry is mapped to raspberry. Draft: 3 notes only.'
+- 'Draft: fewer than 4 house-named notes, so it cannot ship live.'

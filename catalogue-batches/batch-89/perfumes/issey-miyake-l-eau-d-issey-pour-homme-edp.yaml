@@ -1,0 +1,68 @@
+id: issey-miyake-l-eau-d-issey-pour-homme-edp
+house: issey-miyake
+name: L'Eau d'Issey Pour Homme
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - im_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Sophie Labbé
+  status: verified
+  sources:
+  - im_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: sichuan pepper
+    status: verified
+    sources:
+    - im_page
+  - note: fir balsam
+    status: verified
+    sources:
+    - im_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - im_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  im_page:
+    kind: official
+    title: L'Eau d'Issey Pour Homme Eau de Parfum - Issey Miyake Parfums
+    url: https://www.isseymiyakeparfums.com/en/issey-miyake-l%E2%80%99eau-d%E2%80%99issey-pour-homme-eau-de-parfum-EIH_EDP.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (isseymiyakeparfums.com, English site). Launch year is not
+  on the page and no press was searched, so it is not_verified.
+- 'Introduced in 2025 per the house page; perfumer named on the page. Draft: 3 notes only.'
+- 'Draft: fewer than 4 house-named notes, so it cannot ship live.'

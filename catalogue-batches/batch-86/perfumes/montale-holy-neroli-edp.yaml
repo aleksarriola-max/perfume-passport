@@ -1,0 +1,89 @@
+id: montale-holy-neroli-edp
+house: montale
+name: "Holy Neroli"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "neroli"
+    status: verified
+    sources:
+    - h
+  - note: "bitter orange"
+    status: verified
+    sources:
+    - h
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "White Cedar"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    display: "Vanilla Sugar"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Holy Neroli: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/floral/337-holy-neroli.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

@@ -1,0 +1,97 @@
+id: mancera-mochi-musk-edp
+house: mancera
+name: Mochi Musk
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rice
+    display: Rice Powder
+    status: verified
+    sources:
+    - man
+  - note: pistachio
+    display: Crushed Pistachio
+    status: verified
+    sources:
+    - man
+  - note: brown sugar
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: pistachio
+    display: Pistachio Ice Cream
+    status: verified
+    sources:
+    - man
+  - note: vanilla
+    display: Vanilla Pods
+    status: verified
+    sources:
+    - man
+  - note: iris
+    display: Italian Iris
+    status: verified
+    sources:
+    - man
+  base:
+  - note: musk
+    display: Soft Musks
+    status: verified
+    sources:
+    - man
+  - note: tonka bean
+    display: Brazilian Tonka Bean
+    status: verified
+    sources:
+    - man
+  - note: ambergris
+    status: verified
+    sources:
+    - man
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Mochi Musk - Gourmand Musk Eau de Parfum | Mancera
+    url: https://www.manceraparfums.com/en/gourmand/150-mochi-musk.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Eau de Parfum'. Launch year and perfumer are not stated
+  on the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

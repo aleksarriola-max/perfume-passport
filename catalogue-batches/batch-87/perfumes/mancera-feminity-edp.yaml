@@ -1,0 +1,115 @@
+id: mancera-feminity-edp
+house: mancera
+name: Feminity
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tangerine
+    status: verified
+    sources:
+    - man
+  - note: pink pepper
+    status: verified
+    sources:
+    - man
+  - note: coffee
+    display: Black Coffee
+    status: verified
+    sources:
+    - man
+  - note: leather
+    display: Leather Notes
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - man
+  - note: jasmine
+    status: verified
+    sources:
+    - man
+  - note: lily of the valley
+    status: verified
+    sources:
+    - man
+  - note: heliotrope
+    status: verified
+    sources:
+    - man
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - man
+  - note: sandalwood
+    display: Sandal Wood
+    status: verified
+    sources:
+    - man
+  - note: caramel
+    status: verified
+    sources:
+    - man
+  - note: vanilla
+    display: Vanilla Pods
+    status: verified
+    sources:
+    - man
+  - note: oakmoss
+    status: verified
+    sources:
+    - man
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - man
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Feminity - Fruity Floral Eau de Parfum | Mancera
+    url: https://www.manceraparfums.com/en/fruity/111-feminity.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Eau de Parfum'. Launch year and perfumer are not stated
+  on the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

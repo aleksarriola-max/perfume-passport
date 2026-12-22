@@ -1,0 +1,112 @@
+id: montale-oudmazing-edp
+house: montale
+name: "Oudmazing"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "orange"
+    status: verified
+    sources:
+    - h
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  - note: "pear"
+    status: verified
+    sources:
+    - h
+  - note: "fig"
+    status: verified
+    sources:
+    - h
+  - note: "saffron"
+    status: verified
+    sources:
+    - h
+  - note: "oud"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "iris"
+    display: "Orris"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    display: "Patchouli Leaves"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "leather"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  - note: "grape"
+    status: verified
+    sources:
+    - h
+  - note: "guaiac wood"
+    display: "Guaiacwood"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Oudmazing: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/oriental/226-oudmazing.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

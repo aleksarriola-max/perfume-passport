@@ -1,0 +1,82 @@
+id: mancera-hazel-latte-perfume
+house: mancera
+name: Hazel Latte
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: hazelnut
+    display: Hazelnut Milk
+    status: verified
+    sources:
+    - man
+  - note: pear
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: pecan
+    status: verified
+    sources:
+    - man
+  base:
+  - note: sandalwood
+    display: Creamy Sandalwood
+    status: verified
+    sources:
+    - man
+  - note: benzoin
+    display: Benzoin Resin
+    status: verified
+    sources:
+    - man
+  - note: cistus
+    display: Cistus Absolute
+    status: verified
+    sources:
+    - man
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Hazel Latte – Pear, Hazelnut & Sandalwood Perfume | Mancera
+    url: https://www.manceraparfums.com/en/gourmand/153-hazel-latte.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Perfume'. Launch year and perfumer are not stated on
+  the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

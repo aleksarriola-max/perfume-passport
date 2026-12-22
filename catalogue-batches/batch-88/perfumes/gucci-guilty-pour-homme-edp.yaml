@@ -1,0 +1,86 @@
+id: gucci-guilty-pour-homme-edp
+house: gucci
+name: Guilty Pour Homme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Fresh Rose Accord
+    status: verified
+    sources:
+    - h
+  - note: chili
+    display: Hot Chili Pepper
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: orange blossom
+    display: Orange Blossom Absolute
+    status: verified
+    sources:
+    - h
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    display: French Lavender
+    status: verified
+    sources:
+    - h
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Gucci Guilty Pour Homme, 90ml, eau de parfum - Gucci (US)
+    url: https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-men/gucci-guilty-for-men/gucci-guilty-pour-homme-90ml-eau-de-parfum-p-613748999990099
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's US product page (gucci.com). Launch year is not stated on the page and no press was searched, so it is not_verified.
+- 'Concentration from the house page title: eau de parfum. The existing Guilty Pour Homme Parfum and Eau de Toilette passports are separate (D-020). The cedarwood sentence is the dry-down; it is placed in the base.'

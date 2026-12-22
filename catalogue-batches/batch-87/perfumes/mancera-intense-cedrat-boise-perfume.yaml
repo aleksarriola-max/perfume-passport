@@ -1,0 +1,102 @@
+id: mancera-intense-cedrat-boise-perfume
+house: mancera
+name: Intense Cedrat Boise
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - man
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - man
+  heart:
+  - note: patchouli
+    display: Patchouli Leaves
+    status: verified
+    sources:
+    - man
+  - note: leather
+    display: Leather Notes
+    status: verified
+    sources:
+    - man
+  - note: jasmine
+    status: verified
+    sources:
+    - man
+  - note: oud
+    display: Cambodian Oud
+    status: verified
+    sources:
+    - man
+  - note: sandalwood
+    display: White Sandalwood
+    status: verified
+    sources:
+    - man
+  base:
+  - note: amber
+    display: Amber Grey
+    status: verified
+    sources:
+    - man
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - man
+  - note: vanilla
+    display: Vanilla Pods
+    status: verified
+    sources:
+    - man
+  - note: oakmoss
+    display: Wild Oakmoss
+    status: verified
+    sources:
+    - man
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  man:
+    kind: official
+    title: Intense Cedrat Boise - Woody Leather Perfume | Mancera
+    url: https://www.manceraparfums.com/en/woody/101-intense-cedrat-boise.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own English product page (manceraparfums.com, France EN). The page title gives the concentration as 'Perfume'. Launch year and perfumer are not stated on
+  the page and no press was searched, so both are not_verified.
+- The page labels head, heart and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display. Generic entries (woody notes, ambery
+  notes, citrus fruits, spices, fresh herbs and similar) are not recorded.

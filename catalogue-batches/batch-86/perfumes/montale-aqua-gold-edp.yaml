@@ -1,0 +1,126 @@
+id: montale-aqua-gold-edp
+house: montale
+name: "Aqua Gold"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - h
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - h
+  - note: "lavender"
+    status: verified
+    sources:
+    - h
+  - note: "ginger"
+    status: verified
+    sources:
+    - h
+  - note: "black pepper"
+    status: verified
+    sources:
+    - h
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - h
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - h
+  - note: "violet"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    display: "Patchouli Leaves"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - h
+  - note: "leather"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - h
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "bright"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Aqua Gold: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/fruity/255-aqua-gold.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

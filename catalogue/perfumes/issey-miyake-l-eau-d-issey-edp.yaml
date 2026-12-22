@@ -1,0 +1,83 @@
+id: issey-miyake-l-eau-d-issey-edp
+house: issey-miyake
+name: L'Eau d'Issey
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - im_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: lotus
+    display: Lotus Rose Accord
+    status: verified
+    sources:
+    - im_page
+  heart:
+  - note: lily
+    display: Lilies
+    status: verified
+    sources:
+    - im_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - im_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - im_page
+  - note: musk
+    status: verified
+    sources:
+    - im_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - im_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  im_page:
+    kind: official
+    title: L'Eau d'Issey Eau de Parfum - Issey Miyake Parfums
+    url: https://www.isseymiyakeparfums.com/en/issey-miyake-l-eau-d-issey-eau-de-parfum-EI_PARFUM.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (isseymiyakeparfums.com, English site). Launch year is not
+  on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- 'Order from the house''s own text: lotus rose accord in the top notes, lilies in the heart, precious woods to finish. The
+  base list is the house''s ''Precious Woods Accord'' paragraph (amber, sandalwood, musk, cedarwood). ''Yellow flowers notes'',
+  ''sun drenched flowers'' and ''exotic wood'' are generic and excluded. ''Lotus rose'' is read as the lotus note.'

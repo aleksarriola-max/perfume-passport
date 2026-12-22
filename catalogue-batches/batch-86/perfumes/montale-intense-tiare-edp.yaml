@@ -1,0 +1,97 @@
+id: montale-intense-tiare-edp
+house: montale
+name: "Intense Tiaré"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - h
+  - note: "black pepper"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "tiare"
+    display: "Tiare Flower"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - h
+  - note: "tuberose"
+    status: verified
+    sources:
+    - h
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+  - note: "guaiac wood"
+    display: "Guaiacwood"
+    status: verified
+    sources:
+    - h
+  - note: "benzoin"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Intense Tiaré: Eau de Parfum - Montale"
+    url: https://www.montaleparfums.com/en/floral/52-intense-tiare.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Notes, layers and concentration come from the house page on montaleparfums.com (top, heart and base labelled by the house). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

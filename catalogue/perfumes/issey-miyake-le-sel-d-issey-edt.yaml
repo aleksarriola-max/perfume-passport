@@ -1,0 +1,83 @@
+id: issey-miyake-le-sel-d-issey-edt
+house: issey-miyake
+name: Le Sel d'Issey
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - im_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - im_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: seaweed
+    display: Natural Seaweed (laminaria)
+    status: verified
+    sources:
+    - im_page
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - im_page
+  - note: salt
+    display: Salt Accord
+    status: verified
+    sources:
+    - im_page
+  - note: ginger
+    status: verified
+    sources:
+    - im_page
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - im_page
+  - note: vetiver
+    display: Sand Vetyver
+    status: verified
+    sources:
+    - im_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  im_page:
+    kind: official
+    title: Le Sel d'Issey Eau de Toilette - Issey Miyake Parfums
+    url: https://www.isseymiyakeparfums.com/en/issey-miyake-le-sel-d-issey-eau-de-toilette-LE_SEL.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (isseymiyakeparfums.com, English site). Launch year is not
+  on the page and no press was searched, so it is not_verified.
+- Perfumer from the house page ('the spirit of salt by perfumer Quentin Bisch').
