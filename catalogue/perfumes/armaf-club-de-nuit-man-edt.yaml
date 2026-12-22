@@ -1,0 +1,95 @@
+id: armaf-club-de-nuit-man-edt
+house: armaf
+name: "Club de Nuit Man"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "Mandarin Orange"
+    status: verified
+    sources:
+    - h
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - h
+  - note: "mint"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - h
+  - note: "clove"
+    display: "Cloves"
+    status: verified
+    sources:
+    - h
+  - note: "ginger"
+    status: verified
+    sources:
+    - h
+  - note: "pepper"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "leather"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Club de Nuit Man - Armaf official US shop (armaf.com)"
+    url: https://armaf.com/products/club-de-nuit-man1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop), which labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no other source was used, so both are not_verified.
+- "'Spicy Notes' and 'Woody Notes' in the base are generic and dropped."

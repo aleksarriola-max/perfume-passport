@@ -1,0 +1,99 @@
+id: armaf-le-femme-edp
+house: armaf
+name: Le Femme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: gardenia
+    status: verified
+    sources:
+    - h
+  - note: orange
+    status: verified
+    sources:
+    - h
+  - note: plum
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Le Femme - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/le-femme
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Page wording read as the same material: White Musk -> musk.'

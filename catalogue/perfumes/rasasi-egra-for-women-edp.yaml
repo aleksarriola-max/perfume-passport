@@ -1,0 +1,95 @@
+id: rasasi-egra-for-women-edp
+house: rasasi
+name: "Egra for Women"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - r
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - r
+  - note: "water lily"
+    display: "Waterlily"
+    status: verified
+    sources:
+    - r
+  - note: "freesia"
+    status: verified
+    sources:
+    - r
+  - note: "pepper"
+    display: "Spicy Pepper"
+    status: verified
+    sources:
+    - r
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - r
+  - note: "plum"
+    status: verified
+    sources:
+    - r
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - r
+  base:
+  - note: "sandalwood"
+    display: "Sandal Wood"
+    status: verified
+    sources:
+    - r
+  - note: "patchouli"
+    status: verified
+    sources:
+    - r
+  - note: "musk"
+    status: verified
+    sources:
+    - r
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  r:
+    kind: official
+    title: "Rasasi, Oriental products list: Egra for Women (rasasi.com)"
+    url: https://www.rasasi.com/product/ORIENTAL
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Source is the product detail panel on the house's own product list at rasasi.com (the site has no separate page per fragrance, so the panel opens on the list URL). Concentration and notes are as printed there. Launch year and perfumer are not stated, so both are not_verified."
+- "The house labels top, middle and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display."

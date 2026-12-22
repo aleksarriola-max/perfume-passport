@@ -1,0 +1,101 @@
+id: rasasi-oudh-al-boruzz-asrar-indonesia-edp
+house: rasasi
+name: "Oudh Al Boruzz Asrar Indonesia"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - r
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Italian bergamot"
+    status: verified
+    sources:
+    - r
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - r
+  - note: "ginger"
+    status: verified
+    sources:
+    - r
+  heart:
+  - note: "iris"
+    display: "Italian orris"
+    status: verified
+    sources:
+    - r
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - r
+  - note: "vetiver"
+    status: verified
+    sources:
+    - r
+  - note: "oud"
+    display: "Indonesian oudh"
+    status: verified
+    sources:
+    - r
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - r
+  - note: "musk"
+    status: verified
+    sources:
+    - r
+  - note: "tea"
+    status: verified
+    sources:
+    - r
+  - note: "oud"
+    display: "Indian oudh"
+    status: verified
+    sources:
+    - r
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "office"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  r:
+    kind: official
+    title: "Rasasi, Oriental products list: Oudh Al Boruzz Asrar Indonesia (rasasi.com)"
+    url: https://www.rasasi.com/product/ORIENTAL
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Source is the product detail panel on the house's own product list at rasasi.com (the site has no separate page per fragrance, so the panel opens on the list URL). Concentration and notes are as printed there. Launch year and perfumer are not stated, so both are not_verified."
+- "The house labels top, middle and base notes, so layers are published. Note wording is the house's, mapped to the catalogue vocabulary with the house wording in display."

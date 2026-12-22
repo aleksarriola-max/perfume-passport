@@ -1,0 +1,131 @@
+id: armaf-luna-edp
+house: armaf
+name: Luna
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Italian Lemon
+    status: verified
+    sources:
+    - h
+  - note: apple
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: freesia
+    status: verified
+    sources:
+    - h
+  - note: peony
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: strawberry
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: marshmallow
+    status: verified
+    sources:
+    - h
+  - note: coconut
+    status: verified
+    sources:
+    - h
+  base:
+  - note: whipped cream
+    status: verified
+    sources:
+    - h
+  - note: sugar
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: raspberry
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: mirabelle
+    status: verified
+    sources:
+    - h
+  - note: honey
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Luna - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/luna
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Page wording read as the same material: Italian Lemon -> lemon.'

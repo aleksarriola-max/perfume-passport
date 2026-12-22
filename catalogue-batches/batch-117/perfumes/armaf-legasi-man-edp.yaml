@@ -1,0 +1,102 @@
+id: armaf-legasi-man-edp
+house: armaf
+name: Legasi Man
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lavender
+    status: verified
+    sources:
+    - h
+  - note: rosemary
+    status: verified
+    sources:
+    - h
+  - note: petitgrain
+    display: Petit grain
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: galbanum
+    status: verified
+    sources:
+    - h
+  - note: sage
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    status: verified
+    sources:
+    - h
+  - note: oakmoss
+    display: Oak moss
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Legasi Man - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/legesi-man
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Page wording read as the same material: Petit grain -> petitgrain; Oak moss -> oakmoss.'

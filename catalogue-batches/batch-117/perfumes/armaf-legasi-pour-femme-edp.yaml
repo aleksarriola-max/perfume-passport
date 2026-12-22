@@ -1,0 +1,103 @@
+id: armaf-legasi-pour-femme-edp
+house: armaf
+name: Legasi Pour Femme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: peach
+    status: verified
+    sources:
+    - h
+  - note: lychee
+    display: Litchi
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: cinnamon
+    status: verified
+    sources:
+    - h
+  - note: apple
+    status: verified
+    sources:
+    - h
+  - note: lily of the valley
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedar wood
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Legasi Pour Femme - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/legasi
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Page wording read as the same material: Litchi -> lychee; Andalwood -> sandalwood; Cedar wood -> cedar.'
+- The page lists the gender as Men although the name says Pour Femme; the gender is not stored.

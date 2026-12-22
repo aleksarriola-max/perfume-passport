@@ -1,0 +1,56 @@
+id: armaf-club-de-nuit-bling-edp
+house: armaf
+name: "Club de Nuit Bling"
+live: false
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Club de Nuit Bling - Armaf official US shop (armaf.com)"
+    url: https://armaf.com/products/club-de-nuit-bling
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop), which labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no other source was used, so both are not_verified.
+- "Draft: only vanilla is a clear material. Left out: 'Citruses' (generic), 'Flower Prism' and 'Stardust' (not materials), 'Velvet Wood' (not a standard material name)."
+- "FAILS 5.1 - fewer than 4 verified notes (one: vanilla)."

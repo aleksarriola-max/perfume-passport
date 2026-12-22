@@ -1,0 +1,104 @@
+id: armaf-le-parfait-opus-edp
+house: armaf
+name: Le Parfait Opus
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources:
+    - h
+  - note: petitgrain
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Le Parfait Opus - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/le-parfait-opus-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Page wording read as the same material: Mandarin Orange -> mandarin; Black Currant -> blackcurrant.'

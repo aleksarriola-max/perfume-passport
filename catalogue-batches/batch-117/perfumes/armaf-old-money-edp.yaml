@@ -1,0 +1,119 @@
+id: armaf-old-money-edp
+house: armaf
+name: Old Money
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    display: Silky Lavender Absolute
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: iris
+    display: Tuscan Iris Concrete
+    status: verified
+    sources:
+    - h
+  - note: pear
+    display: Pear Nectar
+    status: verified
+    sources:
+    - h
+  - note: ambrette
+    display: Amrette Seed
+    status: verified
+    sources:
+    - h
+  - note: licorice
+    display: Black Licorice Root
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Dry Virginia Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    display: Vetiver Roots
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Clean Musk
+    status: verified
+    sources:
+    - h
+  - note: cocoa
+    display: Cocoa Powder
+    status: verified
+    sources:
+    - h
+  - note: smoke
+    display: Lava Smoke
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - elegant
+  - smoky
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Old Money - Armaf official US shop (armaf.com)
+    url: https://armaf.com/products/old-money
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (armaf.com, the house's official shop).
+  The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
+  stated on the page and no press was searched, so they are not_verified.
+- 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Coffee Praline, Mineral
+  Skin.'
+- 'Page wording read as the same material: Silky Lavender Absolute -> lavender; Tuscan Iris Concrete ->
+  iris; Pear Nectar -> pear; Amrette Seed -> ambrette; Black Licorice Root -> licorice; Dry Virginia Cedarwood
+  -> cedar; Vetiver Roots -> vetiver; Clean Musk -> musk; Cocoa Powder -> cocoa; Lava Smoke -> smoke.'
+- The page has no concentration field; the concentration comes from the house's own description line ("Eau
+  de Parfum for Women and Men"). Notes come from the house's own Top/Middle/Base bullet list. Coffee Praline
+  and Mineral Skin are left out (compound or non-material wording). The page gives no family, seasons
+  or occasions, so those are editorial guesses.
