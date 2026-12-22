@@ -1,0 +1,67 @@
+id: penhaligon-s-much-ado-about-the-duke-edp
+house: penhaligon-s
+name: Much Ado About the Duke
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pink pepper
+    status: verified
+    sources: *id001
+  - note: gin
+    status: verified
+    sources: *id001
+  - note: vetiver
+    status: verified
+    sources: *id001
+  - note: rose
+    status: verified
+    sources: *id001
+  - note: leather
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - playful
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Much Ado About the Duke Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/much-ado-about-the-duke-eau-de-parfum-75ml--000000000065173408
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- The page title calls it 'The Duke'; the product name is as shown in its heading.

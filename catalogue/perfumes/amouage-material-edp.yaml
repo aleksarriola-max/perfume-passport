@@ -1,0 +1,109 @@
+id: amouage-material-edp
+house: amouage
+name: Material
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Cécile Zarokian
+  status: verified
+  sources:
+  - amouage_page
+notes:
+  basis: published
+  top:
+  - note: elemi
+    display: Elemi Oil
+    status: verified
+    sources:
+    - amouage_page
+  - note: patchouli
+    display: Patchouli Oil
+    status: verified
+    sources:
+    - amouage_page
+  heart:
+  - note: vanilla
+    display: Vanilla Madagascar Absolute
+    status: verified
+    sources:
+    - amouage_page
+  - note: benzoin
+    display: Benzoin Resinoid
+    status: verified
+    sources:
+    - amouage_page
+  base:
+  - note: guaiac wood
+    display: Guaiac Wood Oil
+    status: verified
+    sources:
+    - amouage_page
+  - note: oud
+    display: Oud Oil
+    status: verified
+    sources:
+    - amouage_page
+  - note: osmanthus
+    display: Osmanthus Absolute
+    status: verified
+    sources:
+    - amouage_page
+  - note: olibanum
+    display: Frankincense Resinoid
+    status: verified
+    sources:
+    - amouage_page
+  - note: labdanum
+    display: Labdanum Absolute
+    status: verified
+    sources:
+    - amouage_page
+  - note: tonka bean
+    display: Tonka Bean Absolute
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Material — Amouage
+    url: https://amouage.com/products/material
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.
+- The page's second notes section moves patchouli to the base as well; the first section (used here) puts it in the top.

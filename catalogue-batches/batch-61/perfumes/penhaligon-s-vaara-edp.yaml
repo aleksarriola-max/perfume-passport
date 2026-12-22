@@ -1,0 +1,67 @@
+id: penhaligon-s-vaara-edp
+house: penhaligon-s
+name: Vaara
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: quince
+    status: verified
+    sources: *id001
+  - note: magnolia
+    display: Indian Magnolia
+    status: verified
+    sources: *id001
+  - note: musk
+    display: White Musk
+    status: verified
+    sources: *id001
+  - note: rose
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Vaara Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/vaara-eau-de-parfum-100ml--000000000065120946
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- Rose is named in the story text ('fragrant roses'), not in the key notes list. The page showed the product out of stock
+  with a waitlist option.

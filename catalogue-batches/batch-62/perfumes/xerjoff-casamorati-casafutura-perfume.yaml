@@ -1,0 +1,99 @@
+id: xerjoff-casamorati-casafutura-perfume
+house: xerjoff
+name: Casamorati Casafutura
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: eucalyptus
+    status: verified
+    sources:
+    - xer_page
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: lavender
+    status: verified
+    sources:
+    - xer_page
+  - note: rosemary
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: diphylleia grayi
+    status: verified
+    sources:
+    - xer_page
+  - note: geranium
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    status: verified
+    sources:
+    - xer_page
+  - note: rose
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Casamorati Casafutura — Xerjoff
+    url: https://www.xerjoff.com/products/casafutura-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Casamorati.'

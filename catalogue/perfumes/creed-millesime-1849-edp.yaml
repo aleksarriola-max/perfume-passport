@@ -1,0 +1,118 @@
+id: creed-millesime-1849-edp
+house: creed
+name: Millésime 1849
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_millesime_1849
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: lemon
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: grapefruit
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: cypress
+    status: verified
+    sources:
+    - creed_millesime_1849
+  heart:
+  - note: jasmine
+    display: Indian Jasmine
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: rose
+    display: Turkish Rose / Bulgarian Rose
+    status: verified
+    sources:
+    - creed_millesime_1849
+  base:
+  - note: cedar
+    display: Texas Cedarwood
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: sandalwood
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: incense
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: thyme
+    status: verified
+    sources:
+    - creed_millesime_1849
+  - note: bay
+    display: Laurel
+    status: verified
+    sources:
+    - creed_millesime_1849
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  - spring
+  status: editorial
+occasions:
+  value:
+  - formal
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_millesime_1849:
+    kind: official
+    title: Millésime 1849 — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/millesime-1849
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- Heart lists Turkish Rose and Bulgarian Rose; merged into one rose entry. 'Laurel' mapped to bay.

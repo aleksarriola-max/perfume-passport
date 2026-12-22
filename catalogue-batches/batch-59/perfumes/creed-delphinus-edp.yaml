@@ -1,0 +1,104 @@
+id: creed-delphinus-edp
+house: creed
+name: Delphinus
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_delphinus
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: incense
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: almond
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: pink pepper
+    status: verified
+    sources:
+    - creed_delphinus
+  heart:
+  - note: heliotrope
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: orchid
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - creed_delphinus
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: tonka bean
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: amberwood
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - creed_delphinus
+  - note: vanilla
+    display: Bourbon Vanilla from Madagascar
+    status: verified
+    sources:
+    - creed_delphinus
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_delphinus:
+    kind: official
+    title: Delphinus — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/delphinus
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.

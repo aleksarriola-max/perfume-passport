@@ -1,0 +1,64 @@
+id: penhaligon-s-endymion-concentre-edp
+house: penhaligon-s
+name: Endymion Concentré
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources: *id001
+  - note: suede
+    status: verified
+    sources: *id001
+  - note: coffee
+    status: verified
+    sources: *id001
+  - note: geranium
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Endymion Concentré Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/endymion-concentre-eau-de-parfum-100ml--000000000065223838
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- The page names the notes in the order bergamot, suede, coffee, geranium but does not label layers, so the list is unlayered.

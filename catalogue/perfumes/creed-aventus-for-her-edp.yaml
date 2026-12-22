@@ -1,0 +1,96 @@
+id: creed-aventus-for-her-edp
+house: creed
+name: Aventus For Her
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_aventus_for_her
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Sicilian Lemon
+    status: verified
+    sources:
+    - creed_aventus_for_her
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - creed_aventus_for_her
+  - note: apple
+    display: Green Apple Accord
+    status: verified
+    sources:
+    - creed_aventus_for_her
+  heart:
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - creed_aventus_for_her
+  - note: pink pepper
+    status: verified
+    sources:
+    - creed_aventus_for_her
+  - note: pineapple
+    display: Pineapple Accord
+    status: verified
+    sources:
+    - creed_aventus_for_her
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - creed_aventus_for_her
+  - note: birch
+    status: verified
+    sources:
+    - creed_aventus_for_her
+  - note: musk
+    display: Musk Accord
+    status: verified
+    sources:
+    - creed_aventus_for_her
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_aventus_for_her:
+    kind: official
+    title: Aventus For Her — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/aventus-for-her
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.

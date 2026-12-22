@@ -1,0 +1,89 @@
+id: xerjoff-gao-perfume
+house: xerjoff
+name: Gao
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    display: Blended Spanish and Iranian Saffron
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: gurjun balsam
+    display: Gurjum Balsam
+    status: verified
+    sources:
+    - xer_page
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - xer_page
+  - note: cypriol
+    display: Nagarmotha
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: oud
+    display: Laotian Oud
+    status: verified
+    sources:
+    - xer_page
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Gao — Xerjoff
+    url: https://www.xerjoff.com/products/gao-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Oud Stars.'

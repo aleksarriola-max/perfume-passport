@@ -1,0 +1,105 @@
+id: amouage-enclave-edp
+house: amouage
+name: Enclave
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    display: Cardamom Oil
+    status: verified
+    sources:
+    - amouage_page
+  - note: spearmint
+    status: verified
+    sources:
+    - amouage_page
+  - note: pink pepper
+    display: Pink Pepper CO2
+    status: verified
+    sources:
+    - amouage_page
+  - note: cinnamon
+    display: Cinnamon Bark Oil
+    status: verified
+    sources:
+    - amouage_page
+  heart:
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - amouage_page
+  - note: patchouli
+    display: Patchouli Heart
+    status: verified
+    sources:
+    - amouage_page
+  - note: olibanum
+    display: Olibanum Oil
+    status: verified
+    sources:
+    - amouage_page
+  - note: vetiver
+    display: Vetiver Oil
+    status: verified
+    sources:
+    - amouage_page
+  base:
+  - note: amber xtreme
+    display: AmberXtreme
+    status: verified
+    sources:
+    - amouage_page
+  - note: labdanum
+    display: Labdanum Resinoid
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Enclave — Amouage
+    url: https://amouage.com/products/enclave
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.
+- '''Saffiano'' in the base is not recorded (a trade-name ingredient, not in the vocabulary).'

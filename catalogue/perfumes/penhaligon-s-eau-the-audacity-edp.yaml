@@ -1,0 +1,63 @@
+id: penhaligon-s-eau-the-audacity-edp
+house: penhaligon-s
+name: Eau The Audacity
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: black pepper
+    status: verified
+    sources: *id001
+  - note: incense
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+  - note: orange blossom
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Eau The Audacity Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/eau-the-audacity-eau-de-parfum-100ml--000000000065184060
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.

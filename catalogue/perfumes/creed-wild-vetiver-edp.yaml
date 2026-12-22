@@ -1,0 +1,95 @@
+id: creed-wild-vetiver-edp
+house: creed
+name: Wild Vetiver
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_wild_vetiver
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: timut pepper
+    display: Timur Berry
+    status: verified
+    sources:
+    - creed_wild_vetiver
+  - note: bergamot
+    status: verified
+    sources:
+    - creed_wild_vetiver
+  - note: pink pepper
+    status: verified
+    sources:
+    - creed_wild_vetiver
+  heart:
+  - note: rose
+    display: Rose Centifolia
+    status: verified
+    sources:
+    - creed_wild_vetiver
+  - note: geranium
+    status: verified
+    sources:
+    - creed_wild_vetiver
+  - note: blackcurrant bud
+    status: verified
+    sources:
+    - creed_wild_vetiver
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - creed_wild_vetiver
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - creed_wild_vetiver
+  - note: amberwood
+    status: verified
+    sources:
+    - creed_wild_vetiver
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_wild_vetiver:
+    kind: official
+    title: Wild Vetiver — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/wild-vetiver
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- '''Timur Berry'' is mapped to timut pepper (Timur is the Nepalese Zanthoxylum); reviewer may check.'

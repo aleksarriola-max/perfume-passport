@@ -1,0 +1,92 @@
+id: creed-pure-white-cologne-edp
+house: creed
+name: Pure White Cologne
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_pure_white_cologne
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - creed_pure_white_cologne
+  - note: petitgrain
+    display: Petit Grain Bigarade
+    status: verified
+    sources:
+    - creed_pure_white_cologne
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - creed_pure_white_cologne
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - creed_pure_white_cologne
+  - note: watermelon
+    status: verified
+    sources:
+    - creed_pure_white_cologne
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - creed_pure_white_cologne
+  - note: ambroxan
+    status: verified
+    sources:
+    - creed_pure_white_cologne
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - creed_pure_white_cologne
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_pure_white_cologne:
+    kind: official
+    title: Pure White Cologne — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/pure-white-cologne
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- '''Green Notes'' in the head is generic and not recorded; the fetched text split ''Petit Grain, Bigarade'', read here as
+  the single material Petit Grain Bigarade (as on Néroli Sauvage).'

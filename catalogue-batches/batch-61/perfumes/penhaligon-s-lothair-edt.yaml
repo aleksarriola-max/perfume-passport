@@ -1,0 +1,69 @@
+id: penhaligon-s-lothair-edt
+house: penhaligon-s
+name: Lothair
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fig leaf
+    status: verified
+    sources: *id001
+  - note: black tea
+    status: verified
+    sources: *id001
+  - note: ambergris
+    status: verified
+    sources: *id001
+  - note: juniper
+    status: verified
+    sources: *id001
+  - note: fig
+    display: Fig Milk
+    status: verified
+    sources: *id001
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Lothair Eau de Toilette — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/lothair-unboxed-eau-de-toilette-100ml--000000000065121588
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- The only page found is the 'Lothair Unboxed' 100 ml page (a packaging variant); it is not on the current listing pages and
+  showed out of stock with a waitlist option. Currency under D-019 is unconfirmed.

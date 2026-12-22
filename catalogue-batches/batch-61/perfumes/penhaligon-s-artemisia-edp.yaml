@@ -1,0 +1,68 @@
+id: penhaligon-s-artemisia-edp
+house: penhaligon-s
+name: Artemisia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: nectarine
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: violet
+    status: verified
+    sources: *id001
+  - note: caramel
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Artemisia Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/artemisia-eau-de-parfum-100ml--000000000065223834
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- Part of British Tales. The page names the notes in prose, nectarine, jasmine and violet before caramel and vanilla, with
+  no layer labels. The page showed the product out of stock with a waitlist option.

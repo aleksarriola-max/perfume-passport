@@ -1,0 +1,62 @@
+id: penhaligon-s-juniper-sling-edt
+house: penhaligon-s
+name: Juniper Sling
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: juniper
+    status: verified
+    sources: *id001
+  - note: angelica
+    status: verified
+    sources: *id001
+  - note: black pepper
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Juniper Sling Eau de Toilette — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/juniper-sling-eau-de-toilette-100ml--000000000065227797
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- The page also mentions gin and soft leather in a review, which are not house-named notes and are not recorded.

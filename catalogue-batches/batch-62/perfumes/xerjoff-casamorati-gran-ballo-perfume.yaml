@@ -1,0 +1,82 @@
+id: xerjoff-casamorati-gran-ballo-perfume
+house: xerjoff
+name: Casamorati Gran Ballo
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - xer_page
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: caramel
+    status: verified
+    sources:
+    - xer_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Casamorati Gran Ballo — Xerjoff
+    url: https://www.xerjoff.com/products/gran-ballo-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Casamorati.'
+- 'Generic or non-material wordings in the house list were left out of the notes: Wild Berries.'

@@ -1,0 +1,67 @@
+id: amouage-santal-sohar-attar
+house: amouage
+name: Santal Sohar
+live: false
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Karine Vinchon-Spehner
+  status: verified
+  sources:
+  - amouage_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: clove
+    status: verified
+    sources:
+    - amouage_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Santal Sohar — Amouage
+    url: https://amouage.com/products/attar-santal-sohar-1
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 2 verified note(s); the ship rule needs 4.'
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.
+- 'Draft pyramid: top ''Basil-Rose'', heart clove, base sandalwood. ''Basil-Rose'' is not clearly one material or two, so
+  it is not recorded.'

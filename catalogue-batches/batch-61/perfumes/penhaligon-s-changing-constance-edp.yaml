@@ -1,0 +1,67 @@
+id: penhaligon-s-changing-constance-edp
+house: penhaligon-s
+name: Changing Constance
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cardamom
+    status: verified
+    sources: *id001
+  - note: caramel
+    display: Salted Caramel Accord
+    status: verified
+    sources: *id001
+  - note: tobacco
+    display: Tobacco Accord
+    status: verified
+    sources: *id001
+  - note: allspice
+    display: Pimento
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Changing Constance Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/changing-constance-eau-de-parfum-75ml--000000000065173423
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- Pimento is mapped to allspice (as in batch 57).

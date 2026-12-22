@@ -1,0 +1,89 @@
+id: amouage-existence-edp
+house: amouage
+name: Existence
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - amouage_page
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - amouage_page
+  - note: rose
+    status: verified
+    sources:
+    - amouage_page
+  heart:
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - amouage_page
+  - note: labdanum
+    status: verified
+    sources:
+    - amouage_page
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - amouage_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - amouage_page
+  - note: benzoin
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Existence — Amouage
+    url: https://amouage.com/products/new-existence
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.
+- '''Mystikal'' in the heart is a house trade name and is not recorded.'

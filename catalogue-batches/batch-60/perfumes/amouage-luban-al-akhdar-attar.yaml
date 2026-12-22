@@ -1,0 +1,71 @@
+id: amouage-luban-al-akhdar-attar
+house: amouage
+name: Luban Al Akhdar
+live: false
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - amouage_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - amouage_page
+  - note: myrrh
+    status: verified
+    sources:
+    - amouage_page
+  - note: labdanum
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Luban Al Akhdar — Amouage
+    url: https://amouage.com/products/new-attar-luban-al-akhdar
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.
+- 'Draft pyramid: top frankincense, heart myrrh, base labdanum.'

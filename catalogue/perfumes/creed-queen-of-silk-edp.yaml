@@ -1,0 +1,110 @@
+id: creed-queen-of-silk-edp
+house: creed
+name: Queen of Silk
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_queen_of_silk
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: osmanthus
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: magnolia
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: saffron
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: passion fruit
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: patchouli
+    display: Javanese Patchouli
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  base:
+  - note: vanilla
+    display: Vanilla from Madagascar
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: incense
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: myrrh
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: ambroxan
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: cedar
+    display: Chinese Cedarwood
+    status: verified
+    sources:
+    - creed_queen_of_silk
+  - note: musk
+    status: verified
+    sources:
+    - creed_queen_of_silk
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_queen_of_silk:
+    kind: official
+    title: Queen of Silk — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/queen-of-silk
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.

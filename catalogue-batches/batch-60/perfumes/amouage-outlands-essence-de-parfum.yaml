@@ -1,0 +1,163 @@
+id: amouage-outlands-essence-de-parfum
+house: amouage
+name: Outlands
+live: true
+concentration:
+  value: Essence de Parfum
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Cécile Zarokian
+  status: verified
+  sources:
+  - amouage_page
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - amouage_page
+  - note: bergamot
+    status: verified
+    sources:
+    - amouage_page
+  - note: lemon
+    status: verified
+    sources:
+    - amouage_page
+  - note: sichuan pepper
+    status: verified
+    sources:
+    - amouage_page
+  - note: elemi
+    status: verified
+    sources:
+    - amouage_page
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - amouage_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - amouage_page
+  - note: rose
+    status: verified
+    sources:
+    - amouage_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - amouage_page
+  - note: cumin
+    status: verified
+    sources:
+    - amouage_page
+  - note: geranium
+    status: verified
+    sources:
+    - amouage_page
+  - note: davana
+    status: verified
+    sources:
+    - amouage_page
+  - note: saffron
+    status: verified
+    sources:
+    - amouage_page
+  - note: aniseed
+    display: Anise
+    status: verified
+    sources:
+    - amouage_page
+  - note: coriander
+    status: verified
+    sources:
+    - amouage_page
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - amouage_page
+  - note: labdanum
+    status: verified
+    sources:
+    - amouage_page
+  - note: amber
+    status: verified
+    sources:
+    - amouage_page
+  - note: ambergris
+    status: verified
+    sources:
+    - amouage_page
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - amouage_page
+  - note: opoponax
+    status: verified
+    sources:
+    - amouage_page
+  - note: vanilla
+    status: verified
+    sources:
+    - amouage_page
+  - note: birch
+    status: verified
+    sources:
+    - amouage_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - amouage_page
+  - note: oud
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Outlands — Amouage
+    url: https://amouage.com/products/new-outlands
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.
+- The page also names an 'Infusion Patina' of sandalwood and oakwood; it is not a pyramid layer and is not recorded.

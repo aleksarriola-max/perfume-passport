@@ -1,0 +1,111 @@
+id: amouage-gold-man-edp
+house: amouage
+name: Gold Man
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - amouage_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - amouage_page
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - amouage_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - amouage_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - amouage_page
+  - note: myrrh
+    status: verified
+    sources:
+    - amouage_page
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - amouage_page
+  - note: civet
+    status: verified
+    sources:
+    - amouage_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - amouage_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - amouage_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - amouage_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - amouage_page
+  - note: patchouli
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Gold Man — Amouage
+    url: https://amouage.com/products/gold-man
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.

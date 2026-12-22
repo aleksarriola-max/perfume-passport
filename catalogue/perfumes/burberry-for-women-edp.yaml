@@ -1,0 +1,87 @@
+id: burberry-for-women-edp
+house: burberry
+name: Burberry for Women
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bb
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - bb
+  - note: apple
+    display: Fresh Green Apple
+    status: verified
+    sources:
+    - bb
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - bb
+  - note: jasmine
+    status: verified
+    sources:
+    - bb
+  - note: moss
+    status: verified
+    sources:
+    - bb
+  - note: sandalwood
+    status: verified
+    sources:
+    - bb
+  - note: musk
+    status: verified
+    sources:
+    - bb
+  - note: vanilla
+    status: verified
+    sources:
+    - bb
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bb:
+    kind: official
+    title: Burberry For Women Eau de Parfum 100ml (Burberry US)
+    url: https://us.burberry.com/burberry-for-women-eau-de-parfum-100ml-p34547001
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (burberry.com); the page gives no launch year or perfumer
+  unless recorded above.
+- The page labels top (blackcurrant, green apple) and heart (cedar wood, jasmine, moss, sandalwood) but not the base (musk,
+  vanilla), so the notes stay unlayered.

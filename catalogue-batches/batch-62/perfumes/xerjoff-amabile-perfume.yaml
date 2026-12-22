@@ -1,0 +1,105 @@
+id: xerjoff-amabile-perfume
+house: xerjoff
+name: Amabile
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Amalfi Lemon
+    status: verified
+    sources:
+    - xer_page
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: apple
+    display: Green Apple
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: cardamom
+    display: Guatemalan Cardamom
+    status: verified
+    sources:
+    - xer_page
+  - note: jasmine
+    status: verified
+    sources:
+    - xer_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - xer_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: cedar
+    display: Cedar Atlas
+    status: verified
+    sources:
+    - xer_page
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - xer_page
+  - note: vanilla
+    display: Mexican Vanilla
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Amabile — Xerjoff
+    url: https://www.xerjoff.com/products/amabile-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Vibe.'

@@ -1,0 +1,85 @@
+id: burberry-london-edt
+house: burberry
+name: London
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - bb
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - bb
+  - note: lavender
+    status: verified
+    sources:
+    - bb
+  - note: cinnamon
+    display: Warm Cinnamon
+    status: verified
+    sources:
+    - bb
+  - note: mimosa
+    display: Mimosa Flower
+    status: verified
+    sources:
+    - bb
+  - note: leather
+    display: Rich Leather
+    status: verified
+    sources:
+    - bb
+  - note: tobacco
+    display: Tobacco Leaves
+    status: verified
+    sources:
+    - bb
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - bb
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bb:
+    kind: official
+    title: Burberry London Eau de Toilette 100ml (Burberry UK)
+    url: https://uk.burberry.com/burberry-london-eau-de-toilette-100ml-p34547291
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (burberry.com); the page gives no launch year or perfumer
+  unless recorded above.
+- Men's Burberry London. The page words top notes and heart notes and calls the base 'lower tones', so the notes stay unlayered.

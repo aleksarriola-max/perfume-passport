@@ -1,0 +1,92 @@
+id: creed-white-amber-edp
+house: creed
+name: White Amber
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_white_amber
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ginger
+    status: verified
+    sources:
+    - creed_white_amber
+  - note: freesia
+    status: verified
+    sources:
+    - creed_white_amber
+  - note: red currant
+    display: Redcurrant
+    status: verified
+    sources:
+    - creed_white_amber
+  heart:
+  - note: frangipani
+    display: Frangipani Blossom
+    status: verified
+    sources:
+    - creed_white_amber
+  - note: jasmine
+    status: verified
+    sources:
+    - creed_white_amber
+  - note: rose
+    display: Rose Essence
+    status: verified
+    sources:
+    - creed_white_amber
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - creed_white_amber
+  - note: hay
+    display: Hay Notes
+    status: verified
+    sources:
+    - creed_white_amber
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_white_amber:
+    kind: official
+    title: White Amber — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/white-amber
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- '''Fruity Accord'' and ''Green Notes'' (head) and ''Solar Notes'' (base) are generic and not recorded.'

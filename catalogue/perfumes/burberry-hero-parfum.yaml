@@ -1,0 +1,67 @@
+id: burberry-hero-parfum
+house: burberry
+name: Hero
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - bb
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cedar
+    display: Trio of Cedarwood Oils
+    status: verified
+    sources:
+    - bb
+  - note: amyris
+    status: verified
+    sources:
+    - bb
+  - note: cypriol
+    display: Cypriol Oil
+    status: verified
+    sources:
+    - bb
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bb:
+    kind: official
+    title: Burberry Hero Parfum 100ml (Burberry US)
+    url: https://us.burberry.com/burberry-hero-parfum-100ml-p40841031
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration and notes come from the house's own product page (burberry.com); the page gives no launch year or perfumer
+  unless recorded above.
+- 'Draft: only 3 verified notes; no layers on the page.'

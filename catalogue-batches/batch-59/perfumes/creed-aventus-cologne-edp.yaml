@@ -1,0 +1,90 @@
+id: creed-aventus-cologne-edp
+house: creed
+name: Aventus Cologne
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_aventus_cologne
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - creed_aventus_cologne
+  - note: mandarin
+    status: verified
+    sources:
+    - creed_aventus_cologne
+  heart:
+  - note: ginger
+    status: verified
+    sources:
+    - creed_aventus_cologne
+  - note: pineapple
+    display: Pineapple Accord
+    status: verified
+    sources:
+    - creed_aventus_cologne
+  - note: pink pepper
+    status: verified
+    sources:
+    - creed_aventus_cologne
+  base:
+  - note: musk
+    display: Musk Accord
+    status: verified
+    sources:
+    - creed_aventus_cologne
+  - note: patchouli
+    status: verified
+    sources:
+    - creed_aventus_cologne
+  - note: birch
+    status: verified
+    sources:
+    - creed_aventus_cologne
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_aventus_cologne:
+    kind: official
+    title: Aventus Cologne — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/aventus-cologne
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- The page's head list also names a 'Salty Marine Accord', not recorded as a note (generic accord).

@@ -1,0 +1,98 @@
+id: creed-jardin-d-amalfi-edp
+house: creed
+name: Jardin d'Amalfi
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_jardin_d_amalfi
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Berries
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  - note: tangerine
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  - note: lemon
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  - note: bergamot
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  - note: jasmine
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  - note: apple
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+  - note: vetiver
+    status: verified
+    sources:
+    - creed_jardin_d_amalfi
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_jardin_d_amalfi:
+    kind: official
+    title: Jardin d'Amalfi — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/jardin-d-amalfi
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- '''Green Notes'' in the head is generic and not recorded.'

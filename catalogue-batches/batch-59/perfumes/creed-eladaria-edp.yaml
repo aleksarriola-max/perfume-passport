@@ -1,0 +1,96 @@
+id: creed-eladaria-edp
+house: creed
+name: Eladaria
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_eladaria
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - creed_eladaria
+  - note: bergamot
+    status: verified
+    sources:
+    - creed_eladaria
+  - note: pink pepper
+    status: verified
+    sources:
+    - creed_eladaria
+  heart:
+  - note: rose
+    display: Trio of Rose
+    status: verified
+    sources:
+    - creed_eladaria
+  - note: peony
+    status: verified
+    sources:
+    - creed_eladaria
+  - note: lily of the valley
+    status: verified
+    sources:
+    - creed_eladaria
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - creed_eladaria
+  - note: vanilla
+    status: verified
+    sources:
+    - creed_eladaria
+  - note: ambroxan
+    status: verified
+    sources:
+    - creed_eladaria
+  - note: cashmere wood
+    status: verified
+    sources:
+    - creed_eladaria
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_eladaria:
+    kind: official
+    title: Eladaria — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/eladaria
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- '''Powdery Notes'' in the heart is generic and not recorded; ''Trio of Rose'' is recorded as rose.'

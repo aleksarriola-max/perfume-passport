@@ -1,0 +1,99 @@
+id: creed-oud-zarian-edp
+house: creed
+name: Oud Zarian
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_oud_zarian
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - creed_oud_zarian
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - creed_oud_zarian
+  - note: ginger
+    status: verified
+    sources:
+    - creed_oud_zarian
+  heart:
+  - note: rose
+    display: Rose Centifolia
+    status: verified
+    sources:
+    - creed_oud_zarian
+  base:
+  - note: oud
+    display: 80-Year-Aged Oud
+    status: verified
+    sources:
+    - creed_oud_zarian
+  - note: patchouli
+    status: verified
+    sources:
+    - creed_oud_zarian
+  - note: sandalwood
+    status: verified
+    sources:
+    - creed_oud_zarian
+  - note: myrrh
+    status: verified
+    sources:
+    - creed_oud_zarian
+  - note: licorice
+    display: Liquorice Root
+    status: verified
+    sources:
+    - creed_oud_zarian
+  - note: tonka bean
+    status: verified
+    sources:
+    - creed_oud_zarian
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_oud_zarian:
+    kind: official
+    title: Oud Zarian — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/oud-zarian
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- The head list also names a generic 'Spice Accord', not recorded.

@@ -1,0 +1,138 @@
+id: amouage-elsewhere-essence-de-parfum
+house: amouage
+name: Elsewhere
+live: true
+concentration:
+  value: Essence de Parfum
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Pierre Négrin
+  status: verified
+  sources:
+  - amouage_page
+notes:
+  basis: published
+  top:
+  - note: honey
+    status: verified
+    sources:
+    - amouage_page
+  - note: tangerine
+    status: verified
+    sources:
+    - amouage_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - amouage_page
+  - note: mango
+    status: verified
+    sources:
+    - amouage_page
+  - note: pomegranate
+    status: verified
+    sources:
+    - amouage_page
+  - note: apricot
+    status: verified
+    sources:
+    - amouage_page
+  - note: ginger
+    status: verified
+    sources:
+    - amouage_page
+  - note: cardamom
+    status: verified
+    sources:
+    - amouage_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - amouage_page
+  heart:
+  - note: black tea
+    status: verified
+    sources:
+    - amouage_page
+  - note: coffee
+    display: Cappuccino
+    status: verified
+    sources:
+    - amouage_page
+  - note: davana
+    status: verified
+    sources:
+    - amouage_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - amouage_page
+  - note: vanilla
+    status: verified
+    sources:
+    - amouage_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - amouage_page
+  - note: labdanum
+    status: verified
+    sources:
+    - amouage_page
+  - note: cypriol
+    status: verified
+    sources:
+    - amouage_page
+  - note: vetiver
+    status: verified
+    sources:
+    - amouage_page
+  - note: patchouli
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Elsewhere — Amouage
+    url: https://amouage.com/products/elsewhere
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.
+- The page also names an 'Infusion Patina' of sandalwood and oakwood; it is not a pyramid layer and is not recorded. 'Cappuccino'
+  is recorded as coffee.

@@ -1,0 +1,96 @@
+id: amouage-decision-edp
+house: amouage
+name: Decision
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - amouage_page
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - amouage_page
+  - note: bergamot
+    status: verified
+    sources:
+    - amouage_page
+  - note: cardamom
+    status: verified
+    sources:
+    - amouage_page
+  heart:
+  - note: olibanum
+    display: Frankincense
+    status: verified
+    sources:
+    - amouage_page
+  - note: juniper
+    status: verified
+    sources:
+    - amouage_page
+  - note: myrrh
+    status: verified
+    sources:
+    - amouage_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - amouage_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - amouage_page
+  - note: vanilla
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Decision — Amouage
+    url: https://amouage.com/products/new-decision
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.

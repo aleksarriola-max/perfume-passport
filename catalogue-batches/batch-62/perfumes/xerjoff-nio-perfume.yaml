@@ -1,0 +1,106 @@
+id: xerjoff-nio-perfume
+house: xerjoff
+name: Nio
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - xer_page
+  - note: cardamom
+    status: verified
+    sources:
+    - xer_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - xer_page
+  - note: neroli
+    display: Tunisian Neroli
+    status: verified
+    sources:
+    - xer_page
+  - note: rose
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: green leaf
+    display: Green Leaves
+    status: verified
+    sources:
+    - xer_page
+  - note: jasmine
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - xer_page
+  - note: guaiac wood
+    status: verified
+    sources:
+    - xer_page
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Nio — Xerjoff
+    url: https://www.xerjoff.com/products/nio-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Shooting Stars.'

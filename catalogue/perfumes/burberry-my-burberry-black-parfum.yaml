@@ -1,0 +1,74 @@
+id: burberry-my-burberry-black-parfum
+house: burberry
+name: My Burberry Black
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - bb
+launch_year:
+  status: not_verified
+perfumer:
+  value: Francis Kurkdjian
+  status: verified
+  sources:
+  - bb
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    display: Sun-Drenched Jasmine Flower
+    status: verified
+    sources:
+    - bb
+  - note: peach
+    display: Peach Nectar
+    status: verified
+    sources:
+    - bb
+  - note: rose
+    status: verified
+    sources:
+    - bb
+  - note: patchouli
+    display: Amber Patchouli
+    status: verified
+    sources:
+    - bb
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bb:
+    kind: official
+    title: My Burberry Black Parfum 90ml (Burberry UK)
+    url: https://uk.burberry.com/my-burberry-black-parfum-90ml-p40115491
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (burberry.com); the page gives no launch year unless recorded
+  above.
+- The page names Francis Kurkdjian as the perfumer. 'Amber patchouli' is recorded as patchouli.

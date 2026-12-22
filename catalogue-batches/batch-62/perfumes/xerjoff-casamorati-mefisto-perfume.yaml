@@ -1,0 +1,99 @@
+id: xerjoff-casamorati-mefisto-perfume
+house: xerjoff
+name: Casamorati Mefisto
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Calabrian Lemon
+    status: verified
+    sources:
+    - xer_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - xer_page
+  - note: bergamot
+    status: verified
+    sources:
+    - xer_page
+  - note: lavender
+    display: Lavender Flowers
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: iris
+    display: Florentine Iris
+    status: verified
+    sources:
+    - xer_page
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - xer_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - xer_page
+  - note: musk
+    status: verified
+    sources:
+    - xer_page
+  - note: sandalwood
+    display: Mysore Sandalwood
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Casamorati Mefisto — Xerjoff
+    url: https://www.xerjoff.com/products/mefisto-eau-de-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.
+- 'Xerjoff collection on the page: Casamorati.'

@@ -1,0 +1,62 @@
+id: penhaligon-s-kensington-amber-edp
+house: penhaligon-s
+name: Kensington Amber
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cinnamon
+    status: verified
+    sources: *id001
+  - note: bergamot
+    status: verified
+    sources: *id001
+  - note: vanilla
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: Kensington Amber Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/kensington-amber-eau-de-parfum-100ml--000000000065140010_1
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified note(s); the ship rule needs 4.'
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- The page showed the product out of stock with a waitlist option; it is not on the current listing pages, so currency under
+  D-019 is unconfirmed.

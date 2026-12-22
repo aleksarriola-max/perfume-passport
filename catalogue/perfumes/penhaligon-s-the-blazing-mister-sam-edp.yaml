@@ -1,0 +1,74 @@
+id: penhaligon-s-the-blazing-mister-sam-edp
+house: penhaligon-s
+name: The Blazing Mister Sam
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  value: 2018
+  status: verified
+  sources: *id001
+perfumer:
+  value: Christophe Raynaud
+  status: verified
+  sources: *id001
+notes:
+  basis: unlayered
+  unlayered:
+  - note: black pepper
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *id001
+  - note: cardamom
+    status: verified
+    sources: *id001
+  - note: cumin
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: The Blazing Mister Sam Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/the-blazing-mister-sam-eau-de-parfum-75ml--000000000065173422
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- The page labels only three notes (top black pepper, heart patchouli, base cedarwood), fewer than 4, so per D-011 all house-named
+  notes are one unlayered list; cardamom and cumin come from the key notes and the 'how it wears' text.
+- Launch year 2018 is the page's 'Created' year.

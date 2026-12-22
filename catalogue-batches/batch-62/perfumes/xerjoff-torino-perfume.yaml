@@ -1,0 +1,74 @@
+id: xerjoff-torino-perfume
+house: xerjoff
+name: Torino
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - xer_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    display: Brazilian Orange
+    status: verified
+    sources:
+    - xer_page
+  - note: cognac
+    status: verified
+    sources:
+    - xer_page
+  heart:
+  - note: black pepper
+    status: verified
+    sources:
+    - xer_page
+  - note: neroli
+    display: Neroli Oil
+    status: verified
+    sources:
+    - xer_page
+  base:
+  - note: guaiac wood
+    status: verified
+    sources:
+    - xer_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  xer_page:
+    kind: official
+    title: Torino — Xerjoff
+    url: https://www.xerjoff.com/products/torino-parfum
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on xerjoff.com; the page's Type field reads "Perfume"
+  (D-017). The page gives no perfumer or launch year.

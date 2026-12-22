@@ -1,0 +1,76 @@
+id: penhaligon-s-a-london-dandy-edp
+house: penhaligon-s
+name: A London Dandy
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: whisky
+    display: Whiskey Accord
+    status: verified
+    sources: *id001
+  - note: raspberry
+    status: verified
+    sources: *id001
+  - note: bergamot
+    status: verified
+    sources: *id001
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources: *id001
+  - note: oak
+    display: Oakwood
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources: *id001
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: A London Dandy Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/a-london-dandy-eau-de-parfum-100ml--000000000065223847
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- Notes come from the prose of the product page (it describes whisky, then raspberry and bergamot, then a base); the page
+  labels no layers, so the list is unlayered. 'Smoke' in the prose is not a material and is not recorded. The UK site names
+  it 'The Dandy'.

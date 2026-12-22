@@ -1,0 +1,98 @@
+id: creed-iris-debonair-edp
+house: creed
+name: Iris Debonair
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - creed_iris_debonair
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - creed_iris_debonair
+  - note: absinthe
+    status: verified
+    sources:
+    - creed_iris_debonair
+  - note: pink pepper
+    status: verified
+    sources:
+    - creed_iris_debonair
+  - note: cardamom
+    status: verified
+    sources:
+    - creed_iris_debonair
+  heart:
+  - note: lavender
+    display: English Lavender
+    status: verified
+    sources:
+    - creed_iris_debonair
+  - note: violet leaf
+    status: verified
+    sources:
+    - creed_iris_debonair
+  - note: fig
+    display: Fig Pulp Accord
+    status: verified
+    sources:
+    - creed_iris_debonair
+  base:
+  - note: iris
+    display: French Iris Pallida
+    status: verified
+    sources:
+    - creed_iris_debonair
+  - note: ambrette
+    status: verified
+    sources:
+    - creed_iris_debonair
+  - note: amberwood
+    status: verified
+    sources:
+    - creed_iris_debonair
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  creed_iris_debonair:
+    kind: official
+    title: Iris Debonair — Creed Fragrances (UK)
+    url: https://www.creedfragrances.co.uk/products/iris-debonair
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
+  the page gives no perfumer or launch year, so both stay not_verified.
+- The page lists 'Bergamot & Absinthe' as one head entry; recorded as two notes.

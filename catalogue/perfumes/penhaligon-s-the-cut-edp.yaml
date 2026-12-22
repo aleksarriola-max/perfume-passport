@@ -1,0 +1,71 @@
+id: penhaligon-s-the-cut-edp
+house: penhaligon-s
+name: The Cut
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources: &id001
+  - pen_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mint
+    status: verified
+    sources: *id001
+  - note: cypress
+    status: verified
+    sources: *id001
+  - note: fir balsam
+    status: verified
+    sources: *id001
+  - note: cedar
+    status: verified
+    sources: *id001
+  - note: clary sage
+    status: verified
+    sources: *id001
+  - note: lavender
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pen_page:
+    kind: official
+    title: The Cut Eau de Parfum — Penhaligon's (US)
+    url: https://www.penhaligons.com/us/en/p/the-cut-eau-de-parfum-100ml--000000000065218206
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
+  no perfumer or launch year unless recorded above.
+- The page labels mint (head), cypress (heart) and fir balsam (base) only, so per D-011 all named notes are one unlayered
+  list; cedar, clary sage and lavender are named in the description text. The page calls it a fougere.

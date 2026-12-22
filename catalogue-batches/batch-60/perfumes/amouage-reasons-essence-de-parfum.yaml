@@ -1,0 +1,137 @@
+id: amouage-reasons-essence-de-parfum
+house: amouage
+name: Reasons
+live: true
+concentration:
+  value: Essence de Parfum
+  status: verified
+  sources:
+  - amouage_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Bertrand Duchaufour
+  status: verified
+  sources:
+  - amouage_page
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - amouage_page
+  - note: hazelnut
+    status: verified
+    sources:
+    - amouage_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - amouage_page
+  - note: schinus molle
+    status: verified
+    sources:
+    - amouage_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - amouage_page
+  - note: pine
+    status: verified
+    sources:
+    - amouage_page
+  - note: cashmeran
+    status: verified
+    sources:
+    - amouage_page
+  - note: amber
+    status: verified
+    sources:
+    - amouage_page
+  - note: cypriol
+    status: verified
+    sources:
+    - amouage_page
+  - note: davana
+    status: verified
+    sources:
+    - amouage_page
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - amouage_page
+  - note: cistus
+    status: verified
+    sources:
+    - amouage_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - amouage_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - amouage_page
+  - note: vetiver
+    status: verified
+    sources:
+    - amouage_page
+  - note: myrrh
+    status: verified
+    sources:
+    - amouage_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - amouage_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - amouage_page
+  - note: palo santo
+    status: verified
+    sources:
+    - amouage_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  amouage_page:
+    kind: official
+    title: Reasons — Amouage
+    url: https://amouage.com/products/new-reasons
+    accessed: '2026-12-21'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page (amouage.com); the page gives no launch year, and
+  a perfumer only where recorded above.
+- The page lists notes twice (a 'Notes & Ingredients' section and a 'Perfume Notes' section) and marks the size as sold out
+  or not available online in the US; the product page is still current.
+- The page also names an 'Infusion Patina' of sandalwood and oakwood; it is not a pyramid layer and is not recorded.
