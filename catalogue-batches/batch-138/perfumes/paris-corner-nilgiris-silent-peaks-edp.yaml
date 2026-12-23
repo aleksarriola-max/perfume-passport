@@ -1,0 +1,99 @@
+id: paris-corner-nilgiris-silent-peaks-edp
+house: paris-corner
+name: Nilgiri’s Silent Peaks
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - pc_page
+  - note: orange
+    status: verified
+    sources:
+    - pc_page
+  - note: bergamot
+    status: verified
+    sources:
+    - pc_page
+  - note: pink berries
+    display: Baies Rose
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: green tea
+    status: verified
+    sources:
+    - pc_page
+  - note: peony
+    status: verified
+    sources:
+    - pc_page
+  - note: violet
+    status: verified
+    sources:
+    - pc_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - pc_page
+  - note: amber
+    status: verified
+    sources:
+    - pc_page
+  - note: musk
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Nilgiri’s Silent Peaks - Paris Corner USA
+    url: https://us.pariscorner.com/products/nilgiri-s-silent-peaks-eau-de-parfum-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.

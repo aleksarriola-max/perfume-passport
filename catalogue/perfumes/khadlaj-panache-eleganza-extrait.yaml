@@ -1,0 +1,101 @@
+id: khadlaj-panache-eleganza-extrait
+house: khadlaj
+name: Panache Eleganza
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: blackcurrant
+    display: Juicy Blackcurrant
+    status: verified
+    sources:
+    - kh_page
+  - note: bergamot
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - kh_page
+  - note: dulce de leche
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: toffee
+    status: verified
+    sources:
+    - kh_page
+  - note: vanilla
+    status: verified
+    sources:
+    - kh_page
+  - note: sandalwood
+    display: Creamy Sandalwood
+    status: verified
+    sources:
+    - kh_page
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Panache Eleganza - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/panache-eleganza-100-ml-extrait-de-parfum-spray-for-women
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#1c1414"
+  juice: "#b01822"
+  cap: "block"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e8d6c0"
+  source: "kh_page"

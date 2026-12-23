@@ -1,0 +1,90 @@
+id: khadlaj-la-fede-bella-reve-segrato-viola-edp
+house: khadlaj
+name: La Fede Bella Reve Segrato Viola
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: violet
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - kh_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - kh_page
+  - note: rose
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: ambroxan
+    status: verified
+    sources:
+    - kh_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: La Fede Bella Reve Segrato Viola - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/la-fede-belle-reve-segrato-viola-100-ml-edp-spray
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page labels top, middle and base notes, so layers are published.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#6a1f78"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#6a1f78"
+  accent: "#c0c0c8"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e6e2e8"
+  source: "kh_page"

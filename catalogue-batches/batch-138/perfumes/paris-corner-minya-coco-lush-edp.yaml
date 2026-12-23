@@ -1,0 +1,85 @@
+id: paris-corner-minya-coco-lush-edp
+house: paris-corner
+name: Minya Coco Lush
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: coconut
+    display: Coconut Milk
+    status: verified
+    sources:
+    - pc_page
+  - note: raspberry
+    status: verified
+    sources:
+    - pc_page
+  - note: pear
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - pc_page
+  - note: freesia
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: ambroxan
+    status: verified
+    sources:
+    - pc_page
+  - note: macaron
+    status: verified
+    sources:
+    - pc_page
+  - note: musk
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - casual
+  - day
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Minya Coco Lush - Paris Corner USA
+    url: https://us.pariscorner.com/products/minya-coco-lush-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.

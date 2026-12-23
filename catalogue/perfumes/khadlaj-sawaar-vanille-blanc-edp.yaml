@@ -1,0 +1,99 @@
+id: khadlaj-sawaar-vanille-blanc-edp
+house: khadlaj
+name: Sawaar Vanille Blanc
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: vanilla
+    status: verified
+    sources:
+    - kh_page
+  - note: sugar
+    display: Powdered Sugar
+    status: verified
+    sources:
+    - kh_page
+  - note: apple
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: amber
+    status: verified
+    sources:
+    - kh_page
+  - note: cashmere
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - kh_page
+  - note: benzoin
+    status: verified
+    sources:
+    - kh_page
+  - note: vanilla
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Sawaar Vanille Blanc - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/sawaar-vanille-blanc-100-ml-eau-de-parfum-spray-for-women
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f4f0e8"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#f1ece0"
+  accent: "#d9b96a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d9b96a"
+  source: "kh_page"

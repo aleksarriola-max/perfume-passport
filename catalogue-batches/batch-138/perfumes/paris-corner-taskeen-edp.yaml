@@ -1,0 +1,109 @@
+id: paris-corner-taskeen-edp
+house: paris-corner
+name: Taskeen
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: peach
+    status: verified
+    sources:
+    - pc_page
+  - note: blood orange
+    status: verified
+    sources:
+    - pc_page
+  - note: cardamom
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: heliotrope
+    status: verified
+    sources:
+    - pc_page
+  - note: davana
+    status: verified
+    sources:
+    - pc_page
+  - note: cognac
+    status: verified
+    sources:
+    - pc_page
+  - note: jasmine
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - pc_page
+  - note: benzoin
+    status: verified
+    sources:
+    - pc_page
+  - note: cashmeran
+    status: verified
+    sources:
+    - pc_page
+  - note: vanilla
+    status: verified
+    sources:
+    - pc_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - pc_page
+  - note: labdanum
+    status: verified
+    sources:
+    - pc_page
+  - note: patchouli
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Taskeen - Paris Corner USA
+    url: https://us.pariscorner.com/products/taskeen-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.

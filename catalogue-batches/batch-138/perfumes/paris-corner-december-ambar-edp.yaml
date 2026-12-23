@@ -1,0 +1,102 @@
+id: paris-corner-december-ambar-edp
+house: paris-corner
+name: December Ambar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: aniseed
+    status: verified
+    sources:
+    - pc_page
+  - note: apple
+    status: verified
+    sources:
+    - pc_page
+  - note: coconut
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: saffron
+    status: verified
+    sources:
+    - pc_page
+  - note: rose
+    status: verified
+    sources:
+    - pc_page
+  - note: plum
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: caramel
+    status: verified
+    sources:
+    - pc_page
+  - note: moss
+    status: verified
+    sources:
+    - pc_page
+  - note: vanilla
+    status: verified
+    sources:
+    - pc_page
+  - note: amber
+    status: verified
+    sources:
+    - pc_page
+  - note: benzoin
+    status: verified
+    sources:
+    - pc_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: December Ambar - Paris Corner USA
+    url: https://us.pariscorner.com/products/december-ambar-85ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.

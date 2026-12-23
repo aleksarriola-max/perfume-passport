@@ -1,0 +1,106 @@
+id: khadlaj-arabian-treasure-oil
+house: khadlaj
+name: Arabian Treasure
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: davana
+    status: verified
+    sources:
+    - kh_page
+  - note: bergamot
+    display: Sicilian Bergamot
+    status: verified
+    sources:
+    - kh_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: oud
+    display: Agarwood / Oud
+    status: verified
+    sources:
+    - kh_page
+  - note: amber
+    display: White Amber
+    status: verified
+    sources:
+    - kh_page
+  - note: rosemary
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - kh_page
+  - note: musk
+    status: verified
+    sources:
+    - kh_page
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Arabian Treasure - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/arabian-treasure-20-ml-contrated-perfume-oil-alcohol-free-dubai-uae
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
+bottle:
+  body: "pyramid"
+  shoulders: "chamfered"
+  glass: "#f0d0b0"
+  juice: "#d86a1c"
+  cap: "flared"
+  cap_colour: "#a8644a"
+  accent: "#a8644a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e8c9a0"
+  source: "kh_page"

@@ -1,0 +1,71 @@
+id: paris-corner-eshal-vanilla-edp
+house: paris-corner
+name: Eshal Vanilla
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - pc_page
+  - note: rose
+    status: verified
+    sources:
+    - pc_page
+  - note: vanilla
+    status: verified
+    sources:
+    - pc_page
+  - note: caramel
+    status: verified
+    sources:
+    - pc_page
+  - note: musk
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Eshal Vanilla - Paris Corner USA
+    url: https://us.pariscorner.com/products/eshal-vanilla-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The opening is only a "soft sugary note" (generic), so no top layer exists and the list is unlayered.

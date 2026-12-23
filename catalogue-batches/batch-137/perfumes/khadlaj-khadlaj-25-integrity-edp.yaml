@@ -1,0 +1,86 @@
+id: khadlaj-khadlaj-25-integrity-edp
+house: khadlaj
+name: Khadlaj 25 Integrity
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - kh_page
+  - note: bergamot
+    status: verified
+    sources:
+    - kh_page
+  - note: elemi
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - kh_page
+  - note: cistus
+    status: verified
+    sources:
+    - kh_page
+  - note: chestnut
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - kh_page
+  - note: vanilla
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Khadlaj 25 Integrity - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/khadlaj-25-integrity-100-ml-edp-spray
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page labels top, middle and base notes, so layers are published.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.

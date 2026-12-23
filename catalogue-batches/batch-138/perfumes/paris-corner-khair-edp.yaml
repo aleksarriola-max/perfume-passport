@@ -1,0 +1,78 @@
+id: paris-corner-khair-edp
+house: paris-corner
+name: Khair
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    display: Southern Italian Bergamot
+    status: verified
+    sources:
+    - pc_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: cedar
+    display: Cedar
+    status: verified
+    sources:
+    - pc_page
+  - note: patchouli
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - pc_page
+  - note: amber
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Khair - Paris Corner USA
+    url: https://us.pariscorner.com/products/khair-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.

@@ -1,0 +1,85 @@
+id: paris-corner-khair-felicity-edp
+house: paris-corner
+name: Khair Felicity
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - pc_page
+  - note: champagne
+    status: verified
+    sources:
+    - pc_page
+  - note: freesia
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: rose
+    display: May Rose
+    status: verified
+    sources:
+    - pc_page
+  - note: jasmine
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - pc_page
+  - note: musk
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Khair Felicity - Paris Corner USA
+    url: https://us.pariscorner.com/products/khair-felicity-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.
+- '"Sugary notes" in the base is generic and not kept.'

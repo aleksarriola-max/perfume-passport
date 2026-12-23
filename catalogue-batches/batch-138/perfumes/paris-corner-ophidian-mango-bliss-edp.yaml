@@ -1,0 +1,86 @@
+id: paris-corner-ophidian-mango-bliss-edp
+house: paris-corner
+name: Ophidian Mango Bliss
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: mango
+    status: verified
+    sources:
+    - pc_page
+  - note: lemon
+    status: verified
+    sources:
+    - pc_page
+  - note: ginger
+    status: verified
+    sources:
+    - pc_page
+  - note: red berries
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: coumarin
+    status: verified
+    sources:
+    - pc_page
+  - note: jasmine
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - pc_page
+  - note: cypriol
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Ophidian Mango Bliss - Paris Corner USA
+    url: https://us.pariscorner.com/products/ophidian-mango-bliss-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.
+- The house page places it in the Oriental Line, Ophidian collection.
+- The base reads "musk, amber oud and cypriol oil"; "amber oud" is ambiguous (amber and oud, or one accord) so it was left out. "Woody notes" is generic.

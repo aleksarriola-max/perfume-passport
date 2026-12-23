@@ -1,0 +1,92 @@
+id: paris-corner-green-bet-edp
+house: paris-corner
+name: Green Bet
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - pc_page
+  - note: lime
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - pc_page
+  - note: violet
+    status: verified
+    sources:
+    - pc_page
+  - note: rose
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - pc_page
+  - note: amber
+    display: Dry Amber
+    status: verified
+    sources:
+    - pc_page
+  - note: incense
+    status: verified
+    sources:
+    - pc_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Green Bet - Paris Corner USA
+    url: https://us.pariscorner.com/products/green-bet-paris-corner-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.
+- '"Warm spices" and "aromatic herbs" are generic and not kept as notes.'

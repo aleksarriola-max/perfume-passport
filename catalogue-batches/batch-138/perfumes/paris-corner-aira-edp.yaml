@@ -1,0 +1,82 @@
+id: paris-corner-aira-edp
+house: paris-corner
+name: Aira
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: lavender
+    status: verified
+    sources:
+    - pc_page
+  - note: mandarin
+    status: verified
+    sources:
+    - pc_page
+  - note: pear
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - pc_page
+  - note: linalool
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - pc_page
+  - note: musk
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Aira - Paris Corner USA
+    url: https://us.pariscorner.com/products/aira-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.
+- Linalool is named by the house in its description, so it is kept as a note.

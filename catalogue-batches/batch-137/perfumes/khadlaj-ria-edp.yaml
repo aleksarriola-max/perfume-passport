@@ -1,0 +1,87 @@
+id: khadlaj-ria-edp
+house: khadlaj
+name: Ria
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: cherry
+    status: verified
+    sources:
+    - kh_page
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - kh_page
+  - note: raspberry
+    status: verified
+    sources:
+    - kh_page
+  - note: strawberry
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: grapefruit
+    status: verified
+    sources:
+    - kh_page
+  - note: musk
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - kh_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Ria - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/khadlaj-ria-100-ml-eau-de-parfum-spray-for-women-fruity-sweet-fragrance-for-women
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.

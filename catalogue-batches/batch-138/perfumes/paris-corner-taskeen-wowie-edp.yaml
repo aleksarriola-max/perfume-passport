@@ -1,0 +1,75 @@
+id: paris-corner-taskeen-wowie-edp
+house: paris-corner
+name: Taskeen Wowie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources:
+    - pc_page
+  - note: orange
+    status: verified
+    sources:
+    - pc_page
+  - note: aldehydes
+    status: verified
+    sources:
+    - pc_page
+  - note: rum
+    status: verified
+    sources:
+    - pc_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - pc_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Taskeen Wowie - Paris Corner USA
+    url: https://us.pariscorner.com/products/taskeen-wowie-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text covers only the opening and heart, so the list is unlayered.

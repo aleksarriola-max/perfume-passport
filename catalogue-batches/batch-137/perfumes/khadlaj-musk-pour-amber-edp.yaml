@@ -1,0 +1,87 @@
+id: khadlaj-musk-pour-amber-edp
+house: khadlaj
+name: Musk Pour Amber
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - kh_page
+  - note: pear
+    status: verified
+    sources:
+    - kh_page
+  - note: frankincense
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: hazelnut
+    status: verified
+    sources:
+    - kh_page
+  - note: rose
+    status: verified
+    sources:
+    - kh_page
+  - note: jasmine
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - kh_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Musk Pour Amber - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/musk-pour-amber-edp-spray-best-designer-perfume-for-women-online-dubai-uae
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.

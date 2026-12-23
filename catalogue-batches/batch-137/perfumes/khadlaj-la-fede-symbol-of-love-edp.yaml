@@ -1,0 +1,78 @@
+id: khadlaj-la-fede-symbol-of-love-edp
+house: khadlaj
+name: La Fede Symbol of Love
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - kh_page
+  - note: orange
+    status: verified
+    sources:
+    - kh_page
+  - note: mandarin
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - kh_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: La Fede Symbol of Love - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/la-fede-symbol-of-love-100-ml-eau-de-parfum-for-women-scents-by-khadlaj
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.

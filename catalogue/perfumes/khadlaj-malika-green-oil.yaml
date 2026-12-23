@@ -1,0 +1,115 @@
+id: khadlaj-malika-green-oil
+house: khadlaj
+name: Malika Green
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - kh_page
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources:
+    - kh_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - kh_page
+  - note: lychee
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: raspberry
+    status: verified
+    sources:
+    - kh_page
+  - note: jasmine
+    status: verified
+    sources:
+    - kh_page
+  - note: rose
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: sugar
+    status: verified
+    sources:
+    - kh_page
+  - note: vanilla
+    status: verified
+    sources:
+    - kh_page
+  - note: moss
+    status: verified
+    sources:
+    - kh_page
+  - note: amber
+    status: verified
+    sources:
+    - kh_page
+  - note: musk
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Malika Green - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/malika-green-20-ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page labels top, middle and base notes, so layers are published.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#35b83f"
+  juice: "#1f9a2e"
+  cap: "sphere"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9c44a"
+  source: "kh_page"

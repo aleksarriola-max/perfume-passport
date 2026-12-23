@@ -1,0 +1,135 @@
+id: paris-corner-khair-pistachio-edp
+house: paris-corner
+name: Khair Pistachio
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - pc_page
+  - note: pistachio
+    display: Pistachio Gelato
+    status: verified
+    sources:
+    - pc_page
+  - note: hazelnut
+    status: verified
+    sources:
+    - pc_page
+  - note: rum
+    display: Sweet Rum
+    status: verified
+    sources:
+    - pc_page
+  - note: cardamom
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: pear
+    status: verified
+    sources:
+    - pc_page
+  - note: jasmine
+    status: verified
+    sources:
+    - pc_page
+  - note: peony
+    status: verified
+    sources:
+    - pc_page
+  - note: raspberry
+    status: verified
+    sources:
+    - pc_page
+  - note: geranium
+    status: verified
+    sources:
+    - pc_page
+  - note: peach
+    display: White Peach
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: whipped cream
+    status: verified
+    sources:
+    - pc_page
+  - note: marshmallow
+    status: verified
+    sources:
+    - pc_page
+  - note: cotton candy
+    status: verified
+    sources:
+    - pc_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - pc_page
+  - note: turkish delight
+    display: Turkish Delight Accord
+    status: verified
+    sources:
+    - pc_page
+  - note: cocoa
+    status: verified
+    sources:
+    - pc_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - pc_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Khair Pistachio - Paris Corner USA
+    url: https://us.pariscorner.com/products/khair-pistachio-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.

@@ -1,0 +1,76 @@
+id: khadlaj-amber-pure-oil
+house: khadlaj
+name: Amber Pure
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    status: verified
+    sources:
+    - kh_page
+  - note: bergamot
+    status: verified
+    sources:
+    - kh_page
+  - note: lemon
+    status: verified
+    sources:
+    - kh_page
+  - note: musk
+    status: verified
+    sources:
+    - kh_page
+  - note: amber
+    status: verified
+    sources:
+    - kh_page
+  - note: vanilla
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Amber Pure - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/amber-pure-20-ml-alcohol-free-concentrated-perfume-oils
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page names materials but its order is incomplete (a layer is generic or missing), so the notes are one unlayered list.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.

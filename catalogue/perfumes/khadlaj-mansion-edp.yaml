@@ -1,0 +1,106 @@
+id: khadlaj-mansion-edp
+house: khadlaj
+name: Mansion
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: cognac
+    status: verified
+    sources:
+    - kh_page
+  - note: raspberry
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: tonka bean
+    status: verified
+    sources:
+    - kh_page
+  - note: rose
+    status: verified
+    sources:
+    - kh_page
+  - note: violet
+    status: verified
+    sources:
+    - kh_page
+  - note: myrrh
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - kh_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - kh_page
+  - note: praline
+    status: verified
+    sources:
+    - kh_page
+  - note: caramel
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Mansion - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/mansion-eau-de-parfum-spray-for-unisex-scents-by-khadlaj-dubai-uae
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0e6"
+  juice: "#c8b830"
+  cap: "flared"
+  cap_colour: "#c9a96a"
+  accent: "#c9a96a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#a8683a"
+  source: "kh_page"

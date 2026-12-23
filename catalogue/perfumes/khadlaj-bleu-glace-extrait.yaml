@@ -1,0 +1,102 @@
+id: khadlaj-bleu-glace-extrait
+house: khadlaj
+name: Bleu Glace
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - kh_page
+  - note: lemon
+    status: verified
+    sources:
+    - kh_page
+  - note: apple
+    display: Juicy Apple
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - kh_page
+  - note: incense
+    display: Smoky Incense
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - kh_page
+  - note: sandalwood
+    display: Creamy Sandalwood
+    status: verified
+    sources:
+    - kh_page
+  - note: tonka bean
+    display: Warm Tonka
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Bleu Glace - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/bleu-glace-100-ml-extrait-de-parfum-for-men-fresh-fragrance-online-dubai-uae
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#d8e6f0"
+  juice: "#1478d8"
+  cap: "flared"
+  cap_colour: "#8f959c"
+  accent: "#b8bcc2"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f2f6fa"
+  source: "kh_page"

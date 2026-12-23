@@ -1,0 +1,73 @@
+id: paris-corner-indomitable-edp
+house: paris-corner
+name: Indomitable
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: clementine
+    status: verified
+    sources:
+    - pc_page
+  - note: orange
+    status: verified
+    sources:
+    - pc_page
+  heart:
+  - note: apple
+    status: verified
+    sources:
+    - pc_page
+  base:
+  - note: neroli
+    status: verified
+    sources:
+    - pc_page
+  - note: amber
+    status: verified
+    sources:
+    - pc_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pc_page:
+    kind: official
+    title: Indomitable - Paris Corner USA
+    url: https://us.pariscorner.com/products/indomitable-100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own US store page (us.pariscorner.com), read on 2026-12-22. Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house text gives an explicit order (opens with, at the heart, base), so the layers are house_prose, not published labels.
+- The house names neroli and amber as the settling notes; its text also says "woodsy notes" and "musk signature", generic words not kept as notes.

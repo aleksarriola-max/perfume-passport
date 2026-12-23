@@ -1,0 +1,107 @@
+id: khadlaj-oud-pour-leather-edp
+house: khadlaj
+name: Oud Pour Leather
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kh_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - kh_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - kh_page
+  - note: cumin
+    status: verified
+    sources:
+    - kh_page
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - kh_page
+  - note: saffron
+    status: verified
+    sources:
+    - kh_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - kh_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - kh_page
+  base:
+  - note: moss
+    status: verified
+    sources:
+    - kh_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - kh_page
+  - note: oud
+    status: verified
+    sources:
+    - kh_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kh_page:
+    kind: official
+    title: Oud Pour Leather - Khadlaj Perfumes
+    url: https://khadlaj-perfumes.com/products/oud-pour-leather-100ml-edp-spray-for-men-and-women
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (khadlaj-perfumes.com), read in Chrome on 2026-12-22. Launch year and perfumer are not stated on the page and no press was searched, so launch
+  year is not_verified and perfumer is not_verified.
+- The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
+- Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f3e6e0"
+  juice: "#e8b898"
+  cap: "sculpted"
+  cap_colour: "#c9a23a"
+  accent: "#c9a23a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c8784a"
+  source: "kh_page"
