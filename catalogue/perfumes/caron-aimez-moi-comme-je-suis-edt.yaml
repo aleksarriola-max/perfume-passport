@@ -1,0 +1,91 @@
+id: caron-aimez-moi-comme-je-suis-edt
+house: caron
+name: 'Aimez-Moi Comme Je Suis'
+live: true
+concentration:
+  value: 'Eau de Toilette'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'ginger'
+    status: verified
+    sources:
+    - h_page
+  - note: 'grapefruit'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'hazelnut'
+    status: verified
+    sources:
+    - h_page
+  - note: 'tonka bean'
+    display: 'Tonka'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'vanilla'
+    status: verified
+    sources:
+    - h_page
+  - note: 'vetiver'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Aimez-Moi Comme Je Suis Eau de Toilette, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/aimez-moi-comme-je-suis
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f1ece4"
+  opaque: false
+  juice: "#b3601c"
+  cap: "block"
+  cap_colour: "#b8bbbd"
+  accent: "#9fa3a6"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#8a8f93"
+  source: "h_page"

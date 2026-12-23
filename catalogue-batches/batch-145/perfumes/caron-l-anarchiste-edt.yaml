@@ -1,0 +1,70 @@
+id: caron-l-anarchiste-edt
+house: caron
+name: 'L''Anarchiste'
+live: true
+concentration:
+  value: 'Eau de Toilette'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'mint'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'orange blossom'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'musk'
+    display: 'Musks 7'
+    status: verified
+    sources:
+    - h_page
+  - note: 'guaiac wood'
+    display: 'Guaiac'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'L''Anarchiste Eau de Toilette, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/lanarchiste
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.

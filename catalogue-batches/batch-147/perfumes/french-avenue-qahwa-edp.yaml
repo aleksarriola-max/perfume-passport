@@ -1,0 +1,84 @@
+id: french-avenue-qahwa-edp
+house: french-avenue
+name: Qahwa
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    display: Cardamom
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: coffee
+    display: Roasted Coffee
+    status: verified
+    sources:
+    - fa_page
+  - note: labdanum
+    display: Labdanum Resinoid
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: dates
+    display: Date Accord
+    status: verified
+    sources:
+    - fa_page
+  - note: cedar
+    display: Cedarwood Virginia
+    status: verified
+    sources:
+    - fa_page
+  - note: benzoin
+    display: Benzoin Resinoid Siam
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Qahwa - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/qahwa
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'Generic or non-material items on the page are not stored as notes: Smoky.'
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.

@@ -1,0 +1,99 @@
+id: french-avenue-aromatix-x-xandal-extrait
+house: french-avenue
+name: Aromatix X Xandal
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: vanilla
+    display: Madagascar Vanilla / Bourbon Vanilla / Vanilla Caviar
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: chocolate
+    display: Chocolate Truffle
+    status: verified
+    sources:
+    - fa_page
+  - note: rum
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - fa_page
+  - note: caramel
+    status: verified
+    sources:
+    - fa_page
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Aromatix X Xandal - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/aromatix-x-xandal
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Madagascar vanilla, bourbon vanilla and vanilla caviar are all top-note vanilla and are merged into one vanilla entry (the display shows all three wordings); the heart 'Vanilla' and the base 'Vanilla
+  Absolute' are their own layer entries. The page's field says Extrait and the spec says Extrait De Parfum.

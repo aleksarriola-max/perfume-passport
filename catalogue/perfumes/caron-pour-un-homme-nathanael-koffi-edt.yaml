@@ -1,0 +1,93 @@
+id: caron-pour-un-homme-nathanael-koffi-edt
+house: caron
+name: 'Pour Un Homme de CARON x Nathanaël Koffi'
+live: true
+concentration:
+  value: 'Eau de Toilette'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  value: 1934
+  status: verified
+  sources:
+  - h_page
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'lavender'
+    status: verified
+    sources:
+    - h_page
+  - note: 'lavandin'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'rose'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'vanilla'
+    status: verified
+    sources:
+    - h_page
+  - note: 'amber'
+    display: 'Amber notes'
+    status: verified
+    sources:
+    - h_page
+  - note: 'musk'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Pour Un Homme de CARON x Nathanaël Koffi Eau de Toilette, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/pour-un-homme-de-caron-l-edition-limitee-par-nathanael-koffi
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- Launch year 1934 is the house's date for the original Pour Un Homme de CARON, stated on this page.
+- Limited edition of Pour Un Homme de CARON; the page gives the same note list as the main Eau de Toilette.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#6a3fa8"
+  juice: "#8fd4b8"
+  cap: "block"
+  cap_colour: "#b4b6ba"
+  accent: "#c8c8cc"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f4f4f4"
+  source: "h_page"

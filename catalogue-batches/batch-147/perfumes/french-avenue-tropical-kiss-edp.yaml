@@ -1,0 +1,98 @@
+id: french-avenue-tropical-kiss-edp
+house: french-avenue
+name: Tropical Kiss
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mango
+    display: Mango
+    status: verified
+    sources:
+    - fa_page
+  - note: chamomile
+    display: Chamomile
+    status: verified
+    sources:
+    - fa_page
+  - note: orange blossom
+    display: Orange Blossom
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - fa_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - fa_page
+  - note: coconut
+    display: Coconut
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    display: Amber
+    status: verified
+    sources:
+    - fa_page
+  - note: benzoin
+    display: Benzoin
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    display: Vanilla
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Tropical Kiss - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/tropical-kiss
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.

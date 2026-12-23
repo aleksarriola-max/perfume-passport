@@ -1,0 +1,134 @@
+id: lorenzo-villoresi-uomo-edt
+house: lorenzo-villoresi
+name: Uomo
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - lv_page
+  - note: petitgrain
+    status: verified
+    sources:
+    - lv_page
+  - note: laurel leaf
+    display: Laurel
+    status: verified
+    sources:
+    - lv_page
+  - note: lemon
+    status: verified
+    sources:
+    - lv_page
+  - note: orange
+    status: verified
+    sources:
+    - lv_page
+  - note: coriander
+    status: verified
+    sources:
+    - lv_page
+  - note: lavender
+    status: verified
+    sources:
+    - lv_page
+  - note: elemi
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - lv_page
+  - note: sage
+    status: verified
+    sources:
+    - lv_page
+  - note: juniper
+    status: verified
+    sources:
+    - lv_page
+  - note: clove
+    status: verified
+    sources:
+    - lv_page
+  - note: pepper
+    status: verified
+    sources:
+    - lv_page
+  - note: thyme
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - lv_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - lv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - lv_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - lv_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - lv_page
+  - note: rosemary
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Uomo Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/uomo-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.

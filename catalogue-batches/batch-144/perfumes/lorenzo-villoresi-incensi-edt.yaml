@@ -1,0 +1,123 @@
+id: lorenzo-villoresi-incensi-edt
+house: lorenzo-villoresi
+name: Incensi
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: elemi
+    status: verified
+    sources:
+    - lv_page
+  - note: galbanum
+    status: verified
+    sources:
+    - lv_page
+  - note: apple
+    status: verified
+    sources:
+    - lv_page
+  - note: lemon
+    status: verified
+    sources:
+    - lv_page
+  - note: bergamot
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: cinnamon
+    status: verified
+    sources:
+    - lv_page
+  - note: labdanum
+    status: verified
+    sources:
+    - lv_page
+  - note: juniper
+    status: verified
+    sources:
+    - lv_page
+  - note: mimosa
+    status: verified
+    sources:
+    - lv_page
+  - note: pepper
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - lv_page
+  - note: incense
+    status: verified
+    sources:
+    - lv_page
+  - note: myrrh
+    status: verified
+    sources:
+    - lv_page
+  - note: styrax
+    display: Styrax
+    status: verified
+    sources:
+    - lv_page
+  - note: tolu balsam
+    display: Tolu
+    status: verified
+    sources:
+    - lv_page
+  - note: opoponax
+    status: verified
+    sources:
+    - lv_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Incensi Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/incensi-100-ml-spray
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- The page labels the layers in Italian (note di testa, di cuore, di fondo). 'Green notes' left out. Storax in the description is the same material as styrax.

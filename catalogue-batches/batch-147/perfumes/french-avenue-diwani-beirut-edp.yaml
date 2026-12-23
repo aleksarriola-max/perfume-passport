@@ -1,0 +1,78 @@
+id: french-avenue-diwani-beirut-edp
+house: french-avenue
+name: Diwani Beirut
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    display: Jasmine
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: sandalwood
+    display: Sandalwood
+    status: verified
+    sources:
+    - fa_page
+  - note: benzoin
+    display: Benzoin
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Diwani Beirut - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/diwani-beirut
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page labels only heart and base notes (no top list), so only those two layers are published.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.

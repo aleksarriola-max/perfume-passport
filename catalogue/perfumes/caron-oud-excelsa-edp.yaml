@@ -1,0 +1,90 @@
+id: caron-oud-excelsa-edp
+house: caron
+name: 'Oud Excelsa'
+live: true
+concentration:
+  value: 'Eau de Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'cardamom'
+    status: verified
+    sources:
+    - h_page
+  - note: 'coffee'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'oud'
+    status: verified
+    sources:
+    - h_page
+  - note: 'rose'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'birch'
+    status: verified
+    sources:
+    - h_page
+  - note: 'papyrus'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Oud Excelsa Eau de Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/oud-excelsa
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#efe9d2"
+  opaque: false
+  juice: "#efe3a8"
+  cap: "dome"
+  cap_colour: "#8a7a4a"
+  accent: "#c9b27a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e8e2d4"
+  source: "h_page"

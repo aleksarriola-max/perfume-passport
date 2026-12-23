@@ -1,0 +1,125 @@
+id: french-avenue-vulcan-feu-edp
+house: french-avenue
+name: Vulcan Feu
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ginger
+    status: verified
+    sources:
+    - fa_page
+  - note: mango
+    display: Mango
+    status: verified
+    sources:
+    - fa_page
+  - note: lemon
+    display: Lemon
+    status: verified
+    sources:
+    - fa_page
+  - note: rhubarb
+    display: Rhubarb
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: jasmine
+    display: Jasmine
+    status: verified
+    sources:
+    - fa_page
+  - note: violet
+    display: Violet
+    status: verified
+    sources:
+    - fa_page
+  - note: praline
+    display: Praline
+    status: verified
+    sources:
+    - fa_page
+  - note: pink pepper
+    display: Pink Pepper
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: ambergris
+    display: Ambergris Scented
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - fa_page
+  - note: moss
+    display: Moss
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Vulcan Feu - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/vulcan-feu
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#5cc8d2"
+  opaque: true
+  cap: "block"
+  cap_colour: "#3fa6b0"
+  accent: "#e6c59a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e6c59a"
+  source: "fa_page"

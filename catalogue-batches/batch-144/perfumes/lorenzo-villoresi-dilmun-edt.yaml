@@ -1,0 +1,112 @@
+id: lorenzo-villoresi-dilmun-edt
+house: lorenzo-villoresi
+name: Dilmun
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - lv_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - lv_page
+  - note: neroli
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: petitgrain
+    status: verified
+    sources:
+    - lv_page
+  - note: neroli
+    status: verified
+    sources:
+    - lv_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - lv_page
+  - note: laurel leaf
+    display: Laurel
+    status: verified
+    sources:
+    - lv_page
+  - note: opoponax
+    status: verified
+    sources:
+    - lv_page
+  - note: incense
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: elemi
+    status: verified
+    sources:
+    - lv_page
+  - note: vanilla
+    status: verified
+    sources:
+    - lv_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - lv_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Dilmun Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/dilmun-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Generic entries (citrus, green leaves, floral extracts) left out.

@@ -1,0 +1,99 @@
+id: french-avenue-sultry-woods-edp
+house: french-avenue
+name: Sultry Woods
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - fa_page
+  - note: geranium
+    display: Geranium
+    status: verified
+    sources:
+    - fa_page
+  - note: cardamom
+    display: Cardamom
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: cypriol
+    display: Cypriol Oil or Nagarmotha
+    status: verified
+    sources:
+    - fa_page
+  - note: osmanthus
+    display: Osmanthus
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    display: Amber
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: leather
+    display: Leather
+    status: verified
+    sources:
+    - fa_page
+  - note: vetiver
+    display: Vetiver
+    status: verified
+    sources:
+    - fa_page
+  - note: elemi
+    display: Elemi
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Sultry Woods - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/sultry-woods
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The labelled pyramid has 9 notes and is kept (D-011). The house description names bergamot, lavender, cedar and praline, which are not in the pyramid, so they are excluded here. 'Cypriol Oil or Nagarmotha' is stored as cypriol (the page gives the two names as one material); a reviewer may check.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.

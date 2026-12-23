@@ -1,0 +1,112 @@
+id: french-avenue-grecia-extrait
+house: french-avenue
+name: Grecia
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: milk
+    display: Lait
+    status: verified
+    sources:
+    - fa_page
+  - note: ambrette
+    display: Ambrette
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: tuberose
+    display: Turberose
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - fa_page
+  - note: incense
+    display: Encens
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    display: Vanille
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    display: Musc
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Fève de Tonka
+    status: verified
+    sources:
+    - fa_page
+  - note: cocoa
+    display: Cacao
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Grecia - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/grecia
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- House spells some notes in French (lait, encens, vanille, musc, fève de tonka); mapped to the English notes with the house wording in display. 'Turberose' on the page list is read as tuberose (the house
+  description says Tuberose).
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#eeeeec"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d9a888"
+  accent: "#d9a888"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9b96a"
+  source: "fa_page"

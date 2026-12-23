@@ -1,0 +1,64 @@
+id: caron-musc-oli-edt
+house: caron
+name: 'Musc Oli'
+live: false
+concentration:
+  value: 'Eau de Toilette'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: 'javanol'
+    status: verified
+    sources:
+    - h_page
+  - note: 'cashmeran'
+    status: verified
+    sources:
+    - h_page
+  - note: 'musk'
+    display: 'Multifaceted musk melody'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Musc Oli Eau de Toilette, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/musc-oli
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes. The page lists fewer than 4 labelled notes, so the list is unlayered (D-011).
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+- 'Draft, fewer than 4 house-named notes (generic wording such as amber woody notes and floral notes is not a note).'

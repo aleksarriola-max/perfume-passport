@@ -1,0 +1,86 @@
+id: caron-rose-ivoire-edp
+house: caron
+name: 'Rose Ivoire de Caron'
+live: true
+concentration:
+  value: 'Eau de Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'pink berries'
+    status: verified
+    sources:
+    - h_page
+  - note: 'ambrette'
+    display: 'Ambrette seeds'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'rose'
+    status: verified
+    sources:
+    - h_page
+  - note: 'iris'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'musk'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Rose Ivoire de Caron Eau de Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/rose-ivoire
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#e8e2cc"
+  juice: "#f2cfc4"
+  cap: "cylinder"
+  cap_colour: "#4a4332"
+  accent: "#c9b98a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e6e4e0"
+  source: "h_page"

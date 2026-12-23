@@ -1,0 +1,78 @@
+id: caron-infini-edp
+house: caron
+name: 'Infini'
+live: true
+concentration:
+  value: 'Eau de Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'pear'
+    status: verified
+    sources:
+    - h_page
+  - note: 'blackcurrant'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'jasmine'
+    status: verified
+    sources:
+    - h_page
+  - note: 'orange'
+    display: 'Sweet orange'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'benzoin'
+    status: verified
+    sources:
+    - h_page
+  - note: 'sandalwood'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Infini Eau de Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/infini
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.

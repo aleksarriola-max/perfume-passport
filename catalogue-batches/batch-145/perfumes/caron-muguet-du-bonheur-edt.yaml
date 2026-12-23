@@ -1,0 +1,77 @@
+id: caron-muguet-du-bonheur-edt
+house: caron
+name: 'Muguet du Bonheur'
+live: true
+concentration:
+  value: 'Eau de Toilette'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'pear'
+    status: verified
+    sources:
+    - h_page
+  - note: 'melon'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'rose'
+    status: verified
+    sources:
+    - h_page
+  - note: 'lily of the valley'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'patchouli'
+    status: verified
+    sources:
+    - h_page
+  - note: 'moss'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Muguet du Bonheur Eau de Toilette, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/muguet-du-bonheur
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.

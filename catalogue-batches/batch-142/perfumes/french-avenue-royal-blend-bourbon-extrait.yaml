@@ -1,0 +1,88 @@
+id: french-avenue-royal-blend-bourbon-extrait
+house: french-avenue
+name: Royal Blend Bourbon
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cinnamon
+    display: Cinnamon Bark LMR
+    status: verified
+    sources:
+    - fa_page
+  - note: peppermint
+    display: Peppermint
+    status: verified
+    sources:
+    - fa_page
+  - note: basil
+    display: Basil Oil
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: bourbon
+    display: Bourbon
+    status: verified
+    sources:
+    - fa_page
+  - note: lavender
+    display: Lavender Oil LMR
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: oak
+    display: Oakwood CO2 LMR
+    status: verified
+    sources:
+    - fa_page
+  - note: peru balsam
+    display: Peru Balsam Oil LMR
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - smoky
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Royal Blend Bourbon - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/royal-blend-bourbon
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.

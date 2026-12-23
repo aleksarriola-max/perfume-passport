@@ -1,0 +1,64 @@
+id: orto-parisi-terroni-parfum
+house: orto-parisi
+name: Terroni
+live: false
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - h
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Terroni Parfum 50 ml - Orto Parisi (official store)
+    url: https://ortoparisi.com/products/terroni
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: fewer than 4 verified notes (0) or other ship-rule gap.'
+- The house page names no notes; it describes the idea and the bottle cap. No note is recorded and none is taken from reviews or retailers.
+- Concentration Parfum (the house's own label) and launch year 2017 ('Released in 2017') are from the house page. No perfumer is named by the house and none was looked up elsewhere.
+- Family, season, occasion and tags are placeholders chosen without any house-named note; overwrite them.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#e8eef0"
+  juice: "#7a1020"
+  cap: "cylinder"
+  cap_colour: "#2a2826"
+  label: "band"
+  label_size: "small"
+  label_colour: "#d9c79c"
+  source: "h"

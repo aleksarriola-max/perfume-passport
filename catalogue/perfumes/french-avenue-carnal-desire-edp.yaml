@@ -1,0 +1,96 @@
+id: french-avenue-carnal-desire-edp
+house: french-avenue
+name: Carnal Desire
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    display: Raspberry
+    status: verified
+    sources:
+    - fa_page
+  - note: cinnamon
+    display: Cinnamon
+    status: verified
+    sources:
+    - fa_page
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - fa_page
+  - note: osmanthus
+    display: Osmanthus
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: cocoa
+    display: Cocoa Absolute
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Carnal Desire - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/carnal-desire
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The labelled pyramid has 6 notes and is kept (D-011). The house description also names cedarwood, leather, patchouli, oud and vanilla, which are not placed in the pyramid, so they are excluded here.
+- Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#c8281e"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#e8c88a"
+  accent: "#e8c88a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#e6d29a"
+  source: "fa_page"

@@ -1,0 +1,68 @@
+id: caron-yatagan-edt
+house: caron
+name: 'Yatagan'
+live: true
+concentration:
+  value: 'Eau de Toilette'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'cypress'
+    status: verified
+    sources:
+    - h_page
+  - note: 'absinthe'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'incense'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'patchouli'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Yatagan Eau de Toilette, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/yatagan
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.

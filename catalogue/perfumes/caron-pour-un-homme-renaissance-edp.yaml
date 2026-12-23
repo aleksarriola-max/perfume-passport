@@ -1,0 +1,96 @@
+id: caron-pour-un-homme-renaissance-edp
+house: caron
+name: 'Pour Un Homme Renaissance'
+live: true
+concentration:
+  value: 'Eau de Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'clary sage'
+    display: 'Enriched French clary sage oil Orpur®'
+    status: verified
+    sources:
+    - h_page
+  - note: 'lavender'
+    display: 'French lavender oil Orpur®'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'oak'
+    display: 'Oak wood accord'
+    status: verified
+    sources:
+    - h_page
+  - note: 'ambrofix'
+    display: 'Ambrofix™'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'barley'
+    display: 'Roasted barley extract Orpur®'
+    status: verified
+    sources:
+    - h_page
+  - note: 'fir balsam'
+    display: 'Fir balsam resinoid'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Pour Un Homme Renaissance Eau de Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/pour-un-homme-renaissance
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+- The page says it keeps the signature of the original 1934 composition, but it is a new Eau de Parfum, so no launch year is claimed (D-014).
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#c9d0c6"
+  opaque: false
+  juice: "#6f7d6a"
+  cap: "block"
+  cap_colour: "#1c1c1c"
+  accent: "#2a2a2a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8eae4"
+  source: "h_page"

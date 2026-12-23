@@ -1,0 +1,84 @@
+id: lorenzo-villoresi-donna-edt
+house: lorenzo-villoresi
+name: Donna
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Rosa Centifolia and Rosa Damascena
+    status: verified
+    sources:
+    - lv_page
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - lv_page
+  - note: iris
+    display: Florentine Iris
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine
+    display: Jasmine
+    status: verified
+    sources:
+    - lv_page
+  - note: narcissus
+    display: Mountain Narcissus
+    status: verified
+    sources:
+    - lv_page
+  - note: violet leaf
+    display: Violet leaves
+    status: verified
+    sources:
+    - lv_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Donna Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/donna-100-ml-spray
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- No labelled pyramid on the page; notes come from the description. 'Oriental woods' is generic. Rosa centifolia and Rosa damascena are merged into one rose entry.

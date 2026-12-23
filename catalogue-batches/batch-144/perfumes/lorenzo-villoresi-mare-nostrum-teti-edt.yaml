@@ -1,0 +1,95 @@
+id: lorenzo-villoresi-mare-nostrum-teti-edt
+house: lorenzo-villoresi
+name: Mare Nostrum TETI
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach
+    status: verified
+    sources:
+    - lv_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - lv_page
+  - note: raspberry
+    status: verified
+    sources:
+    - lv_page
+  - note: blackberry
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: magnolia
+    status: verified
+    sources:
+    - lv_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: peach
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - lv_page
+  - note: mimosa
+    status: verified
+    sources:
+    - lv_page
+  - note: orange blossom
+    display: Orange blossoms
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Mare Nostrum TETI Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/mare-nostrum-teti-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Generic entries (floral-fruity, soft citrus, green nuances, white flowers) left out. The heart also lists 'currants', which is not clearly blackcurrant, so it is left out; the description also names tangerines.

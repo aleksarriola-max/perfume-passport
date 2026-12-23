@@ -1,0 +1,110 @@
+id: french-avenue-sweet-paradise-edp
+house: french-avenue
+name: Sweet Paradise
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ambrette
+    display: Ambrette Musk
+    status: verified
+    sources:
+    - fa_page
+  - note: mandarin
+    display: Mandarin
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - fa_page
+  - note: peach
+    display: Peach
+    status: verified
+    sources:
+    - fa_page
+  - note: peony
+    display: Peony
+    status: verified
+    sources:
+    - fa_page
+  - note: rose
+    display: Rose
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: tonka bean
+    display: Tonka Bean
+    status: verified
+    sources:
+    - fa_page
+  - note: heliotrope
+    display: Heliotrope
+    status: verified
+    sources:
+    - fa_page
+  - note: barley
+    display: Barley Accord
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Sweet Paradise - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/sweet-paradise
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f1c9b6"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#f1c9b6"
+  accent: "#d9b36a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b36a"
+  source: "fa_page"

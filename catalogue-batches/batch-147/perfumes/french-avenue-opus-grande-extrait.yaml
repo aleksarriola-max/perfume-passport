@@ -1,0 +1,103 @@
+id: french-avenue-opus-grande-extrait
+house: french-avenue
+name: Opus Grande
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - fa_page
+  - note: lychee
+    display: Lychee
+    status: verified
+    sources:
+    - fa_page
+  - note: mandarin
+    display: Mandarine
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: jasmine
+    display: Jasmine
+    status: verified
+    sources:
+    - fa_page
+  - note: water lily
+    display: Water Lily
+    status: verified
+    sources:
+    - fa_page
+  - note: peony
+    display: Peony
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: patchouli
+    display: Patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: moss
+    display: Moss
+    status: verified
+    sources:
+    - fa_page
+  - note: praline
+    display: Praline
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    display: Musk
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Opus Grande - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/opus-grande
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page's CONCENTRATION field and specification line say Extrait; this passport follows that field, not the browser title.

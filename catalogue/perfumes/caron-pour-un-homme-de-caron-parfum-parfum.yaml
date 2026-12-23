@@ -1,0 +1,94 @@
+id: caron-pour-un-homme-de-caron-parfum-parfum
+house: caron
+name: 'Pour Un Homme de CARON'
+live: true
+concentration:
+  value: 'Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  value: 1934
+  status: verified
+  sources:
+  - h_page
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'lavender'
+    status: verified
+    sources:
+    - h_page
+  - note: 'lavandin'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'rose'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'vanilla'
+    status: verified
+    sources:
+    - h_page
+  - note: 'amber'
+    display: 'Amber notes'
+    status: verified
+    sources:
+    - h_page
+  - note: 'musk'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - formal
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Pour Un Homme de CARON Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/pour-un-homme-de-caron-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- Launch year 1934 is the house's date for the original Pour Un Homme de CARON, stated on this page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#cfd8d2"
+  opaque: false
+  juice: "#1f8a5a"
+  cap: "block"
+  cap_colour: "#161616"
+  accent: "#2a2a2a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#2b2b2b"
+  source: "h_page"

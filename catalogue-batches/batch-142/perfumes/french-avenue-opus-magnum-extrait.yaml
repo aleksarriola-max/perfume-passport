@@ -1,0 +1,108 @@
+id: french-avenue-opus-magnum-extrait
+house: french-avenue
+name: Opus Magnum
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: incense
+    display: Incense
+    status: verified
+    sources:
+    - fa_page
+  - note: basil
+    display: Basil
+    status: verified
+    sources:
+    - fa_page
+  - note: cardamom
+    display: Cardamon
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: lavender
+    display: Lavender
+    status: verified
+    sources:
+    - fa_page
+  - note: tobacco
+    display: Tobacco
+    status: verified
+    sources:
+    - fa_page
+  - note: fenugreek
+    display: Fenugreek
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    display: Amber Dry
+    status: verified
+    sources:
+    - fa_page
+  - note: oud
+    display: Oud
+    status: verified
+    sources:
+    - fa_page
+  - note: peru balsam
+    display: Peru Balsam
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka Bean
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Opus Magnum - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/opus-magnum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.

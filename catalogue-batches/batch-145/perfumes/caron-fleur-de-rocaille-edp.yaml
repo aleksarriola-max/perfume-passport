@@ -1,0 +1,76 @@
+id: caron-fleur-de-rocaille-edp
+house: caron
+name: 'Fleur de Rocaille'
+live: true
+concentration:
+  value: 'Eau de Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'gardenia'
+    status: verified
+    sources:
+    - h_page
+  - note: 'orange blossom'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'rose'
+    status: verified
+    sources:
+    - h_page
+  - note: 'lily of the valley'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'cedar'
+    status: verified
+    sources:
+    - h_page
+  - note: 'sandalwood'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Fleur de Rocaille Eau de Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/fleur-de-rocaille
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.

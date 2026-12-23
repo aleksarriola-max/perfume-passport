@@ -1,0 +1,78 @@
+id: caron-rose-croquante-edt
+house: caron
+name: 'Rose Croquante'
+live: true
+concentration:
+  value: 'Eau de Toilette'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'cucumber'
+    status: verified
+    sources:
+    - h_page
+  - note: 'bergamot'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'rose'
+    display: 'Turkish rose'
+    status: verified
+    sources:
+    - h_page
+  - note: 'jasmine'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'musk'
+    status: verified
+    sources:
+    - h_page
+  - note: 'cedar'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Rose Croquante Eau de Toilette, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/rose-croquante-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.

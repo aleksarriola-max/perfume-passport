@@ -1,0 +1,90 @@
+id: french-avenue-amber-empire-extrait
+house: french-avenue
+name: Amber Empire
+live: false
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: cashmere wood
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    status: verified
+    sources:
+    - fa_page
+  - note: sugar
+    display: Cane Sugar
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - fa_page
+  - note: labdanum
+    status: verified
+    sources:
+    - fa_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Amber Empire - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/amber-empire
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes come from the house's own product page on frenchavenue.com. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'DRAFT: the page''s CONCENTRATION field is blank (''-''); only the browser title says ''Unisex Extrait De Parfum'', so the concentration is read from that title and a reviewer should confirm it. No labelled
+  pyramid; order from the house description, so layers are house_prose. ''Oriental accords'' and ''liquorous sweetness'' are generic and not used; ''vanilla wood'' is in the description but in the vocabulary
+  it would sit with the top, so it is left out of the list because the description does not make clear whether it is a note or a texture word.'

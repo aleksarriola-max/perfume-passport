@@ -1,0 +1,96 @@
+id: french-avenue-thunder-edp
+house: french-avenue
+name: Thunder
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - fa_page
+  - note: elemi
+    status: verified
+    sources:
+    - fa_page
+  - note: lavender
+    status: verified
+    sources:
+    - fa_page
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: iris
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    display: Vanilla Milk
+    status: verified
+    sources:
+    - fa_page
+  - note: geranium
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - fa_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Thunder - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/thunder
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- '''Vanilla Milk'' is read as vanilla and shown as the house spells it.'

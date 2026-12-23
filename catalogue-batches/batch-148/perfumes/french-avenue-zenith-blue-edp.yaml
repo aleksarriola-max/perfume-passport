@@ -1,0 +1,85 @@
+id: french-avenue-zenith-blue-edp
+house: french-avenue
+name: Zenith Blue
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: elemi
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - fa_page
+  - note: pepper
+    status: verified
+    sources:
+    - fa_page
+  - note: lavender
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: vetiver
+    status: verified
+    sources:
+    - fa_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Zenith Blue - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/zenith-blue
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

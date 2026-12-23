@@ -1,0 +1,110 @@
+id: lorenzo-villoresi-sandalo-edt
+house: lorenzo-villoresi
+name: Sandalo
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rosewood
+    status: verified
+    sources:
+    - lv_page
+  - note: lavender
+    status: verified
+    sources:
+    - lv_page
+  - note: petitgrain
+    status: verified
+    sources:
+    - lv_page
+  - note: orange
+    status: verified
+    sources:
+    - lv_page
+  - note: lemon
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: labdanum
+    status: verified
+    sources:
+    - lv_page
+  - note: rose
+    display: Bulgarian rose
+    status: verified
+    sources:
+    - lv_page
+  - note: neroli
+    status: verified
+    sources:
+    - lv_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - lv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - lv_page
+  - note: amber
+    status: verified
+    sources:
+    - lv_page
+  - note: opoponax
+    status: verified
+    sources:
+    - lv_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Sandalo Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/sandalo-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- The description also names guaiacwood; it is not in the labelled pyramid, so it is recorded here only.

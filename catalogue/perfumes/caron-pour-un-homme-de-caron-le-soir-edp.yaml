@@ -1,0 +1,90 @@
+id: caron-pour-un-homme-de-caron-le-soir-edp
+house: caron
+name: 'Pour Un Homme de CARON Le Soir'
+live: true
+concentration:
+  value: 'Eau de Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'lavender'
+    status: verified
+    sources:
+    - h_page
+  - note: 'cypress'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'iris'
+    status: verified
+    sources:
+    - h_page
+  - note: 'violet'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'oak'
+    display: 'Oakwood'
+    status: verified
+    sources:
+    - h_page
+  - note: 'vanilla'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Pour Un Homme de CARON Le Soir Eau de Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/pour-un-homme-de-caron-le-soir
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1e1e1e"
+  opaque: true
+  cap: "block"
+  cap_colour: "#161616"
+  accent: "#3a3a3a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#2b2b2b"
+  source: "h_page"

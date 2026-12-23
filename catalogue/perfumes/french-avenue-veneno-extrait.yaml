@@ -1,0 +1,98 @@
+id: french-avenue-veneno-extrait
+house: french-avenue
+name: Veneno
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    display: Apple
+    status: verified
+    sources:
+    - fa_page
+  - note: cinnamon
+    display: Cinnamon
+    status: verified
+    sources:
+    - fa_page
+  - note: smoke
+    display: Smoke
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: tobacco
+    display: Tobacco
+    status: verified
+    sources:
+    - fa_page
+  - note: moss
+    display: Moss
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: orcanox
+    display: Orcanox
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - smoky
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Veneno - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/veneno
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#15151a"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#15151a"
+  accent: "#e6c59a"
+  label: "none"
+  source: "fa_page"

@@ -1,0 +1,78 @@
+id: al-rehab-tobacco-signature-perfume-oil
+house: al-rehab
+name: Tobacco Signature
+live: false
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: tobacco
+    display: Tobacco Leaves
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Tobacco Signature - Alrehab Perfumes
+    url: https://www.alrehab.com/product/tobacco-signature/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (alrehab.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- Only 3 named notes (cardamom, tobacco leaves, vanilla), so this is a draft. The house labels it an essential oil; stored as Perfume Oil.
+- 'Draft: fewer than 4 verified notes.'
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2efe8"
+  juice: "#efe3a8"
+  cap: "cylinder"
+  cap_colour: "#b9bcc0"
+  accent: "#8d9094"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#6e1018"
+  source: "rehab_page"

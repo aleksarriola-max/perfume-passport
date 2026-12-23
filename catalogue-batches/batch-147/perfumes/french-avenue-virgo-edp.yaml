@@ -1,0 +1,102 @@
+id: french-avenue-virgo-edp
+house: french-avenue
+name: Virgo
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: ginger
+    display: Ginger
+    status: verified
+    sources:
+    - fa_page
+  - note: passion fruit
+    display: Passion Fruit
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: osmanthus
+    display: Osmanthus
+    status: verified
+    sources:
+    - fa_page
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    display: Jasmine
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: papyrus
+    display: Papyrus
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    display: Patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: cistus
+    display: Cistus Labdanum
+    status: verified
+    sources:
+    - fa_page
+  - note: vetiver
+    display: Vetiver
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Virgo - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/virgo
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.

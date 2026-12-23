@@ -1,0 +1,89 @@
+id: caron-montaigne-parfum
+house: caron
+name: 'Montaigne'
+live: true
+concentration:
+  value: 'Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'jasmine'
+    status: verified
+    sources:
+    - h_page
+  - note: 'orange'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'mimosa'
+    status: verified
+    sources:
+    - h_page
+  - note: 'cassie'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'vanilla'
+    status: verified
+    sources:
+    - h_page
+  - note: 'benzoin'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Montaigne Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/montaigne
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#e8e2cc"
+  juice: "#e8a830"
+  cap: "cylinder"
+  cap_colour: "#4a4332"
+  accent: "#c9b98a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e6e4e0"
+  source: "h_page"

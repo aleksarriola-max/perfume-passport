@@ -1,0 +1,63 @@
+id: al-rehab-avenue-perfume-oil
+house: al-rehab
+name: Avenue
+live: false
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Avenue Perfume Oil 3 ml - Alrehab Perfumes
+    url: https://www.alrehab.com/product/avenue-3-ml/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (alrehab.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- Only 3 named notes (mandarin, lemon, sweet orange), no order given, so this is a draft. The page is titled 'Avenue Perfume Oil'. The house also lists a 6 ml Avenue oil that was not checked separately.
+- 'Draft: fewer than 4 verified notes.'

@@ -1,0 +1,94 @@
+id: french-avenue-sultan-the-founder-edp
+house: french-avenue
+name: Sultan The Founder
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: oud
+    display: Oud
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    display: Singapore Patchouli
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: amber
+    display: Amber
+    status: verified
+    sources:
+    - fa_page
+  - note: cashmere wood
+    display: Cashmere Wood
+    status: verified
+    sources:
+    - fa_page
+  - note: oakmoss
+    display: Oakmoss Accord
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    display: Dry Amber
+    status: verified
+    sources:
+    - fa_page
+  - note: labdanum
+    display: Labdanum
+    status: verified
+    sources:
+    - fa_page
+  - note: civet
+    display: Civet
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Sultan The Founder - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/sultan-the-founder
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'Generic or non-material items on the page are not stored as notes: Oriental accord.'
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.

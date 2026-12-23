@@ -1,0 +1,104 @@
+id: french-avenue-aries-edp
+house: french-avenue
+name: Aries
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pomegranate
+    display: Pomegranate
+    status: verified
+    sources:
+    - fa_page
+  - note: mandarin
+    display: Mandarin
+    status: verified
+    sources:
+    - fa_page
+  - note: rose
+    display: Rose
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: peony
+    display: Peony
+    status: verified
+    sources:
+    - fa_page
+  - note: blackcurrant
+    display: Blackcurrant
+    status: verified
+    sources:
+    - fa_page
+  - note: cashmere wood
+    display: Cashmere Wood
+    status: verified
+    sources:
+    - fa_page
+  - note: apple
+    display: Apple
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: musk
+    display: Musk
+    status: verified
+    sources:
+    - fa_page
+  - note: raspberry
+    display: Raspberry
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    display: Mineral Amber
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Aries - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/aries
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page spells 'Pomegrenate'; stored as pomegranate.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.

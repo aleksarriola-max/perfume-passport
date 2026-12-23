@@ -1,0 +1,100 @@
+id: french-avenue-amber-saffron-extrait
+house: french-avenue
+name: Amber Saffron
+live: false
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: mint
+    status: verified
+    sources:
+    - fa_page
+  - note: saffron
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: carnation
+    status: verified
+    sources:
+    - fa_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fa_page
+  - note: rose
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    status: verified
+    sources:
+    - fa_page
+  - note: oud
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Amber Saffron - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/amber-saffron
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes come from the house's own product page on frenchavenue.com. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'DRAFT: the page''s CONCENTRATION field is blank (''-''); only the browser title says ''Extrait De Parfum For Men'', so the concentration is read from that title and a reviewer should confirm it. The
+  page gives no labelled pyramid; the order top, heart, base comes from the house description (''opens with'', ''the heart reveals'', ''the base is''), so layers are house_prose. Generic words (citrus,
+  fruity, green notes, balsamic, woody notes) are not used.'

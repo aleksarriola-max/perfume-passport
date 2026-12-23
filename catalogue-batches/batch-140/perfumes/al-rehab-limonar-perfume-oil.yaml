@@ -1,0 +1,123 @@
+id: al-rehab-limonar-perfume-oil
+house: al-rehab
+name: Limonar
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: timut pepper
+    display: Timur Pepper
+    status: verified
+    sources:
+    - rehab_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - rehab_page
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: pear
+    status: verified
+    sources:
+    - rehab_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: petitgrain
+    status: verified
+    sources:
+    - rehab_page
+  - note: pepper
+    status: verified
+    sources:
+    - rehab_page
+  - note: ginger
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - rehab_page
+  - note: jasmine
+    status: verified
+    sources:
+    - rehab_page
+  - note: juniper
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: labdanum
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Limonar - Alrehab Perfumes
+    url: https://www.alrehab.com/product/limonar-2/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (alrehab.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house calls it an aromatic chypre concentrated perfume oil for men; concentration stored as Perfume Oil. Timur Pepper is mapped to the existing timut pepper note. The house's separate Limonar spray
+  page is not part of this passport.

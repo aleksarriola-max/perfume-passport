@@ -1,0 +1,71 @@
+id: al-rehab-choco-musk-marshmallow-perfume-oil
+house: al-rehab
+name: Choco Musk Marshmallow
+live: false
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: chocolate
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Choco Musk Marshmallow Perfume Oil - Alrehab Perfumes
+    url: https://www.alrehab.com/product/choco-musk-marshmallow/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (alrehab.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- Only 2 named notes (chocolate, vanilla), so this is a draft. The page text calls it a perfume oil (6 ml). Marshmallow is in the name but the text does not list it as a note.
+- 'Draft: fewer than 4 verified notes.'
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2efe8"
+  juice: "#ecdca0"
+  cap: "cylinder"
+  cap_colour: "#b9bcc0"
+  accent: "#8d9094"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d9b8b8"
+  source: "rehab_page"

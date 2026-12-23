@@ -1,0 +1,95 @@
+id: french-avenue-royal-blend-vintage-extrait
+house: french-avenue
+name: Royal Blend Vintage
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: davana
+    display: Davana
+    status: verified
+    sources:
+    - fa_page
+  - note: plum
+    display: Plum
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: immortelle
+    display: Immortelle
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    display: Vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: tolu balsam
+    display: Tolu Balsam
+    status: verified
+    sources:
+    - fa_page
+  - note: tobacco
+    display: Tobacco
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Royal Blend Vintage - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/royal-blend-vintage
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#ecebf0"
+  juice: "#e6a21c"
+  cap: "sculpted"
+  cap_colour: "#e2dfe8"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f0cfa0"
+  source: "fa_page"

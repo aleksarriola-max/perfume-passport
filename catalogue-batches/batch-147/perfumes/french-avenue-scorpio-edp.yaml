@@ -1,0 +1,102 @@
+id: french-avenue-scorpio-edp
+house: french-avenue
+name: Scorpio
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Pepper
+    status: verified
+    sources:
+    - fa_page
+  - note: neroli
+    display: Neroli
+    status: verified
+    sources:
+    - fa_page
+  - note: lemon
+    display: Lemon
+    status: verified
+    sources:
+    - fa_page
+  - note: davana
+    display: Davana
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: rum
+    display: Rhum
+    status: verified
+    sources:
+    - fa_page
+  - note: vetiver
+    display: Vetiver
+    status: verified
+    sources:
+    - fa_page
+  - note: clary sage
+    display: Clary Sage
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    display: Vanilla Bean
+    status: verified
+    sources:
+    - fa_page
+  - note: tobacco
+    display: Tobacco
+    status: verified
+    sources:
+    - fa_page
+  - note: styrax
+    display: Styrax
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Scorpio - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/scorpio
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.

@@ -1,0 +1,89 @@
+id: caron-nocturnes-edp
+house: caron
+name: 'Nocturnes'
+live: true
+concentration:
+  value: 'Eau de Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'neroli'
+    status: verified
+    sources:
+    - h_page
+  - note: 'rose'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'tuberose'
+    status: verified
+    sources:
+    - h_page
+  - note: 'jasmine'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'sandalwood'
+    status: verified
+    sources:
+    - h_page
+  - note: 'vetiver'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Nocturnes Eau de Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/nocturnes
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f1f0e8"
+  juice: "#e4e08c"
+  cap: "tall-cylinder"
+  cap_colour: "#4a4332"
+  accent: "#c9b98a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#dcdcdc"
+  source: "h_page"

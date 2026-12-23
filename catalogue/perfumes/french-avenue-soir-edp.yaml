@@ -1,0 +1,110 @@
+id: french-avenue-soir-edp
+house: french-avenue
+name: Soir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarin
+    status: verified
+    sources:
+    - fa_page
+  - note: lavender
+    display: Lavender
+    status: verified
+    sources:
+    - fa_page
+  - note: pepper
+    display: Pepper
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    display: Vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: sandalwood
+    display: Sandalwood
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    display: Amber
+    status: verified
+    sources:
+    - fa_page
+  - note: labdanum
+    display: Labdanum
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    display: Patchouli
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Soir - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/soir
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f4d9a0"
+  juice: "#e3a21c"
+  cap: "block"
+  cap_colour: "#e3c88e"
+  accent: "#e3c88e"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e3c88e"
+  source: "fa_page"

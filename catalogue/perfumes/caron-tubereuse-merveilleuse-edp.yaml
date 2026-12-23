@@ -1,0 +1,90 @@
+id: caron-tubereuse-merveilleuse-edp
+house: caron
+name: 'Tubéreuse Merveilleuse'
+live: true
+concentration:
+  value: 'Eau de Parfum'
+  status: verified
+  sources:
+  - h_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: 'ginger'
+    status: verified
+    sources:
+    - h_page
+  - note: 'lemon'
+    status: verified
+    sources:
+    - h_page
+  heart:
+  - note: 'tuberose'
+    status: verified
+    sources:
+    - h_page
+  - note: 'orange blossom'
+    status: verified
+    sources:
+    - h_page
+  base:
+  - note: 'almond milk'
+    display: 'Almond milk'
+    status: verified
+    sources:
+    - h_page
+  - note: 'vanilla'
+    status: verified
+    sources:
+    - h_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h_page:
+    kind: official
+    title: 'Tubéreuse Merveilleuse Eau de Parfum, Parfums Caron'
+    url: https://www.parfumscaron.com/en/products/tubereuse-merveilleuse
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes and concentration come from the house's own product page (parfumscaron.com, English version); the page labels top, heart and base notes.
+- The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#e8e2cc"
+  juice: "#b8e4cc"
+  cap: "cylinder"
+  cap_colour: "#4a4332"
+  accent: "#c9b98a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e6e4e0"
+  source: "h_page"

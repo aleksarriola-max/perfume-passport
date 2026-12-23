@@ -1,0 +1,73 @@
+id: al-rehab-shajarat-al-oud-perfume-oil
+house: al-rehab
+name: Shajarat Al Oud
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: geranium
+    status: verified
+    sources:
+    - rehab_page
+  - note: rose
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: patchouli
+    display: Patchouly
+    status: verified
+    sources:
+    - rehab_page
+  - note: amyris
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Shajarat Al Oud - Alrehab Perfumes
+    url: https://www.alrehab.com/product/shajarat-al-oud-12-ml/
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (alrehab.com). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The house sells it as an 'aromatic oil' (oriental direction); stored as Perfume Oil, a judgement for the reviewer. Order comes from the house's own text (opening, at its heart, dry-down).

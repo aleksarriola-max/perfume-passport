@@ -1,0 +1,95 @@
+id: french-avenue-vulcan-baie-extrait
+house: french-avenue
+name: Vulcan Baie
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: rosemary
+    status: verified
+    sources:
+    - fa_page
+  - note: blackcurrant
+    display: Blackcurrent
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: basil
+    status: verified
+    sources:
+    - fa_page
+  - note: raspberry
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fa_page
+  - note: olibanum
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Vulcan Baie - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/vulcan-baie
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The 'Vodka accord' is not a material and is not used.

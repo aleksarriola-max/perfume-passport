@@ -1,0 +1,98 @@
+id: french-avenue-affogato-edp
+house: french-avenue
+name: Affogato
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ice cream
+    status: verified
+    sources:
+    - fa_page
+  - note: coffee
+    display: Espresso
+    status: verified
+    sources:
+    - fa_page
+  - note: rum
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: coffee
+    display: Coffee
+    status: verified
+    sources:
+    - fa_page
+  - note: benzoin
+    display: Benzoin Resinoid Siam
+    status: verified
+    sources:
+    - fa_page
+  - note: cinnamon
+    display: Cinnamon Bark Essential
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    display: Vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: toffee
+    display: Toffee
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka Bean Absolute
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Affogato - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/affogato
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The top entry 'Affogato (Ice Cream, Espresso, Rum)' is read as three notes. 'Cinnamon, Bark Essential' is read as cinnamon bark essential. Espresso and coffee are merged into coffee in the top and heart
+  respectively.

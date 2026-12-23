@@ -1,0 +1,108 @@
+id: french-avenue-veneno-bianco-extrait
+house: french-avenue
+name: Veneno Bianco
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: neroli
+    display: Neroli
+    status: verified
+    sources:
+    - fa_page
+  - note: milk
+    display: Milk
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: tiare
+    display: Tiare Flower
+    status: verified
+    sources:
+    - fa_page
+  - note: ylang-ylang
+    display: Ylang-Ylang
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: coconut
+    display: Coconut
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    display: Vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: guaiac wood
+    display: Guaiac Wood
+    status: verified
+    sources:
+    - fa_page
+  - note: labdanum
+    display: Labdanum
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Veneno Bianco - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/veneno-bianco
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f2f2f0"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#f2f2f0"
+  accent: "#e6c59a"
+  label: "none"
+  source: "fa_page"
