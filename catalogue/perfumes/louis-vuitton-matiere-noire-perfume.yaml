@@ -81,3 +81,14 @@ review_notes:
   may also exist).
 - 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
 - Jasmine from Grasse (key note) and sambac jasmine (description) are kept as two notes because they are different jasmines.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f6e4e4"
+  juice: "#e8a8a8"
+  cap: "flat"
+  cap_colour: "#1a1a1a"
+  accent: "#b8bcc4"
+  label: "printed"
+  label_colour: "#1a1a1a"
+  source: "lv_page"

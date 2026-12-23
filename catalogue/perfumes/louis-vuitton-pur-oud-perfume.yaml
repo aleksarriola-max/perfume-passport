@@ -66,3 +66,13 @@ review_notes:
   may also exist).
 - 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
 - 'Draft: only 2 house-named notes, so it cannot ship live.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#141414"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#141414"
+  label: "printed"
+  label_colour: "#c8a050"
+  source: "lv_page"

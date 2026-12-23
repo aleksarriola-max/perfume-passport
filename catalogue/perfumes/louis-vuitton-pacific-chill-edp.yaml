@@ -96,3 +96,14 @@ review_notes:
   may also exist).
 - The page shows an 'Eau de Parfum' line under the product details, though the product title says 'Perfume'; the explicit
   label was used. The house's prose also calls it a 'cologne'.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#c8f0f0"
+  juice: "#38b868"
+  cap: "flat"
+  cap_colour: "#1a1a1a"
+  accent: "#b8bcc4"
+  label: "printed"
+  label_colour: "#1a1a1a"
+  source: "lv_page"
