@@ -1,0 +1,121 @@
+id: al-rehab-gentle-perfume
+house: al-rehab
+name: Gentle
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarine
+    status: verified
+    sources:
+    - rehab_page
+  - note: birch
+    display: Birch leaves
+    status: verified
+    sources:
+    - rehab_page
+  - note: black pepper
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    status: verified
+    sources:
+    - rehab_page
+  - note: mint
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: leather
+    status: verified
+    sources:
+    - rehab_page
+  - note: vetiver
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar
+    status: verified
+    sources:
+    - rehab_page
+  - note: coriander
+    status: verified
+    sources:
+    - rehab_page
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: incense
+    display: Incennse
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Gentle - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/gentle/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#eeeeea"
+  juice: "#dcdcd2"
+  cap: "cylinder"
+  cap_colour: "#c4c6c8"
+  accent: "#c4c6c8"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "rehab_page"

@@ -1,0 +1,80 @@
+id: arabian-oud-blue-oud-perfume
+house: arabian-oud
+name: Blue Oud
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ao_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    status: verified
+    sources:
+    - ao_page
+  - note: incense
+    status: verified
+    sources:
+    - ao_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - ao_page
+  - note: saffron
+    status: verified
+    sources:
+    - ao_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ao_page:
+    kind: official
+    title: Blue Oud - Arabian Oud (arabianoud.com)
+    url: https://us.arabianoud.com/en/0301020519-blue-oud-50-ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
+- Notes come from the house's own product page, which labels top, middle and base notes. This page gives no layers, so the notes are one unlayered list taken from the description. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#dbe9f0"
+  juice: "#2b7f93"
+  cap: "cylinder"
+  cap_colour: "#b9bcc2"
+  accent: "#b9bcc2"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#c9d2d8"
+  source: "ao_page"

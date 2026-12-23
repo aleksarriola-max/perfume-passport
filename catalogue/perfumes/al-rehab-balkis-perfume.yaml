@@ -1,0 +1,105 @@
+id: al-rehab-balkis-perfume
+house: al-rehab
+name: Balkis
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamote
+    status: verified
+    sources:
+    - rehab_page
+  - note: ylang-ylang
+    display: Ylang
+    status: verified
+    sources:
+    - rehab_page
+  - note: geranium
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - rehab_page
+  - note: clove
+    display: Clove Bud
+    status: verified
+    sources:
+    - rehab_page
+  - note: ginger
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Balkis - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/bilkis-3/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#eeeeea"
+  juice: "#d9a58a"
+  cap: "cylinder"
+  cap_colour: "#c9a64a"
+  accent: "#c9a64a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#7a1f2a"
+  source: "rehab_page"

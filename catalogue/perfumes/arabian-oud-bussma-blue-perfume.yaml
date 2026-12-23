@@ -1,0 +1,84 @@
+id: arabian-oud-bussma-blue-perfume
+house: arabian-oud
+name: Bussma Blue
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ao_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - ao_page
+  - note: saffron
+    status: verified
+    sources:
+    - ao_page
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - ao_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - ao_page
+  - note: patchouli
+    status: verified
+    sources:
+    - ao_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ao_page:
+    kind: official
+    title: Bussma Blue - Arabian Oud (arabianoud.com)
+    url: https://us.arabianoud.com/en/0301020509-bussma-blue-95-ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
+- Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#1f4fd0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c9ccd2"
+  accent: "#c9ccd2"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#1c2a4a"
+  source: "ao_page"

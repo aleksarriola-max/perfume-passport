@@ -1,0 +1,118 @@
+id: al-rehab-ameer-perfume
+house: al-rehab
+name: Ameer
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  - note: aldehydes
+    status: verified
+    sources:
+    - rehab_page
+  - note: lavender
+    status: verified
+    sources:
+    - rehab_page
+  - note: saffron
+    status: verified
+    sources:
+    - rehab_page
+  - note: rose
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - rehab_page
+  - note: gurjum balsam
+    display: Gurjum
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Ameer - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/ameer-35-ml/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#eeeeea"
+  juice: "#dcdcd2"
+  cap: "cylinder"
+  cap_colour: "#c4c6c8"
+  accent: "#c4c6c8"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "rehab_page"

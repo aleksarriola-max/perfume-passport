@@ -1,0 +1,102 @@
+id: al-rehab-oud-mirage-perfume
+house: al-rehab
+name: Oud Mirage
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - rehab_page
+  - note: saffron
+    status: verified
+    sources:
+    - rehab_page
+  - note: pimento
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: caramel
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - rehab_page
+  - note: incense
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Oud Mirage - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/oud-mirage/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#e8c870"
+  juice: "#e0b858"
+  cap: "cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#a8782a"
+  source: "rehab_page"

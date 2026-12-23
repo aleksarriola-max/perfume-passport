@@ -1,0 +1,85 @@
+id: al-rehab-choco-musk-marshmallow-perfume
+house: al-rehab
+name: Choco Musk Marshmallow
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - rehab_page
+  - note: toffee
+    status: verified
+    sources:
+    - rehab_page
+  - note: coconut
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: chocolate
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Choco Musk Marshmallow - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/choco-musk-marshmallow-2/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f8e4e6"
+  juice: "#f2c4cc"
+  cap: "cylinder"
+  cap_colour: "#e8c880"
+  accent: "#e8c880"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#c8a060"
+  source: "rehab_page"

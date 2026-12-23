@@ -1,0 +1,61 @@
+id: al-rehab-florida-perfume
+house: al-rehab
+name: Florida
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cinnamon
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Florida - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/florida-100-ml/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com). The page gives no usable order, so the notes are one unlayered list.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'Draft: fewer than 4 verified notes (2).'
+- The page has no notes tab; the named materials are taken from the description text, and generic words (citrus, woody notes, florals) are left out.

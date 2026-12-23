@@ -76,3 +76,15 @@ review_notes:
 - 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
 - The house says the tea accord carries hints of hay and honey; these describe the accord, so they are not recorded as separate
   notes.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#8fb85a"
+  opaque: true
+  cap: "flared"
+  cap_colour: "#c03a4a"
+  accent: "#3a6a50"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#1a2a1a"
+  source: "lv_page"

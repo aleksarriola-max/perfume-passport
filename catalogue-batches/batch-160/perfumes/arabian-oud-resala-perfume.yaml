@@ -1,0 +1,69 @@
+id: arabian-oud-resala-perfume
+house: arabian-oud
+name: Resala
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ao_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - ao_page
+  heart:
+  - note: caramel
+    status: verified
+    sources:
+    - ao_page
+  base:
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources:
+    - ao_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ao_page:
+    kind: official
+    title: Resala - Arabian Oud (arabianoud.com)
+    url: https://us.arabianoud.com/en/0301020426-resala-100-ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
+- Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+- 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'
+- 'Generic or non-material wording not kept as notes: oriental fragrances.'

@@ -1,0 +1,98 @@
+id: al-rehab-mystry-blue-perfume
+house: al-rehab
+name: Mystry Blue
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: pineapple
+    status: verified
+    sources:
+    - rehab_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - rehab_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - rehab_page
+  - note: jasmine
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+  - note: ambergris
+    status: verified
+    sources:
+    - rehab_page
+  - note: peru balsam
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Mystry Blue - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/mystry-blue/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

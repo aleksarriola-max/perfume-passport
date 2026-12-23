@@ -1,0 +1,112 @@
+id: al-rehab-muheeb-perfume
+house: al-rehab
+name: Muheeb
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: artemisia
+    status: verified
+    sources:
+    - rehab_page
+  - note: galbanum
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - rehab_page
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - rehab_page
+  - note: violet
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    display: Musky
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Muheeb - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/31718/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#9fd8dc"
+  juice: "#7fc4cc"
+  cap: "cylinder"
+  cap_colour: "#b8bcc0"
+  accent: "#b8bcc0"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#2a5a66"
+  source: "rehab_page"

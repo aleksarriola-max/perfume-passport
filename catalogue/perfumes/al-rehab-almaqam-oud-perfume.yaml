@@ -1,0 +1,87 @@
+id: al-rehab-almaqam-oud-perfume
+house: al-rehab
+name: Almaqam Oud
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: oud
+    display: Oud wood
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: almond
+    display: Almond Candy
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: rose
+    status: verified
+    sources:
+    - rehab_page
+  - note: saffron
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Almaqam Oud - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/almaqam-oud/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "pyramid"
+  shoulders: "rounded"
+  glass: "#f6ecd8"
+  juice: "#e8b860"
+  cap: "cylinder"
+  cap_colour: "#d4a050"
+  accent: "#d4a050"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8d6a8"
+  source: "rehab_page"

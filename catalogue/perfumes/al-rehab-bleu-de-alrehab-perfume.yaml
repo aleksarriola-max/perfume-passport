@@ -1,0 +1,102 @@
+id: al-rehab-bleu-de-alrehab-perfume
+house: al-rehab
+name: Bleu de Alrehab
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mint
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  - note: violet leaf
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: clary sage
+    status: verified
+    sources:
+    - rehab_page
+  - note: jasmine
+    status: verified
+    sources:
+    - rehab_page
+  - note: carrot seed
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: labdanum
+    status: verified
+    sources:
+    - rehab_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Bleu de Alrehab - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/bleu-de-alrehab/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "pyramid"
+  shoulders: "rounded"
+  glass: "#dce6f0"
+  juice: "#a8bcd4"
+  cap: "cylinder"
+  cap_colour: "#d8a878"
+  accent: "#d8a878"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a2a4e"
+  source: "rehab_page"

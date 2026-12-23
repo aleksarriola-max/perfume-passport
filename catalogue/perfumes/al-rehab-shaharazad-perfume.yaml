@@ -1,0 +1,92 @@
+id: al-rehab-shaharazad-perfume
+house: al-rehab
+name: Shaharazad
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: strawberry
+    status: verified
+    sources:
+    - rehab_page
+  - note: blackberry
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: amber
+    status: verified
+    sources:
+    - rehab_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Shaharazad - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/shaharazad-100ml/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#bfe0c0"
+  juice: "#c8e6b8"
+  cap: "sphere"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "none"
+  label_size: "small"
+  source: "rehab_page"

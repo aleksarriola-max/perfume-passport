@@ -1,0 +1,71 @@
+id: arabian-oud-arabian-code-perfume
+house: arabian-oud
+name: Arabian Code
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ao_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: aquatic
+    display: Fresh Aquatic Scents
+    status: verified
+    sources:
+    - ao_page
+  - note: ozone
+    display: Refreshing Ozone Scents
+    status: verified
+    sources:
+    - ao_page
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - ao_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - ao_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ao_page:
+    kind: official
+    title: Arabian Code - Arabian Oud (arabianoud.com)
+    url: https://us.arabianoud.com/en/0301020296-arabian-code-90-ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
+- Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.

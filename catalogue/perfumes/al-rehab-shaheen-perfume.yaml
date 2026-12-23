@@ -1,0 +1,93 @@
+id: al-rehab-shaheen-perfume
+house: al-rehab
+name: Shaheen
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: basil
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - rehab_page
+  - note: pepper
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: amber
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Shaheen - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/shaheen/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#e6ead0"
+  juice: "#dfe29a"
+  cap: "sculpted"
+  cap_colour: "#c9a063"
+  accent: "#c9a063"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9a063"
+  source: "rehab_page"

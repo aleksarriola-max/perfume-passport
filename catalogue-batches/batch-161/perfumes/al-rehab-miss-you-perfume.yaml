@@ -1,0 +1,98 @@
+id: al-rehab-miss-you-perfume
+house: al-rehab
+name: Miss You
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apricot
+    status: verified
+    sources:
+    - rehab_page
+  - note: mandarin
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  - note: peach
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: strawberry
+    status: verified
+    sources:
+    - rehab_page
+  - note: jasmine
+    status: verified
+    sources:
+    - rehab_page
+  - note: lily
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: amberwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: moss
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - formal
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Miss You - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/miss-you/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

@@ -1,0 +1,66 @@
+id: arabian-oud-mukhallat-nagham-perfume-oil
+house: arabian-oud
+name: Mukhallat Nagham
+live: false
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - ao_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: freesia
+    display: Freesia Flower
+    status: verified
+    sources:
+    - ao_page
+  heart:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - ao_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - ao_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ao_page:
+    kind: official
+    title: Mukhallat Nagham - Arabian Oud (arabianoud.com)
+    url: https://us.arabianoud.com/en/0102010145-mukhallat-nagham-1-tola
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page states none; per D-017 the label is Perfume Oil (the house sells it as an oil in tola sizes; one passport per distinct oil, whatever the size).'
+- Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+- 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'

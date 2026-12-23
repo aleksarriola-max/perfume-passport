@@ -1,0 +1,108 @@
+id: al-rehab-cotton-candy-perfume
+house: al-rehab
+name: Cotton Candy
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pineapple
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    display: Lemon Sfuma
+    status: verified
+    sources:
+    - rehab_page
+  - note: mandarin
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: davana
+    display: Davana India
+    status: verified
+    sources:
+    - rehab_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - rehab_page
+  - note: praline
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: dreamwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: ambroxan
+    display: Ambrox Super
+    status: verified
+    sources:
+    - rehab_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: ambrettolide
+    status: verified
+    sources:
+    - rehab_page
+  - note: helvetolide
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanillin
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - formal
+  - office
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Cotton Candy - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/cotton-candy-120ml/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

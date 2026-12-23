@@ -1,0 +1,98 @@
+id: al-rehab-saaq-al-oud-perfume
+house: al-rehab
+name: Saaq Al Oud
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mint
+    status: verified
+    sources:
+    - rehab_page
+  - note: cassia
+    status: verified
+    sources:
+    - rehab_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: rose
+    display: Damask Rose
+    status: verified
+    sources:
+    - rehab_page
+  - note: hibiscus
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: leather
+    status: verified
+    sources:
+    - rehab_page
+  - note: ambrette
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Saaq Al Oud - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/saaq-al-oud-100ml/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#7a3c10"
+  juice: "#8a4a14"
+  cap: "cylinder"
+  cap_colour: "#4a2c1c"
+  accent: "#c9a45a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9b96a"
+  source: "rehab_page"

@@ -1,0 +1,72 @@
+id: arabian-oud-kashmir-musk-perfume
+house: arabian-oud
+name: Kashmir Musk
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ao_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear blossom
+    status: verified
+    sources:
+    - ao_page
+  heart:
+  - note: ylang-ylang
+    display: Ylang-Ylang Flower
+    status: verified
+    sources:
+    - ao_page
+  - note: rose
+    display: Topi Rose
+    status: verified
+    sources:
+    - ao_page
+  base:
+  - note: musk
+    display: Kashmiri Musk
+    status: verified
+    sources:
+    - ao_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ao_page:
+    kind: official
+    title: Kashmir Musk - Arabian Oud (arabianoud.com)
+    url: https://us.arabianoud.com/en/0301020478-kashmir-musk-100-ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
+- Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.

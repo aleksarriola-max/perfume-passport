@@ -1,0 +1,103 @@
+id: al-rehab-primeo-perfume
+house: al-rehab
+name: Primeo
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    display: Lemon Sfuma
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - rehab_page
+  - note: galbanum
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: labdanum
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Primeo - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/primeo/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "pyramid"
+  shoulders: "chamfered"
+  glass: "#eef0e8"
+  juice: "#e6e4c0"
+  cap: "cylinder"
+  cap_colour: "#b8bcc0"
+  accent: "#b8bcc0"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#16161a"
+  source: "rehab_page"

@@ -1,0 +1,125 @@
+id: al-rehab-almassa-alhamra-perfume
+house: al-rehab
+name: Almassa Alhamra
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - rehab_page
+  - note: almond
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    status: verified
+    sources:
+    - rehab_page
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: peony
+    status: verified
+    sources:
+    - rehab_page
+  - note: magnolia
+    status: verified
+    sources:
+    - rehab_page
+  - note: frangipani
+    status: verified
+    sources:
+    - rehab_page
+  - note: jasmine
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: milk
+    status: verified
+    sources:
+    - rehab_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - rehab_page
+  - note: praline
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Almassa Alhamra - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/almassa-alhamra-2/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "pyramid"
+  shoulders: "rounded"
+  glass: "#f6e6e6"
+  juice: "#e89aa0"
+  cap: "cylinder"
+  cap_colour: "#d4a050"
+  accent: "#d4a050"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#8a1c28"
+  source: "rehab_page"

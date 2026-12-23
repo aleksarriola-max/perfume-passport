@@ -80,3 +80,15 @@ review_notes:
 - 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
 - The house's text also names Chinese ink as a woody inspiration; it is a concept, not a listed material, so it is not recorded
   as a note.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2efe2"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#2b2450"
+  accent: "#c9a45a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  source: "lv_page"

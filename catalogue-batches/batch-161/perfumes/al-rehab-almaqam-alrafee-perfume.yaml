@@ -1,0 +1,97 @@
+id: al-rehab-almaqam-alrafee-perfume
+house: al-rehab
+name: Almaqam Alrafee
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    display: Cardamom Guatemala
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    display: Lemon Sfuma
+    status: verified
+    sources:
+    - rehab_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: osmanthus
+    status: verified
+    sources:
+    - rehab_page
+  - note: cumin
+    status: verified
+    sources:
+    - rehab_page
+  - note: incense
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar leaf
+    display: Cedarleaf
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: styrax
+    status: verified
+    sources:
+    - rehab_page
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - rehab_page
+  - note: incense
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Almaqam Alrafee - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/almaqam-alrafee/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

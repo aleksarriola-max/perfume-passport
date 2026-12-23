@@ -83,3 +83,15 @@ review_notes:
 - Product page was listed on the house's All Perfumes page on 2026-12-22; sold as a 100 ml spray (a 200 ml and travel formats
   may also exist).
 - 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#2aa0b8"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#b8321e"
+  accent: "#2aa0b8"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#1a2a3a"
+  source: "lv_page"

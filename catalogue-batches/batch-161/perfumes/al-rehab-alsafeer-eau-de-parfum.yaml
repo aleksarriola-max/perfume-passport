@@ -1,0 +1,98 @@
+id: al-rehab-alsafeer-eau-de-parfum
+house: al-rehab
+name: Alsafeer
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  - note: mint
+    status: verified
+    sources:
+    - rehab_page
+  - note: ginger
+    status: verified
+    sources:
+    - rehab_page
+  - note: cardamom
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: sage
+    status: verified
+    sources:
+    - rehab_page
+  - note: pepper
+    status: verified
+    sources:
+    - rehab_page
+  - note: geranium
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Alsafeer - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/alsafeer/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page text says Eau de Parfum, which is the house's own label, so it is used instead of Perfume (the category is 'Perfume spray').
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

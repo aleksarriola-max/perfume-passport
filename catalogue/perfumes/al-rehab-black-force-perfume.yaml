@@ -1,0 +1,114 @@
+id: al-rehab-black-force-perfume
+house: al-rehab
+name: Black Force
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    display: Lemon Sfuma
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  - note: black pepper
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - rehab_page
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: dry woods
+    status: verified
+    sources:
+    - rehab_page
+  - note: cashmere wood
+    display: Cashmerewood
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Black Force - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/black-force/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "pyramid"
+  shoulders: "square"
+  glass: "#eef0f0"
+  juice: "#e8e4d6"
+  cap: "cylinder"
+  cap_colour: "#b4b8bc"
+  accent: "#b4b8bc"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#141414"
+  source: "rehab_page"

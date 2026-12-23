@@ -1,0 +1,94 @@
+id: al-rehab-allure-of-love-rouge-perfume
+house: al-rehab
+name: Allure Of Love Rouge
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - rehab_page
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - rehab_page
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    status: verified
+    sources:
+    - rehab_page
+  - note: leather
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: praline
+    status: verified
+    sources:
+    - rehab_page
+  - note: plum
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: papyrus
+    status: verified
+    sources:
+    - rehab_page
+  - note: oud
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Allure Of Love Rouge - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/allure-of-love-rouge/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s page gives only the category ''Perfume spray'', read as concentration Perfume per the owner''s decision (D-017). Concentration is verified only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

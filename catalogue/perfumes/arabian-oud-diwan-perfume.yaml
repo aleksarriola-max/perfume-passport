@@ -1,0 +1,87 @@
+id: arabian-oud-diwan-perfume
+house: arabian-oud
+name: Diwan
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ao_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: violet
+    display: Violet Petals
+    status: verified
+    sources:
+    - ao_page
+  heart:
+  - note: cardamom
+    status: verified
+    sources:
+    - ao_page
+  - note: oud
+    status: verified
+    sources:
+    - ao_page
+  base:
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - ao_page
+  - note: patchouli
+    status: verified
+    sources:
+    - ao_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ao_page:
+    kind: official
+    title: Diwan - Arabian Oud (arabianoud.com)
+    url: https://us.arabianoud.com/en/0301020518-diwan-200-ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
+- Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f4e4"
+  juice: "#eef0dc"
+  cap: "flared"
+  cap_colour: "#c9ccd2"
+  accent: "#c9ccd2"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#c9ccd2"
+  source: "ao_page"
