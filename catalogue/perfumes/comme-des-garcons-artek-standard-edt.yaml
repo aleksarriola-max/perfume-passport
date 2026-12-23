@@ -1,0 +1,88 @@
+id: comme-des-garcons-artek-standard-edt
+house: comme-des-garcons
+name: Artek Standard
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fennel
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Artek Standard — Comme des Garçons Parfums
+    url: https://comme-des-garcons-parfum.com/products/artek-standard
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Toilette is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- No layer labels on the house page, so one unlayered list.
+- Perfumer is not on the house page and no press was searched, so not_verified.
+- Launch year is not on the house page and no press was searched, so not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#8e9094"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#aeb0b4"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f2f2f2"
+  source: "h"

@@ -1,0 +1,91 @@
+id: comme-des-garcons-marseille-edt
+house: comme-des-garcons
+name: Marseille
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: soap
+    display: Savon de Marseille Accord
+    status: verified
+    sources:
+    - h
+  - note: neroli
+    display: Neroli Accord
+    status: verified
+    sources:
+    - h
+  - note: petalia
+    status: verified
+    sources:
+    - h
+  - note: oranger crystals
+    status: verified
+    sources:
+    - h
+  - note: ambrofix
+    status: verified
+    sources:
+    - h
+  - note: cosmone
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Marseille — Comme des Garçons Parfums
+    url: https://comme-des-garcons-parfum.com/products/marseille
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Toilette is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- No layer labels on the house page, so one unlayered list.
+- Petalia, oranger crystals and cosmone are house-named materials; mappings are curator guesses from the house hints (rosy lychee floral; musk, powdery).
+- Perfumer is not on the house page and no press was searched, so not_verified.
+- Launch year is not on the house page and no press was searched, so not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef1f0"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#d8dcdf"
+  accent: "#b9bcc2"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#111111"
+  source: "h"

@@ -1,0 +1,97 @@
+id: comme-des-garcons-series-10-accident-celluloid-galbanum-edp
+house: comme-des-garcons
+name: 'Series 10: Accident Celluloid Galbanum'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    display: Lemon Oil
+    status: verified
+    sources:
+    - h
+  - note: galbanum
+    display: Galbanum Heart
+    status: verified
+    sources:
+    - h
+  - note: celluloid accord
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - h
+  - note: cashmeran
+    status: verified
+    sources:
+    - h
+  - note: amber
+    display: Dry Amber
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Series 10: Accident Celluloid Galbanum — Comme des Garçons Parfums'
+    url: https://comme-des-garcons-parfum.com/products/series-10-accident-celluloid-galbanum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Parfum is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- No layer labels on the house page, so one unlayered list.
+- The house says head/heart/base are not distinguished but gives a T/M/D evaporation order per ingredient; layers are therefore not used (unlayered). Celluloid accord mapping is a curator guess.
+- Perfumer is not on the house page and no press was searched, so not_verified.
+- Launch year is not on the house page and no press was searched, so not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f6f6f4"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b9bcc2"
+  accent: "#1c1c1c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1c1c1c"
+  source: "h"

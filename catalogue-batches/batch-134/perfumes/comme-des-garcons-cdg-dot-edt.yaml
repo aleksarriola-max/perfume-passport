@@ -1,0 +1,77 @@
+id: comme-des-garcons-cdg-dot-edt
+house: comme-des-garcons
+name: CDG DOT
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bitter orange
+    status: verified
+    sources:
+    - h
+  - note: pepper
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: osmanthus
+    display: Osmanthus Absolute
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber woods
+    display: White Amber Woods
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: CDG DOT — Comme des Garçons Parfums
+    url: https://comme-des-garcons-parfum.com/products/cdg-dot
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Toilette is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- '"Leafy greenness" names no material, so it is not a note. House labels top, mid and bottom notes.'
+- Perfumer is not on the house page and no press was searched, so not_verified.
+- Launch year is not on the house page and no press was searched, so not_verified.

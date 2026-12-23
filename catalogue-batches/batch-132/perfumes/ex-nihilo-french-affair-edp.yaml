@@ -1,0 +1,98 @@
+id: ex-nihilo-french-affair-edp
+house: ex-nihilo
+name: "French Affair"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Quentin Bisch"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "violet leaf"
+    display: "Violet Leaves absolute"
+    status: verified
+    sources:
+    - h
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  - note: "lychee"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    display: "Rose absolute"
+    status: verified
+    sources:
+    - h
+  - note: "pepper"
+    status: verified
+    sources:
+    - h
+  - note: "angelica"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Chypre"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "bold"
+  - "fresh"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "French Affair Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/french-affair-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."

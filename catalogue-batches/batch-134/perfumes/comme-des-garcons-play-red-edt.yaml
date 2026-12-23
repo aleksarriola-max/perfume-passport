@@ -1,0 +1,90 @@
+id: comme-des-garcons-play-red-edt
+house: comme-des-garcons
+name: Play Red
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Red Mandarin
+    status: verified
+    sources:
+    - h
+  - note: safraleine
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: cherry
+    display: Red Cherry Accord
+    status: verified
+    sources:
+    - h
+  - note: geranium
+    status: verified
+    sources:
+    - h
+  - note: cinnamon
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    status: verified
+    sources:
+    - h
+  - note: myrrh
+    status: verified
+    sources:
+    - h
+  - note: tolu balsam
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Play Red — Comme des Garçons Parfums
+    url: https://comme-des-garcons-parfum.com/products/play-red
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Toilette is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- No layer labels on the house page, so one unlayered list.
+- Perfumer is not on the house page and no press was searched, so not_verified.
+- Launch year is not on the house page and no press was searched, so not_verified.

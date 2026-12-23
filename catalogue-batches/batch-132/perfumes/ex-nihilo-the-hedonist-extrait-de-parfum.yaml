@@ -1,0 +1,97 @@
+id: ex-nihilo-the-hedonist-extrait-de-parfum
+house: ex-nihilo
+name: "The Hedonist"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Jordi Fernández"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - h
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  - note: "ginger"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "akigalawood"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "lychee"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "amber woods"
+    display: "Ambery woods"
+    status: verified
+    sources:
+    - h
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "warm"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "The Hedonist Extrait de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/the-hedonist-extrait-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."

@@ -1,0 +1,108 @@
+id: comme-des-garcons-ganja-edp
+house: comme-des-garcons
+name: Ganja
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Caroline Dumur
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    display: Black Pepper Oil
+    status: verified
+    sources:
+    - h
+  - note: cumin
+    display: Cumin Seed Oil
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cannabis
+    display: Hemp Accord
+    status: verified
+    sources:
+    - h
+  - note: mate
+    display: Maté Absolute
+    status: verified
+    sources:
+    - h
+  - note: lentisk
+    display: Lentisque Absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: guaiac wood
+    display: Guaiac Wood Oil
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    display: Olibanum Resinoid
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Patchouli Oil
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Ganja — Comme des Garçons Parfums
+    url: https://comme-des-garcons-parfum.com/products/ganja
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Parfum is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- House labels Top, Middle and Dry Down; middle recorded as heart, dry down as base. Perfumer named on the house page.
+- Launch year is not on the house page and no press was searched, so not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0ee"
+  juice: "#eef0dc"
+  cap: "tall-cylinder"
+  cap_colour: "#b9bcc2"
+  accent: "#b9bcc2"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#111111"
+  source: "h"

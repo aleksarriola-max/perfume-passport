@@ -1,0 +1,94 @@
+id: comme-des-garcons-monocle-scent-three-sugi-edt
+house: comme-des-garcons
+name: 'Monocle Scent Three: Sugi'
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: cypress
+    display: Mediterranean Cypress
+    status: verified
+    sources:
+    - h
+  - note: pepper
+    display: Pepper from Madagascar
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: iris
+    display: Iris from Florence
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedar from Virginia
+    status: verified
+    sources:
+    - h
+  base:
+  - note: pine
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Monocle Scent Three: Sugi — Comme des Garçons Parfums'
+    url: https://comme-des-garcons-parfum.com/products/monocle-scent-three-sugi
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Toilette is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- 'Order from the house prose: begins with, followed by, finished with.'
+- Perfumer is not on the house page and no press was searched, so not_verified.
+- Launch year is not on the house page and no press was searched, so not_verified.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f2d21c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1a1a1d"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1a1d"
+  source: "h"

@@ -1,0 +1,109 @@
+id: ex-nihilo-cuir-celeste-edp
+house: ex-nihilo
+name: "Cuir Celeste"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Quentin Bisch"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "violet leaf"
+    display: "Violet Leaves"
+    status: verified
+    sources:
+    - h
+  - note: "black pepper"
+    status: verified
+    sources:
+    - h
+  - note: "galbanum"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "osmanthus"
+    status: verified
+    sources:
+    - h
+  - note: "ambrette"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "leather"
+    display: "Leather notes"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+  - note: "cypriol"
+    status: verified
+    sources:
+    - h
+  - note: "akigalawood"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "bold"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Cuir Celeste Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/cuir-celeste-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#eef0e6"
+  juice: "#e6e8c8"
+  cap: "cylinder"
+  cap_colour: "#c4c6c8"
+  accent: "#c4c6c8"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "h"

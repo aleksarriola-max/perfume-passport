@@ -1,0 +1,95 @@
+id: ex-nihilo-jasmin-fauve-edp
+house: ex-nihilo
+name: "Jasmin Fauve"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Aurélien Guichard"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - h
+  - note: "lily"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  - note: "tuberose"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "leather"
+    display: "Leather Accord"
+    status: verified
+    sources:
+    - h
+  - note: "ambrofix"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "summer"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Jasmin Fauve Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/jasmin-fauve-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f6f6f0"
+  juice: "#eef0dc"
+  cap: "faceted"
+  cap_colour: "#c9ad6a"
+  accent: "#c9ad6a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#5a68b0"
+  source: "h"

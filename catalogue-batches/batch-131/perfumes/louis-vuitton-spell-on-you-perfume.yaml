@@ -1,0 +1,72 @@
+id: louis-vuitton-spell-on-you-perfume
+house: louis-vuitton
+name: Spell On You
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jacques Cavallier Belletrud
+  status: verified
+  sources:
+  - lv_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    status: verified
+    sources:
+    - lv_page
+  - note: rose
+    display: Centifolia rose
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine sambac
+    display: Sambac jasmine
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Spell On You - Louis Vuitton (UK)
+    url: https://uk.louisvuitton.com/eng-gb/products/spell-on-you-perfume-nvprod7290030v/LP0467
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's UK product page (uk.louisvuitton.com). Notes are the house's key
+  notes plus materials named in its description, listed unlayered because the page gives no top/heart/base order.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Product page was listed on the house's All Perfumes page on 2026-12-22; sold as a 100 ml spray (a 200 ml and travel formats
+  may also exist).
+- 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
+- 'Draft: only 3 house-named notes, so it cannot ship live.'

@@ -1,0 +1,93 @@
+id: ex-nihilo-rose-perfume-oil
+house: ex-nihilo
+name: "Rose"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Jordi Fernández"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    display: "Rose Neo Absolute"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedar Wood"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "date"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Rose Perfume Oil - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/rose-perfumed-oil
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+- "The house sells this as a perfumed oil (15 ml), so the concentration is Perfume Oil (D-017)."
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#eef0f0"
+  juice: "#e8d89c"
+  cap: "faceted"
+  cap_colour: "#e4e8ea"
+  accent: "#e6d8c0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d8c48c"
+  source: "h"

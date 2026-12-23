@@ -1,0 +1,67 @@
+id: louis-vuitton-pur-ambre-perfume
+house: louis-vuitton
+name: Pur Ambre
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jacques Cavallier Belletrud
+  status: verified
+  sources:
+  - lv_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ambergris
+    status: verified
+    sources:
+    - lv_page
+  - note: ambroxan
+    display: Ambroxan
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Pur Ambre - Louis Vuitton (UK)
+    url: https://uk.louisvuitton.com/eng-gb/products/pur-ambre-nvprod5190154v/LP0371
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's UK product page (uk.louisvuitton.com). Notes are the house's key
+  notes plus materials named in its description, listed unlayered because the page gives no top/heart/base order.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Product page was listed on the house's All Perfumes page on 2026-12-22; sold as a 100 ml spray (a 200 ml and travel formats
+  may also exist).
+- 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
+- 'Draft: only 2 house-named notes, so it cannot ship live.'

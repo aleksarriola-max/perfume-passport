@@ -1,0 +1,90 @@
+id: ex-nihilo-oud-perfume-oil
+house: ex-nihilo
+name: "Oud"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Olivier Pescheux"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "incense"
+    status: verified
+    sources:
+    - h
+  - note: "cardamom"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "fir balsam"
+    status: verified
+    sources:
+    - h
+  - note: "osmanthus"
+    display: "Osmanthus Absolute"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "oud"
+    display: "Natural Agarwood essence"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Oud Perfume Oil - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/oud-perfumed-oil
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+- "The house sells this as a perfumed oil (15 ml), so the concentration is Perfume Oil (D-017)."
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#eef0f0"
+  juice: "#3a1814"
+  cap: "faceted"
+  cap_colour: "#e4e8ea"
+  accent: "#e6d8c0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d8c48c"
+  source: "h"

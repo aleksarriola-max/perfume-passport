@@ -1,0 +1,88 @@
+id: louis-vuitton-elves-louis-vuitton-perfume
+house: louis-vuitton
+name: eLVes Louis Vuitton
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jacques Cavallier Belletrud
+  status: verified
+  sources:
+  - lv_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Centifolia rose
+    status: verified
+    sources:
+    - lv_page
+  - note: lily of the valley
+    display: Lily-of-the-valley
+    status: verified
+    sources:
+    - lv_page
+  - note: ambroxan
+    display: Ambroxan
+    status: verified
+    sources:
+    - lv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: eLVes Louis Vuitton - Louis Vuitton (UK)
+    url: https://uk.louisvuitton.com/eng-gb/products/elves-louis-vuitton-perfume-nvprod6320098v/LP0418
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's UK product page (uk.louisvuitton.com). Notes are the house's key
+  notes plus materials named in its description, listed unlayered because the page gives no top/heart/base order.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Product page was listed on the house's All Perfumes page on 2026-12-22; sold as a 100 ml spray (a 200 ml and travel formats
+  may also exist).
+- 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#e0d8f6"
+  juice: "#a99be2"
+  cap: "cylinder"
+  cap_colour: "#17131a"
+  accent: "#c9a24a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1c1a1c"
+  source: "lv_page"

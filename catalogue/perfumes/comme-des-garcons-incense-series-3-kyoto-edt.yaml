@@ -1,0 +1,104 @@
+id: comme-des-garcons-incense-series-3-kyoto-edt
+house: comme-des-garcons
+name: 'Incense Series 3: Kyoto'
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    status: verified
+    sources:
+    - h
+  - note: cypress
+    display: Cypress Oil
+    status: verified
+    sources:
+    - h
+  - note: coffee
+    status: verified
+    sources:
+    - h
+  - note: teak
+    display: Teak Wood
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: immortelle
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Virginian Cedar
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Incense Series 3: Kyoto — Comme des Garçons Parfums'
+    url: https://comme-des-garcons-parfum.com/products/incense-series-3
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Toilette is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- No layer labels on the house page, so one unlayered list.
+- The house page /products/incense-series-3 is one page for five scents (Avignon, Jaisalmer, Kyoto, Ouarzazate, Zagorsk); each has its own note list, so each is its own passport. Layers are not stated.
+- Perfumer is not on the house page and no press was searched, so not_verified.
+- Launch year is not on the house page and no press was searched, so not_verified.
+bottle:
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#15151a"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c9ccd1"
+  accent: "#c9ccd1"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a8ad0"
+  source: "h"

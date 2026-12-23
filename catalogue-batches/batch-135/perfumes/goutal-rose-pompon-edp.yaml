@@ -1,0 +1,99 @@
+id: goutal-rose-pompon-edp
+house: goutal
+name: "Rose Pompon"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Camille Goutal and Philippine Courtière"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "raspberry"
+    status: verified
+    sources:
+    - h
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - h
+  - note: "pink pepper"
+    display: "Pink Peppercorns"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    display: "Bulgarian Rose, Taif Rose"
+    status: verified
+    sources:
+    - h
+  - note: "violet"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "patchouli"
+    display: "Indonesian Patchouli"
+    status: verified
+    sources:
+    - h
+  - note: "benzoin"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  - note: "ambrette"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "White Musks"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "playful"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Rose Pompon - Annick Goutal (official site, EN)"
+    url: https://www.annickgoutal.com/en/products/rose-pompon
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and layered notes (top, heart, base) are all labelled on the house product page (annickgoutal.com/en). Launch year is not stated there and no press was searched, so it is not_verified."
+- "Product page was live and listed on the house fragrance collection on 2026-12-22."
+- "Bulgarian Rose and Taif Rose are both heart notes; merged into one rose entry with both wordings in display."

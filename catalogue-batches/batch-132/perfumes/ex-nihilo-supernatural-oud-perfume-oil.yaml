@@ -1,0 +1,91 @@
+id: ex-nihilo-supernatural-oud-perfume-oil
+house: ex-nihilo
+name: "Supernatural Oud"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Jordi Fernández"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "saffron"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    display: "Rose Absolute"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "oud"
+    display: "Natural Oud Palao"
+    status: verified
+    sources:
+    - h
+  - note: "ylang-ylang"
+    display: "Lisylang"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+  - note: "incense"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Supernatural Oud Perfume Oil - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/supernatural-perfumed-oil
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+- "The house sells this as a perfumed oil (15 ml), so the concentration is Perfume Oil (D-017)."

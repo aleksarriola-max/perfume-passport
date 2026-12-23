@@ -1,0 +1,90 @@
+id: comme-des-garcons-cdg-edp
+house: comme-des-garcons
+name: CDG
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: aldehydes
+    status: verified
+    sources:
+    - h
+  - note: safraleine
+    status: verified
+    sources:
+    - h
+  - note: hawthorn
+    status: verified
+    sources:
+    - h
+  - note: lilac
+    display: Lilac Flower Oxides
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: styrax
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: CDG — Comme des Garçons Parfums
+    url: https://comme-des-garcons-parfum.com/products/cdg
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Parfum is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- No layer labels on the house page, so one unlayered list.
+- '"Industrial glue" and "brown sticky tape" are not perfumery materials, so not recorded.'
+- Perfumer is not on the house page and no press was searched, so not_verified.
+- Launch year is not on the house page and no press was searched, so not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#e9eef0"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#c4c7cc"
+  accent: "#c4c7cc"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1d"
+  source: "h"

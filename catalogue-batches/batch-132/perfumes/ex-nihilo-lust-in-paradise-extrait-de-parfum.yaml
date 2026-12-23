@@ -1,0 +1,103 @@
+id: ex-nihilo-lust-in-paradise-extrait-de-parfum
+house: ex-nihilo
+name: "Lust in Paradise"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Louise Turner"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - h
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - h
+  - note: "rosyfolia"
+    status: verified
+    sources:
+    - h
+  - note: "ginger"
+    display: "Ginger red"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "petalia"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    display: "Rose absolute"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "akigalawood"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "ambrofix"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "soft"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Lust in Paradise Extrait de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/lust-in-paradise-extrait-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."

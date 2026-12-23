@@ -1,0 +1,80 @@
+id: louis-vuitton-city-of-stars-perfume
+house: louis-vuitton
+name: City of Stars
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jacques Cavallier Belletrud
+  status: verified
+  sources:
+  - lv_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blood orange
+    status: verified
+    sources:
+    - lv_page
+  - note: lemon
+    status: verified
+    sources:
+    - lv_page
+  - note: tiare
+    display: Tiare accord
+    status: verified
+    sources:
+    - lv_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - lv_page
+  - note: musk
+    display: Powdery musk
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: City of Stars - Louis Vuitton (UK)
+    url: https://uk.louisvuitton.com/eng-gb/products/city-of-stars-perfume-nvprod7340004v/LP0482
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's UK product page (uk.louisvuitton.com). Notes are the house's key
+  notes plus materials named in its description, listed unlayered because the page gives no top/heart/base order.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Product page was listed on the house's All Perfumes page on 2026-12-22; sold as a 100 ml spray (a 200 ml and travel formats
+  may also exist).
+- 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'

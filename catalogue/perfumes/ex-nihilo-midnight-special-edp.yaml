@@ -1,0 +1,97 @@
+id: ex-nihilo-midnight-special-edp
+house: ex-nihilo
+name: "Midnight Special"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Olivier Pescheux"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "saffron"
+    status: verified
+    sources:
+    - h
+  - note: "black pepper"
+    status: verified
+    sources:
+    - h
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    display: "Rose Absolute / Rose"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+  - note: "oud"
+    display: "Agarwood accord"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "warm"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Midnight Special Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/midnight-special-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#14120e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d8c48c"
+  accent: "#d8c48c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d8c48c"
+  source: "h"

@@ -1,0 +1,76 @@
+id: ex-nihilo-ambre-perfume-oil
+house: ex-nihilo
+name: "Ambre"
+live: true
+concentration:
+  value: "Perfume Oil"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Olivier Pescheux"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "pink berries"
+    status: verified
+    sources:
+    - h
+  - note: "incense"
+    status: verified
+    sources:
+    - h
+  - note: "oud"
+    display: "Agarwood"
+    status: verified
+    sources:
+    - h
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "dark"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Ambre Perfume Oil - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/ambre-perfumed-oil
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com). The page lists Pink Berries under both TOP and HEART, so layers are not used and the five distinct listed notes are one unlayered list. Launch year is not on the page and no press was searched, so it is not_verified."
+- "The house sells this as a perfumed oil (15 ml), so the concentration is Perfume Oil (D-017)."

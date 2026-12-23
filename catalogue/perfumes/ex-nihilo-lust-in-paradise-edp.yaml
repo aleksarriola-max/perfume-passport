@@ -1,0 +1,97 @@
+id: ex-nihilo-lust-in-paradise-edp
+house: ex-nihilo
+name: "Lust in Paradise"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Louise Turner"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - h
+  - note: "rosyfolia"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "petalia"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    display: "Rose Absolute"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "White Cedarwood"
+    status: verified
+    sources:
+    - h
+  - note: "ambrofix"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "bright"
+  - "soft"
+  - "fresh"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Lust in Paradise Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/lust-in-paradise-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#fbe6dc"
+  juice: "#f6c4b0"
+  cap: "faceted"
+  cap_colour: "#c9ad6a"
+  accent: "#c9ad6a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9ad6a"
+  source: "h"

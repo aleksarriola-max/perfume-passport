@@ -1,0 +1,97 @@
+id: ex-nihilo-vesper-glitz-edp
+house: ex-nihilo
+name: "Vesper Glitz"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Nadège Le Garlantezec"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - h
+  - note: "mandarin"
+    status: verified
+    sources:
+    - h
+  - note: "neroli"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "mimosa"
+    status: verified
+    sources:
+    - h
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "warm"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Vesper Glitz Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/vesper-glitz-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."

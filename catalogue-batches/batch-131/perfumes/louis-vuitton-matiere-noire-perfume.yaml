@@ -1,0 +1,83 @@
+id: louis-vuitton-matiere-noire-perfume
+house: louis-vuitton
+name: Matière Noire
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jacques Cavallier Belletrud
+  status: verified
+  sources:
+  - lv_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    display: Oud wood
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine
+    display: Jasmine from Grasse
+    status: verified
+    sources:
+    - lv_page
+  - note: rose
+    display: Centifolia rose
+    status: verified
+    sources:
+    - lv_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine sambac
+    display: Sambac jasmine
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Matière Noire - Louis Vuitton (UK)
+    url: https://uk.louisvuitton.com/eng-gb/products/matiere-noire-perfume-nvprod7290018v/LP0472
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's UK product page (uk.louisvuitton.com). Notes are the house's key
+  notes plus materials named in its description, listed unlayered because the page gives no top/heart/base order.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Product page was listed on the house's All Perfumes page on 2026-12-22; sold as a 100 ml spray (a 200 ml and travel formats
+  may also exist).
+- 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
+- Jasmine from Grasse (key note) and sambac jasmine (description) are kept as two notes because they are different jasmines.

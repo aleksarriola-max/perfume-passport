@@ -1,0 +1,100 @@
+id: ex-nihilo-speed-legends-edp
+house: ex-nihilo
+name: "Speed Legends"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Jordi Fernández"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  - note: "mandarin"
+    status: verified
+    sources:
+    - h
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "clary sage"
+    status: verified
+    sources:
+    - h
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - h
+  - note: "amber woods"
+    display: "Ambery wood"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bold"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Speed Legends Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/speed-legends-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#eef0e6"
+  juice: "#eef0ee"
+  cap: "cylinder"
+  cap_colour: "#c4c6c8"
+  accent: "#c4c6c8"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c4c6c8"
+  source: "h"

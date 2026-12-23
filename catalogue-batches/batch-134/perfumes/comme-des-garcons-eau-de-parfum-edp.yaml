@@ -1,0 +1,106 @@
+id: comme-des-garcons-eau-de-parfum-edp
+house: comme-des-garcons
+name: Eau de Parfum
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 1994
+  status: verified
+  sources:
+  - h
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: labdanum
+    status: verified
+    sources:
+    - h
+  - note: styrax
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: cinnamon
+    status: verified
+    sources:
+    - h
+  - note: black pepper
+    status: verified
+    sources:
+    - h
+  - note: honey
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: clove
+    status: verified
+    sources:
+    - h
+  - note: nutmeg
+    status: verified
+    sources:
+    - h
+  - note: incense
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Eau de Parfum — Comme des Garçons Parfums
+    url: https://comme-des-garcons-parfum.com/products/eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration Eau de Parfum is one of the labels on the house product page (the page shows an Eau de Toilette subtitle and a separate spray line; each label is treated as sold, per D-020). Notes are the same for every concentration on the page.
+- No layer labels on the house page, so one unlayered list.
+- The house page also shows an Eau de Toilette label, but a passport named "Eau de Parfum" in Eau de Toilette makes no sense, so only the Eau de Parfum is added.
+- 'Launch year: the house page says this is the original Comme des Garçons Parfum, launched in 1994.'
+- Perfumer is not on the house page and no press was searched, so not_verified.

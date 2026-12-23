@@ -1,0 +1,68 @@
+id: louis-vuitton-pur-santal-edp
+house: louis-vuitton
+name: Pur Santal
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jacques Cavallier Belletrud
+  status: verified
+  sources:
+  - lv_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: sandalwood
+    status: verified
+    sources:
+    - lv_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Pur Santal - Louis Vuitton (UK)
+    url: https://uk.louisvuitton.com/eng-gb/products/pur-santal-perfume-nvprod7270125v/LP0459
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, perfumer and notes come from the house's UK product page (uk.louisvuitton.com). Notes are the house's key
+  notes plus materials named in its description, listed unlayered because the page gives no top/heart/base order.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Product page was listed on the house's All Perfumes page on 2026-12-22; sold as a 100 ml spray (a 200 ml and travel formats
+  may also exist).
+- 'Draft: only 2 house-named notes, so it cannot ship live.'
+- The page shows an 'Eau de Parfum' line under the product details, though the product title says 'Perfume'; the explicit
+  label was used. The house also mentions 'two musky floral notes' without naming them.

@@ -1,0 +1,94 @@
+id: ex-nihilo-citizen-x-edp
+house: ex-nihilo
+name: "Citizen X"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Yann Vasnier"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "white pepper"
+    status: verified
+    sources:
+    - h
+  - note: "mastic"
+    display: "Mastic Tree"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "iris"
+    display: "Iris absolute"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "amber woods"
+    display: "Ambery Woods"
+    status: verified
+    sources:
+    - h
+  - note: "incense"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "elegant"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Citizen X Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/citizen-x-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#eef0dc"
+  juice: "#dde2c0"
+  cap: "faceted"
+  cap_colour: "#c8ccd0"
+  accent: "#c8ccd0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c8ccd0"
+  source: "h"

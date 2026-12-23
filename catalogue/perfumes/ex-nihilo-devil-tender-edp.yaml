@@ -1,0 +1,108 @@
+id: ex-nihilo-devil-tender-edp
+house: ex-nihilo
+name: "Devil Tender"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Nadège Le Garlantezec"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "grapefruit"
+    display: "Pink Grapefruit"
+    status: verified
+    sources:
+    - h
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - h
+  - note: "peach"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    display: "Rose Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "rosewater"
+    display: "Rose Water"
+    status: verified
+    sources:
+    - h
+  - note: "petalia"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - h
+  - note: "suede"
+    display: "Suede accord"
+    status: verified
+    sources:
+    - h
+  - note: "cedar"
+    display: "White Cedarwood"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "autumn"
+  status: editorial
+occasions:
+  value:
+  - "date"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "playful"
+  - "sweet"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Devil Tender Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/devil-tender-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f8e4ea"
+  juice: "#f0c4d4"
+  cap: "faceted"
+  cap_colour: "#c9ad6a"
+  accent: "#c9ad6a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9ad6a"
+  source: "h"

@@ -1,0 +1,112 @@
+id: ex-nihilo-chandigarh-express-edp
+house: ex-nihilo
+name: "Chandigarh Express"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Gaël Montero"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - h
+  - note: "mandarin"
+    status: verified
+    sources:
+    - h
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "leather"
+    display: "Leather accord"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    status: verified
+    sources:
+    - h
+  - note: "davana"
+    status: verified
+    sources:
+    - h
+  - note: "mahonial"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    status: verified
+    sources:
+    - h
+  - note: "benzoin"
+    status: verified
+    sources:
+    - h
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Leather"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "warm"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Chandigarh Express Eau de Parfum - Ex Nihilo (official product page)"
+    url: https://www.ex-nihilo-paris.com/products/chandigarh-express-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, perfumer and notes come from the house's own product page (ex-nihilo-paris.com), which labels top, heart and base. Notes named only in the page's prose text and not in its labelled list are not included. Launch year is not on the page and no press was searched, so it is not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#14120e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d8c48c"
+  accent: "#d8c48c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d8c48c"
+  source: "h"
