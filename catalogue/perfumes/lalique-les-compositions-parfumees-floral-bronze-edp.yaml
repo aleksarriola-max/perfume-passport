@@ -1,0 +1,97 @@
+id: lalique-les-compositions-parfumees-floral-bronze-edp
+house: lalique
+name: Les Compositions Parfumées Floral Bronze
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: geranium
+    display: Bourbon Geranium
+    status: verified
+    sources:
+    - h
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: oud
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    display: Vetyver
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Les Compositions Parfumées Floral Bronze, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/les-compositions-parfumees-floral-bronze-eau-de-parfum-tk12201
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- 'excluded_prose_only: rhubarb is named in the prose (opening) but not in the labelled notes (D-011: labelled pyramid has 7 notes, kept).'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e6e8dc"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#1b1b1b"
+  accent: "#b8b8b8"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c8ccd0"
+  source: "h"

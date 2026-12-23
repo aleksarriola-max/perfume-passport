@@ -1,0 +1,101 @@
+id: bond-no-9-brooklyn-edp
+house: bond-no-9
+name: Brooklyn
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - b9
+  - note: cardamom
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: cypress
+    display: Cypress-wood
+    status: verified
+    sources:
+    - b9
+  - note: geranium
+    display: Geranium Leaves
+    status: verified
+    sources:
+    - b9
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - b9
+  - note: leather
+    status: verified
+    sources:
+    - b9
+  - note: guaiac wood
+    status: verified
+    sources:
+    - b9
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Brooklyn - Bond No. 9 New York
+    url: https://www.bondno9.com/products/brooklyn
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
+bottle:
+  body: "flask"
+  shoulders: "chamfered"
+  glass: "#f0f2d8"
+  juice: "#eef0dc"
+  cap: "flat"
+  cap_colour: "#e8e8d0"
+  accent: "#b8bcc4"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d8483a"
+  source: "b9"

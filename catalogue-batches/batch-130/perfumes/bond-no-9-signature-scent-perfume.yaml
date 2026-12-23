@@ -1,0 +1,71 @@
+id: bond-no-9-signature-scent-perfume
+house: bond-no-9
+name: Signature Scent
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: oud
+    display: Oud Extract
+    status: verified
+    sources:
+    - b9
+  - note: rose
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - b9
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Signature Scent - Bond No. 9 New York
+    url: https://www.bondno9.com/products/new-york-signature-scent
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the page describes Signature Scent as ''Bond No. 9 Perfume'', a 30 percent concentration and pure perfume rather than the house''s usual 20 percent eau de parfum (house text), so it is recorded as Perfume (D-017), although the house''s catalogue type field says Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.

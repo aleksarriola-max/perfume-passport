@@ -1,0 +1,110 @@
+id: etro-etra-edt
+house: etro
+name: Etra
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - etro_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: geranium
+    display: Bourbon Geranium
+    status: verified
+    sources:
+    - etro_page
+  - note: rose
+    display: Rose Essence
+    status: verified
+    sources:
+    - etro_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - etro_page
+  - note: allspice
+    status: verified
+    sources:
+    - etro_page
+  heart:
+  - note: sandalwood
+    display: Sandalwood Mysore
+    status: verified
+    sources:
+    - etro_page
+  - note: milk
+    display: Milk Accord
+    status: verified
+    sources:
+    - etro_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - etro_page
+  - note: vanilla
+    status: verified
+    sources:
+    - etro_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - etro_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  etro_page:
+    kind: official
+    title: Etra EDT 100 ml - ETRO (US)
+    url: https://www.etro.com/us-en/etra-edt-100-ml-UGAA0001A5001T9994.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (etro.com/us-en).
+  Launch year and perfumer are not stated on the page and no press was searched, so
+  both are not_verified.
+- The page labels top, heart and base notes, so layers are published. Wording is the
+  house's; materials mapped to catalogue vocabulary with the house wording in display.
+- The top-note line reads 'bourbon geranium, rose essence, ceylon, cinnamon, allspice'.
+  'Ceylon' is given alone (not 'Ceylon cinnamon'), so it is left out rather than guessed.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2f2e4"
+  juice: "#e6e8c8"
+  cap: "cylinder"
+  cap_colour: "#c4c8cc"
+  accent: "#c4c8cc"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f2ea"
+  source: "etro_page"

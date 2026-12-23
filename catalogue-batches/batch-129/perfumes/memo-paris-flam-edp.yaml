@@ -1,0 +1,102 @@
+id: memo-paris-flam-edp
+house: memo-paris
+name: "Flåm"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Nadège Le Garlantezec"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - h
+  - note: "bitter orange"
+    display: "Bitter Orange Essence"
+    status: verified
+    sources:
+    - h
+  - note: "clary sage"
+    display: "Clary Sage Essence"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine sambac"
+    display: "Jasmine Sambac Absolute"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "cedar"
+    display: "Cedarwood Essence"
+    status: verified
+    sources:
+    - h
+  - note: "tonka bean"
+    display: "Tonka Bean Resinoid"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    display: "Vanilla Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "cashmeran"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "casual"
+  - "day"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Flåm Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/flam-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."

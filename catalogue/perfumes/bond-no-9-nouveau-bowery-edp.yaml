@@ -1,0 +1,109 @@
+id: bond-no-9-nouveau-bowery-edp
+house: bond-no-9
+name: Nouveau Bowery
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lime
+    status: verified
+    sources:
+    - b9
+  - note: bergamot
+    status: verified
+    sources:
+    - b9
+  - note: basil
+    status: verified
+    sources:
+    - b9
+  - note: thyme
+    status: verified
+    sources:
+    - b9
+  - note: mandarin
+    display: Italian Mandarin
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: lily
+    display: Wild Lily
+    status: verified
+    sources:
+    - b9
+  - note: violet wood
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - b9
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - b9
+  - note: vetiver
+    status: verified
+    sources:
+    - b9
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Nouveau Bowery - Bond No. 9 New York
+    url: https://www.bondno9.com/products/nouveau-bowery
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
+bottle:
+  body: "flask"
+  shoulders: "chamfered"
+  glass: "#f2e8a0"
+  juice: "#e8d030"
+  cap: "flat"
+  cap_colour: "#d8e4e8"
+  accent: "#b8bcc4"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#b8c060"
+  source: "b9"

@@ -1,0 +1,104 @@
+id: lalique-encre-noire-sport-edt
+house: lalique
+name: Encre Noire Sport
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: cypress
+    status: verified
+    sources:
+    - h
+  - note: grapefruit
+    status: verified
+    sources:
+    - h
+  - note: lavender
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: vetiver
+    display: Vetyver
+    status: verified
+    sources:
+    - h
+  - note: aquatic
+    display: Aquatic Accord
+    status: verified
+    sources:
+    - h
+  - note: nutmeg
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cashmere wood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Encre Noire Sport, Eau de Toilette — Lalique (US)
+    url: https://us.lalique.com/products/encre-noire-sport-eau-de-toilette-m13201-s
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#1c1c22"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1c1c1c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#ffffff"
+  source: "h"

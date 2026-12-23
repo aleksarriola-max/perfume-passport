@@ -1,0 +1,99 @@
+id: lalique-lalique-white-edt
+house: lalique
+name: Lalique White
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - h
+  - note: elemi
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: white pepper
+    status: verified
+    sources:
+    - h
+  - note: nutmeg
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: White Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: amber
+    display: White Amber
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Lalique White, Eau de Toilette — Lalique (US)
+    url: https://us.lalique.com/products/lalique-white-eau-de-toilette-q13201
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- '"Sicilian Tamarin" is listed in the top notes but is not clearly a known material, so it is not recorded as a note.'

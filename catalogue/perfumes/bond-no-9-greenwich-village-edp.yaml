@@ -1,0 +1,116 @@
+id: bond-no-9-greenwich-village-edp
+house: bond-no-9
+name: Greenwich Village
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - b9
+  - note: lychee
+    status: verified
+    sources:
+    - b9
+  - note: mandarin
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: peony
+    display: White Peony
+    status: verified
+    sources:
+    - b9
+  - note: water lily
+    display: Waterlily
+    status: verified
+    sources:
+    - b9
+  - note: jasmine
+    display: Jasmine Petals
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - b9
+  - note: musk
+    display: Peach Musk
+    status: verified
+    sources:
+    - b9
+  - note: vanilla
+    status: verified
+    sources:
+    - b9
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - b9
+  - note: praline
+    status: verified
+    sources:
+    - b9
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Greenwich Village - Bond No. 9 New York
+    url: https://www.bondno9.com/products/greenwich-village
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#1fa89a"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#1fa89a"
+  accent: "#d8b83a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8b83a"
+  source: "b9"

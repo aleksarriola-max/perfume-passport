@@ -1,0 +1,88 @@
+id: lalique-mon-premier-cristal-tendre-absolu
+house: lalique
+name: Mon Premier Cristal Tendre
+live: true
+concentration:
+  value: Absolu
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Sidonie Lancesseur
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: pear
+    display: Pear Granita
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    display: Powdery Rose / Rose Essence / Rose Petals
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Mon Premier Cristal Tendre, Absolu — Lalique (US)
+    url: https://us.lalique.com/products/mon-premier-cristal-tendre-absolu-de-parfum-aa11101
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name. Perfumer named on the same page.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Three rose wordings in the heart notes are merged into one rose entry (same-layer duplicates are not allowed).
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f0cdd0"
+  opaque: true
+  cap: "sphere"
+  cap_colour: "#e8b8b8"
+  accent: "#d9b96a"
+  label: "none"
+  label_size: "small"
+  source: "h"

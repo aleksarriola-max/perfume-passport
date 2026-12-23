@@ -1,0 +1,93 @@
+id: bond-no-9-new-york-spring-fling-edp
+house: bond-no-9
+name: New York Spring Fling
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    display: Lilly of the Valley
+    status: verified
+    sources:
+    - b9
+  - note: passion flower
+    display: Passionflower
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: honeysuckle
+    status: verified
+    sources:
+    - b9
+  - note: freesia
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: jasmine
+    status: verified
+    sources:
+    - b9
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - b9
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: New York Spring Fling - Bond No. 9 New York
+    url: https://www.bondno9.com/products/new-york-spring-fling
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- The house's flat 'Notes:' line (lily of the valley, passion flower, honeysuckle, jasmine, freesia, amber, musk) differs from its labelled pyramid; the pyramid is used and amber and musk are left out.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "chamfered"
+  glass: "#4a22b0"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#d0307f"
+  accent: "#d0307f"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d8dae0"
+  source: "b9"

@@ -1,0 +1,133 @@
+id: bond-no-9-eau-de-new-york-edp
+house: bond-no-9
+name: Eau de New York
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - b9
+  - note: mandarin
+    status: verified
+    sources:
+    - b9
+  - note: grapefruit
+    status: verified
+    sources:
+    - b9
+  - note: petitgrain
+    display: Petit grain Leaves
+    status: verified
+    sources:
+    - b9
+  - note: aquatic
+    display: Green Watery Accord
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - b9
+  - note: gardenia
+    status: verified
+    sources:
+    - b9
+  - note: cyclamen
+    status: verified
+    sources:
+    - b9
+  - note: lily
+    display: White Lily
+    status: verified
+    sources:
+    - b9
+  - note: verbena
+    display: Basil Verbena
+    status: verified
+    sources:
+    - b9
+  - note: jasmine
+    display: Jasmin Petals
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - b9
+  - note: oakmoss
+    display: Oak moss
+    status: verified
+    sources:
+    - b9
+  - note: musk
+    display: Skin Musk
+    status: verified
+    sources:
+    - b9
+  - note: white wood
+    display: White Woods
+    status: verified
+    sources:
+    - b9
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Eau de New York - Bond No. 9 New York
+    url: https://www.bondno9.com/products/eau-de-new-york
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f3f3f3"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#e6e8ee"
+  accent: "#c9ccd2"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8a0b0"
+  source: "b9"

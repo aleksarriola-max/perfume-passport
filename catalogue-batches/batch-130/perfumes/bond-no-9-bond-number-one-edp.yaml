@@ -1,0 +1,96 @@
+id: bond-no-9-bond-number-one-edp
+house: bond-no-9
+name: Bond Number One
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian Bergamont
+    status: verified
+    sources:
+    - b9
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - b9
+  - note: rose
+    status: verified
+    sources:
+    - b9
+  - note: jasmine
+    display: Jasmine Petals
+    status: verified
+    sources:
+    - b9
+  - note: tonka bean
+    display: Brazilian tonka bean
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources:
+    - b9
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - b9
+  - note: cashmere wood
+    status: verified
+    sources:
+    - b9
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Bond Number One - Bond No. 9 New York
+    url: https://www.bondno9.com/products/bond-number-one
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.

@@ -1,0 +1,108 @@
+id: lalique-les-compositions-parfumees-electric-purple-edp
+house: lalique
+name: Les Compositions Parfumées Electric Purple
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    display: Grapefruit Essence
+    status: verified
+    sources:
+    - h
+  - note: mint
+    display: Mint Leaves
+    status: verified
+    sources:
+    - h
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: artemisia
+    display: Artemisia Essence
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant
+    status: verified
+    sources:
+    - h
+  - note: boysenberry
+    display: Boysenberry NP
+    status: verified
+    sources:
+    - h
+  base:
+  - note: helvetolide
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Patchouli Essence
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Les Compositions Parfumées Electric Purple, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/les-compositions-parfumees-electric-purple-eau-de-parfum-ffb12201
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#d8cce8"
+  juice: "#c9b4e2"
+  cap: "cylinder"
+  cap_colour: "#f5f5f2"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f6f4f4"
+  source: "h"

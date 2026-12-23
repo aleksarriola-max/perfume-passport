@@ -1,0 +1,75 @@
+id: bond-no-9-chinatown-edp
+house: bond-no-9
+name: Chinatown
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach blossom
+    display: Peach Blossoms
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - b9
+  - note: peony
+    status: verified
+    sources:
+    - b9
+  - note: tuberose
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: cardamom
+    status: verified
+    sources:
+    - b9
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Chinatown - Bond No. 9 New York
+    url: https://www.bondno9.com/products/chinatown
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- 'Generic or non-material wording not recorded as notes: Spicy Woods.'
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.

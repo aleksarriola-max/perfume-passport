@@ -1,0 +1,110 @@
+id: etro-heliotrope-edt
+house: etro
+name: Heliotrope
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - etro_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: hawthorn
+    status: verified
+    sources:
+    - etro_page
+  - note: almond
+    display: Sweet Almond
+    status: verified
+    sources:
+    - etro_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - etro_page
+  - note: petitgrain
+    status: verified
+    sources:
+    - etro_page
+  - note: bergamot
+    status: verified
+    sources:
+    - etro_page
+  heart:
+  - note: heliotrope
+    display: Heliotrope Flower
+    status: verified
+    sources:
+    - etro_page
+  - note: almond
+    display: Sweet Almond
+    status: verified
+    sources:
+    - etro_page
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - etro_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - etro_page
+  - note: musk
+    status: verified
+    sources:
+    - etro_page
+  - note: vanilla
+    status: verified
+    sources:
+    - etro_page
+  - note: peru balsam
+    display: Balsam of Peru
+    status: verified
+    sources:
+    - etro_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  etro_page:
+    kind: official
+    title: Heliotrope EDT 100 ml - ETRO (US)
+    url: https://www.etro.com/us-en/heliotrope-edt-100-ml-UGAA0002A5001T9994.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (etro.com/us-en).
+  Launch year and perfumer are not stated on the page and no press was searched, so
+  both are not_verified.
+- The page labels top, heart and base notes, so layers are published. Wording is the
+  house's; materials mapped to catalogue vocabulary with the house wording in display.
+- Sweet almond appears in both top and heart on the house page; it is kept in both
+  layers (different layers).

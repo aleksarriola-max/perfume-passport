@@ -1,0 +1,110 @@
+id: memo-paris-winter-palace-edp
+house: memo-paris
+name: "Winter Palace"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Aliénor Massenet"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - h
+  - note: "clove"
+    display: "Clove Essence"
+    status: verified
+    sources:
+    - h
+  - note: "lemon"
+    display: "Lemon Essence"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "mate"
+    status: verified
+    sources:
+    - h
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - h
+  - note: "red tea"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vanilla"
+    display: "Vanilla Extract"
+    status: verified
+    sources:
+    - h
+  - note: "benzoin"
+    display: "Benzoin Resinoid"
+    status: verified
+    sources:
+    - h
+  - note: "labdanum"
+    display: "Cistus Labdanum Absolute"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "formal"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "cosy"
+  - "elegant"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Winter Palace Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/winter-palace-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e8d6d6"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#c9a85a"
+  accent: "#c9a85a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#8a6a4a"
+  source: "h"

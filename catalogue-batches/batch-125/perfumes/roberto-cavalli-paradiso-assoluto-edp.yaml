@@ -1,0 +1,82 @@
+id: roberto-cavalli-paradiso-assoluto-edp
+house: roberto-cavalli
+name: "Paradiso Assoluto"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - rc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pink pepper"
+    display: "Pink Peppercorn"
+    status: verified
+    sources:
+    - rc_page
+  - note: "wisteria"
+    status: verified
+    sources:
+    - rc_page
+  heart:
+  - note: "jasmine"
+    display: "Wild Jasmine"
+    status: verified
+    sources:
+    - rc_page
+  - note: "lily"
+    display: "Red Lily"
+    status: verified
+    sources:
+    - rc_page
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - rc_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - rc_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - rc_page
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "soft"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rc_page:
+    kind: official
+    title: "Paradiso Assoluto Eau de Parfum 50 ml - Roberto Cavalli (UK)"
+    url: https://www.robertocavalli.com/en-gb/women/fragrances/paradiso-assoluto-eau-de-parfum-50-ml--SAW005-SA009-E0293.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own UK product page (robertocavalli.com, fragrance licensed to Inter Parfums). The page labels the notes TOP, MID and DRY DOWN (DRY), so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

@@ -1,0 +1,106 @@
+id: lalique-amethyst-edp
+house: lalique
+name: Amethyst
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackberry
+    status: verified
+    sources:
+    - h
+  - note: blackberry bush leaves
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant
+    status: verified
+    sources:
+    - h
+  - note: raspberry
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    display: Wild Rose
+    status: verified
+    sources:
+    - h
+  - note: lily ylang
+    status: verified
+    sources:
+    - h
+  - note: peony
+    display: Purple Peony
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Amethyst, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/amethyst-eau-de-parfum-p12200-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- '"Sensual Wood" is generic and not recorded. "Lily Ylang" is kept as the house wrote it (a note of its own) rather than split into lily and ylang-ylang.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#c050b0"
+  juice: "#b0309a"
+  cap: "block"
+  cap_colour: "#b84aa8"
+  accent: "#c8c8c8"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f0c8ec"
+  source: "h"

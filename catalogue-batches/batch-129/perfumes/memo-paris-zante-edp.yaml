@@ -1,0 +1,99 @@
+id: memo-paris-zante-edp
+house: memo-paris
+name: "Zante"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Sophie Labbé"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "petitgrain"
+    display: "Petit Grain Essence"
+    status: verified
+    sources:
+    - h
+  - note: "mandarin"
+    display: "Mandarin Essence"
+    status: verified
+    sources:
+    - h
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "neroli"
+    display: "Neroli Essence"
+    status: verified
+    sources:
+    - h
+  - note: "rosemary"
+    display: "Rosemary Essence"
+    status: verified
+    sources:
+    - h
+  - note: "lavender"
+    display: "Lavender Essence"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "patchouli"
+    display: "Patchouli Indonesia Essence"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Aromatic"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "clean"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Zante Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/zante-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."

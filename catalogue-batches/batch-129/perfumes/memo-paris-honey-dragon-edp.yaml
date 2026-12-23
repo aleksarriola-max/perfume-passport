@@ -1,0 +1,99 @@
+id: memo-paris-honey-dragon-edp
+house: memo-paris
+name: "Honey Dragon"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Aliénor Massenet"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - h
+  - note: "ginger"
+    display: "Fresh Ginger Essence"
+    status: verified
+    sources:
+    - h
+  - note: "black pepper"
+    display: "Fresh Black Pepper Essence"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "incense"
+    status: verified
+    sources:
+    - h
+  - note: "myrrh"
+    display: "Myrrh Essence"
+    status: verified
+    sources:
+    - h
+  - note: "cinnamon"
+    display: "Cinnamon Bark Essence"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "opoponax"
+    display: "Opoponax Resinoid"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    display: "Vanilla Extract"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "date"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "bold"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Honey Dragon Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/honey-dragon-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."

@@ -1,0 +1,127 @@
+id: bond-no-9-greenpoint-edp
+house: bond-no-9
+name: Greenpoint
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - b9
+  - note: cardamom
+    display: Cardamon
+    status: verified
+    sources:
+    - b9
+  - note: bergamot
+    display: Bergamot Zest
+    status: verified
+    sources:
+    - b9
+  - note: pimento leaf
+    display: Pimento leaves
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: marine
+    status: verified
+    sources:
+    - b9
+  - note: rose
+    status: verified
+    sources:
+    - b9
+  - note: jasmine
+    status: verified
+    sources:
+    - b9
+  - note: magnolia
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: cedar
+    status: verified
+    sources:
+    - b9
+  - note: amber
+    display: Sea Amber
+    status: verified
+    sources:
+    - b9
+  - note: treemoss
+    display: Tree Moss
+    status: verified
+    sources:
+    - b9
+  - note: musk
+    status: verified
+    sources:
+    - b9
+  - note: vetiver
+    status: verified
+    sources:
+    - b9
+  - note: ambrettolide
+    display: Ambrettoilide
+    status: verified
+    sources:
+    - b9
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Greenpoint - Bond No. 9 New York
+    url: https://www.bondno9.com/products/greenpoint
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "chamfered"
+  glass: "#c4e8cb"
+  juice: "#3fa65a"
+  cap: "flat"
+  cap_colour: "#c9ccd2"
+  accent: "#c9ccd2"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c9ccd2"
+  source: "b9"

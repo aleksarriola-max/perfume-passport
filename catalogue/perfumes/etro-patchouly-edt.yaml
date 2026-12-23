@@ -1,0 +1,133 @@
+id: etro-patchouly-edt
+house: etro
+name: Patchouly
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - etro_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - etro_page
+  - note: orange
+    display: Florida Orange
+    status: verified
+    sources:
+    - etro_page
+  - note: lavender
+    status: verified
+    sources:
+    - etro_page
+  - note: artemisia
+    status: verified
+    sources:
+    - etro_page
+  - note: cypress
+    status: verified
+    sources:
+    - etro_page
+  - note: peppermint
+    status: verified
+    sources:
+    - etro_page
+  heart:
+  - note: geranium
+    display: Bourbon Geranium
+    status: verified
+    sources:
+    - etro_page
+  - note: jasmine
+    status: verified
+    sources:
+    - etro_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - etro_page
+  - note: sandalwood
+    display: Sandalwood Mysore
+    status: verified
+    sources:
+    - etro_page
+  - note: patchouli
+    status: verified
+    sources:
+    - etro_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - etro_page
+  - note: vanilla
+    status: verified
+    sources:
+    - etro_page
+  - note: incense
+    status: verified
+    sources:
+    - etro_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - etro_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  etro_page:
+    kind: official
+    title: Patchouly EDT 100 ml - ETRO (US)
+    url: https://www.etro.com/us-en/patchouly-edt-100-ml-UGAA0004A5001T9994.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (etro.com/us-en).
+  Launch year and perfumer are not stated on the page and no press was searched, so
+  both are not_verified.
+- The page labels top, heart and base notes, so layers are published. Wording is the
+  house's; materials mapped to catalogue vocabulary with the house wording in display.
+- The house spells the name 'Patchouly'; kept.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4efe0"
+  juice: "#e0a812"
+  cap: "cylinder"
+  cap_colour: "#c8c8cc"
+  accent: "#c8c8cc"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f8f6ee"
+  source: "etro_page"

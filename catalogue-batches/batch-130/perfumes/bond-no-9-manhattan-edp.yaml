@@ -1,0 +1,125 @@
+id: bond-no-9-manhattan-edp
+house: bond-no-9
+name: Manhattan
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coriander
+    status: verified
+    sources:
+    - b9
+  - note: immortelle
+    display: Corsican Immortelle
+    status: verified
+    sources:
+    - b9
+  - note: nutmeg
+    status: verified
+    sources:
+    - b9
+  - note: bergamot
+    status: verified
+    sources:
+    - b9
+  - note: saffron
+    display: Gold Saffron
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: gingerbread
+    status: verified
+    sources:
+    - b9
+  - note: cashmere wood
+    status: verified
+    sources:
+    - b9
+  - note: broom
+    display: French Genet
+    status: verified
+    sources:
+    - b9
+  - note: jasmine
+    display: Star Jasmine
+    status: verified
+    sources:
+    - b9
+  - note: cistus
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: plum
+    display: Red Plum
+    status: verified
+    sources:
+    - b9
+  - note: honey
+    status: verified
+    sources:
+    - b9
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - b9
+  - note: musk
+    display: Oriental Musk
+    status: verified
+    sources:
+    - b9
+  - note: sandalwood
+    display: Creamy Sandalwood
+    status: verified
+    sources:
+    - b9
+  - note: suede
+    status: verified
+    sources:
+    - b9
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Manhattan - Bond No. 9 New York
+    url: https://www.bondno9.com/products/manhattan
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.

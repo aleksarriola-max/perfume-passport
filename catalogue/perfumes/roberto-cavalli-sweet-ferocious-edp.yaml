@@ -1,0 +1,106 @@
+id: roberto-cavalli-sweet-ferocious-edp
+house: roberto-cavalli
+name: "Sweet Ferocious"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - rc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pomelo"
+    status: verified
+    sources:
+    - rc_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - rc_page
+  - note: "orange"
+    display: "Orange Peel"
+    status: verified
+    sources:
+    - rc_page
+  - note: "elemi"
+    display: "Elemi P2F"
+    status: verified
+    sources:
+    - rc_page
+  heart:
+  - note: "vanilla tonka"
+    status: verified
+    sources:
+    - rc_page
+  - note: "ambere extreme"
+    status: verified
+    sources:
+    - rc_page
+  - note: "oud"
+    status: verified
+    sources:
+    - rc_page
+  base:
+  - note: "cypriol"
+    status: verified
+    sources:
+    - rc_page
+  - note: "guaiac wood"
+    status: verified
+    sources:
+    - rc_page
+  - note: "sandalwood"
+    display: "Santal"
+    status: verified
+    sources:
+    - rc_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "bold"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rc_page:
+    kind: official
+    title: "Roberto Cavalli Sweet Ferocious Eau de Parfum 75 ml - Roberto Cavalli (UK)"
+    url: https://www.robertocavalli.com/en-gb/women/fragrances/roberto-cavalli-sweet-ferocious-eau-de-parfum-75-ml--SAW026-SA034-E0293.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own UK product page (robertocavalli.com, fragrance licensed to Inter Parfums). The page labels the notes TOP, MID and DRY DOWN (DRY), so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#d8b468"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d4b062"
+  accent: "#1a1a1a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  source: "rc_page"

@@ -1,0 +1,113 @@
+id: memo-paris-tamarindo-edp
+house: memo-paris
+name: "Tamarindo"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Sophie Labbé"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "pineapple"
+    status: verified
+    sources:
+    - h
+  - note: "orange"
+    display: "Orange Essence"
+    status: verified
+    sources:
+    - h
+  - note: "bergamot"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "jasmine"
+    display: "Jasmine Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "peach"
+    status: verified
+    sources:
+    - h
+  - note: "freesia"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "benzoin"
+    display: "Benzoin Resinoid"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    display: "Patchouli Essence"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    display: "Vanilla Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "casual"
+  - "day"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "playful"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Tamarindo Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/tamarindo-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e8d6d6"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#c9a85a"
+  accent: "#c9a85a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#a98a5a"
+  source: "h"

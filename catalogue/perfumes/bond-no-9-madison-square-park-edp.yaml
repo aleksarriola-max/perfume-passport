@@ -1,0 +1,96 @@
+id: bond-no-9-madison-square-park-edp
+house: bond-no-9
+name: Madison Square Park
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grape hyacinth
+    status: verified
+    sources:
+    - b9
+  - note: huckleberry
+    status: verified
+    sources:
+    - b9
+  - note: prairie dropseed grass
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: rose
+    display: Red Leaf Rose
+    status: verified
+    sources:
+    - b9
+  - note: tulip
+    display: Red Hunter Tulips
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: hoptree
+    status: verified
+    sources:
+    - b9
+  - note: teak
+    display: Teakwood
+    status: verified
+    sources:
+    - b9
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Madison Square Park - Bond No. 9 New York
+    url: https://www.bondno9.com/products/madison-square-park
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
+bottle:
+  body: "flask"
+  shoulders: "chamfered"
+  glass: "#e8208c"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#b8d630"
+  accent: "#c8ccd0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#b8d630"
+  source: "b9"

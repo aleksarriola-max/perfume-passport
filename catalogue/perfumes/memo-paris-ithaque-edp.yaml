@@ -1,0 +1,117 @@
+id: memo-paris-ithaque-edp
+house: memo-paris
+name: "Ithaque"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Marypierre Julien"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - h
+  - note: "bitter orange"
+    display: "Bitter Orange Essence"
+    status: verified
+    sources:
+    - h
+  - note: "mandarin"
+    display: "Mandarin Essence"
+    status: verified
+    sources:
+    - h
+  - note: "juniper"
+    display: "Juniper Berry Essence"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "red currant"
+    display: "Redcurrant"
+    status: verified
+    sources:
+    - h
+  - note: "blackcurrant bud"
+    display: "Blackcurrant Buds Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "blackcurrant"
+    display: "Cassis Celeste"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    display: "Jasmine Absolute"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "cedar"
+    display: "Cedarwood Essence"
+    status: verified
+    sources:
+    - h
+  - note: "patchouli"
+    display: "Patchouli Essence"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "casual"
+  - "day"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Ithaque Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/ithaque-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."
+bottle:
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#f0dcd8"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#c9a24a"
+  accent: "#c9a24a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c9b27a"
+  source: "h"

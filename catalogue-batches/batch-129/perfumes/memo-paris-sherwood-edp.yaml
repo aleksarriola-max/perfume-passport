@@ -1,0 +1,94 @@
+id: memo-paris-sherwood-edp
+house: memo-paris
+name: "Sherwood"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Juliette Karagueuzoglou"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant bud"
+    display: "Blackcurrant Bud Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "pink pepper"
+    display: "Pink Pepper Extract"
+    status: verified
+    sources:
+    - h
+  - note: "carrot seed"
+    display: "Carrot Seed Essence"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "orange blossom"
+    display: "Orange Flower Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    display: "Rose Essence"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "sandalwood"
+    display: "Sandalwood Essence"
+    status: verified
+    sources:
+    - h
+  - note: "oak"
+    display: "Oakwood"
+    status: verified
+    sources:
+    - h
+  - note: "cashmeran"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Woody"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "office"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Sherwood Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/sherwood-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."

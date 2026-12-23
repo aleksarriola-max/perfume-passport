@@ -1,0 +1,88 @@
+id: lalique-hommage-alain-delon-edp
+house: lalique
+name: Hommage Alain Delon
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Lemon Italy Torchio Essence
+    status: verified
+    sources:
+    - h
+  - note: black pepper
+    display: Black Pepper Essence
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    display: Cardamom Guatemala Essence
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - h
+  - note: nutmeg
+    display: Nutmeg Essence
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    display: Sheer Musks
+    status: verified
+    sources:
+    - h
+  - note: cashmeran
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Hommage Alain Delon, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/hommage-alain-delon-eau-de-parfum-850315
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.

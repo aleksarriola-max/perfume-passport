@@ -1,0 +1,119 @@
+id: lalique-fusion-extrait-de-parfum
+house: lalique
+name: Fusion
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - h
+  - note: ambrette
+    status: verified
+    sources:
+    - h
+  - note: wheat
+    display: Wheat Absolute
+    status: verified
+    sources:
+    - h
+  - note: sesame
+    display: Sesame Absolute
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: bran
+    display: Wheat bran Absolute
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Iris butter
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    display: Orange Blossom Absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: ambroxan
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    display: Tonka Bean Absolute
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Fusion, Extrait de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/flacon-fusion-20-ml-perfume-extract-t11108
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- Centenary limited edition of ten numbered 20 ml flacons (2022, per the page). Product page title is "Flacon Fusion 20 ml, Perfume Extract"; the product-information line reads Extrait de Parfum.
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f4f0ee"
+  juice: "#d9701a"
+  cap: "tall-cylinder"
+  cap_colour: "#111111"
+  accent: "#d4af37"
+  label: "none"
+  label_size: "small"
+  source: "h"

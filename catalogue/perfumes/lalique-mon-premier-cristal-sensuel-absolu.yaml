@@ -1,0 +1,102 @@
+id: lalique-mon-premier-cristal-sensuel-absolu
+house: lalique
+name: Mon Premier Cristal Sensuel
+live: true
+concentration:
+  value: Absolu
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Karine Dubreuil-Séreni
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: heliotrope
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Mon Premier Cristal Sensuel, Absolu — Lalique (US)
+    url: https://us.lalique.com/products/mon-premier-cristal-sensuel-absolu-de-parfum-aa11100
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name. Perfumer named on the same page.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#e8a6b8"
+  opaque: true
+  cap: "sphere"
+  cap_colour: "#c2185b"
+  accent: "#d9b96a"
+  label: "none"
+  label_size: "small"
+  source: "h"

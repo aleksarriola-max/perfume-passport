@@ -1,0 +1,120 @@
+id: lalique-lalique-white-in-black-edp
+house: lalique
+name: Lalique White In Black
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - h
+  - note: grapefruit
+    status: verified
+    sources:
+    - h
+  - note: incense
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cardamom
+    display: Cardamom Oil
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - h
+  - note: elemi
+    display: Elemi Oil
+    status: verified
+    sources:
+    - h
+  - note: lavandin
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: White Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Patchouli Oil
+    status: verified
+    sources:
+    - h
+  - note: tolu balsam
+    status: verified
+    sources:
+    - h
+  - note: ambroxan
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Lalique White In Black, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/lalique-white-in-black-eau-de-parfum-gg12201-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#111111"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#c8c8c8"
+  accent: "#c8c8c8"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#ffffff"
+  source: "h"

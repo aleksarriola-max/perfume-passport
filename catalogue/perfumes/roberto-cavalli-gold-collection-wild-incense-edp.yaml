@@ -1,0 +1,105 @@
+id: roberto-cavalli-gold-collection-wild-incense-edp
+house: roberto-cavalli
+name: "Gold Collection Wild Incense"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - rc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "cognac"
+    display: "Cognac Oil"
+    status: verified
+    sources:
+    - rc_page
+  - note: "dates"
+    display: "Date Accord"
+    status: verified
+    sources:
+    - rc_page
+  - note: "incense"
+    status: verified
+    sources:
+    - rc_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - rc_page
+  - note: "leather"
+    display: "Dark Leather Accord"
+    status: verified
+    sources:
+    - rc_page
+  - note: "guaiac wood"
+    display: "Guaiac Oil"
+    status: verified
+    sources:
+    - rc_page
+  base:
+  - note: "tonka bean"
+    display: "Tonka Absolute"
+    status: verified
+    sources:
+    - rc_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - rc_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - rc_page
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "night"
+  - "formal"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "smoky"
+  - "bold"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rc_page:
+    kind: official
+    title: "Gold Collection Wild Incense Eau de Parfum 100 ml - Roberto Cavalli (UK)"
+    url: https://www.robertocavalli.com/en-gb/women/fragrances/gold-collection-wild-incense-eau-de-parfum-100-ml--SAW024-SA032-E0293.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own UK product page (robertocavalli.com, fragrance licensed to Inter Parfums). The page labels the notes TOP, MID and DRY DOWN (DRY), so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#141414"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#c98f6a"
+  accent: "#c98f6a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8b894"
+  source: "rc_page"

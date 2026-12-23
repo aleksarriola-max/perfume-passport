@@ -1,0 +1,96 @@
+id: bond-no-9-riverside-drive-edp
+house: bond-no-9
+name: Riverside Drive
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: violet
+    status: verified
+    sources:
+    - b9
+  - note: water fruits
+    display: Water Fruit
+    status: verified
+    sources:
+    - b9
+  - note: basil
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: pineapple
+    status: verified
+    sources:
+    - b9
+  - note: rose
+    status: verified
+    sources:
+    - b9
+  - note: lily of the valley
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - b9
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - b9
+  - note: sandalwood
+    status: verified
+    sources:
+    - b9
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - b9
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Riverside Drive - Bond No. 9 New York
+    url: https://www.bondno9.com/products/riverside-drive
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.

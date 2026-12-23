@@ -1,0 +1,98 @@
+id: memo-paris-corfu-edp
+house: memo-paris
+name: "Corfu"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Philippe Paparella"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - h
+  - note: "blackcurrant bud"
+    display: "Blackcurrant Buds Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "rhubarb"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    display: "Rose Essence"
+    status: verified
+    sources:
+    - h
+  - note: "geranium"
+    display: "Geranium Essence"
+    status: verified
+    sources:
+    - h
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "patchouli"
+    display: "Patchouli Essence"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - h
+  - note: "moss"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Fresh"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "casual"
+  - "day"
+  status: editorial
+tags:
+  value:
+  - "fresh"
+  - "bright"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Corfu Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/corfu-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."

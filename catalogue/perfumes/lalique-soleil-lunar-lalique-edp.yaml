@@ -1,0 +1,110 @@
+id: lalique-soleil-lunar-lalique-edp
+house: lalique
+name: Soleil Lunar Lalique
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Nathalie Lorson and Alexandra Monet
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarin Essence
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - h
+  - note: magnolia
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: lady of the night
+    status: verified
+    sources:
+    - h
+  - note: heliotrope
+    status: verified
+    sources:
+    - h
+  - note: ambrette
+    status: verified
+    sources:
+    - h
+  base:
+  - note: crystal moss
+    status: verified
+    sources:
+    - h
+  - note: grey amber
+    display: Grey Amber Accord
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Soleil Lunar Lalique, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/soleil-lunar-lalique-eau-de-parfum-ll12202
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name. Perfumer named on the same page.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- '"Crystal Moss" is kept as the house wrote it (a note of its own), not folded into plain moss.'
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4b890"
+  juice: "#e88a70"
+  cap: "dome"
+  cap_colour: "#d4af37"
+  accent: "#d4af37"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d4af37"
+  source: "h"

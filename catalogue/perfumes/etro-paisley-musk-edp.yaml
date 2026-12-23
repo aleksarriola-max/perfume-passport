@@ -1,0 +1,78 @@
+id: etro-paisley-musk-edp
+house: etro
+name: Paisley Musk
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - etro_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: red berries
+    display: Red Berries / Berries
+    status: verified
+    sources:
+    - etro_page
+  - note: musk
+    display: White Musks / Musk Accord
+    status: verified
+    sources:
+    - etro_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  etro_page:
+    kind: official
+    title: Paisley Musk EDP 80 ml - ETRO (US)
+    url: https://www.etro.com/us-en/paisley-musk-edp-80-ml-UGAA0021A5113T9994.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (etro.com/us-en).
+  Launch year and perfumer are not stated on the page and no press was searched, so
+  both are not_verified.
+- 'Draft: the house page names only two main notes (berries and a musk accord) and
+  gives no top/heart/base layers, so the passport has fewer than 4 notes (ship rule).
+  Notes are unlayered. The page''s own text (one sentence plus a ''Main notes'' line)
+  is the only note source; no ingredient list or pyramid is published. Sold in 40
+  ml and 80 ml; both sizes are one passport.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#e0a040"
+  juice: "#e8a838"
+  cap: "block"
+  cap_colour: "#d4b062"
+  accent: "#d4b062"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#8a2c40"
+  source: "etro_page"

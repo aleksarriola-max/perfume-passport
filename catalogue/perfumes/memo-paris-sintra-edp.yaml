@@ -1,0 +1,111 @@
+id: memo-paris-sintra-edp
+house: memo-paris
+name: "Sintra"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Philippe Paparella"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - h
+  - note: "red berries"
+    status: verified
+    sources:
+    - h
+  - note: "petitgrain"
+    display: "Petitgrain Essence"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "orange blossom"
+    display: "Orange Flower Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "cinnamon"
+    display: "Cinnamon Bark Essence"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    display: "Rose Absolute"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "vanilla"
+    display: "Vanilla Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "caramel"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "Marshmallow Musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Gourmand"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "casual"
+  - "date"
+  status: editorial
+tags:
+  value:
+  - "sweet"
+  - "cosy"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Sintra Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/sintra-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e8d6d6"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#c9a85a"
+  accent: "#c9a85a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c9a85a"
+  source: "h"

@@ -1,0 +1,104 @@
+id: roberto-cavalli-paradiso-rosa-edp
+house: roberto-cavalli
+name: "Paradiso Rosa"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - rc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - rc_page
+  - note: "bergamot"
+    display: "Italian Bergamot"
+    status: verified
+    sources:
+    - rc_page
+  - note: "grapefruit"
+    display: "Pink Grapefruit"
+    status: verified
+    sources:
+    - rc_page
+  - note: "raspberry"
+    status: verified
+    sources:
+    - rc_page
+  heart:
+  - note: "peony"
+    display: "Pink Peony Blossoms"
+    status: verified
+    sources:
+    - rc_page
+  - note: "rosewater"
+    status: verified
+    sources:
+    - rc_page
+  - note: "plumeria"
+    status: verified
+    sources:
+    - rc_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - rc_page
+  base:
+  - note: "benzoin"
+    display: "Benzoin Resin"
+    status: verified
+    sources:
+    - rc_page
+  - note: "coconut water"
+    status: verified
+    sources:
+    - rc_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - rc_page
+  - note: "musk"
+    display: "Fluffy Musk"
+    status: verified
+    sources:
+    - rc_page
+family:
+  value: "Fruity"
+  status: editorial
+seasons:
+  value:
+  - "spring"
+  - "summer"
+  status: editorial
+occasions:
+  value:
+  - "day"
+  - "casual"
+  status: editorial
+tags:
+  value:
+  - "playful"
+  - "sweet"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rc_page:
+    kind: official
+    title: "Paradiso Rosa Eau de Parfum 75 ml - Roberto Cavalli (UK)"
+    url: https://www.robertocavalli.com/en-gb/women/fragrances/paradiso-rosa-eau-de-parfum-75-ml--UALI12-II016-E0293.html
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own UK product page (robertocavalli.com, fragrance licensed to Inter Parfums). The page labels the notes TOP, MID and DRY DOWN (DRY), so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified."

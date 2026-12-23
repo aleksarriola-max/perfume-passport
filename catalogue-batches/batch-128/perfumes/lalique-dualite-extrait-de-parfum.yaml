@@ -1,0 +1,95 @@
+id: lalique-dualite-extrait-de-parfum
+house: lalique
+name: Dualité
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Michel Almairac
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: ozone
+    display: Ozonic Accord
+    status: verified
+    sources:
+    - h
+  - note: apple
+    display: Green Apple
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: ambroxan
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: amber
+    display: Dry Amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Dualité, Extrait de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/dualite-crystal-edition-perfume-by-brioni-and-lalique-br800500
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name. Perfumer named on the same page.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Brioni and Lalique limited edition of 18 crystal flacons, each with an 80 ml bottle.

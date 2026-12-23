@@ -1,0 +1,113 @@
+id: bond-no-9-gold-street-edp
+house: bond-no-9
+name: Gold Street
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: leather
+    display: French Leather
+    status: verified
+    sources:
+    - b9
+  - note: jasmine
+    status: verified
+    sources:
+    - b9
+  - note: blueberry
+    display: Candied Blueberry
+    status: verified
+    sources:
+    - b9
+  - note: pink pepper
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: suede
+    status: verified
+    sources:
+    - b9
+  - note: iris
+    status: verified
+    sources:
+    - b9
+  - note: caramel
+    display: Salted Caramel Fudge
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: ambrette
+    status: verified
+    sources:
+    - b9
+  - note: oakmoss
+    status: verified
+    sources:
+    - b9
+  - note: tolu balsam
+    status: verified
+    sources:
+    - b9
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources:
+    - b9
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Gold Street - Bond No. 9 New York
+    url: https://www.bondno9.com/products/gold-street
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
+bottle:
+  body: "flask"
+  shoulders: "chamfered"
+  glass: "#d4a83a"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#d4a83a"
+  accent: "#b8bcc4"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e0bc50"
+  source: "b9"

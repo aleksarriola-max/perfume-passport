@@ -1,0 +1,102 @@
+id: lalique-lalique-de-lalique-edp
+house: lalique
+name: Lalique de Lalique
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rose Essence
+    status: verified
+    sources:
+    - h
+  - note: clove
+    display: Clove Flower
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: pear
+    display: Pear Granita
+    status: verified
+    sources:
+    - h
+  - note: blackberry
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant leaf
+    display: Blackcurrant Leaves
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    display: Mysore Sandalwood
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Lalique de Lalique, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/lalique-de-lalique-eau-de-parfum-b12201
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- The prose says floral top notes and a fruity heart, matching the labelled lists.

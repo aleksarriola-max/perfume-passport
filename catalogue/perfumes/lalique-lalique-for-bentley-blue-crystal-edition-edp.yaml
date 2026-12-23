@@ -1,0 +1,103 @@
+id: lalique-lalique-for-bentley-blue-crystal-edition-edp
+house: lalique
+name: Lalique for Bentley Blue Crystal Edition
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Mylène Alran
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - h
+  - note: pear
+    display: Pear Granita
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: vetiver
+    display: Haiti Vetyver / Java Vetyver
+    status: verified
+    sources:
+    - h
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Lalique for Bentley Blue Crystal Edition, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/lalique-for-bentley-blue-crystal-edition-b140200
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name. Perfumer named on the same page.
+- Launch year is not stated on the page and no press was searched, so it is not_verified.
+- Sold as a limited-edition crystal flacon; the house page gives the eau de parfum inside.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#1c2a78"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#3a4a9a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#c8d0f0"
+  source: "h"

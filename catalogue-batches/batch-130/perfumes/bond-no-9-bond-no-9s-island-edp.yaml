@@ -1,0 +1,95 @@
+id: bond-no-9-bond-no-9s-island-edp
+house: bond-no-9
+name: Bond No. 9's Island
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: basil
+    display: Fresh Basil
+    status: verified
+    sources:
+    - b9
+  - note: ginger
+    display: White Ginger
+    status: verified
+    sources:
+    - b9
+  - note: mint
+    display: Water Mint
+    status: verified
+    sources:
+    - b9
+  - note: green leaf
+    display: Green Foliage
+    status: verified
+    sources:
+    - b9
+  - note: seaweed
+    display: Red Seaweed
+    status: verified
+    sources:
+    - b9
+  - note: champaca
+    status: verified
+    sources:
+    - b9
+  - note: sandalwood
+    display: Creamy Sandalwood
+    status: verified
+    sources:
+    - b9
+  - note: amber
+    display: Salty Amber
+    status: verified
+    sources:
+    - b9
+  - note: treemoss
+    display: Tree Moss
+    status: verified
+    sources:
+    - b9
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Bond No. 9's Island - Bond No. 9 New York
+    url: https://www.bondno9.com/products/bond-no-9s-island
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The house page's labelled pyramid for this perfume is inconsistent (entries sit in layers that contradict the page's own flat Notes line and are cut off mid-word in places), so the flat 'Notes:' list from the same page is used as one unlayered list.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.

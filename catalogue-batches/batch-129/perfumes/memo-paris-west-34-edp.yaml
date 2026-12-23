@@ -1,0 +1,102 @@
+id: memo-paris-west-34-edp
+house: memo-paris
+name: "West 34"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Gaël Montero"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot Essence"
+    status: verified
+    sources:
+    - h
+  - note: "mandarin"
+    display: "Green Mandarin Essence"
+    status: verified
+    sources:
+    - h
+  - note: "peach"
+    status: verified
+    sources:
+    - h
+  - note: "olibanum"
+    display: "Olibanum Essence"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "jasmine"
+    display: "Jasmine Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "tuberose"
+    display: "Tuberose Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "osmanthus"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "sandalwood"
+    display: "Sandalwood Essence"
+    status: verified
+    sources:
+    - h
+  - note: "amber"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "spring"
+  status: editorial
+occasions:
+  value:
+  - "date"
+  - "day"
+  status: editorial
+tags:
+  value:
+  - "elegant"
+  - "soft"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "West 34 Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/west-34-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."

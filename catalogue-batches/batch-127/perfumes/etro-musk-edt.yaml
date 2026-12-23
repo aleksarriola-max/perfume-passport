@@ -1,0 +1,97 @@
+id: etro-musk-edt
+house: etro
+name: Musk
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - etro_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - etro_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - etro_page
+  - note: verbena
+    status: verified
+    sources:
+    - etro_page
+  heart:
+  - note: rose
+    display: White Rose
+    status: verified
+    sources:
+    - etro_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - etro_page
+  - note: patchouli
+    status: verified
+    sources:
+    - etro_page
+  - note: guaiac wood
+    status: verified
+    sources:
+    - etro_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - etro_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - etro_page
+  - note: vanilla
+    status: verified
+    sources:
+    - etro_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  etro_page:
+    kind: official
+    title: Musk EDT 100 ml - ETRO (US)
+    url: https://www.etro.com/us-en/musk-edt-100-ml-UGAA0003A5001T9994.html
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (etro.com/us-en).
+  Launch year and perfumer are not stated on the page and no press was searched, so
+  both are not_verified.
+- The page labels top, heart and base notes, so layers are published. Wording is the
+  house's; materials mapped to catalogue vocabulary with the house wording in display.

@@ -1,0 +1,99 @@
+id: lalique-les-compositions-parfumees-woody-gold-edp
+house: lalique
+name: Les Compositions Parfumées Woody Gold
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: mandarin
+    display: Mandarin Essence
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber woods
+    display: Amber Wood
+    status: verified
+    sources:
+    - h
+  - note: cashmeran
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    display: Tonka Absolute
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Les Compositions Parfumées Woody Gold, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/les-compositions-parfumees-woody-gold-eau-de-parfum-ti12201-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- 'excluded_prose_only: orange blossom, ambramone, lorenox and orcanox are named in the prose but not in the labelled notes (D-011).'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f0d890"
+  juice: "#e8b840"
+  cap: "cylinder"
+  cap_colour: "#1b1b1b"
+  accent: "#b8b8b8"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c8ccd0"
+  source: "h"

@@ -1,0 +1,82 @@
+id: bond-no-9-chez-bond-edp
+house: bond-no-9
+name: Chez Bond
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top: []
+  heart:
+  - note: green leaf
+    display: Leafy Greens
+    status: verified
+    sources:
+    - b9
+  - note: tea
+    display: Herbal Tea Accord
+    status: verified
+    sources:
+    - b9
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - b9
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - b9
+  - note: sandalwood
+    status: verified
+    sources:
+    - b9
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Chez Bond - Bond No. 9 New York
+    url: https://www.bondno9.com/products/chez-bond
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- 'Generic or non-material wording not recorded as notes: Sparkling Citrus Tones.'
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.

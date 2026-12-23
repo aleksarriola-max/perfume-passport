@@ -1,0 +1,101 @@
+id: lalique-soleil-vibrant-lalique-edp
+house: lalique
+name: Soleil Vibrant Lalique
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    display: Bergamot Essence
+    status: verified
+    sources:
+    - h
+  - note: clementine
+    display: Corsican Clementine
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood Essence
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Soleil Vibrant Lalique, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/soleil-vibrant-lalique-eau-de-parfum-ii12202-1
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4ecd0"
+  juice: "#eab84a"
+  cap: "sculpted"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "none"
+  label_size: "small"
+  source: "h"

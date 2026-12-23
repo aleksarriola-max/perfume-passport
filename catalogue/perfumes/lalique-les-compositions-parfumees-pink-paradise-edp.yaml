@@ -1,0 +1,121 @@
+id: lalique-les-compositions-parfumees-pink-paradise-edp
+house: lalique
+name: Les Compositions Parfumées Pink Paradise
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: bitter orange
+    status: verified
+    sources:
+    - h
+  - note: calone
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: heliotrope
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: pepper
+    display: Peppercorn
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: ambroxan
+    status: verified
+    sources:
+    - h
+  - note: iso e super
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Les Compositions Parfumées Pink Paradise, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/les-compositions-parfumees-pink-paradise-eau-de-parfum-ffa12201
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2d4ea"
+  juice: "#e8a8d0"
+  cap: "cylinder"
+  cap_colour: "#f4f4f4"
+  accent: "#c9a27a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c8ccd0"
+  source: "h"

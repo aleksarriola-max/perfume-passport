@@ -1,0 +1,110 @@
+id: lalique-les-compositions-parfumees-spicy-electrum-edp
+house: lalique
+name: Les Compositions Parfumées Spicy Electrum
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: elemi
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: labdanum
+    display: Cistus Labdanum
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - h
+  - note: incense
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: papyrus
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Les Compositions Parfumées Spicy Electrum, Eau de Parfum — Lalique (US)
+    url: https://us.lalique.com/products/les-compositions-parfumees-spicy-electrum-eau-de-parfum-tj12201
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's US product page (us.lalique.com), which labels top, heart and dry-down notes; dry-down is read as base. House wording kept in display where it differs from
+  the note name.
+- Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
+- Moss is recorded as plain moss as in the labelled list; the prose says oak moss.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#e6ecd6"
+  juice: "#eaf0d2"
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  accent: "#c4c6c8"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f6f4f8"
+  source: "h"

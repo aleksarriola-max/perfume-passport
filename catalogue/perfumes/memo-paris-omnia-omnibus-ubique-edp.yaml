@@ -1,0 +1,115 @@
+id: memo-paris-omnia-omnibus-ubique-edp
+house: memo-paris
+name: "Omnia Omnibus Ubique"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Gaël Montero"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "saffron"
+    status: verified
+    sources:
+    - h
+  - note: "osmanthus"
+    display: "Osmanthus Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "akigalawood"
+    status: verified
+    sources:
+    - h
+  - note: "rose"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "iris"
+    display: "Iris Butter"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    display: "Jasmine Absolute"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "oud"
+    display: "Floral Oud"
+    status: verified
+    sources:
+    - h
+  - note: "vanilla"
+    display: "Vanilla Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "musk"
+    display: "Creamy Musk"
+    status: verified
+    sources:
+    - h
+  - note: "sandalwood"
+    display: "Sandalwood Essence"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Amber"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "formal"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "warm"
+  - "elegant"
+  - "dark"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Omnia Omnibus Ubique Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/omnia-omnibus-ubique-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e8d6d6"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#c9a85a"
+  accent: "#c9a85a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#9ab89a"
+  source: "h"

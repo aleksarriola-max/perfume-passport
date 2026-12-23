@@ -1,0 +1,96 @@
+id: memo-paris-argentina-edp
+house: memo-paris
+name: "Argentina"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Sophie Labbé"
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: "pink pepper"
+    display: "Pink Pepper Extract"
+    status: verified
+    sources:
+    - h
+  - note: "ambrette"
+    display: "Ambrette Absolute"
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: "rose"
+    display: "Rose Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "jasmine"
+    display: "Jasmine Absolute"
+    status: verified
+    sources:
+    - h
+  - note: "magnolia"
+    display: "Magnolia Essence"
+    status: verified
+    sources:
+    - h
+  base:
+  - note: "oud"
+    display: "Oud Essence"
+    status: verified
+    sources:
+    - h
+  - note: "cypriol"
+    display: "Cypriol Heart"
+    status: verified
+    sources:
+    - h
+  - note: "benzoin"
+    display: "Benzoin Resinoid"
+    status: verified
+    sources:
+    - h
+family:
+  value: "Floral"
+  status: editorial
+seasons:
+  value:
+  - "autumn"
+  - "winter"
+  status: editorial
+occasions:
+  value:
+  - "date"
+  - "night"
+  status: editorial
+tags:
+  value:
+  - "dark"
+  - "elegant"
+  - "warm"
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Argentina Eau de Parfum - Memo Paris (US site)"
+    url: https://us.memoparis.com/products/argentina-eau-de-parfum-75ml
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration, notes and perfumer come from the house's US product page (us.memoparis.com). The page does not state a launch year and no press was searched, so launch year is not_verified."
+- "Layers are as labelled Top, Heart and Base on the house page."

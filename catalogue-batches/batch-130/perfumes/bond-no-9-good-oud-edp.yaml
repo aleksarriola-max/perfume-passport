@@ -1,0 +1,122 @@
+id: bond-no-9-good-oud-edp
+house: bond-no-9
+name: Good Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - b9
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: sumac
+    status: verified
+    sources:
+    - b9
+  - note: magnolia
+    display: Magnolia LMR
+    status: verified
+    sources:
+    - b9
+  - note: osmanthus
+    display: Osmanthus LMR
+    status: verified
+    sources:
+    - b9
+  - note: cinnamon
+    display: Cinnamon Bark LMR
+    status: verified
+    sources:
+    - b9
+  - note: cumin
+    display: Cumin Seed
+    status: verified
+    sources:
+    - b9
+  heart:
+  - note: pomegranate
+    display: Pomegranate Seeds
+    status: verified
+    sources:
+    - b9
+  - note: myrrh
+    display: Myrrh Resin LMR
+    status: verified
+    sources:
+    - b9
+  - note: peru balsam
+    display: Peru Balsam LMR
+    status: verified
+    sources:
+    - b9
+  - note: clary sage
+    display: Clary Sage LMR
+    status: verified
+    sources:
+    - b9
+  - note: berries
+    display: Forest Berries
+    status: verified
+    sources:
+    - b9
+  base:
+  - note: vanilla
+    display: Vanilla Beam LMR
+    status: verified
+    sources:
+    - b9
+  - note: labdanum
+    display: Labdanum Resin LMR
+    status: verified
+    sources:
+    - b9
+  - note: patchouli
+    display: Patchouli LMR
+    status: verified
+    sources:
+    - b9
+  - note: oud
+    display: Smoky Red Oud
+    status: verified
+    sources:
+    - b9
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  b9:
+    kind: official
+    title: Good Oud - Bond No. 9 New York
+    url: https://www.bondno9.com/products/bond-no-9-good-oud
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house''s own product type on the product page is Eau de parfum.'
+- The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
+- Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
