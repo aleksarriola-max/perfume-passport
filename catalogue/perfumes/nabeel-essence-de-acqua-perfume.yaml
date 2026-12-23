@@ -1,0 +1,119 @@
+id: nabeel-essence-de-acqua-perfume
+house: nabeel
+name: Essence de Acqua
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lemon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: hyacinth
+    status: verified
+    sources:
+    - nabeel_page
+  - note: tuberose
+    status: verified
+    sources:
+    - nabeel_page
+  - note: galbanum
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  - note: rose
+    status: verified
+    sources:
+    - nabeel_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - nabeel_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - nabeel_page
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Essence de Acqua - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNH023801_50ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product label (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Floral - Woody. Family, seasons, occasions and tags are drafted from it.'

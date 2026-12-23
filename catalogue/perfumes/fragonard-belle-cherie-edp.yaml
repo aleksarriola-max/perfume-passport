@@ -1,0 +1,101 @@
+id: fragonard-belle-cherie-edp
+house: fragonard
+name: Belle Chérie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - fr_page
+  - note: carambola
+    display: Starfruit
+    status: verified
+    sources:
+    - fr_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: heliotrope
+    status: verified
+    sources:
+    - fr_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - fr_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - fr_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Belle Chérie Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/belle-cherie-prestige/belle-cherie-p-1211.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- This is the 50 ml prestige-box Eau de Parfum; the house labels it 'Eau de parfum'.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#eef0ec"
+  juice: "#f1ead0"
+  cap: "dome"
+  cap_colour: "#c9a063"
+  accent: "#d9b78a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f1e2c0"
+  source: "fr_page"

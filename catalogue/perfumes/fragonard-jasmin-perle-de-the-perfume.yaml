@@ -1,0 +1,96 @@
+id: fragonard-jasmin-perle-de-the-perfume
+house: fragonard
+name: Jasmin Perle de Thé
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: lemon
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: honeysuckle
+    status: verified
+    sources:
+    - fr_page
+  - note: green tea
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: cedar
+    display: White cedar
+    status: verified
+    sources:
+    - fr_page
+  - note: guaiac wood
+    status: verified
+    sources:
+    - fr_page
+  - note: white amber
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Jasmin Perle de Thé Perfume - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/jasmin-perle-de-the/jasmin-perle-de-the-p-2723-o-58.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#d4a93c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d9b24a"
+  accent: "#e8c766"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e0b060"
+  source: "fr_page"

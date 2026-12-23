@@ -1,0 +1,97 @@
+id: fragonard-coeur-de-soleil-edp
+house: fragonard
+name: Coeur de Soleil
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: mandarin
+    status: verified
+    sources:
+    - fr_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: freesia
+    status: verified
+    sources:
+    - fr_page
+  - note: rose
+    display: Rose absolute
+    status: verified
+    sources:
+    - fr_page
+  - note: jasmine
+    display: Jasmine absolute
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_page
+  - note: amber
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Coeur de Soleil Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/coeur-de-soleil/coeur-de-soleil-p-1107-o-20.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f3efe0"
+  juice: "#eef0dc"
+  cap: "sculpted"
+  cap_colour: "#d4aa4a"
+  accent: "#d4aa4a"
+  label: "printed"
+  label_size: "small"
+  source: "fr_page"

@@ -1,0 +1,79 @@
+id: nabeel-rayeq-perfume-oil
+house: nabeel
+name: Rayeq
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: oud
+    display: Oudh
+    status: verified
+    sources:
+    - nabeel_page
+  - note: coriander
+    status: verified
+    sources:
+    - nabeel_page
+  - note: amyris
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+  - note: leather
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Rayeq - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4ONH018301_20ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product label (Oil Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: ORIENTAL - WOODY. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: WOODY, CITRUSES, FLORAL.'

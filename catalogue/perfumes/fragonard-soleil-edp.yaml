@@ -1,0 +1,94 @@
+id: fragonard-soleil-edp
+house: fragonard
+name: Soleil
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: freesia
+    status: verified
+    sources:
+    - fr_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  - note: lily
+    status: verified
+    sources:
+    - fr_page
+  - note: wisteria
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fr_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Soleil Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/soleil/soleil-p-1613-o-242.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f3e8b8"
+  juice: "#ecd68a"
+  cap: "sculpted"
+  cap_colour: "#d4aa4a"
+  accent: "#d4aa4a"
+  label: "printed"
+  label_size: "small"
+  source: "fr_page"

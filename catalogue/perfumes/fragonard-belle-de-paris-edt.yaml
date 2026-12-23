@@ -1,0 +1,100 @@
+id: fragonard-belle-de-paris-edt
+house: fragonard
+name: Belle de Paris
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Green mandarin
+    status: verified
+    sources:
+    - fr_page
+  - note: neroli
+    status: verified
+    sources:
+    - fr_page
+  - note: pear
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: incense
+    status: verified
+    sources:
+    - fr_page
+  - note: iris
+    display: Iris absolute
+    status: verified
+    sources:
+    - fr_page
+  - note: violet
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - fr_page
+  - note: cedar
+    display: White cedar
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Belle de Paris Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/belle-de-paris/belle-de-paris-p-2272.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page is live but shows 'I want to be notified' (not in stock when read).
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eef2f0"
+  juice: "#e6d68e"
+  cap: "cylinder"
+  cap_colour: "#c9a65a"
+  accent: "#c9a65a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f3eadb"
+  source: "fr_page"

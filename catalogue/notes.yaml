@@ -236,6 +236,7 @@ evernyl:             {family: woody, layer_habit: base, primary: woody, secondar
 fennel:              {family: aromatic, layer_habit: top, primary: aromatic, secondary: spicy}
 fenugreek:           {family: spicy, layer_habit: base, primary: spicy, secondary: sweet}
 fern:                {family: aromatic, layer_habit: heart, primary: aromatic, secondary: green}
+fig flower:          {family: floral, layer_habit: heart, primary: floral, secondary: green}
 fig leaf:            {family: green, layer_habit: top, primary: green, secondary: fruity}
 fig milk:            {family: gourmand, layer_habit: heart, primary: sweet, secondary: fruity}
 fig sap:             {family: green, layer_habit: heart, primary: green, secondary: sweet}
@@ -413,6 +414,7 @@ mimosa:              {family: floral, layer_habit: base, primary: powdery, secon
 mineral:             {family: mineral, layer_habit: top, primary: fresh, secondary: aquatic}
 mint:               {family: aromatic,  layer_habit: top,   primary: aromatic, secondary: fresh}
 mirabelle:           {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
+mirabilis:           {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 miracle berry:       {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 mock orange:         {family: floral, layer_habit: heart, primary: floral, secondary: citrus}
 monoi:               {family: floral, layer_habit: top, primary: floral, secondary: sweet}
@@ -455,6 +457,7 @@ palisander:          {family: woody, layer_habit: base, primary: woody, secondar
 palm leaves:         {family: green, layer_habit: top, primary: green, secondary: fresh}
 palmarosa:           {family: floral, layer_habit: heart, primary: floral, secondary: green}
 palo santo:          {family: woody, layer_habit: base, primary: woody, secondary: smoky}
+pamplewood:          {family: woody, layer_habit: top, primary: woody, secondary: citrus}
 panna cotta:         {family: gourmand, layer_habit: heart, primary: sweet, secondary: musky}
 papaya:              {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 paprika:             {family: spicy, layer_habit: heart, primary: spicy, secondary: sweet}
@@ -522,6 +525,7 @@ red fruits:          {family: fruity, layer_habit: top, primary: fruity, seconda
 red pepper:          {family: spicy, layer_habit: top, primary: spicy}
 red spider lily:     {family: floral, layer_habit: heart, primary: floral, secondary: green}
 red tea:             {family: aromatic, layer_habit: heart, primary: aromatic, secondary: sweet}
+redcurrant:          {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 reseda:              {family: floral, layer_habit: heart, primary: floral, secondary: green}
 rhubarb:             {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 rice straw:          {family: green, layer_habit: heart, primary: green, secondary: sweet}
@@ -642,6 +646,7 @@ violet leaf:         {family: green, layer_habit: top, primary: green, secondary
 violet wood:         {family: woody, layer_habit: heart, primary: woody, secondary: floral}
 violet:              {family: floral, layer_habit: heart, primary: floral, secondary: powdery}
 vodka:               {family: aromatic, layer_habit: heart, primary: fresh}
+wallflower:          {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 walnut leaf:         {family: green, layer_habit: heart, primary: green, secondary: woody}
 walnut milk:         {family: gourmand, layer_habit: base, primary: sweet, secondary: musky}
 warm skin:           {family: musk, layer_habit: base, primary: musky}
@@ -654,6 +659,7 @@ wheat bran:          {family: gourmand, layer_habit: base, primary: sweet, secon
 wheat:               {family: gourmand, layer_habit: heart, primary: sweet, secondary: woody}
 whipped cream:       {family: gourmand, layer_habit: base, primary: sweet, secondary: musky}
 whisky:              {family: gourmand, layer_habit: heart, primary: sweet, secondary: woody}
+white amber:         {family: amber, layer_habit: base, primary: amber, secondary: musky}
 white chocolate:     {family: gourmand, layer_habit: heart, primary: sweet, secondary: musky}
 white currant:       {family: fruity, layer_habit: top, primary: fruity, secondary: green}
 white linen:         {family: musk, layer_habit: top, primary: fresh, secondary: musky}

@@ -1,0 +1,88 @@
+id: fragonard-l-air-de-grasse-edt
+house: fragonard
+name: L'Air de Grasse
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  - note: peony
+    status: verified
+    sources:
+    - fr_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: iris
+    status: verified
+    sources:
+    - fr_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: L'Air de Grasse Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/l-air-de-grasse/l-air-de-grasse-p-3548.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The house presents this as a centenary creation but gives no launch year on the page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4f1e4"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#d4b04a"
+  accent: "#d4b04a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f1dfa0"
+  source: "fr_page"

@@ -1,0 +1,87 @@
+id: nabeel-nader-juri-perfume
+house: nabeel
+name: Nader Juri
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rhubarb
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lychee
+    status: verified
+    sources:
+    - nabeel_page
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - nabeel_page
+  - note: peony
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: cashmeran
+    display: Cachmeran
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Nader Juri - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=6291109923206_100ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle (recorded as heart) and base (or end) notes, so layers are published. The concentration
+  follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Floral - Fruity - Musky. Family, seasons, occasions and tags are drafted from it.'

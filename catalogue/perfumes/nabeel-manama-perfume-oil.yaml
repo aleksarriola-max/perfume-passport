@@ -1,0 +1,207 @@
+id: nabeel-manama-perfume-oil
+house: nabeel
+name: Manama
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: black pepper
+    status: verified
+    sources:
+    - nabeel_page
+  - note: apple
+    status: verified
+    sources:
+    - nabeel_page
+  - note: pineapple
+    status: verified
+    sources:
+    - nabeel_page
+  - note: strawberry
+    status: verified
+    sources:
+    - nabeel_page
+  - note: melon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: raspberry
+    status: verified
+    sources:
+    - nabeel_page
+  - note: plum
+    status: verified
+    sources:
+    - nabeel_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cardamom
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lime
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lemon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: mandarin
+    status: verified
+    sources:
+    - nabeel_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+  - note: clary sage
+    status: verified
+    sources:
+    - nabeel_page
+  - note: amber
+    display: Dry Amber
+    status: verified
+    sources:
+    - nabeel_page
+  - note: marine
+    display: Marine Note
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lavender
+    status: verified
+    sources:
+    - nabeel_page
+  - note: rose
+    status: verified
+    sources:
+    - nabeel_page
+  - note: gardenia
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  - note: orchid
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cyclamen
+    status: verified
+    sources:
+    - nabeel_page
+  - note: saffron
+    status: verified
+    sources:
+    - nabeel_page
+  - note: styrax
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - nabeel_page
+  - note: suede
+    status: verified
+    sources:
+    - nabeel_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: treemoss
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vanilla
+    status: verified
+    sources:
+    - nabeel_page
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - nabeel_page
+  - note: caramel
+    status: verified
+    sources:
+    - nabeel_page
+  - note: leather
+    status: verified
+    sources:
+    - nabeel_page
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Manama - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4ONH022901_25ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product label (Oil Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Woody - Aromatic - Fruity - Amber - Boise'' - Leathery. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: Fruity Notes, White Flowers, Sweet Notes, Musky.'

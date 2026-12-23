@@ -1,0 +1,102 @@
+id: fragonard-santal-cardamome-edp
+house: fragonard
+name: Santal Cardamome
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pepper
+    status: verified
+    sources:
+    - fr_page
+  - note: cardamom
+    status: verified
+    sources:
+    - fr_page
+  - note: pink pepper
+    display: Rose berries
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: laurel leaf
+    display: Laurel
+    status: verified
+    sources:
+    - fr_page
+  - note: incense
+    status: verified
+    sources:
+    - fr_page
+  - note: chili
+    display: Chilli berry
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: benzoin
+    display: Benjoin
+    status: verified
+    sources:
+    - fr_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Santal Cardamome Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/santal-cardamome/santal-cardamome-p-1303.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The pyramid says rose berries and the house description says pink peppercorns in the same position; both are recorded as the note pink pepper.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eef0f0"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#1c1a1c"
+  label: "printed"
+  label_size: "large"
+  source: "fr_page"

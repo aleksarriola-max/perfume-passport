@@ -1,0 +1,105 @@
+id: fragonard-etoile-edp
+house: fragonard
+name: Etoile
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: lemon
+    status: verified
+    sources:
+    - fr_page
+  - note: apple
+    status: verified
+    sources:
+    - fr_page
+  - note: ginger
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - fr_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fr_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_page
+  - note: amber
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Etoile Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/etoile-prestige/etoile-p-1210.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- This is the 50 ml prestige-box Eau de Parfum; the house labels it 'Eau de parfum'.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#eef0ec"
+  juice: "#eef0dc"
+  cap: "dome"
+  cap_colour: "#c9a063"
+  accent: "#d9b78a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#fbf8f0"
+  source: "fr_page"

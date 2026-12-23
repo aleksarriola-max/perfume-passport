@@ -1,0 +1,172 @@
+id: nabeel-dan-dana-perfume
+house: nabeel
+name: Dan Dana
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lavender
+    status: verified
+    sources:
+    - nabeel_page
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - nabeel_page
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - nabeel_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lemon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: coriander
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cardamom
+    status: verified
+    sources:
+    - nabeel_page
+  - note: mandarin
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - nabeel_page
+  - note: leather
+    status: verified
+    sources:
+    - nabeel_page
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - nabeel_page
+  - note: black pepper
+    status: verified
+    sources:
+    - nabeel_page
+  - note: geranium
+    status: verified
+    sources:
+    - nabeel_page
+  - note: laurel leaf
+    display: Laurel Leaves
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cypress
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+  - note: guaiac wood
+    display: Gaiacwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - nabeel_page
+  - note: raspberry
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cedar
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vetiver
+    status: verified
+    sources:
+    - nabeel_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: moss
+    status: verified
+    sources:
+    - nabeel_page
+  - note: labdanum
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Dan Dana - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNH027601_100ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle (recorded as heart) and base (or end) notes, so layers are published. The concentration
+  follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Aromatic - Spicy - Woody - Citrusy. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: Fresh Notes, Citric, Floral, Chypre, Woody.'

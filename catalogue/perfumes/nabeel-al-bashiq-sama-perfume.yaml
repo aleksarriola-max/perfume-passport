@@ -1,0 +1,122 @@
+id: nabeel-al-bashiq-sama-perfume
+house: nabeel
+name: Al Bashiq Sama
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: timut pepper
+    display: Pepper Timut
+    status: verified
+    sources:
+    - nabeel_page
+  - note: clove
+    status: verified
+    sources:
+    - nabeel_page
+  - note: saffron
+    status: verified
+    sources:
+    - nabeel_page
+  - note: pineapple
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - nabeel_page
+  - note: rose
+    display: Rose Damascena
+    status: verified
+    sources:
+    - nabeel_page
+  - note: raspberry
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    display: Cashmere Musk
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+  - note: oud
+    status: verified
+    sources:
+    - nabeel_page
+  - note: styrax
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vanilla
+    status: verified
+    sources:
+    - nabeel_page
+  - note: grey amber
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Al Bashiq Sama - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=6291109923268_100ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle (recorded as heart) and base (or end) notes, so layers are published. The concentration
+  follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Floral - Woody. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: Blond Wood.'

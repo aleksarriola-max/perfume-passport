@@ -1,0 +1,84 @@
+id: fragonard-belle-d-arles-edt
+house: fragonard
+name: Belle d'Arles
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: neroli
+    status: verified
+    sources:
+    - fr_page
+  - note: peach
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: orange blossom
+    display: Orange blossom absolute
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Belle d'Arles Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/belle-d-arles/belle-d-arles-p-2282.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eef2f0"
+  juice: "#dcc040"
+  cap: "cylinder"
+  cap_colour: "#c9a65a"
+  accent: "#c9a65a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f3eadb"
+  source: "fr_page"

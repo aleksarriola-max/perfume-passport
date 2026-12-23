@@ -1,0 +1,91 @@
+id: fragonard-l-aventurier-edt
+house: fragonard
+name: L'Aventurier
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - fr_page
+  - note: pink pepper
+    display: Pink peppercorn
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - fr_page
+  - note: amber
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - fr_page
+  - note: leather
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: L'Aventurier Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/l-aventurier/l-aventurier-p-1238-o-196.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#b9bdc2"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#a9adb3"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#2f7a35"
+  source: "fr_page"

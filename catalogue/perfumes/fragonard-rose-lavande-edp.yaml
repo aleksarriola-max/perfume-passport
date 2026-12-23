@@ -1,0 +1,90 @@
+id: fragonard-rose-lavande-edp
+house: fragonard
+name: Rose Lavande
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - fr_page
+  - note: lychee
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: lavender
+    display: Lavander
+    status: verified
+    sources:
+    - fr_page
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  - note: peony
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - fr_page
+  - note: violet leaf
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Rose Lavande Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/rose-lavande/rose-lavande-p-1305.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eef0f0"
+  juice: "#eef0dc"
+  cap: "cylinder"
+  cap_colour: "#1c1a1c"
+  label: "printed"
+  label_size: "large"
+  source: "fr_page"

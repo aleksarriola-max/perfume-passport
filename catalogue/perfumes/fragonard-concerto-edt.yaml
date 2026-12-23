@@ -1,0 +1,99 @@
+id: fragonard-concerto-edt
+house: fragonard
+name: Concerto
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - fr_page
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: lemon
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  - note: tea
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - fr_page
+  - note: amber
+    status: verified
+    sources:
+    - fr_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Concerto Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/concerto/concerto-p-1232-o-190.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Generic items in the house pyramid (woods, spices, white flowers, marine note, wood) are dropped as they are not materials.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#b9bdc2"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#a9adb3"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#4b3f8f"
+  source: "fr_page"
