@@ -1,0 +1,111 @@
+id: al-rehab-rasha-perfume-oil
+house: al-rehab
+name: Rasha
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach
+    status: verified
+    sources:
+    - rehab_page
+  - note: pineapple
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: karo karounde
+    status: verified
+    sources:
+    - rehab_page
+  - note: reseda
+    display: Reseda Rose
+    status: verified
+    sources:
+    - rehab_page
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - rehab_page
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - rehab_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: patchouli
+    display: Patchouly
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Rasha - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/rasha-2/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this in its ''Aromatic oils'' category, read as Perfume Oil (D-017). The page''s own words vary (aromatic oil, essential oil, perfume oil), so concentration is verified
+  only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled 'Aromatic notes' tab (Top / Middle / Base).
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#b01c30"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b8bcc0"
+  accent: "#b8bcc0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#b01c30"
+  source: "rehab_page"

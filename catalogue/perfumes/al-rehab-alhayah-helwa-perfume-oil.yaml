@@ -1,0 +1,103 @@
+id: al-rehab-alhayah-helwa-perfume-oil
+house: al-rehab
+name: Alhayah Helwa
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - rehab_page
+  - note: pear
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: iris
+    status: verified
+    sources:
+    - rehab_page
+  - note: jasmine
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: almond
+    display: Almond candy
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Alhayah Helwa - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/alhayah-helwa-3/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this in its ''Aromatic oils'' category, read as Perfume Oil (D-017). The page''s own words vary (aromatic oil, essential oil, perfume oil), so concentration is verified
+  only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled 'Aromatic notes' tab (Top / Middle / Base).
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#eef0f2"
+  juice: "#f0e8cc"
+  cap: "cylinder"
+  cap_colour: "#b4b8be"
+  accent: "#b4b8be"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f2f2f4"
+  source: "rehab_page"

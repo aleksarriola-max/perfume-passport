@@ -1,0 +1,88 @@
+id: al-rehab-sultan-perfume-oil
+house: al-rehab
+name: Sultan
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: juniper
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: musk
+    display: Musky
+    status: verified
+    sources:
+    - rehab_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Sultan - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/sultan-2/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this in its ''Aromatic oils'' category, read as Perfume Oil (D-017). The page''s own words vary (aromatic oil, essential oil, perfume oil), so concentration is verified
+  only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled 'Aromatic notes' tab (Top / Middle / Base).
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f0f0f0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b8bcc0"
+  accent: "#b8bcc0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#6a6a6a"
+  source: "rehab_page"

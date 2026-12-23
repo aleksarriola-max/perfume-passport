@@ -1,0 +1,93 @@
+id: al-rehab-soft-perfume-oil
+house: al-rehab
+name: Soft
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: orange
+    status: verified
+    sources:
+    - rehab_page
+  - note: lemon
+    status: verified
+    sources:
+    - rehab_page
+  - note: rose
+    display: Damascena rose
+    status: verified
+    sources:
+    - rehab_page
+  - note: strawberry
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: honeysuckle
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    display: Musky
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: musk
+    display: Musky
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Soft - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/soft/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this in its ''Aromatic oils'' category, read as Perfume Oil (D-017). The page''s own words vary (aromatic oil, essential oil, perfume oil), so concentration is verified
+  only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled 'Aromatic notes' tab (Top / Middle / Base).
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

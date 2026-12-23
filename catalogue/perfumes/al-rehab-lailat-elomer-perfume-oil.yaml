@@ -1,0 +1,122 @@
+id: al-rehab-lailat-elomer-perfume-oil
+house: al-rehab
+name: Lailat Elomer
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: aldehydes
+    status: verified
+    sources:
+    - rehab_page
+  - note: saffron
+    status: verified
+    sources:
+    - rehab_page
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: pineapple
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: rose
+    display: Rose essence
+    status: verified
+    sources:
+    - rehab_page
+  - note: geranium
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - rehab_page
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: cypriol
+    status: verified
+    sources:
+    - rehab_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+  - note: amber
+    display: Amber Crystal
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Lailat Elomer - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/lailat-elomer/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this in its ''Aromatic oils'' category, read as Perfume Oil (D-017). The page''s own words vary (aromatic oil, essential oil, perfume oil), so concentration is verified
+  only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled 'Aromatic notes' tab (Top / Middle / Base).
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "chamfered"
+  glass: "#e8e4d4"
+  juice: "#d8d0a8"
+  cap: "sculpted"
+  cap_colour: "#d4af37"
+  accent: "#d4af37"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  source: "rehab_page"

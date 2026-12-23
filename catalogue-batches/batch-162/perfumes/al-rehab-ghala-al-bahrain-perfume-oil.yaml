@@ -1,0 +1,113 @@
+id: al-rehab-ghala-al-bahrain-perfume-oil
+house: al-rehab
+name: Ghala Al Bahrain
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - rehab_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rehab_page
+  - note: mandarin
+    status: verified
+    sources:
+    - rehab_page
+  - note: dewberry
+    status: verified
+    sources:
+    - rehab_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - rehab_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - rehab_page
+  - note: lily of the valley
+    display: Lilly Of The Valley
+    status: verified
+    sources:
+    - rehab_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rehab_page
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - rehab_page
+  base:
+  - note: caramel
+    status: verified
+    sources:
+    - rehab_page
+  - note: vanilla
+    status: verified
+    sources:
+    - rehab_page
+  - note: musk
+    status: verified
+    sources:
+    - rehab_page
+  - note: amber
+    status: verified
+    sources:
+    - rehab_page
+  - note: violet
+    status: verified
+    sources:
+    - rehab_page
+  - note: maltol
+    status: verified
+    sources:
+    - rehab_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rehab_page:
+    kind: official
+    title: Ghala Al Bahrain - ALREHAB PERFUMES
+    url: https://www.alrehab.com/product/ghala-al-bahrain-12-ml/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration: the house sells this in its ''Aromatic oils'' category, read as Perfume Oil (D-017). The page''s own words vary (aromatic oil, essential oil, perfume oil), so concentration is verified
+  only in that sense.'
+- Notes come from the house's own product page (alrehab.com), from its labelled 'Aromatic notes' tab (Top / Middle / Base).
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
