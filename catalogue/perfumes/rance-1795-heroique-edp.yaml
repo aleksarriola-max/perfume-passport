@@ -1,0 +1,116 @@
+id: rance-1795-heroique-edp
+house: rance-1795
+name: Héroïque
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_heroique_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: pineapple
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: apple
+    status: verified
+    sources:
+    - rance_heroique_edp
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: rose
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: birch
+    status: verified
+    sources:
+    - rance_heroique_edp
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: teak
+    display: Teak Wood
+    status: verified
+    sources:
+    - rance_heroique_edp
+  - note: musk
+    status: verified
+    sources:
+    - rance_heroique_edp
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_heroique_edp:
+    kind: official
+    title: Héroïque - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/heroique-edp
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+- 'Named only in the house prose, not in its pyramid, so excluded: Moroccan jasmine, Madagascar vanilla (prose wording of pyramid notes).'
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#eef1ec"
+  juice: "#e8ecb8"
+  cap: "tall-cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#b8582a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#1e1e24"
+  source: "rance_heroique_edp"

@@ -1,0 +1,119 @@
+id: rance-1795-sharisme-insense-edp
+house: rance-1795
+name: Sharisme Insensé
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_sharisme_insense_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: incense
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: black pepper
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: clary sage
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  heart:
+  - note: lentisk
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: pine
+    display: Maritime Pine
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: marine
+    display: Marine Notes
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: leather
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: cedar
+    display: Virginia Cedarwood
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: amber
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+  - note: musk
+    status: verified
+    sources:
+    - rance_sharisme_insense_edp
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_sharisme_insense_edp:
+    kind: official
+    title: Sharisme Insensé - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/sharisme-insense-edp
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'

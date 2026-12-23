@@ -1,0 +1,125 @@
+id: rance-1795-rue-de-soleil-edt
+house: rance-1795
+name: Rue de Soleil
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - rance_rue_de_soleil_edt
+launch_year:
+  status: not_verified
+perfumer:
+  value: Luca Maffei
+  status: verified
+  sources:
+  - rance_rue_de_soleil_edt
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: orange
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: ginger
+    display: Ginger Fresh
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: petitgrain
+    display: Petit Grain Paraguay
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: shiso
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: basil
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: mint
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  heart:
+  - note: verbena
+    display: Verbena CO2
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: litsea cubeba
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: neroli
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  base:
+  - note: vetiver
+    display: Vetiver Java
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: white amber
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+  - note: musk
+    status: verified
+    sources:
+    - rance_rue_de_soleil_edt
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_rue_de_soleil_edt:
+    kind: official
+    title: Rue de Soleil - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/rue-de-soleil-edt
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the page says it was created in collaboration with the Nose Luca Maffei; recorded as the perfumer.'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f1f3e6"
+  juice: "#e6e8b8"
+  cap: "flat"
+  cap_colour: "#b8923e"
+  accent: "#f0c020"
+  label: "band"
+  label_size: "small"
+  label_colour: "#f0c828"
+  source: "rance_rue_de_soleil_edt"

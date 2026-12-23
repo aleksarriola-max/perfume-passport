@@ -1,0 +1,71 @@
+id: playboy-keep-it-real-edt
+house: playboy
+name: Keep It Real
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - pb_cat
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Mandarin Sorbet
+    status: verified
+    sources:
+    - pb_page
+  - note: hibiscus
+    status: verified
+    sources:
+    - pb_page
+  - note: musk
+    status: verified
+    sources:
+    - pb_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pb_page:
+    kind: official
+    title: Keep It Real - Playboy Fragrance (playboyfragrances.com, licensee SA Designer Parfums)
+    url: https://playboyfragrances.com/product/keep-it-real/
+    accessed: '2026-12-23'
+  pb_cat:
+    kind: official
+    title: Eau De Toilette category - Playboy Fragrance (playboyfragrances.com, licensee SA Designer Parfums)
+    url: https://playboyfragrances.com/product-category/edt/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified notes (minimum 4 to go live). Notes come from the house description on playboyfragrances.com (SA Designer Parfums, the Playboy licensee, official under D-010); the house gives
+  no top/heart/base labels, so the list is unlayered.'
+- Concentration is the house's category label "Eau De Toilette" on the official site; the product page itself does not repeat it.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

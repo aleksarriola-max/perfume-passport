@@ -1,0 +1,120 @@
+id: rance-1795-maquis-provencal-edt
+house: rance-1795
+name: Maquis Provençal
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - rance_maquis_provencal_edt
+launch_year:
+  status: not_verified
+perfumer:
+  value: Maurizio Cerizza
+  status: verified
+  sources:
+  - rance_maquis_provencal_edt
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: ginger
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: lemon
+    display: Lemon Zest
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: bergamot
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: mint
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: thyme
+    display: Red Thyme
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: myrtle
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: angelica
+    display: Angelica Roots
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: hinoki
+    display: Hinoki Wood
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - rance_maquis_provencal_edt
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_maquis_provencal_edt:
+    kind: official
+    title: Maquis Provençal - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/maquis-provencal-edt
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the page says it was created in collaboration with the Nose Maurizio Cerizza; recorded as the perfumer.'

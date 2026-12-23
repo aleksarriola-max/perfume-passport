@@ -1,0 +1,83 @@
+id: playboy-game-changer-edt
+house: playboy
+name: Game Changer
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - pb_cat
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cardamom
+    display: Fiery Cardamom
+    status: verified
+    sources:
+    - pb_page
+  - note: orange blossom
+    display: Radiant Orange Blossom
+    status: verified
+    sources:
+    - pb_page
+  - note: vanilla
+    display: Rich Wild Vanilla
+    status: verified
+    sources:
+    - pb_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pb_page:
+    kind: official
+    title: Game Changer - Playboy Fragrance (playboyfragrances.com, licensee SA Designer Parfums)
+    url: https://playboyfragrances.com/product/game-changer/
+    accessed: '2026-12-23'
+  pb_cat:
+    kind: official
+    title: Eau De Toilette category - Playboy Fragrance (playboyfragrances.com, licensee SA Designer Parfums)
+    url: https://playboyfragrances.com/product-category/edt/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified notes (minimum 4 to go live). Notes come from the house description on playboyfragrances.com (SA Designer Parfums, the Playboy licensee, official under D-010); the house gives
+  no top/heart/base labels, so the list is unlayered.'
+- Concentration is the house's category label "Eau De Toilette" on the official site; the product page itself does not repeat it.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f6e0d4"
+  juice: "#f2b896"
+  cap: "cylinder"
+  cap_colour: "#111111"
+  label: "band"
+  label_size: "large"
+  label_colour: "#e8552a"
+  source: "pb_page"

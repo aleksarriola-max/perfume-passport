@@ -1,0 +1,124 @@
+id: rance-1795-eau-de-zephyr-edt
+house: rance-1795
+name: Eau de Zéphyr
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - rance_eau_de_zephyr_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: pomelo
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: cumin
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: honeysuckle
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: plum
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: violet leaf
+    display: Violet leaves
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: tea
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: galbanum
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: magnolia
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  base:
+  - note: opoponax
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: oakmoss
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: cedar
+    display: Virginia cedarwood
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+  - note: nutmeg
+    status: verified
+    sources:
+    - rance_eau_de_zephyr_edt
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_eau_de_zephyr_edt:
+    kind: official
+    title: Eau de Zéphyr - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/eau-de-zephyr-edt
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f1f3e6"
+  juice: "#e6e8b8"
+  cap: "flat"
+  cap_colour: "#b8923e"
+  accent: "#2aa0b8"
+  label: "band"
+  label_size: "small"
+  label_colour: "#d8cc88"
+  source: "rance_eau_de_zephyr_edt"

@@ -1,0 +1,144 @@
+id: rance-1795-francois-charles-edp
+house: rance-1795
+name: François Charles
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_francois_charles
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: bitter orange
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: pineapple
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: cinnamon
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: cardamom
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: aniseed
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: ginger
+    status: verified
+    sources:
+    - rance_francois_charles
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: clary sage
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: orange blossom
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: jasmine
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: rose
+    status: verified
+    sources:
+    - rance_francois_charles
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: caramel
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: chocolate
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: amber
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: musk
+    status: verified
+    sources:
+    - rance_francois_charles
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rance_francois_charles
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_francois_charles:
+    kind: official
+    title: François Charles - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/francois-charles
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+- 'Named only in the house prose, not in its pyramid, so excluded: bergamot, lemon, tangerine, melon, apple, sage, iris, ebony, vetiver, vanilla, raspberry, white musk (named in prose, absent from the pyramid).'
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#eef1ec"
+  juice: "#e8ecc4"
+  cap: "tall-cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#b8b8b8"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e8c8b0"
+  source: "rance_francois_charles"

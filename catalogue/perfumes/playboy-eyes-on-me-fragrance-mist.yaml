@@ -1,0 +1,85 @@
+id: playboy-eyes-on-me-fragrance-mist
+house: playboy
+name: Eyes On Me
+live: false
+concentration:
+  value: Fragrance Mist
+  status: verified
+  sources:
+  - pb_cat
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pear
+    display: Fresh Pear
+    status: verified
+    sources:
+    - pb_page
+  - note: lotus
+    display: Lotus Flower
+    status: verified
+    sources:
+    - pb_page
+  - note: white amber
+    status: verified
+    sources:
+    - pb_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pb_page:
+    kind: official
+    title: Eyes On Me - Playboy Fragrance (playboyfragrances.com, licensee SA Designer Parfums)
+    url: https://playboyfragrances.com/product/eyes-on-me/
+    accessed: '2026-12-23'
+  pb_cat:
+    kind: official
+    title: Body Mists category - Playboy Fragrance (playboyfragrances.com, licensee SA Designer Parfums)
+    url: https://playboyfragrances.com/product-category/bodymists/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: only 3 verified notes (minimum 4 to go live). Notes come from the house description on playboyfragrances.com (SA Designer Parfums, the Playboy licensee, official under D-010); the house gives
+  no top/heart/base labels, so the list is unlayered.'
+- Concentration is the house's own product wording "Fragrance Mist" (the site files it under its Body Mists / shimmer mist categories). Both Body Mist and Fragrance Mist are on the list; the product text
+  uses Fragrance Mist.
+- Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#3ea83a"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c9a24a"
+  accent: "#c9a24a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f4f0ea"
+  source: "pb_page"

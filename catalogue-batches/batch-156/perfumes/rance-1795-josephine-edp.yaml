@@ -1,0 +1,100 @@
+id: rance-1795-josephine-edp
+house: rance-1795
+name: Joséphine
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_josephine
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: hawthorn
+    status: verified
+    sources:
+    - rance_josephine
+  - note: red currant
+    status: verified
+    sources:
+    - rance_josephine
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - rance_josephine
+  - note: violet
+    status: verified
+    sources:
+    - rance_josephine
+  heart:
+  - note: vanilla orchid
+    display: Vanilla Flower
+    status: verified
+    sources:
+    - rance_josephine
+  - note: pink pepper
+    status: verified
+    sources:
+    - rance_josephine
+  - note: opoponax
+    status: verified
+    sources:
+    - rance_josephine
+  base:
+  - note: incense
+    display: Oman Incense
+    status: verified
+    sources:
+    - rance_josephine
+  - note: musk
+    display: Soft Musks
+    status: verified
+    sources:
+    - rance_josephine
+  - note: amber
+    status: verified
+    sources:
+    - rance_josephine
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_josephine:
+    kind: official
+    title: Joséphine - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/josephine
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+- 'Named only in the house prose, not in its pyramid, so excluded: mosses (prose only).'
+- '''Vanilla Flower'' is mapped to the vanilla orchid note.'

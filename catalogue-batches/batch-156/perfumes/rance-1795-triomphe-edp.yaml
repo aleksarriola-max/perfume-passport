@@ -1,0 +1,115 @@
+id: rance-1795-triomphe-edp
+house: rance-1795
+name: Triomphe
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_triomphe
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: bitter orange
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: tangerine
+    display: Green Tangerine
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: bergamot
+    status: verified
+    sources:
+    - rance_triomphe
+  heart:
+  - note: cinnamon
+    display: Cinnamon Peel
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: clary sage
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: tarragon
+    status: verified
+    sources:
+    - rance_triomphe
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: incense
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: leather
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: amber
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: guaiac wood
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_triomphe
+  - note: benzoin
+    display: Benzoin Drops
+    status: verified
+    sources:
+    - rance_triomphe
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_triomphe:
+    kind: official
+    title: Triomphe - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/triomphe
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+- 'Named only in the house prose, not in its pyramid, so excluded: vetiver, black amber (prose only).'
+- The house pyramid reads 'Guaiac Wood Patchouli' with no comma; read as two notes, as the prose names guaiac wood and patchouli.

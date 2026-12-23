@@ -1,0 +1,117 @@
+id: rance-1795-le-roi-empereur-edp
+house: rance-1795
+name: Le Roi Empereur
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_le_roi_empereur
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: aniseed
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: cardamom
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: lavender
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: iris
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: rose
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: violet
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: cinnamon
+    display: Cinnamon Peel
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: moss
+    display: Wood Moss
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: vanilla
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - rance_le_roi_empereur
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_le_roi_empereur:
+    kind: official
+    title: Le Roi Empereur - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/le-roi-empereur
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#eef1ec"
+  juice: "#ece4b0"
+  cap: "tall-cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#c0652e"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#8a3a2a"
+  source: "rance_le_roi_empereur"

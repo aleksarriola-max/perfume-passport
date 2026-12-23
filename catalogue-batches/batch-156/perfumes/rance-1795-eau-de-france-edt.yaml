@@ -1,0 +1,112 @@
+id: rance-1795-eau-de-france-edt
+house: rance-1795
+name: Eau de France
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - rance_eau_de_france_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    display: Pink Grapefruit
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: bergamot
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: cardamom
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: blackcurrant bud
+    display: Blackcurrant Buds
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  heart:
+  - note: tomato leaf
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: gardenia
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: magnolia
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: sandalwood
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: vetiver
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_eau_de_france_edt
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_eau_de_france_edt:
+    kind: official
+    title: Eau de France - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/eau-de-france-edt
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+- The house pyramid reads 'Cardamom Blackcurrant Buds' with no comma; read as cardamom and blackcurrant buds (the prose names Siam cardamom and a blackcurrant heart).

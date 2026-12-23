@@ -1,0 +1,108 @@
+id: rance-1795-elise-edp
+house: rance-1795
+name: Élise
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_elise
+launch_year:
+  status: not_verified
+perfumer:
+  value: Chris Carbonnel
+  status: verified
+  sources:
+  - rance_elise
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - rance_elise
+  - note: tangerine
+    status: verified
+    sources:
+    - rance_elise
+  - note: marine
+    display: Marine Notes
+    status: verified
+    sources:
+    - rance_elise
+  heart:
+  - note: rose
+    display: White Rose of Grasse
+    status: verified
+    sources:
+    - rance_elise
+  - note: eucalyptus
+    status: verified
+    sources:
+    - rance_elise
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_elise
+  - note: musk
+    status: verified
+    sources:
+    - rance_elise
+  - note: vanilla
+    display: Vanilla Reunion
+    status: verified
+    sources:
+    - rance_elise
+  - note: amber
+    status: verified
+    sources:
+    - rance_elise
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_elise:
+    kind: official
+    title: Élise - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/elise
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the page says it was created in collaboration with the Nose Chris Carbonnel; recorded as the perfumer.'
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#eef1f0"
+  juice: "#f0ecc0"
+  cap: "cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#b04858"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#b04a48"
+  source: "rance_elise"

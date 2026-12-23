@@ -1,0 +1,107 @@
+id: rance-1795-eleonore-edp
+house: rance-1795
+name: Éléonore
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_eleonore_edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Maurizio Cerizza
+  status: verified
+  sources:
+  - rance_eleonore_edp
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Sicilian Lemon
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: hedione
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: peach
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: myrrh
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  heart:
+  - note: vanilla
+    display: Tahitian Vanilla
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: saffron
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: sandalwood
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: incense
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: amber
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: tonka bean
+    status: verified
+    sources:
+    - rance_eleonore_edp
+  - note: musk
+    status: verified
+    sources:
+    - rance_eleonore_edp
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_eleonore_edp:
+    kind: official
+    title: Éléonore - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/eleonore-edp
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the page says it was created in collaboration with the Nose Maurizio Cerizza; recorded as the perfumer.'

@@ -1,0 +1,118 @@
+id: rance-1795-alchimie-du-matin-edt
+house: rance-1795
+name: Alchimie du Matin
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - rance_alchimie_du_matin_edt
+launch_year:
+  status: not_verified
+perfumer:
+  value: Luca Maffei
+  status: verified
+  sources:
+  - rance_alchimie_du_matin_edt
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  - note: lemon
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  - note: green leaf
+    display: Green leaves
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  - note: dew drop
+    display: Morning Dew Accord
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  - note: gardenia
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  base:
+  - note: jasmine
+    display: Jasmine Grandiflorum
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  - note: amber
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+  - note: musk
+    status: verified
+    sources:
+    - rance_alchimie_du_matin_edt
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_alchimie_du_matin_edt:
+    kind: official
+    title: Alchimie du Matin - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/alchimie-du-matin-edt
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the page says it was created in collaboration with the Nose Luca Maffei; recorded as the perfumer.'
+- The house pyramid puts jasmine, ylang ylang, woods, patchouli, amber and musk in its base; kept as published.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f1f3e6"
+  juice: "#e6e8b8"
+  cap: "flat"
+  cap_colour: "#b8923e"
+  accent: "#4aa890"
+  label: "band"
+  label_size: "small"
+  label_colour: "#f0d040"
+  source: "rance_alchimie_du_matin_edt"

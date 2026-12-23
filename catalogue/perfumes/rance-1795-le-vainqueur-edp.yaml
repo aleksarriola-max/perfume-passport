@@ -1,0 +1,120 @@
+id: rance-1795-le-vainqueur-edp
+house: rance-1795
+name: Le Vainqueur
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_le_vainqueur
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jean-Christophe Hérault
+  status: verified
+  sources:
+  - rance_le_vainqueur
+formula_note:
+  value: The house says François Rancé originally composed it for Napoleon and that it was reformulated in 2005 by perfumer Jean-Christophe Hérault.
+  sources:
+  - rance_le_vainqueur
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  - note: tangerine
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  heart:
+  - note: lavender
+    display: Lavender Flower
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  - note: ginger
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  - note: nutmeg
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  - note: geranium
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  - note: leather
+    status: verified
+    sources:
+    - rance_le_vainqueur
+  - note: musk
+    status: verified
+    sources:
+    - rance_le_vainqueur
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_le_vainqueur:
+    kind: official
+    title: Le Vainqueur - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/le-vainqueur
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the page credits Jean-Christophe Hérault with the 2005 reformulation (the current formula); the original is credited to François Rancé. See formula_note.'
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#eef1ec"
+  juice: "#e4ecb4"
+  cap: "tall-cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#2a3a7a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#24435f"
+  source: "rance_le_vainqueur"

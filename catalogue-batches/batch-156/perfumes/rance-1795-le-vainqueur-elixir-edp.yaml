@@ -1,0 +1,119 @@
+id: rance-1795-le-vainqueur-elixir-edp
+house: rance-1795
+name: Le Vainqueur Élixir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_le_vainqueur_elixir
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: mandarin
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: mugwort
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  heart:
+  - note: lavender
+    display: Lavender Flowers
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: ginger
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: nutmeg
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: geranium
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: clary sage
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: iris
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: leather
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+  - note: oakmoss
+    status: verified
+    sources:
+    - rance_le_vainqueur_elixir
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_le_vainqueur_elixir:
+    kind: official
+    title: Le Vainqueur Élixir - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/le-vainqueur-elixir
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+- Part of the house's Les Élixirs collection. The page labels it 'Eau de Parfum', so that is the concentration; 'Élixir' is part of the name.

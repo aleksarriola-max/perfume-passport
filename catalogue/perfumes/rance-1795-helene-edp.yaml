@@ -1,0 +1,115 @@
+id: rance-1795-helene-edp
+house: rance-1795
+name: Hélène
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_helene
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - rance_helene
+  - note: currant
+    status: verified
+    sources:
+    - rance_helene
+  - note: pear
+    status: verified
+    sources:
+    - rance_helene
+  heart:
+  - note: peach blossom
+    display: Peach Flowers
+    status: verified
+    sources:
+    - rance_helene
+  - note: magnolia
+    status: verified
+    sources:
+    - rance_helene
+  - note: jasmine
+    status: verified
+    sources:
+    - rance_helene
+  - note: neroli
+    status: verified
+    sources:
+    - rance_helene
+  - note: pink pepper
+    status: verified
+    sources:
+    - rance_helene
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - rance_helene
+  - note: tonka bean
+    status: verified
+    sources:
+    - rance_helene
+  - note: musk
+    status: verified
+    sources:
+    - rance_helene
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_helene
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_helene:
+    kind: official
+    title: Hélène - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/helene
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#eef1f0"
+  juice: "#f0f2f0"
+  cap: "cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#7a1830"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e8dcc0"
+  source: "rance_helene"

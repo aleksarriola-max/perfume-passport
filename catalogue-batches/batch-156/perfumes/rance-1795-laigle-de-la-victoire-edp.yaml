@@ -1,0 +1,105 @@
+id: rance-1795-laigle-de-la-victoire-edp
+house: rance-1795
+name: L'Aigle de la Victoire
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_laigle_de_la_victoire_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: grapefruit
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  heart:
+  - note: raspberry
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: birch
+    display: Birch Leaves
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: oud
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: incense
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: sandalwood
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: vetiver
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - rance_laigle_de_la_victoire_edp
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_laigle_de_la_victoire_edp:
+    kind: official
+    title: L'Aigle de la Victoire - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/laigle-de-la-victoire-edp
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'

@@ -1,0 +1,111 @@
+id: rance-1795-reve-d-ete-edt
+house: rance-1795
+name: Rêve d'été
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - rance_reve_d_ete_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: fig leaf
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: lemon
+    display: Sicilian Lemon
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: neroli
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: coconut
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  heart:
+  - note: fig
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: jasmine sambac
+    display: Sambac Jasmine
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: fig wood
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: cedar
+    display: Virginia Cedarwood
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: sandalwood
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: amber
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - rance_reve_d_ete_edt
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_reve_d_ete_edt:
+    kind: official
+    title: Rêve d'été - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/reve-d-ete-edt
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'

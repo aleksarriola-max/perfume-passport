@@ -1,0 +1,117 @@
+id: rance-1795-helene-elixir-edp
+house: rance-1795
+name: Hélène Élixir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rance_helene_elixir
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: prickly pear
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: carrot
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: blackcurrant
+    status: verified
+    sources:
+    - rance_helene_elixir
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: lily of the valley
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: pear blossom
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: magnolia
+    status: verified
+    sources:
+    - rance_helene_elixir
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: amber
+    display: Amber Accords
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: benzoin
+    status: verified
+    sources:
+    - rance_helene_elixir
+  - note: sandalwood
+    status: verified
+    sources:
+    - rance_helene_elixir
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rance_helene_elixir:
+    kind: official
+    title: Hélène Élixir - Rancé 1795 (rance1795.com)
+    url: https://rance1795.com/products/helene-elixir
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on rance1795.com; the page labels head, heart and base, so layers are published. The house's 'head' layer is stored as top. No launch
+  year is stated on the page and no press was searched, so launch year is not_verified.
+- 'Perfumer: the house page names none; not_verified.'
+- Part of the house's Les Élixirs collection. The page labels it 'Eau de Parfum', so that is the concentration; 'Élixir' is part of the name.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#eef1f0"
+  juice: "#f0f0ec"
+  cap: "cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#b08a20"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9a040"
+  source: "rance_helene_elixir"
