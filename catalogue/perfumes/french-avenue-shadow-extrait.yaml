@@ -1,0 +1,102 @@
+id: french-avenue-shadow-extrait
+house: french-avenue
+name: Les Extraits Absolus Shadow
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: geranium
+    status: verified
+    sources:
+    - fa_page
+  - note: saffron
+    status: verified
+    sources:
+    - fa_page
+  - note: ginger
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: raspberry
+    status: verified
+    sources:
+    - fa_page
+  - note: oud
+    status: verified
+    sources:
+    - fa_page
+  - note: guaiac wood
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fa_page
+  - note: leather
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Les Extraits Absolus Shadow - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/shadow
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The product is sold as a 50 ml 'Les Extraits Absolus' item. The house name on the page is 'Les Extraits Absolus Shadow'.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#1f2a26"
+  opaque: true
+  cap: "block"
+  cap_colour: "#5a2e22"
+  accent: "#d9b384"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9b384"
+  source: "fa_page"

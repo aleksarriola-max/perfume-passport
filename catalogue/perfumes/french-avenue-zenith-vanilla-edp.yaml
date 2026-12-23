@@ -1,0 +1,103 @@
+id: french-avenue-zenith-vanilla-edp
+house: french-avenue
+name: Zenith Vanilla
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: orange
+    display: Candied Orange
+    status: verified
+    sources:
+    - fa_page
+  - note: rum
+    display: Dark Rum
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - fa_page
+  - note: styrax
+    status: verified
+    sources:
+    - fa_page
+  - note: violet
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: benzoin
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Zenith Vanilla - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/zenith-vanilla
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f1f2ee"
+  juice: "#e6c22a"
+  cap: "cylinder"
+  cap_colour: "#f4f4f2"
+  accent: "#d6a47a"
+  label: "band"
+  label_size: "small"
+  label_colour: "#d6a47a"
+  source: "fa_page"

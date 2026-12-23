@@ -1,0 +1,100 @@
+id: molinard-iris-ardent-edp
+house: molinard
+name: "Iris Ardent"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - molinard_page
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "Mandarine"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "angelica"
+    display: "Angélique"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "juniper"
+    display: "Genièvre"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "iris"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "incense"
+    display: "Encens"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "violet leaf"
+    display: "Feuille de violette"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "leather"
+    display: "Cuir"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "vetiver"
+    display: "Vétiver"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "musk"
+    display: "Musc"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Iris Ardent - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/eau-de-parfum-iris-ardent
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year is stated on the house page; the perfumer is not credited there and no press was searched, so it is not_verified."
+- "Description also names cypress, pepper and amber (not in pyramid), excluded."

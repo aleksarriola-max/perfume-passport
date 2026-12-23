@@ -1,0 +1,86 @@
+id: french-avenue-feroce-pour-homme-edp
+house: french-avenue
+name: Feroce Pour Homme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    display: Grapefruit
+    status: verified
+    sources:
+    - fa_page
+  - note: lemon
+    display: Lemon
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: pink berries
+    display: Pink Berries
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    display: Amber
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Feroce Pour Homme - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/feroce-pour-homme
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'Generic or non-material items on the page are not stored as notes: Woody Notes.'
+- '''Pink Berries'' is kept as its own note (not equated with pink pepper) because the house names it that way.'
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#eceaf0"
+  juice: "#5f95a0"
+  cap: "block"
+  cap_colour: "#4f8793"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#ffffff"
+  source: "fa_page"

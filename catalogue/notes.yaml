@@ -9,6 +9,7 @@
 
 absinthe:            {family: aromatic, layer_habit: top, primary: aromatic, secondary: green}
 acacia:              {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
+acai:                {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 adoxal:              {family: aldehydic, layer_habit: top, primary: fresh, secondary: floral}
 aetoxylon:           {family: woody, layer_habit: base, primary: woody, secondary: amber}
 agave:               {family: green, layer_habit: heart, primary: green, secondary: sweet}
@@ -29,7 +30,9 @@ ambere extreme:      {family: amber, layer_habit: heart, primary: amber, seconda
 amberever:           {family: amber, layer_habit: base, primary: amber, secondary: woody}
 ambergris:          {family: animalic,  layer_habit: base,  primary: amber,    secondary: musky}
 ambermax:            {family: amber, layer_habit: base, primary: amber, secondary: woody}
+ambertonic:          {family: amber, layer_habit: base, primary: amber}
 amberwood:           {family: amber, layer_habit: base, primary: amber, secondary: woody}
+amberxtrem:          {family: amber, layer_habit: base, primary: amber}
 ambrarome:           {family: amber, layer_habit: base, primary: amber, secondary: woody}
 ambrette:            {family: musk, layer_habit: base, primary: musky, secondary: fruity}
 ambrettolide:        {family: musk, layer_habit: base, primary: musky, secondary: fruity}
@@ -135,6 +138,7 @@ caviar:              {family: mineral, layer_habit: heart, primary: aquatic, sec
 cedar leaf:          {family: woody, layer_habit: base, primary: woody, secondary: green}
 cedar:              {family: woody,     layer_habit: base,  primary: woody}
 celery seed:         {family: aromatic, layer_habit: heart, primary: green, secondary: spicy}
+celery:              {family: green, layer_habit: heart, primary: green, secondary: aromatic}
 celluloid accord:    {family: mineral, layer_habit: top, primary: fresh, secondary: aromatic}
 cereal:              {family: gourmand, layer_habit: base, primary: sweet}
 chamomile:           {family: aromatic, layer_habit: top, primary: aromatic, secondary: fruity}
@@ -635,6 +639,7 @@ violet wood:         {family: woody, layer_habit: heart, primary: woody, seconda
 violet:              {family: floral, layer_habit: heart, primary: floral, secondary: powdery}
 vodka:               {family: aromatic, layer_habit: heart, primary: fresh}
 walnut leaf:         {family: green, layer_habit: heart, primary: green, secondary: woody}
+walnut milk:         {family: gourmand, layer_habit: base, primary: sweet, secondary: musky}
 warm skin:           {family: musk, layer_habit: base, primary: musky}
 water flowers:       {family: floral, layer_habit: heart, primary: floral, secondary: aquatic}
 water fruits:        {family: fruity, layer_habit: top, primary: fruity, secondary: aquatic}

@@ -1,0 +1,126 @@
+id: lorenzo-villoresi-tropicana-edt
+house: lorenzo-villoresi
+name: Tropicana
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach
+    status: verified
+    sources:
+    - lv_page
+  - note: pineapple
+    status: verified
+    sources:
+    - lv_page
+  - note: magnolia
+    status: verified
+    sources:
+    - lv_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - lv_page
+  - note: passion fruit
+    status: verified
+    sources:
+    - lv_page
+  - note: melon
+    status: verified
+    sources:
+    - lv_page
+  - note: milk
+    status: verified
+    sources:
+    - lv_page
+  - note: coconut
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - lv_page
+  - note: tuberose
+    status: verified
+    sources:
+    - lv_page
+  - note: vanilla
+    status: verified
+    sources:
+    - lv_page
+  - note: chocolate
+    status: verified
+    sources:
+    - lv_page
+  - note: musk
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Tropicana Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/tropicana-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Generic entries (tropical fruits, powdery notes) left out.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f4f2e8"
+  juice: "#f0e8c0"
+  cap: "faceted"
+  cap_colour: "#c9ccd0"
+  accent: "#c8342a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c8342a"
+  source: "lv_page"

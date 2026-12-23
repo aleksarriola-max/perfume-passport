@@ -1,0 +1,90 @@
+id: french-avenue-mocha-coffee-edp
+house: french-avenue
+name: Mocha Coffee
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    display: Cardamom
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: coffee
+    display: Mocha Coffee
+    status: verified
+    sources:
+    - fa_page
+  - note: osmanthus
+    display: Osmanthus Absolute
+    status: verified
+    sources:
+    - fa_page
+  - note: rose
+    display: Rose
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: cocoa
+    display: Cocoa Absolute
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Mocha Coffee - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/mocha-coffee
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e6e4e0"
+  juice: "#b5651d"
+  cap: "dome"
+  cap_colour: "#4a2a24"
+  accent: "#d9a47a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e3b48c"
+  source: "fa_page"

@@ -1,0 +1,64 @@
+id: lorenzo-villoresi-alamut-perfume-oil
+house: lorenzo-villoresi
+name: Alamut
+live: false
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Alamut Perfume Oil - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/alamut-oil-perfume
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page names no materials (description only says it is the perfume concentration in an oil version), so there are no notes.
+- 'Draft: only 0 verified named note(s) (minimum 4).'
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#c4161c"
+  juice: "#c4161c"
+  cap: "faceted"
+  cap_colour: "#c8c8cc"
+  accent: "#c8c8cc"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#b3141a"
+  source: "lv_page"

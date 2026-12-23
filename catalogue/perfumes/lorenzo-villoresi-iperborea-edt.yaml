@@ -1,0 +1,110 @@
+id: lorenzo-villoresi-iperborea-edt
+house: lorenzo-villoresi
+name: Iperborea
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - lv_page
+  - note: cyclamen
+    status: verified
+    sources:
+    - lv_page
+  - note: orange
+    status: verified
+    sources:
+    - lv_page
+  - note: mandarin
+    status: verified
+    sources:
+    - lv_page
+  - note: peach
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: magnolia
+    status: verified
+    sources:
+    - lv_page
+  - note: mimosa
+    status: verified
+    sources:
+    - lv_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - lv_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - lv_page
+  - note: musk
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Iperborea Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/iperborea-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Generic entries (blossoming petals, green notes, white flowers, sweet-smelling wood) left out.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f4f6f4"
+  juice: "#eef0e8"
+  cap: "faceted"
+  cap_colour: "#c8c8cc"
+  accent: "#c8c8cc"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#5a6270"
+  source: "lv_page"

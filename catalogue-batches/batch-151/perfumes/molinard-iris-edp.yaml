@@ -1,0 +1,90 @@
+id: molinard-iris-edp
+house: molinard
+name: "Iris"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "violet leaf"
+    display: "Feuille de violette"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "pink pepper"
+    display: "Poivre rose"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "pear"
+    display: "Poire"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "iris"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rose"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "musk"
+    display: "Musc"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "cashmere wood"
+    display: "Bois de cachemire"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "cedar"
+    display: "Cèdre"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Iris - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/eau-de-parfum-iris
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."

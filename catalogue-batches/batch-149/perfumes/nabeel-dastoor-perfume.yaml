@@ -1,0 +1,69 @@
+id: nabeel-dastoor-perfume
+house: nabeel
+name: Dastoor
+live: false
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Bouquet of Roses
+    status: verified
+    sources:
+    - nabeel_page
+  - note: oud
+    display: Oudh
+    status: verified
+    sources:
+    - nabeel_page
+  heart: []
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Dastoor - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNV020401_80ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Oriental - Woody - Floral. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: Oriental, Ambery.'
+- 'Draft: the house names fewer than 4 specific materials, so it cannot ship live.'

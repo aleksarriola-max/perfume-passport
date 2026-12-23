@@ -1,0 +1,100 @@
+id: french-avenue-miraj-exclusif-edp
+house: french-avenue
+name: Miraj Exclusif
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    display: Cardamom
+    status: verified
+    sources:
+    - fa_page
+  - note: coffee
+    display: Coffee
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: jasmine
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - fa_page
+  - note: fir
+    display: Fir
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    display: Tahitian Vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: oud
+    display: Laotian Oud
+    status: verified
+    sources:
+    - fa_page
+  - note: incense
+    display: Incense
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Miraj Exclusif - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/miraj-exclusif
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
+bottle:
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#ece6ee"
+  juice: "#6a1a2e"
+  cap: "dome"
+  cap_colour: "#4a3f9a"
+  accent: "#d9a878"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e6c890"
+  source: "fa_page"

@@ -1,0 +1,97 @@
+id: french-avenue-eclipse-extrait
+house: french-avenue
+name: Eclipse
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - fa_page
+  - note: black tea
+    status: verified
+    sources:
+    - fa_page
+  - note: honey
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - fa_page
+  - note: olibanum
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Eclipse - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/eclipse
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page title is 'Eclipse' and the description calls it 'Eclipse Extrait'. Aromatic notes and spices are generic and dihydromyrcenol is a synthetic ingredient that is not in the vocabulary; all three
+  are not used.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#e8b4a4"
+  juice: "#e07868"
+  cap: "cylinder"
+  cap_colour: "#e8b49a"
+  accent: "#e8b49a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#fbeee8"
+  source: "fa_page"

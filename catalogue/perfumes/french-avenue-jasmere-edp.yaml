@@ -1,0 +1,95 @@
+id: french-avenue-jasmere-edp
+house: french-avenue
+name: Jasmere
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: linden blossom
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - fa_page
+  - note: broom
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: heliotrope
+    status: verified
+    sources:
+    - fa_page
+  - note: vetiver
+    status: verified
+    sources:
+    - fa_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Jasmere - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/jasmere
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page shows the product as sold out but it is live. 'Dry Woods' is generic and not used.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#cdb27a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d6bc86"
+  accent: "#d6bc86"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2118"
+  source: "fa_page"

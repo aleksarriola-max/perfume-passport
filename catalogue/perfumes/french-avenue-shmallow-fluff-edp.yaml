@@ -1,0 +1,120 @@
+id: french-avenue-shmallow-fluff-edp
+house: french-avenue
+name: Sh'mallow Fluff
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Lemon
+    status: verified
+    sources:
+    - fa_page
+  - note: apple
+    display: Apple
+    status: verified
+    sources:
+    - fa_page
+  - note: strawberry
+    display: Strawberry Jam
+    status: verified
+    sources:
+    - fa_page
+  - note: coconut
+    display: Coconut
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: orange blossom
+    display: Orange Blossom
+    status: verified
+    sources:
+    - fa_page
+  - note: marshmallow
+    display: Marshmallow
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    display: Jasmine
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    display: Vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    display: Musk
+    status: verified
+    sources:
+    - fa_page
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - fa_page
+  - note: praline
+    display: Praline
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Sh'mallow Fluff - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/shmallow-fluff
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#e8473a"
+  opaque: true
+  cap: "flat"
+  cap_colour: "#e8473a"
+  accent: "#d9a27a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f4ecd8"
+  source: "fa_page"

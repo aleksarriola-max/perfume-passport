@@ -1,0 +1,99 @@
+id: french-avenue-cosmic-tonka-edp
+house: french-avenue
+name: Cosmic Tonka
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: saffron
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    status: verified
+    sources:
+    - fa_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Cosmic Tonka - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/cosmic-tonka
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "sculpted"
+  shoulders: "chamfered"
+  glass: "#d4b05a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#5a4a30"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#2a2620"
+  source: "fa_page"

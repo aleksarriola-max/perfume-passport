@@ -1,0 +1,114 @@
+id: french-avenue-veneno-scarlet-extrait
+house: french-avenue
+name: Veneno Scarlet
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: strawberry
+    status: verified
+    sources:
+    - fa_page
+  - note: caramel
+    status: verified
+    sources:
+    - fa_page
+  - note: blackberry
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: raspberry
+    status: verified
+    sources:
+    - fa_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - fa_page
+  - note: caramel
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: fir
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Veneno Scarlet - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/veneno-scarlet
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Caramel appears in both the top and the base list on the page, so it is listed once in each layer.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#d42027"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#d42027"
+  accent: "#d9b96a"
+  label: "none"
+  label_size: "small"
+  source: "fa_page"

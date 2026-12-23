@@ -1,0 +1,150 @@
+id: french-avenue-grow-extrait
+house: french-avenue
+name: Grow
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - fa_page
+  - note: dates
+    display: Date Accord
+    status: verified
+    sources:
+    - fa_page
+  - note: davana
+    display: Davana Essence
+    status: verified
+    sources:
+    - fa_page
+  - note: timut pepper
+    display: Timur Pepper
+    status: verified
+    sources:
+    - fa_page
+  - note: pear
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: dates
+    display: Custard Date Accord
+    status: verified
+    sources:
+    - fa_page
+  - note: geranium
+    status: verified
+    sources:
+    - fa_page
+  - note: rose
+    status: verified
+    sources:
+    - fa_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fa_page
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - fa_page
+  - note: peony
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: cedar
+    display: Cedarwood Atlas
+    status: verified
+    sources:
+    - fa_page
+  - note: cypriol
+    status: verified
+    sources:
+    - fa_page
+  - note: labdanum
+    display: Labdanum Resin
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka Absolute
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    status: verified
+    sources:
+    - fa_page
+  - note: immortelle
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Grow - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/grow
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- '''Dry Woods'' is generic and not used. ''Timur Pepper'' is read as Timut pepper (existing note) and shown as the house spells it. The date accords map to dates.'
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#6a2c10"
+  juice: "#8a3a12"
+  cap: "sculpted"
+  cap_colour: "#d9bb7a"
+  accent: "#d9bb7a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e6cfa0"
+  source: "fa_page"

@@ -1,0 +1,86 @@
+id: nabeel-touch-maroon-perfume
+house: nabeel
+name: Touch Maroon
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: orange
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - nabeel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Touch Maroon - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNE015201_80ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Citrus - Woody. Family, seasons, occasions and tags are drafted from it.'

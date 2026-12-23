@@ -1,0 +1,85 @@
+id: lorenzo-villoresi-aura-maris-edt
+house: lorenzo-villoresi
+name: Aura Maris
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - lv_page
+  - note: mandarin
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: narcissus
+    status: verified
+    sources:
+    - lv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Aura Maris Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/aura-maris-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Base layer of the house list is only generic words (fresh citrus floral, ambery, musky and woody touches), so no base notes are recorded.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f2f4dc"
+  juice: "#dce040"
+  cap: "faceted"
+  cap_colour: "#c8c8cc"
+  accent: "#c8c8cc"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#0e5a6e"
+  source: "lv_page"

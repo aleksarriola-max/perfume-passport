@@ -1,0 +1,88 @@
+id: lorenzo-villoresi-spezie-edt
+house: lorenzo-villoresi
+name: Spezie
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cypress
+    status: verified
+    sources:
+    - lv_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - lv_page
+  - note: bay
+    status: verified
+    sources:
+    - lv_page
+  - note: pepper
+    status: verified
+    sources:
+    - lv_page
+  - note: tomato leaf
+    display: Tomato
+    status: verified
+    sources:
+    - lv_page
+  - note: cardamom
+    display: Cardamom leaves
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Spezie Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/spezie-100-ml-spray
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- No notes block on the page; notes come from the description ('Cypress and Cinnamon, Bay and Pepper, Tomato and Cardamom leaves'). Tomato and cardamom are read as leaves (tomato leaf, cardamom); reviewer to confirm.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#1c2a9a"
+  juice: "#2a3ab0"
+  cap: "faceted"
+  cap_colour: "#c8c8cc"
+  accent: "#c8c8cc"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#15182e"
+  source: "lv_page"

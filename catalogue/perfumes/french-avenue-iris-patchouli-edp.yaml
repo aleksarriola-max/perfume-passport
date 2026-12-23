@@ -1,0 +1,100 @@
+id: french-avenue-iris-patchouli-edp
+house: french-avenue
+name: Iris Patchouli
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: davana
+    status: verified
+    sources:
+    - fa_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: violet
+    display: Violet Flower
+    status: verified
+    sources:
+    - fa_page
+  - note: iris
+    display: Iris Accord
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - fa_page
+  - note: olibanum
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: benzoin
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Iris Patchouli - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/iris-patchouli
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- '''Iris Accord'' maps to iris.'
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#17120f"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#d4a47a"
+  accent: "#c48a5e"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9b08a"
+  source: "fa_page"

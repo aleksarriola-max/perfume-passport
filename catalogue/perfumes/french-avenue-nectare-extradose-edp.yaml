@@ -1,0 +1,110 @@
+id: french-avenue-nectare-extradose-edp
+house: french-avenue
+name: Nectare Extradose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bitter orange
+    status: verified
+    sources:
+    - fa_page
+  - note: ginger
+    status: verified
+    sources:
+    - fa_page
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: neroli
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: honey
+    status: verified
+    sources:
+    - fa_page
+  - note: tuberose
+    status: verified
+    sources:
+    - fa_page
+  - note: saffron
+    status: verified
+    sources:
+    - fa_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: walnut milk
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: tobacco
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Nectare Extradose - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/nectare-extradose
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The browser title says 'Extrait de Parfum' but the page's CONCENTRATION field and spec line say Eau de Parfum (EDP); the field is followed. A reviewer may want to compare.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#d8b050"
+  juice: "#e8a830"
+  cap: "cylinder"
+  cap_colour: "#d9b96a"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9b96a"
+  source: "fa_page"

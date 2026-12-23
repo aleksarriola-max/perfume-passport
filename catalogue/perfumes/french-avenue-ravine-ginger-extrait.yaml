@@ -1,0 +1,118 @@
+id: french-avenue-ravine-ginger-extrait
+house: french-avenue
+name: Ravine Ginger
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ginger
+    status: verified
+    sources:
+    - fa_page
+  - note: lemon
+    status: verified
+    sources:
+    - fa_page
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - fa_page
+  - note: magnolia
+    status: verified
+    sources:
+    - fa_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fa_page
+  - note: rose
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    status: verified
+    sources:
+    - fa_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fa_page
+  - note: cashmere wood
+    display: Cashmere
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: musk
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Ravine Ginger - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/ravine-ginger
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The base list says 'Cashmere' and the description says 'cashmere woods', so it maps to cashmere wood.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#d9d2c8"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d9d2c8"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#b8774a"
+  source: "fa_page"

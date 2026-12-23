@@ -1,0 +1,118 @@
+id: french-avenue-aromatix-naughty-dates-edp
+house: french-avenue
+name: Aromatix Naughty Dates
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: mandarin
+    status: verified
+    sources:
+    - fa_page
+  - note: cardamom
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: dates
+    status: verified
+    sources:
+    - fa_page
+  - note: honey
+    status: verified
+    sources:
+    - fa_page
+  - note: ebony
+    display: Ebony Wood
+    status: verified
+    sources:
+    - fa_page
+  - note: coffee
+    status: verified
+    sources:
+    - fa_page
+  - note: hazelnut
+    status: verified
+    sources:
+    - fa_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: caramel
+    status: verified
+    sources:
+    - fa_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Aromatix Naughty Dates - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/aromatix-naughty-dates
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#9a6a48"
+  juice: "#8a5a3a"
+  cap: "faceted"
+  cap_colour: "#e8a878"
+  accent: "#e8a878"
+  label: "band"
+  label_size: "large"
+  label_colour: "#e8b98c"
+  source: "fa_page"

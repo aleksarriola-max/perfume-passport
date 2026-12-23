@@ -1,0 +1,108 @@
+id: french-avenue-unknown-extrait
+house: french-avenue
+name: Les Extraits Absolus Unknown
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pepper
+    status: verified
+    sources:
+    - fa_page
+  - note: saffron
+    status: verified
+    sources:
+    - fa_page
+  - note: cardamom
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - fa_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: sugar
+    display: Cooked Sugar
+    status: verified
+    sources:
+    - fa_page
+  - note: benzoin
+    status: verified
+    sources:
+    - fa_page
+  - note: cistus
+    status: verified
+    sources:
+    - fa_page
+  - note: labdanum
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Les Extraits Absolus Unknown - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/unknown
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The product is sold as a 50 ml 'Les Extraits Absolus' item. The base list spells 'Ciste' and the description 'cistus', so it is the note cistus. 'Cooked sugar' maps to sugar.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#1f2c26"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1c2420"
+  accent: "#d9b384"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9b384"
+  source: "fa_page"

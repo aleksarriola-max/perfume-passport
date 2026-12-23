@@ -1,0 +1,63 @@
+id: lorenzo-villoresi-teint-de-neige-perfume-oil
+house: lorenzo-villoresi
+name: Teint de Neige
+live: false
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered: []
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Teint de Neige Perfume Oil - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/teint-de-neige-oil-perfume
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page names no materials, so there are no notes.
+- 'Draft: only 0 verified named note(s) (minimum 4).'
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#e8ead8"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#c9ccd0"
+  accent: "#c9ccd0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#aab4c0"
+  source: "lv_page"

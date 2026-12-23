@@ -1,0 +1,106 @@
+id: molinard-habanita-la-cologne-edt
+house: molinard
+name: "Habanita La Cologne"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "nutmeg"
+    display: "Noix de muscade"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "lemon"
+    display: "Citron"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "bergamot"
+    display: "Bergamote"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rosewood"
+    display: "Bois de rose"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rose"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "violet"
+    display: "Violette"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "oakmoss"
+    display: "Mousse de chêne"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "vetiver"
+    display: "Vétiver"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "cedar"
+    display: "Cèdre"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "amber"
+    display: "Ambre"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Habanita La Cologne - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/habanita-la-cologne
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."

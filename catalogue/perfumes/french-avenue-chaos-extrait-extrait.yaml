@@ -1,0 +1,86 @@
+id: french-avenue-chaos-extrait-extrait
+house: french-avenue
+name: Chaos Extrait
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: iris
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: moss
+    status: verified
+    sources:
+    - fa_page
+  - note: leather
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Chaos Extrait - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/chaos-extrait
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page title says 'Unisex Extrait De Parfum' and the field says Extrait. 'Red Fruit' is generic and is not used. The house name on the page is 'Chaos Extrait'; the id follows the url slug plus the concentration.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#c4182a"
+  juice: "#c4182a"
+  cap: "block"
+  cap_colour: "#e8cf9c"
+  accent: "#e8cf9c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e3c88e"
+  source: "fa_page"

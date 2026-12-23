@@ -1,0 +1,99 @@
+id: french-avenue-arabian-incense-edp
+house: french-avenue
+name: Arabian Incense
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: incense
+    display: Incense
+    status: verified
+    sources:
+    - fa_page
+  - note: cypress
+    display: Cypress
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - fa_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    display: Patchouli
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: benzoin
+    display: Benzoin
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    display: Amber
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - smoky
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Arabian Incense - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/arabian-incense
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
+bottle:
+  body: "cylinder"
+  shoulders: "chamfered"
+  glass: "#ece8e4"
+  juice: "#6b3a14"
+  cap: "sphere"
+  cap_colour: "#1f1f1f"
+  label: "band"
+  label_size: "large"
+  label_colour: "#ffffff"
+  source: "fa_page"

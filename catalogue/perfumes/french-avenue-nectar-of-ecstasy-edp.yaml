@@ -1,0 +1,96 @@
+id: french-avenue-nectar-of-ecstasy-edp
+house: french-avenue
+name: Nectar Of Ecstasy
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: acai
+    display: Acai Living
+    status: verified
+    sources:
+    - fa_page
+  - note: blueberry
+    display: Blueberry Living
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: freesia
+    display: Freesia
+    status: verified
+    sources:
+    - fa_page
+  - note: lily of the valley
+    display: Lily of the Valley
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    display: Amber
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Nectar Of Ecstasy - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/nectar-of-ecstasy
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'Generic or non-material items on the page are not stored as notes: Sweet.'
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2c81a"
+  opaque: true
+  cap: "flared"
+  cap_colour: "#f2c81a"
+  accent: "#d9b96a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9b96a"
+  source: "fa_page"

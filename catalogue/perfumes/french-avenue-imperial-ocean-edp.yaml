@@ -1,0 +1,99 @@
+id: french-avenue-imperial-ocean-edp
+house: french-avenue
+name: Imperial Ocean
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fa_page
+  - note: ginger
+    status: verified
+    sources:
+    - fa_page
+  - note: sea salt
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: seaweed
+    status: verified
+    sources:
+    - fa_page
+  - note: vetiver
+    status: verified
+    sources:
+    - fa_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: ambergris
+    display: Ambergris Accord
+    status: verified
+    sources:
+    - fa_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Imperial Ocean - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/imperial-ocean
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#2c8a8c"
+  juice: "#1f7a80"
+  cap: "dome"
+  cap_colour: "#c8ccd0"
+  accent: "#c8ccd0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f2f6f6"
+  source: "fa_page"

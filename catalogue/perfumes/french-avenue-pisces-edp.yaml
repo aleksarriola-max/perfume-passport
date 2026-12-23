@@ -1,0 +1,105 @@
+id: french-avenue-pisces-edp
+house: french-avenue
+name: Pisces
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: margarita
+    display: Margarita
+    status: verified
+    sources:
+    - fa_page
+  - note: blackcurrant
+    display: Blackcurrant
+    status: verified
+    sources:
+    - fa_page
+  - note: cardamom
+    display: Cardamom
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: ginger
+    display: Ginger
+    status: verified
+    sources:
+    - fa_page
+  - note: juniper
+    display: Juniperberry
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: patchouli
+    display: Patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: vetiver
+    display: Vetiver
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka Bean
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Pisces - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/pisces
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The base-note list is house wording; 'Margarita' in the top is kept as the house names it (an existing vocabulary note).
+- The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#e3c07a"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#e3c07a"
+  accent: "#3fbfb0"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8cc8a"
+  source: "fa_page"

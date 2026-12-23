@@ -1,0 +1,139 @@
+id: lorenzo-villoresi-vetiver-edt
+house: lorenzo-villoresi
+name: Vetiver
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rosewood
+    status: verified
+    sources:
+    - lv_page
+  - note: bergamot
+    status: verified
+    sources:
+    - lv_page
+  - note: lavender
+    status: verified
+    sources:
+    - lv_page
+  - note: galbanum
+    status: verified
+    sources:
+    - lv_page
+  - note: mint
+    status: verified
+    sources:
+    - lv_page
+  - note: petitgrain
+    display: Petitgrain Bigarade
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - lv_page
+  - note: sage
+    status: verified
+    sources:
+    - lv_page
+  - note: celery
+    status: verified
+    sources:
+    - lv_page
+  - note: cumin
+    status: verified
+    sources:
+    - lv_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - lv_page
+  - note: musk
+    status: verified
+    sources:
+    - lv_page
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - lv_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - lv_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - lv_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - lv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Vetiver Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/vetiver-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f4f2e8"
+  juice: "#e8dc98"
+  cap: "faceted"
+  cap_colour: "#c9ccd0"
+  accent: "#c9ccd0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#3a5a52"
+  source: "lv_page"

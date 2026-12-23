@@ -1,0 +1,113 @@
+id: french-avenue-8th-wonder-edp
+house: french-avenue
+name: 8th Wonder
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - fa_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - fa_page
+  - note: apple
+    display: Glazed Apple
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: davana
+    status: verified
+    sources:
+    - fa_page
+  - note: osmanthus
+    display: Osmanthus Absolute
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: myrrh
+    status: verified
+    sources:
+    - fa_page
+  - note: styrax
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: benzoin
+    status: verified
+    sources:
+    - fa_page
+  - note: labdanum
+    status: verified
+    sources:
+    - fa_page
+  - note: amberxtrem
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: 8th Wonder - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/8th-wonder
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The date liquor accord and 'boozy notes' are generic and are not used. Amberxtrem is a brand ingredient name the house lists; it is added to the vocabulary as an amber note. The page title spells the
+  name '8TH Wonder'.
+bottle:
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#5a2412"
+  juice: "#7a2e12"
+  cap: "tall-cylinder"
+  cap_colour: "#6b3a22"
+  accent: "#e6c98f"
+  label: "band"
+  label_size: "large"
+  label_colour: "#7a4a2c"
+  source: "fa_page"

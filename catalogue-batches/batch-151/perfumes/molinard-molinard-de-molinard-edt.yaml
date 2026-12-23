@@ -1,0 +1,97 @@
+id: molinard-molinard-de-molinard-edt
+house: molinard
+name: "Molinard de Molinard"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  value: 1979
+  status: verified
+  sources:
+  - molinard_page
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamote"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "blackcurrant bud"
+    display: "Bourgeon de cassis"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "narcissus"
+    display: "Narcisse"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "jasmine"
+    display: "Jasmin"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rose"
+    display: "Rose de mai"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "vetiver"
+    display: "Vétiver"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "amber"
+    display: "Ambre"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Molinard de Molinard - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/molinard-molinard-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year is stated on the house page; the perfumer is not credited there and no press was searched, so it is not_verified."
+- "Generic items dropped: Notes fruitées."
+- "Ylang-ylang named in description only."

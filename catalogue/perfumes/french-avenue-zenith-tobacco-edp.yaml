@@ -1,0 +1,98 @@
+id: french-avenue-zenith-tobacco-edp
+house: french-avenue
+name: Zenith Tobacco
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - fa_page
+  - note: chocolate
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: honey
+    status: verified
+    sources:
+    - fa_page
+  - note: caramel
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: tolu balsam
+    status: verified
+    sources:
+    - fa_page
+  - note: moss
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Zenith Tobacco - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/zenith-tobacco
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#6b4a38"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#6b4a38"
+  accent: "#e0b886"
+  label: "band"
+  label_size: "small"
+  label_colour: "#e0b886"
+  source: "fa_page"

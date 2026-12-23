@@ -1,0 +1,100 @@
+id: molinard-habanita-l-esprit-edp
+house: molinard
+name: "Habanita L'Esprit"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    display: "Citron"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "nutmeg"
+    display: "Noix de muscade"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "cistus"
+    display: "Ciste"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "jasmine"
+    display: "Jasmin"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rose"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "mimosa"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "heliotrope"
+    display: "Héliotrope"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "musk"
+    display: "Musc"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "vetiver"
+    display: "Vétiver"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Habanita L'Esprit - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/eau-de-parfum-habanita-the-spirit
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."

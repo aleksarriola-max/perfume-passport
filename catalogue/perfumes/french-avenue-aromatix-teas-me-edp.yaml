@@ -1,0 +1,116 @@
+id: french-avenue-aromatix-teas-me-edp
+house: french-avenue
+name: Aromatix Teas Me
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lime
+    status: verified
+    sources:
+    - fa_page
+  - note: ginger
+    status: verified
+    sources:
+    - fa_page
+  - note: teak
+    display: Teakwood
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: black tea
+    status: verified
+    sources:
+    - fa_page
+  - note: cardamom
+    status: verified
+    sources:
+    - fa_page
+  - note: hedione
+    status: verified
+    sources:
+    - fa_page
+  - note: geranium
+    display: Geranium Absolu
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - fa_page
+  - note: olibanum
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Aromatix Teas Me - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/aromatix-teas-me
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#cfdce0"
+  juice: "#f2b89a"
+  cap: "faceted"
+  cap_colour: "#e0c8a0"
+  accent: "#e0c8a0"
+  label: "band"
+  label_size: "large"
+  label_colour: "#e0cf9a"
+  source: "fa_page"

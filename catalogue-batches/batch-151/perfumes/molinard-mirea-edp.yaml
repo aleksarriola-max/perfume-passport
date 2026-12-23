@@ -1,0 +1,93 @@
+id: molinard-mirea-edp
+house: molinard
+name: "Miréa"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lychee"
+    display: "Litchi"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "blackcurrant"
+    display: "Cassis"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "melon"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "freesia"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "magnolia"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rose"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "vanilla"
+    display: "Vanille"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "iris"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "benzoin"
+    display: "Benjoin"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Miréa - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/mirea-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."

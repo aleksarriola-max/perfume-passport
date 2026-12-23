@@ -1,0 +1,132 @@
+id: lorenzo-villoresi-theseus-edt
+house: lorenzo-villoresi
+name: Theseus
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - lv_page
+  - note: black pepper
+    status: verified
+    sources:
+    - lv_page
+  - note: clary sage
+    status: verified
+    sources:
+    - lv_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: iris
+    status: verified
+    sources:
+    - lv_page
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - lv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - lv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - lv_page
+  - note: cistus
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - lv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - lv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - lv_page
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - lv_page
+  - note: tonka bean
+    display: Tonka bean
+    status: verified
+    sources:
+    - lv_page
+  - note: amber
+    status: verified
+    sources:
+    - lv_page
+  - note: musk
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Theseus Eau de Toilette - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/theseus-eau-de-toilette
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Generic entries (citrus fruit, green notes, flowers, precious woods) left out. Agarwood is mapped to oud. The final 'Notes of amber and musk' sentence is placed in the base.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f2f0e4"
+  juice: "#e0c030"
+  cap: "faceted"
+  cap_colour: "#c9ccd0"
+  accent: "#c9ccd0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#8d8078"
+  source: "lv_page"

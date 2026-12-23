@@ -1,0 +1,126 @@
+id: lorenzo-villoresi-atman-xaman-edp
+house: lorenzo-villoresi
+name: Atman Xaman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lv_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tangerine
+    status: verified
+    sources:
+    - lv_page
+  - note: mate
+    display: Mate
+    status: verified
+    sources:
+    - lv_page
+  heart:
+  - note: tobacco
+    status: verified
+    sources:
+    - lv_page
+  - note: mate
+    display: Mate
+    status: verified
+    sources:
+    - lv_page
+  - note: vetiver
+    status: verified
+    sources:
+    - lv_page
+  - note: patchouli
+    status: verified
+    sources:
+    - lv_page
+  - note: cistus
+    status: verified
+    sources:
+    - lv_page
+  - note: immortelle
+    display: Everlasting
+    status: verified
+    sources:
+    - lv_page
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - lv_page
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - lv_page
+  - note: vanilla
+    status: verified
+    sources:
+    - lv_page
+  - note: tobacco
+    status: verified
+    sources:
+    - lv_page
+  - note: ambergris
+    status: verified
+    sources:
+    - lv_page
+  - note: musk
+    status: verified
+    sources:
+    - lv_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lv_page:
+    kind: official
+    title: Atman Xaman Eau de Parfum - Lorenzo Villoresi (US)
+    url: https://www.lorenzovilloresi.it/us_en/atman-xaman-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (lorenzovilloresi.it, US store). Launch year and perfumer are not stated there and no press was searched, so both are not_verified.
+- The page labels top, middle and base notes, so layers are published. Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
+- Generic entries (floral nuances, citrus notes, spices, aromatic woods) left out. Everlasting is mapped to immortelle.
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f4ecd4"
+  juice: "#e8a020"
+  cap: "faceted"
+  cap_colour: "#c8c8cc"
+  accent: "#c8c8cc"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#7a4a2a"
+  source: "lv_page"

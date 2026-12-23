@@ -1,0 +1,96 @@
+id: french-avenue-le-falcon-dubai-edp
+house: french-avenue
+name: Le Falcon Dubai
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - fa_page
+  - note: saffron
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: artemisia
+    status: verified
+    sources:
+    - fa_page
+  - note: mahonial
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: incense
+    status: verified
+    sources:
+    - fa_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fa_page
+  - note: akigalawood
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - smoky
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Le Falcon Dubai - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/le-falcon-dubai
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Mystikal is a trademarked ingredient that is not in the vocabulary and is not used; the other seven named materials are enough.
+bottle:
+  body: "pyramid"
+  shoulders: "square"
+  glass: "#b8651c"
+  juice: "#8a3e12"
+  cap: "sculpted"
+  cap_colour: "#6a2c1c"
+  accent: "#e8d29a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e8d29a"
+  source: "fa_page"

@@ -1,0 +1,95 @@
+id: french-avenue-nomad-edp
+house: french-avenue
+name: Nomad
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fa_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - fa_page
+  - note: saffron
+    status: verified
+    sources:
+    - fa_page
+  heart:
+  - note: marine
+    display: Marine Notes
+    status: verified
+    sources:
+    - fa_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - fa_page
+  - note: amber
+    display: Dry Amber
+    status: verified
+    sources:
+    - fa_page
+  - note: cypriol
+    status: verified
+    sources:
+    - fa_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fa_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - clean
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fa_page:
+    kind: official
+    title: Nomad - French Avenue (frenchavenue.com)
+    url: https://frenchavenue.com/products/nomad
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
+  Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- '''Marine Notes'' maps to the existing note marine; ''White Flowers'' is generic and not used.'
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#7d8a86"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#7d8a86"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f2f2ee"
+  source: "fa_page"

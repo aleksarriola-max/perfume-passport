@@ -1,0 +1,93 @@
+id: molinard-vanille-fruitee-edp
+house: molinard
+name: "Vanille Fruitée"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamote"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "carnation"
+    display: "Œillet"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "raspberry"
+    display: "Framboise"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "heliotrope"
+    display: "Héliotrope"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "orchid"
+    display: "Orchidée"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "vanilla"
+    display: "Gousse de vanille"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "musk"
+    display: "Musc blanc"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "benzoin"
+    display: "Benjoin"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Vanille Fruitée - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/fruity-vanilla-water-perfume
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
