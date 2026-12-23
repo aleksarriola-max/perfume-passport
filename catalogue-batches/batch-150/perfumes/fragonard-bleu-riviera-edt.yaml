@@ -1,0 +1,83 @@
+id: fragonard-bleu-riviera-edt
+house: fragonard
+name: Bleu Riviera
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: mandarin
+    display: Mandarin from Italy
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - fr_page
+  - note: clary sage
+    display: Clary sage from France
+    status: verified
+    sources:
+    - fr_page
+  - note: iris
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: patchouli
+    display: Indonesian patchouli
+    status: verified
+    sources:
+    - fr_page
+  - note: vetiver
+    display: Vetiver from Haiti
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Bleu Riviera Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/bleu-riviera/bleu-riviera-p-2757-o-1420.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

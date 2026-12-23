@@ -1,0 +1,86 @@
+id: fragonard-belle-de-nuit-perfume
+house: fragonard
+name: Belle de Nuit
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mirabilis
+    status: verified
+    sources:
+    - fr_page
+  - note: ylang-ylang
+    display: Ylang ylang
+    status: verified
+    sources:
+    - fr_page
+  - note: gardenia
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - fr_page
+  - note: geranium
+    status: verified
+    sources:
+    - fr_page
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: plum
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Belle de Nuit Perfume - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/belle-de-nuit/belle-de-nuit-p-2704.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Generic items in the house pyramid (woods, spices, white flowers, marine note, wood) are dropped as they are not materials.

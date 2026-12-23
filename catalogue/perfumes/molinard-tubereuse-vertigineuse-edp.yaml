@@ -1,0 +1,104 @@
+id: molinard-tubereuse-vertigineuse-edp
+house: molinard
+name: "Tubéreuse Vertigineuse"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "coconut"
+    display: "Fleur de coco"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "peach"
+    display: "Peau de pêche"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "tuberose"
+    display: "Tubéreuse"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "jasmine"
+    display: "Jasmin"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rose"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "musk"
+    display: "Musc blanc"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "sandalwood"
+    display: "Bois de santal"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "amberwood"
+    display: "Bois ambré"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Tubéreuse Vertigineuse - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/vertiginous-tubereous-water
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#3a1a5e"
+  opaque: true
+  cap: "tall-cylinder"
+  cap_colour: "#8a4a2c"
+  accent: "#c98a5a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#6a3aa6"
+  source: "molinard_page"

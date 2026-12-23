@@ -1,0 +1,84 @@
+id: fragonard-homme-elegant-edt
+house: fragonard
+name: Homme Elegant
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: cardamom
+    status: verified
+    sources:
+    - fr_page
+  - note: mint
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: incense
+    status: verified
+    sources:
+    - fr_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: iris
+    status: verified
+    sources:
+    - fr_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fr_page
+  - note: vetiver
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Homme Elegant Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/homme-elegant/homme-elegant-p-1237-o-195.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

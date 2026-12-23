@@ -1,0 +1,81 @@
+id: fragonard-ile-d-amour-perfume
+house: fragonard
+name: Ile d'Amour
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: osmanthus
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: lilac
+    status: verified
+    sources:
+    - fr_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: musk
+    display: Musc
+    status: verified
+    sources:
+    - fr_page
+  - note: amber
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Ile d'Amour Perfume - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/ile-d-amour/ile-d-amour-p-3044-o-58.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Generic items in the house pyramid (woods, spices, white flowers, marine note, wood) are dropped as they are not materials.

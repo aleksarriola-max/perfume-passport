@@ -1,0 +1,127 @@
+id: nabeel-bakhoor-watani-perfume
+house: nabeel
+name: Bakhoor Watani
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - nabeel_page
+  - note: honey
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vanilla
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: rose
+    display: Rose Petals
+    status: verified
+    sources:
+    - nabeel_page
+  - note: saffron
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - nabeel_page
+  - note: violet
+    display: Violets
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vetiver
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - nabeel_page
+  - note: oud
+    status: verified
+    sources:
+    - nabeel_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+  - note: benzoin
+    display: Benjoin
+    status: verified
+    sources:
+    - nabeel_page
+  - note: labdanum
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Bakhoor Watani - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNH021501_100ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product label (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: FLORAL - ROSY - WOODY - SPICY - OUD - FEMININE - GOURMAND - SWEET. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: SWEET FRUITS, BALSAMIC, WOODY.'

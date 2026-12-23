@@ -1,0 +1,90 @@
+id: fragonard-eau-de-hongrie-edt
+house: fragonard
+name: Eau de Hongrie
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: melon
+    status: verified
+    sources:
+    - fr_page
+  - note: lavandin
+    display: Lavendin
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fr_page
+  - note: galbanum
+    status: verified
+    sources:
+    - fr_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_page
+  - note: cistus
+    status: verified
+    sources:
+    - fr_page
+  - note: amber
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Eau de Hongrie Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/eau-de-hongrie/eau-de-hongrie-p-1230-o-188.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The house calls it a 14th-century composition; that is the historical recipe, not a launch year of this product, so launch year stays not_verified.

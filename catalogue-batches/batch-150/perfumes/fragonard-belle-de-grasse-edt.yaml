@@ -1,0 +1,84 @@
+id: fragonard-belle-de-grasse-edt
+house: fragonard
+name: Belle de Grasse
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian bergamot essential oil
+    status: verified
+    sources:
+    - fr_page
+  - note: violet leaf
+    display: Violet leaves
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: mimosa
+    display: Mimosa absolute
+    status: verified
+    sources:
+    - fr_page
+  - note: orange blossom
+    display: Orange blossom absolute
+    status: verified
+    sources:
+    - fr_page
+  - note: lilac
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: heliotrope
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Belle de Grasse Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/belle-de-grasse/belle-de-grasse-p-1619.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

@@ -1,0 +1,175 @@
+id: nabeel-qasaed-perfume
+house: nabeel
+name: Qasaed
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - nabeel_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - nabeel_page
+  - note: violet
+    status: verified
+    sources:
+    - nabeel_page
+  - note: hyacinth
+    display: Jacinth
+    status: verified
+    sources:
+    - nabeel_page
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: tagetes
+    display: Tagete
+    status: verified
+    sources:
+    - nabeel_page
+  - note: aldehydes
+    display: Aldehyde
+    status: verified
+    sources:
+    - nabeel_page
+  - note: thyme
+    status: verified
+    sources:
+    - nabeel_page
+  - note: saffron
+    status: verified
+    sources:
+    - nabeel_page
+  - note: raspberry
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lily
+    status: verified
+    sources:
+    - nabeel_page
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - nabeel_page
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vetiver
+    status: verified
+    sources:
+    - nabeel_page
+  - note: geranium
+    status: verified
+    sources:
+    - nabeel_page
+  - note: rosewood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: honey
+    status: verified
+    sources:
+    - nabeel_page
+  - note: olibanum
+    display: Oliban
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: treemoss
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: sandalwood
+    display: Sandalwood / Sandal
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: leather
+    status: verified
+    sources:
+    - nabeel_page
+  - note: suede
+    display: Black Suede
+    status: verified
+    sources:
+    - nabeel_page
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Qasaed - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNC022201_85ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product label (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Floral - Ylang-ylang - Rose - Woody - Musky - Oriental. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: Spicy, Wood, Floral, Herbal, Green, Mossy, Earthy, Sweet Woody.'

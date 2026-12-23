@@ -1,0 +1,91 @@
+id: nabeel-dalaa-perfume
+house: nabeel
+name: Dalaa
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  - note: saffron
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vanilla
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+  - note: praline
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Dalaa - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNH029401_100ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle (recorded as heart) and base (or end) notes, so layers are published. The concentration
+  follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Floral - Woody. Family, seasons, occasions and tags are drafted from it.'
+- The house lists exactly the same notes for Dalaa as for Farfesha; recorded as the house lists them.

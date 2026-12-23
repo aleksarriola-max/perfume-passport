@@ -1,0 +1,113 @@
+id: molinard-vetiver-edp
+house: molinard
+name: "Vétiver"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  value: 2021
+  status: verified
+  sources:
+  - molinard_page
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blood orange"
+    display: "Orange sanguine"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "grapefruit"
+    display: "Pamplemousse"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "pink pepper"
+    display: "Baie rose"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "lavender"
+    display: "Lavande"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "violet"
+    display: "Violette"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "amber"
+    display: "Ambre"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "vetiver"
+    display: "Vétiver de Java et d'Haïti"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "tobacco"
+    display: "Tabac"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "moss"
+    display: "Mousse"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - office
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Vétiver - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/vetiver
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year is stated on the house page; the perfumer is not credited there and no press was searched, so it is not_verified."
+- "Description also names bergamot and iris (not in pyramid), excluded."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#5a2a96"
+  opaque: true
+  cap: "tall-cylinder"
+  cap_colour: "#8a4a2c"
+  accent: "#c98a5a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#6a3aa6"
+  source: "molinard_page"

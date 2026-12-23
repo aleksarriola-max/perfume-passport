@@ -1,0 +1,83 @@
+id: fragonard-fleur-d-oranger-body-mist
+house: fragonard
+name: Fleur d'Oranger
+live: true
+concentration:
+  value: Body Mist
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: petitgrain
+    display: Petitgrain from Paraguay
+    status: verified
+    sources:
+    - fr_page
+  - note: neroli
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: orange blossom
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Fleur d'Oranger Body Mist - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/fleur-d-oranger/fleur-d-oranger-orange-blossom-p-3350.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The house labels it 'Body mist'; the concentration list has Body Mist.

@@ -1,0 +1,88 @@
+id: fragonard-patchouli-edt
+house: fragonard
+name: Patchouli
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: petitgrain
+    status: verified
+    sources:
+    - fr_page
+  - note: ginger
+    status: verified
+    sources:
+    - fr_page
+  - note: bitter orange
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - fr_page
+  - note: caraway
+    status: verified
+    sources:
+    - fr_page
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Patchouli Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/patchouli/patchouli-p-3417-o-21.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

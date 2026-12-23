@@ -1,0 +1,84 @@
+id: fragonard-jasmin-perle-de-the-edp
+house: fragonard
+name: Jasmin Perle de Thé
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: lemon
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: honeysuckle
+    status: verified
+    sources:
+    - fr_page
+  - note: green tea
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: cedar
+    display: White cedar
+    status: verified
+    sources:
+    - fr_page
+  - note: guaiac wood
+    status: verified
+    sources:
+    - fr_page
+  - note: white amber
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Jasmin Perle de Thé Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/jasmin-perle-de-the/jasmin-perle-de-the-p-1299.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

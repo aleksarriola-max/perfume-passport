@@ -1,0 +1,104 @@
+id: molinard-gingembre-edp
+house: molinard
+name: "Gingembre"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamote"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "grapefruit"
+    display: "Pamplemousse"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "mandarin"
+    display: "Mandarine"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "ginger"
+    display: "Gingembre"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "petitgrain"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "nutmeg"
+    display: "Noix de muscade"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "vetiver"
+    display: "Vétiver"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "amber"
+    display: "Ambre"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Gingembre - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/ginger-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
+- "Generic items dropped: Notes boisées."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f1eef6"
+  juice: "#eef0f4"
+  cap: "cylinder"
+  cap_colour: "#a8603a"
+  accent: "#c07a4a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#9a82cf"
+  source: "molinard_page"

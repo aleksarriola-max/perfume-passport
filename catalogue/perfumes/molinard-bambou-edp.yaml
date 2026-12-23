@@ -1,0 +1,104 @@
+id: molinard-bambou-edp
+house: molinard
+name: "Bambou"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamote"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "ginger"
+    display: "Gingembre"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "cardamom"
+    display: "Cardamome"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "bamboo"
+    display: "Bambou"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "basil"
+    display: "Basilic"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "sandalwood"
+    display: "Santal"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "musk"
+    display: "Musc"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "cedar"
+    display: "Bois de cèdre"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Bambou - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/bamboo-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0f6"
+  juice: "#e4e0f0"
+  cap: "tall-cylinder"
+  cap_colour: "#8a4a2c"
+  accent: "#c98a5a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#8a4a2c"
+  source: "molinard_page"

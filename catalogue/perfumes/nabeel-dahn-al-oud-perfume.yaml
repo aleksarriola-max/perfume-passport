@@ -1,0 +1,113 @@
+id: nabeel-dahn-al-oud-perfume
+house: nabeel
+name: Dahn Al Oud
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: labdanum
+    status: verified
+    sources:
+    - nabeel_page
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: rose
+    display: Rose Damascena
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+  - note: oud
+    display: Agarwood / Oud
+    status: verified
+    sources:
+    - nabeel_page
+  - note: sandalwood
+    display: Mysore Sandalwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: benzoin
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Dahn Al Oud - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNC023001_100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Woody - Floral. Family, seasons, occasions and tags are drafted from it.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#c9c07a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#4a1f26"
+  accent: "#d9c98a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#4a2a22"
+  source: "nabeel_page"

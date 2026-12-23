@@ -1,0 +1,109 @@
+id: molinard-ambre-edp
+house: molinard
+name: "Ambre"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "myrtle"
+    display: "Myrte"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "coriander"
+    display: "Coriandre"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "thyme"
+    display: "Thym"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "amber"
+    display: "Ambre"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "incense"
+    display: "Encens"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "sandalwood"
+    display: "Bois de santal"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "musk"
+    display: "Musc"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "tonka bean"
+    display: "Fève tonka"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Ambre - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/eau-de-parfum-amber
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#4a1f8f"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#a8603a"
+  accent: "#c07a4a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#5a2fa0"
+  source: "molinard_page"

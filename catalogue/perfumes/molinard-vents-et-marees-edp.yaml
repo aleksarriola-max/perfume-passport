@@ -1,0 +1,104 @@
+id: molinard-vents-et-marees-edp
+house: molinard
+name: "Vents et Marées"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "clementine"
+    display: "Clémentine"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "grapefruit"
+    display: "Pamplemousse"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "blackcurrant"
+    display: "Cassis"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "freesia"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rose"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "musk"
+    display: "Musc blanc"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "sandalwood"
+    display: "Bois de santal"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "tonka bean"
+    display: "Fève tonka"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Vents et Marées - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/wind-and-tides
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
+- "Generic items dropped: Notes marines."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f1eef6"
+  juice: "#eef0f4"
+  cap: "cylinder"
+  cap_colour: "#a8603a"
+  accent: "#c07a4a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#8f7fd0"
+  source: "molinard_page"

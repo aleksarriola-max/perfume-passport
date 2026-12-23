@@ -1,0 +1,92 @@
+id: fragonard-encens-feve-tonka-edp
+house: fragonard
+name: Encens Fève Tonka
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: clove
+    status: verified
+    sources:
+    - fr_page
+  - note: mandarin
+    status: verified
+    sources:
+    - fr_page
+  - note: pepper
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: apple
+    status: verified
+    sources:
+    - fr_page
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: incense
+    status: verified
+    sources:
+    - fr_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - fr_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Encens Fève Tonka Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/encens-feve-tonka/encens-feve-tonka-p-1300.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Generic items in the house pyramid (woods, spices, white flowers, marine note, wood) are dropped as they are not materials.

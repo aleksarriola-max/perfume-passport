@@ -1,0 +1,98 @@
+id: molinard-patchouli-edp
+house: molinard
+name: "Patchouli"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "geranium"
+    display: "Géranium"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "neroli"
+    display: "Néroli"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "orange"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "sandalwood"
+    display: "Bois de santal"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "vanilla"
+    display: "Vanille"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "musk"
+    display: "Musc"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Patchouli - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/patchouli-eau-de-parfum
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
+- "House says patchouli joined the range in 1993 (not stored as launch year)."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#5a2a96"
+  opaque: true
+  cap: "tall-cylinder"
+  cap_colour: "#8a4a2c"
+  accent: "#c98a5a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#6a3aa6"
+  source: "molinard_page"

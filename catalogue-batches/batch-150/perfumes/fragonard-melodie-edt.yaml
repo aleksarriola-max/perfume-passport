@@ -1,0 +1,89 @@
+id: fragonard-melodie-edt
+house: fragonard
+name: Mélodie
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    status: verified
+    sources:
+    - fr_page
+  - note: redcurrant
+    status: verified
+    sources:
+    - fr_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: rose
+    display: Rose absolute
+    status: verified
+    sources:
+    - fr_page
+  - note: peony
+    status: verified
+    sources:
+    - fr_page
+  - note: pink berries
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_page
+  - note: moss
+    status: verified
+    sources:
+    - fr_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Mélodie Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/melodie/melodie-p-2921-o-21.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

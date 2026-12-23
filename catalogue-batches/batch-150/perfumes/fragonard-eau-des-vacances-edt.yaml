@@ -1,0 +1,84 @@
+id: fragonard-eau-des-vacances-edt
+house: fragonard
+name: Eau des Vacances
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_page
+  - note: mandarin
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: ginger
+    status: verified
+    sources:
+    - fr_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - fr_page
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  - note: bay
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: cedar
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Eau des Vacances Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/eau-des-vacances/eau-des-vacances-p-3254-o-21.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- Read on the 200 ml refillable page; the house lists the same pyramid for the Eau de Toilette.

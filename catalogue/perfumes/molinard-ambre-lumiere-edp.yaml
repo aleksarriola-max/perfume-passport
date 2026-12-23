@@ -1,0 +1,109 @@
+id: molinard-ambre-lumiere-edp
+house: molinard
+name: "Ambré Lumière"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    display: "Citron"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "coriander"
+    display: "Coriandre"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "almond"
+    display: "Amande"
+    status: verified
+    sources:
+    - molinard_page
+  heart:
+  - note: "amber"
+    display: "Ambre"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "rose"
+    status: verified
+    sources:
+    - molinard_page
+  base:
+  - note: "benzoin"
+    display: "Benjoin"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "musk"
+    display: "Musc"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "vetiver"
+    display: "Vétiver"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Ambré Lumière - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/eau-de-parfum-ambre-lumiere-coffret
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). Notes are the house pyramid (Tête, Cœur, Fond), so layers are published. Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
+- "Page found is the coffret page; description says ambre is in base resinous, pyramid labels it heart."
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4f1f8"
+  juice: "#d9a43a"
+  cap: "tall-cylinder"
+  cap_colour: "#a8683c"
+  accent: "#8a6ac0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f6f3ee"
+  source: "molinard_page"

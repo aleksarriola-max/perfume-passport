@@ -1,0 +1,182 @@
+id: nabeel-patchouli-perfume-oil
+house: nabeel
+name: Patchouli
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Rose / Rose Bulgarian
+    status: verified
+    sources:
+    - nabeel_page
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: rosemary
+    status: verified
+    sources:
+    - nabeel_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - nabeel_page
+  - note: strawberry
+    status: verified
+    sources:
+    - nabeel_page
+  - note: raspberry
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cherry
+    status: verified
+    sources:
+    - nabeel_page
+  - note: plum
+    status: verified
+    sources:
+    - nabeel_page
+  - note: mandarin
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: dry woods
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cashmere wood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: papyrus
+    status: verified
+    sources:
+    - nabeel_page
+  - note: saffron
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cypriol
+    status: verified
+    sources:
+    - nabeel_page
+  - note: sandalwood
+    display: Sandal
+    status: verified
+    sources:
+    - nabeel_page
+  - note: benzoin
+    display: Benzoin Resinoid
+    status: verified
+    sources:
+    - nabeel_page
+  - note: basil
+    status: verified
+    sources:
+    - nabeel_page
+  - note: mint
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lavandin
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  - note: rose
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vanilla
+    status: verified
+    sources:
+    - nabeel_page
+  - note: incense
+    status: verified
+    sources:
+    - nabeel_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+  - note: oud
+    status: verified
+    sources:
+    - nabeel_page
+  - note: moss
+    display: Mosses
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vetiver
+    status: verified
+    sources:
+    - nabeel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Patchouli - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4ONI020201_15ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product category (Oil Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Floral - Leather - Oriental - Woody - Citrus - Aromatic - Musky. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: Fresh, Floral, Woody, Fruity Notes, Green Notes, Aromatic, Sweet Woods.'

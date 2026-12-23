@@ -1,0 +1,123 @@
+id: nabeel-raunaq-perfume-oil
+house: nabeel
+name: Raunaq
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - nabeel_page
+  - note: honey
+    status: verified
+    sources:
+    - nabeel_page
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: rose
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - nabeel_page
+  - note: plum
+    status: verified
+    sources:
+    - nabeel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+  - note: hyacinth
+    display: Hyacith
+    status: verified
+    sources:
+    - nabeel_page
+  - note: geranium
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: praline
+    status: verified
+    sources:
+    - nabeel_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - nabeel_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Raunaq - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4ONM014201_20ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product category (Oil Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Oriental-Fruity-Woody. Family, seasons, occasions and tags are drafted from it.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f6f0d8"
+  juice: "#f5b800"
+  cap: "cylinder"
+  cap_colour: "#c8ccd0"
+  accent: "#c8ccd0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d8d8dc"
+  source: "nabeel_page"

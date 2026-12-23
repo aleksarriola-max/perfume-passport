@@ -1,0 +1,144 @@
+id: nabeel-mijaas-perfume
+house: nabeel
+name: Mijaas
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peony
+    display: Pink Peony
+    status: verified
+    sources:
+    - nabeel_page
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lemon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: apple
+    status: verified
+    sources:
+    - nabeel_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - nabeel_page
+  - note: honey
+    display: Sweet (Honey)
+    status: verified
+    sources:
+    - nabeel_page
+  - note: mandarin
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cut grass
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: cocoa
+    display: Dark Cocoa
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cassia
+    status: verified
+    sources:
+    - nabeel_page
+  - note: geranium
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - nabeel_page
+  - note: iris
+    status: verified
+    sources:
+    - nabeel_page
+  - note: rose
+    status: verified
+    sources:
+    - nabeel_page
+  - note: jasmine
+    status: verified
+    sources:
+    - nabeel_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - nabeel_page
+  - note: vanilla
+    status: verified
+    sources:
+    - nabeel_page
+  - note: musk
+    display: Musk / White Musks
+    status: verified
+    sources:
+    - nabeel_page
+  - note: patchouli
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Mijaas - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNC017801_100ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product label (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Floral - Fruity - Ambery - Musky - Citrus - Woody. Family, seasons, occasions and tags are drafted from it.'
+- 'Generic or unclear entries dropped, not notes: Oriental Fruit, Fruit, Red Fruits, Aqueous Notes, Tamarine Tree Leaves, Aquatic Flower, Powder Notes.'

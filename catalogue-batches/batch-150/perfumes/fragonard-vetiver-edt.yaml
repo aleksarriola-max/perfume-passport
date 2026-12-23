@@ -1,0 +1,89 @@
+id: fragonard-vetiver-edt
+house: fragonard
+name: Vétiver
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: elemi
+    status: verified
+    sources:
+    - fr_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - fr_page
+  - note: neroli
+    status: verified
+    sources:
+    - fr_page
+  - note: incense
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: vetiver
+    status: verified
+    sources:
+    - fr_page
+  - note: fir balsam
+    display: Balsam fir
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - fr_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_page
+  - note: musk
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Vétiver Eau de Toilette - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/vetiver/vetiver-p-3416-o-1831.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.

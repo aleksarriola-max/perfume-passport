@@ -1,0 +1,113 @@
+id: nabeel-ustad-perfume
+house: nabeel
+name: Ustad
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - nabeel_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lemon
+    status: verified
+    sources:
+    - nabeel_page
+  - note: basil
+    status: verified
+    sources:
+    - nabeel_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - nabeel_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - nabeel_page
+  - note: lavender
+    status: verified
+    sources:
+    - nabeel_page
+  - note: artemisia
+    status: verified
+    sources:
+    - nabeel_page
+  - note: clary sage
+    status: verified
+    sources:
+    - nabeel_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - nabeel_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - nabeel_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - nabeel_page
+  - note: coumarin
+    status: verified
+    sources:
+    - nabeel_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  nabeel_page:
+    kind: official
+    title: Ustad - Nabeel Perfumes (nabeel.com product detail)
+    url: https://www.nabeel.com/product_detail.php?ajax=true&width=100%&height=auto&proname=4SNM056201_100ml
+    accessed: '2026-12-22'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle and base notes (middle recorded as heart), so layers are published. The concentration
+  follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- 'The house''s olfactive family line reads: Fougere-Aromatic-Chypre. Family, seasons, occasions and tags are drafted from it.'
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#eef0dc"
+  juice: "#c8c830"
+  cap: "sculpted"
+  cap_colour: "#d9c070"
+  accent: "#d9c070"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a3550"
+  source: "nabeel_page"

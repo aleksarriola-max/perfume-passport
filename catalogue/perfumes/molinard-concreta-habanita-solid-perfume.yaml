@@ -1,0 +1,67 @@
+id: molinard-concreta-habanita-solid-perfume
+house: molinard
+name: "Concréta Habanita"
+live: false
+concentration:
+  value: "Solid Perfume"
+  status: verified
+  sources:
+  - molinard_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "amber"
+    display: "Ambre"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "leather"
+    display: "Cuir"
+    status: verified
+    sources:
+    - molinard_page
+  - note: "vetiver"
+    display: "Vétiver"
+    status: verified
+    sources:
+    - molinard_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  molinard_page:
+    kind: official
+    title: "Concréta Habanita - Molinard Parfums (molinard.com)"
+    url: https://molinard.com/en/products/concreta-habanita-3-6-gr
+    accessed: '2026-12-22'
+review_notes:
+- "Editorial values are a curator draft for Aleks to overwrite."
+- "Concentration and notes come from the house's own product page on molinard.com (the English path, text in French). The house gives no labelled pyramid, only the materials it names in its profile and description, so the notes are one unlayered list (D-011). Page read on 2026-12-22."
+- "Launch year and perfumer are not stated on the house page and no press was searched, so both are not_verified."
+- "House text says Concréta invented/patented 1925 (the solid-perfume format), not this scent's launch, so launch year not stored."
+- "Set to draft: the house names only 3 distinct material(s), fewer than the 4 needed to ship."

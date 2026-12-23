@@ -1,0 +1,88 @@
+id: fragonard-grain-de-soleil-edp
+house: fragonard
+name: Grain de Soleil
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_page
+  - note: heliotrope
+    status: verified
+    sources:
+    - fr_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - fr_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - fr_page
+  - note: iris
+    status: verified
+    sources:
+    - fr_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - fr_page
+  base:
+  - note: incense
+    status: verified
+    sources:
+    - fr_page
+  - note: patchouli
+    status: verified
+    sources:
+    - fr_page
+  - note: vanilla
+    status: verified
+    sources:
+    - fr_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_page:
+    kind: official
+    title: Grain de Soleil Eau de Parfum - Fragonard (fragonard.com)
+    url: https://www.fragonard.com/en-us/grain-de-soleil/grain-de-soleil-p-1226-o-20.htm
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
+- The house description also names amber, which is not in the pyramid; excluded.
