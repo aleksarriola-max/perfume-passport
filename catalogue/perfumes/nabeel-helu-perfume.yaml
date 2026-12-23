@@ -121,3 +121,15 @@ review_notes:
 - Concentration, notes and layers come from the house's own product detail page on nabeel.com. The page labels top, middle (recorded as heart) and base (or end) notes, so layers are published. The concentration
   follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - 'The house''s olfactive family line reads: Floral - Fruity. Family, seasons, occasions and tags are drafted from it.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#c8a050"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d4af37"
+  accent: "#d4af37"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f5e8b0"
+  source: "nabeel_page"

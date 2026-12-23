@@ -83,3 +83,14 @@ review_notes:
 - 'The house''s olfactive family line reads: Floral - Sweet - Woody. Family, seasons, occasions and tags are drafted from it.'
 - 'Generic or unclear entries dropped, not notes: Woody Notes.'
 - '''Toasted Sugar'' is mapped to sugar (display keeps the house wording).'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#b8bcc4"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#f0ece0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f0d020"
+  source: "nabeel_page"
