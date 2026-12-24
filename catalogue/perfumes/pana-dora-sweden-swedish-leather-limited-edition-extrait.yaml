@@ -1,0 +1,107 @@
+id: pana-dora-sweden-swedish-leather-limited-edition-extrait
+house: pana-dora-sweden
+name: Swedish Leather (Limited Edition)
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - pd_swedish_leather_limited_edition
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: osmanthus
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: sage
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: incense
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: saffron
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  heart:
+  - note: leather
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: basil
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: violet
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  base:
+  - note: oud
+    display: Agarwood (Oud)
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: tobacco
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: sandalwood
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: cedar
+    display: Virginian Cedar
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+  - note: musk
+    display: Animalic Musk
+    status: verified
+    sources:
+    - pd_swedish_leather_limited_edition
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pd_swedish_leather_limited_edition:
+    kind: official
+    title: Swedish Leather (Limited Edition) - Pana Dora Sweden (panadora.se)
+    url: https://panadora.se/products/swedish-leather-limited-edition
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated.
+- 'Listed by the house but not stored as notes (not a single material, or the same note twice in one layer): resin.'

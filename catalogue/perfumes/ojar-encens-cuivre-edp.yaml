@@ -1,0 +1,85 @@
+id: ojar-encens-cuivre-edp
+house: ojar
+name: Encens Cuivre
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ojar_encens_cuivre
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: elemi
+    status: verified
+    sources:
+    - ojar_encens_cuivre
+  - note: rosewood
+    status: verified
+    sources:
+    - ojar_encens_cuivre
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - ojar_encens_cuivre
+  - note: myrrh
+    status: verified
+    sources:
+    - ojar_encens_cuivre
+  - note: frankincense
+    status: verified
+    sources:
+    - ojar_encens_cuivre
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - ojar_encens_cuivre
+  - note: musk
+    status: verified
+    sources:
+    - ojar_encens_cuivre
+  - note: vanilla
+    status: verified
+    sources:
+    - ojar_encens_cuivre
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ojar_encens_cuivre:
+    kind: official
+    title: Encens Cuivre Eau de Parfum - OJAR (ojarofficial.com)
+    url: https://ojarofficial.com/products/encens-cuivre-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, written in the product description) and the Top/Mid/Dry pyramid come from the house's own product page; the page's Dry layer is stored as base. Perfumer and launch year are
+  not stated, so they are not_verified. Country is not stated on the pages read.

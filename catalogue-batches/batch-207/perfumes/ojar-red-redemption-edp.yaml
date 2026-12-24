@@ -1,0 +1,90 @@
+id: ojar-red-redemption-edp
+house: ojar
+name: Red Redemption
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ojar_red_redemption
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - ojar_red_redemption
+  - note: blood orange
+    status: verified
+    sources:
+    - ojar_red_redemption
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - ojar_red_redemption
+  - note: white amber
+    status: verified
+    sources:
+    - ojar_red_redemption
+  - note: vetiver
+    status: verified
+    sources:
+    - ojar_red_redemption
+  - note: patchouli
+    status: verified
+    sources:
+    - ojar_red_redemption
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - ojar_red_redemption
+  - note: vanilla
+    status: verified
+    sources:
+    - ojar_red_redemption
+  - note: musk
+    display: White musk
+    status: verified
+    sources:
+    - ojar_red_redemption
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ojar_red_redemption:
+    kind: official
+    title: Red Redemption Eau de Parfum - OJAR (ojarofficial.com)
+    url: https://ojarofficial.com/products/red-redemption-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, written in the product description) and the Top/Mid/Dry pyramid come from the house's own product page; the page's Dry layer is stored as base. Perfumer and launch year are
+  not stated, so they are not_verified. Country is not stated on the pages read.

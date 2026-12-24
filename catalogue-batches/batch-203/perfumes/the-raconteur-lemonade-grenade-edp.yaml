@@ -1,0 +1,84 @@
+id: the-raconteur-lemonade-grenade-edp
+house: the-raconteur
+name: Lemonade Grenade
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rac_lemonade_grenade
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon myrtle
+    status: verified
+    sources:
+    - rac_lemonade_grenade
+  - note: lemon ironbark
+    status: verified
+    sources:
+    - rac_lemonade_grenade
+  - note: petitgrain
+    display: Lemon petitgrain
+    status: verified
+    sources:
+    - rac_lemonade_grenade
+  - note: lemongrass
+    status: verified
+    sources:
+    - rac_lemonade_grenade
+  - note: litsea cubeba
+    display: Litsea
+    status: verified
+    sources:
+    - rac_lemonade_grenade
+  - note: lemon
+    status: verified
+    sources:
+    - rac_lemonade_grenade
+  - note: vetiver
+    status: verified
+    sources:
+    - rac_lemonade_grenade
+  - note: vanilla
+    status: verified
+    sources:
+    - rac_lemonade_grenade
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rac_lemonade_grenade:
+    kind: official
+    title: Lemonade Grenade - The Raconteur (theraconteur.co)
+    url: https://theraconteur.co/products/lemonade-grenade-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page gives one flat "Notes olfactives" list with no layers, so the notes are unlayered (D-011). The page text only says "50ml perfume"; the concentration Eau de Parfum is the product type
+  in the shop's own page data for this product (not visible text), so check it against the box if possible. Launch year and perfumer are not stated, so they are not_verified.

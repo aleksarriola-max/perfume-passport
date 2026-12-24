@@ -1,0 +1,76 @@
+id: isak-fragrances-love-song-perfume
+house: isak-fragrances
+name: "Love Song"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_love_song
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - isak_love_song
+  - note: juniper
+    status: verified
+    sources:
+    - isak_love_song
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - isak_love_song
+  - note: apple
+    status: verified
+    sources:
+    - isak_love_song
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - isak_love_song
+  - note: musk
+    status: verified
+    sources:
+    - isak_love_song
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_love_song:
+    kind: official
+    title: "Love Song - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/lovesong
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.
+- The page offers more than one size; the pyramid is the same.

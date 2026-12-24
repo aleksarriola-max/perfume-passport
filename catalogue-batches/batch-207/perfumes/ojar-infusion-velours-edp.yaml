@@ -1,0 +1,92 @@
+id: ojar-infusion-velours-edp
+house: ojar
+name: Infusion Velours
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ojar_infusion_velours
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - ojar_infusion_velours
+  - note: cinnamon
+    status: verified
+    sources:
+    - ojar_infusion_velours
+  - note: blackberry
+    status: verified
+    sources:
+    - ojar_infusion_velours
+  heart:
+  - note: raspberry
+    status: verified
+    sources:
+    - ojar_infusion_velours
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - ojar_infusion_velours
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - ojar_infusion_velours
+  base:
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - ojar_infusion_velours
+  - note: patchouli
+    status: verified
+    sources:
+    - ojar_infusion_velours
+  - note: incense
+    status: verified
+    sources:
+    - ojar_infusion_velours
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ojar_infusion_velours:
+    kind: official
+    title: Infusion Velours Eau de Parfum - OJAR (ojarofficial.com)
+    url: https://ojarofficial.com/products/infusion-velours-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, written in the product description) and the Top/Mid/Dry pyramid come from the house's own product page; the page's Dry layer is stored as base. Perfumer and launch year are
+  not stated, so they are not_verified. Country is not stated on the pages read.

@@ -1,0 +1,68 @@
+id: providence-perfume-co-lapsang-lover-edp
+house: providence-perfume-co
+name: Lapsang Lover
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_lapsang_lover
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tea
+    display: smoked tea
+    status: verified
+    sources:
+    - pv_lapsang_lover
+  - note: incense
+    status: verified
+    sources:
+    - pv_lapsang_lover
+  - note: leather
+    status: verified
+    sources:
+    - pv_lapsang_lover
+  - note: amber
+    status: verified
+    sources:
+    - pv_lapsang_lover
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - smoky
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_lapsang_lover:
+    kind: official
+    title: Lapsang Lover - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/lapsang-lover
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The house also lists "resin" and "spice", which name no specific material, so they are excluded.

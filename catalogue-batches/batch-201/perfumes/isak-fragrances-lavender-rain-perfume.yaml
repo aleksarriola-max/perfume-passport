@@ -1,0 +1,81 @@
+id: isak-fragrances-lavender-rain-perfume
+house: isak-fragrances
+name: "Lavender Rain"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_lavender_rain
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: petrichor
+    status: verified
+    sources:
+    - isak_lavender_rain
+  - note: lavender
+    status: verified
+    sources:
+    - isak_lavender_rain
+  - note: raspberry
+    status: verified
+    sources:
+    - isak_lavender_rain
+  heart:
+  - note: iris
+    display: "Orris"
+    status: verified
+    sources:
+    - isak_lavender_rain
+  - note: bergamot
+    status: verified
+    sources:
+    - isak_lavender_rain
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - isak_lavender_rain
+  - note: amber
+    status: verified
+    sources:
+    - isak_lavender_rain
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_lavender_rain:
+    kind: official
+    title: "Lavender Rain - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/lavender-rain-perfume
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.
+- Orris is stored as the note iris with the display name Orris.

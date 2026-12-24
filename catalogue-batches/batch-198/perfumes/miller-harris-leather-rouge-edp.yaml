@@ -1,0 +1,94 @@
+id: miller-harris-leather-rouge-edp
+house: miller-harris
+name: Leather Rouge
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_leather_rouge
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - mh_leather_rouge
+  - note: raspberry
+    status: verified
+    sources:
+    - mh_leather_rouge
+  - note: saffron
+    status: verified
+    sources:
+    - mh_leather_rouge
+  heart:
+  - note: rose
+    display: Red Rose
+    status: verified
+    sources:
+    - mh_leather_rouge
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - mh_leather_rouge
+  - note: violet
+    display: Violet Petals
+    status: verified
+    sources:
+    - mh_leather_rouge
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - mh_leather_rouge
+  - note: leather
+    status: verified
+    sources:
+    - mh_leather_rouge
+  - note: amber
+    display: Liquid Amber
+    status: verified
+    sources:
+    - mh_leather_rouge
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_leather_rouge:
+    kind: official
+    title: Leather Rouge Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/leather-rouge-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.

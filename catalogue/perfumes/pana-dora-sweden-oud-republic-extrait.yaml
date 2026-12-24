@@ -1,0 +1,128 @@
+id: pana-dora-sweden-oud-republic-extrait
+house: pana-dora-sweden
+name: Oud Republic
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - pd_oud_republic
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: jasmine
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: geranium
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: thyme
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: grapefruit
+    display: Pamplemousse
+    status: verified
+    sources:
+    - pd_oud_republic
+  heart:
+  - note: amber
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: lavender
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: cardamom
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: cypress
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: rose
+    display: Rose Valley Bulgaria
+    status: verified
+    sources:
+    - pd_oud_republic
+  base:
+  - note: fir resin
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: musk
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: amber
+    display: Sweet Amber
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: vanilla
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: oud
+    display: Agarwood (Oud)
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: cedar
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: sandalwood
+    status: verified
+    sources:
+    - pd_oud_republic
+  - note: vetiver
+    status: verified
+    sources:
+    - pd_oud_republic
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pd_oud_republic:
+    kind: official
+    title: Oud Republic - Pana Dora Sweden (panadora.se)
+    url: https://panadora.se/products/oud-republic
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated.

@@ -1,0 +1,90 @@
+id: sholayered-1945-crystal-sunrise-parfum
+house: sholayered
+name: 1945 Crystal Sunrise
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - sh_1945_crystal_sunrise_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lavender
+    status: verified
+    sources:
+    - sh_1945_crystal_sunrise_parfum
+  - note: sage
+    display: Aromatic sage
+    status: verified
+    sources:
+    - sh_1945_crystal_sunrise_parfum
+  - note: orange blossom
+    status: verified
+    sources:
+    - sh_1945_crystal_sunrise_parfum
+  heart:
+  - note: almond milk
+    status: verified
+    sources:
+    - sh_1945_crystal_sunrise_parfum
+  - note: benzoin
+    status: verified
+    sources:
+    - sh_1945_crystal_sunrise_parfum
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - sh_1945_crystal_sunrise_parfum
+  - note: hinoki
+    display: Hinoki wood
+    status: verified
+    sources:
+    - sh_1945_crystal_sunrise_parfum
+  - note: musk
+    display: Skin musk
+    status: verified
+    sources:
+    - sh_1945_crystal_sunrise_parfum
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - cosy
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sh_1945_crystal_sunrise_parfum:
+    kind: official
+    title: 1945 Crystal Sunrise Parfum - SHOLAYERED (sholayered.com)
+    url: https://sholayered.com/products/1945-crystal-sunrise-parfum-poudre-boise-enveloppant
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, and the top, heart and base notes, come from the house's own product page (sholayered.com, French-language page; notes translated into the catalogue's note names). Perfumer and launch year
+  are not stated, so they are not_verified.
+- The house names this fragrance a "Parfum" in its page title and sells it in the 1945 collection; no further concentration wording is given, so it is stored as Parfum.
+- The heart also lists "white flowers" (generic), which is left out.

@@ -1,0 +1,118 @@
+id: miller-harris-reverie-de-bergamote-edp
+house: miller-harris
+name: Rêverie de Bergamote
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_reverie_de_bergamote
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: orange
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: tangerine
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: basil
+    display: Summer Basil
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: artemisia
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: rosemary
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: geranium
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: leather
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: patchouli
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: vetiver
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+  - note: moss
+    status: verified
+    sources:
+    - mh_reverie_de_bergamote
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_reverie_de_bergamote:
+    kind: official
+    title: Rêverie de Bergamote Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/reverie-de-bergamote-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f0cc2c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f6f0dc"
+  source: "mh_reverie_de_bergamote"

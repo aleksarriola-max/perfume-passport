@@ -1,0 +1,90 @@
+id: pana-dora-sweden-skara-edp
+house: pana-dora-sweden
+name: Skara
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pd_skara
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - pd_skara
+  - note: bergamot
+    status: verified
+    sources:
+    - pd_skara
+  - note: dragon fruit
+    status: verified
+    sources:
+    - pd_skara
+  heart:
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources:
+    - pd_skara
+  - note: peach
+    status: verified
+    sources:
+    - pd_skara
+  - note: cherry
+    status: verified
+    sources:
+    - pd_skara
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - pd_skara
+  - note: vanilla
+    display: Solar Vanilla
+    status: verified
+    sources:
+    - pd_skara
+  - note: patchouli
+    status: verified
+    sources:
+    - pd_skara
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pd_skara:
+    kind: official
+    title: Skara - Pana Dora Sweden (panadora.se)
+    url: https://panadora.se/products/skara
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated.

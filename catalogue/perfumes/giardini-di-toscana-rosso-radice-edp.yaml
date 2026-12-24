@@ -1,0 +1,93 @@
+id: giardini-di-toscana-rosso-radice-edp
+house: giardini-di-toscana
+name: Rosso Radice
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gdt_rosso_radice
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - gdt_rosso_radice
+  - note: pink pepper
+    status: verified
+    sources:
+    - gdt_rosso_radice
+  - note: sage
+    display: Clary Sage
+    status: verified
+    sources:
+    - gdt_rosso_radice
+  heart:
+  - note: cashmeran
+    status: verified
+    sources:
+    - gdt_rosso_radice
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - gdt_rosso_radice
+  - note: ambroxan
+    status: verified
+    sources:
+    - gdt_rosso_radice
+  - note: ambrettolide
+    status: verified
+    sources:
+    - gdt_rosso_radice
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gdt_rosso_radice:
+    kind: official
+    title: Rosso Radice - Giardini di Toscana (giardiniditoscana.com)
+    url: https://www.giardiniditoscana.com/products/rosso-radice-eau-de-parfum-100-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, in the product title) and the labelled Note di testa / cuore / fondo pyramid come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified. Italian note names are translated; some display names keep the house's wording.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4f4f2"
+  opaque: true
+  cap: "block"
+  cap_colour: "#ead2ae"
+  accent: "#c8a24a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#b8102a"
+  source: "gdt_rosso_radice"

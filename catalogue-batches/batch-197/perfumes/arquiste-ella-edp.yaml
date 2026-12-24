@@ -1,0 +1,112 @@
+id: arquiste-ella-edp
+house: arquiste
+name: Ella
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_ella
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_ella
+notes:
+  basis: published
+  top:
+  - note: cannonball tree flower
+    display: Cannon Ball Tree Flower (Couroupita)
+    status: verified
+    sources:
+    - arq_ella
+  - note: angelica
+    display: Angelica Root
+    status: verified
+    sources:
+    - arq_ella
+  - note: carrot seed
+    status: verified
+    sources:
+    - arq_ella
+  - note: rose
+    display: Enriched Essence Turkish Rose
+    status: verified
+    sources:
+    - arq_ella
+  heart:
+  - note: jasmine
+    display: French Jasmine Absolute "Vintage Crop"
+    status: verified
+    sources:
+    - arq_ella
+  - note: cardamom
+    display: Cardamom Absolute
+    status: verified
+    sources:
+    - arq_ella
+  - note: honey
+    display: Black Buckwheat Honey
+    status: verified
+    sources:
+    - arq_ella
+  - note: ambergris
+    status: verified
+    sources:
+    - arq_ella
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - arq_ella
+  - note: civet
+    status: verified
+    sources:
+    - arq_ella
+  - note: vetiver
+    status: verified
+    sources:
+    - arq_ella
+  - note: smoke
+    display: Cigarette Smoke Accord
+    status: verified
+    sources:
+    - arq_ella
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_ella:
+    kind: official
+    title: Ella Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/ella
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+- The "Chypre Accord" is a structure, not a material, so it is excluded.

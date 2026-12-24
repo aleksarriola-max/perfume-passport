@@ -1,0 +1,108 @@
+id: tauer-perfumes-phi-une-rose-de-kandahar-edp
+house: tauer-perfumes
+name: PHI-UNE Rose de Kandahar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tp_phi_une_rose_de_kandahar_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apricot
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: cinnamon
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: almond
+    display: Bitter almond
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  heart:
+  - note: rose
+    display: Afghan rose oil
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: geranium
+    display: Bourbon geranium
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  base:
+  - note: tobacco
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: vetiver
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: musk
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+  - note: ambergris
+    status: verified
+    sources:
+    - tp_phi_une_rose_de_kandahar_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tp_phi_une_rose_de_kandahar_edp:
+    kind: official
+    title: PHI-UNE Rose de Kandahar - Tauer Perfumes (tauerperfumes.com)
+    url: https://tauerperfumes.com/products/phi-une-rose-de-kandahar
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (description and Product notes). Launch year and perfumer are not stated on the page, so they are not_verified.

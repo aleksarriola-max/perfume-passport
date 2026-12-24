@@ -1,0 +1,109 @@
+id: giardini-di-toscana-almafolia-edp
+house: giardini-di-toscana
+name: Almafolia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gdt_almafolia
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tuberose
+    display: Tuberosa
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: orange
+    display: Sweet Orange
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: peach
+    status: verified
+    sources:
+    - gdt_almafolia
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: jasmine
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: rose
+    display: White Rose
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: coconut
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: rosewood
+    status: verified
+    sources:
+    - gdt_almafolia
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: vanilla
+    display: Vanilla Beans
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: benzoin
+    status: verified
+    sources:
+    - gdt_almafolia
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - gdt_almafolia
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gdt_almafolia:
+    kind: official
+    title: Almafolia - Giardini di Toscana (giardiniditoscana.com)
+    url: https://www.giardiniditoscana.com/products/almafolia-eau-de-parfum-100-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, in the product title) and the labelled Note di testa / cuore / fondo pyramid come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified. Italian note names are translated; some display names keep the house's wording.

@@ -1,0 +1,86 @@
+id: tauer-perfumes-no-02-ldm-edti
+house: tauer-perfumes
+name: No 02 L'Air du Désert Marocain
+live: true
+concentration:
+  value: Eau de Toilette Intense
+  status: verified
+  sources:
+  - tp_no_02_ldm_edti
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coriander
+    status: verified
+    sources:
+    - tp_no_02_ldm_edti
+  - note: cumin
+    status: verified
+    sources:
+    - tp_no_02_ldm_edti
+  - note: petitgrain
+    status: verified
+    sources:
+    - tp_no_02_ldm_edti
+  heart:
+  - note: cistus
+    display: Cistus rock rose
+    status: verified
+    sources:
+    - tp_no_02_ldm_edti
+  - note: jasmine
+    status: verified
+    sources:
+    - tp_no_02_ldm_edti
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - tp_no_02_ldm_edti
+  - note: vetiver
+    status: verified
+    sources:
+    - tp_no_02_ldm_edti
+  - note: ambergris
+    display: Ambergris accord
+    status: verified
+    sources:
+    - tp_no_02_ldm_edti
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tp_no_02_ldm_edti:
+    kind: official
+    title: No 02 L'Air du Désert Marocain - Tauer Perfumes (tauerperfumes.com)
+    url: https://tauerperfumes.com/products/no-02-lair-du-desert-marocain-50-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (description and Product notes). Launch year and perfumer are not stated on the page, so they are not_verified.

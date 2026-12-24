@@ -1,0 +1,116 @@
+id: arquiste-venice-rococo-edp
+house: arquiste
+name: Venice Rococo
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_venice
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_venice
+notes:
+  basis: published
+  top:
+  - note: chamomile
+    display: Roman chamomile
+    status: verified
+    sources:
+    - arq_venice
+  - note: rosewater
+    display: Upcycled Turkish rose water
+    status: verified
+    sources:
+    - arq_venice
+  - note: hawthorn
+    status: verified
+    sources:
+    - arq_venice
+  - note: aldehydes
+    status: verified
+    sources:
+    - arq_venice
+  heart:
+  - note: orange blossom
+    display: Moroccan orange flower absolute
+    status: verified
+    sources:
+    - arq_venice
+  - note: violet
+    display: Black violet accord
+    status: verified
+    sources:
+    - arq_venice
+  - note: cumin
+    display: Cumin essence
+    status: verified
+    sources:
+    - arq_venice
+  base:
+  - note: iris
+    display: Iris germanica extract
+    status: verified
+    sources:
+    - arq_venice
+  - note: civet
+    display: Civet accord
+    status: verified
+    sources:
+    - arq_venice
+  - note: jasmine
+    display: French Jasmine absolute
+    status: verified
+    sources:
+    - arq_venice
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_venice:
+    kind: official
+    title: Venice Rococo Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/venice-rococo
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+- The "Poudre à la Maréchale powdery accord" and "animalic amber" name no single material, so they are excluded.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f0d8d4"
+  juice: "#c98c88"
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f2ede4"
+  source: "arq_venice"

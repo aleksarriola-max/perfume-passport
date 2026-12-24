@@ -1,0 +1,103 @@
+id: stora-skuggan-silphium-edp
+house: stora-skuggan
+name: Silphium
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ss_silphium
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - ss_silphium
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: silphium
+    display: Silphium Accord
+    status: verified
+    sources:
+    - ss_silphium
+  - note: cistus
+    status: verified
+    sources:
+    - ss_silphium
+  - note: cinnamon
+    status: verified
+    sources:
+    - ss_silphium
+  - note: tobacco
+    status: verified
+    sources:
+    - ss_silphium
+  - note: geranium
+    status: verified
+    sources:
+    - ss_silphium
+  - note: black pepper
+    status: verified
+    sources:
+    - ss_silphium
+  - note: ginger
+    status: verified
+    sources:
+    - ss_silphium
+  - note: clove
+    status: verified
+    sources:
+    - ss_silphium
+  - note: frankincense
+    status: verified
+    sources:
+    - ss_silphium
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - ss_silphium
+  - note: myrrh
+    status: verified
+    sources:
+    - ss_silphium
+  - note: leather
+    status: verified
+    sources:
+    - ss_silphium
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ss_silphium:
+    kind: official
+    title: Silphium - STORA SKUGGAN (storaskuggan.com)
+    url: https://www.storaskuggan.com/products/silphium
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one flat NOTES list with no layers, so the notes are unlayered (D-011). Launch year is the year printed on the product page. Perfumer is not stated.

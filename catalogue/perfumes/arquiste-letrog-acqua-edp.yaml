@@ -1,0 +1,135 @@
+id: arquiste-letrog-acqua-edp
+house: arquiste
+name: L'Etrog Acqua
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_acqua
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_acqua
+notes:
+  basis: published
+  top:
+  - note: citron
+    display: Cedrat oil
+    status: verified
+    sources:
+    - arq_acqua
+  - note: mandarin
+    display: Italian mandarin
+    status: verified
+    sources:
+    - arq_acqua
+  - note: lemon
+    display: Sicilian lemon
+    status: verified
+    sources:
+    - arq_acqua
+  - note: petitgrain
+    display: Petitgrain citronnier
+    status: verified
+    sources:
+    - arq_acqua
+  - note: bergamot
+    status: verified
+    sources:
+    - arq_acqua
+  heart:
+  - note: myrtle
+    display: Myrtle leaf
+    status: verified
+    sources:
+    - arq_acqua
+  - note: cardamom
+    display: Cardamom absolute
+    status: verified
+    sources:
+    - arq_acqua
+  - note: jasmine
+    display: Egyptian jasmine absolute
+    status: verified
+    sources:
+    - arq_acqua
+  - note: lavender
+    display: French lavender
+    status: verified
+    sources:
+    - arq_acqua
+  base:
+  - note: iris
+    display: Florentine orris
+    status: verified
+    sources:
+    - arq_acqua
+  - note: patchouli
+    display: Patchouli oil
+    status: verified
+    sources:
+    - arq_acqua
+  - note: labdanum
+    status: verified
+    sources:
+    - arq_acqua
+  - note: vetiver
+    status: verified
+    sources:
+    - arq_acqua
+  - note: cedar
+    display: Cedar wood
+    status: verified
+    sources:
+    - arq_acqua
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_acqua:
+    kind: official
+    title: L'Etrog Acqua Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/letrog-acqua
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#eee8c0"
+  juice: "#b8b038"
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#3a2a20"
+  source: "arq_acqua"

@@ -1,0 +1,102 @@
+id: arquiste-l-or-de-louis-edp
+house: arquiste
+name: L'Or de Louis
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_lor
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_lor
+notes:
+  basis: published
+  top:
+  - note: orange blossom
+    display: Orange blossom absolute
+    status: verified
+    sources:
+    - arq_lor
+  - note: pomegranate
+    status: verified
+    sources:
+    - arq_lor
+  - note: bergamot
+    status: verified
+    sources:
+    - arq_lor
+  - note: jasmine
+    display: French Jasmine absolute
+    status: verified
+    sources:
+    - arq_lor
+  heart:
+  - note: honey
+    status: verified
+    sources:
+    - arq_lor
+  - note: iris
+    display: Florentine orris
+    status: verified
+    sources:
+    - arq_lor
+  - note: musk
+    status: verified
+    sources:
+    - arq_lor
+  - note: cedar
+    display: Cedar wood
+    status: verified
+    sources:
+    - arq_lor
+  base:
+  - note: smoke
+    display: Firewood smoke
+    status: verified
+    sources:
+    - arq_lor
+  - note: cade
+    display: Cade wood
+    status: verified
+    sources:
+    - arq_lor
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - formal
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_lor:
+    kind: official
+    title: L'Or de Louis Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/lor-de-louis
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+- '"Oiselet de Chypre" (a resinous accord) is a named accord, not a material, so it is excluded.'

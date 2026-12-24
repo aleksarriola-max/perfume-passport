@@ -1,0 +1,114 @@
+id: miller-harris-scherzo-edp
+house: miller-harris
+name: Scherzo
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_scherzo
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - mh_scherzo
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tangerine
+    status: verified
+    sources:
+    - mh_scherzo
+  - note: davana
+    status: verified
+    sources:
+    - mh_scherzo
+  heart:
+  - note: olibanum
+    status: verified
+    sources:
+    - mh_scherzo
+  - note: narcissus
+    status: verified
+    sources:
+    - mh_scherzo
+  - note: pittosporum
+    status: verified
+    sources:
+    - mh_scherzo
+  - note: rose
+    display: Dark Rose
+    status: verified
+    sources:
+    - mh_scherzo
+  - note: peony
+    status: verified
+    sources:
+    - mh_scherzo
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - mh_scherzo
+  - note: vanilla
+    status: verified
+    sources:
+    - mh_scherzo
+  - note: oud
+    display: Oudh
+    status: verified
+    sources:
+    - mh_scherzo
+  - note: sweet note
+    status: verified
+    sources:
+    - mh_scherzo
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_scherzo:
+    kind: official
+    title: Scherzo Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/scherzo-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f6e4e8"
+  juice: "#e04a7c"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f4eee8"
+  source: "mh_scherzo"

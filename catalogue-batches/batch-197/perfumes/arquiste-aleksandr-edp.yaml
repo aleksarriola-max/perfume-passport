@@ -1,0 +1,109 @@
+id: arquiste-aleksandr-edp
+house: arquiste
+name: Aleksandr
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_aleksandr
+launch_year:
+  status: not_verified
+perfumer:
+  value: Yann Vasnier
+  status: verified
+  sources:
+  - arq_aleksandr
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: aldehydes
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: vodka
+    display: Iced vodka accord
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: birch
+    display: Birch leaves
+    status: verified
+    sources:
+    - arq_aleksandr
+  heart:
+  - note: violet leaf
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: cognac
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: leather
+    display: Russian leather accord
+    status: verified
+    sources:
+    - arq_aleksandr
+  base:
+  - note: fir balsam
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: birch tar
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: oakmoss
+    status: verified
+    sources:
+    - arq_aleksandr
+  - note: musk
+    display: Animalic musk accord
+    status: verified
+    sources:
+    - arq_aleksandr
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_aleksandr:
+    kind: official
+    title: Aleksandr Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/aleksandr
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".

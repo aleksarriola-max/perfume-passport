@@ -1,0 +1,90 @@
+id: sholayered-matcha-glaze-edp
+house: sholayered
+name: Matcha Glaze
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sh_matcha_glaze_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - sh_matcha_glaze_edp
+  - note: matcha
+    display: Ceremonial matcha
+    status: verified
+    sources:
+    - sh_matcha_glaze_edp
+  - note: cardamom
+    status: verified
+    sources:
+    - sh_matcha_glaze_edp
+  heart:
+  - note: mate
+    display: Maté extract
+    status: verified
+    sources:
+    - sh_matcha_glaze_edp
+  - note: honey
+    display: Honey latte
+    status: verified
+    sources:
+    - sh_matcha_glaze_edp
+  base:
+  - note: cedar
+    display: Virginia cedarwood
+    status: verified
+    sources:
+    - sh_matcha_glaze_edp
+  - note: musk
+    display: White musk
+    status: verified
+    sources:
+    - sh_matcha_glaze_edp
+  - note: tonka bean
+    status: verified
+    sources:
+    - sh_matcha_glaze_edp
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - cosy
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sh_matcha_glaze_edp:
+    kind: official
+    title: Matcha Glaze Eau de Parfum - SHOLAYERED (sholayered.com)
+    url: https://sholayered.com/products/matcha-glaze-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, and the top, heart and base notes, come from the house's own product page (sholayered.com, French-language page; notes translated into the catalogue's note names). Perfumer and launch year
+  are not stated, so they are not_verified.

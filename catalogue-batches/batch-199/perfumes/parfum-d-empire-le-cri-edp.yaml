@@ -1,0 +1,72 @@
+id: parfum-d-empire-le-cri-edp
+house: parfum-d-empire
+name: Le Cri
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_le_cri
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ambrette
+    status: verified
+    sources:
+    - pde_le_cri
+  - note: iris
+    display: Florentine iris
+    status: verified
+    sources:
+    - pde_le_cri
+  - note: rose
+    display: Turkish rose
+    status: verified
+    sources:
+    - pde_le_cri
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_le_cri:
+    kind: official
+    title: Le Cri - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/le-cri-parfum-rare/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.
+- 'Draft: the house''s description names fewer than 4 materials, so it does not meet
+  the 4-note ship rule.'

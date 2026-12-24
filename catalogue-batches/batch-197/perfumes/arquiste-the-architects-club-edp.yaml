@@ -1,0 +1,153 @@
+id: arquiste-the-architects-club-edp
+house: arquiste
+name: The Architects Club
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_architects
+launch_year:
+  status: not_verified
+perfumer:
+  value: Yann Vasnier
+  status: verified
+  sources:
+  - arq_architects
+notes:
+  basis: published
+  top:
+  - note: juniper
+    display: Juniper berry oil
+    status: verified
+    sources:
+    - arq_architects
+  - note: angelica
+    display: Angelica root
+    status: verified
+    sources:
+    - arq_architects
+  - note: bitter orange
+    status: verified
+    sources:
+    - arq_architects
+  - note: lemon
+    display: Lemon sfumatrice
+    status: verified
+    sources:
+    - arq_architects
+  - note: bergamot
+    display: Italian bergamot
+    status: verified
+    sources:
+    - arq_architects
+  - note: clary sage
+    display: French clary
+    status: verified
+    sources:
+    - arq_architects
+  - note: lavender
+    status: verified
+    sources:
+    - arq_architects
+  heart:
+  - note: pink pepper
+    display: Pink peppercorn
+    status: verified
+    sources:
+    - arq_architects
+  - note: pepperwood
+    display: Pepper wood
+    status: verified
+    sources:
+    - arq_architects
+  - note: cardamom
+    display: Cardamom seed oil absolute
+    status: verified
+    sources:
+    - arq_architects
+  - note: coriander
+    display: Coriander seed oil
+    status: verified
+    sources:
+    - arq_architects
+  - note: blackcurrant bud
+    display: Black currant buds absolute
+    status: verified
+    sources:
+    - arq_architects
+  - note: iris
+    display: Iris absolute
+    status: verified
+    sources:
+    - arq_architects
+  base:
+  - note: oak
+    display: Oak wood extract
+    status: verified
+    sources:
+    - arq_architects
+  - note: cedar
+    display: Cedar wood
+    status: verified
+    sources:
+    - arq_architects
+  - note: cypriol
+    display: Cypriol oil
+    status: verified
+    sources:
+    - arq_architects
+  - note: vetiver
+    display: Haitian vetiver
+    status: verified
+    sources:
+    - arq_architects
+  - note: vanilla
+    display: Vanilla absolute
+    status: verified
+    sources:
+    - arq_architects
+  - note: ambermax
+    status: verified
+    sources:
+    - arq_architects
+  - note: ambrettolide
+    status: verified
+    sources:
+    - arq_architects
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_architects:
+    kind: official
+    title: The Architects Club Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/the-architects-club
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+- '"Wood from Paraguay" names no specific material, so it is excluded.'

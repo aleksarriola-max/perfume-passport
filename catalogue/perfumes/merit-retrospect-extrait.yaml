@@ -1,0 +1,101 @@
+id: merit-retrospect-extrait
+house: merit
+name: Retrospect
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - src_merit_retrospect_extrait
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: pear
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: ambrette
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: aldehydes
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: rose
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: rosemary
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: violet
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: musk
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+  - note: moss
+    status: verified
+    sources:
+    - src_merit_retrospect_extrait
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  src_merit_retrospect_extrait:
+    kind: official
+    title: 'Retrospect - MERIT Beauty (meritbeauty.com)'
+    url: https://www.meritbeauty.com/products/retrospect
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (L'Extrait de Parfum) and the top, heart and base notes come from the house's own product page. Launch year is not stated, so it is not_verified. The page names no perfumer.

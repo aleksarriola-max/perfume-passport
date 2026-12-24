@@ -1,0 +1,77 @@
+id: providence-perfume-co-sedona-sweet-grass-edp
+house: providence-perfume-co
+name: Sedona Sweet Grass
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_sedona_sweetgrass
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pine
+    display: pinon pine
+    status: verified
+    sources:
+    - pv_sedona_sweetgrass
+  - note: sweetgrass
+    status: verified
+    sources:
+    - pv_sedona_sweetgrass
+  - note: mezcal
+    status: verified
+    sources:
+    - pv_sedona_sweetgrass
+  - note: sage
+    status: verified
+    sources:
+    - pv_sedona_sweetgrass
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_sedona_sweetgrass:
+    kind: official
+    title: Sedona Sweet Grass - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/sedona-sweetgrass
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f2f2f0"
+  juice: "#e8b81e"
+  cap: "sphere"
+  cap_colour: "#141414"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f6f4ee"
+  source: "pv_sedona_sweetgrass"

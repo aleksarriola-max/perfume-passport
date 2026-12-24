@@ -1,0 +1,96 @@
+id: sholayered-yoru-no-oto-edp
+house: sholayered
+name: Yoru no Oto
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sh_yoru_no_oto_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  - note: black pepper
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  - note: saffron
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  heart:
+  - note: cashmere
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  - note: jasmine
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  - note: praline
+    display: Praline accord
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  - note: incense
+    display: Japanese incense
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  - note: amber
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+  - note: vanilla
+    display: Black vanilla
+    status: verified
+    sources:
+    - sh_yoru_no_oto_edp
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sh_yoru_no_oto_edp:
+    kind: official
+    title: Yoru no Oto Eau de Parfum - SHOLAYERED (sholayered.com)
+    url: https://sholayered.com/products/yoru-no-oto-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, and the top, heart and base notes, come from the house's own product page (sholayered.com, French-language page; notes translated into the catalogue's note names). Perfumer and launch year
+  are not stated, so they are not_verified.

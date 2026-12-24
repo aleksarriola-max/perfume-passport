@@ -1,0 +1,104 @@
+id: miller-harris-feuilles-de-tabac-edp
+house: miller-harris
+name: Feuilles de Tabac
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_feuilles_de_tabac
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Italy
+    status: verified
+    sources:
+    - mh_feuilles_de_tabac
+  - note: sage
+    display: Sage France
+    status: verified
+    sources:
+    - mh_feuilles_de_tabac
+  - note: pine
+    display: Pine Needle Siberia
+    status: verified
+    sources:
+    - mh_feuilles_de_tabac
+  heart:
+  - note: cascarilla
+    display: Cascarilla Oil Cuba
+    status: verified
+    sources:
+    - mh_feuilles_de_tabac
+  - note: pimento
+    display: Pimento berries
+    status: verified
+    sources:
+    - mh_feuilles_de_tabac
+  base:
+  - note: patchouli
+    display: Patchouli Indonesia
+    status: verified
+    sources:
+    - mh_feuilles_de_tabac
+  - note: tonka bean
+    status: verified
+    sources:
+    - mh_feuilles_de_tabac
+  - note: tobacco
+    display: Tobacco Leaf France
+    status: verified
+    sources:
+    - mh_feuilles_de_tabac
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_feuilles_de_tabac:
+    kind: official
+    title: Feuilles de Tabac Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/feuilles-de-tabac-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f0e8c8"
+  juice: "#c8a030"
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "mh_feuilles_de_tabac"

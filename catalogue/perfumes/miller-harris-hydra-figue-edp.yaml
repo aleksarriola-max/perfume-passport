@@ -1,0 +1,132 @@
+id: miller-harris-hydra-figue-edp
+house: miller-harris
+name: Hydra Figue
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_hydra_figue
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: saffron
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: cardamom
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: ginger
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: lemon
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: ouzo accord
+    status: verified
+    sources:
+    - mh_hydra_figue
+  heart:
+  - note: fig
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: tuberose
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: sea salt
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: sage
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: mirabilis jalapa
+    status: verified
+    sources:
+    - mh_hydra_figue
+  base:
+  - note: oak
+    display: Oakwood
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: sandalwood
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: ambroxan
+    status: verified
+    sources:
+    - mh_hydra_figue
+  - note: musk
+    display: Velvet Musk
+    status: verified
+    sources:
+    - mh_hydra_figue
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_hydra_figue:
+    kind: official
+    title: Hydra Figue Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/hydra-figue-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#b4cad4"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c8a45a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8d080"
+  source: "mh_hydra_figue"

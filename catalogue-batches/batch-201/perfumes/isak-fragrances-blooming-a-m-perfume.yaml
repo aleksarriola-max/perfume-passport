@@ -1,0 +1,83 @@
+id: isak-fragrances-blooming-a-m-perfume
+house: isak-fragrances
+name: "Blooming a.m."
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_blooming_a_m
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    status: verified
+    sources:
+    - isak_blooming_a_m
+  - note: lemon
+    status: verified
+    sources:
+    - isak_blooming_a_m
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - isak_blooming_a_m
+  - note: lavender
+    status: verified
+    sources:
+    - isak_blooming_a_m
+  - note: musk
+    status: verified
+    sources:
+    - isak_blooming_a_m
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - isak_blooming_a_m
+  - note: vetiver
+    status: verified
+    sources:
+    - isak_blooming_a_m
+  - note: sandalwood
+    status: verified
+    sources:
+    - isak_blooming_a_m
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_blooming_a_m:
+    kind: official
+    title: "Blooming a.m. - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/blooming-a-m
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.

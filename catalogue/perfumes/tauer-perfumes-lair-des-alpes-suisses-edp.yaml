@@ -1,0 +1,70 @@
+id: tauer-perfumes-lair-des-alpes-suisses-edp
+house: tauer-perfumes
+name: L'Air des Alpes Suisses
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - tp_lair_des_alpes_suisses_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: larch
+    status: verified
+    sources:
+    - tp_lair_des_alpes_suisses_edp
+  - note: beechwood
+    display: Beech
+    status: verified
+    sources:
+    - tp_lair_des_alpes_suisses_edp
+  - note: earth
+    display: Dry earth
+    status: verified
+    sources:
+    - tp_lair_des_alpes_suisses_edp
+  - note: amber
+    display: Amber warmth
+    status: verified
+    sources:
+    - tp_lair_des_alpes_suisses_edp
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tp_lair_des_alpes_suisses_edp:
+    kind: official
+    title: L'Air des Alpes Suisses - Tauer Perfumes (tauerperfumes.com)
+    url: https://tauerperfumes.com/products/lair-des-alpes-suisses
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and notes come from the house''s own product page (description and Product notes). Launch year and perfumer are not stated on the page, so they are not_verified. Notes left out: glacier
+  air, granite impression, bitter alpine herbs, green spicy florals, red Alpine lily impression, timber (generic words or impressions). The page lists top/heart/base but fewer than 4 usable notes, so one
+  unlayered list is used (D-011).'

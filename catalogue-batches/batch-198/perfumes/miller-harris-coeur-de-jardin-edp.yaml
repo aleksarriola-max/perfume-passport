@@ -1,0 +1,109 @@
+id: miller-harris-coeur-de-jardin-edp
+house: miller-harris
+name: Coeur de Jardin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_coeur_de_jardin
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: lemon
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: pear
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: peach
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  heart:
+  - note: rose
+    display: Turkish rose
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: tuberose
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: vanilla
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  base:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: amber
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: musk
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: patchouli
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+  - note: moss
+    status: verified
+    sources:
+    - mh_coeur_de_jardin
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_coeur_de_jardin:
+    kind: official
+    title: Coeur de Jardin Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/coeur-de-jardin-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.

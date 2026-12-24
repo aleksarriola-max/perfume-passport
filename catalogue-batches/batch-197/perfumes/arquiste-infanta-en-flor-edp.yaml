@@ -1,0 +1,108 @@
+id: arquiste-infanta-en-flor-edp
+house: arquiste
+name: Infanta en Flor
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_infanta
+launch_year:
+  status: not_verified
+perfumer:
+  value: Yann Vasnier
+  status: verified
+  sources:
+  - arq_infanta
+notes:
+  basis: published
+  top:
+  - note: cistus
+    display: Cistus essence
+    status: verified
+    sources:
+    - arq_infanta
+  - note: bergamot
+    status: verified
+    sources:
+    - arq_infanta
+  - note: immortelle
+    display: Everlasting flower (Immortelle)
+    status: verified
+    sources:
+    - arq_infanta
+  heart:
+  - note: orange blossom
+    display: Orange flower absolute
+    status: verified
+    sources:
+    - arq_infanta
+  - note: jasmine
+    display: French Jasmine concrete
+    status: verified
+    sources:
+    - arq_infanta
+  - note: rose
+    display: Moroccan rose
+    status: verified
+    sources:
+    - arq_infanta
+  - note: leather
+    display: Spanish leather accord
+    status: verified
+    sources:
+    - arq_infanta
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - arq_infanta
+  - note: cistus
+    display: Cistus absolute
+    status: verified
+    sources:
+    - arq_infanta
+  - note: tonka bean
+    display: Venezuelan tonka bean
+    status: verified
+    sources:
+    - arq_infanta
+  - note: musk
+    display: Harmony of modern musks
+    status: verified
+    sources:
+    - arq_infanta
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_infanta:
+    kind: official
+    title: Infanta en Flor Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/infanta-en-flor
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".

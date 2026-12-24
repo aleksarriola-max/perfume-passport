@@ -1,0 +1,77 @@
+id: isak-fragrances-rain-kissed-rose-perfume
+house: isak-fragrances
+name: "Rain Kissed Rose"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_rain_kissed_rose
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: petrichor
+    status: verified
+    sources:
+    - isak_rain_kissed_rose
+  - note: rose
+    display: "Rose Absolute"
+    status: verified
+    sources:
+    - isak_rain_kissed_rose
+  heart:
+  - note: ylang-ylang
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - isak_rain_kissed_rose
+  - note: marine
+    status: verified
+    sources:
+    - isak_rain_kissed_rose
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - isak_rain_kissed_rose
+  - note: musk
+    status: verified
+    sources:
+    - isak_rain_kissed_rose
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_rain_kissed_rose:
+    kind: official
+    title: "Rain Kissed Rose - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/rain-kissed-roses-perfume
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.

@@ -1,0 +1,107 @@
+id: arquiste-peau-edp
+house: arquiste
+name: Peau
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_peau
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ambergris
+    display: Ambergris accord
+    status: verified
+    sources:
+    - arq_peau
+  - note: musk
+    display: Proprietary musk accord
+    status: verified
+    sources:
+    - arq_peau
+  - note: clary sage
+    status: verified
+    sources:
+    - arq_peau
+  heart:
+  - note: white pepper
+    display: White pepper from India
+    status: verified
+    sources:
+    - arq_peau
+  - note: coriander
+    display: Coriander seed
+    status: verified
+    sources:
+    - arq_peau
+  - note: seaweed
+    display: Sargassum
+    status: verified
+    sources:
+    - arq_peau
+  base:
+  - note: labdanum
+    display: Leather-like labdanum derivatives
+    status: verified
+    sources:
+    - arq_peau
+  - note: okoume wood
+    display: Okoume wood from Gabon
+    status: verified
+    sources:
+    - arq_peau
+  - note: ambermax
+    status: verified
+    sources:
+    - arq_peau
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_peau:
+    kind: official
+    title: Peau Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/peau
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The page names no perfumer, so
+  it is not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#141414"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d8d8e0"
+  source: "arq_peau"

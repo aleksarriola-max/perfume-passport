@@ -1,0 +1,111 @@
+id: parfum-d-empire-cuir-ottoman-edp
+house: parfum-d-empire
+name: Cuir Ottoman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_cuir_ottoman
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: styrax
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: birch
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: leather
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: iris
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: incense
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: benzoin
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: vanilla
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: cistus
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: tonka bean
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+  - note: jasmine
+    display: Egyptian jasmine
+    status: verified
+    sources:
+    - pde_cuir_ottoman
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_cuir_ottoman:
+    kind: official
+    title: Cuir Ottoman - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/cuir-ottoman/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#d0b030"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  accent: "#d4b46a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#1e3a8a"
+  source: "pde_cuir_ottoman"

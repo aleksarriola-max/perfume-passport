@@ -1,0 +1,12 @@
+id,reason
+aftelier,"aftelier.com robots.txt names ClaudeBot and anthropic-ai (Disallow: /) and carries Content-Signal ai-train=no; house skipped, no pages read"
+ayala-moriel,"ayalamoriel.com did not load (net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH); not retried"
+tauer-perfumes-geranium-absolue,"tauerperfumes.com: Geranium Absolue shown as not available (sold out) on the page, so not currently on sale"
+tauer-perfumes-pure-attar-oil,"Pure attar oil: page gives no notes (a 5 ml oil description only)"
+tauer-perfumes-nexin,"Nexin: the page text does not state a concentration (extrait appears only in the product title and address); limited edition"
+tauer-perfumes-ldm-vintage-edition,"L'Air du Désert Marocain 20-Year Matured Edition: collector release with no notes block on the page"
+tauer-perfumes-perfume-in-a-soap,"Perfume in a Soap (Vivid Gardenia, Majestic Tuberose, Data Miner): soaps, not perfumes"
+tauer-perfumes-customized-sample-set,"Sample set: not a perfume"
+tauer-perfumes-vanilla-absolue,"Page states the concentration as Absolue (Tauer's own Absolue line); lists.yaml has Absolu but not Absolue, and existing catalogue files may not be edited this batch. Notes were read (4+ per page) and can be added once Absolue is added to lists.yaml (D-020)"
+tauer-perfumes-rose-absolue,"Concentration Absolue is not in lists.yaml (see Vanilla Absolue); also only 3 usable notes (rose absolute, amber, benzoin)"
+tauer-perfumes-patch-absolue,"Concentration Absolue is not in lists.yaml (see Vanilla Absolue); notes read: cinnamon, clove / patchouli, benzoin / patchouli, vanilla, amber, sandalwood"

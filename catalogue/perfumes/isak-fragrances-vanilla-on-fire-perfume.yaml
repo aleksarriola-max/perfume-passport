@@ -1,0 +1,96 @@
+id: isak-fragrances-vanilla-on-fire-perfume
+house: isak-fragrances
+name: "Vanilla on Fire"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_vanilla_on_fire
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: vanilla
+    status: verified
+    sources:
+    - isak_vanilla_on_fire
+  - note: lily of the valley
+    status: verified
+    sources:
+    - isak_vanilla_on_fire
+  - note: pineapple
+    status: verified
+    sources:
+    - isak_vanilla_on_fire
+  heart:
+  - note: jasmine
+    display: "Jasmine Sambac"
+    status: verified
+    sources:
+    - isak_vanilla_on_fire
+  - note: pine
+    status: verified
+    sources:
+    - isak_vanilla_on_fire
+  - note: cinnamon
+    status: verified
+    sources:
+    - isak_vanilla_on_fire
+  base:
+  - note: cedar
+    display: "Himalayan Cedarwood"
+    status: verified
+    sources:
+    - isak_vanilla_on_fire
+  - note: sandalwood
+    status: verified
+    sources:
+    - isak_vanilla_on_fire
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_vanilla_on_fire:
+    kind: official
+    title: "Vanilla on Fire - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/vanilla-on-fire-perfume-love-collection
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#eef0f0"
+  juice: "#e0d8d0"
+  cap: "sphere"
+  cap_colour: "#2a2624"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#a01828"
+  source: "isak_vanilla_on_fire"

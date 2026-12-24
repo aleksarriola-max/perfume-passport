@@ -1,0 +1,127 @@
+id: miller-harris-staccato-edp
+house: miller-harris
+name: Staccato
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_staccato
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cinnamon leaf
+    display: Cinnamon Leaves
+    status: verified
+    sources:
+    - mh_staccato
+  - note: cardamom
+    status: verified
+    sources:
+    - mh_staccato
+  - note: ginger
+    status: verified
+    sources:
+    - mh_staccato
+  - note: clove
+    display: Clove Buds
+    status: verified
+    sources:
+    - mh_staccato
+  - note: saffron
+    status: verified
+    sources:
+    - mh_staccato
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - mh_staccato
+  - note: jasmine sambac
+    display: Sambac Jasmine
+    status: verified
+    sources:
+    - mh_staccato
+  - note: leather
+    status: verified
+    sources:
+    - mh_staccato
+  - note: honey
+    status: verified
+    sources:
+    - mh_staccato
+  base:
+  - note: tobacco
+    status: verified
+    sources:
+    - mh_staccato
+  - note: ambergris
+    status: verified
+    sources:
+    - mh_staccato
+  - note: cade
+    status: verified
+    sources:
+    - mh_staccato
+  - note: benzoin
+    display: Benzoin Siam
+    status: verified
+    sources:
+    - mh_staccato
+  - note: cedar
+    display: Chinese Cedarwood
+    status: verified
+    sources:
+    - mh_staccato
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_staccato:
+    kind: official
+    title: Staccato Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/staccato-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e8eef0"
+  juice: "#dce6e6"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f4f4f0"
+  source: "mh_staccato"

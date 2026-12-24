@@ -1,0 +1,122 @@
+id: arquiste-el-edp
+house: arquiste
+name: Él
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_el
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_el
+notes:
+  basis: published
+  top:
+  - note: laurel leaf
+    display: Greek laurel leaves
+    status: verified
+    sources:
+    - arq_el
+  - note: clary sage
+    status: verified
+    sources:
+    - arq_el
+  - note: rosemary
+    display: Moroccan rosemary
+    status: verified
+    sources:
+    - arq_el
+  - note: geranium
+    display: Egyptian geranium
+    status: verified
+    sources:
+    - arq_el
+  heart:
+  - note: cardamom
+    status: verified
+    sources:
+    - arq_el
+  - note: cinnamon leaf
+    display: Cinnamon leaves
+    status: verified
+    sources:
+    - arq_el
+  - note: orange blossom
+    display: Orange flower water
+    status: verified
+    sources:
+    - arq_el
+  - note: honey
+    display: Black buckwheat honey
+    status: verified
+    sources:
+    - arq_el
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - arq_el
+  - note: oakmoss
+    status: verified
+    sources:
+    - arq_el
+  - note: vetiver
+    status: verified
+    sources:
+    - arq_el
+  - note: castoreum
+    status: verified
+    sources:
+    - arq_el
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_el:
+    kind: official
+    title: Él Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/el
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+- The "Fougère accord" is a structure, not a material, so it is excluded.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#15110f"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f4f0ea"
+  source: "arq_el"

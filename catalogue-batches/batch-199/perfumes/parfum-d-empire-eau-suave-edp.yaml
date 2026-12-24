@@ -1,0 +1,92 @@
+id: parfum-d-empire-eau-suave-edp
+house: parfum-d-empire
+name: Eau Suave
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_eau_suave
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Tea rose
+    status: verified
+    sources:
+    - pde_eau_suave
+  - note: peach
+    status: verified
+    sources:
+    - pde_eau_suave
+  - note: raspberry
+    status: verified
+    sources:
+    - pde_eau_suave
+  - note: apricot
+    status: verified
+    sources:
+    - pde_eau_suave
+  - note: oakmoss
+    status: verified
+    sources:
+    - pde_eau_suave
+  - note: patchouli
+    status: verified
+    sources:
+    - pde_eau_suave
+  - note: vanilla
+    display: Bourbon vanilla
+    status: verified
+    sources:
+    - pde_eau_suave
+  - note: musk
+    display: White musk
+    status: verified
+    sources:
+    - pde_eau_suave
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_eau_suave:
+    kind: official
+    title: Eau Suave - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/eau-suave/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.

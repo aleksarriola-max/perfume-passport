@@ -1,0 +1,112 @@
+id: arquiste-boutonniere-no-7-edp
+house: arquiste
+name: Boutonnière No. 7
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_boutonniere
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lavender
+    display: French lavender
+    status: verified
+    sources:
+    - arq_boutonniere
+  - note: bergamot
+    display: Calabrese bergamot
+    status: verified
+    sources:
+    - arq_boutonniere
+  - note: mandarin
+    display: Italian mandarin
+    status: verified
+    sources:
+    - arq_boutonniere
+  heart:
+  - note: gardenia
+    display: Gardenia Jasminoides / Gardenia citriodora duo
+    status: verified
+    sources:
+    - arq_boutonniere
+  - note: broom
+    display: Genet absolute
+    status: verified
+    sources:
+    - arq_boutonniere
+  - note: violet leaf
+    display: Violet leaf absolute
+    status: verified
+    sources:
+    - arq_boutonniere
+  base:
+  - note: labdanum
+    status: verified
+    sources:
+    - arq_boutonniere
+  - note: vetiver
+    display: Vetiver essence
+    status: verified
+    sources:
+    - arq_boutonniere
+  - note: oakmoss
+    display: Croatian oakmoss
+    status: verified
+    sources:
+    - arq_boutonniere
+  - note: castoreum
+    status: verified
+    sources:
+    - arq_boutonniere
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_boutonniere:
+    kind: official
+    title: Boutonnière No. 7 Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/boutonniere-no-7
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The page names no perfumer, so
+  it is not_verified.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f0e8c0"
+  juice: "#c8a828"
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#3a2a20"
+  source: "arq_boutonniere"

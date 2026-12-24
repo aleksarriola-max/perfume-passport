@@ -1,0 +1,101 @@
+id: miller-harris-oud-eclat-edp
+house: miller-harris
+name: Oud Éclat
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_oud_eclat
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - mh_oud_eclat
+  - note: tagetes
+    display: Tagete
+    status: verified
+    sources:
+    - mh_oud_eclat
+  - note: cashmere wood
+    status: verified
+    sources:
+    - mh_oud_eclat
+  heart:
+  - note: amber
+    status: verified
+    sources:
+    - mh_oud_eclat
+  - note: transparent floral
+    display: Floral Transparent
+    status: verified
+    sources:
+    - mh_oud_eclat
+  - note: fir balsam
+    status: verified
+    sources:
+    - mh_oud_eclat
+  - note: nutmeg
+    status: verified
+    sources:
+    - mh_oud_eclat
+  base:
+  - note: moss
+    status: verified
+    sources:
+    - mh_oud_eclat
+  - note: musk
+    status: verified
+    sources:
+    - mh_oud_eclat
+  - note: leather
+    status: verified
+    sources:
+    - mh_oud_eclat
+  - note: sugar
+    status: verified
+    sources:
+    - mh_oud_eclat
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_oud_eclat:
+    kind: official
+    title: Oud Éclat Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/oud-eclat-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.

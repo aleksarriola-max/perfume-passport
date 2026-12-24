@@ -1,0 +1,85 @@
+id: providence-perfume-co-magnolia-mist-edp
+house: providence-perfume-co
+name: Magnolia Mist
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_magnolia_mist
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: magnolia
+    display: rain soaked magnolia blossoms
+    status: verified
+    sources:
+    - pv_magnolia_mist
+  - note: lemon
+    display: Meyer lemon
+    status: verified
+    sources:
+    - pv_magnolia_mist
+  - note: champaca
+    display: pink champaca
+    status: verified
+    sources:
+    - pv_magnolia_mist
+  - note: mimosa
+    status: verified
+    sources:
+    - pv_magnolia_mist
+  - note: jasmine
+    status: verified
+    sources:
+    - pv_magnolia_mist
+  - note: tuberose
+    status: verified
+    sources:
+    - pv_magnolia_mist
+  - note: sandalwood
+    status: verified
+    sources:
+    - pv_magnolia_mist
+  - note: musk
+    status: verified
+    sources:
+    - pv_magnolia_mist
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_magnolia_mist:
+    kind: official
+    title: Magnolia Mist - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/magnolia-mist
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.

@@ -1,0 +1,77 @@
+id: the-raconteur-no-tell-motel-edp
+house: the-raconteur
+name: No-Tell Motel
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rac_no_tell_motel
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: olive
+    display: Olive fruit absolute
+    status: verified
+    sources:
+    - rac_no_tell_motel
+  - note: tasmanian mountain pepper
+    display: Tasmanian mountain pepper
+    status: verified
+    sources:
+    - rac_no_tell_motel
+  - note: cypress
+    display: White cypress
+    status: verified
+    sources:
+    - rac_no_tell_motel
+  - note: amber
+    status: verified
+    sources:
+    - rac_no_tell_motel
+  - note: sandalwood
+    status: verified
+    sources:
+    - rac_no_tell_motel
+  - note: musk
+    status: verified
+    sources:
+    - rac_no_tell_motel
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rac_no_tell_motel:
+    kind: official
+    title: No-Tell Motel - The Raconteur (theraconteur.co)
+    url: https://theraconteur.co/products/no-tell-motel-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page gives one flat "Notes olfactives" list with no layers, so the notes are unlayered (D-011). The page text only says "50ml perfume"; the concentration Eau de Parfum is the product type
+  in the shop's own page data for this product (not visible text), so check it against the box if possible. Launch year and perfumer are not stated, so they are not_verified.

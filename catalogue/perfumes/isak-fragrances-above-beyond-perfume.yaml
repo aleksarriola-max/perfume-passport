@@ -1,0 +1,96 @@
+id: isak-fragrances-above-beyond-perfume
+house: isak-fragrances
+name: "Above & Beyond"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_above_beyond
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - isak_above_beyond
+  - note: lavender
+    status: verified
+    sources:
+    - isak_above_beyond
+  heart:
+  - note: rosemary
+    status: verified
+    sources:
+    - isak_above_beyond
+  - note: patchouli
+    status: verified
+    sources:
+    - isak_above_beyond
+  - note: pink pepper
+    display: "Pinkpepper"
+    status: verified
+    sources:
+    - isak_above_beyond
+  base:
+  - note: lily of the valley
+    display: "Muguet"
+    status: verified
+    sources:
+    - isak_above_beyond
+  - note: amber
+    status: verified
+    sources:
+    - isak_above_beyond
+  - note: sandalwood
+    status: verified
+    sources:
+    - isak_above_beyond
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - office
+  - day
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_above_beyond:
+    kind: official
+    title: "Above & Beyond - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/above-beyond
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#eef0f0"
+  juice: "#c08a28"
+  cap: "sphere"
+  cap_colour: "#5a4332"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a2a4a"
+  source: "isak_above_beyond"

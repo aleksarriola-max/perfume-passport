@@ -1,0 +1,88 @@
+id: arquiste-no-31-edt
+house: arquiste
+name: No.31
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - arq_no31
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: vermouth
+    display: Red Vermouth Eau-de-Vie accord
+    status: verified
+    sources:
+    - arq_no31
+  heart:
+  - note: rose
+    display: Bulgarian rose
+    status: verified
+    sources:
+    - arq_no31
+  - note: plum
+    display: Damson plum
+    status: verified
+    sources:
+    - arq_no31
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - arq_no31
+  - note: oakmoss
+    status: verified
+    sources:
+    - arq_no31
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_no31:
+    kind: official
+    title: No.31 Eau de Toilette - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/no-31
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The page names no perfumer, so
+  it is not_verified.
+- Sold by ARQUISTE as an Eau de Toilette developed for J.Crew (50 ml); the page lists it on arquiste.com.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4f4ec"
+  juice: "#ecefc0"
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#3a2a20"
+  source: "arq_no31"

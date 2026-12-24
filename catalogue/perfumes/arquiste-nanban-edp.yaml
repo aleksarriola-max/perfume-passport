@@ -1,0 +1,123 @@
+id: arquiste-nanban-edp
+house: arquiste
+name: Nanban
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_nanban
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_nanban
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    display: Malabar black pepper
+    status: verified
+    sources:
+    - arq_nanban
+  - note: saffron
+    display: Persian saffron
+    status: verified
+    sources:
+    - arq_nanban
+  - note: black tea
+    display: Black tea accord
+    status: verified
+    sources:
+    - arq_nanban
+  - note: osmanthus
+    display: Chinese osmanthus
+    status: verified
+    sources:
+    - arq_nanban
+  heart:
+  - note: coffee
+    display: Coffee absolute
+    status: verified
+    sources:
+    - arq_nanban
+  - note: leather
+    display: Spanish leather
+    status: verified
+    sources:
+    - arq_nanban
+  - note: sandalwood
+    status: verified
+    sources:
+    - arq_nanban
+  - note: myrrh
+    status: verified
+    sources:
+    - arq_nanban
+  base:
+  - note: frankincense
+    status: verified
+    sources:
+    - arq_nanban
+  - note: styrax
+    status: verified
+    sources:
+    - arq_nanban
+  - note: copaiba
+    display: Copaiba balsam
+    status: verified
+    sources:
+    - arq_nanban
+  - note: cade
+    status: verified
+    sources:
+    - arq_nanban
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_nanban:
+    kind: official
+    title: Nanban Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/nanban
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f0dcb0"
+  juice: "#b86a10"
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#3a2a20"
+  source: "arq_nanban"

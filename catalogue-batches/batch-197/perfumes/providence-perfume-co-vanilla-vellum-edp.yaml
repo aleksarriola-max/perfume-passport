@@ -1,0 +1,75 @@
+id: providence-perfume-co-vanilla-vellum-edp
+house: providence-perfume-co
+name: Vanilla Vellum
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_vanilla_vellum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vanilla
+    status: verified
+    sources:
+    - pv_vanilla_vellum
+  - note: whipped cream
+    status: verified
+    sources:
+    - pv_vanilla_vellum
+  - note: lily
+    status: verified
+    sources:
+    - pv_vanilla_vellum
+  - note: musk
+    display: white musk
+    status: verified
+    sources:
+    - pv_vanilla_vellum
+  - note: white chocolate
+    status: verified
+    sources:
+    - pv_vanilla_vellum
+  - note: bergamot
+    status: verified
+    sources:
+    - pv_vanilla_vellum
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_vanilla_vellum:
+    kind: official
+    title: Vanilla Vellum - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/vanilla-vellum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.

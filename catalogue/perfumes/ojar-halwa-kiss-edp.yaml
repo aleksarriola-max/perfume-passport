@@ -1,0 +1,96 @@
+id: ojar-halwa-kiss-edp
+house: ojar
+name: Halwa Kiss
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ojar_halwa_kiss
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  - note: saffron
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  - note: pistachio
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  heart:
+  - note: dates
+    display: Date
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  - note: roasted nuts
+    display: Roasted nuts
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  - note: rose
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  - note: honey
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  - note: vanilla
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+  - note: sesame
+    display: Sesame seeds
+    status: verified
+    sources:
+    - ojar_halwa_kiss
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ojar_halwa_kiss:
+    kind: official
+    title: Halwa Kiss Eau de Parfum - OJAR (ojarofficial.com)
+    url: https://ojarofficial.com/products/halwa_kiss_eau_de_parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, written in the product description) and the Top/Mid/Dry pyramid come from the house's own product page; the page's Dry layer is stored as base. Perfumer and launch year are
+  not stated, so they are not_verified. Country is not stated on the pages read.

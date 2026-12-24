@@ -1,0 +1,94 @@
+id: parfum-d-empire-madagascar-le-baume-vanille-edp
+house: parfum-d-empire
+name: Madagascar Le Baume Vanille
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_madagascar_le_baume_vanille
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vanilla
+    status: verified
+    sources:
+    - pde_madagascar_le_baume_vanille
+  - note: pepper
+    status: verified
+    sources:
+    - pde_madagascar_le_baume_vanille
+  - note: clove
+    status: verified
+    sources:
+    - pde_madagascar_le_baume_vanille
+  - note: cinnamon
+    status: verified
+    sources:
+    - pde_madagascar_le_baume_vanille
+  - note: cocoa
+    status: verified
+    sources:
+    - pde_madagascar_le_baume_vanille
+  - note: coconut
+    status: verified
+    sources:
+    - pde_madagascar_le_baume_vanille
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_madagascar_le_baume_vanille:
+    kind: official
+    title: Madagascar Le Baume Vanille - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/madagascar-le-baume-vanille/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#c88a18"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  accent: "#d4b46a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#8a5a3a"
+  source: "pde_madagascar_le_baume_vanille"

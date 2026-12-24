@@ -1,0 +1,84 @@
+id: stora-skuggan-monkeyflower-edp
+house: stora-skuggan
+name: Monkeyflower
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ss_monkeyflower
+launch_year:
+  value: 2025
+  status: verified
+  sources:
+  - ss_monkeyflower
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tussilago
+    status: verified
+    sources:
+    - ss_monkeyflower
+  - note: sunscreen
+    status: verified
+    sources:
+    - ss_monkeyflower
+  - note: fig
+    status: verified
+    sources:
+    - ss_monkeyflower
+  - note: buttercup
+    status: verified
+    sources:
+    - ss_monkeyflower
+  - note: chamomile
+    status: verified
+    sources:
+    - ss_monkeyflower
+  - note: goldberry
+    status: verified
+    sources:
+    - ss_monkeyflower
+  - note: musk
+    status: verified
+    sources:
+    - ss_monkeyflower
+  - note: hay
+    status: verified
+    sources:
+    - ss_monkeyflower
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ss_monkeyflower:
+    kind: official
+    title: Monkeyflower - STORA SKUGGAN (storaskuggan.com)
+    url: https://www.storaskuggan.com/products/monkeyflower
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one flat NOTES list with no layers, so the notes are unlayered (D-011). Launch year is the year printed on the product page. Perfumer is not stated.

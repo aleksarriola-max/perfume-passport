@@ -1,0 +1,98 @@
+id: ojar-ciel-dorage-edp
+house: ojar
+name: Ciel d'Orage
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ojar_ciel_dorage
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: artemisia
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  - note: saffron
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  heart:
+  - note: pine
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  - note: rose
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  - note: patchouli
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  - note: vetiver
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  - note: guaiac wood
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  base:
+  - note: suede
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  - note: sandalwood
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+  - note: styrax
+    status: verified
+    sources:
+    - ojar_ciel_dorage
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - smoky
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ojar_ciel_dorage:
+    kind: official
+    title: Ciel d'Orage Eau de Parfum - OJAR (ojarofficial.com)
+    url: https://ojarofficial.com/products/ciel_dorage_eau_de_parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, written in the product description) and the Top/Mid/Dry pyramid come from the house's own product page; the page's Dry layer is stored as base. Perfumer and launch year are
+  not stated, so they are not_verified. Country is not stated on the pages read.

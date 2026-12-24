@@ -1,0 +1,79 @@
+id: providence-perfume-co-vientiane-edp
+house: providence-perfume-co
+name: Vientiane
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_vientiane
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: milk
+    status: verified
+    sources:
+    - pv_vientiane
+  - note: sandalwood
+    status: verified
+    sources:
+    - pv_vientiane
+  - note: tapioca
+    status: verified
+    sources:
+    - pv_vientiane
+  - note: vanilla
+    display: vanilla cream
+    status: verified
+    sources:
+    - pv_vientiane
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_vientiane:
+    kind: official
+    title: Vientiane - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/vientiane
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The house also lists "powder", which names no specific material, so it is excluded.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f2f2f0"
+  juice: "#e8b81e"
+  cap: "sphere"
+  cap_colour: "#141414"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f6f4ee"
+  source: "pv_vientiane"

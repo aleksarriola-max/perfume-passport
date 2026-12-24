@@ -1,0 +1,94 @@
+id: tauer-perfumes-lonestar-memories-edt
+house: tauer-perfumes
+name: Lonestar Memories
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - tp_lonestar_memories_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: geranium
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  - note: carrot seed
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  - note: clary sage
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  heart:
+  - note: leather
+    display: Smoky leather accord
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  - note: cistus
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  - note: jasmine
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  base:
+  - note: myrrh
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  - note: vetiver
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+  - note: sandalwood
+    status: verified
+    sources:
+    - tp_lonestar_memories_edt
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - smoky
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tp_lonestar_memories_edt:
+    kind: official
+    title: Lonestar Memories - Tauer Perfumes (tauerperfumes.com)
+    url: https://tauerperfumes.com/products/lonestar-memories
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page (description and Product notes). Launch year and perfumer are not stated on the page, so they are not_verified.

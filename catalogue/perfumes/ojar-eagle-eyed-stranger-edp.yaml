@@ -1,0 +1,90 @@
+id: ojar-eagle-eyed-stranger-edp
+house: ojar
+name: Eagle Eyed Stranger
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ojar_eagle_eyed_stranger
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bay
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+  - note: lily of the valley
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+  - note: incense
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+  heart:
+  - note: dry woods
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+  - note: oakmoss
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+  - note: vetiver
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+  base:
+  - note: white amber
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+  - note: pimento
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+  - note: birch
+    status: verified
+    sources:
+    - ojar_eagle_eyed_stranger
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ojar_eagle_eyed_stranger:
+    kind: official
+    title: Eagle Eyed Stranger Eau de Parfum - OJAR (ojarofficial.com)
+    url: https://ojarofficial.com/products/eagle-eyed-stranger-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, written in the product description) and the Top/Mid/Dry pyramid come from the house's own product page; the page's Dry layer is stored as base. Perfumer and launch year are
+  not stated, so they are not_verified. Country is not stated on the pages read.
+- The house page lists "Dry Woods" as a middle note; it is stored as the note dry woods.

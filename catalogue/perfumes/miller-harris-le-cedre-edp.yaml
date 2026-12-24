@@ -1,0 +1,102 @@
+id: miller-harris-le-cedre-edp
+house: miller-harris
+name: Le Cèdre
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_le_cedre
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Baie Rose
+    status: verified
+    sources:
+    - mh_le_cedre
+  - note: black pepper
+    status: verified
+    sources:
+    - mh_le_cedre
+  - note: incense
+    status: verified
+    sources:
+    - mh_le_cedre
+  heart:
+  - note: orchid
+    display: Black Orchid
+    status: verified
+    sources:
+    - mh_le_cedre
+  - note: mimosa
+    status: verified
+    sources:
+    - mh_le_cedre
+  base:
+  - note: cedar
+    display: Virginia Cedarwood
+    status: verified
+    sources:
+    - mh_le_cedre
+  - note: cashmere wood
+    status: verified
+    sources:
+    - mh_le_cedre
+  - note: musk
+    status: verified
+    sources:
+    - mh_le_cedre
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_le_cedre:
+    kind: official
+    title: Le Cèdre Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/le-cedre-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+- The house top list names both Baie Rose and Pink Pepper; both are the same note
+  here, so it is listed once (as Pink Pepper).
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1c1c1c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9c27a"
+  source: "mh_le_cedre"

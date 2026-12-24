@@ -1,0 +1,79 @@
+id: giardini-di-toscana-shabby-chic-edp
+house: giardini-di-toscana
+name: Shabby Chic
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gdt_shabby_chic
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peony
+    status: verified
+    sources:
+    - gdt_shabby_chic
+  heart:
+  - note: white flowers
+    status: verified
+    sources:
+    - gdt_shabby_chic
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - gdt_shabby_chic
+  base:
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - gdt_shabby_chic
+  - note: javanol
+    display: Javanol
+    status: verified
+    sources:
+    - gdt_shabby_chic
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - gdt_shabby_chic
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gdt_shabby_chic:
+    kind: official
+    title: Shabby Chic - Giardini di Toscana (giardiniditoscana.com)
+    url: https://www.giardiniditoscana.com/products/shabby-chic-eau-de-parfum-100-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, in the product title) and the labelled Note di testa / cuore / fondo pyramid come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified. Italian note names are translated; some display names keep the house's wording.

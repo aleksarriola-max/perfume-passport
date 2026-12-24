@@ -1,0 +1,76 @@
+id: isak-fragrances-crimson-oudh-perfume
+house: isak-fragrances
+name: "Crimson Oudh"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_crimson_oudh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - isak_crimson_oudh
+  - note: oud
+    display: "Oudh"
+    status: verified
+    sources:
+    - isak_crimson_oudh
+  heart:
+  - note: sandalwood
+    status: verified
+    sources:
+    - isak_crimson_oudh
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - isak_crimson_oudh
+  - note: tobacco
+    status: verified
+    sources:
+    - isak_crimson_oudh
+  - note: amber
+    status: verified
+    sources:
+    - isak_crimson_oudh
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_crimson_oudh:
+    kind: official
+    title: "Crimson Oudh - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/crimson-oudh
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.

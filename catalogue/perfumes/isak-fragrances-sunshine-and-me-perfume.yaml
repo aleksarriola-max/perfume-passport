@@ -1,0 +1,91 @@
+id: isak-fragrances-sunshine-and-me-perfume
+house: isak-fragrances
+name: "Sunshine & Me"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_sunshine_and_me
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - isak_sunshine_and_me
+  - note: marine
+    status: verified
+    sources:
+    - isak_sunshine_and_me
+  heart:
+  - note: gardenia
+    status: verified
+    sources:
+    - isak_sunshine_and_me
+  - note: clove
+    status: verified
+    sources:
+    - isak_sunshine_and_me
+  - note: nutmeg
+    status: verified
+    sources:
+    - isak_sunshine_and_me
+  base:
+  - note: cedar
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - isak_sunshine_and_me
+  - note: patchouli
+    status: verified
+    sources:
+    - isak_sunshine_and_me
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_sunshine_and_me:
+    kind: official
+    title: "Sunshine & Me - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/sunshine-me
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#eef0f0"
+  juice: "#e4e8e4"
+  cap: "sphere"
+  cap_colour: "#7a6a5a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a2a4a"
+  source: "isak_sunshine_and_me"

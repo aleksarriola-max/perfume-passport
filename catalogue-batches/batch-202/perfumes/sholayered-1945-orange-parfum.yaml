@@ -1,0 +1,83 @@
+id: sholayered-1945-orange-parfum
+house: sholayered
+name: 1945 Orange
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - sh_1945_orange_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - sh_1945_orange_parfum
+  - note: grapefruit
+    status: verified
+    sources:
+    - sh_1945_orange_parfum
+  heart:
+  - note: bitter orange
+    status: verified
+    sources:
+    - sh_1945_orange_parfum
+  - note: rose
+    status: verified
+    sources:
+    - sh_1945_orange_parfum
+  - note: cypress
+    status: verified
+    sources:
+    - sh_1945_orange_parfum
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - sh_1945_orange_parfum
+  - note: vetiver
+    status: verified
+    sources:
+    - sh_1945_orange_parfum
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sh_1945_orange_parfum:
+    kind: official
+    title: 1945 Orange Parfum - SHOLAYERED (sholayered.com)
+    url: https://sholayered.com/products/1945-orange
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, and the top, heart and base notes, come from the house's own product page (sholayered.com, French-language page; notes translated into the catalogue's note names). Perfumer and launch year
+  are not stated, so they are not_verified.
+- The house names this fragrance a "Parfum" in its page title and sells it in the 1945 collection; no further concentration wording is given, so it is stored as Parfum.

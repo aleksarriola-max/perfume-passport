@@ -1,0 +1,94 @@
+id: sholayered-sesame-vanilla-edp
+house: sholayered
+name: Sesame Vanilla
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sh_sesame_vanilla_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: sesame
+    display: Roasted black sesame
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+  - note: lemon
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+  - note: honey
+    display: Sweet honey
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+  - note: orchid
+    display: Orchid flower
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+  base:
+  - note: vanilla
+    display: Vanilla pod
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+  - note: kinako
+    display: Kinako accord
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+  - note: sandalwood
+    status: verified
+    sources:
+    - sh_sesame_vanilla_edp
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sh_sesame_vanilla_edp:
+    kind: official
+    title: Sesame Vanilla Eau de Parfum - SHOLAYERED (sholayered.com)
+    url: https://sholayered.com/products/sesame-vanilla-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, and the top, heart and base notes, come from the house's own product page (sholayered.com, French-language page; notes translated into the catalogue's note names). Perfumer and launch year
+  are not stated, so they are not_verified.

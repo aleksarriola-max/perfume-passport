@@ -1,0 +1,82 @@
+id: stora-skuggan-moonmilk-edp
+house: stora-skuggan
+name: Moonmilk
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ss_moonmilk
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - ss_moonmilk
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: black tea
+    status: verified
+    sources:
+    - ss_moonmilk
+  - note: lime
+    status: verified
+    sources:
+    - ss_moonmilk
+  - note: cardamom
+    status: verified
+    sources:
+    - ss_moonmilk
+  - note: lily of the valley
+    display: Lily-Of-The-Valley
+    status: verified
+    sources:
+    - ss_moonmilk
+  - note: mandarin
+    status: verified
+    sources:
+    - ss_moonmilk
+  - note: black pepper
+    status: verified
+    sources:
+    - ss_moonmilk
+  - note: sandalwood
+    display: Sandalwood (Mysore)
+    status: verified
+    sources:
+    - ss_moonmilk
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ss_moonmilk:
+    kind: official
+    title: Moonmilk - STORA SKUGGAN (storaskuggan.com)
+    url: https://www.storaskuggan.com/products/moonmilk
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one flat NOTES list with no layers, so the notes are unlayered (D-011). Launch year is the year printed on the product page. Perfumer is not stated.

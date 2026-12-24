@@ -1,0 +1,90 @@
+id: miller-harris-lair-de-rien-edp
+house: miller-harris
+name: L'Air de Rien
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_lair_de_rien
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - mh_lair_de_rien
+  heart:
+  - note: oakmoss
+    status: verified
+    sources:
+    - mh_lair_de_rien
+  - note: patchouli
+    status: verified
+    sources:
+    - mh_lair_de_rien
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - mh_lair_de_rien
+  - note: musk
+    status: verified
+    sources:
+    - mh_lair_de_rien
+  - note: vanilla
+    status: verified
+    sources:
+    - mh_lair_de_rien
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_lair_de_rien:
+    kind: official
+    title: L'Air de Rien Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/lair-de-rien-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f0ece0"
+  juice: "#d9b866"
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "mh_lair_de_rien"

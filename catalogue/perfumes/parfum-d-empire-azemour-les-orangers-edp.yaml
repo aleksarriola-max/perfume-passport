@@ -1,0 +1,137 @@
+id: parfum-d-empire-azemour-les-orangers-edp
+house: parfum-d-empire
+name: Azemour les Orangers
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_azemour_les_orangers
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: clementine
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: mandarin
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: grapefruit
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: lemon
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: coriander
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: cumin
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: black pepper
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: pink pepper
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: blackcurrant
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: galbanum
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: neroli
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: geranium
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: orange blossom
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: rose
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: hay
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+  - note: moss
+    status: verified
+    sources:
+    - pde_azemour_les_orangers
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_azemour_les_orangers:
+    kind: official
+    title: Azemour les Orangers - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/azemour-parfum-agrumes/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#e2e4a8"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  accent: "#d4b46a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#2a8a4a"
+  source: "pde_azemour_les_orangers"

@@ -1,0 +1,113 @@
+id: arquiste-misfit-edp
+house: arquiste
+name: Misfit
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_misfit
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_misfit
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Calabrian bergamot essence
+    status: verified
+    sources:
+    - arq_misfit
+  - note: carrot seed
+    display: Carrot seed essence
+    status: verified
+    sources:
+    - arq_misfit
+  - note: angelica
+    display: Angelica root essence
+    status: verified
+    sources:
+    - arq_misfit
+  - note: lavender
+    display: French lavender essence
+    status: verified
+    sources:
+    - arq_misfit
+  heart:
+  - note: rose
+    display: Bulgarian rose essence
+    status: verified
+    sources:
+    - arq_misfit
+  - note: ambrette
+    display: Ambrette seed absolute
+    status: verified
+    sources:
+    - arq_misfit
+  - note: akigalawood
+    status: verified
+    sources:
+    - arq_misfit
+  - note: styrax
+    status: verified
+    sources:
+    - arq_misfit
+  base:
+  - note: patchouli
+    display: Patchouli (proprietary combination of two fractioned essences)
+    status: verified
+    sources:
+    - arq_misfit
+  - note: cistus
+    display: Spanish cistus concrete
+    status: verified
+    sources:
+    - arq_misfit
+  - note: tonka bean
+    display: Venezuelan tonka bean absolute
+    status: verified
+    sources:
+    - arq_misfit
+  - note: tolu balsam
+    status: verified
+    sources:
+    - arq_misfit
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_misfit:
+    kind: official
+    title: Misfit Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/misfit
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".

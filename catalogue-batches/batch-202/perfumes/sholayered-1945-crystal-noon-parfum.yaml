@@ -1,0 +1,74 @@
+id: sholayered-1945-crystal-noon-parfum
+house: sholayered
+name: 1945 Crystal Noon
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - sh_1945_crystal_noon_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  heart:
+  - note: lilac
+    status: verified
+    sources:
+    - sh_1945_crystal_noon_parfum
+  - note: cashmere wood
+    status: verified
+    sources:
+    - sh_1945_crystal_noon_parfum
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - sh_1945_crystal_noon_parfum
+  - note: amber
+    status: verified
+    sources:
+    - sh_1945_crystal_noon_parfum
+  - note: musk
+    status: verified
+    sources:
+    - sh_1945_crystal_noon_parfum
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sh_1945_crystal_noon_parfum:
+    kind: official
+    title: 1945 Crystal Noon Parfum - SHOLAYERED (sholayered.com)
+    url: https://sholayered.com/products/1945-crystal-noon-parfum-poudre-boise-enveloppant
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, and the top, heart and base notes, come from the house's own product page (sholayered.com, French-language page; notes translated into the catalogue's note names). Perfumer and launch year
+  are not stated, so they are not_verified.
+- The house names this fragrance a "Parfum" in its page title and sells it in the 1945 collection; no further concentration wording is given, so it is stored as Parfum.
+- The top is given only as "powdery notes", which is not a specific material, so the top layer is empty and the five named materials are kept in the heart and base.

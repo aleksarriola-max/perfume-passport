@@ -1,0 +1,75 @@
+id: providence-perfume-co-rose-boheme-edp
+house: providence-perfume-co
+name: Rose Bohème
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_rose_boheme
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: rose jam
+    status: verified
+    sources:
+    - pv_rose_boheme
+  - note: patchouli
+    status: verified
+    sources:
+    - pv_rose_boheme
+  - note: oud
+    status: verified
+    sources:
+    - pv_rose_boheme
+  - note: amber
+    status: verified
+    sources:
+    - pv_rose_boheme
+  - note: fir balsam
+    status: verified
+    sources:
+    - pv_rose_boheme
+  - note: leather
+    status: verified
+    sources:
+    - pv_rose_boheme
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_rose_boheme:
+    kind: official
+    title: Rose Bohème - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/rose-boheme
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.

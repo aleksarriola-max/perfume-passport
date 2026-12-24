@@ -1,0 +1,113 @@
+id: arquiste-sydney-rock-pool-edp
+house: arquiste
+name: Sydney Rock Pool
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_sydney
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_sydney
+notes:
+  basis: published
+  top:
+  - note: mineral
+    display: Mineral accord
+    status: verified
+    sources:
+    - arq_sydney
+  - note: coconut
+    display: Coconut skin accord
+    status: verified
+    sources:
+    - arq_sydney
+  - note: sandalwood
+    display: Australian sandalwood
+    status: verified
+    sources:
+    - arq_sydney
+  heart:
+  - note: driftwood
+    display: Driftwood note
+    status: verified
+    sources:
+    - arq_sydney
+  - note: narcissus
+    display: Narcissus absolute
+    status: verified
+    sources:
+    - arq_sydney
+  - note: frangipani
+    status: verified
+    sources:
+    - arq_sydney
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - arq_sydney
+  base:
+  - note: seaweed
+    status: verified
+    sources:
+    - arq_sydney
+  - note: ambermax
+    status: verified
+    sources:
+    - arq_sydney
+  - note: sea salt
+    display: Sea salt accord
+    status: verified
+    sources:
+    - arq_sydney
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_sydney:
+    kind: official
+    title: Sydney Rock Pool Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/sydney-rock-pool
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#c0d0f0"
+  juice: "#1a30c8"
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f2ede4"
+  source: "arq_sydney"

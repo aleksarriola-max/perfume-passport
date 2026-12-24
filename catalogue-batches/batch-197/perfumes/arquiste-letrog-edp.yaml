@@ -1,0 +1,102 @@
+id: arquiste-letrog-edp
+house: arquiste
+name: L'Etrog
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_letrog
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux and Yann Vasnier
+  status: verified
+  sources:
+  - arq_letrog
+notes:
+  basis: published
+  top:
+  - note: citron
+    display: Calabrese citron (cedrat)
+    status: verified
+    sources:
+    - arq_letrog
+  - note: bergamot
+    display: Calabrese bergamot
+    status: verified
+    sources:
+    - arq_letrog
+  - note: lemon
+    display: Sicilian lemon
+    status: verified
+    sources:
+    - arq_letrog
+  - note: myrtle
+    status: verified
+    sources:
+    - arq_letrog
+  heart:
+  - note: dates
+    display: Smyrna date fruit
+    status: verified
+    sources:
+    - arq_letrog
+  - note: jasmine
+    display: North African jasmine
+    status: verified
+    sources:
+    - arq_letrog
+  - note: lentisk
+    display: Pistachio tree resin (lentisque)
+    status: verified
+    sources:
+    - arq_letrog
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - arq_letrog
+  - note: patchouli
+    status: verified
+    sources:
+    - arq_letrog
+  - note: cedar
+    display: Lebanese cedar wood
+    status: verified
+    sources:
+    - arq_letrog
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_letrog:
+    kind: official
+    title: L'Etrog Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/letrog-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".

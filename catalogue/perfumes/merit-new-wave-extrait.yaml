@@ -1,0 +1,143 @@
+id: merit-new-wave-extrait
+house: merit
+name: New Wave
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - src_merit_new_wave_extrait
+launch_year:
+  status: not_verified
+perfumer:
+  value: Dominique Ropion and Meabh McCurtin
+  status: verified
+  sources:
+  - src_merit_new_wave_extrait
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: 'Pink pepper (Madagascar)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: angelica
+    display: 'Angelica seed (Siberia)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  heart:
+  - note: orange blossom
+    display: 'Orange flower (Tunisia)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: ylang-ylang
+    display: 'Ylang ylang (Madagascar)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: honey
+    display: Honey floral accord
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: labdanum
+    display: 'Labdanum (Spain)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: olibanum
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: patchouli
+    display: 'Patchouli heart (Indonesia)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: ambrarome
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: ambroxan
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: musk
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: cypriol
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: vetiver
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: tobacco
+    display: Tobacco accord
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: cedar
+    display: 'Cedarwood heart (United States)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: oak
+    display: 'Oakwood (France)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: vanilla
+    display: 'Vanilla bean (Brazil)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+  - note: tonka bean
+    display: 'Tonka bean (Brazil)'
+    status: verified
+    sources:
+    - src_merit_new_wave_extrait
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  src_merit_new_wave_extrait:
+    kind: official
+    title: 'New Wave - MERIT Beauty (meritbeauty.com)'
+    url: https://www.meritbeauty.com/products/new-wave
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (L'Extrait de Parfum) and the top, heart and base notes come from the house's own product page. Launch year is not stated, so it is not_verified. Perfumers from the page line "Created by master perfumer ...".

@@ -1,0 +1,91 @@
+id: ojar-kashmir-print-edp
+house: ojar
+name: Kashmir Print
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ojar_kashmir_print
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - ojar_kashmir_print
+  - note: freesia
+    status: verified
+    sources:
+    - ojar_kashmir_print
+  - note: lily of the valley
+    status: verified
+    sources:
+    - ojar_kashmir_print
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - ojar_kashmir_print
+  - note: rose
+    status: verified
+    sources:
+    - ojar_kashmir_print
+  - note: pink pepper
+    status: verified
+    sources:
+    - ojar_kashmir_print
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - ojar_kashmir_print
+  - note: white amber
+    status: verified
+    sources:
+    - ojar_kashmir_print
+  - note: musk
+    display: White musk
+    status: verified
+    sources:
+    - ojar_kashmir_print
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ojar_kashmir_print:
+    kind: official
+    title: Kashmir Print Eau de Parfum - OJAR (ojarofficial.com)
+    url: https://ojarofficial.com/products/kashmir_print_eau_de_parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, written in the product description) and the Top/Mid/Dry pyramid come from the house's own product page; the page's Dry layer is stored as base. Perfumer and launch year are
+  not stated, so they are not_verified. Country is not stated on the pages read.

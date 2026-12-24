@@ -1,0 +1,123 @@
+id: miller-harris-etui-noir-edp
+house: miller-harris
+name: Étui Noir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_etui_noir
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Italy
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: tangerine
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: elemi
+    display: Elemi Gum
+    status: verified
+    sources:
+    - mh_etui_noir
+  heart:
+  - note: iris
+    display: Iris Butter Morocco
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: incense
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: cashmere wood
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: styrax
+    status: verified
+    sources:
+    - mh_etui_noir
+  base:
+  - note: patchouli
+    display: Patchouli Indonesia
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: vetiver
+    display: Vetiver Haiti
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: leather
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: amber
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: birch
+    status: verified
+    sources:
+    - mh_etui_noir
+  - note: labdanum
+    display: Labdanum Absolute
+    status: verified
+    sources:
+    - mh_etui_noir
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_etui_noir:
+    kind: official
+    title: Étui Noir Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/etui-noir-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4eed8"
+  juice: "#d8c070"
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "mh_etui_noir"

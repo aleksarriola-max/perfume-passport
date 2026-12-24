@@ -1,0 +1,91 @@
+id: the-raconteur-religious-guilt-spritz-edp
+house: the-raconteur
+name: Religious Guilt Spritz
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rac_religious_guilt_spritz
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: frankincense
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: myrrh
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: palo santo
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: buddawood
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: sandalwood
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: cypress
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: cassia
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: juniper
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+  - note: rose
+    status: verified
+    sources:
+    - rac_religious_guilt_spritz
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rac_religious_guilt_spritz:
+    kind: official
+    title: Religious Guilt Spritz - The Raconteur (theraconteur.co)
+    url: https://theraconteur.co/products/religious-guilt-spritz-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page gives one flat "Notes olfactives" list with no layers, so the notes are unlayered (D-011). The page text only says "50ml perfume"; the concentration Eau de Parfum is the product type
+  in the shop's own page data for this product (not visible text), so check it against the box if possible. Launch year and perfumer are not stated, so they are not_verified.

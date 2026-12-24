@@ -1,0 +1,114 @@
+id: giardini-di-toscana-rosso-rubino-edp
+house: giardini-di-toscana
+name: Rosso Rubino
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gdt_rosso_rubino
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: lemon
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: orange
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: berries
+    display: Wild Berries
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: cocoa
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: cinnamon
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  base:
+  - note: coumarin
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: pink pepper
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: patchouli
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: cashmeran
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - gdt_rosso_rubino
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gdt_rosso_rubino:
+    kind: official
+    title: Rosso Rubino - Giardini di Toscana (giardiniditoscana.com)
+    url: https://www.giardiniditoscana.com/products/rosso-rubino-eau-de-parfum-100-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, in the product title) and the labelled Note di testa / cuore / fondo pyramid come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified. Italian note names are translated; some display names keep the house's wording.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4f4f2"
+  opaque: true
+  cap: "block"
+  cap_colour: "#ecd6b4"
+  accent: "#c8a24a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#8a1028"
+  source: "gdt_rosso_rubino"

@@ -1,0 +1,100 @@
+id: pana-dora-sweden-moonlight-edp
+house: pana-dora-sweden
+name: Moonlight
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pd_moonlight
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: plum
+    status: verified
+    sources:
+    - pd_moonlight
+  heart:
+  - note: clove leaf
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: chocolate
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: peach
+    status: verified
+    sources:
+    - pd_moonlight
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: musk
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: amber
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: vanilla
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: tobacco
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: honey
+    status: verified
+    sources:
+    - pd_moonlight
+  - note: white chocolate
+    status: verified
+    sources:
+    - pd_moonlight
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pd_moonlight:
+    kind: official
+    title: Moonlight - Pana Dora Sweden (panadora.se)
+    url: https://panadora.se/products/moonlight
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated.

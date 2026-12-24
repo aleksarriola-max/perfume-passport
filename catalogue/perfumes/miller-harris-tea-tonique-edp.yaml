@@ -1,0 +1,103 @@
+id: miller-harris-tea-tonique-edp
+house: miller-harris
+name: Tea Tonique
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_tea_tonique
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot EO
+    status: verified
+    sources:
+    - mh_tea_tonique
+  - note: lemon
+    status: verified
+    sources:
+    - mh_tea_tonique
+  - note: petitgrain
+    status: verified
+    sources:
+    - mh_tea_tonique
+  heart:
+  - note: green tea
+    status: verified
+    sources:
+    - mh_tea_tonique
+  - note: tea
+    display: Earl Grey Tea
+    status: verified
+    sources:
+    - mh_tea_tonique
+  - note: mate tea
+    status: verified
+    sources:
+    - mh_tea_tonique
+  - note: nutmeg
+    status: verified
+    sources:
+    - mh_tea_tonique
+  base:
+  - note: birch tar
+    status: verified
+    sources:
+    - mh_tea_tonique
+  - note: musk
+    status: verified
+    sources:
+    - mh_tea_tonique
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_tea_tonique:
+    kind: official
+    title: Tea Tonique Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/tea-tonique-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f0ece0"
+  juice: "#e6d8a8"
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "mh_tea_tonique"

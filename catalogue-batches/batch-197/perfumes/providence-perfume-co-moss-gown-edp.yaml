@@ -1,0 +1,70 @@
+id: providence-perfume-co-moss-gown-edp
+house: providence-perfume-co
+name: Moss Gown
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_moss_gown
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mimosa
+    status: verified
+    sources:
+    - pv_moss_gown
+  - note: green tea
+    status: verified
+    sources:
+    - pv_moss_gown
+  - note: boronia
+    status: verified
+    sources:
+    - pv_moss_gown
+  - note: violet
+    status: verified
+    sources:
+    - pv_moss_gown
+  - note: moss
+    status: verified
+    sources:
+    - pv_moss_gown
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_moss_gown:
+    kind: official
+    title: Moss Gown - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/moss-gown
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The house also lists "powder", which names no specific material, so it is excluded.

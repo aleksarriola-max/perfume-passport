@@ -1,0 +1,90 @@
+id: parfum-d-empire-osmanthus-interdite-edp
+house: parfum-d-empire
+name: Osmanthus Interdite
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_osmanthus_interdite
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: osmanthus
+    status: verified
+    sources:
+    - pde_osmanthus_interdite
+  - note: tea
+    display: Chinese tea
+    status: verified
+    sources:
+    - pde_osmanthus_interdite
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - pde_osmanthus_interdite
+  - note: suede
+    status: verified
+    sources:
+    - pde_osmanthus_interdite
+  - note: rose
+    status: verified
+    sources:
+    - pde_osmanthus_interdite
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_osmanthus_interdite:
+    kind: official
+    title: Osmanthus Interdite - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/osmanthus-interdite/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#e6e8c8"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  accent: "#d4b46a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#b4c0dc"
+  source: "pde_osmanthus_interdite"

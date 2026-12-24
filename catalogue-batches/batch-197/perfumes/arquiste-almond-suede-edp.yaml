@@ -1,0 +1,116 @@
+id: arquiste-almond-suede-edp
+house: arquiste
+name: Almond Suede
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_almond
+launch_year:
+  status: not_verified
+perfumer:
+  value: Calice Becker
+  status: verified
+  sources:
+  - arq_almond
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink peppercorn
+    status: verified
+    sources:
+    - arq_almond
+  - note: bergamot
+    display: Italian bergamot oil
+    status: verified
+    sources:
+    - arq_almond
+  - note: honey
+    display: Honeycomb absolute
+    status: verified
+    sources:
+    - arq_almond
+  - note: almond
+    display: Bitter almond oil
+    status: verified
+    sources:
+    - arq_almond
+  heart:
+  - note: cistus
+    display: Cistus concrete from Spain
+    status: verified
+    sources:
+    - arq_almond
+  - note: neroli
+    display: North African neroli oil
+    status: verified
+    sources:
+    - arq_almond
+  - note: saffron
+    display: Saffron accord
+    status: verified
+    sources:
+    - arq_almond
+  - note: orange blossom
+    display: Orange flower accord
+    status: verified
+    sources:
+    - arq_almond
+  base:
+  - note: sugar
+    display: Candied sugar
+    status: verified
+    sources:
+    - arq_almond
+  - note: vanilla
+    display: Vanilla absolute
+    status: verified
+    sources:
+    - arq_almond
+  - note: pine tar
+    display: Pine tar from France
+    status: verified
+    sources:
+    - arq_almond
+  - note: suede
+    display: Suede accord
+    status: verified
+    sources:
+    - arq_almond
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_almond:
+    kind: official
+    title: Almond Suede Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/almond-suede
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".

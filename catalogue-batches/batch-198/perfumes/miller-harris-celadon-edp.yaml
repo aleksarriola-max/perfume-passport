@@ -1,0 +1,118 @@
+id: miller-harris-celadon-edp
+house: miller-harris
+name: Celadon
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_celadon
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tea
+    display: Ceylon Tea
+    status: verified
+    sources:
+    - mh_celadon
+  - note: tomato leaf
+    display: Tomato Leaves
+    status: verified
+    sources:
+    - mh_celadon
+  - note: cardamom
+    status: verified
+    sources:
+    - mh_celadon
+  - note: verbena
+    status: verified
+    sources:
+    - mh_celadon
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - mh_celadon
+  - note: basil
+    status: verified
+    sources:
+    - mh_celadon
+  - note: lavender
+    status: verified
+    sources:
+    - mh_celadon
+  - note: tuberose
+    display: Indian Tuberose
+    status: verified
+    sources:
+    - mh_celadon
+  - note: magnolia
+    status: verified
+    sources:
+    - mh_celadon
+  base:
+  - note: cedar
+    display: Virginian Cedarwood
+    status: verified
+    sources:
+    - mh_celadon
+  - note: moss
+    status: verified
+    sources:
+    - mh_celadon
+  - note: smoke
+    display: Smoky Notes
+    status: verified
+    sources:
+    - mh_celadon
+  - note: musk
+    status: verified
+    sources:
+    - mh_celadon
+  - note: mate
+    status: verified
+    sources:
+    - mh_celadon
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_celadon:
+    kind: official
+    title: Celadon Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/celadon-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+- The house heart list also names 'Basil Rose'; it is ambiguous (a basil and a rose
+  variety are not told apart), so it is left out and the heart lists the other heart
+  notes.

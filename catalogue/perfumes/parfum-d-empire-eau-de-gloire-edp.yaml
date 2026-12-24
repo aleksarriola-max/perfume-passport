@@ -1,0 +1,110 @@
+id: parfum-d-empire-eau-de-gloire-edp
+house: parfum-d-empire
+name: Eau de Gloire
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_eau_de_gloire
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: bergamot
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: mastic
+    display: Wild mastic
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: myrtle
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: rosemary
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: neroli
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: immortelle
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: cistus
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: oakmoss
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+  - note: incense
+    status: verified
+    sources:
+    - pde_eau_de_gloire
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_eau_de_gloire:
+    kind: official
+    title: Eau de Gloire - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/eau-de-gloire-parfum-maquis-corse/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#d8d278"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  accent: "#d4b46a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#a0a070"
+  source: "pde_eau_de_gloire"

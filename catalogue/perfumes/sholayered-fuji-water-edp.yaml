@@ -1,0 +1,88 @@
+id: sholayered-fuji-water-edp
+house: sholayered
+name: Fuji Water
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sh_fuji_water_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - sh_fuji_water_edp
+  - note: white tea
+    status: verified
+    sources:
+    - sh_fuji_water_edp
+  - note: mandarin
+    status: verified
+    sources:
+    - sh_fuji_water_edp
+  heart:
+  - note: ume
+    display: Ume blossom
+    status: verified
+    sources:
+    - sh_fuji_water_edp
+  - note: cotton
+    status: verified
+    sources:
+    - sh_fuji_water_edp
+  - note: lily
+    status: verified
+    sources:
+    - sh_fuji_water_edp
+  base:
+  - note: musk
+    display: White musk
+    status: verified
+    sources:
+    - sh_fuji_water_edp
+  - note: sandalwood
+    status: verified
+    sources:
+    - sh_fuji_water_edp
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sh_fuji_water_edp:
+    kind: official
+    title: Fuji Water Eau de Parfum - SHOLAYERED (sholayered.com)
+    url: https://sholayered.com/products/fuji-water-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, and the top, heart and base notes, come from the house's own product page (sholayered.com, French-language page; notes translated into the catalogue's note names). Perfumer and launch year
+  are not stated, so they are not_verified.
+- The base also lists "bois minéraux" (mineral woods), which is not a specific material, so it is left out.

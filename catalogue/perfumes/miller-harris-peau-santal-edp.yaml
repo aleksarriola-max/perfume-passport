@@ -1,0 +1,117 @@
+id: miller-harris-peau-santal-edp
+house: miller-harris
+name: Peau Santal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_peau_santal
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: pink pepper
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: saffron
+    status: verified
+    sources:
+    - mh_peau_santal
+  heart:
+  - note: sandalwood
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: olibanum
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: violet leaf
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: papyrus
+    status: verified
+    sources:
+    - mh_peau_santal
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: cashmere wood
+    display: Cashmere Woods
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: amber
+    display: Crisp Amber
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: vanilla
+    display: Vanilla CO2 Extract
+    status: verified
+    sources:
+    - mh_peau_santal
+  - note: moss
+    status: verified
+    sources:
+    - mh_peau_santal
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_peau_santal:
+    kind: official
+    title: Peau Santal Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/peau-santal-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+- The house names sandalwood in both the heart and the base layer.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#e8c8bc"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c9a890"
+  source: "mh_peau_santal"

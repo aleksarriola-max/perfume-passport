@@ -1,0 +1,91 @@
+id: sholayered-sakura-shiro-edp
+house: sholayered
+name: Sakura Shiro
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sh_sakura_shiro_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+  - note: pink pepper
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+  - note: white tea
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+  heart:
+  - note: cotton
+    display: Cotton flower
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+  - note: sakura
+    display: White sakura
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+  - note: iris
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+  - note: rice powder
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - sh_sakura_shiro_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sh_sakura_shiro_edp:
+    kind: official
+    title: Sakura Shiro Eau de Parfum - SHOLAYERED (sholayered.com)
+    url: https://sholayered.com/products/sakura-shiro-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, and the top, heart and base notes, come from the house's own product page (sholayered.com, French-language page; notes translated into the catalogue's note names). Perfumer and launch year
+  are not stated, so they are not_verified.

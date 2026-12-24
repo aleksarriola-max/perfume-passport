@@ -1,0 +1,113 @@
+id: giardini-di-toscana-christos-edp
+house: giardini-di-toscana
+name: Christos
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gdt_christos
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: amber xtreme
+    display: Amber Xtreme
+    status: verified
+    sources:
+    - gdt_christos
+  - note: incense
+    status: verified
+    sources:
+    - gdt_christos
+  - note: bergamot
+    status: verified
+    sources:
+    - gdt_christos
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - gdt_christos
+  - note: patchouli
+    status: verified
+    sources:
+    - gdt_christos
+  - note: cistus
+    status: verified
+    sources:
+    - gdt_christos
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - gdt_christos
+  - note: vanilla
+    status: verified
+    sources:
+    - gdt_christos
+  - note: pink pepper
+    status: verified
+    sources:
+    - gdt_christos
+  - note: benzoin
+    status: verified
+    sources:
+    - gdt_christos
+  - note: incense
+    status: verified
+    sources:
+    - gdt_christos
+  - note: sandalwood
+    status: verified
+    sources:
+    - gdt_christos
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gdt_christos:
+    kind: official
+    title: Christos - Giardini di Toscana (giardiniditoscana.com)
+    url: https://www.giardiniditoscana.com/products/christos-eau-de-parfum-100-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, in the product title) and the labelled Note di testa / cuore / fondo pyramid come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified. Italian note names are translated; some display names keep the house's wording.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f6f4f2"
+  opaque: true
+  cap: "block"
+  cap_colour: "#efe4d4"
+  accent: "#c8a24a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8b838"
+  source: "gdt_christos"

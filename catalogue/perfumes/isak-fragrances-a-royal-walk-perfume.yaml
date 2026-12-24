@@ -1,0 +1,100 @@
+id: isak-fragrances-a-royal-walk-perfume
+house: isak-fragrances
+name: "A Royal Walk"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_a_royal_walk
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - isak_a_royal_walk
+  - note: galbanum
+    status: verified
+    sources:
+    - isak_a_royal_walk
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - isak_a_royal_walk
+  - note: jasmine
+    status: verified
+    sources:
+    - isak_a_royal_walk
+  - note: iris
+    display: "Orris"
+    status: verified
+    sources:
+    - isak_a_royal_walk
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - isak_a_royal_walk
+  - note: sandalwood
+    status: verified
+    sources:
+    - isak_a_royal_walk
+  - note: musk
+    status: verified
+    sources:
+    - isak_a_royal_walk
+  - note: oakmoss
+    status: verified
+    sources:
+    - isak_a_royal_walk
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - formal
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_a_royal_walk:
+    kind: official
+    title: "A Royal Walk - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/a-royal-walk-perfume
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.
+- The page's search title calls it a 'Luxury Perfume Oil', while the product name and variant are 'A Royal Walk Perfume'; stored as Perfume, the product name. Orris is stored as the note iris with the display name Orris.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#eef0f0"
+  juice: "#e8dca0"
+  cap: "cylinder"
+  cap_colour: "#c0764a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a2a4a"
+  source: "isak_a_royal_walk"

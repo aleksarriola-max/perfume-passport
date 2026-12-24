@@ -1,0 +1,90 @@
+id: giardini-di-toscana-colonia-nobile-edp
+house: giardini-di-toscana
+name: Colonia Nobile
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gdt_colonia_nobile
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+  - note: petitgrain
+    display: Petit Grain
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+  - note: neroli
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+  heart:
+  - note: karismal
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+  - note: jasmine
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+  - note: benzoin
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+  base:
+  - note: ambrettolide
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+  - note: ambroxan
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - gdt_colonia_nobile
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gdt_colonia_nobile:
+    kind: official
+    title: Colonia Nobile - Giardini di Toscana (giardiniditoscana.com)
+    url: https://www.giardiniditoscana.com/products/colonia-nobile-eau-de-parfum-100-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, in the product title) and the labelled Note di testa / cuore / fondo pyramid come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified. Italian note names are translated; some display names keep the house's wording.

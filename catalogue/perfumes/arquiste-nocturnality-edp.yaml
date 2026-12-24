@@ -1,0 +1,118 @@
+id: arquiste-nocturnality-edp
+house: arquiste
+name: Nocturnality
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_nocturnality
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux
+  status: verified
+  sources:
+  - arq_nocturnality
+notes:
+  basis: published
+  top:
+  - note: papyrus
+    display: Indian papyrus essence
+    status: verified
+    sources:
+    - arq_nocturnality
+  - note: black pepper
+    display: Malabar black pepper
+    status: verified
+    sources:
+    - arq_nocturnality
+  - note: hyraceum
+    display: Hyraceum (pierre d'Afrique)
+    status: verified
+    sources:
+    - arq_nocturnality
+  heart:
+  - note: rose
+    display: Bulgarian rose essence
+    status: verified
+    sources:
+    - arq_nocturnality
+  - note: leather
+    display: Black leather accord
+    status: verified
+    sources:
+    - arq_nocturnality
+  base:
+  - note: patchouli
+    display: Indonesian patchouli
+    status: verified
+    sources:
+    - arq_nocturnality
+  - note: cedar
+    display: Atlas cedarwood
+    status: verified
+    sources:
+    - arq_nocturnality
+  - note: civet
+    display: Civet accord
+    status: verified
+    sources:
+    - arq_nocturnality
+  - note: castoreum
+    display: Castoreum accord
+    status: verified
+    sources:
+    - arq_nocturnality
+  - note: styrax
+    display: Styrax essence
+    status: verified
+    sources:
+    - arq_nocturnality
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_nocturnality:
+    kind: official
+    title: Nocturnality Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/nocturnality
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+- Latex / neoprene accord, black shoe shine accord, "night-blooming animalic flowers" and hydrocarboresin name no single material, so they are excluded.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#2a4a38"
+  juice: "#12281c"
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f2ede4"
+  source: "arq_nocturnality"

@@ -1,0 +1,89 @@
+id: pana-dora-sweden-swedish-wood-extrait
+house: pana-dora-sweden
+name: Swedish Wood
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - pd_swedish_wood
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - pd_swedish_wood
+  - note: rosemary
+    status: verified
+    sources:
+    - pd_swedish_wood
+  - note: pink pepper
+    status: verified
+    sources:
+    - pd_swedish_wood
+  heart:
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - pd_swedish_wood
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - pd_swedish_wood
+  - note: patchouli
+    status: verified
+    sources:
+    - pd_swedish_wood
+  - note: cyperus
+    display: Cyperus Scariosus
+    status: verified
+    sources:
+    - pd_swedish_wood
+  - note: vetiver
+    status: verified
+    sources:
+    - pd_swedish_wood
+  - note: laburnum
+    status: verified
+    sources:
+    - pd_swedish_wood
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pd_swedish_wood:
+    kind: official
+    title: Swedish Wood - Pana Dora Sweden (panadora.se)
+    url: https://panadora.se/products/swedish-wood
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated.

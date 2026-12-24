@@ -1,0 +1,78 @@
+id: giardini-di-toscana-celeste-edp
+house: giardini-di-toscana
+name: Celeste
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gdt_celeste
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: dihydromyrcenol
+    status: verified
+    sources:
+    - gdt_celeste
+  - note: marine
+    display: Marine Notes
+    status: verified
+    sources:
+    - gdt_celeste
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - gdt_celeste
+  - note: raspberry
+    status: verified
+    sources:
+    - gdt_celeste
+  base:
+  - note: vanillin
+    status: verified
+    sources:
+    - gdt_celeste
+  - note: ambroxan
+    status: verified
+    sources:
+    - gdt_celeste
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gdt_celeste:
+    kind: official
+    title: Celeste - Giardini di Toscana (giardiniditoscana.com)
+    url: https://www.giardiniditoscana.com/products/celeste-eau-de-parfum-100-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, in the product title) and the labelled Note di testa / cuore / fondo pyramid come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified. Italian note names are translated; some display names keep the house's wording.
+- The heart also lists Sapori Esotici (exotic flavours), which is not a named material, so it is left out; the other six notes are kept.

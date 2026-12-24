@@ -1,0 +1,93 @@
+id: parfum-d-empire-eau-de-gloire-cologne-edp
+house: parfum-d-empire
+name: Eau de Gloire Cologne
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_eau_de_gloire_cologne
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bitter orange
+    status: verified
+    sources:
+    - pde_eau_de_gloire_cologne
+  - note: bergamot
+    status: verified
+    sources:
+    - pde_eau_de_gloire_cologne
+  - note: mandarin
+    status: verified
+    sources:
+    - pde_eau_de_gloire_cologne
+  - note: laurel leaf
+    display: Laurel
+    status: verified
+    sources:
+    - pde_eau_de_gloire_cologne
+  - note: incense
+    status: verified
+    sources:
+    - pde_eau_de_gloire_cologne
+  - note: myrtle
+    status: verified
+    sources:
+    - pde_eau_de_gloire_cologne
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_eau_de_gloire_cologne:
+    kind: official
+    title: Eau de Gloire Cologne - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/eau-de-gloire-cologne/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.
+bottle:
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#eef0f4"
+  juice: "#e8ecf4"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f4f6f8"
+  source: "pde_eau_de_gloire_cologne"

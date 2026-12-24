@@ -1,0 +1,113 @@
+id: miller-harris-la-feuille-edp
+house: miller-harris
+name: La Feuille
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_la_feuille
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cassis
+    status: verified
+    sources:
+    - mh_la_feuille
+  - note: red berries
+    status: verified
+    sources:
+    - mh_la_feuille
+  - note: blackcurrant
+    status: verified
+    sources:
+    - mh_la_feuille
+  - note: galbanum
+    status: verified
+    sources:
+    - mh_la_feuille
+  heart:
+  - note: ivy
+    display: Green Ivy
+    status: verified
+    sources:
+    - mh_la_feuille
+  - note: tomato leaf
+    status: verified
+    sources:
+    - mh_la_feuille
+  - note: fig
+    status: verified
+    sources:
+    - mh_la_feuille
+  base:
+  - note: oak
+    display: Oak Leaf
+    status: verified
+    sources:
+    - mh_la_feuille
+  - note: moss
+    display: Earthy Moss
+    status: verified
+    sources:
+    - mh_la_feuille
+  - note: evernyl
+    status: verified
+    sources:
+    - mh_la_feuille
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mh_la_feuille
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_la_feuille:
+    kind: official
+    title: La Feuille Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/la-feuille-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1c1c1c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9c27a"
+  source: "mh_la_feuille"

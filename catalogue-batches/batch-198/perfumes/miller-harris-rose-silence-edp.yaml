@@ -1,0 +1,76 @@
+id: miller-harris-rose-silence-edp
+house: miller-harris
+name: Rose Silence
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_rose_silence
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - mh_rose_silence
+  - note: blackcurrant
+    status: verified
+    sources:
+    - mh_rose_silence
+  heart:
+  - note: rose
+    display: Turkish Rose Absolute
+    status: verified
+    sources:
+    - mh_rose_silence
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - mh_rose_silence
+  - note: musk
+    display: Cashmere Musk
+    status: verified
+    sources:
+    - mh_rose_silence
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_rose_silence:
+    kind: official
+    title: Rose Silence Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/rose-silence-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.

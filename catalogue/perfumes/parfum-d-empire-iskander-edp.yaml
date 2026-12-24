@@ -1,0 +1,107 @@
+id: parfum-d-empire-iskander-edp
+house: parfum-d-empire
+name: Iskander
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_iskander
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: citron
+    display: Cédrat
+    status: verified
+    sources:
+    - pde_iskander
+  - note: mandarin
+    display: Green mandarin
+    status: verified
+    sources:
+    - pde_iskander
+  - note: grapefruit
+    status: verified
+    sources:
+    - pde_iskander
+  - note: tarragon
+    status: verified
+    sources:
+    - pde_iskander
+  - note: coriander
+    status: verified
+    sources:
+    - pde_iskander
+  - note: neroli
+    status: verified
+    sources:
+    - pde_iskander
+  - note: oakmoss
+    status: verified
+    sources:
+    - pde_iskander
+  - note: ambergris
+    status: verified
+    sources:
+    - pde_iskander
+  - note: musk
+    status: verified
+    sources:
+    - pde_iskander
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_iskander:
+    kind: official
+    title: Iskander - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/iskander/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#d8d490"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  accent: "#d4b46a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#6a7488"
+  source: "pde_iskander"

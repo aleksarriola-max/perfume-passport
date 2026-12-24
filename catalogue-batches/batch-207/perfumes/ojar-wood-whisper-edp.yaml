@@ -1,0 +1,89 @@
+id: ojar-wood-whisper-edp
+house: ojar
+name: Wood Whisper
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ojar_wood_whisper
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - ojar_wood_whisper
+  - note: plum
+    status: verified
+    sources:
+    - ojar_wood_whisper
+  heart:
+  - note: sandalwood
+    status: verified
+    sources:
+    - ojar_wood_whisper
+  - note: violet
+    status: verified
+    sources:
+    - ojar_wood_whisper
+  - note: cashmere wood
+    status: verified
+    sources:
+    - ojar_wood_whisper
+  base:
+  - note: white amber
+    status: verified
+    sources:
+    - ojar_wood_whisper
+  - note: vanilla
+    status: verified
+    sources:
+    - ojar_wood_whisper
+  - note: ambergris
+    status: verified
+    sources:
+    - ojar_wood_whisper
+  - note: musk
+    status: verified
+    sources:
+    - ojar_wood_whisper
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ojar_wood_whisper:
+    kind: official
+    title: Wood Whisper Eau de Parfum - OJAR (ojarofficial.com)
+    url: https://ojarofficial.com/products/wood-whisper-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum, written in the product description) and the Top/Mid/Dry pyramid come from the house's own product page; the page's Dry layer is stored as base. Perfumer and launch year are
+  not stated, so they are not_verified. Country is not stated on the pages read.

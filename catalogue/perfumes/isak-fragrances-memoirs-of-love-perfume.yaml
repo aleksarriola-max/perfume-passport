@@ -1,0 +1,98 @@
+id: isak-fragrances-memoirs-of-love-perfume
+house: isak-fragrances
+name: "Memoirs of Love"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_memoirs_of_love
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: strawberry
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+  - note: caramel
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+  - note: amber
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+  heart:
+  - note: tangerine
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+  - note: gardenia
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+  - note: violet
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+  - note: musk
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+  - note: sandalwood
+    status: verified
+    sources:
+    - isak_memoirs_of_love
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_memoirs_of_love:
+    kind: official
+    title: "Memoirs of Love - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/memoirs-of-love-perfume-love-collection
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#eef0f0"
+  juice: "#eee4e0"
+  cap: "sphere"
+  cap_colour: "#3a302c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#8a2a2a"
+  source: "isak_memoirs_of_love"

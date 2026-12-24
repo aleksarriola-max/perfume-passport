@@ -1,0 +1,111 @@
+id: arquiste-anima-dulcis-edp
+house: arquiste
+name: Anima Dulcis
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - arq_anima
+launch_year:
+  status: not_verified
+perfumer:
+  value: Rodrigo Flores-Roux and Yann Vasnier
+  status: verified
+  sources:
+  - arq_anima
+notes:
+  basis: published
+  top:
+  - note: sesame
+    display: Sesame seed
+    status: verified
+    sources:
+    - arq_anima
+  - note: cinnamon
+    display: Cinnamon bark
+    status: verified
+    sources:
+    - arq_anima
+  - note: oregano
+    status: verified
+    sources:
+    - arq_anima
+  heart:
+  - note: clove
+    display: Clove buds
+    status: verified
+    sources:
+    - arq_anima
+  - note: cumin
+    status: verified
+    sources:
+    - arq_anima
+  - note: night-blooming jasmine
+    display: Huele-de-noche (night-blooming jasmine)
+    status: verified
+    sources:
+    - arq_anima
+  - note: chili
+    display: Smoked chili infusion (ancho, guajillo and chipotle)
+    status: verified
+    sources:
+    - arq_anima
+  base:
+  - note: vanilla
+    display: Mexican vanilla bean
+    status: verified
+    sources:
+    - arq_anima
+  - note: cocoa
+    display: Cocoa bean absolute
+    status: verified
+    sources:
+    - arq_anima
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  arq_anima:
+    kind: official
+    title: Anima Dulcis Eau de Parfum - ARQUISTE (arquiste.com)
+    url: https://arquiste.com/products/anima-dulcis
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the
+  page line "Developed with ...".
+- The "Chypre accord" is a structure, not a material, so it is excluded.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#ecd2c0"
+  juice: "#b02a10"
+  cap: "cylinder"
+  cap_colour: "#c9a08c"
+  accent: "#c9a08c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f2ede4"
+  source: "arq_anima"

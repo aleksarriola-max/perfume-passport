@@ -1,0 +1,87 @@
+id: parfum-d-empire-corsica-furiosa-edp
+house: parfum-d-empire
+name: Corsica Furiosa
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pde_corsica_furiosa
+  - pde_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tomato leaf
+    status: verified
+    sources:
+    - pde_corsica_furiosa
+  - note: mastic
+    status: verified
+    sources:
+    - pde_corsica_furiosa
+  - note: hay
+    status: verified
+    sources:
+    - pde_corsica_furiosa
+  - note: tobacco
+    display: Blond tobacco
+    status: verified
+    sources:
+    - pde_corsica_furiosa
+  - note: honey
+    status: verified
+    sources:
+    - pde_corsica_furiosa
+  - note: licorice
+    status: verified
+    sources:
+    - pde_corsica_furiosa
+  - note: moss
+    status: verified
+    sources:
+    - pde_corsica_furiosa
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pde_corsica_furiosa:
+    kind: official
+    title: Corsica Furiosa - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/corsica-furiosa-parfum-de-corse/
+    accessed: '2026-12-24'
+  pde_list:
+    kind: official
+    title: Nos parfums - Parfum d'Empire (parfumdempire.com)
+    url: https://parfumdempire.com/nos-parfums/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Notes are the materials the house's own French description names for this fragrance;
+  the page gives no top/heart/base pyramid, so they are unlayered. Launch year and
+  perfumer are not stated, so not_verified.

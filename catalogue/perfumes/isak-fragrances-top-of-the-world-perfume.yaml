@@ -1,0 +1,86 @@
+id: isak-fragrances-top-of-the-world-perfume
+house: isak-fragrances
+name: "Top of the World"
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - isak_top_of_the_world
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - isak_top_of_the_world
+  - note: melon
+    status: verified
+    sources:
+    - isak_top_of_the_world
+  heart:
+  - note: calone
+    status: verified
+    sources:
+    - isak_top_of_the_world
+  - note: rosemary
+    status: verified
+    sources:
+    - isak_top_of_the_world
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - isak_top_of_the_world
+  - note: cinnamon
+    status: verified
+    sources:
+    - isak_top_of_the_world
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  isak_top_of_the_world:
+    kind: official
+    title: "Top of the World - ISAK Fragrances (isakfragrances.com)"
+    url: https://www.isakfragrances.com/products/topoftheworld
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. The house states on its product pages that its perfumes are 20% concentrate and sells this one as a Perfume (D-017), so the concentration is Perfume. Launch year and perfumer are not stated, so they are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#eef0f0"
+  juice: "#e8e4dc"
+  cap: "sphere"
+  cap_colour: "#8a5a30"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a2a4a"
+  source: "isak_top_of_the_world"

@@ -1,0 +1,85 @@
+id: voluspa-saddle-up-santal-edp
+house: voluspa
+name: Saddle Up Santal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - src_voluspa_saddle_up_santal_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - src_voluspa_saddle_up_santal_edp
+  - note: ginger
+    status: verified
+    sources:
+    - src_voluspa_saddle_up_santal_edp
+  heart:
+  - note: sandalwood
+    status: verified
+    sources:
+    - src_voluspa_saddle_up_santal_edp
+  - note: mahogany
+    status: verified
+    sources:
+    - src_voluspa_saddle_up_santal_edp
+  - note: violet
+    status: verified
+    sources:
+    - src_voluspa_saddle_up_santal_edp
+  base:
+  - note: cedar
+    status: verified
+    sources:
+    - src_voluspa_saddle_up_santal_edp
+  - note: amber
+    display: Honeyed amber
+    status: verified
+    sources:
+    - src_voluspa_saddle_up_santal_edp
+  - note: musk
+    status: verified
+    sources:
+    - src_voluspa_saddle_up_santal_edp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  src_voluspa_saddle_up_santal_edp:
+    kind: official
+    title: 'Saddle Up Santal 55ml Eau De Parfum - Voluspa (voluspa.com)'
+    url: https://voluspa.com/products/saddle-up-santal-55ml-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, middle and base notes come from the house's own product page (55 ml Eau De Parfum). Launch year and perfumer are not stated, so they are not_verified.

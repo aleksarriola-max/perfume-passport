@@ -1,0 +1,122 @@
+id: miller-harris-soufflot-edp
+house: miller-harris
+name: Soufflot
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_soufflot
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: chestnut
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: hazelnut
+    status: verified
+    sources:
+    - mh_soufflot
+  heart:
+  - note: jasmine sambac
+    display: Sambac Jasmine Absolute
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: cinnamon leaf
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: honey
+    status: verified
+    sources:
+    - mh_soufflot
+  base:
+  - note: tobacco
+    display: Tobacco Absolute
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: peru balsam
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: leather
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: labdanum
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: cypriol
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: benzoin
+    display: Siam Benzoin Resin
+    status: verified
+    sources:
+    - mh_soufflot
+  - note: orcanox
+    status: verified
+    sources:
+    - mh_soufflot
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_soufflot:
+    kind: official
+    title: Soufflot Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/soufflot-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2e6d0"
+  juice: "#d8b060"
+  cap: "cylinder"
+  cap_colour: "#d4b46a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#efe2c0"
+  source: "mh_soufflot"

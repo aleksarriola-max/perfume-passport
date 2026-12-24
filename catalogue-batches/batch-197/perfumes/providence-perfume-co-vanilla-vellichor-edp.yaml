@@ -1,0 +1,66 @@
+id: providence-perfume-co-vanilla-vellichor-edp
+house: providence-perfume-co
+name: Vanilla Vellichor
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_vanilla_vellichor
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vanilla
+    status: verified
+    sources:
+    - pv_vanilla_vellichor
+  - note: dust
+    status: verified
+    sources:
+    - pv_vanilla_vellichor
+  - note: paper
+    status: verified
+    sources:
+    - pv_vanilla_vellichor
+  - note: amber
+    status: verified
+    sources:
+    - pv_vanilla_vellichor
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_vanilla_vellichor:
+    kind: official
+    title: Vanilla Vellichor - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/vanilla-vellichor
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The house also lists "wood", which names no specific material, so it is excluded.

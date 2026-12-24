@@ -1,0 +1,108 @@
+id: miller-harris-la-fumee-alexandrie-edp
+house: miller-harris
+name: La Fumée Alexandrie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_la_fumee_alexandrie
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cumin
+    display: Cumin Essential Oil
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: lychee
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: mandarin
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: cinnamon
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  heart:
+  - note: rose
+    display: Rose Damascene Absolute
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: incense
+    display: Incense Absolute
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: geranium
+    display: Geranium Essential Oil
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  base:
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: papyrus
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: sandalwood
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: birch
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+  - note: amber
+    status: verified
+    sources:
+    - mh_la_fumee_alexandrie
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_la_fumee_alexandrie:
+    kind: official
+    title: La Fumée Alexandrie Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/la-fumee-alexandrie-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration comes from the house's statement on the product page that all its
+  fragrances are Eau de Parfum. The top, heart and base lists (the house labels the
+  base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
+  page, so it is not_verified. Launch year is not stated, so it is not_verified.

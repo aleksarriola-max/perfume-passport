@@ -1,0 +1,92 @@
+id: tauer-perfumes-heraud-elixir
+house: tauer-perfumes
+name: Héraud Elixir
+live: true
+concentration:
+  value: Elixir
+  status: verified
+  sources:
+  - tp_heraud_elixir
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bourbon bergamot
+    status: verified
+    sources:
+    - tp_heraud_elixir
+  - note: cocoa
+    display: Bitter cocoa
+    status: verified
+    sources:
+    - tp_heraud_elixir
+  heart:
+  - note: cocoa
+    display: Fruity milky cocoa
+    status: verified
+    sources:
+    - tp_heraud_elixir
+  - note: dates
+    display: Dried dates
+    status: verified
+    sources:
+    - tp_heraud_elixir
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - tp_heraud_elixir
+  - note: vanilla
+    display: Planifolia vanilla
+    status: verified
+    sources:
+    - tp_heraud_elixir
+  - note: musk
+    display: Powdery musk
+    status: verified
+    sources:
+    - tp_heraud_elixir
+  - note: ambergris
+    status: verified
+    sources:
+    - tp_heraud_elixir
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tp_heraud_elixir:
+    kind: official
+    title: Héraud Elixir - Tauer Perfumes (tauerperfumes.com)
+    url: https://tauerperfumes.com/products/heraud-elixir
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and notes come from the house''s own product page (description and Product notes). Launch year and perfumer are not stated on the page, so they are not_verified. Notes left out: white floral
+  nuance, dry timber (generic).'

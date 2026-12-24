@@ -1,0 +1,90 @@
+id: tauer-perfumes-au-coeur-du-desert-extrait
+house: tauer-perfumes
+name: Au Coeur du Désert
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tp_au_coeur_du_desert_extrait
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coriander
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+  - note: cumin
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+  - note: petitgrain
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+  heart:
+  - note: cistus
+    display: Cistus rock rose
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+  - note: jasmine
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+  - note: vetiver
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+  - note: ambergris
+    status: verified
+    sources:
+    - tp_au_coeur_du_desert_extrait
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tp_au_coeur_du_desert_extrait:
+    kind: official
+    title: Au Coeur du Désert - Tauer Perfumes (tauerperfumes.com)
+    url: https://tauerperfumes.com/products/au-coeur-du-desert
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and notes come from the house''s own product page (description and Product notes). Launch year and perfumer are not stated on the page, so they are not_verified. Notes left out: citrus
+  nuance (top; not a named material).'

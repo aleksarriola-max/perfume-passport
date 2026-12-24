@@ -1,0 +1,86 @@
+id: voluspa-vanilla-visions-edp
+house: voluspa
+name: Vanilla Visions
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - src_voluspa_vanilla_visions_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: almond
+    status: verified
+    sources:
+    - src_voluspa_vanilla_visions_edp
+  - note: heliotrope
+    status: verified
+    sources:
+    - src_voluspa_vanilla_visions_edp
+  - note: peru balsam
+    status: verified
+    sources:
+    - src_voluspa_vanilla_visions_edp
+  heart:
+  - note: ambrette
+    status: verified
+    sources:
+    - src_voluspa_vanilla_visions_edp
+  - note: vanilla
+    display: Sugared vanilla
+    status: verified
+    sources:
+    - src_voluspa_vanilla_visions_edp
+  - note: amber
+    status: verified
+    sources:
+    - src_voluspa_vanilla_visions_edp
+  base:
+  - note: moss
+    status: verified
+    sources:
+    - src_voluspa_vanilla_visions_edp
+  - note: sandalwood
+    display: Rum soaked sandalwood
+    status: verified
+    sources:
+    - src_voluspa_vanilla_visions_edp
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  src_voluspa_vanilla_visions_edp:
+    kind: official
+    title: 'Vanilla Visions 55ml Eau De Parfum - Voluspa (voluspa.com)'
+    url: https://voluspa.com/products/vanilla-visions-55ml-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, middle and base notes come from the house's own product page (55 ml Eau De Parfum). Launch year and perfumer are not stated, so they are not_verified.

@@ -1,0 +1,71 @@
+id: providence-perfume-co-irisque-edp
+house: providence-perfume-co
+name: Irisqué
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pv_irisque
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    display: white musk
+    status: verified
+    sources:
+    - pv_irisque
+  - note: violet
+    status: verified
+    sources:
+    - pv_irisque
+  - note: iris
+    status: verified
+    sources:
+    - pv_irisque
+  - note: oud
+    status: verified
+    sources:
+    - pv_irisque
+  - note: earth
+    status: verified
+    sources:
+    - pv_irisque
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pv_irisque:
+    kind: official
+    title: Irisqué - Providence Perfume Co. (providenceperfume.com)
+    url: https://www.providenceperfume.com/products/irisque
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled eau de parfum and gives one flat "Notes" list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The house also lists "powder" and "roots", which name no specific material, so they are excluded.
