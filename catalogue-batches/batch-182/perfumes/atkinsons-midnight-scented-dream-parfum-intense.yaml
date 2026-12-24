@@ -1,0 +1,99 @@
+id: atkinsons-midnight-scented-dream-parfum-intense
+house: atkinsons
+name: Midnight Scented Dream
+live: true
+concentration:
+  value: Parfum Intense
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - atk_page
+  - note: paradisone
+    status: verified
+    sources:
+    - atk_page
+  - note: jasmine
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - atk_page
+  - note: lady of the night
+    display: Lady of the Night Accord
+    status: verified
+    sources:
+    - atk_page
+  - note: vanilla
+    status: verified
+    sources:
+    - atk_page
+  - note: almond
+    display: White Almond Accord
+    status: verified
+    sources:
+    - atk_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - atk_page
+  - note: anthamber
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#d4b06a'
+  opaque: true
+  cap: cylinder
+  cap_colour: '#c9a64d'
+  accent: '#c9a64d'
+  label: plate
+  label_size: large
+  label_colour: '#2e9d86'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: Midnight Scented Dream - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/midnight-scented-dream
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- Notes are grouped under three accords, not layers, so they are unlayered.

@@ -1,0 +1,104 @@
+id: eris-parfums-mothers-milk-extrait-de-parfum
+house: eris-parfums
+name: Mother's Milk
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - eris_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Damascena Rose Oil
+    status: verified
+    sources:
+    - eris_page
+  - note: milk
+    display: Milk accord
+    status: verified
+    sources:
+    - eris_page
+  - note: suede
+    display: Suede accord
+    status: verified
+    sources:
+    - eris_page
+  - note: iris
+    display: Orris butter
+    status: verified
+    sources:
+    - eris_page
+  - note: vanilla
+    status: verified
+    sources:
+    - eris_page
+  - note: cocoa
+    display: Cacao
+    status: verified
+    sources:
+    - eris_page
+  - note: musk
+    display: Musk accord
+    status: verified
+    sources:
+    - eris_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - eris_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - cosy
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#eef0f2'
+  opaque: false
+  juice: '#f0cfd0'
+  cap: block
+  cap_colour: '#141414'
+  label: band
+  label_size: large
+  label_colour: '#141414'
+  source: eris_page
+image:
+  status: placeholder
+sources:
+  eris_page:
+    kind: official
+    title: Mother's Milk Extrait de Parfum | Official ERIS Parfums (erisparfums.com)
+    url: https://erisparfums.com/products/mothers-milk
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the product page on erisparfums.com (the house shop). Launch year is not stated on the page and was not searched.
+- The page gives one list of notes with no top/heart/base labels, so the notes are unlayered.
+- The page lists these as COMPOSITION (not labelled fragrance notes) and does not name the perfumer, so perfumer is not_verified. Page title and spec line say "Extrait de Parfum", 20%.
+- Bottle drawn from the product photo (clear rectangular flask, black block cap, black band label, pale pink juice).

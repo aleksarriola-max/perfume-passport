@@ -1,0 +1,130 @@
+id: tiziana-terenzi-bianco-puro-extrait-de-parfum
+house: tiziana-terenzi
+name: Bianco Puro
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - tt_page
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - tt_page
+  - note: lemon
+    display: Lemon of Sorrento
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: saffron
+    status: verified
+    sources:
+    - tt_page
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - tt_page
+  - note: mango
+    status: verified
+    sources:
+    - tt_page
+  - note: lavender
+    status: verified
+    sources:
+    - tt_page
+  - note: caramel
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - tt_page
+  - note: vetiver
+    status: verified
+    sources:
+    - tt_page
+  - note: myrrh
+    status: verified
+    sources:
+    - tt_page
+  - note: musk
+    status: verified
+    sources:
+    - tt_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - tt_page
+  - note: vanilla
+    display: Vanilla Bean
+    status: verified
+    sources:
+    - tt_page
+  - note: oud
+    display: Cambodian Oud
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Bianco Puro - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/bianco-puro
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Bianco Puro on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes,
+  so layers are published. House collection: Luna. House fragrance family label: Aromatic. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f4f2ee"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d8bf90"
+  accent: "#d8bf90"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e8c890"
+  source: "tt_page"

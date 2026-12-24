@@ -1,0 +1,81 @@
+id: al-wataniah-durrat-al-aroos-edp
+house: al-wataniah
+name: Durrat Al Aroos
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+  - note: nagarmotha
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: cardamom
+    status: verified
+    sources:
+    - aw_page
+  - note: saffron
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - aw_page
+  - note: guaiac wood
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Durrat Al Aroos - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/durrat-al-aroos
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).

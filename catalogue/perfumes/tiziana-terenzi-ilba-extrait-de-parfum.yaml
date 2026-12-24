@@ -1,0 +1,125 @@
+id: tiziana-terenzi-ilba-extrait-de-parfum
+house: tiziana-terenzi
+name: Ilba
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry blossom
+    display: Japanese Cherry Blossom
+    status: verified
+    sources:
+    - tt_page
+  - note: apricot blossom
+    display: Tuscan Apricot Blossom
+    status: verified
+    sources:
+    - tt_page
+  - note: jasmine
+    display: Indian Jasmine Sambac
+    status: verified
+    sources:
+    - tt_page
+  - note: lavender
+    display: Lavander
+    status: verified
+    sources:
+    - tt_page
+  - note: juniper
+    display: Juniper Leaves from Elba Island
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: peach blossom
+    display: Tuscan Peach Blossom
+    status: verified
+    sources:
+    - tt_page
+  - note: cherry
+    display: Romagna Red Cherry
+    status: verified
+    sources:
+    - tt_page
+  - note: magnolia
+    display: Elba Magnolia
+    status: verified
+    sources:
+    - tt_page
+  - note: musk
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - tt_page
+  - note: birch
+    display: Tuscan Birchwood
+    status: verified
+    sources:
+    - tt_page
+  - note: juniper wood
+    display: Juniper Wood from Elba Island
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Ilba - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/ilba
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Ilba on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes, so
+  layers are published. House collection: Classic. House fragrance family label: Floral. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+- 'House-named terms not stored as notes (abstract, generic or not materials in the vocabulary): Oxygen; Maremma Strawberry Tree; Red Elm.'
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#c9a24a"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  accent: "#d4af37"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "tt_page"

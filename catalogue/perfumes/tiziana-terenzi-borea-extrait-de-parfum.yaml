@@ -1,0 +1,127 @@
+id: tiziana-terenzi-borea-extrait-de-parfum
+house: tiziana-terenzi
+name: Borea
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coconut
+    status: verified
+    sources:
+    - tt_page
+  - note: pear
+    status: verified
+    sources:
+    - tt_page
+  - note: plum
+    status: verified
+    sources:
+    - tt_page
+  - note: almond
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - tt_page
+  - note: rose
+    display: Musk Rose
+    status: verified
+    sources:
+    - tt_page
+  - note: tuberose
+    status: verified
+    sources:
+    - tt_page
+  - note: freesia
+    status: verified
+    sources:
+    - tt_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - tt_page
+  - note: magnolia
+    status: verified
+    sources:
+    - tt_page
+  - note: iris
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - tt_page
+  - note: vanilla
+    status: verified
+    sources:
+    - tt_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - tt_page
+  - note: musk
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Borea - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/borea
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Borea on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes, so
+  layers are published. House collection: Classic. House fragrance family label: Soft Floral. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#c9a24a"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  accent: "#d4af37"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "tt_page"

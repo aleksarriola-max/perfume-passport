@@ -1,0 +1,128 @@
+id: eris-parfums-mx-edp
+house: eris-parfums
+name: Mx.
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eris_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: verified
+  value: Antoine Lie
+  sources:
+  - eris_page
+notes:
+  basis: published
+  top:
+  - note: ginger
+    display: Indian Ginger
+    status: verified
+    sources:
+    - eris_page
+  - note: black pepper
+    display: Madagascar Black Pepper
+    status: verified
+    sources:
+    - eris_page
+  - note: saffron
+    status: verified
+    sources:
+    - eris_page
+  - note: olibanum
+    display: Ethiopian Olibanum
+    status: verified
+    sources:
+    - eris_page
+  heart:
+  - note: sandalwood
+    display: Australian Sandalwood
+    status: verified
+    sources:
+    - eris_page
+  - note: cedar
+    display: Virginian Cedarwood
+    status: verified
+    sources:
+    - eris_page
+  base:
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - eris_page
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - eris_page
+  - note: benzoin
+    display: Laotian Benzoin
+    status: verified
+    sources:
+    - eris_page
+  - note: birch tar
+    display: Russian Birch Tar
+    status: verified
+    sources:
+    - eris_page
+  - note: cocoa
+    display: Venezuelan Cacao
+    status: verified
+    sources:
+    - eris_page
+  - note: castoreum
+    status: verified
+    sources:
+    - eris_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#e8ecd0'
+  opaque: false
+  juice: '#e3e6b4'
+  cap: block
+  cap_colour: '#141414'
+  label: band
+  label_size: large
+  label_colour: '#141414'
+  source: eris_page
+image:
+  status: placeholder
+sources:
+  eris_page:
+    kind: official
+    title: Mx. Eau de Parfum | Official ERIS Parfums (erisparfums.com)
+    url: https://erisparfums.com/products/mx-eau-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the product page on erisparfums.com (the house shop). Launch year is not stated on the page and was not searched.
+- The page labels top, heart and base notes, so layers are published.
+- Perfumer taken from the house perfumer section, which credits Antoine Lie with Mx. and Mxxx.
+- Bottle drawn from the product photo (clear rectangular flask, black block cap, black band label); juice colour as seen in the photo.

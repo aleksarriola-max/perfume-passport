@@ -1,0 +1,107 @@
+id: eris-parfums-ma-bete-edp
+house: eris-parfums
+name: Ma Bête
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eris_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: verified
+  value: Antoine Lie
+  sources:
+  - eris_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: aldehydes
+    status: verified
+    sources:
+    - eris_page
+  - note: neroli
+    display: Tunisian Neroli
+    status: verified
+    sources:
+    - eris_page
+  - note: nutmeg
+    display: Indian Nutmeg
+    status: verified
+    sources:
+    - eris_page
+  - note: cypriol
+    display: Indian Cypriol
+    status: verified
+    sources:
+    - eris_page
+  - note: styrax
+    display: Honduran Styrax
+    status: verified
+    sources:
+    - eris_page
+  - note: jasmine sambac
+    display: Indian Jasmine Sambac
+    status: verified
+    sources:
+    - eris_page
+  - note: cedar
+    display: Virginia Cedarwood
+    status: verified
+    sources:
+    - eris_page
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - eris_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#e8ecd0'
+  opaque: false
+  juice: '#d9a21b'
+  cap: block
+  cap_colour: '#141414'
+  label: band
+  label_size: large
+  label_colour: '#141414'
+  source: eris_page
+image:
+  status: placeholder
+sources:
+  eris_page:
+    kind: official
+    title: Ma Bête Eau de Parfum | Official ERIS Parfums (erisparfums.com)
+    url: https://erisparfums.com/products/ma-bete-eau-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the product page on erisparfums.com (the house shop). Launch year is not stated on the page and was not searched.
+- The page gives one list of notes with no top/heart/base labels, so the notes are unlayered.
+- The page lists three unlabelled lines of notes (read as unlayered, layers not guessed). "Synthetic Animalic Accord" is not a vocabulary note and is left out; Cedarwood read as cedar.
+- Bottle drawn from the product photo (clear rectangular flask, black block cap, black band label); juice colour as seen in the photo.

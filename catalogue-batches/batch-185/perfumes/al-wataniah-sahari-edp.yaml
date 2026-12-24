@@ -1,0 +1,85 @@
+id: al-wataniah-sahari-edp
+house: al-wataniah
+name: Sahari
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: redcurrant
+    status: verified
+    sources:
+    - aw_page
+  - note: bergamot
+    status: verified
+    sources:
+    - aw_page
+  - note: raspberry
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - aw_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+  - note: leather
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Sahari - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/sahari
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).

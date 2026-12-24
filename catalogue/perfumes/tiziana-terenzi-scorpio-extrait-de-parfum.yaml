@@ -1,0 +1,163 @@
+id: tiziana-terenzi-scorpio-extrait-de-parfum
+house: tiziana-terenzi
+name: Scorpio
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Sorrento Lemon
+    status: verified
+    sources:
+    - tt_page
+  - note: lavender
+    display: Garda Lavender
+    status: verified
+    sources:
+    - tt_page
+  - note: wormwood
+    display: Roman Wormwood
+    status: verified
+    sources:
+    - tt_page
+  - note: ginger
+    display: Chinese Ginger
+    status: verified
+    sources:
+    - tt_page
+  - note: apple
+    display: Dolomite Apple
+    status: verified
+    sources:
+    - tt_page
+  - note: blueberry
+    display: Wild Blueberry
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: incense
+    display: Oman Incense
+    status: verified
+    sources:
+    - tt_page
+  - note: rosemary
+    display: Mediterranean Rosemary
+    status: verified
+    sources:
+    - tt_page
+  - note: cypriol
+    display: Ceylon Cypriol
+    status: verified
+    sources:
+    - tt_page
+  - note: cedar
+    display: Smoked Cuban Cedar
+    status: verified
+    sources:
+    - tt_page
+  - note: guaiac wood
+    display: Brazilian Guaiac Wood
+    status: verified
+    sources:
+    - tt_page
+  - note: cumin
+    display: Syrian Cumin
+    status: verified
+    sources:
+    - tt_page
+  - note: violet
+    display: Italian Violet
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: sandalwood
+    display: Australian Sandalwood
+    status: verified
+    sources:
+    - tt_page
+  - note: oud
+    display: Laotian Agarwood
+    status: verified
+    sources:
+    - tt_page
+  - note: birch
+    display: Romagna Birch
+    status: verified
+    sources:
+    - tt_page
+  - note: vanilla
+    display: Tahitian Vanilla
+    status: verified
+    sources:
+    - tt_page
+  - note: heliotrope
+    display: Peruvian Heliotrope
+    status: verified
+    sources:
+    - tt_page
+  - note: ambergris
+    status: verified
+    sources:
+    - tt_page
+  - note: musk
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Scorpio - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/scorpio
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Scorpio on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes,
+  so layers are published. House collection: Luna. House fragrance family label: Aromatic. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f4f1ea"
+  opaque: true
+  cap: "tall-cylinder"
+  cap_colour: "#d9c08a"
+  accent: "#d9c08a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f0e8d8"
+  source: "tt_page"

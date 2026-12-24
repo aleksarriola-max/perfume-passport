@@ -1,0 +1,118 @@
+id: atkinsons-born-for-eternity-parfum-intense
+house: atkinsons
+name: Born for Eternity
+live: true
+concentration:
+  value: Parfum Intense
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    display: Somalia Orpur Incense Essence
+    status: verified
+    sources:
+    - atk_page
+  - note: coriander
+    display: Orpur Coriander Seed Essence
+    status: verified
+    sources:
+    - atk_page
+  - note: saffron
+    status: verified
+    sources:
+    - atk_page
+  - note: geranium
+    display: Geranium Essence Egypte Orpur
+    status: verified
+    sources:
+    - atk_page
+  - note: cardamom
+    display: Cardamom Essence India Orpur
+    status: verified
+    sources:
+    - atk_page
+  - note: pink pepper
+    display: Baies Roses Orpur
+    status: verified
+    sources:
+    - atk_page
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - atk_page
+  - note: praline
+    status: verified
+    sources:
+    - atk_page
+  - note: akigalawood
+    status: verified
+    sources:
+    - atk_page
+  - note: ambermax
+    status: verified
+    sources:
+    - atk_page
+  - note: javanol
+    status: verified
+    sources:
+    - atk_page
+  - note: leather
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#2a4ba8'
+  opaque: true
+  cap: cylinder
+  cap_colour: '#c9a64d'
+  accent: '#c9a64d'
+  label: plate
+  label_size: large
+  label_colour: '#d8b878'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: Born for Eternity - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/born-for-eternity
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- The page groups the notes under three accords (Power, Absolute Luxury, Unforgettable), not top/heart/base, so the notes are unlayered.
+- '"Baies Roses" is read as pink pepper (pink berries).'

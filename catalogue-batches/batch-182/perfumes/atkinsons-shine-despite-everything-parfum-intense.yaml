@@ -1,0 +1,109 @@
+id: atkinsons-shine-despite-everything-parfum-intense
+house: atkinsons
+name: Shine Despite Everything
+live: true
+concentration:
+  value: Parfum Intense
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    display: Somalia Orpur Incense
+    status: verified
+    sources:
+    - atk_page
+  - note: turmeric
+    display: Turmeric Seeds
+    status: verified
+    sources:
+    - atk_page
+  - note: pimento
+    display: Pimento Berry Essence
+    status: verified
+    sources:
+    - atk_page
+  - note: iris
+    display: Orris Germanica Orpur
+    status: verified
+    sources:
+    - atk_page
+  - note: caramel
+    status: verified
+    sources:
+    - atk_page
+  - note: ambrofix
+    status: verified
+    sources:
+    - atk_page
+  - note: rosyfolia
+    status: verified
+    sources:
+    - atk_page
+  - note: coumarin
+    status: verified
+    sources:
+    - atk_page
+  - note: vanilla
+    display: Vanilla Madagascar Orpur
+    status: verified
+    sources:
+    - atk_page
+  - note: akigalawood
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#ece0c4'
+  opaque: true
+  cap: cylinder
+  cap_colour: '#d8bf8f'
+  accent: '#d8bf8f'
+  label: plate
+  label_size: large
+  label_colour: '#1b1b1d'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: Shine Despite Everything - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/shine-despite-everything
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- Notes are grouped under three accords (Flamboyant, Avant-gardist, Charismatic), not layers, so they are unlayered.
+- '"Cumarine Pure" is read as coumarin.'

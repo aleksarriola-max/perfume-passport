@@ -1,0 +1,121 @@
+id: tiziana-terenzi-poggia-extrait-de-parfum
+house: tiziana-terenzi
+name: Poggia
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot of Calabria
+    status: verified
+    sources:
+    - tt_page
+  - note: lemon
+    display: Lemon of Sorrento
+    status: verified
+    sources:
+    - tt_page
+  - note: orange
+    display: Bloody Orange of Siracusa
+    status: verified
+    sources:
+    - tt_page
+  - note: peach
+    display: Yellow Peach
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: rosemary
+    status: verified
+    sources:
+    - tt_page
+  - note: ylang-ylang
+    display: Polynesian Ylang-Ylang
+    status: verified
+    sources:
+    - tt_page
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - tt_page
+  - note: apple
+    display: Green Apple
+    status: verified
+    sources:
+    - tt_page
+  - note: passion fruit
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - tt_page
+  - note: vanilla
+    display: Vanilla Madagascar
+    status: verified
+    sources:
+    - tt_page
+  - note: ambergris
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Poggia - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/poggia
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Poggia on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes,
+  so layers are published. House collection: Sea Stars. House fragrance family label: Soft Oriental. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#e8806a"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d8b050"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8806a"
+  source: "tt_page"

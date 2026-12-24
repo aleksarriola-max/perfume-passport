@@ -1,0 +1,138 @@
+id: tiziana-terenzi-pisces-extrait-de-parfum
+house: tiziana-terenzi
+name: Pisces
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - tt_page
+  - note: davana
+    display: Indian Davana
+    status: verified
+    sources:
+    - tt_page
+  - note: saffron
+    display: Iranian Saffron
+    status: verified
+    sources:
+    - tt_page
+  - note: lemon
+    display: Sorrento Lemon
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: coumarin
+    display: Ceylon Coumarin
+    status: verified
+    sources:
+    - tt_page
+  - note: lavender
+    display: Garda Lavender
+    status: verified
+    sources:
+    - tt_page
+  - note: cypriol
+    display: Indian Cypriol
+    status: verified
+    sources:
+    - tt_page
+  - note: patchouli
+    display: Singapore Patchouli
+    status: verified
+    sources:
+    - tt_page
+  - note: leather
+    display: Italian Leather
+    status: verified
+    sources:
+    - tt_page
+  - note: ambergris
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - tt_page
+  - note: musk
+    status: verified
+    sources:
+    - tt_page
+  - note: thyme
+    display: Mediterranean Thyme
+    status: verified
+    sources:
+    - tt_page
+  - note: sandalwood
+    display: Australian Sandalwood
+    status: verified
+    sources:
+    - tt_page
+  - note: vanilla
+    display: Madagascan Vanilla
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Pisces - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/pisces
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Pisces on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes,
+  so layers are published. House collection: Luna. House fragrance family label: Water. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f4f2ee"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#dcc48e"
+  accent: "#dcc48e"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f2e8c0"
+  source: "tt_page"

@@ -1,0 +1,103 @@
+id: al-wataniah-al-daiem-elixir-edp
+house: al-wataniah
+name: Al Daiem Elixir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - aw_page
+  - note: plum
+    status: verified
+    sources:
+    - aw_page
+  - note: watermelon
+    status: verified
+    sources:
+    - aw_page
+  - note: coconut
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: amber
+    status: verified
+    sources:
+    - aw_page
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - aw_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - aw_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Al Daiem Elixir - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/al-daiem-elixir
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+- Listed on alwataniah.com but shown as Sold out when the collection was read on 2026-12-23.

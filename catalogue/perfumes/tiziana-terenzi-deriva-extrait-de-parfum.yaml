@@ -1,0 +1,140 @@
+id: tiziana-terenzi-deriva-extrait-de-parfum
+house: tiziana-terenzi
+name: Deriva
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Reggio Calabrian Bergamot
+    status: verified
+    sources:
+    - tt_page
+  - note: lemon
+    display: Sorrento Lemon
+    status: verified
+    sources:
+    - tt_page
+  - note: lavender
+    display: Bulgarian Lavender
+    status: verified
+    sources:
+    - tt_page
+  - note: cardamom
+    display: Cardamom from Zanzibar
+    status: verified
+    sources:
+    - tt_page
+  - note: pineapple
+    display: Brazilian Pineapple
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: geranium
+    display: Egyptian Geranium
+    status: verified
+    sources:
+    - tt_page
+  - note: gardenia
+    display: Italian Gardenia
+    status: verified
+    sources:
+    - tt_page
+  - note: pepper
+    display: Peruvian Pink Pepper
+    status: verified
+    sources:
+    - tt_page
+  - note: patchouli
+    display: Singapore Patchouli
+    status: verified
+    sources:
+    - tt_page
+  - note: raspberry
+    display: Russian Raspberry
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: tobacco
+    display: Virginia Tobacco Leaves
+    status: verified
+    sources:
+    - tt_page
+  - note: vanilla
+    display: Madagascar Vanilla Bean
+    status: verified
+    sources:
+    - tt_page
+  - note: tonka bean
+    display: Colombian Tonka Bean
+    status: verified
+    sources:
+    - tt_page
+  - note: sandalwood
+    display: Australian Sandalwood
+    status: verified
+    sources:
+    - tt_page
+  - note: rosewood
+    display: Italian Rosewood
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Deriva - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/deriva
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Deriva on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes,
+  so layers are published. House collection: Sea Stars. House fragrance family label: Oriental. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#e8806a"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d8b050"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8806a"
+  source: "tt_page"

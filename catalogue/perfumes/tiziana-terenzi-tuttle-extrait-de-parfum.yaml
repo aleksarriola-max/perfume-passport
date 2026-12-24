@@ -1,0 +1,131 @@
+id: tiziana-terenzi-tuttle-extrait-de-parfum
+house: tiziana-terenzi
+name: Tuttle
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    display: Sicilian Grapefruit
+    status: verified
+    sources:
+    - tt_page
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - tt_page
+  - note: peach
+    display: Romagna Peach
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - tt_page
+  - note: iris
+    status: verified
+    sources:
+    - tt_page
+  - note: magnolia
+    status: verified
+    sources:
+    - tt_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - tt_page
+  - note: jasmine
+    display: Royal Jasmine
+    status: verified
+    sources:
+    - tt_page
+  - note: ambergris
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: patchouli
+    display: Red Patchouli
+    status: verified
+    sources:
+    - tt_page
+  - note: sandalwood
+    display: Indian Sandalwood
+    status: verified
+    sources:
+    - tt_page
+  - note: cedar
+    display: Cuban Cedarwood
+    status: verified
+    sources:
+    - tt_page
+  - note: birch
+    display: Italian Birchwood
+    status: verified
+    sources:
+    - tt_page
+  - note: vetiver
+    display: Haitian Vetyver
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Tuttle - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/tuttle
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Tuttle on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes,
+  so layers are published. House collection: Comet. House fragrance family label: Fruity. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#d89aa4"
+  juice: "#8a1028"
+  cap: "sphere"
+  cap_colour: "#d8b040"
+  accent: "#d8b040"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e8d080"
+  source: "tt_page"

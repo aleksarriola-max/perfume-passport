@@ -1,0 +1,112 @@
+id: tiziana-terenzi-ursa-extrait-de-parfum
+house: tiziana-terenzi
+name: Ursa
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: nutmeg
+    status: verified
+    sources:
+    - tt_page
+  - note: elemi
+    status: verified
+    sources:
+    - tt_page
+  - note: rum
+    display: Rhum
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - tt_page
+  - note: olibanum
+    status: verified
+    sources:
+    - tt_page
+  - note: incense
+    status: verified
+    sources:
+    - tt_page
+  - note: tobacco
+    status: verified
+    sources:
+    - tt_page
+  - note: vetiver
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - tt_page
+  - note: leather
+    status: verified
+    sources:
+    - tt_page
+  - note: oud
+    display: Oud Buaya
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Ursa - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/ursa
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Ursa on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes, so
+  layers are published. House collection: Luna. House fragrance family label: Woods. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+- 'House-named terms not stored as notes (abstract, generic or not materials in the vocabulary): Dried Fruits.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2f0ea"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d8c08a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#f0e2c4"
+  source: "tt_page"

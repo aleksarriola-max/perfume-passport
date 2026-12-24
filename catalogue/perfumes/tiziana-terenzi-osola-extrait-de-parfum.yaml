@@ -1,0 +1,134 @@
+id: tiziana-terenzi-osola-extrait-de-parfum
+house: tiziana-terenzi
+name: Osola
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tea
+    display: Green Tea from Verbano
+    status: verified
+    sources:
+    - tt_page
+  - note: petitgrain
+    display: Brazilian Petitgrain
+    status: verified
+    sources:
+    - tt_page
+  - note: mandarin
+    display: Mandarin from Lake Maggiore
+    status: verified
+    sources:
+    - tt_page
+  - note: lemon
+    display: Sorrento Lemon
+    status: verified
+    sources:
+    - tt_page
+  - note: coconut
+    display: Brazilian Coconut
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: ylang-ylang
+    display: Thai Ylang Ylang
+    status: verified
+    sources:
+    - tt_page
+  - note: tuberose
+    display: Mexican Tuberose
+    status: verified
+    sources:
+    - tt_page
+  - note: orange blossom
+    display: Orange Blossom from Lake Maggiore
+    status: verified
+    sources:
+    - tt_page
+  - note: cedar
+    display: Cedarwood from Lake Trasimeno
+    status: verified
+    sources:
+    - tt_page
+  - note: almond
+    display: Sicilian Almond
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: vanilla
+    display: Madagascar Vanilla Bourbon
+    status: verified
+    sources:
+    - tt_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - tt_page
+  - note: oak
+    display: Oak Wood from Piedmont
+    status: verified
+    sources:
+    - tt_page
+  - note: ambergris
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Osola - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/osola
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Osola on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes, so
+  layers are published. House collection: Classic. House fragrance family label: Green. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#1a1a1a"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1a1a1a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8c090"
+  source: "tt_page"

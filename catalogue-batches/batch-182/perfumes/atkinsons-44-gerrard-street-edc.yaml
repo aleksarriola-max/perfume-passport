@@ -1,0 +1,103 @@
+id: atkinsons-44-gerrard-street-edc
+house: atkinsons
+name: 44 Gerrard Street
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: eucalyptus
+    status: verified
+    sources:
+    - atk_page
+  - note: lemon
+    status: verified
+    sources:
+    - atk_page
+  - note: ginger
+    status: verified
+    sources:
+    - atk_page
+  heart:
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - atk_page
+  - note: rose
+    status: verified
+    sources:
+    - atk_page
+  - note: orchid
+    status: verified
+    sources:
+    - atk_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - atk_page
+  - note: cashmere wood
+    status: verified
+    sources:
+    - atk_page
+  - note: musk
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#f0642a'
+  opaque: true
+  cap: cylinder
+  cap_colour: '#1b1b1d'
+  accent: '#1b1b1d'
+  label: plate
+  label_size: large
+  label_colour: '#1b1b1d'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: 44 Gerrard Street - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/44-gerrard-street
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- The house labels top, heart and base notes. The page names the family "Woody-spicy".

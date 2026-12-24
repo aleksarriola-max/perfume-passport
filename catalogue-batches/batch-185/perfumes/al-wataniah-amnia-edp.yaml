@@ -1,0 +1,82 @@
+id: al-wataniah-amnia-edp
+house: al-wataniah
+name: Amnia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: almond
+    status: verified
+    sources:
+    - aw_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - aw_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Amnia - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/amnia
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).

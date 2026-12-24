@@ -1,0 +1,105 @@
+id: tiziana-terenzi-cubia-extrait-de-parfum
+house: tiziana-terenzi
+name: Cubia
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - tt_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Lemon of Sorrento
+    status: verified
+    sources:
+    - tt_page
+  - note: bergamot
+    display: Bergamot of Calabria
+    status: verified
+    sources:
+    - tt_page
+  - note: orange
+    display: Brazilian Orange
+    status: verified
+    sources:
+    - tt_page
+  heart:
+  - note: peach
+    display: White Peach
+    status: verified
+    sources:
+    - tt_page
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - tt_page
+  base:
+  - note: cedar
+    display: Cedar Atlas
+    status: verified
+    sources:
+    - tt_page
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - tt_page
+  - note: sandalwood
+    display: Indian Sandalwood
+    status: verified
+    sources:
+    - tt_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  tt_page:
+    kind: official
+    title: Cubia - Tiziana Terenzi (terenziboutique.us)
+    url: https://terenziboutique.us/products/cubia
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Cubia on terenziboutique.us (the shop linked as Shop from tizianaterenzi.com). The page labels top, heart and base notes, so
+  layers are published. House collection: Sea Stars. House fragrance family label: Fruity. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
+- Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#2ab8b0"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d8b050"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#2e9ab4"
+  source: "tt_page"
