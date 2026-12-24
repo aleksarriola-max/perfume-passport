@@ -1,0 +1,111 @@
+id: ahmed-al-maghribi-nehayah-concentrated-oil
+house: ahmed-al-maghribi
+name: Nehayah
+live: true
+concentration:
+  value: Concentrated Oil
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    status: verified
+    sources:
+    - aam_page
+  - note: coconut
+    status: verified
+    sources:
+    - aam_page
+  - note: tangerine
+    status: verified
+    sources:
+    - aam_page
+  - note: pineapple
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: myrrh
+    status: verified
+    sources:
+    - aam_page
+  - note: immortelle
+    display: Helicrysum
+    status: verified
+    sources:
+    - aam_page
+  - note: cashmere wood
+    status: verified
+    sources:
+    - aam_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - aam_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aam_page
+  - note: caramel
+    status: verified
+    sources:
+    - aam_page
+  - note: dry woods
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: sculpted
+  shoulders: rounded
+  glass: '#d9b97a'
+  opaque: true
+  cap: sculpted
+  cap_colour: '#d9b97a'
+  label: none
+  label_size: small
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: Nehayah - Ahmed Al Maghribi (ae.ahmedalmaghribi.com)
+    url: https://ae.ahmedalmaghribi.com/en/shop/concentrated-parfum/concentrated-oil/nehayah
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the page's own Fragrance Type label ("Concentrated Oil", D-026). Notes come from the page's Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified.
+- Page wording kept as display variants where it differs from the note id (e.g. Helicrysum).

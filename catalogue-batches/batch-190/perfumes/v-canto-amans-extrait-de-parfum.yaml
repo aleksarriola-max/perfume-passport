@@ -1,0 +1,111 @@
+id: v-canto-amans-extrait-de-parfum
+house: v-canto
+name: Amans
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - vc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - vc_page
+  - note: lemon
+    status: verified
+    sources:
+    - vc_page
+  - note: cardamom
+    status: verified
+    sources:
+    - vc_page
+  - note: grapefruit
+    display: Pink Grapefruit
+    status: verified
+    sources:
+    - vc_page
+  heart:
+  - note: rosemary
+    status: verified
+    sources:
+    - vc_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - vc_page
+  - note: geranium
+    status: verified
+    sources:
+    - vc_page
+  base:
+  - note: rosewood
+    status: verified
+    sources:
+    - vc_page
+  - note: patchouli
+    status: verified
+    sources:
+    - vc_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - vc_page
+  - note: musk
+    status: verified
+    sources:
+    - vc_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: pyramid
+  shoulders: rounded
+  glass: '#1f2a5c'
+  opaque: true
+  cap: flared
+  cap_colour: '#c4c7cc'
+  label: plate
+  label_size: small
+  label_colour: '#b9bcc4'
+  source: vc_page
+image:
+  status: placeholder
+sources:
+  vc_page:
+    kind: official
+    title: Amans - V Canto (terenziboutique.us)
+    url: https://terenziboutique.us/products/amans
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Amans on terenziboutique.us, the official shop where V Canto is sold as its own vendor line (the page header reads V Canto,
+  collection Blue). The page labels top, heart and base notes, so layers are published. House fragrance family label: Soft Floral. Launch year and perfumer are not stated on the page, so both are not_verified.
+  No separate V Canto site was found; the shop''s V Canto pages link nowhere else.'
+- 'Bottle block from the official product photo: opaque coloured body with a metal cap and a round plate label; shape terms are approximate.'
+- 'House-named terms not stored as notes: Land Breeze (not a material).'

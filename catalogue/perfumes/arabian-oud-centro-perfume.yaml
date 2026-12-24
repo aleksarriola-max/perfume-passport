@@ -64,3 +64,15 @@ review_notes:
 - 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#e6e6e6"
+  opaque: true
+  cap: "flared"
+  cap_colour: "#c8ccd0"
+  accent: "#c8ccd0"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#b8bcc4"
+  source: "ao_page"

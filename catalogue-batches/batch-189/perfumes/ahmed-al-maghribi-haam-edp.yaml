@@ -1,0 +1,67 @@
+id: ahmed-al-maghribi-haam-edp
+house: ahmed-al-maghribi
+name: Haam
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - aam_page
+  - note: amber
+    status: verified
+    sources:
+    - aam_page
+  - note: ambergris
+    status: verified
+    sources:
+    - aam_page
+  - note: cashmere wood
+    display: Cashmere Wood
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: Haam - Ahmed Al Maghribi (ae.ahmedalmaghribi.com)
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/haam
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
+- 'LAYERS: page pyramid is top Floral, Citrus; heart Musk, Amber; base Woody (Ambergris, Cashmere Wood). Floral, Citrus and Woody are generic and dropped; only 4 specific notes remain, so under D-011 they are stored unlayered.'

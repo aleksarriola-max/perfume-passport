@@ -1,0 +1,125 @@
+id: v-canto-arsenico-extrait-de-parfum
+house: v-canto
+name: Arsenico
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - vc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - vc_page
+  - note: red currant
+    status: verified
+    sources:
+    - vc_page
+  - note: apple
+    status: verified
+    sources:
+    - vc_page
+  - note: pineapple
+    status: verified
+    sources:
+    - vc_page
+  heart:
+  - note: patchouli
+    display: Red Patchouly
+    status: verified
+    sources:
+    - vc_page
+  - note: birch
+    status: verified
+    sources:
+    - vc_page
+  - note: jasmine
+    status: verified
+    sources:
+    - vc_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - vc_page
+  - note: benzoin
+    status: verified
+    sources:
+    - vc_page
+  - note: cedar
+    status: verified
+    sources:
+    - vc_page
+  - note: davana
+    display: Davana (Artemisia)
+    status: verified
+    sources:
+    - vc_page
+  base:
+  - note: grey amber
+    display: Amber Grey
+    status: verified
+    sources:
+    - vc_page
+  - note: moss
+    status: verified
+    sources:
+    - vc_page
+  - note: musk
+    status: verified
+    sources:
+    - vc_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: pyramid
+  shoulders: rounded
+  glass: '#12413d'
+  opaque: true
+  cap: flared
+  cap_colour: '#c9a96a'
+  label: plate
+  label_size: small
+  label_colour: '#c9a96a'
+  source: vc_page
+image:
+  status: placeholder
+sources:
+  vc_page:
+    kind: official
+    title: Arsenico - V Canto (terenziboutique.us)
+    url: https://terenziboutique.us/products/arsenico
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Arsenico on terenziboutique.us, the official shop where V Canto is sold as its own vendor line (the page header reads V Canto,
+  collection Green). The page labels top, heart and base notes, so layers are published. House fragrance family label: Citrus. Launch year and perfumer are not stated on the page, so both are not_verified.
+  No separate V Canto site was found; the shop''s V Canto pages link nowhere else.'
+- 'Bottle block from the official product photo: opaque coloured body with a metal cap and a round plate label; shape terms are approximate.'

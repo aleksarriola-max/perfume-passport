@@ -1,0 +1,141 @@
+id: ahmed-al-maghribi-nihlah-edp
+house: ahmed-al-maghribi
+name: Nihlah
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - aam_page
+  - note: blackcurrant
+    display: Black currant
+    status: verified
+    sources:
+    - aam_page
+  - note: lemon
+    status: verified
+    sources:
+    - aam_page
+  - note: saffron
+    status: verified
+    sources:
+    - aam_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - aam_page
+  - note: ginger
+    status: verified
+    sources:
+    - aam_page
+  - note: raspberry
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: leather
+    status: verified
+    sources:
+    - aam_page
+  - note: oak
+    display: Oakwood
+    status: verified
+    sources:
+    - aam_page
+  - note: rose
+    display: Rose Damascena
+    status: verified
+    sources:
+    - aam_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aam_page
+  - note: cashmeran
+    status: verified
+    sources:
+    - aam_page
+  - note: caramel
+    status: verified
+    sources:
+    - aam_page
+  - note: plum
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - aam_page
+  - note: papyrus
+    status: verified
+    sources:
+    - aam_page
+  - note: vetiver
+    status: verified
+    sources:
+    - aam_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - aam_page
+  - note: incense
+    status: verified
+    sources:
+    - aam_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - aam_page
+  - note: talc
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: Nihlah - Ahmed Al Maghribi (ae.ahmedalmaghribi.com)
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/nihlah
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
+- 'The page text repeats part of the base list in a garbled way (IncenOud..., Talcse); the clean list Oud, Papyrus, Vetiver, White Musk, Incense, Cedarwood, Talc is used.'

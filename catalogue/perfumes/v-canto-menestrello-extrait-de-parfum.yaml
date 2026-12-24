@@ -1,0 +1,132 @@
+id: v-canto-menestrello-extrait-de-parfum
+house: v-canto
+name: Menestrello
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - vc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ambergris
+    status: verified
+    sources:
+    - vc_page
+  - note: ambrette
+    display: Australian Ambrette Seeds
+    status: verified
+    sources:
+    - vc_page
+  - note: elemi
+    display: Elemi from the Philippines
+    status: verified
+    sources:
+    - vc_page
+  - note: cranberry
+    status: verified
+    sources:
+    - vc_page
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - vc_page
+  heart:
+  - note: lavender
+    display: Garda Lavender
+    status: verified
+    sources:
+    - vc_page
+  - note: cypriol
+    display: Indian Cypriol
+    status: verified
+    sources:
+    - vc_page
+  - note: benzoin
+    display: Benzoin Resinoid
+    status: verified
+    sources:
+    - vc_page
+  - note: oud
+    display: Cambodian Oudh
+    status: verified
+    sources:
+    - vc_page
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - vc_page
+  - note: musk
+    status: verified
+    sources:
+    - vc_page
+  - note: patchouli
+    display: Indian Red Patchouli
+    status: verified
+    sources:
+    - vc_page
+  - note: cedar
+    display: Lebanese Cedar Wood
+    status: verified
+    sources:
+    - vc_page
+  - note: maple wood
+    display: Newfoundland Red Maple
+    status: verified
+    sources:
+    - vc_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: pyramid
+  shoulders: rounded
+  glass: '#8fd1a8'
+  opaque: true
+  cap: flared
+  cap_colour: '#c9a96a'
+  label: plate
+  label_size: small
+  label_colour: '#c9a96a'
+  source: vc_page
+image:
+  status: placeholder
+sources:
+  vc_page:
+    kind: official
+    title: Menestrello - V Canto (terenziboutique.us)
+    url: https://terenziboutique.us/products/menestrello
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Menestrello on terenziboutique.us, the official shop where V Canto is sold as its own vendor line (the page header reads V
+  Canto, collection Souls of the Castle). The page labels top, heart and base notes, so layers are published. House fragrance family label: Oriental. Launch year and perfumer are not stated on the page,
+  so both are not_verified. No separate V Canto site was found; the shop''s V Canto pages link nowhere else.'
+- 'Bottle block from the official product photo: opaque coloured body with a metal cap and a round plate label; shape terms are approximate.'

@@ -1,0 +1,123 @@
+id: zoologist-tiger-extrait-de-parfum
+house: zoologist
+name: "Tiger"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - zp_tiger
+    - zp_faq
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Cristiano Canali"
+  status: verified
+  sources:
+    - zp_tiger
+notes:
+  basis: published
+  top:
+  - note: "kumquat"
+    display: "Kumquat"
+    status: verified
+    sources:
+      - zp_tiger
+  - note: "cardamom"
+    display: "Cardamom"
+    status: verified
+    sources:
+      - zp_tiger
+  - note: "saffron"
+    display: "Saffron"
+    status: verified
+    sources:
+      - zp_tiger
+  heart:
+  - note: "jasmine sambac"
+    display: "Sambac Jasmine"
+    status: verified
+    sources:
+      - zp_tiger
+  - note: "incense"
+    display: "Incense"
+    status: verified
+    sources:
+      - zp_tiger
+  - note: "carrot seed"
+    display: "Carrot Seeds"
+    status: verified
+    sources:
+      - zp_tiger
+  - note: "suede"
+    display: "Suede"
+    status: verified
+    sources:
+      - zp_tiger
+  base:
+  - note: "vetiver"
+    display: "Vetiver"
+    status: verified
+    sources:
+      - zp_tiger
+  - note: "ebony"
+    display: "Ebony Wood"
+    status: verified
+    sources:
+      - zp_tiger
+  - note: "papyrus"
+    display: "Papyrus"
+    status: verified
+    sources:
+      - zp_tiger
+  - note: "ambrette"
+    display: "Ambrette Seeds"
+    status: verified
+    sources:
+      - zp_tiger
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value: ["autumn", "winter"]
+  status: editorial
+occasions:
+  value: ["night", "date"]
+  status: editorial
+tags:
+  value: ["warm", "bold", "elegant"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_tiger:
+    kind: official
+    title: "Zoologist Tiger Deluxe Bottle - Zoologist"
+    url: https://www.zoologistperfumes.com/products/zoologist-tiger-deluxe-bottle
+    accessed: '2026-12-23'
+  zp_faq:
+    kind: official
+    title: "Frequently Asked Questions - Zoologist"
+    url: https://www.zoologistperfumes.com/pages/faq
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The product page gives only a percentage (Concentration: 20%). Under D-026 (Aleks, 2026-12-23) a Zoologist product stated at 20% or more is stored as Extrait de Parfum; the FAQ (Are there two different versions of your perfumes?) treats the 20% line as the Extrait line."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#ece6a8"
+  cap: "tall-cylinder"
+  cap_colour: "#d4b45a"
+  accent: "#d4b45a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f6f6f2"
+  source: "zp_tiger"

@@ -1,0 +1,81 @@
+id: ahmed-al-maghribi-shaikhat-concentrated-oil
+house: ahmed-al-maghribi
+name: Shaikhat
+live: true
+concentration:
+  value: Concentrated Oil
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    status: verified
+    sources:
+    - aam_page
+  - note: aldehydes
+    display: Aldehydic
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: lily
+    status: verified
+    sources:
+    - aam_page
+  - note: rose
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - aam_page
+  - note: amber
+    status: verified
+    sources:
+    - aam_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: Shaikhat - Ahmed Al Maghribi (ae.ahmedalmaghribi.com)
+    url: https://ae.ahmedalmaghribi.com/en/shop/concentrated-parfum/concentrated-oil/shaikhat
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the page''s own Fragrance Type label ("Concentrated Oil", D-026). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
+- 'Dropped as generic: Citrus (top), White Flowers (heart), Woody (base). Page lists this oil with a Spray/Atomizer dispenser.'

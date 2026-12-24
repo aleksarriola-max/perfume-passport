@@ -71,3 +71,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#e8ecef"
+  cap: "sculpted"
+  cap_colour: "#b8bcc4"
+  accent: "#b8bcc4"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a2a5a"
+  source: "ao_page"

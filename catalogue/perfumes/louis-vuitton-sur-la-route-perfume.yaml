@@ -70,3 +70,15 @@ review_notes:
 - 'Concentration ''Perfume'' under D-017: the house sells it as a perfume and the page gives no other label.'
 - 'Draft: only 3 house-named notes, so it cannot ship live.'
 - The house also mentions a 'grassy green accent' without naming a material; not recorded.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#eef2ea"
+  juice: "#d4dca0"
+  cap: "cylinder"
+  cap_colour: "#1a1a1a"
+  accent: "#c8ccd0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#4a4a4a"
+  source: "lv_page"

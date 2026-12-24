@@ -1,0 +1,119 @@
+id: zoologist-elephant-extrait-de-parfum
+house: zoologist
+name: "Elephant"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - zp_elephant
+    - zp_faq
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Chris Bartlett"
+  status: verified
+  sources:
+    - zp_elephant
+notes:
+  basis: published
+  top:
+  - note: "tea"
+    display: "Darjeeling Tea"
+    status: verified
+    sources:
+      - zp_elephant
+  - note: "magnolia"
+    display: "Magnolia"
+    status: verified
+    sources:
+      - zp_elephant
+  heart:
+  - note: "cocoa"
+    display: "Cocoa"
+    status: verified
+    sources:
+      - zp_elephant
+  - note: "coconut"
+    display: "Coconut Milk"
+    status: verified
+    sources:
+      - zp_elephant
+  - note: "incense"
+    display: "Incense"
+    status: verified
+    sources:
+      - zp_elephant
+  - note: "jasmine"
+    display: "Jasmine"
+    status: verified
+    sources:
+      - zp_elephant
+  base:
+  - note: "amber"
+    display: "Amber"
+    status: verified
+    sources:
+      - zp_elephant
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+      - zp_elephant
+  - note: "patchouli"
+    display: "Patchouli"
+    status: verified
+    sources:
+      - zp_elephant
+  - note: "sandalwood"
+    display: "Sandalwood"
+    status: verified
+    sources:
+      - zp_elephant
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value: ["autumn", "winter"]
+  status: editorial
+occasions:
+  value: ["casual", "night"]
+  status: editorial
+tags:
+  value: ["warm", "soft", "cosy"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_elephant:
+    kind: official
+    title: "Zoologist Elephant Deluxe Bottle - Zoologist"
+    url: https://www.zoologistperfumes.com/products/elephant
+    accessed: '2026-12-23'
+  zp_faq:
+    kind: official
+    title: "Frequently Asked Questions - Zoologist"
+    url: https://www.zoologistperfumes.com/pages/faq
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The product page gives only a percentage (Concentration: 20%). Under D-026 (Aleks, 2026-12-23) a Zoologist product stated at 20% or more is stored as Extrait de Parfum; the FAQ (Are there two different versions of your perfumes?) treats the 20% line as the Extrait line."
+  - "Not stored (generic items on the page): Tree Leaves (top) and Woody Notes (heart)."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#e6c68a"
+  cap: "tall-cylinder"
+  cap_colour: "#d4b45a"
+  accent: "#d4b45a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f6f6f2"
+  source: "zp_elephant"

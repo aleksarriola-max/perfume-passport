@@ -1,0 +1,89 @@
+id: ahmed-al-maghribi-taif-rose-edp
+house: ahmed-al-maghribi
+name: Taif Rose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - aam_page
+  - note: peach
+    status: verified
+    sources:
+    - aam_page
+  - note: chocolate
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - aam_page
+  - note: peony
+    status: verified
+    sources:
+    - aam_page
+  - note: rose
+    display: Rose Taif accord
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - aam_page
+  - note: saffron
+    status: verified
+    sources:
+    - aam_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: Taif Rose - Ahmed Al Maghribi (ae.ahmedalmaghribi.com)
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/occidental-fragrance/taif-rose
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'

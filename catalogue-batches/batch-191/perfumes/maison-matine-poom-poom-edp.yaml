@@ -1,0 +1,106 @@
+id: maison-matine-poom-poom-edp
+house: maison-matine
+name: "Poom Poom"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mm_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "rose"
+    status: verified
+    sources:
+    - mm_page
+  - note: "mandarin blossom"
+    status: verified
+    sources:
+    - mm_page
+  - note: "orange"
+    status: verified
+    sources:
+    - mm_page
+  - note: "kiwi"
+    status: verified
+    sources:
+    - mm_page
+  - note: "orchid"
+    status: verified
+    sources:
+    - mm_page
+  - note: "peony"
+    status: verified
+    sources:
+    - mm_page
+  - note: "freesia"
+    status: verified
+    sources:
+    - mm_page
+  - note: "musk"
+    status: verified
+    sources:
+    - mm_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - mm_page
+  - note: "ebony"
+    status: verified
+    sources:
+    - mm_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - mm_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#eceff1"
+  opaque: false
+  juice: "#f2efe6"
+  cap: "cylinder"
+  cap_colour: "#e2d6ca"
+  label: "printed"
+  label_size: "large"
+  source: mm_page
+image:
+  status: placeholder
+sources:
+  mm_page:
+    kind: official
+    title: "Poom Poom - Maison Matine (maisonmatine.com)"
+    url: https://maisonmatine.com/en/products/poom-poom
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. The page lists one set of notes with no top, heart or base labels, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The same fragrance is also sold in a 15 ml size on the house site; one passport covers both.

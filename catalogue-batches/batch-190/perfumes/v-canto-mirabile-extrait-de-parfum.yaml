@@ -1,0 +1,132 @@
+id: v-canto-mirabile-extrait-de-parfum
+house: v-canto
+name: Mirabile
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - vc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: vanilla
+    status: verified
+    sources:
+    - vc_page
+  - note: malt
+    status: verified
+    sources:
+    - vc_page
+  - note: opoponax
+    status: verified
+    sources:
+    - vc_page
+  heart:
+  - note: rum
+    status: verified
+    sources:
+    - vc_page
+  - note: davana
+    display: Davan from the Indies
+    status: verified
+    sources:
+    - vc_page
+  - note: geranium
+    display: Boubon Geranium
+    status: verified
+    sources:
+    - vc_page
+  - note: buchu
+    display: Buchu Leaves
+    status: verified
+    sources:
+    - vc_page
+  - note: lavender
+    status: verified
+    sources:
+    - vc_page
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - vc_page
+  - note: milk
+    status: verified
+    sources:
+    - vc_page
+  base:
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - vc_page
+  - note: patchouli
+    status: verified
+    sources:
+    - vc_page
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - vc_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - vc_page
+  - note: musk
+    status: verified
+    sources:
+    - vc_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: pyramid
+  shoulders: rounded
+  glass: '#1f2a5c'
+  opaque: true
+  cap: flared
+  cap_colour: '#c4c7cc'
+  label: plate
+  label_size: small
+  label_colour: '#b9bcc4'
+  source: vc_page
+image:
+  status: placeholder
+sources:
+  vc_page:
+    kind: official
+    title: Mirabile - V Canto (terenziboutique.us)
+    url: https://terenziboutique.us/products/mirabile
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Mirabile on terenziboutique.us, the official shop where V Canto is sold as its own vendor line (the page header reads V Canto,
+  collection Blue). The page labels top, heart and base notes, so layers are published. House fragrance family label: Oriental. Launch year and perfumer are not stated on the page, so both are not_verified.
+  No separate V Canto site was found; the shop''s V Canto pages link nowhere else.'
+- 'Bottle block from the official product photo: opaque coloured body with a metal cap and a round plate label; shape terms are approximate.'

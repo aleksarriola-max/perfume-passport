@@ -1,0 +1,84 @@
+id: ahmed-al-maghribi-ghawi-concentrated-oil
+house: ahmed-al-maghribi
+name: Ghawi
+live: true
+concentration:
+  value: Concentrated Oil
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  heart:
+  - note: rose
+    display: Indian Rose
+    status: verified
+    sources:
+    - aam_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - aam_page
+  - note: amber
+    status: verified
+    sources:
+    - aam_page
+  - note: musk
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: round
+  shoulders: rounded
+  glass: '#f4ecd8'
+  opaque: false
+  juice: '#e0a030'
+  cap: sculpted
+  cap_colour: '#c98b6b'
+  label: printed
+  label_size: small
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: Ghawi - Ahmed Al Maghribi (ae.ahmedalmaghribi.com)
+    url: https://ae.ahmedalmaghribi.com/en/shop/concentrated-parfum/concentrated-oil/ghawi
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the page's own Fragrance Type label ("Concentrated Oil", D-026). Notes come from the page's Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified.
+- 'excluded_generic: floral accord, herbs, powdery notes (too generic).'
+- Page wording kept as display variants where it differs from the note id (e.g. Indian Rose).

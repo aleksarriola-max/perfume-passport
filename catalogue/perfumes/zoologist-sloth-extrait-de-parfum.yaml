@@ -1,0 +1,149 @@
+id: zoologist-sloth-extrait-de-parfum
+house: zoologist
+name: "Sloth"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - zp_sloth
+    - zp_faq
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Prin Lomros"
+  status: verified
+  sources:
+    - zp_sloth
+notes:
+  basis: published
+  top:
+  - note: "chamomile"
+    display: "Chamomile"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "acai"
+    display: "Açaí Berry"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "lavender"
+    display: "Lavender"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "violet leaf"
+    display: "Violet Leaf"
+    status: verified
+    sources:
+      - zp_sloth
+  heart:
+  - note: "marigold"
+    display: "Marigold"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "beeswax"
+    display: "Beeswax"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "anise"
+    display: "Anise"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "spikenard"
+    display: "Jatamansi"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "jasmine"
+    display: "Jasmine"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "cumin"
+    display: "Cumin"
+    status: verified
+    sources:
+      - zp_sloth
+  base:
+  - note: "hay"
+    display: "Hay"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "frankincense"
+    display: "Frankincense"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "myrrh"
+    display: "Myrrh"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "oakmoss"
+    display: "Oakmoss"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "vanilla"
+    display: "Vanilla"
+    status: verified
+    sources:
+      - zp_sloth
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+      - zp_sloth
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value: ["autumn", "spring"]
+  status: editorial
+occasions:
+  value: ["casual", "night"]
+  status: editorial
+tags:
+  value: ["dark", "soft"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_sloth:
+    kind: official
+    title: "Zoologist Sloth Deluxe Bottle - Zoologist"
+    url: https://www.zoologistperfumes.com/products/zoologist-sloth-deluxe-bottle
+    accessed: '2026-12-23'
+  zp_faq:
+    kind: official
+    title: "Frequently Asked Questions - Zoologist"
+    url: https://www.zoologistperfumes.com/pages/faq
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The product page gives only a percentage (Concentration: 20%). Under D-026 (Aleks, 2026-12-23) a Zoologist product stated at 20% or more is stored as Extrait de Parfum; the FAQ (Are there two different versions of your perfumes?) treats the 20% line as the Extrait line."
+  - "Jatamansi is stored as spikenard (same plant). Not stored (no vocabulary note): Mushroom (base)."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#6b4a32"
+  cap: "tall-cylinder"
+  cap_colour: "#d4b45a"
+  accent: "#d4b45a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f6f6f2"
+  source: "zp_sloth"

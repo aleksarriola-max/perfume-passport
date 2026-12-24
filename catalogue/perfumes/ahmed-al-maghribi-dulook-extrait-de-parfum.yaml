@@ -140,3 +140,14 @@ review_notes:
 - Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
 - "No bottle drawn: product photo not checked. Page lists Ambral notes and a labdanum/animalic nuance; ambral and animalic were left out as not clear single materials."
 - "Page says 'Extrait de Parfum / Parfum'; the first label is used."
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#e8d8a8"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d8c080"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f2f0ea"
+  source: "aam_page"

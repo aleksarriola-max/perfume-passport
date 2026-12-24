@@ -84,3 +84,10 @@ an old name is its own launch), which the Miss Dior Eau de Parfum passport also 
 Dior sells part of its Collection Privée as "Esprit de Parfum" and Hermès sells some perfumes as "Essence de parfum".
 Both labels are added to the concentration list, as Deo Parfum was (D-022). Hair Perfume and All Over Body Spray are
 not added for now, so those products stay out.
+
+## D-026 Concentrated Oil and Dehn al Oud are concentrations; Zoologist 20%+ counts as Extrait (Aleks, 2026-12-23)
+Ahmed Al Maghribi labels its oils "Concentrated Oil" and "Dehn al Oud" on its own pages, so both labels are added to
+lists.yaml (D-020: the concentration is always the house's label) and each oil is its own passport.
+Zoologist's pages state only a percentage. Its own FAQ names six perfumes as Extrait de Parfum and treats the 20% line
+as the Extrait line, so a Zoologist product stated at 20% or more is stored as Extrait de Parfum, with the product page
+(percentage) and the FAQ as sources. Products at 12-18% stay out until the house names a concentration.

@@ -1,0 +1,95 @@
+id: maison-matine-un-jour-sans-fin-edp
+house: maison-matine
+name: "Un Jour sans Fin"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mm_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "pistachio"
+    status: verified
+    sources:
+    - mm_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - mm_page
+  - note: "incense"
+    status: verified
+    sources:
+    - mm_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - mm_page
+  - note: "ambrettolide"
+    status: verified
+    sources:
+    - mm_page
+  - note: "dreamwood"
+    status: verified
+    sources:
+    - mm_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - mm_page
+  - note: "cetalox"
+    status: verified
+    sources:
+    - mm_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eceff1"
+  opaque: false
+  juice: "#f2efe6"
+  cap: "sphere"
+  cap_colour: "#ddd0c8"
+  label: "plate"
+  label_size: "large"
+  source: mm_page
+image:
+  status: placeholder
+sources:
+  mm_page:
+    kind: official
+    title: "Un Jour sans Fin - Maison Matine (maisonmatine.com)"
+    url: https://maisonmatine.com/en/products/un-jour-sans-fin
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. The page lists one set of notes with no top, heart or base labels, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The same fragrance is also sold in a 15 ml size on the house site; one passport covers both.
+- "'Pistachio ice cream' stored as pistachio and 'Tonka bean absolute' as tonka bean."

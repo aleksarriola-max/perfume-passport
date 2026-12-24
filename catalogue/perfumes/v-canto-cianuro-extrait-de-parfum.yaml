@@ -1,0 +1,127 @@
+id: v-canto-cianuro-extrait-de-parfum
+house: v-canto
+name: Cianuro
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - vc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mango
+    status: verified
+    sources:
+    - vc_page
+  - note: passion fruit
+    display: Maracuja
+    status: verified
+    sources:
+    - vc_page
+  - note: papaya
+    status: verified
+    sources:
+    - vc_page
+  - note: pineapple
+    status: verified
+    sources:
+    - vc_page
+  - note: neroli
+    status: verified
+    sources:
+    - vc_page
+  heart:
+  - note: water lily
+    display: Waterlilly
+    status: verified
+    sources:
+    - vc_page
+  - note: narcissus
+    status: verified
+    sources:
+    - vc_page
+  - note: lily of the valley
+    display: Lilly of the Valley
+    status: verified
+    sources:
+    - vc_page
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - vc_page
+  base:
+  - note: oakmoss
+    display: Oak moss
+    status: verified
+    sources:
+    - vc_page
+  - note: patchouli
+    status: verified
+    sources:
+    - vc_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - vc_page
+  - note: leather
+    display: Touscan Leather
+    status: verified
+    sources:
+    - vc_page
+  - note: cashmere
+    status: verified
+    sources:
+    - vc_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: pyramid
+  shoulders: rounded
+  glass: '#12413d'
+  opaque: true
+  cap: flared
+  cap_colour: '#c9a96a'
+  label: plate
+  label_size: small
+  label_colour: '#c9a96a'
+  source: vc_page
+image:
+  status: placeholder
+sources:
+  vc_page:
+    kind: official
+    title: Cianuro - V Canto (terenziboutique.us)
+    url: https://terenziboutique.us/products/cianuro
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Cianuro on terenziboutique.us, the official shop where V Canto is sold as its own vendor line (the page header reads V Canto,
+  collection Green). The page labels top, heart and base notes, so layers are published. House fragrance family label: Floral. Launch year and perfumer are not stated on the page, so both are not_verified.
+  No separate V Canto site was found; the shop''s V Canto pages link nowhere else.'
+- 'Bottle block from the official product photo: opaque coloured body with a metal cap and a round plate label; shape terms are approximate.'

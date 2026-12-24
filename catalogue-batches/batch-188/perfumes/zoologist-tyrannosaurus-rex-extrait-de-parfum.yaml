@@ -1,0 +1,169 @@
+id: zoologist-tyrannosaurus-rex-extrait-de-parfum
+house: zoologist
+name: "Tyrannosaurus Rex"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - zp_tyrannosaurus_rex
+    - zp_faq
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Antonio Gardoni"
+  status: verified
+  sources:
+    - zp_tyrannosaurus_rex
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "black pepper"
+    display: "Black Pepper"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "fir"
+    display: "Fir"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "laurel leaf"
+    display: "Laurel Leaf"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "neroli"
+    display: "Neroli"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "nutmeg"
+    display: "Nutmeg"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  heart:
+  - note: "champaca"
+    display: "Champaca"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "geranium"
+    display: "Geranium"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "jasmine"
+    display: "Jasmine"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "osmanthus"
+    display: "Osmanthus"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "rose"
+    display: "Rose"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  base:
+  - note: "cade"
+    display: "Cade"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "cedar"
+    display: "Cedar"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "civet"
+    display: "Civet"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "frankincense"
+    display: "Frankincense"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "leather"
+    display: "Leather"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "patchouli"
+    display: "Patchouli"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "sandalwood"
+    display: "Sandalwood"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+  - note: "vanilla"
+    display: "Vanilla"
+    status: verified
+    sources:
+      - zp_tyrannosaurus_rex
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value: ["autumn", "winter"]
+  status: editorial
+occasions:
+  value: ["night", "casual"]
+  status: editorial
+tags:
+  value: ["dark", "smoky", "bold"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_tyrannosaurus_rex:
+    kind: official
+    title: "Zoologist Tyrannosaurus Rex Deluxe Bottle - Zoologist"
+    url: https://www.zoologistperfumes.com/products/zoologist-tyrannosaurus-rex-deluxe-bottle
+    accessed: '2026-12-23'
+  zp_faq:
+    kind: official
+    title: "Frequently Asked Questions - Zoologist"
+    url: https://www.zoologistperfumes.com/pages/faq
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The product page gives only a percentage (Concentration: 23%). Under D-026 (Aleks, 2026-12-23) a Zoologist product stated at 20% or more is stored as Extrait de Parfum; the FAQ (Are there two different versions of your perfumes?) treats the 20% line as the Extrait line."
+  - "Not stored (generic item on the page): Resins (base)."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#7a4a2a"
+  cap: "tall-cylinder"
+  cap_colour: "#d4b45a"
+  accent: "#d4b45a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f6f6f2"
+  source: "zp_tyrannosaurus_rex"

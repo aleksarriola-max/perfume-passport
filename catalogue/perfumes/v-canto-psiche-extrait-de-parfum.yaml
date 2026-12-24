@@ -1,0 +1,154 @@
+id: v-canto-psiche-extrait-de-parfum
+house: v-canto
+name: Psiche
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - vc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: magnolia
+    status: verified
+    sources:
+    - vc_page
+  - note: ginger
+    display: Nepalese Ginger
+    status: verified
+    sources:
+    - vc_page
+  - note: lily
+    display: White Lily
+    status: verified
+    sources:
+    - vc_page
+  - note: lotus
+    display: Blue Lotus
+    status: verified
+    sources:
+    - vc_page
+  - note: bergamot
+    status: verified
+    sources:
+    - vc_page
+  - note: lemon
+    display: Sorrento Lemon
+    status: verified
+    sources:
+    - vc_page
+  - note: orange
+    display: Sicilian Orange
+    status: verified
+    sources:
+    - vc_page
+  heart:
+  - note: ambergris
+    status: verified
+    sources:
+    - vc_page
+  - note: vetiver
+    display: Tahitian Vetiver
+    status: verified
+    sources:
+    - vc_page
+  - note: benzoin
+    display: Siamese Benzoin
+    status: verified
+    sources:
+    - vc_page
+  - note: lavender
+    display: Italian Lavender
+    status: verified
+    sources:
+    - vc_page
+  - note: red berries
+    status: verified
+    sources:
+    - vc_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - vc_page
+  - note: birch
+    display: Birchwood
+    status: verified
+    sources:
+    - vc_page
+  - note: brown sugar
+    display: Sugar Brown
+    status: verified
+    sources:
+    - vc_page
+  - note: vanilla
+    display: Vanilla Bean
+    status: verified
+    sources:
+    - vc_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - vc_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - vc_page
+  - note: musk
+    status: verified
+    sources:
+    - vc_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: pyramid
+  shoulders: rounded
+  glass: '#b4b8c2'
+  opaque: true
+  cap: flared
+  cap_colour: '#c4c7cc'
+  label: plate
+  label_size: small
+  label_colour: '#8a90a0'
+  source: vc_page
+image:
+  status: placeholder
+sources:
+  vc_page:
+    kind: official
+    title: Psiche - V Canto (terenziboutique.us)
+    url: https://terenziboutique.us/products/psiche
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Psiche on terenziboutique.us, the official shop where V Canto is sold as its own vendor line (the page header reads V Canto,
+  collection Love Leaves). The page labels top, heart and base notes, so layers are published. House fragrance family label: Soft Oriental. Launch year and perfumer are not stated on the page, so both are
+  not_verified. No separate V Canto site was found; the shop''s V Canto pages link nowhere else.'
+- 'Bottle block from the official product photo: opaque coloured body with a metal cap and a round plate label; shape terms are approximate.'

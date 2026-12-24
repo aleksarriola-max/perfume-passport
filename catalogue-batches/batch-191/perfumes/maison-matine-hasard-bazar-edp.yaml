@@ -1,0 +1,91 @@
+id: maison-matine-hasard-bazar-edp
+house: maison-matine
+name: "Hasard Bazar"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - mm_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "sichuan pepper"
+    status: verified
+    sources:
+    - mm_page
+  - note: "rose"
+    status: verified
+    sources:
+    - mm_page
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - mm_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - mm_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - mm_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - mm_page
+  - note: "musk"
+    status: verified
+    sources:
+    - mm_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#eceff1"
+  opaque: false
+  juice: "#f2efe6"
+  cap: "cylinder"
+  cap_colour: "#e2d6ca"
+  label: "printed"
+  label_size: "large"
+  source: mm_page
+image:
+  status: placeholder
+sources:
+  mm_page:
+    kind: official
+    title: "Hasard Bazar - Maison Matine (maisonmatine.com)"
+    url: https://maisonmatine.com/en/products/hasard-bazar
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. The page lists one set of notes with no top, heart or base labels, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The same fragrance is also sold in a 15 ml size on the house site; one passport covers both.
+- "'Ambrox' stored as ambroxan."

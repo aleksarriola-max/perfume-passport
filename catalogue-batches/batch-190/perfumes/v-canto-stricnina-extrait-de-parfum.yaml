@@ -1,0 +1,134 @@
+id: v-canto-stricnina-extrait-de-parfum
+house: v-canto
+name: Stricnina
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - vc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: passion fruit
+    status: verified
+    sources:
+    - vc_page
+  - note: lemon
+    status: verified
+    sources:
+    - vc_page
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - vc_page
+  - note: bergamot
+    status: verified
+    sources:
+    - vc_page
+  heart:
+  - note: magnolia
+    display: Absolute Magnolia
+    status: verified
+    sources:
+    - vc_page
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - vc_page
+  - note: fig leaf
+    status: verified
+    sources:
+    - vc_page
+  - note: peach
+    status: verified
+    sources:
+    - vc_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - vc_page
+  - note: raspberry
+    status: verified
+    sources:
+    - vc_page
+  base:
+  - note: vanilla
+    display: Vanilla Pod
+    status: verified
+    sources:
+    - vc_page
+  - note: brown sugar
+    status: verified
+    sources:
+    - vc_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - vc_page
+  - note: patchouli
+    display: Red Patchouli
+    status: verified
+    sources:
+    - vc_page
+  - note: musk
+    status: verified
+    sources:
+    - vc_page
+  - note: amber
+    status: verified
+    sources:
+    - vc_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: pyramid
+  shoulders: rounded
+  glass: '#6e1426'
+  opaque: true
+  cap: flared
+  cap_colour: '#c9a96a'
+  label: plate
+  label_size: small
+  label_colour: '#c9a96a'
+  source: vc_page
+image:
+  status: placeholder
+sources:
+  vc_page:
+    kind: official
+    title: Stricnina - V Canto (terenziboutique.us)
+    url: https://terenziboutique.us/products/stricnina
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Stricnina on terenziboutique.us, the official shop where V Canto is sold as its own vendor line (the page header reads V Canto,
+  collection Red). The page labels top, heart and base notes, so layers are published. House fragrance family label: Fruity. Launch year and perfumer are not stated on the page, so both are not_verified.
+  No separate V Canto site was found; the shop''s V Canto pages link nowhere else.'
+- 'Bottle block from the official product photo: opaque coloured body with a metal cap and a round plate label; shape terms are approximate.'

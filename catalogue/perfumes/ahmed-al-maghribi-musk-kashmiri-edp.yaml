@@ -1,0 +1,91 @@
+id: ahmed-al-maghribi-musk-kashmiri-edp
+house: ahmed-al-maghribi
+name: Musk Kashmiri
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - aam_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - aam_page
+  - note: pear blossom
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - aam_page
+  - note: tuberose
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - aam_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: Musk Kashmiri - Ahmed Al Maghribi (ae.ahmedalmaghribi.com)
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/musk-kashmiri
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f0f0e8"
+  juice: "#d8c840"
+  cap: "sculpted"
+  cap_colour: "#b8bcc0"
+  accent: "#b8bcc0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f0f0f0"
+  source: "aam_page"

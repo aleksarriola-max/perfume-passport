@@ -1,0 +1,113 @@
+id: ahmed-al-maghribi-khetaam-edp
+house: ahmed-al-maghribi
+name: Khetaam
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lavender
+    status: verified
+    sources:
+    - aam_page
+  - note: apple
+    status: verified
+    sources:
+    - aam_page
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - aam_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aam_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - aam_page
+  - note: leather
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - aam_page
+  - note: musk
+    status: verified
+    sources:
+    - aam_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - aam_page
+  - note: iso e super
+    status: verified
+    sources:
+    - aam_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: Khetaam - Ahmed Al Maghribi (ae.ahmedalmaghribi.com)
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/khetaam
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
+- 'Dropped as generic: Woody Notes (base).'
+bottle:
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#f0e0c8"
+  juice: "#c8501a"
+  cap: "faceted"
+  cap_colour: "#c8a050"
+  accent: "#c8a050"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1612"
+  source: "aam_page"

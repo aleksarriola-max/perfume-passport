@@ -1,0 +1,123 @@
+id: zoologist-musk-deer-extrait-de-parfum
+house: zoologist
+name: "Musk Deer"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - zp_musk_deer
+    - zp_faq
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Pascal Gaurin"
+  status: verified
+  sources:
+    - zp_musk_deer
+notes:
+  basis: published
+  top:
+  - note: "cardamom"
+    display: "Cardamom"
+    status: verified
+    sources:
+      - zp_musk_deer
+  - note: "calamus"
+    display: "Calamus Oil"
+    status: verified
+    sources:
+      - zp_musk_deer
+  - note: "rose"
+    display: "Rose"
+    status: verified
+    sources:
+      - zp_musk_deer
+  heart:
+  - note: "jasmine sambac"
+    display: "Sambac Jasmin Absolute"
+    status: verified
+    sources:
+      - zp_musk_deer
+  - note: "patchouli"
+    display: "Patchouli"
+    status: verified
+    sources:
+      - zp_musk_deer
+  - note: "cedar"
+    display: "Cedarwood Atlas"
+    status: verified
+    sources:
+      - zp_musk_deer
+  - note: "labdanum"
+    display: "Labdanum Absolute"
+    status: verified
+    sources:
+      - zp_musk_deer
+  base:
+  - note: "ambrette"
+    display: "Ambrette Absolute"
+    status: verified
+    sources:
+      - zp_musk_deer
+  - note: "iris"
+    display: "Orris Absolute"
+    status: verified
+    sources:
+      - zp_musk_deer
+  - note: "oud"
+    display: "Laos Oud"
+    status: verified
+    sources:
+      - zp_musk_deer
+  - note: "sandalwood"
+    display: "Australia Sandalwood"
+    status: verified
+    sources:
+      - zp_musk_deer
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value: ["autumn", "winter"]
+  status: editorial
+occasions:
+  value: ["night", "date"]
+  status: editorial
+tags:
+  value: ["elegant", "dark", "warm"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_musk_deer:
+    kind: official
+    title: "Zoologist Musk Deer Deluxe Bottle - Zoologist"
+    url: https://www.zoologistperfumes.com/products/zoologist-musk-deer-deluxe-bottle
+    accessed: '2026-12-23'
+  zp_faq:
+    kind: official
+    title: "Frequently Asked Questions - Zoologist"
+    url: https://www.zoologistperfumes.com/pages/faq
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The product page gives only a percentage (Concentration: 20%). Under D-026 (Aleks, 2026-12-23) a Zoologist product stated at 20% or more is stored as Extrait de Parfum; the FAQ (Are there two different versions of your perfumes?) treats the 20% line as the Extrait line."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#eadba0"
+  cap: "tall-cylinder"
+  cap_colour: "#d4b45a"
+  accent: "#d4b45a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f6f6f2"
+  source: "zp_musk_deer"

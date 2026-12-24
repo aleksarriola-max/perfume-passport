@@ -1,0 +1,143 @@
+id: zoologist-hyrax-extrait-de-parfum
+house: zoologist
+name: "Hyrax"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - zp_hyrax
+    - zp_faq
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Sven Pritzkoleit"
+  status: verified
+  sources:
+    - zp_hyrax
+notes:
+  basis: published
+  top:
+  - note: "elemi"
+    display: "Elemi"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "pink pepper"
+    display: "Pink Pepper"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "saffron"
+    display: "Saffron"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "rose"
+    display: "Turkish Rose"
+    status: verified
+    sources:
+      - zp_hyrax
+  heart:
+  - note: "hyraceum"
+    display: "African Stone"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "hyacinth"
+    display: "Hyacinth"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "styrax"
+    display: "Styrax"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "whisky"
+    display: "Whiskey"
+    status: verified
+    sources:
+      - zp_hyrax
+  base:
+  - note: "amber"
+    display: "Amber"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "benzoin"
+    display: "Benzoin"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "castoreum"
+    display: "Castoreum"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "civet"
+    display: "Civet"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "patchouli"
+    display: "Patchouli"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "sandalwood"
+    display: "Sandalwood"
+    status: verified
+    sources:
+      - zp_hyrax
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+      - zp_hyrax
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value: ["autumn", "winter"]
+  status: editorial
+occasions:
+  value: ["night", "date"]
+  status: editorial
+tags:
+  value: ["dark", "bold", "warm"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_hyrax:
+    kind: official
+    title: "Zoologist Hyrax Deluxe Bottle - Zoologist"
+    url: https://www.zoologistperfumes.com/products/zoologist-hyrax-deluxe-bottle
+    accessed: '2026-12-23'
+  zp_faq:
+    kind: official
+    title: "Frequently Asked Questions - Zoologist"
+    url: https://www.zoologistperfumes.com/pages/faq
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The product page gives only a percentage (Concentration: 20%). Under D-026 (Aleks, 2026-12-23) a Zoologist product stated at 20% or more is stored as Extrait de Parfum; the FAQ (Are there two different versions of your perfumes?) treats the 20% line as the Extrait line."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#c8742e"
+  cap: "tall-cylinder"
+  cap_colour: "#d4b45a"
+  accent: "#d4b45a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f6f6f2"
+  source: "zp_hyrax"

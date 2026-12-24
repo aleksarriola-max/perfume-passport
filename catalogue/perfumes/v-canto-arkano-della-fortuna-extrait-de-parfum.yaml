@@ -1,0 +1,112 @@
+id: v-canto-arkano-della-fortuna-extrait-de-parfum
+house: v-canto
+name: Arkano Della Fortuna
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - vc_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot from Reggio Calabria
+    status: verified
+    sources:
+    - vc_page
+  - note: mandarin
+    display: Mandarin from Calabria
+    status: verified
+    sources:
+    - vc_page
+  - note: lemon
+    display: Sorrento Lemon
+    status: verified
+    sources:
+    - vc_page
+  heart:
+  - note: lavender
+    display: Lavender from Lake Garda
+    status: verified
+    sources:
+    - vc_page
+  - note: jasmine sambac
+    display: Indian Jasmine Sambac
+    status: verified
+    sources:
+    - vc_page
+  - note: ambergris
+    status: verified
+    sources:
+    - vc_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - vc_page
+  - note: tolu balsam
+    display: Brazilian Tolu Balm
+    status: verified
+    sources:
+    - vc_page
+  - note: frangipani
+    display: Mexincan Frangipani
+    status: verified
+    sources:
+    - vc_page
+  - note: birch
+    display: Romagna Birchwood
+    status: verified
+    sources:
+    - vc_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: flask
+  shoulders: rounded
+  glass: '#f3f1ec'
+  opaque: true
+  cap: dome
+  cap_colour: '#d4b48c'
+  label: printed
+  label_size: large
+  source: vc_page
+image:
+  status: placeholder
+sources:
+  vc_page:
+    kind: official
+    title: Arkano Della Fortuna - V Canto (terenziboutique.us)
+    url: https://terenziboutique.us/products/arkano-della-fortuna-extrait-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration, notes and layers come from the house''s own product page for Arkano Della Fortuna on terenziboutique.us, the official shop where V Canto is sold as its own vendor line (the page header
+  reads V Canto, collection Arkani). The page labels top, heart and base notes, so layers are published. House fragrance family label: Water. Launch year and perfumer are not stated on the page, so both
+  are not_verified. No separate V Canto site was found; the shop''s V Canto pages link nowhere else.'
+- 'Bottle block from the official product photo: opaque coloured body with a metal cap and a round plate label; shape terms are approximate.'
