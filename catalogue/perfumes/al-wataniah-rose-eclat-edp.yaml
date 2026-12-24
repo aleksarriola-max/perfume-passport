@@ -1,0 +1,107 @@
+id: al-wataniah-rose-eclat-edp
+house: al-wataniah
+name: Rose Eclat
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - aw_page
+  - note: berries
+    display: Red Berries
+    status: verified
+    sources:
+    - aw_page
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - aw_page
+  - note: magnolia
+    status: verified
+    sources:
+    - aw_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aw_page
+  - note: pear
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Rose Eclat - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/rose-eclat
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f0a8bc"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#f0e4cc"
+  accent: "#c0283c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#4a3030"
+  source: "aw_page"

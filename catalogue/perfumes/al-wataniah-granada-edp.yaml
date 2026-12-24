@@ -1,0 +1,87 @@
+id: al-wataniah-granada-edp
+house: al-wataniah
+name: Granada
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: caramel
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: chocolate
+    display: Dark Chocolate
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: caramel
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Granada - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/granada
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f6ecd6"
+  juice: "#f0d8a0"
+  cap: "sculpted"
+  cap_colour: "#d4b46a"
+  accent: "#d4b46a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d4b46a"
+  source: "aw_page"

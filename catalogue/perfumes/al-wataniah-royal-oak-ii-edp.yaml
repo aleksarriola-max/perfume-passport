@@ -1,0 +1,80 @@
+id: al-wataniah-royal-oak-ii-edp
+house: al-wataniah
+name: Royal Oak II
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tobacco
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: tea
+    display: Aromatic Tea
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Royal Oak II - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/royal-oak-ii
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+- 'Draft: fewer than 4 specific named notes (generic descriptors such as fresh, woody,
+  floral dropped).'
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#b8a8bc"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d9a98c"
+  accent: "#d9a98c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9a98c"
+  source: "aw_page"

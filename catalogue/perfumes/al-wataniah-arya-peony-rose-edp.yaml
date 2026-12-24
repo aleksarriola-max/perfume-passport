@@ -1,0 +1,110 @@
+id: al-wataniah-arya-peony-rose-edp
+house: al-wataniah
+name: Arya Peony Rose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: hazelnut
+    status: verified
+    sources:
+    - aw_page
+  - note: almond
+    status: verified
+    sources:
+    - aw_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - aw_page
+  - note: saffron
+    status: verified
+    sources:
+    - aw_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aw_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - aw_page
+  - note: ambrette
+    display: Ambrette (Musk Mallow)
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: ambergris
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Arya Peony Rose - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/arya-peony-rose
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#e8c4b0"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#eba070"
+  accent: "#d89a70"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f8f0e8"
+  source: "aw_page"

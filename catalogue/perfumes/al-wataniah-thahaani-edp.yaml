@@ -1,0 +1,131 @@
+id: al-wataniah-thahaani-edp
+house: al-wataniah
+name: Thahaani
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: aldehydes
+    status: verified
+    sources:
+    - aw_page
+  - note: rose
+    status: verified
+    sources:
+    - aw_page
+  - note: peach
+    status: verified
+    sources:
+    - aw_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - aw_page
+  - note: violet leaf
+    status: verified
+    sources:
+    - aw_page
+  - note: peony
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: heliotrope
+    status: verified
+    sources:
+    - aw_page
+  - note: rose
+    status: verified
+    sources:
+    - aw_page
+  - note: tuberose
+    status: verified
+    sources:
+    - aw_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - aw_page
+  - note: plum
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+  - note: amber
+    status: verified
+    sources:
+    - aw_page
+  - note: cedar
+    status: verified
+    sources:
+    - aw_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Thahaani - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/thahaani
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+- Page lists "Oakmass" in the base; not mapped to a note (probable misspelling of
+  oakmoss) and left out.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1c1888"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d9b060"
+  accent: "#d4af37"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d9b060"
+  source: "aw_page"

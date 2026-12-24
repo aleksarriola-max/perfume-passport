@@ -1,0 +1,107 @@
+id: al-wataniah-bareeq-al-dhahab-edp
+house: al-wataniah
+name: Bareeq Al Dhahab
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - aw_page
+  - note: pimento
+    status: verified
+    sources:
+    - aw_page
+  - note: rose
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: caramel
+    status: verified
+    sources:
+    - aw_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+  - note: oud
+    display: Agarwood (Oud) Floral
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+  - note: incense
+    status: verified
+    sources:
+    - aw_page
+  - note: amber
+    status: verified
+    sources:
+    - aw_page
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Bareeq Al Dhahab - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/bareeq-al-dhahab
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#e8e4dc"
+  juice: "#d8841a"
+  cap: "cylinder"
+  cap_colour: "#d4b060"
+  accent: "#c9a24a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e0c070"
+  source: "aw_page"

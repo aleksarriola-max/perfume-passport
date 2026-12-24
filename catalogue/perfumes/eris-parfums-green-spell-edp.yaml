@@ -1,0 +1,115 @@
+id: eris-parfums-green-spell-edp
+house: eris-parfums
+name: Green Spell
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eris_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: verified
+  value: Antoine Lie
+  sources:
+  - eris_page
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Italian Mandarin
+    status: verified
+    sources:
+    - eris_page
+  - note: blackcurrant
+    display: French Black Currant Bud absolute
+    status: verified
+    sources:
+    - eris_page
+  - note: galbanum
+    display: Iranian Galbanum
+    status: verified
+    sources:
+    - eris_page
+  - note: violet leaf
+    display: Egyptian Violet Leaf absolute
+    status: verified
+    sources:
+    - eris_page
+  - note: narcissus
+    display: French Narcissus absolute
+    status: verified
+    sources:
+    - eris_page
+  - note: tomato leaf
+    display: Tomato leaf accord
+    status: verified
+    sources:
+    - eris_page
+  - note: fig leaf
+    display: Fig leaf accord
+    status: verified
+    sources:
+    - eris_page
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - eris_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - eris_page
+  - note: musk
+    status: verified
+    sources:
+    - eris_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#e8ecd0'
+  opaque: false
+  juice: '#e3e6b4'
+  cap: block
+  cap_colour: '#141414'
+  label: band
+  label_size: large
+  label_colour: '#141414'
+  source: eris_page
+image:
+  status: placeholder
+sources:
+  eris_page:
+    kind: official
+    title: Green Spell Eau de Parfum | Official ERIS Parfums (erisparfums.com)
+    url: https://erisparfums.com/products/green-spell-eau-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the product page on erisparfums.com (the house shop). Launch year is not stated on the page and was not searched.
+- The page gives one list of notes with no top/heart/base labels, so the notes are unlayered.
+- Bottle drawn from the product photo (clear rectangular flask, black block cap, black band label); juice colour as seen in the photo.

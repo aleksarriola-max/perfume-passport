@@ -1,0 +1,103 @@
+id: al-wataniah-da-im-edp
+house: al-wataniah
+name: Da’im
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - aw_page
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources:
+    - aw_page
+  - note: mango
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: almond
+    status: verified
+    sources:
+    - aw_page
+  - note: rose
+    status: verified
+    sources:
+    - aw_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Da’im - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/da-im
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#ece8dc"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#c9b068"
+  accent: "#c9b068"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8c88a"
+  source: "aw_page"

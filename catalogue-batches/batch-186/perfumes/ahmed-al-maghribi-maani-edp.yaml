@@ -1,0 +1,118 @@
+id: ahmed-al-maghribi-maani-edp
+house: ahmed-al-maghribi
+name: "Ma'ani"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blood orange"
+    status: verified
+    sources:
+    - aam_page
+  - note: "juniper"
+    status: verified
+    sources:
+    - aam_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cardamom"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "iso e super"
+    status: verified
+    sources:
+    - aam_page
+  - note: "lavender"
+    status: verified
+    sources:
+    - aam_page
+  - note: "geranium"
+    status: verified
+    sources:
+    - aam_page
+  - note: "clary sage"
+    status: verified
+    sources:
+    - aam_page
+  - note: "hedione"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - aam_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - aam_page
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#141414"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Ma'ani - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/occidental-fragrance/maani
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.

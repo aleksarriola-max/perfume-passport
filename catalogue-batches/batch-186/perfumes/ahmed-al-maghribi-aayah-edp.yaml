@@ -1,0 +1,95 @@
+id: ahmed-al-maghribi-aayah-edp
+house: ahmed-al-maghribi
+name: "Aayah"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "tangerine"
+    status: verified
+    sources:
+    - aam_page
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - aam_page
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#7a2a18"
+  opaque: false
+  juice: "#8a3a1e"
+  cap: "dome"
+  cap_colour: "#c9a24e"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Aayah - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/aayah
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.

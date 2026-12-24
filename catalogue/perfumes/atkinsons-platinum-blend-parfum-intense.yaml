@@ -1,0 +1,89 @@
+id: atkinsons-platinum-blend-parfum-intense
+house: atkinsons
+name: Platinum Blend
+live: true
+concentration:
+  value: Parfum Intense
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bay
+    display: Bay Oil Madagascar
+    status: verified
+    sources:
+    - atk_page
+  - note: heliotrope
+    display: Heliotrope Accord
+    status: verified
+    sources:
+    - atk_page
+  - note: sandalwood
+    display: Sandalwood Oil Australia
+    status: verified
+    sources:
+    - atk_page
+  - note: labdanum
+    display: Labdanum Absolute Spain
+    status: verified
+    sources:
+    - atk_page
+  - note: tonka bean
+    display: Tonka Bean Accord
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#c9ced6'
+  opaque: true
+  cap: cylinder
+  cap_colour: '#b8bcc0'
+  accent: '#b8bcc0'
+  label: plate
+  label_size: large
+  label_colour: '#c9a64d'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: Platinum Blend - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/platinum-blend
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- Notes are grouped under three accords, not layers, so they are unlayered.
+- '"Belanis" (a proprietary ingredient name) is left out because it maps to no known note.'

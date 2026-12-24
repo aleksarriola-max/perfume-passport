@@ -1,0 +1,93 @@
+id: atkinsons-24-old-bond-street-edc
+house: atkinsons
+name: 24 Old Bond Street
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - atk_page
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - atk_page
+  heart:
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - atk_page
+  - note: black tea
+    status: verified
+    sources:
+    - atk_page
+  - note: cade
+    status: verified
+    sources:
+    - atk_page
+  base:
+  - note: whisky
+    display: Peated Cask Whisky Accord
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#f5ecd4'
+  opaque: false
+  juice: '#f1dfa6'
+  cap: cylinder
+  cap_colour: '#1b1b1d'
+  accent: '#1b1b1d'
+  label: plate
+  label_size: large
+  label_colour: '#f4f0e6'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: 24 Old Bond Street - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/24-old-bond-street
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- The house labels top, heart and base notes.

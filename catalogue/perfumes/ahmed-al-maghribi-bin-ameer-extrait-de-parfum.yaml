@@ -1,0 +1,121 @@
+id: ahmed-al-maghribi-bin-ameer-extrait-de-parfum
+house: ahmed-al-maghribi
+name: "Bin Ameer"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "blackcurrant"
+    status: verified
+    sources:
+    - aam_page
+  - note: "pear"
+    status: verified
+    sources:
+    - aam_page
+  - note: "orange"
+    status: verified
+    sources:
+    - aam_page
+  - note: "honey"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cyclamen"
+    status: verified
+    sources:
+    - aam_page
+  - note: "jasmine sambac"
+    status: verified
+    sources:
+    - aam_page
+  - note: "freesia"
+    status: verified
+    sources:
+    - aam_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#efe0b8"
+  opaque: false
+  juice: "#e1c15a"
+  cap: "block"
+  cap_colour: "#a8794f"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Bin Ameer - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/bin-ameer
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
+- "The page showed Out of Stock on 2026-12-23 but is still live on the official site; kept live. Reviewer may set live false if sold-out items should not ship."
+- "Page says 'Extrait de Parfum / Parfum'; the first label is used."

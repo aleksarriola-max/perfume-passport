@@ -1,0 +1,99 @@
+id: atkinsons-mint-and-tonic-edp
+house: atkinsons
+name: Mint & Tonic
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lime
+    status: verified
+    sources:
+    - atk_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - atk_page
+  - note: mint
+    status: verified
+    sources:
+    - atk_page
+  heart:
+  - note: ginger
+    status: verified
+    sources:
+    - atk_page
+  - note: geranium
+    status: verified
+    sources:
+    - atk_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - atk_page
+  - note: vetiver
+    status: verified
+    sources:
+    - atk_page
+  - note: musk
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#eef2ea'
+  opaque: false
+  juice: '#cfe3a8'
+  cap: cylinder
+  cap_colour: '#a8aaad'
+  accent: '#a8aaad'
+  label: plate
+  label_size: large
+  label_colour: '#8a8c8e'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: Mint & Tonic - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/mint-tonic
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- The house labels top, heart and base notes (its page lists the base before the heart; layers follow the labels).

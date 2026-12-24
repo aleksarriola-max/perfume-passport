@@ -1,0 +1,120 @@
+id: ahmed-al-maghribi-oud-roses-auric-extrait-de-parfum
+house: ahmed-al-maghribi
+name: "Oud & Roses Auric"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "orange"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cardamom"
+    status: verified
+    sources:
+    - aam_page
+  - note: "pepper"
+    status: verified
+    sources:
+    - aam_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - aam_page
+  - note: "leather"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "immortelle"
+    status: verified
+    sources:
+    - aam_page
+  - note: "heliotrope"
+    status: verified
+    sources:
+    - aam_page
+  - note: "iris"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - aam_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "incense"
+    status: verified
+    sources:
+    - aam_page
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#d9b46a"
+  opaque: false
+  juice: "#c9a24e"
+  cap: "flared"
+  cap_colour: "#b88a4a"
+  label: "plate"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Oud & Roses Auric - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/oud-roses-auric
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
+- "Page lists the house 'Rose Accord' and 'Incense and Oud Accord'; mapped to rose, incense and oud. Page says 'Extrait de Parfum / Parfum'; the first label is used."

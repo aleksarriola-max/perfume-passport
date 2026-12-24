@@ -1,0 +1,105 @@
+id: al-wataniah-brownie-bite-edp
+house: al-wataniah
+name: Brownie Bite
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange blossom
+    status: verified
+    sources:
+    - aw_page
+  - note: lemon
+    status: verified
+    sources:
+    - aw_page
+  - note: coffee
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - aw_page
+  - note: caramel
+    status: verified
+    sources:
+    - aw_page
+  - note: coconut
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - aw_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Brownie Bite - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/brownie-bite
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#4a2c1a"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#4a2c1a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8b870"
+  source: "aw_page"

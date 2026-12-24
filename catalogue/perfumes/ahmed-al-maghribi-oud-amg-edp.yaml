@@ -1,0 +1,90 @@
+id: ahmed-al-maghribi-oud-amg-edp
+house: ahmed-al-maghribi
+name: "Oud AMG"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "caramel"
+    status: verified
+    sources:
+    - aam_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - aam_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#4a1418"
+  opaque: true
+  cap: "block"
+  cap_colour: "#d9c95a"
+  label: "printed"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Oud AMG - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/oud-amg
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.

@@ -1,0 +1,119 @@
+id: ahmed-al-maghribi-awfa-edt
+house: ahmed-al-maghribi
+name: "Awfa"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "leather"
+    status: verified
+    sources:
+    - aam_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - aam_page
+  - note: "clary sage"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "labdanum"
+    status: verified
+    sources:
+    - aam_page
+  - note: "caramel"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - aam_page
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - aam_page
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "amber"
+    status: verified
+    sources:
+    - aam_page
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4e6a0"
+  opaque: false
+  juice: "#f0d24a"
+  cap: "sculpted"
+  cap_colour: "#c88f6a"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Awfa - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/awfa
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.

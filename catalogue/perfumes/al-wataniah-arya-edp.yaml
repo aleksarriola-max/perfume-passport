@@ -1,0 +1,107 @@
+id: al-wataniah-arya-edp
+house: al-wataniah
+name: Arya
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - aw_page
+  - note: bergamot
+    status: verified
+    sources:
+    - aw_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - aw_page
+  - note: apple
+    status: verified
+    sources:
+    - aw_page
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - aw_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aw_page
+  - note: lily
+    display: Casablanca Lily
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Arya - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/arya
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#c4c8d0"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#b8a0dc"
+  accent: "#9a9ea6"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e8ecf4"
+  source: "aw_page"

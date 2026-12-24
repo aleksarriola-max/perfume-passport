@@ -1,0 +1,92 @@
+id: ahmed-al-maghribi-leen-extrait-de-parfum
+house: ahmed-al-maghribi
+name: "Leen"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - aam_page
+  - note: "violet"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#b0287a"
+  opaque: false
+  juice: "#b0287a"
+  cap: "block"
+  cap_colour: "#a9a2b8"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Leen - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/occidental-fragrance/leen
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
+- "Page says 'Extrait de Parfum / Parfum'; the first label is used."

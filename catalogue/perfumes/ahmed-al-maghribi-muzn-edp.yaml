@@ -1,0 +1,83 @@
+id: ahmed-al-maghribi-muzn-edp
+house: ahmed-al-maghribi
+name: "Muzn"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "sea salt"
+    status: verified
+    sources:
+    - aam_page
+  - note: "melon"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#5a1620"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#5a1620"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Muzn - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/muzn
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
+- "'Marine Salt' mapped to sea salt; base 'Fruity' left out as generic."

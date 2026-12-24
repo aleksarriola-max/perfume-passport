@@ -1,0 +1,95 @@
+id: ahmed-al-maghribi-oulil-amr-edp
+house: ahmed-al-maghribi
+name: "Oulil Amr"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - aam_page
+  - note: "peony"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "tolu balsam"
+    status: verified
+    sources:
+    - aam_page
+  - note: "amber"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f0c27a"
+  opaque: false
+  juice: "#e8962e"
+  cap: "sculpted"
+  cap_colour: "#d7a07a"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Oulil Amr - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/oulil-amr
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.

@@ -1,0 +1,93 @@
+id: atkinsons-the-nuptial-bouquet-edt
+house: atkinsons
+name: The Nuptial Bouquet
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - atk_page
+  heart:
+  - note: myrtle
+    display: Myrtle Flowers
+    status: verified
+    sources:
+    - atk_page
+  - note: freesia
+    status: verified
+    sources:
+    - atk_page
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - atk_page
+  base:
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - atk_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#eef2ea'
+  opaque: false
+  juice: '#e3ecc0'
+  cap: cylinder
+  cap_colour: '#c9a64d'
+  accent: '#c9a64d'
+  label: plate
+  label_size: large
+  label_colour: '#f4f0e6'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: The Nuptial Bouquet - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/the-nuptial-bouquet
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- The house labels top, heart and base notes.

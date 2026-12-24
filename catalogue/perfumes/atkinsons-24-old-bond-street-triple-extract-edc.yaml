@@ -1,0 +1,101 @@
+id: atkinsons-24-old-bond-street-triple-extract-edc
+house: atkinsons
+name: 24 Old Bond Street Triple Extract
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - atk_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - atk_page
+  - note: galbanum
+    status: verified
+    sources:
+    - atk_page
+  heart:
+  - note: rose
+    display: Turkish Rose Absolute
+    status: verified
+    sources:
+    - atk_page
+  - note: cardamom
+    status: verified
+    sources:
+    - atk_page
+  - note: green tea
+    status: verified
+    sources:
+    - atk_page
+  base:
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - atk_page
+  - note: whisky
+    display: Whisky Accord
+    status: verified
+    sources:
+    - atk_page
+  - note: incense
+    status: verified
+    sources:
+    - atk_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - smoky
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#141414'
+  opaque: true
+  cap: cylinder
+  cap_colour: '#1b1b1d'
+  accent: '#b8bcc0'
+  label: plate
+  label_size: large
+  label_colour: '#e8e8e8'
+  source: atk_page
+image:
+  status: placeholder
+sources:
+  atk_page:
+    kind: official
+    title: 24 Old Bond Street Triple Extract - Atkinsons 1799 (atkinsons1799.com)
+    url: https://www.atkinsons1799.com/products/24-old-bond-streettriple-extract
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house product page on atkinsons1799.com. Launch year and perfumer are not stated on the page, so both are not_verified.
+- The house labels top, heart and base notes. Sold on the house site as its own Eau de Cologne alongside 24 Old Bond Street.

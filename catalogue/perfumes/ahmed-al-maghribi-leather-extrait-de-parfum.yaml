@@ -1,0 +1,112 @@
+id: ahmed-al-maghribi-leather-extrait-de-parfum
+house: ahmed-al-maghribi
+name: "Leather"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "raspberry"
+    status: verified
+    sources:
+    - aam_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - aam_page
+  - note: "thyme"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "iris"
+    status: verified
+    sources:
+    - aam_page
+  - note: "violet leaf"
+    status: verified
+    sources:
+    - aam_page
+  - note: "olibanum"
+    status: verified
+    sources:
+    - aam_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "leather"
+    status: verified
+    sources:
+    - aam_page
+  - note: "suede"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - aam_page
+  - note: "amber"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f0ead8"
+  opaque: false
+  juice: "#e0b84a"
+  cap: "block"
+  cap_colour: "#6a4026"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Leather - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/occidental-fragrance/leather
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
+- "Page says 'Extrait de Parfum / Parfum'; the first label is used."

@@ -1,0 +1,99 @@
+id: ahmed-al-maghribi-anab-edp
+house: ahmed-al-maghribi
+name: "Anab"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "kiwi"
+    status: verified
+    sources:
+    - aam_page
+  - note: "lychee"
+    status: verified
+    sources:
+    - aam_page
+  - note: "red fruits"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "chocolate"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - aam_page
+  - note: "orchid"
+    status: verified
+    sources:
+    - aam_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "iris"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2d9a8"
+  opaque: false
+  juice: "#f1d48a"
+  cap: "faceted"
+  cap_colour: "#c8ccd0"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Anab - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/anab
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
+- "The page showed Out of Stock on 2026-12-23 but is still live on the official site; kept live. Reviewer may set live false if sold-out items should not ship."

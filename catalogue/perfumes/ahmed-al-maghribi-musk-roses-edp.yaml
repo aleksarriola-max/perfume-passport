@@ -1,0 +1,100 @@
+id: ahmed-al-maghribi-musk-roses-edp
+house: ahmed-al-maghribi
+name: "Musk & Roses"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "pineapple"
+    status: verified
+    sources:
+    - aam_page
+  - note: "apple"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - aam_page
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "red fruits"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - aam_page
+  - note: "ambroxan"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#e4e8b0"
+  opaque: false
+  juice: "#dfe39a"
+  cap: "sculpted"
+  cap_colour: "#e8d8a0"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e0a060"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Musk & Roses - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/occidental-fragrance/musk-roses
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.

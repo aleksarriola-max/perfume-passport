@@ -1,0 +1,120 @@
+id: ahmed-al-maghribi-zumar-edp
+house: ahmed-al-maghribi
+name: "Zumar"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "saffron"
+    status: verified
+    sources:
+    - aam_page
+  - note: "pear"
+    status: verified
+    sources:
+    - aam_page
+  - note: "red berries"
+    status: verified
+    sources:
+    - aam_page
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "gardenia"
+    status: verified
+    sources:
+    - aam_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - aam_page
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "frangipani"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "brown sugar"
+    status: verified
+    sources:
+    - aam_page
+  - note: "ambrette"
+    status: verified
+    sources:
+    - aam_page
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cocoa"
+    status: verified
+    sources:
+    - aam_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#e8c27a"
+  opaque: false
+  juice: "#d9992b"
+  cap: "sculpted"
+  cap_colour: "#e9cfc6"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Zumar - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/zumar
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
+- "'Rose Resins' (base) left out as not a clear single note."

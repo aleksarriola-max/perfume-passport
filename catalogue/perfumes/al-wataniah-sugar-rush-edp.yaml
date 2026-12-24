@@ -1,0 +1,105 @@
+id: al-wataniah-sugar-rush-edp
+house: al-wataniah
+name: Sugar Rush
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    status: verified
+    sources:
+    - aw_page
+  - note: raspberry
+    status: verified
+    sources:
+    - aw_page
+  - note: pear
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: cinnamon
+    status: verified
+    sources:
+    - aw_page
+  - note: jasmine
+    status: verified
+    sources:
+    - aw_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: toffee
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Sugar Rush - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/sugar-rush
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#e04858"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#d4a030"
+  accent: "#d4a030"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f0c060"
+  source: "aw_page"

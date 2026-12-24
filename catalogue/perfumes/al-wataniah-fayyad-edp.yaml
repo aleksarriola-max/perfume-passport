@@ -1,0 +1,90 @@
+id: al-wataniah-fayyad-edp
+house: al-wataniah
+name: Fayyad
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - aw_page
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - aw_page
+  - note: clary sage
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: chestnut
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Fayyad - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/fayyad
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#e8d8d8"
+  juice: "#d0202a"
+  cap: "sculpted"
+  cap_colour: "#c4c8d0"
+  accent: "#c4c8d0"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d8dce0"
+  source: "aw_page"

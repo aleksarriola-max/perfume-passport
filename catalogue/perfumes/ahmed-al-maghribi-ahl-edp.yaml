@@ -1,0 +1,178 @@
+id: ahmed-al-maghribi-ahl-edp
+house: ahmed-al-maghribi
+name: "Ahl"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "cardamom"
+    status: verified
+    sources:
+    - aam_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - aam_page
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - aam_page
+  - note: "angelica"
+    status: verified
+    sources:
+    - aam_page
+  - note: "orange"
+    status: verified
+    sources:
+    - aam_page
+  - note: "lavender"
+    status: verified
+    sources:
+    - aam_page
+  - note: "coconut"
+    status: verified
+    sources:
+    - aam_page
+  - note: "melon"
+    status: verified
+    sources:
+    - aam_page
+  - note: "banana"
+    status: verified
+    sources:
+    - aam_page
+  - note: "raspberry"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "marine"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cyclamen"
+    status: verified
+    sources:
+    - aam_page
+  - note: "lily of the valley"
+    status: verified
+    sources:
+    - aam_page
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "cashmere wood"
+    status: verified
+    sources:
+    - aam_page
+  - note: "iris"
+    status: verified
+    sources:
+    - aam_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - aam_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - aam_page
+  - note: "magnolia"
+    status: verified
+    sources:
+    - aam_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - aam_page
+  - note: "tulip"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - aam_page
+  - note: "moss"
+    status: verified
+    sources:
+    - aam_page
+  - note: "amber"
+    status: verified
+    sources:
+    - aam_page
+  - note: "oud"
+    status: verified
+    sources:
+    - aam_page
+  - note: "caramel"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#c9a9a0"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#b89082"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Ahl - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/oriental-fragrance/ahl
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.

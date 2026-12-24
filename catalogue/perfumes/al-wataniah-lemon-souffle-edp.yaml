@@ -1,0 +1,85 @@
+id: al-wataniah-lemon-souffle-edp
+house: al-wataniah
+name: Lemon Souffle
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: raspberry
+    status: verified
+    sources:
+    - aw_page
+  - note: freesia
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Lemon Souffle - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/lemon-souffle
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2d21b"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#f4ead2"
+  accent: "#2e6b34"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "aw_page"

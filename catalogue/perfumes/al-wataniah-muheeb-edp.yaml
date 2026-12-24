@@ -1,0 +1,103 @@
+id: al-wataniah-muheeb-edp
+house: al-wataniah
+name: Muheeb
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - aw_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - aw_page
+  - note: cardamom
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: iris
+    display: Tuscan Iris
+    status: verified
+    sources:
+    - aw_page
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - aw_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - aw_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Muheeb - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/muheeb
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#c8d0e8"
+  juice: "#26358a"
+  cap: "dome"
+  cap_colour: "#d9c28a"
+  accent: "#d4af37"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d4af37"
+  source: "aw_page"

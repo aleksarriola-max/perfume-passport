@@ -1,0 +1,115 @@
+id: al-wataniah-attar-al-wesal-edp
+house: al-wataniah
+name: Attar Al Wesal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lavender
+    status: verified
+    sources:
+    - aw_page
+  - note: bergamot
+    status: verified
+    sources:
+    - aw_page
+  - note: lemon
+    status: verified
+    sources:
+    - aw_page
+  - note: mint
+    status: verified
+    sources:
+    - aw_page
+  - note: pear
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: cinnamon
+    status: verified
+    sources:
+    - aw_page
+  - note: clary sage
+    status: verified
+    sources:
+    - aw_page
+  - note: caraway
+    display: Caravay
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - aw_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+  - note: cedar
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    display: Black Vanilla Husk
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Attar Al Wesal - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/attar-al-wesal
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#18181c"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#d8dce0"
+  accent: "#1c1c1e"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#b8a8a8"
+  source: "aw_page"

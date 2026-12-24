@@ -1,0 +1,106 @@
+id: al-wataniah-rawaee-regina-edp
+house: al-wataniah
+name: Rawaee Regina
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - aw_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach
+    status: verified
+    sources:
+    - aw_page
+  - note: pear
+    status: verified
+    sources:
+    - aw_page
+  - note: raspberry
+    status: verified
+    sources:
+    - aw_page
+  - note: blackcurrant
+    display: Cassis
+    status: verified
+    sources:
+    - aw_page
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - aw_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - aw_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - aw_page
+  - note: vanilla
+    status: verified
+    sources:
+    - aw_page
+  - note: patchouli
+    status: verified
+    sources:
+    - aw_page
+  - note: heliotrope
+    status: verified
+    sources:
+    - aw_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  aw_page:
+    kind: official
+    title: Rawaee Regina - Al Wataniah (alwataniah.com)
+    url: https://www.alwataniah.com/products/rawaee-regina
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Type field), notes and top/heart/base layers come from the house's
+  own product page on alwataniah.com. Launch year and perfumer are not stated there.
+  No bottle block drawn (not observed).
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#d8c0e8"
+  juice: "#5a2aa8"
+  cap: "faceted"
+  cap_colour: "#d4af37"
+  accent: "#d4af37"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f0d9a0"
+  source: "aw_page"

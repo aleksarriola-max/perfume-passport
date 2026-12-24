@@ -1,0 +1,95 @@
+id: ahmed-al-maghribi-sheukh-edp
+house: ahmed-al-maghribi
+name: "Sheukh"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - aam_page
+  - note: "clary sage"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "rose"
+    status: verified
+    sources:
+    - aam_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - aam_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "vanilla"
+    status: verified
+    sources:
+    - aam_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - aam_page
+  - note: "ambergris"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - day
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#c0307a"
+  opaque: false
+  juice: "#c0307a"
+  cap: "block"
+  cap_colour: "#a9a2b8"
+  label: "none"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Sheukh - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/occidental-fragrance/sheukh
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.

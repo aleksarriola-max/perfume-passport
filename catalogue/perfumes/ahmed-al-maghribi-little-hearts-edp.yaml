@@ -1,0 +1,90 @@
+id: ahmed-al-maghribi-little-hearts-edp
+house: ahmed-al-maghribi
+name: "Little Hearts"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - aam_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lime"
+    status: verified
+    sources:
+    - aam_page
+  - note: "orange"
+    status: verified
+    sources:
+    - aam_page
+  heart:
+  - note: "mango"
+    status: verified
+    sources:
+    - aam_page
+  - note: "pineapple"
+    status: verified
+    sources:
+    - aam_page
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - aam_page
+  - note: "musk"
+    status: verified
+    sources:
+    - aam_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - aam_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#d8d8d8"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b8202a"
+  label: "printed"
+  label_size: "small"
+  source: aam_page
+image:
+  status: placeholder
+sources:
+  aam_page:
+    kind: official
+    title: "Little Hearts - Ahmed Al Maghribi Perfumes (ae.ahmedalmaghribi.com)"
+    url: https://ae.ahmedalmaghribi.com/en/shop/perfumes/occidental-fragrance/little-hearts
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page; the page labels top, heart and base, so layers are published. Launch year and perfumer are not stated, so they are not_verified.
