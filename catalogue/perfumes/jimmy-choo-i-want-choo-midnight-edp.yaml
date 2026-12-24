@@ -1,0 +1,107 @@
+id: jimmy-choo-i-want-choo-midnight-edp
+house: jimmy-choo
+name: "I Want Choo Midnight"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - jc_iwc_midnight
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "blackberry"
+      display: "Blackberry Granita"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+    - note: "pink pepper"
+      display: "Pink Peppercorn"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+    - note: "blackcurrant bud"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+  heart:
+    - note: "orchid"
+      display: "Night Orchid"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+    - note: "violet leaf"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+    - note: "rose"
+      display: "Crystallized Rose"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+  base:
+    - note: "cedar"
+      display: "Cedarwood Essence"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+    - note: "benzoin"
+      display: "Creamy Benzoin"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+    - note: "ambrofix"
+      status: verified
+      sources:
+        - jc_iwc_midnight
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - dark
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jc_iwc_midnight:
+    kind: official
+    title: "Jimmy Choo I Want Choo Midnight Eau de Parfum 60ml — Jimmy Choo (US)"
+    url: https://us.jimmychoo.com/en/women/fragrance/i-want-choo-midnight-60ml/jimmy-choo-i-want-choo-midnight-eau-de-parfum-60ml-IWCMIDNIGHT60MLFJCT051965.html
+    accessed: '2026-12-23'
+review_notes:
+  - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+  - Notes and layers come from the Product Details panel of the house page (Coty licence, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+  - "Pyramid as labelled on the house page. The house also calls it a floral gourmand woody fragrance."
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#5a2b6c"
+  opaque: false
+  juice: "#6b3680"
+  cap: "sphere"
+  cap_colour: "#c9a64d"
+  accent: "#c9a64d"
+  label: "plate"
+  label_size: "small"
+  source: "jc_iwc_midnight"

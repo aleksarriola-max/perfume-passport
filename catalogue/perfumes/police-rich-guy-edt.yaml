@@ -1,0 +1,99 @@
+id: police-rich-guy-edt
+house: police
+name: Rich Guy
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - mavive_page
+  - note: ginger
+    display: Nigerian Ginger
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: absinthe
+    status: verified
+    sources:
+    - mavive_page
+  - note: tobacco
+    display: Foglie di Tabacco
+    status: verified
+    sources:
+    - mavive_page
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: amberwood
+    display: Amber Woods
+    status: verified
+    sources:
+    - mavive_page
+  - note: suede
+    status: verified
+    sources:
+    - mavive_page
+  - note: tonka bean
+    display: Tonk Bean
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Rich Guy - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/rich-guy-girl/739--police-rich-guy-for-man-edt-30ml-vapo.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Top also names Cascalone, a house ingredient trademark; not added to the vocabulary (no source for its scent family) and left out. Sold in 30, 50 and 100 ml; one passport.
+bottle:
+  body: "round"
+  shoulders: "square"
+  glass: "#d4b860"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d4b860"
+  label: "none"
+  source: "mavive_page"

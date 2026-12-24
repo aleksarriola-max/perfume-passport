@@ -1,0 +1,90 @@
+id: jimmy-choo-man-extreme-edp
+house: jimmy-choo
+name: "Man Extreme"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - jc_man_extreme
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "thyme"
+      display: "Red Thyme"
+      status: verified
+      sources:
+        - jc_man_extreme
+    - note: "black pepper"
+      status: verified
+      sources:
+        - jc_man_extreme
+  heart:
+    - note: "clary sage"
+      status: verified
+      sources:
+        - jc_man_extreme
+    - note: "geranium"
+      status: verified
+      sources:
+        - jc_man_extreme
+  base:
+    - note: "tonka bean"
+      status: verified
+      sources:
+        - jc_man_extreme
+    - note: "vetiver"
+      status: verified
+      sources:
+        - jc_man_extreme
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - bold
+    - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jc_man_extreme:
+    kind: official
+    title: "Jimmy Choo Man Extreme Eau De Parfum 100ml — Jimmy Choo (US)"
+    url: https://us.jimmychoo.com/en/men/fragrance/man-extreme-100ml/jimmy-choo-man-extreme-eau-de-parfum-100ml-MANEXTREME100MLFRSB062036.html
+    accessed: '2026-12-23'
+review_notes:
+  - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+  - Notes and layers come from the Product Details panel of the house page (Coty licence, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+  - "Pyramid as labelled on the house page. Red thyme is stored as thyme with the display name kept."
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#a3162b"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#9c1428"
+  accent: "#b9bdc2"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d8b98c"
+  source: "jc_man_extreme"

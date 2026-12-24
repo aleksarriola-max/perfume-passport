@@ -1,0 +1,90 @@
+id: police-to-be-freetodare-for-him-edp
+house: police
+name: 'To Be #Freetodare for Him'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources:
+    - mavive_page
+  - note: mint
+    status: verified
+    sources:
+    - mavive_page
+  - note: cardamom
+    status: verified
+    sources:
+    - mavive_page
+  - note: cedar leaf
+    display: White Cedar Needles
+    status: verified
+    sources:
+    - mavive_page
+  - note: aquatic
+    display: Aquatic Accord
+    status: verified
+    sources:
+    - mavive_page
+  - note: geranium
+    status: verified
+    sources:
+    - mavive_page
+  - note: cedar
+    display: Virginia Cedarwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - mavive_page
+  - note: vanilla
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: 'To Be #Freetodare for Him - Mavive (Police licensee shop, mavive.com)'
+    url: https://www.mavive.com/en/to-be-freetodare/599-to-be-freetodare-edp-for-him-40-ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- No labelled pyramid; notes are those the house's description names, unlayered because it gives no layer labels.

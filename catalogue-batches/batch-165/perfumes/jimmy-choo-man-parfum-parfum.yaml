@@ -1,0 +1,102 @@
+id: jimmy-choo-man-parfum-parfum
+house: jimmy-choo
+name: "Man Parfum"
+live: true
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+    - jc_man_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "bergamot"
+      status: verified
+      sources:
+        - jc_man_parfum
+    - note: "apple"
+      status: verified
+      sources:
+        - jc_man_parfum
+    - note: "black pepper"
+      status: verified
+      sources:
+        - jc_man_parfum
+  heart:
+    - note: "lavender"
+      status: verified
+      sources:
+        - jc_man_parfum
+    - note: "orange blossom"
+      status: verified
+      sources:
+        - jc_man_parfum
+    - note: "artemisia"
+      status: verified
+      sources:
+        - jc_man_parfum
+  base:
+    - note: "amber"
+      status: verified
+      sources:
+        - jc_man_parfum
+    - note: "benzoin"
+      status: verified
+      sources:
+        - jc_man_parfum
+    - note: "patchouli"
+      status: verified
+      sources:
+        - jc_man_parfum
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - warm
+    - bold
+    - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jc_man_parfum:
+    kind: official
+    title: "Jimmy Choo Man Parfum 50ml — Jimmy Choo (US)"
+    url: https://us.jimmychoo.com/en/men/fragrance/man-parfum-50-ml/jimmy-choo-man-parfum-50ml-MANPARFUM50MLFGBBOO1791.html
+    accessed: '2026-12-23'
+review_notes:
+  - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+  - Notes and layers come from the Product Details panel of the house page (Coty licence, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+  - "Concentration: the house names the product 'Man Parfum' and prints MAN PARFUM on the bottle; it is stored as Parfum. The page does not say Eau de Parfum or Extrait."
+  - "Pyramid as labelled on the house page."
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#cfae57"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#1b1b1d"
+  accent: "#b8bcc0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "jc_man_parfum"

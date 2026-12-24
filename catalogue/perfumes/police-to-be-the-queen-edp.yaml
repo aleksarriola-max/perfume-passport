@@ -1,0 +1,103 @@
+id: police-to-be-the-queen-edp
+house: police
+name: To Be The Queen
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - mavive_page
+  - note: orange
+    status: verified
+    sources:
+    - mavive_page
+  - note: petitgrain
+    display: Petit Grain
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - mavive_page
+  - note: peach
+    status: verified
+    sources:
+    - mavive_page
+  - note: pineapple
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mavive_page
+  - note: vanilla
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: sculpted
+  shoulders: rounded
+  glass: '#e9e9e6'
+  opaque: true
+  cap: sculpted
+  cap_colour: '#c8a45a'
+  accent: '#c8a45a'
+  label: band
+  label_size: small
+  label_colour: '#c8a45a'
+  source: mavive_page
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: To Be The Queen - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/to-be-the-kingthe-queen/84-eau-de-parfum-for-her-357.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.

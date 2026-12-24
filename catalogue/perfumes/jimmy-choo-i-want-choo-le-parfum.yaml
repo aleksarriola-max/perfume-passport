@@ -1,0 +1,105 @@
+id: jimmy-choo-i-want-choo-le-parfum
+house: jimmy-choo
+name: "I Want Choo Le Parfum"
+live: false
+concentration:
+  value: "Parfum"
+  status: verified
+  sources:
+    - jc_iwc_leparfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "pear"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+    - note: "gardenia"
+      display: "Golden Gardenia"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+    - note: "blackberry"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+  heart:
+    - note: "jasmine"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+    - note: "patchouli"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+    - note: "ambrette"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+  base:
+    - note: "amber"
+      display: "Moss Amber"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+    - note: "sandalwood"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+    - note: "praline"
+      display: "Praline Accord"
+      status: verified
+      sources:
+        - jc_iwc_leparfum
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - warm
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jc_iwc_leparfum:
+    kind: official
+    title: "Jimmy Choo I Want Choo Le Parfum 60ml — Jimmy Choo (US)"
+    url: https://us.jimmychoo.com/en/women/fragrance/i-want-choo-le-parfum-60ml/jimmy-choo-i-want-choo-le-parfum-60ml-IWCLEPARFUM60MLFJCGOO1616.html
+    accessed: '2026-12-23'
+review_notes:
+  - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+  - Notes and layers come from the Product Details panel of the house page (Coty licence, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+  - "Held as draft (live: false) by the curator: the concentration is not stated plainly. The house's product name is 'Le Parfum' and the page never says Eau de Parfum or Extrait; the sister page I Want Choo With Love uses 'Le Parfum' in its name but 'EDP' in its page title. Stored as Parfum, until Aleks decides how to read 'Le Parfum'."
+  - "Pyramid as labelled on the house page. 'Moss amber' is stored as amber with the display name kept."
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#c7a455"
+  opaque: false
+  juice: "#c9a24e"
+  cap: "sphere"
+  cap_colour: "#c9a64d"
+  accent: "#c9a64d"
+  label: "plate"
+  label_size: "small"
+  source: "jc_iwc_leparfum"

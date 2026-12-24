@@ -1,0 +1,109 @@
+id: jimmy-choo-i-want-choo-forever-edp
+house: jimmy-choo
+name: "I Want Choo Forever"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+    - jc_iwc_forever
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+    - note: "strawberry"
+      display: "Wild Strawberry Delight"
+      status: verified
+      sources:
+        - jc_iwc_forever
+    - note: "pink pepper"
+      display: "Pink Peppercorn"
+      status: verified
+      sources:
+        - jc_iwc_forever
+    - note: "rose"
+      display: "Juicy Rose Note"
+      status: verified
+      sources:
+        - jc_iwc_forever
+  heart:
+    - note: "cherry"
+      display: "Black Cherry Liqueur"
+      status: verified
+      sources:
+        - jc_iwc_forever
+    - note: "almond"
+      display: "Bitter Almond Oil"
+      status: verified
+      sources:
+        - jc_iwc_forever
+    - note: "jasmine sambac"
+      status: verified
+      sources:
+        - jc_iwc_forever
+  base:
+    - note: "moss"
+      display: "Moss Accord"
+      status: verified
+      sources:
+        - jc_iwc_forever
+    - note: "vanilla"
+      display: "Vanilla Note"
+      status: verified
+      sources:
+        - jc_iwc_forever
+    - note: "tonka bean"
+      display: "Tonka Beans"
+      status: verified
+      sources:
+        - jc_iwc_forever
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+    - autumn
+    - winter
+  status: editorial
+occasions:
+  value:
+    - night
+    - date
+  status: editorial
+tags:
+  value:
+    - sweet
+    - dark
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jc_iwc_forever:
+    kind: official
+    title: "Jimmy Choo I Want Choo Forever Eau De Parfum 60ml — Jimmy Choo (US)"
+    url: https://us.jimmychoo.com/en/i-want-choo-forever-60ml/jimmy-choo-i-want-choo-forever-eau-de-parfum-60ml-JCIWCFOREVER60MLFJCB013834.html
+    accessed: '2026-12-23'
+review_notes:
+  - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+  - Notes and layers come from the Product Details panel of the house page (Coty licence, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+  - "Pyramid as labelled on the house page. The house describes the bottle as black lacquer; the photo shows clear glass fading to black at the base."
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#d9d9d9"
+  opaque: false
+  juice: "#3c3c3e"
+  cap: "sphere"
+  cap_colour: "#c9a64d"
+  accent: "#c9a64d"
+  label: "plate"
+  label_size: "small"
+  source: "jc_iwc_forever"

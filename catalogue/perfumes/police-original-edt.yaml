@@ -1,0 +1,125 @@
+id: police-original-edt
+house: police
+name: Original
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple blossom
+    status: verified
+    sources:
+    - mavive_page
+  - note: basil
+    status: verified
+    sources:
+    - mavive_page
+  - note: bergamot
+    status: verified
+    sources:
+    - mavive_page
+  - note: blood orange
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: clary sage
+    status: verified
+    sources:
+    - mavive_page
+  - note: fig leaf
+    display: Fig Leaves
+    status: verified
+    sources:
+    - mavive_page
+  - note: juniper
+    status: verified
+    sources:
+    - mavive_page
+  - note: lavender
+    display: Lavander
+    status: verified
+    sources:
+    - mavive_page
+  - note: rosemary
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: cashmere wood
+    status: verified
+    sources:
+    - mavive_page
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - mavive_page
+  - note: musk
+    status: verified
+    sources:
+    - mavive_page
+  - note: sandalwood
+    display: Sandal Wood
+    status: verified
+    sources:
+    - mavive_page
+  - note: tonka bean
+    display: Tonk Bean
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#e3e6e8'
+  opaque: false
+  juice: '#eceeef'
+  cap: block
+  cap_colour: '#3d3d3f'
+  label: plate
+  label_size: large
+  label_colour: '#4a4a4c'
+  source: mavive_page
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Original - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/profumi/75-eau-de-toilette-for-him-284.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.

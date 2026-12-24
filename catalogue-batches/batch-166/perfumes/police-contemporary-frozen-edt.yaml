@@ -1,0 +1,113 @@
+id: police-contemporary-frozen-edt
+house: police
+name: Contemporary Frozen
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - mavive_page
+  - note: lemon
+    status: verified
+    sources:
+    - mavive_page
+  - note: mandarin
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: cardamom
+    status: verified
+    sources:
+    - mavive_page
+  - note: jasmine
+    status: verified
+    sources:
+    - mavive_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - mavive_page
+  - note: pepper
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - mavive_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: musk
+    status: verified
+    sources:
+    - mavive_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mavive_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#6e93b6'
+  opaque: true
+  cap: block
+  cap_colour: '#ececef'
+  label: plate
+  label_size: large
+  label_colour: '#22406a'
+  source: mavive_page
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Contemporary Frozen - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/profumi/73-eau-de-toilette-for-him-273.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.

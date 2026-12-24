@@ -1,0 +1,102 @@
+id: police-to-be-goodvibes-for-him-edt
+house: police
+name: To Be Goodvibes for Him
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mavive_page
+  - note: black pepper
+    status: verified
+    sources:
+    - mavive_page
+  - note: clary sage
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - mavive_page
+  - note: juniper
+    status: verified
+    sources:
+    - mavive_page
+  - note: magnolia
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: amberwood
+    display: Amberwoods
+    status: verified
+    sources:
+    - mavive_page
+  - note: tobacco
+    status: verified
+    sources:
+    - mavive_page
+  - note: vetiver
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: To Be Goodvibes for Him - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/to-be-goodvibes/382-to-be-goodvibes-edt-for-him-75ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Also listed as a 40 ml product with the same pyramid; one passport.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#5a9ad8"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b8bcc4"
+  accent: "#e8f060"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c0c4cc"
+  source: "mavive_page"

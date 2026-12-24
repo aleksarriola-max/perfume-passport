@@ -1,0 +1,105 @@
+id: police-to-be-woman-edp
+house: police
+name: To Be Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: clementine
+    status: verified
+    sources:
+    - mavive_page
+  - note: apple
+    display: Granny Smith Apple
+    status: verified
+    sources:
+    - mavive_page
+  - note: lime
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: freesia
+    status: verified
+    sources:
+    - mavive_page
+  - note: jasmine
+    display: Jasmine Petal
+    status: verified
+    sources:
+    - mavive_page
+  - note: candy
+    display: Sugar Candy
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: musk
+    status: verified
+    sources:
+    - mavive_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: sculpted
+  shoulders: rounded
+  glass: '#d65cd0'
+  opaque: false
+  juice: '#c43fc2'
+  cap: cylinder
+  cap_colour: '#c9c9cd'
+  label: band
+  label_size: small
+  label_colour: '#c0c0c5'
+  source: mavive_page
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: To Be Woman - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/to-be-woman/116-eau-de-parfum-for-her-566.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.

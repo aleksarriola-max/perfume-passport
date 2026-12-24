@@ -1,0 +1,105 @@
+id: police-arsenic-edp
+house: police
+name: Arsenic
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cinnamon
+    display: Cannella
+    status: verified
+    sources:
+    - mavive_page
+  - note: coconut
+    display: Cocco
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: tobacco
+    display: Foglie di Tabacco
+    status: verified
+    sources:
+    - mavive_page
+  - note: orchid
+    display: Orchidea Viola
+    status: verified
+    sources:
+    - mavive_page
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: myrrh
+    display: Mirra
+    status: verified
+    sources:
+    - mavive_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mavive_page
+  - note: tonka bean
+    display: Tonk Bean
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Arsenic - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/abstinth-arsenic/622-arsenic-edp-30-ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Page lists some notes in Italian (Cannella, Cocco, Foglie di Tabacco, Orchidea Viola, Mirra); stored as cinnamon, coconut, tobacco, orchid, myrrh. Top 'Accordo Arsenico' is a house accord and left out.
+  Also sold as 50 ml.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#c8a8e8"
+  juice: "#8a28d0"
+  cap: "block"
+  cap_colour: "#4a4a52"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#8a8a92"
+  source: "mavive_page"

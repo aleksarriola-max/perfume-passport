@@ -1,0 +1,135 @@
+id: police-to-be-camouflage-edt
+house: police
+name: To Be Camouflage
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - mavive_page
+  - note: lemon
+    status: verified
+    sources:
+    - mavive_page
+  - note: mint
+    status: verified
+    sources:
+    - mavive_page
+  - note: apple
+    display: Red Apple Accord
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: cinnamon
+    status: verified
+    sources:
+    - mavive_page
+  - note: lavandin
+    status: verified
+    sources:
+    - mavive_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - mavive_page
+  - note: ozone
+    display: Ozonic Accord
+    status: verified
+    sources:
+    - mavive_page
+  - note: rhubarb
+    status: verified
+    sources:
+    - mavive_page
+  - note: violet
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: cashmere wood
+    display: Cashmerewood
+    status: verified
+    sources:
+    - mavive_page
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - mavive_page
+  - note: orange blossom
+    status: verified
+    sources:
+    - mavive_page
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - mavive_page
+  - note: vanilla
+    status: verified
+    sources:
+    - mavive_page
+  - note: amberwood
+    display: Woody Amber
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: To Be Camouflage - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/to-be-camouflage/157-eau-de-toilette-for-him-795.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Base lists both 'Haitian Vetiver' and 'Vetiver'; stored once (display Haitian Vetiver).
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#5a7a52"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b8bcc4"
+  accent: "#b8bcc4"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c0c4cc"
+  source: "mavive_page"

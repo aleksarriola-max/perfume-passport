@@ -1,0 +1,99 @@
+id: police-deep-blue-edt
+house: police
+name: Deep Blue
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: elemi
+    status: verified
+    sources:
+    - mavive_page
+  - note: marine
+    display: Oceanic Accord
+    status: verified
+    sources:
+    - mavive_page
+  - note: rhubarb
+    display: Rhubarb Accord
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - mavive_page
+  - note: lavandin
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: leather
+    display: Leathery Accord
+    status: verified
+    sources:
+    - mavive_page
+  - note: orcanox
+    status: verified
+    sources:
+    - mavive_page
+  - note: vetiver
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Deep Blue - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/profumi/471-deep-blue-eau-de-toilette-100-ml-.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Heart 'Green Accord' (generic) left out.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e4ecf2"
+  juice: "#1a4a80"
+  cap: "block"
+  cap_colour: "#1c1c1e"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f0f0f0"
+  source: "mavive_page"

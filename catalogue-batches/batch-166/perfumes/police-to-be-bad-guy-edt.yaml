@@ -1,0 +1,101 @@
+id: police-to-be-bad-guy-edt
+house: police
+name: To Be Bad Guy
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: nutmeg
+    status: verified
+    sources:
+    - mavive_page
+  - note: orange
+    status: verified
+    sources:
+    - mavive_page
+  - note: peppermint
+    status: verified
+    sources:
+    - mavive_page
+  - note: thyme
+    display: Red Thyme Oil
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: geranium
+    display: Silky Geranium
+    status: verified
+    sources:
+    - mavive_page
+  - note: apple
+    display: Green Apple Sorbet
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - mavive_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - mavive_page
+  - note: vanilla
+    status: verified
+    sources:
+    - mavive_page
+  - note: vetiver
+    status: verified
+    sources:
+    - mavive_page
+  - note: caramel
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: To Be Bad Guy - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/to-be-bad-guy-sweet-girl/286-to-be-bad-guy-edt-75ml-1897.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Top 'green notes' and heart 'white flower petals' are generic and left out. Sold in 40, 75 and 125 ml; one passport.

@@ -1,0 +1,99 @@
+id: police-amber-gold-edt
+house: police
+name: Amber Gold
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - mavive_page
+  - note: bitter orange
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: amber
+    status: verified
+    sources:
+    - mavive_page
+  - note: jasmine
+    display: Wild Jasmine
+    status: verified
+    sources:
+    - mavive_page
+  - note: magnolia
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: akigalawood
+    status: verified
+    sources:
+    - mavive_page
+  - note: oakmoss
+    status: verified
+    sources:
+    - mavive_page
+  - note: amberwood
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Amber Gold - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/amber-gold/597-police-amber-gold-for-woman-eau-de-toilette-100-ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- No labelled pyramid on the page. Notes and order come from the house's description, which says what opens, what the heart holds and what sits 'on bottom' (basis house_prose). 'Mineral' and a 'herbaceous
+  touch' are generic and left out.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f0e8c0"
+  juice: "#e0b020"
+  cap: "cylinder"
+  cap_colour: "#1c1c1e"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1c1c1e"
+  source: "mavive_page"

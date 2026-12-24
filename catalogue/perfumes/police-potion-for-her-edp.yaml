@@ -1,0 +1,115 @@
+id: police-potion-for-her-edp
+house: police
+name: Potion for Her
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mavive_page
+  - note: pink berries
+    status: verified
+    sources:
+    - mavive_page
+  - note: apple
+    display: Red Apple
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: rose
+    display: Damask Rose
+    status: verified
+    sources:
+    - mavive_page
+  - note: magnolia
+    status: verified
+    sources:
+    - mavive_page
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - mavive_page
+  - note: peach
+    display: White Peach
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - mavive_page
+  - note: vanilla
+    display: Creamy Vanilla
+    status: verified
+    sources:
+    - mavive_page
+  - note: amber
+    display: Enveloping Amber
+    status: verified
+    sources:
+    - mavive_page
+  - note: caramel
+    display: Salted Caramel
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Potion for Her - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/him-her/563-police-potion-love-for-her-edp-30-ml-vapo-.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Listed on the Mavive 'Him & Her' page; URL slug says 'Potion Love for Her' but the product name is 'Police Potion for Her' and the pyramid differs from Love & Power's Potion Love for Her.
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#e8d8e0"
+  juice: "#6a1a4a"
+  cap: "cylinder"
+  cap_colour: "#6a6e76"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#a8acb4"
+  source: "mavive_page"

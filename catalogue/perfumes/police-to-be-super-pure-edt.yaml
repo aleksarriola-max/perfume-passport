@@ -1,0 +1,103 @@
+id: police-to-be-super-pure-edt
+house: police
+name: To Be Super[PURE]
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mavive_page
+  - note: bigarane
+    status: verified
+    sources:
+    - mavive_page
+  - note: mandarin
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: black tea
+    display: Black Tea Essential Oil
+    status: verified
+    sources:
+    - mavive_page
+  - note: mugane
+    status: verified
+    sources:
+    - mavive_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: davana
+    display: Davana Oil Essential
+    status: verified
+    sources:
+    - mavive_page
+  - note: driftwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: maderal
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: To Be Super[PURE] - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/to-be-super-pure-/544-police-to-be-super-pure-edt-125-ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Bigarane, Mugane and Maderal are house-named ingredient trademarks; bigarane and maderal added to the vocabulary. A second Mavive listing ('copy of To Be Super[PURE]', 40 ml) has the identical pyramid.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#e8eaec"
+  juice: "#eceef0"
+  cap: "cylinder"
+  cap_colour: "#c8ccd2"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c0c4cc"
+  source: "mavive_page"

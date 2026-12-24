@@ -1,0 +1,124 @@
+id: police-extreme-edt
+house: police
+name: Extreme
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - mavive_page
+  - note: black pepper
+    status: verified
+    sources:
+    - mavive_page
+  - note: lemon
+    display: Limone
+    status: verified
+    sources:
+    - mavive_page
+  - note: mint
+    status: verified
+    sources:
+    - mavive_page
+  - note: pink berries
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - mavive_page
+  - note: lavandin
+    status: verified
+    sources:
+    - mavive_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - mavive_page
+  - note: carrot seed
+    display: Semi di carota
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: amber
+    display: Amber Cashmere
+    status: verified
+    sources:
+    - mavive_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: crystal moss
+    status: verified
+    sources:
+    - mavive_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mavive_page
+  - note: vetiver
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Extreme - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/extreme/472-extreme-eau-de-toilette-100-ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Top 'Esperidati' and heart 'Note legnose' (woody notes) are left out as generic or unclear. 'Amber Cashmere' stored as amber with the house's wording as display.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1c1c1e"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1c1c1e"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f0f0f0"
+  source: "mavive_page"

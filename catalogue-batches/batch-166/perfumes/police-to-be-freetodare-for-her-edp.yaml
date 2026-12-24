@@ -1,0 +1,90 @@
+id: police-to-be-freetodare-for-her-edp
+house: police
+name: 'To Be #Freetodare for Her'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pear
+    status: verified
+    sources:
+    - mavive_page
+  - note: lemon
+    status: verified
+    sources:
+    - mavive_page
+  - note: mandarin
+    display: Italian Mandarin
+    status: verified
+    sources:
+    - mavive_page
+  - note: jasmine
+    display: Arabian Jasmine
+    status: verified
+    sources:
+    - mavive_page
+  - note: heliotrope
+    status: verified
+    sources:
+    - mavive_page
+  - note: freesia
+    status: verified
+    sources:
+    - mavive_page
+  - note: vanilla
+    status: verified
+    sources:
+    - mavive_page
+  - note: cocoa
+    display: Cocoa Beans
+    status: verified
+    sources:
+    - mavive_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: 'To Be #Freetodare for Her - Mavive (Police licensee shop, mavive.com)'
+    url: https://www.mavive.com/en/to-be-freetodare/602-to-be-freetodare-edp-for-her-40-ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- No labelled pyramid; the description labels top and middle only, so notes are unlayered.

@@ -1,0 +1,104 @@
+id: police-love-cherry-edt
+house: police
+name: Love Cherry
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    status: verified
+    sources:
+    - mavive_page
+  - note: pear
+    display: Crunchy Pear
+    status: verified
+    sources:
+    - mavive_page
+  - note: lemon
+    display: Italian Lemon EO
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: coffee
+    display: Coffee Accord
+    status: verified
+    sources:
+    - mavive_page
+  - note: jasmine
+    status: verified
+    sources:
+    - mavive_page
+  - note: mugane
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: cedar
+    display: Cedarwood UPC
+    status: verified
+    sources:
+    - mavive_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mavive_page
+  - note: vanilla
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Love Cherry - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/love-cherry/722-police-love-cherry-for-woman-eau-de-toilette-100-ml-.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f4e8ec"
+  juice: "#f6d0d8"
+  cap: "block"
+  cap_colour: "#c01848"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c01848"
+  source: "mavive_page"

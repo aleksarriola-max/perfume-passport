@@ -1,0 +1,97 @@
+id: police-to-be-hyperverse-for-woman-edp
+house: police
+name: To Be Hyperverse for Woman
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mavive_page
+  - note: cherry
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - mavive_page
+  - note: tuberose
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: ambrettolide
+    status: verified
+    sources:
+    - mavive_page
+  - note: cedar
+    display: Cedarwood Virginia
+    status: verified
+    sources:
+    - mavive_page
+  - note: tonka bean
+    display: Tonk Bean
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: To Be Hyperverse for Woman - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/home/778-copy-of-police-to-be-hyperverse-for-man-edt-40ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- URL slug reads 'copy of ... for man' but the page title and pyramid are for the Woman EDP 75 ml. 'Hivernal NEO' (top, house ingredient name) and 'Helvetodile' (heart, spelt so on the page) are left out
+  rather than guessed.
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#e8e4e0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c0c4cc"
+  accent: "#c0c4cc"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c0c4cc"
+  source: "mavive_page"

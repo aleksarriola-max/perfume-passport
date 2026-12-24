@@ -1,0 +1,93 @@
+id: police-potion-for-him-edp
+house: police
+name: Potion for Him
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - mavive_page
+  - note: elemi
+    status: verified
+    sources:
+    - mavive_page
+  - note: rhubarb
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: cannabis
+    display: Cannabis Accord
+    status: verified
+    sources:
+    - mavive_page
+  - note: hazelnut
+    status: verified
+    sources:
+    - mavive_page
+  - note: incense
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - mavive_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Potion for Him - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/him-her/562-police-potion-power-for-him-edp-100-ml-vapo-.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- Listed on the Mavive 'Him & Her' page; the product title reads 'Police Potion Power for Him EDP 100 ml' while the product name reads 'Police Potion for Him'. Pyramid differs from the Love & Power Potion
+  Power for Him, so it is its own passport.

@@ -1,0 +1,128 @@
+id: police-cosmopolitan-edt
+house: police
+name: Cosmopolitan
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mavive_page
+  - note: clary sage
+    status: verified
+    sources:
+    - mavive_page
+  - note: lavender
+    status: verified
+    sources:
+    - mavive_page
+  - note: lemon
+    status: verified
+    sources:
+    - mavive_page
+  - note: mint
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - mavive_page
+  - note: jasmine
+    status: verified
+    sources:
+    - mavive_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - mavive_page
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - mavive_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: musk
+    status: verified
+    sources:
+    - mavive_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - mavive_page
+  - note: vanilla
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#e1e8f0'
+  opaque: false
+  juice: '#dce6f2'
+  cap: block
+  cap_colour: '#2b4b7b'
+  label: plate
+  label_size: large
+  label_colour: '#27487c'
+  source: mavive_page
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Cosmopolitan - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/profumi/78-eau-de-toilette-for-him-305.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- The house's top-note list also names a 'Cold Spicy Accord', a house accord, which is left out.

@@ -1,0 +1,103 @@
+id: police-absinthe-edp
+house: police
+name: Absinthe
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - mavive_page
+  - note: cannabis
+    status: verified
+    sources:
+    - mavive_page
+  - note: mandarin
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: absinthe
+    status: verified
+    sources:
+    - mavive_page
+  - note: sage
+    display: Salvia
+    status: verified
+    sources:
+    - mavive_page
+  - note: star anise
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - mavive_page
+  - note: vetiver
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Absinthe - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/abstinth-arsenic/625-absinthe-edp-30ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- '''Salvia'' is Italian for sage. Also sold as 50 ml.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#c8e8c0"
+  juice: "#58c038"
+  cap: "block"
+  cap_colour: "#4a4a52"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#8a8a92"
+  source: "mavive_page"

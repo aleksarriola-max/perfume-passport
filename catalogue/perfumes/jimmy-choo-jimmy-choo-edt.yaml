@@ -1,0 +1,80 @@
+id: jimmy-choo-jimmy-choo-edt
+house: jimmy-choo
+name: "Jimmy Choo"
+live: false
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+    - jc_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  heart:
+    - note: "rose tea"
+      display: "Tea Rose"
+      status: verified
+      sources:
+        - jc_edt
+    - note: "orchid"
+      display: "Tiger Orchid"
+      status: verified
+      sources:
+        - jc_edt
+  base:
+    - note: "cedar"
+      display: "Cedar Wood"
+      status: verified
+      sources:
+        - jc_edt
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+    - spring
+    - autumn
+  status: editorial
+occasions:
+  value:
+    - day
+    - date
+  status: editorial
+tags:
+  value:
+    - bright
+    - elegant
+    - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jc_edt:
+    kind: official
+    title: "Jimmy Choo Eau De Toilette 60ml — Jimmy Choo (US)"
+    url: https://us.jimmychoo.com/en/jimmy-choo-60ml/jimmy-choo-eau-de-toilette-60ml-JCEDT60MLFLPK110653.html
+    accessed: '2026-12-23'
+review_notes:
+  - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+  - Notes and layers come from the Product Details panel of the house page (Coty licence, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
+  - "Draft: the house page names only three notes (tea rose, tiger orchid, cedar wood), under the four needed. 'Green top note' and 'vibrant wood' are too generic to be notes."
+  - "house_prose: the page orders the notes as top / heart / bottom without a formal pyramid."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#b9a6ad"
+  opaque: false
+  juice: "#c9b4ba"
+  cap: "block"
+  cap_colour: "#18181a"
+  accent: "#b9bcc0"
+  label: "printed"
+  label_size: "small"
+  source: "jc_edt"

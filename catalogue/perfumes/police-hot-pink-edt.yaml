@@ -1,0 +1,76 @@
+id: police-hot-pink-edt
+house: police
+name: Hot Pink
+live: false
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: caramel
+    status: verified
+    sources:
+    - mavive_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - mavive_page
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Hot Pink - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/hot-pink/598-police-hot-pink-eau-de-toilette-100-ml.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- 'No labelled pyramid. The description names only caramel, osmanthus and ylang ylang as materials (plus ''citrusy floral'', ''oriental and musky shades'', which are generic), so fewer than 4 verified notes:
+  draft.'
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f8eaee"
+  juice: "#f8c8d4"
+  cap: "block"
+  cap_colour: "#e81888"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e81888"
+  source: "mavive_page"

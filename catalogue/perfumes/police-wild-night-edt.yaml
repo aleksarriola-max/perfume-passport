@@ -1,0 +1,105 @@
+id: police-wild-night-edt
+house: police
+name: Wild Night
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - mavive_page
+  - note: apple
+    display: Crunchy Apple
+    status: verified
+    sources:
+    - mavive_page
+  - note: grapefruit
+    display: Pink Grapefruit EO
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: coffee
+    display: Coffee Powder
+    status: verified
+    sources:
+    - mavive_page
+  - note: lavender
+    display: Lavander
+    status: verified
+    sources:
+    - mavive_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: amber
+    display: Mineral Amber
+    status: verified
+    sources:
+    - mavive_page
+  - note: patchouli
+    status: verified
+    sources:
+    - mavive_page
+  - note: sandalwood
+    display: Sandal Wood
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Wild Night - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/wild-night/723-police-wild-night-for-man-eau-de-toilette-100-ml-.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#1c2a5c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#101018"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#2a3c80"
+  source: "mavive_page"

@@ -1,0 +1,105 @@
+id: police-potion-love-for-her-edp
+house: police
+name: Potion Love for Her
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mavive_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mavive_page
+  - note: grapefruit
+    status: verified
+    sources:
+    - mavive_page
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - mavive_page
+  heart:
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - mavive_page
+  - note: rose
+    status: verified
+    sources:
+    - mavive_page
+  - note: tuberose
+    status: verified
+    sources:
+    - mavive_page
+  base:
+  - note: ambramone
+    status: verified
+    sources:
+    - mavive_page
+  - note: peach
+    display: Pesca
+    status: verified
+    sources:
+    - mavive_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - mavive_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mavive_page:
+    kind: official
+    title: Potion Love for Her - Mavive (Police licensee shop, mavive.com)
+    url: https://www.mavive.com/en/love-power/457-police-potion-love-for-her-edp-30-ml-vapo-.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
+  is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
+- '''Pesca'' is Italian for peach.'
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f0d8ea"
+  juice: "#d0208a"
+  cap: "cylinder"
+  cap_colour: "#6a6e76"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#a8acb4"
+  source: "mavive_page"
