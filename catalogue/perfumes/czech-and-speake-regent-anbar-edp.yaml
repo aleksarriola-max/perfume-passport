@@ -1,0 +1,106 @@
+id: czech-and-speake-regent-anbar-edp
+house: czech-and-speake
+name: "Regent Anbar"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - cs_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "amber"
+    status: verified
+    sources:
+    - cs_page
+  heart:
+  - note: "magnolia"
+    status: verified
+    sources:
+    - cs_page
+  - note: "sugar"
+    display: "Icing sugar"
+    status: verified
+    sources:
+    - cs_page
+  - note: "amber"
+    status: verified
+    sources:
+    - cs_page
+  base:
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - cs_page
+  - note: "blond woods"
+    display: "Blond woods"
+    status: verified
+    sources:
+    - cs_page
+  - note: "musk"
+    status: verified
+    sources:
+    - cs_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - cs_page
+  - note: "moss"
+    status: verified
+    sources:
+    - cs_page
+  - note: "amber"
+    status: verified
+    sources:
+    - cs_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cs_page:
+    kind: official
+    title: "Regent Anbar Eau de Parfum 100ml - Czech & Speake (czechandspeake.com)"
+    url: https://czechandspeake.com/products/regent-anbar
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
+- "Left out: \"tropical fruit\" (top, not a clear single note), and the aroma-chemicals Hedoine and Aromalide (middle)."
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f0d8d8"
+  juice: "#c8101c"
+  cap: "cylinder"
+  cap_colour: "#d4af37"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d4af37"
+  source: "cs_page"

@@ -1,0 +1,80 @@
+id: czech-and-speake-dark-rose-edp
+house: czech-and-speake
+name: "Dark Rose"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - cs_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "rose"
+    display: "Rose of Taif"
+    status: verified
+    sources:
+    - cs_page
+  - note: "oud"
+    display: "Cambodian Oud"
+    status: verified
+    sources:
+    - cs_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - cs_page
+  - note: "lily"
+    status: verified
+    sources:
+    - cs_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cs_page:
+    kind: official
+    title: "Dark Rose Eau de Parfum - Czech & Speake (czechandspeake.com)"
+    url: https://czechandspeake.com/products/dark-rose-eau-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
+- "Only four materials are named; the text mentions saffron as a middle note and no other layers, so all are unlayered (D-011)."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#e8dce8"
+  juice: "#8a3a8a"
+  cap: "cylinder"
+  cap_colour: "#d4a838"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d4af37"
+  source: "cs_page"

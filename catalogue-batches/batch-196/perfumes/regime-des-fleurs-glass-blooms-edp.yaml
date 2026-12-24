@@ -1,0 +1,93 @@
+id: regime-des-fleurs-glass-blooms-edp
+house: regime-des-fleurs
+name: Glass Blooms
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rdf_glass_blooms
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peony
+    status: verified
+    sources:
+    - rdf_glass_blooms
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - rdf_glass_blooms
+  - note: grape
+    display: Riesling Grape
+    status: verified
+    sources:
+    - rdf_glass_blooms
+  heart:
+  - note: incense
+    status: verified
+    sources:
+    - rdf_glass_blooms
+  - note: rose
+    display: Tea Rose
+    status: verified
+    sources:
+    - rdf_glass_blooms
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - rdf_glass_blooms
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - rdf_glass_blooms
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - rdf_glass_blooms
+  - note: ambrette
+    display: Ambrette Musks
+    status: verified
+    sources:
+    - rdf_glass_blooms
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rdf_glass_blooms:
+    kind: official
+    title: Glass Blooms - Régime des Fleurs (regimedesfleurs.com)
+    url: https://regimedesfleurs.com/products/copy-of-glass-blooms
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.

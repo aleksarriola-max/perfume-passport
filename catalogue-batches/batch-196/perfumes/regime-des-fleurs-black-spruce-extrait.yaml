@@ -1,0 +1,90 @@
+id: regime-des-fleurs-black-spruce-extrait
+house: regime-des-fleurs
+name: Black Spruce
+live: true
+concentration:
+  value: Extrait
+  status: verified
+  sources:
+  - rdf_black_spruce
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: spruce
+    display: Spruce Needle
+    status: verified
+    sources:
+    - rdf_black_spruce
+  - note: cardamom
+    status: verified
+    sources:
+    - rdf_black_spruce
+  - note: nutmeg
+    status: verified
+    sources:
+    - rdf_black_spruce
+  heart:
+  - note: coffee
+    display: Coffee Absolute
+    status: verified
+    sources:
+    - rdf_black_spruce
+  - note: olibanum
+    status: verified
+    sources:
+    - rdf_black_spruce
+  - note: vetiver
+    status: verified
+    sources:
+    - rdf_black_spruce
+  base:
+  - note: labdanum
+    status: verified
+    sources:
+    - rdf_black_spruce
+  - note: sandalwood
+    status: verified
+    sources:
+    - rdf_black_spruce
+  - note: cream
+    status: verified
+    sources:
+    - rdf_black_spruce
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rdf_black_spruce:
+    kind: official
+    title: Black Spruce - Régime des Fleurs (regimedesfleurs.com)
+    url: https://regimedesfleurs.com/products/black-spruce
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.
+- The page labels it 'Fait Main Extrait', a holiday limited edition shown as available until 31 December 2026; stored as Extrait.

@@ -1,0 +1,81 @@
+id: czech-and-speake-ausonia-edp
+house: czech-and-speake
+name: "Ausonia"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - cs_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "ozone"
+    display: "Oceanic ozone"
+    status: verified
+    sources:
+    - cs_page
+  - note: "melon"
+    display: "Sweet melon"
+    status: verified
+    sources:
+    - cs_page
+  - note: "apple"
+    display: "Sharp apple"
+    status: verified
+    sources:
+    - cs_page
+  - note: "pine"
+    display: "Pine forests"
+    status: verified
+    sources:
+    - cs_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cs_page:
+    kind: official
+    title: "Ausonia Eau de Parfum - Czech & Speake (czechandspeake.com)"
+    url: https://czechandspeake.com/products/ausonia-eau-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
+- "The page names these four materials in one sentence with no layers, so they are unlayered (D-011)."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f4f0e8"
+  juice: "#f0d898"
+  cap: "cylinder"
+  cap_colour: "#b8bcc4"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#6a4a2a"
+  source: "cs_page"

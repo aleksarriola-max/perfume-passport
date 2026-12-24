@@ -1,0 +1,67 @@
+id: czech-and-speake-frankincense-and-myrrh-edp
+house: czech-and-speake
+name: "Frankincense & Myrrh"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - cs_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "frankincense"
+    status: verified
+    sources:
+    - cs_page
+  - note: "myrrh"
+    status: verified
+    sources:
+    - cs_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - cs_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - cs_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cs_page:
+    kind: official
+    title: "Frankincense & Myrrh Eau De Parfum 15ml - Czech & Speake (czechandspeake.com)"
+    url: https://czechandspeake.com/products/frankincense-and-myrrh-eau-de-parfum-15ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
+- "Sourced from the 15 ml page. Myrrh comes from the name and the benefits text; no layers given."

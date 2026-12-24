@@ -1,0 +1,128 @@
+id: lubin-upper-ten-edp
+house: lubin
+name: "Upper Ten"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Thomas Fontaine"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "cardamom"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "juniper"
+    display: "Juniper berry"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "cinnamon"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "geranium"
+    display: "Geranium essence"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "leather"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "peach"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "cedar"
+    display: "Cedar wood"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "amber"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "musk"
+    display: "White musk"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#121212"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#efe6d6"
+  label: "none"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Upper Ten - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/upper-ten
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "top layer: not stored as separate notes: bay rose."
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

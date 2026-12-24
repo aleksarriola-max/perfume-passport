@@ -1,0 +1,76 @@
+id: czech-and-speake-mimosa-edp
+house: czech-and-speake
+name: "Mimosa"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - cs_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "geranium"
+    status: verified
+    sources:
+    - cs_page
+  - note: "ylang-ylang"
+    status: verified
+    sources:
+    - cs_page
+  heart:
+  - note: "mimosa"
+    status: verified
+    sources:
+    - cs_page
+  - note: "jasmine"
+    status: verified
+    sources:
+    - cs_page
+  base:
+  - note: "clove"
+    status: verified
+    sources:
+    - cs_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - cs_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cs_page:
+    kind: official
+    title: "Mimosa Eau de Parfum - Czech & Speake (czechandspeake.com)"
+    url: https://czechandspeake.com/products/mimosa-eau-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
+- "Page also sells a 100 ml size (separate page); one passport covers all sizes. The house describes the order as first blend, heart and base."

@@ -1,0 +1,138 @@
+id: lubin-gin-fizz-edt
+house: lubin
+name: "Gin Fizz"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Henri Giboulet and Thomas Fontaine"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "lemon"
+    display: "Sicilian lemon"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "mandarin"
+    display: "Messina mandarin"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "juniper"
+    display: "Juniper berry"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "iris"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "galbanum"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "rose"
+    display: "Rose absolute"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "jasmine"
+    display: "Turkish jasmine"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "swamp lily"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "benzoin"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "iris"
+    display: "Iris from Florence"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "vetiver"
+    display: "Vetiver grass"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "oakmoss"
+    display: "Oak moss"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "musk"
+    display: "White musk"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#eef0dc"
+  cap: "flat"
+  cap_colour: "#e8eef2"
+  accent: "#c9a85c"
+  label: "none"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Gin Fizz - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/gin-fizz
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

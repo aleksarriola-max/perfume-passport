@@ -1,0 +1,124 @@
+id: lubin-itasca-edp
+house: lubin
+name: "Itasca"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Lucien Ferrero and Thomas Fontaine"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "neroli"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "mandarin"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "juniper"
+    display: "Juniper berry"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "clove"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "clary sage"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "nutmeg"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "pine"
+    display: "Red pine"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "incense"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "myrrh"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "amber"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#eceff1"
+  opaque: false
+  juice: "#ece2b0"
+  cap: "block"
+  cap_colour: "#1a1a1a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#9c8d84"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Itasca - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/itasca
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

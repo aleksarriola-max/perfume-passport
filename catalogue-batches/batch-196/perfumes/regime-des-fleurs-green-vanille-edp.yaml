@@ -1,0 +1,93 @@
+id: regime-des-fleurs-green-vanille-edp
+house: regime-des-fleurs
+name: Green Vanille
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rdf_green_vanille
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: hazelnut
+    display: Green Hazelnut
+    status: verified
+    sources:
+    - rdf_green_vanille
+  - note: almond milk
+    status: verified
+    sources:
+    - rdf_green_vanille
+  - note: chamomile
+    display: Blue Chamomile
+    status: verified
+    sources:
+    - rdf_green_vanille
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - rdf_green_vanille
+  - note: coriander
+    status: verified
+    sources:
+    - rdf_green_vanille
+  - note: benzoin
+    display: Benzoin Siam
+    status: verified
+    sources:
+    - rdf_green_vanille
+  base:
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - rdf_green_vanille
+  - note: cedar
+    display: Atlas Cedar
+    status: verified
+    sources:
+    - rdf_green_vanille
+  - note: sandalwood
+    display: New Caledonian Sandalwood
+    status: verified
+    sources:
+    - rdf_green_vanille
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rdf_green_vanille:
+    kind: official
+    title: Green Vanille - Régime des Fleurs (regimedesfleurs.com)
+    url: https://regimedesfleurs.com/products/green-vanille
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.

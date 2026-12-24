@@ -1,0 +1,110 @@
+id: czech-and-speake-cuba-edp
+house: czech-and-speake
+name: "Cuba"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - cs_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - cs_page
+  - note: "lime"
+    status: verified
+    sources:
+    - cs_page
+  - note: "peppermint"
+    status: verified
+    sources:
+    - cs_page
+  - note: "rum"
+    status: verified
+    sources:
+    - cs_page
+  heart:
+  - note: "clove"
+    status: verified
+    sources:
+    - cs_page
+  - note: "bay"
+    display: "Bay"
+    status: verified
+    sources:
+    - cs_page
+  - note: "rose"
+    status: verified
+    sources:
+    - cs_page
+  base:
+  - note: "tobacco"
+    status: verified
+    sources:
+    - cs_page
+  - note: "frankincense"
+    status: verified
+    sources:
+    - cs_page
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - cs_page
+  - note: "vetiver"
+    status: verified
+    sources:
+    - cs_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cs_page:
+    kind: official
+    title: "Cuba Eau de Parfum - Czech & Speake (czechandspeake.com)"
+    url: https://czechandspeake.com/products/cuba-eau-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
+- "The house calls the layers top, middle and base notes in its text."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f0e0e0"
+  juice: "#d01818"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#111111"
+  source: "cs_page"

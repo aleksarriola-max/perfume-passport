@@ -1,0 +1,122 @@
+id: lubin-leau-neuve-edt
+house: lubin
+name: "L'Eau Neuve"
+live: true
+concentration:
+  value: "Eau de Toilette"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  value: 1968
+  status: verified
+  sources:
+  - lubin_page
+perfumer:
+  value: "Roger Broudoux and Thomas Fontaine"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "orange"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "lavender"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "thyme"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "clary sage"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "coriander"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "marjoram"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "cedar"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "oakmoss"
+    display: "Oak moss"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#eceff1"
+  opaque: false
+  juice: "#efe9b8"
+  cap: "block"
+  cap_colour: "#1a1a1a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e0906e"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "L'Eau Neuve - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/leau-neuve
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year 1968 from the page text 'created in 1968'; the current bottle is a house reissue."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

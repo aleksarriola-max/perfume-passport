@@ -1,0 +1,106 @@
+id: lubin-attique-edp
+house: lubin
+name: "Attique"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Vanina Muracciole"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "sea spray"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "basil"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "jasmine"
+    display: "Egyptian jasmine"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "fig"
+    display: "Barbary fig tree"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "cedar"
+    display: "Virginia cedar"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#eceff1"
+  opaque: false
+  juice: "#efe6b0"
+  cap: "block"
+  cap_colour: "#1a1a1a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#a07a9a"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Attique - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/attique
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "base layer: not stored as separate notes: solar notes."
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

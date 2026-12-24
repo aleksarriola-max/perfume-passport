@@ -1,0 +1,127 @@
+id: anfar-london-midnight-frost-eclipse-extrait-de-parfum
+house: anfar-london
+name: Midnight Frost Eclipse
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - anfar_midnight_frost_eclipse
+launch_year:
+  status: not_verified
+perfumer:
+  value: Ahmedullah Anfar
+  status: verified
+  sources:
+  - anfar_midnight_frost_eclipse
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: grapefruit
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: bergamot
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: melon
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  heart:
+  - note: cypress
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: lavender
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: coconut
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: pear
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: sea salt
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: cedar
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: benzoin
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: ambrofix
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+  - note: tonka bean
+    status: verified
+    sources:
+    - anfar_midnight_frost_eclipse
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  anfar_midnight_frost_eclipse:
+    kind: official
+    title: Midnight Frost Eclipse Extrait de Parfum - Anfar London (anfarlondon.com)
+    url: https://www.anfarlondon.com/fragrance/midnight-frost-eclipse/
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes with top/heart/base layers and perfumer come from the house's
+  own product page.
+- '''Mineral amber'' (top) dropped: not a clear single note. ''Italian bergamot''
+  stored as bergamot; ''cedarwood'' as cedar.'
+- Launch year is not stated on the house page, so it is not_verified.
+- 'No bottle block: the official photo was not viewed in this run.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#1a2a88"
+  opaque: true
+  cap: "block"
+  cap_colour: "#101014"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#2a3a90"
+  source: "anfar_midnight_frost_eclipse"

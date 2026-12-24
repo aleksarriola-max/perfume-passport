@@ -1,0 +1,111 @@
+id: lubin-kigriz-edp
+house: lubin
+name: "Kigriz"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Delphine Thierry"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "lime"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "verbena"
+    display: "Exotic verbena"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "thyme"
+    display: "Lemon thyme"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "mate"
+    display: "Green maté"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "chestnut"
+    display: "Chestnut blossom"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "musk"
+    display: "White musk"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "ambergris"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#e8ecd2"
+  cap: "dome"
+  cap_colour: "#1f8f5f"
+  accent: "#c9a85c"
+  label: "none"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Kigriz - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/kigriz-100ml
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "The house lists this as a 100 ml product page."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

@@ -1,0 +1,93 @@
+id: regime-des-fleurs-blood-spider-orchids-edp
+house: regime-des-fleurs
+name: Blood Spider Orchids
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rdf_blood_spider_orchids
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cinnamon
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+  - note: clove
+    display: Smoked Clove
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+  - note: nutmeg
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+  heart:
+  - note: frankincense
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+  - note: jasmine
+    display: Egyptian Jasmine
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+  - note: patchouli
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+  base:
+  - note: tonka bean
+    display: Tonka Absolute
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+  - note: benzoin
+    display: Benzoin Siam
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+  - note: cedar
+    display: Blood Cedar Oil
+    status: verified
+    sources:
+    - rdf_blood_spider_orchids
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rdf_blood_spider_orchids:
+    kind: official
+    title: Blood Spider Orchids - Régime des Fleurs (regimedesfleurs.com)
+    url: https://regimedesfleurs.com/products/blood-spider-orchids-edp
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.

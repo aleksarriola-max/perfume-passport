@@ -1,0 +1,105 @@
+id: lubin-kismet-edp
+house: lubin
+name: "Kismet"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Thomas Fontaine"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "lemon"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "petitgrain"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "rose"
+    display: "Rose centifolia absolute"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "patchouli"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "labdanum"
+    display: "Labdanum cistus"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "opoponax"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "vanilla"
+    display: "Bourbon vanilla"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#e9ecd0"
+  cap: "dome"
+  cap_colour: "#1f3d58"
+  accent: "#c9a85c"
+  label: "none"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Kismet - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/kismet
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "heart layer: not stored as separate notes: Bulgarian rose essence (duplicate of rose)."
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

@@ -1,0 +1,110 @@
+id: lubin-grisette-edp
+house: lubin
+name: "Grisette"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Thomas Fontaine"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "grapefruit"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "bergamot"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "rose"
+    display: "Rose concrete"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "iris"
+    display: "Iris concrete"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "incense"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "musk"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "amber"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "cedar"
+    display: "Cedar wood"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "vanilla"
+    display: "Madagascan vanilla absolute"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#f4f2ee"
+  cap: "flat"
+  cap_colour: "#e58a76"
+  accent: "#c9a85c"
+  label: "none"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Grisette - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/grisette
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "top layer: not stored as separate notes: citrus."
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

@@ -1,0 +1,143 @@
+id: czech-and-speake-figwood-no-3-edp
+house: czech-and-speake
+name: "Figwood No. 3"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - cs_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - cs_page
+  - note: "rosewood"
+    status: verified
+    sources:
+    - cs_page
+  - note: "cardamom"
+    status: verified
+    sources:
+    - cs_page
+  - note: "saffron"
+    status: verified
+    sources:
+    - cs_page
+  - note: "star anise"
+    status: verified
+    sources:
+    - cs_page
+  - note: "davana"
+    status: verified
+    sources:
+    - cs_page
+  heart:
+  - note: "jasmine"
+    display: "Egyptian jasmine"
+    status: verified
+    sources:
+    - cs_page
+  - note: "osmanthus"
+    status: verified
+    sources:
+    - cs_page
+  - note: "rose"
+    display: "Turkish rose"
+    status: verified
+    sources:
+    - cs_page
+  - note: "mate"
+    status: verified
+    sources:
+    - cs_page
+  - note: "fig"
+    display: "Fig accord"
+    status: verified
+    sources:
+    - cs_page
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - cs_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - cs_page
+  - note: "labdanum"
+    status: verified
+    sources:
+    - cs_page
+  - note: "tonka bean"
+    display: "Tonka"
+    status: verified
+    sources:
+    - cs_page
+  - note: "amber"
+    status: verified
+    sources:
+    - cs_page
+  - note: "musk"
+    status: verified
+    sources:
+    - cs_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - cs_page
+  - note: "moss"
+    status: verified
+    sources:
+    - cs_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  cs_page:
+    kind: official
+    title: "Figwood No. 3 Eau de Parfum 100ml - Czech & Speake (czechandspeake.com)"
+    url: https://czechandspeake.com/products/figwood-no-3
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
+- "Fig is listed by the house as a fig accord."
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f0d8d8"
+  juice: "#c8101c"
+  cap: "cylinder"
+  cap_colour: "#d4af37"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d4af37"
+  source: "cs_page"

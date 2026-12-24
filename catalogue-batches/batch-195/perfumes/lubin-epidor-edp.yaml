@@ -1,0 +1,102 @@
+id: lubin-epidor-edp
+house: lubin
+name: "Epidor"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Thomas Fontaine"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "violet"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "plum"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "cedar"
+    display: "Cedar wood"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "vanilla"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#f3efe2"
+  cap: "flat"
+  cap_colour: "#e8a23a"
+  accent: "#c9a85c"
+  label: "none"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Epidor - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/epidor
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

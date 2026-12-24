@@ -1,0 +1,114 @@
+id: lubin-upper-ten-for-her-edp
+house: lubin
+name: "Upper Ten for Her"
+live: true
+concentration:
+  value: "Eau de Parfum"
+  status: verified
+  sources:
+  - lubin_page
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Delphine Thierry"
+  status: verified
+  sources:
+  - lubin_page
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "grape"
+    display: "Isabella grape"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "elemi"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "artemisia"
+    status: verified
+    sources:
+    - lubin_page
+  heart:
+  - note: "rose"
+    display: "Bulgarian rose"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "raspberry"
+    display: "Raspberry liqueur"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "sichuan pepper"
+    status: verified
+    sources:
+    - lubin_page
+  base:
+  - note: "amber"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "frankincense"
+    status: verified
+    sources:
+    - lubin_page
+  - note: "chocolate"
+    display: "Dark chocolate"
+    status: verified
+    sources:
+    - lubin_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#f0d98a"
+  cap: "flat"
+  cap_colour: "#1a1a1a"
+  accent: "#c9a85c"
+  label: "none"
+  source: lubin_page
+image:
+  status: placeholder
+sources:
+  lubin_page:
+    kind: official
+    title: "Upper Ten for Her - LUBIN Perfumes, Official Eshop (lubin.eu)"
+    url: https://www.lubin.eu/en/products/upper-ten-for-her
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes, layers and perfumer come from the house's own product page, which labels top, heart and base.
+- "base layer: not stored as separate notes: precious woods."
+- "Mapped names: house wording kept as display where it differs from the note id."
+- "Launch year is not stated as a launch date on the page, so it is not_verified."
+- "Bottle drawn from the official product photo (colours estimated by eye; photo seen on the house collection page)."

@@ -1,0 +1,98 @@
+id: regime-des-fleurs-cacti-edp
+house: regime-des-fleurs
+name: Cacti
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rdf_cacti
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - rdf_cacti
+  - note: shiso
+    display: Shiso Leaf
+    status: verified
+    sources:
+    - rdf_cacti
+  - note: violet
+    status: verified
+    sources:
+    - rdf_cacti
+  heart:
+  - note: mimosa
+    status: verified
+    sources:
+    - rdf_cacti
+  - note: cucumber
+    display: Cucumber Water
+    status: verified
+    sources:
+    - rdf_cacti
+  - note: heliotrope
+    status: verified
+    sources:
+    - rdf_cacti
+  - note: jasmine sambac
+    display: Jasmin Sambac
+    status: verified
+    sources:
+    - rdf_cacti
+  base:
+  - note: black tea
+    status: verified
+    sources:
+    - rdf_cacti
+  - note: mate
+    display: Maté
+    status: verified
+    sources:
+    - rdf_cacti
+  - note: amber
+    display: Crisp Amber
+    status: verified
+    sources:
+    - rdf_cacti
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rdf_cacti:
+    kind: official
+    title: Cacti - Régime des Fleurs (regimedesfleurs.com)
+    url: https://regimedesfleurs.com/products/cacti
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.
