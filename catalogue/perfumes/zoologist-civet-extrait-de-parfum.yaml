@@ -1,0 +1,180 @@
+id: zoologist-civet-extrait-de-parfum
+house: zoologist
+name: "Civet"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - zp_civet
+    - zp_faq
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Shelley Waddington"
+  status: verified
+  sources:
+    - zp_civet
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "black pepper"
+    display: "Black Pepper"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "lemon"
+    display: "Lemon"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "orange"
+    display: "Orange"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "tarragon"
+    display: "Tarragon"
+    status: verified
+    sources:
+      - zp_civet
+  heart:
+  - note: "carnation"
+    display: "Carnation"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "frangipani"
+    display: "Frangipani"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "heliotrope"
+    display: "Heliotrope"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "hyacinth"
+    display: "Hyacinth"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "linden blossom"
+    display: "Linden-blossom"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "tuberose"
+    display: "Tuberose"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "ylang-ylang"
+    display: "Ylang"
+    status: verified
+    sources:
+      - zp_civet
+  base:
+  - note: "balsam"
+    display: "Balsams"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "civet"
+    display: "Civet"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "coffee"
+    display: "Coffee"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "incense"
+    display: "Incense"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "labdanum"
+    display: "Labdanum"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "musk"
+    display: "Musks"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "oakmoss"
+    display: "Oakmoss"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "leather"
+    display: "Russian Leather"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "vanilla"
+    display: "Vanilla"
+    status: verified
+    sources:
+      - zp_civet
+  - note: "vetiver"
+    display: "Vetiver"
+    status: verified
+    sources:
+      - zp_civet
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value: ["autumn", "winter"]
+  status: editorial
+occasions:
+  value: ["night", "date"]
+  status: editorial
+tags:
+  value: ["dark", "bold", "warm"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_civet:
+    kind: official
+    title: "Zoologist Civet Deluxe Bottle - Zoologist"
+    url: https://www.zoologistperfumes.com/products/civet
+    accessed: '2026-12-23'
+  zp_faq:
+    kind: official
+    title: "Frequently Asked Questions - Zoologist"
+    url: https://www.zoologistperfumes.com/pages/faq
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The product page gives only a percentage (Concentration: 25%). The name Extrait de Parfum comes from the house FAQ (Are there two different versions of your perfumes?), which lists this perfume as re-subtitled to Extrait de Parfum."
+  - "Not stored (generic or compound items on the page): Spices, Resins and Woods (generic items)."
+  - "The page lists civet as a synthetic note (it states the perfume uses no animal products)."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#8a5a1e"
+  cap: "tall-cylinder"
+  cap_colour: "#d4b45a"
+  accent: "#d4b45a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f6f6f2"
+  source: "zp_civet"

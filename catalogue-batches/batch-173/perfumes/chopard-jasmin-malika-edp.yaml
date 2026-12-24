@@ -1,0 +1,76 @@
+id: chopard-jasmin-malika-edp
+house: chopard
+name: Jasmin Malika
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mandarin
+    display: Mandarin orange
+    status: verified
+    sources: &id001
+    - ch_page
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: patchouli
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: faceted
+  shoulders: chamfered
+  glass: '#c98a2a'
+  juice: '#d6992f'
+  opaque: false
+  cap: sphere
+  cap_colour: '#c98a2a'
+  accent: '#cdbf92'
+  label: plate
+  label_size: small
+  label_colour: '#e4d6b0'
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Jasmin Malika - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/perfume-for-women/95201-0465.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- 'Draft: the house description names three materials, below the 4-note minimum.'
+- 'Not live: fewer than 4 verified notes.'

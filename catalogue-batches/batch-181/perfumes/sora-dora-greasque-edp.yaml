@@ -1,0 +1,111 @@
+id: sora-dora-greasque-edp
+house: sora-dora
+name: Gréasque
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sd_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Italy
+    status: verified
+    sources:
+    - sd_page
+  - note: basil
+    status: verified
+    sources:
+    - sd_page
+  - note: blackcurrant
+    status: verified
+    sources:
+    - sd_page
+  - note: pepper
+    status: verified
+    sources:
+    - sd_page
+  heart:
+  - note: clove
+    status: verified
+    sources:
+    - sd_page
+  - note: blackcurrant bud
+    display: Blackcurrant Bud Absolute
+    status: verified
+    sources:
+    - sd_page
+  - note: galbanum
+    status: verified
+    sources:
+    - sd_page
+  - note: peppermint
+    status: verified
+    sources:
+    - sd_page
+  base:
+  - note: violet
+    status: verified
+    sources:
+    - sd_page
+  - note: cedar
+    display: Cedar Virginie
+    status: verified
+    sources:
+    - sd_page
+  - note: caramel
+    status: verified
+    sources:
+    - sd_page
+  - note: clary sage
+    status: verified
+    sources:
+    - sd_page
+  - note: vetiver
+    display: Vetiver Haiti
+    status: verified
+    sources:
+    - sd_page
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sd_page:
+    kind: official
+    title: Gréasque - SORA DORA (soradora.fr)
+    url: https://soradora.fr/products/greasque-100
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on soradora.fr. The page labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the
+  page, so both are not_verified.
+- '"Bois fusants" is a generic phrase and is excluded.'
+- 'No bottle block: the 100 ml Eau de Parfum photo was not checked for this scent, so the bottle is not drawn.'

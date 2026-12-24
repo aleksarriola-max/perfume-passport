@@ -1,0 +1,100 @@
+id: chopard-blooming-love-edp
+house: chopard
+name: Blooming Love
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mangosteen
+    status: verified
+    sources: &id001
+    - ch_page
+  - note: mandarin
+    display: Mandarin Italy
+    status: verified
+    sources: *id001
+  - note: sichuan pepper
+    status: verified
+    sources: *id001
+  heart:
+  - note: magnolia
+    status: verified
+    sources: *id001
+  - note: mandarin
+    display: Mandarin Italy
+    status: verified
+    sources: *id001
+  - note: sichuan pepper
+    status: verified
+    sources: *id001
+  base:
+  - note: black tea
+    display: Black tea accord
+    status: verified
+    sources: *id001
+  - note: musk
+    display: Musky Note
+    status: verified
+    sources: *id001
+  - note: osmanthus
+    display: Osmanthus China Absolute
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: faceted
+  shoulders: chamfered
+  glass: '#f3c9d6'
+  juice: '#f1bccb'
+  opaque: false
+  cap: faceted
+  cap_colour: '#f0c8d4'
+  accent: '#d9bd7a'
+  label: plate
+  label_size: small
+  label_colour: '#d9bd7a'
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Blooming Love - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/perfume-for-women/95201-0466.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- The 100 ml page is used; the 30 ml and 50 ml pages are the same perfume in other sizes. Notes in each layer are the house specification list; mandarin and Sichuan pepper appear in both top and heart on
+  the page.

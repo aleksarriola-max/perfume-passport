@@ -1,0 +1,109 @@
+id: sora-dora-mandorle-extrait
+house: sora-dora
+name: Mandorle
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - sd_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: almond
+    status: verified
+    sources:
+    - sd_page
+  - note: cocoa
+    display: Absolute Cacao
+    status: verified
+    sources:
+    - sd_page
+  - note: tonka bean
+    display: Tonka Absolute
+    status: verified
+    sources:
+    - sd_page
+  heart:
+  - note: heliotrope
+    status: verified
+    sources:
+    - sd_page
+  - note: rum
+    display: Rum CO2
+    status: verified
+    sources:
+    - sd_page
+  - note: suede
+    status: verified
+    sources:
+    - sd_page
+  - note: cashmere wood
+    status: verified
+    sources:
+    - sd_page
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - sd_page
+  - note: caramel
+    status: verified
+    sources:
+    - sd_page
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - sd_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#7f93a6'
+  juice: '#aaab98'
+  cap: block
+  cap_colour: '#15172b'
+  label: printed
+  label_size: small
+  label_colour: '#c05a8a'
+  source: sd_page
+sources:
+  sd_page:
+    kind: official
+    title: Mandorle - SORA DORA (soradora.fr)
+    url: https://soradora.fr/products/mandorle
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on soradora.fr. The page labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the
+  page, so both are not_verified.
+- '"Sparkling Woods" is generic and is excluded.'

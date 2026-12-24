@@ -1,0 +1,139 @@
+id: sora-dora-red-extrait
+house: sora-dora
+name: Red
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - sd_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - sd_page
+  - note: pink berries
+    display: Pink Berries CO2 Extract
+    status: verified
+    sources:
+    - sd_page
+  - note: coconut
+    status: verified
+    sources:
+    - sd_page
+  - note: mandarin
+    display: Yellow Mandarin
+    status: verified
+    sources:
+    - sd_page
+  - note: cardamom
+    status: verified
+    sources:
+    - sd_page
+  - note: mandora
+    display: Mandora
+    status: verified
+    sources:
+    - sd_page
+  heart:
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - sd_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - sd_page
+  - note: fig
+    status: verified
+    sources:
+    - sd_page
+  - note: walnut
+    status: verified
+    sources:
+    - sd_page
+  - note: sunflower
+    status: verified
+    sources:
+    - sd_page
+  - note: iris
+    status: verified
+    sources:
+    - sd_page
+  - note: clove
+    status: verified
+    sources:
+    - sd_page
+  - note: sagebrush
+    status: verified
+    sources:
+    - sd_page
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - sd_page
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - sd_page
+  - note: caramel
+    status: verified
+    sources:
+    - sd_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#7f93a6'
+  juice: '#8d9a90'
+  cap: block
+  cap_colour: '#15172b'
+  label: printed
+  label_size: small
+  label_colour: '#c0303a'
+  source: sd_page
+sources:
+  sd_page:
+    kind: official
+    title: Red - SORA DORA (soradora.fr)
+    url: https://soradora.fr/products/red
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on soradora.fr. The page labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the
+  page, so both are not_verified.
+- Top, heart and base lines on the page group several notes per line; each named material is listed once. "Modern woods" is a generic phrase and is excluded.

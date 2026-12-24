@@ -1,0 +1,84 @@
+id: chopard-vetiver-d-haiti-au-the-vert-edp
+house: chopard
+name: Vétiver d'Haïti au Thé Vert
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: green tea
+    status: verified
+    sources: &id001
+    - ch_page
+  heart:
+  - note: vetiver
+    display: Vetiver Haiti
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Cedar wood
+    status: verified
+    sources: *id001
+  base:
+  - note: wolfwood
+    status: verified
+    sources: *id001
+  - note: musk
+    status: verified
+    sources: *id001
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: chamfered
+  cap: flared
+  cap_colour: '#c8a45a'
+  accent: '#b8964a'
+  label: printed
+  label_size: small
+  label_colour: '#e6d3a0'
+  glass: '#1a2a8a'
+  juice: '#2a3a9a'
+  opaque: false
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Vétiver d'Haïti au Thé Vert - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/haute-parfumerie/95201-0402.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- The page also lists "vegetal amber" as a top note; it is an accord, not a material, and is left out. The 50 ml page is the same perfume.

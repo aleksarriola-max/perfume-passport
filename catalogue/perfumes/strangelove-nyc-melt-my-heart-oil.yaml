@@ -1,0 +1,141 @@
+id: strangelove-nyc-melt-my-heart-oil
+house: strangelove-nyc
+name: Melt My Heart
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - sl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot
+    status: verified
+    sources:
+    - sl_page
+  - note: ginger
+    display: Ginger
+    status: verified
+    sources:
+    - sl_page
+  - note: mandarin
+    display: Mandarin
+    status: verified
+    sources:
+    - sl_page
+  - note: fennel
+    display: Fennel
+    status: verified
+    sources:
+    - sl_page
+  - note: artemisia
+    display: Artemisia
+    status: verified
+    sources:
+    - sl_page
+  - note: magnolia
+    display: Magnolia
+    status: verified
+    sources:
+    - sl_page
+  heart:
+  - note: oud
+    display: Oud
+    status: verified
+    sources:
+    - sl_page
+  - note: chocolate
+    display: Dark Chocolate Extract
+    status: verified
+    sources:
+    - sl_page
+  - note: ylang-ylang
+    display: Ylang Ylang Extract
+    status: verified
+    sources:
+    - sl_page
+  - note: nutmeg
+    display: Nutmeg
+    status: verified
+    sources:
+    - sl_page
+  - note: absinthe
+    display: Absinthe
+    status: verified
+    sources:
+    - sl_page
+  base:
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - sl_page
+  - note: sandalwood
+    display: Sandalwood
+    status: verified
+    sources:
+    - sl_page
+  - note: clary sage
+    display: Clary Sage
+    status: verified
+    sources:
+    - sl_page
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - sl_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl_page:
+    kind: official
+    title: Melt My Heart Pure Perfume Oil - strangelove nyc (strangelovenyc.com)
+    url: https://strangelovenyc.com/products/meltmyheart-10ml-pure-perfume-oil
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on strangelovenyc.com, which labels top, heart and base. Launch year and perfumer are not on the page and no press was searched,
+  so both are not_verified.
+- 'Sold by the house as a ''pure perfume oil'' (10 ml roll-on size and 1.25 ml); concentration is Perfume Oil per D-017. Bottle not drawn: the oil bottle was not viewed.'
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f0ea"
+  juice: "#e0b018"
+  cap: "cylinder"
+  cap_colour: "#c9a14a"
+  accent: "#c9a14a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "sl_page"

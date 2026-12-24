@@ -1,0 +1,69 @@
+id: chopard-love-chopard-edp
+house: chopard
+name: Love Chopard
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - ch_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: faceted
+  shoulders: rounded
+  glass: '#b0101c'
+  juice: '#b8182a'
+  opaque: false
+  cap: sphere
+  cap_colour: '#b0101c'
+  accent: '#d4b866'
+  label: plate
+  label_size: small
+  label_colour: '#d4b866'
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Love Chopard - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/perfume-for-women/95201-0435.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- 'Draft: the house page names only rose. The 30 ml page is used; the 50 ml page is the same perfume.'
+- 'Not live: fewer than 4 verified notes.'

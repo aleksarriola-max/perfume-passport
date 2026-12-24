@@ -1,0 +1,100 @@
+id: chopard-sparkling-love-edp
+house: chopard
+name: Sparkling Love
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources: &id001
+    - ch_page
+    - ch_list
+  - note: bergamot
+    display: Bergamot essence
+    status: verified
+    sources: *id001
+  - note: osmanthus
+    display: Osmanthus absolute
+    status: verified
+    sources: *id001
+  heart:
+  - note: jasmine
+    display: Jasmine Sambac
+    status: verified
+    sources: *id001
+  - note: tuberose
+    status: verified
+    sources: *id001
+  - note: ylang-ylang
+    status: verified
+    sources: *id001
+  base:
+  - note: cedar
+    display: Cedar wood
+    status: verified
+    sources: *id001
+  - note: helvetolide
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: faceted
+  shoulders: chamfered
+  glass: '#f2f0ed'
+  opaque: true
+  cap: faceted
+  cap_colour: '#e9e7e4'
+  accent: '#d4b866'
+  label: plate
+  label_size: small
+  label_colour: '#d4b866'
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Sparkling Love - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/perfume-for-women/95201-0453.html
+    accessed: '2026-12-23'
+  ch_list:
+    kind: official
+    title: Luxury Fragrance - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/accessories-luxury-fragrance
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- Layers are labelled top, heart and base on the house fragrance listing page (accessories-luxury-fragrance); the product page description gives the same materials.

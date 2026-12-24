@@ -1,0 +1,127 @@
+id: strangelove-nyc-lost-in-flowers-oil
+house: strangelove-nyc
+name: Lost in Flowers
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - sl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    display: Lily of the Valley
+    status: verified
+    sources:
+    - sl_page
+  - note: cardamom
+    display: Cardamom
+    status: verified
+    sources:
+    - sl_page
+  - note: tagetes
+    display: Tagette Flowers
+    status: verified
+    sources:
+    - sl_page
+  heart:
+  - note: champaca
+    display: Red Champaca Absolute
+    status: verified
+    sources:
+    - sl_page
+  - note: jasmine
+    display: Jasmine
+    status: verified
+    sources:
+    - sl_page
+  - note: saffron
+    display: Saffron
+    status: verified
+    sources:
+    - sl_page
+  - note: oud
+    display: Oud
+    status: verified
+    sources:
+    - sl_page
+  base:
+  - note: gardenia
+    display: Gardenia Enfleurage
+    status: verified
+    sources:
+    - sl_page
+  - note: oakmoss
+    display: French Oakmoss
+    status: verified
+    sources:
+    - sl_page
+  - note: patchouli
+    display: Patchouli
+    status: verified
+    sources:
+    - sl_page
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - sl_page
+  - note: sandalwood
+    display: Sandalwood
+    status: verified
+    sources:
+    - sl_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl_page:
+    kind: official
+    title: Lost in Flowers Pure Perfume Oil - strangelove nyc (strangelovenyc.com)
+    url: https://strangelovenyc.com/products/lostinflowers10mlpureperfumeoil
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on strangelovenyc.com, which labels top, heart and base. Launch year and perfumer are not on the page and no press was searched,
+  so both are not_verified.
+- 'Sold by the house as a ''pure perfume oil'' (10 ml roll-on size and 1.25 ml); concentration is Perfume Oil per D-017. Bottle not drawn: the oil bottle was not viewed.'
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f0ea"
+  juice: "#d98a10"
+  cap: "cylinder"
+  cap_colour: "#c9a14a"
+  accent: "#c9a14a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "sl_page"

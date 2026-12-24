@@ -1,0 +1,149 @@
+id: zoologist-sacred-scarab-attar-attar
+house: zoologist
+name: "Sacred Scarab Attar"
+live: true
+concentration:
+  value: "Attar"
+  status: verified
+  sources:
+    - zp_sacred_scarab_attar
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Sultan Pasha"
+  status: verified
+  sources:
+    - zp_sacred_scarab_attar
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "aldehydes"
+    display: "Aldehydes"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "lemon"
+    display: "Lemon"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "civet"
+    display: "Civet"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "wine"
+    display: "Wine Accord"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "plum"
+    display: "Plum Accord"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "lotus"
+    display: "Blue Lotus Accord"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "raisin"
+    display: "Raisins"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "olibanum"
+    display: "Olibanum"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "myrrh"
+    display: "Myrrh"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "galbanum"
+    display: "Galbanum"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "cedar"
+    display: "Cedar Wood"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "juniper"
+    display: "Juniper"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "styrax"
+    display: "Styrax"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "benzoin"
+    display: "Benzoin"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "oakmoss"
+    display: "Oakmoss"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "labdanum"
+    display: "Labdanum"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "musk"
+    display: "Musk"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+  - note: "amber"
+    display: "Amber"
+    status: verified
+    sources:
+      - zp_sacred_scarab_attar
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value: ["autumn", "winter"]
+  status: editorial
+occasions:
+  value: ["night", "formal"]
+  status: editorial
+tags:
+  value: ["dark", "bold", "warm"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_sacred_scarab_attar:
+    kind: official
+    title: "Zoologist Sacred Scarab Attar - Zoologist"
+    url: https://www.zoologistperfumes.com/products/zoologist-sacred-scarab-attar
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The page calls it an alcohol-free attar (15 mL, applied with the glass stopper) and states 30%. Notes are stored unlayered for the same reason as the Extrait de Parfum (Top, Heart and a Kyphi group on the page). Wine appears twice on the page and is stored once."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4f4f0"
+  opaque: false
+  juice: "#e0a020"
+  cap: "faceted"
+  cap_colour: "#e8ecec"
+  label: "band"
+  label_size: "large"
+  label_colour: "#161616"
+  source: "zp_sacred_scarab_attar"

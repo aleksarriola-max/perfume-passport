@@ -1,0 +1,98 @@
+id: sora-dora-mallow-extrait
+house: sora-dora
+name: Mallow
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - sd_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - sd_page
+  - note: raspberry
+    status: verified
+    sources:
+    - sd_page
+  - note: vanilla sugar
+    status: verified
+    sources:
+    - sd_page
+  heart:
+  - note: orange blossom
+    status: verified
+    sources:
+    - sd_page
+  - note: heliotrope
+    status: verified
+    sources:
+    - sd_page
+  - note: almond
+    display: Sweet Almond
+    status: verified
+    sources:
+    - sd_page
+  base:
+  - note: violet
+    status: verified
+    sources:
+    - sd_page
+  - note: musk
+    display: Amber Musks and Black Musks
+    status: verified
+    sources:
+    - sd_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#f1f1ef'
+  juice: '#dbc650'
+  cap: block
+  cap_colour: '#eeeeea'
+  label: printed
+  label_size: small
+  label_colour: '#c86a7a'
+  source: sd_page
+sources:
+  sd_page:
+    kind: official
+    title: Mallow - SORA DORA (soradora.fr)
+    url: https://soradora.fr/products/mallow
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on soradora.fr. The page labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the
+  page, so both are not_verified.

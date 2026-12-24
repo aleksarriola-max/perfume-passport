@@ -1,0 +1,76 @@
+id: chopard-leather-malaki-edp
+house: chopard
+name: Leather Malaki
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Bergamot essence
+    status: verified
+    sources: &id001
+    - ch_page
+  - note: black pepper
+    status: verified
+    sources: *id001
+  - note: cedar
+    display: Alaskan cedar essence
+    status: verified
+    sources: *id001
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: cylinder
+  shoulders: rounded
+  cap: block
+  cap_colour: '#6a4a3a'
+  label: plate
+  label_size: small
+  label_colour: '#3a2a1c'
+  glass: '#2a1a14'
+  juice: '#4a2a18'
+  opaque: false
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Leather Malaki - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/perfume-for-men/95201-0454.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- 'Draft: three named materials, below the 4-note minimum. The "leathery-mineral accord" is an accord, not a material, so leather is not added as a note.'
+- 'Not live: fewer than 4 verified notes.'

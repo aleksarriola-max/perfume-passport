@@ -1,0 +1,77 @@
+id: chopard-oud-malaki-edp
+house: chopard
+name: Oud Malaki
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources: &id001
+    - ch_page
+  - note: lavender
+    status: verified
+    sources: *id001
+  - note: artemisia
+    status: verified
+    sources: *id001
+  - note: tobacco
+    display: Tobacco accord
+    status: verified
+    sources: *id001
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: cylinder
+  shoulders: rounded
+  cap: block
+  cap_colour: '#c2ab72'
+  label: plate
+  label_size: small
+  label_colour: '#3a2a1c'
+  glass: '#efe6cf'
+  juice: '#c9952a'
+  opaque: false
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Oud Malaki - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/perfume-for-men/95201-0362.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- The description praises oud as an ingredient and names the perfume for it, but does not list oud as a note of this composition, so oud is not added. Generic "spices" is left out.

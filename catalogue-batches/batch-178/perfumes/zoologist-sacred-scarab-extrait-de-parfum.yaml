@@ -1,0 +1,155 @@
+id: zoologist-sacred-scarab-extrait-de-parfum
+house: zoologist
+name: "Sacred Scarab"
+live: true
+concentration:
+  value: "Extrait de Parfum"
+  status: verified
+  sources:
+    - zp_sacred_scarab_attar
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Sultan Pasha"
+  status: verified
+  sources:
+    - zp_sacred_scarab
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "aldehydes"
+    display: "Aldehydes"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "lemon"
+    display: "Lemon"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "civet"
+    display: "Civet"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "wine"
+    display: "Wine Accord"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "plum"
+    display: "Plum Accord"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "lotus"
+    display: "Blue Lotus Accord"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "raisin"
+    display: "Raisins"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "olibanum"
+    display: "Olibanum"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "myrrh"
+    display: "Myrrh"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "galbanum"
+    display: "Galbanum"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "cedar"
+    display: "Cedar Wood"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "juniper"
+    display: "Juniper"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "styrax"
+    display: "Styrax"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "benzoin"
+    display: "Benzoin"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "oakmoss"
+    display: "Oakmoss"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "labdanum"
+    display: "Labdanum"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "musk"
+    display: "Musk"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+  - note: "amber"
+    display: "Amber"
+    status: verified
+    sources:
+      - zp_sacred_scarab
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value: ["autumn", "winter"]
+  status: editorial
+occasions:
+  value: ["night", "formal"]
+  status: editorial
+tags:
+  value: ["dark", "bold", "warm"]
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  zp_sacred_scarab:
+    kind: official
+    title: "Zoologist Sacred Scarab Deluxe Bottle - Zoologist"
+    url: https://www.zoologistperfumes.com/products/zoologist-sacred-scarab-deluxe-bottle
+    accessed: '2026-12-23'
+  zp_sacred_scarab_attar:
+    kind: official
+    title: "Zoologist Sacred Scarab Attar - Zoologist"
+    url: https://www.zoologistperfumes.com/products/zoologist-sacred-scarab-attar
+    accessed: '2026-12-23'
+review_notes:
+  - "Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite."
+  - "Notes, perfumer and layers come from the house's own product page on zoologistperfumes.com. Launch year is not on the page and no press was searched, so it is not_verified."
+  - "The page labels Top (3 notes), Heart (3 notes) and a third group called Kyphi Notes (12 notes). Fewer than 4 notes sit in a standard layer pair and Kyphi is not a standard layer, so the notes are stored unlayered (D-011) and the labelled groups are recorded here. The concentration Extrait de Parfum is taken from the house's Sacred Scarab Attar page, which calls this perfume \"the acclaimed Sacred Scarab Extrait de Parfum\"; the perfume's own page says only 20%. Wine appears twice on the page (Wine Accord and Wine) and is stored once."
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#e38a2a"
+  cap: "tall-cylinder"
+  cap_colour: "#d4b45a"
+  accent: "#d4b45a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f6f6f2"
+  source: "zp_sacred_scarab"

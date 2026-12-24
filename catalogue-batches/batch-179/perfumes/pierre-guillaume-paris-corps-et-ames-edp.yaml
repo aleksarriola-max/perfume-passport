@@ -1,0 +1,73 @@
+id: pierre-guillaume-paris-corps-et-ames-edp
+house: pierre-guillaume-paris
+name: Corps et Ames
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - pg_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - pg_page
+  - note: melati wood
+    status: verified
+    sources:
+    - pg_page
+  - note: patchouli
+    status: verified
+    sources:
+    - pg_page
+  - note: immortelle
+    status: verified
+    sources:
+    - pg_page
+  - note: leather
+    status: verified
+    sources:
+    - pg_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - pg_page
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  pg_page:
+    kind: official
+    title: Corps et Ames EDP - Parfumerie Generale (parfumerie-generale.com)
+    url: https://parfumerie-generale.com/50-collection-sur-invitation-corps-et-ames-edp.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page lists materials in running text with no top, heart or base labels, so the notes are unlayered (D-011). The concentration is the abbreviation in the house's own product title (see the product title); the page has no separate concentration field.
+- "No bottle block. The product page shows no product photo, so no bottle was observed."

@@ -1,0 +1,109 @@
+id: sora-dora-vanuatu-edp
+house: sora-dora
+name: Vanuatu
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sd_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Italy
+    status: verified
+    sources:
+    - sd_page
+  - note: cardamom
+    status: verified
+    sources:
+    - sd_page
+  - note: rhubarb
+    status: verified
+    sources:
+    - sd_page
+  - note: black pepper
+    status: verified
+    sources:
+    - sd_page
+  heart:
+  - note: fig milk
+    status: verified
+    sources:
+    - sd_page
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - sd_page
+  - note: cumin
+    status: verified
+    sources:
+    - sd_page
+  - note: violet
+    status: verified
+    sources:
+    - sd_page
+  base:
+  - note: sandalwood
+    display: Sandalwood Australia
+    status: verified
+    sources:
+    - sd_page
+  - note: patchouli
+    display: Patchouli Clair
+    status: verified
+    sources:
+    - sd_page
+  - note: cedar
+    display: Cedar Atlas
+    status: verified
+    sources:
+    - sd_page
+  - note: papyrus
+    display: Papyrus Wood
+    status: verified
+    sources:
+    - sd_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sd_page:
+    kind: official
+    title: Vanuatu - SORA DORA (soradora.fr)
+    url: https://soradora.fr/products/vanuatu-100
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on soradora.fr. The page labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the
+  page, so both are not_verified.
+- '"Sparkling wood" is generic and is excluded.'
+- 'No bottle block: the 100 ml Eau de Parfum photo was not checked for this scent, so the bottle is not drawn.'

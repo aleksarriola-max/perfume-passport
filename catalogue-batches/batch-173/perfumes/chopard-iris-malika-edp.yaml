@@ -1,0 +1,79 @@
+id: chopard-iris-malika-edp
+house: chopard
+name: Iris Malika
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: wild berries
+    status: verified
+    sources: &id001
+    - ch_page
+  heart:
+  - note: iris
+    display: Iris concrete
+    status: verified
+    sources: *id001
+  - note: jasmine
+    status: verified
+    sources: *id001
+  - note: ylang-ylang
+    status: verified
+    sources: *id001
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: faceted
+  shoulders: chamfered
+  glass: '#4a1060'
+  juice: '#5a1a70'
+  opaque: false
+  cap: sphere
+  cap_colour: '#4a1060'
+  accent: '#cdbf92'
+  label: plate
+  label_size: small
+  label_colour: '#d9c28c'
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Iris Malika - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/perfume-for-women/95201-0443.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- Layers come from the order in the house description (opens with, heart, base). The description names spices, balms and woods in general terms; they are left out because no material is named.

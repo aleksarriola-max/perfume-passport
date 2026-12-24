@@ -1,0 +1,123 @@
+id: sora-dora-raphael-extrait
+house: sora-dora
+name: Raphael
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - sd_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - sd_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - sd_page
+  - note: rhubarb
+    status: verified
+    sources:
+    - sd_page
+  heart:
+  - note: nutmeg
+    status: verified
+    sources:
+    - sd_page
+  - note: magnolia
+    status: verified
+    sources:
+    - sd_page
+  - note: honeysuckle
+    status: verified
+    sources:
+    - sd_page
+  - note: iris
+    status: verified
+    sources:
+    - sd_page
+  base:
+  - note: vetiver
+    display: Haitian Vetiver
+    status: verified
+    sources:
+    - sd_page
+  - note: vanilla
+    status: verified
+    sources:
+    - sd_page
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - sd_page
+  - note: cedar
+    display: Atlas and Virginia Cedarwood
+    status: verified
+    sources:
+    - sd_page
+  - note: cashmeran
+    status: verified
+    sources:
+    - sd_page
+  - note: patchouli
+    status: verified
+    sources:
+    - sd_page
+  - note: ambroxan
+    status: verified
+    sources:
+    - sd_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+bottle:
+  body: rectangle
+  shoulders: square
+  glass: '#f1f1ef'
+  juice: '#c4c1b6'
+  cap: block
+  cap_colour: '#eeeeea'
+  label: printed
+  label_size: small
+  label_colour: '#7a7a74'
+  source: sd_page
+sources:
+  sd_page:
+    kind: official
+    title: Raphael - SORA DORA (soradora.fr)
+    url: https://soradora.fr/products/raphael
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on soradora.fr. The page labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the
+  page, so both are not_verified.

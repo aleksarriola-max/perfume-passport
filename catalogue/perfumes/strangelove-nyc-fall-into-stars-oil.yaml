@@ -1,0 +1,137 @@
+id: strangelove-nyc-fall-into-stars-oil
+house: strangelove-nyc
+name: Fall Into Stars
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - sl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - sl_page
+  - note: saffron
+    display: Saffron
+    status: verified
+    sources:
+    - sl_page
+  - note: ginger
+    display: Ginger
+    status: verified
+    sources:
+    - sl_page
+  - note: bergamot
+    display: Bergamot
+    status: verified
+    sources:
+    - sl_page
+  - note: oud
+    display: Oud
+    status: verified
+    sources:
+    - sl_page
+  heart:
+  - note: daffodil
+    display: French Daffodil (Jonquil Nectar)
+    status: verified
+    sources:
+    - sl_page
+  - note: henna
+    display: Henna Flower
+    status: verified
+    sources:
+    - sl_page
+  - note: rose
+    display: Certified Rose for Life
+    status: verified
+    sources:
+    - sl_page
+  - note: rosewood
+    display: Rosewood
+    status: verified
+    sources:
+    - sl_page
+  base:
+  - note: peru balsam
+    display: Fairwild Peru Balsam
+    status: verified
+    sources:
+    - sl_page
+  - note: benzoin
+    display: Siam Benzoin
+    status: verified
+    sources:
+    - sl_page
+  - note: amber
+    display: Amber
+    status: verified
+    sources:
+    - sl_page
+  - note: oud
+    display: Oud
+    status: verified
+    sources:
+    - sl_page
+  - note: labdanum
+    display: Labdanum
+    status: verified
+    sources:
+    - sl_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sl_page:
+    kind: official
+    title: Fall Into Stars Pure Perfume Oil - strangelove nyc (strangelovenyc.com)
+    url: https://strangelovenyc.com/products/fallintostars-10ml-pure-perfume-oil
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on strangelovenyc.com, which labels top, heart and base. Launch year and perfumer are not on the page and no press was searched,
+  so both are not_verified.
+- 'Sold by the house as a ''pure perfume oil'' (10 ml roll-on size and 1.25 ml); concentration is Perfume Oil per D-017. Bottle not drawn: the oil bottle was not viewed.'
+- The oil page spells 'french dafodill' and 'hennah flower'; read as French daffodil and henna flower, as on the extrait page.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f0ea"
+  juice: "#e4b418"
+  cap: "cylinder"
+  cap_colour: "#c9a14a"
+  accent: "#c9a14a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  source: "sl_page"

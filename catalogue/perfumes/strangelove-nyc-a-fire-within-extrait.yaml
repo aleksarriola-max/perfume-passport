@@ -1,0 +1,118 @@
+id: strangelove-nyc-a-fire-within-extrait
+house: strangelove-nyc
+name: A Fire Within
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - sl_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: vanilla
+    display: Vanilla
+    status: verified
+    sources:
+    - sl_page
+  - note: apple
+    display: Apple
+    status: verified
+    sources:
+    - sl_page
+  - note: cypress
+    display: Cypress
+    status: verified
+    sources:
+    - sl_page
+  heart:
+  - note: carrot
+    display: Carrot
+    status: verified
+    sources:
+    - sl_page
+  - note: chamomile
+    display: Chamomile
+    status: verified
+    sources:
+    - sl_page
+  - note: geranium
+    display: Geranium
+    status: verified
+    sources:
+    - sl_page
+  base:
+  - note: pink pepper
+    display: Pink Pepper
+    status: verified
+    sources:
+    - sl_page
+  - note: incense
+    display: Incense
+    status: verified
+    sources:
+    - sl_page
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - sl_page
+  - note: oud
+    display: Oud
+    status: verified
+    sources:
+    - sl_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: rectangle
+  shoulders: rounded
+  glass: '#eef1f1'
+  opaque: false
+  juice: '#eed27a'
+  cap: cylinder
+  cap_colour: '#c88a2e'
+  label: printed
+  label_size: large
+  label_colour: '#2a2420'
+  source: sl_page
+image:
+  status: placeholder
+sources:
+  sl_page:
+    kind: official
+    title: A Fire Within Extrait de Parfum - strangelove nyc (strangelovenyc.com)
+    url: https://strangelovenyc.com/products/afirewithin-extrait-de-parfum
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on strangelovenyc.com, which labels top, heart and base. Launch year and perfumer are not on the page and no press was searched,
+  so both are not_verified.
+- 'Dropped from the house list as too generic to map: "spice" (generic).'
+- The product photo's bottle label reads 'eau de parfum', while the page title, the page text and the house story call it extrait de parfum; the page's own product name is used.
+- Same notes appear on the house's Pure Perfume Oil page for this scent; the oil is its own passport (D-020).

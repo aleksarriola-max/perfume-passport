@@ -1,0 +1,90 @@
+id: chopard-vanille-malika-edp
+house: chopard
+name: Vanille Malika
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ch_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: house_prose
+  top:
+  - note: pink pepper
+    status: verified
+    sources: &id001
+    - ch_page
+  - note: incense
+    status: verified
+    sources: *id001
+  - note: lychee
+    display: Lychee accord
+    status: verified
+    sources: *id001
+  heart:
+  - note: vanilla
+    display: Bourbon vanilla and Madagascan vanilla
+    status: verified
+    sources: *id001
+  base:
+  - note: sandalwood
+    status: verified
+    sources: *id001
+  - note: opopanax
+    status: verified
+    sources: *id001
+  - note: cashmeran
+    status: verified
+    sources: *id001
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+bottle:
+  body: faceted
+  shoulders: chamfered
+  glass: '#5a0f2a'
+  juice: '#6a1632'
+  opaque: false
+  cap: sphere
+  cap_colour: '#5a0f2a'
+  accent: '#cdbf92'
+  label: plate
+  label_size: small
+  label_colour: '#d9c28c'
+  source: ch_page
+image:
+  status: placeholder
+sources:
+  ch_page:
+    kind: official
+    title: Vanille Malika - Chopard (chopard.com)
+    url: https://www.chopard.com/en-intl/perfume-for-women/95201-0452.html
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and perfumer come from the house's own product page on chopard.com (Chopard fragrances are made under licence; the page is the house source). Launch year is not stated on the page,
+  so it is not_verified.
+- Layers come from the order in the house description (opens with, at its heart, then the woody dimension). Bourbon and Madagascan vanilla are one note, vanilla.

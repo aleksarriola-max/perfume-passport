@@ -1,0 +1,117 @@
+id: sora-dora-orchidee-rouge-edp
+house: sora-dora
+name: Orchidée Rouge
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sd_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - sd_page
+  - note: cinnamon
+    display: Ceylon Cinnamon
+    status: verified
+    sources:
+    - sd_page
+  - note: orange
+    status: verified
+    sources:
+    - sd_page
+  heart:
+  - note: elemi
+    status: verified
+    sources:
+    - sd_page
+  - note: vanilla
+    display: Black Vanilla Absolute
+    status: verified
+    sources:
+    - sd_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - sd_page
+  - note: heliotrope
+    display: Heliotrope Flowers
+    status: verified
+    sources:
+    - sd_page
+  base:
+  - note: almond milk
+    status: verified
+    sources:
+    - sd_page
+  - note: benzoin
+    display: Siam Benzoin Resinoid
+    status: verified
+    sources:
+    - sd_page
+  - note: rum
+    display: Caramel Rum CO2
+    status: verified
+    sources:
+    - sd_page
+  - note: musk
+    display: White Musks
+    status: verified
+    sources:
+    - sd_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sd_page:
+    kind: official
+    title: Orchidée Rouge - SORA DORA (soradora.fr)
+    url: https://soradora.fr/products/orchidee-rouge-100
+    accessed: '2026-12-23'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and layers come from the house's own product page on soradora.fr. The page labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the
+  page, so both are not_verified.
+- 'No bottle block: the 100 ml Eau de Parfum photo was not checked for this scent, so the bottle is not drawn.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#dce6ee"
+  juice: "#2c4552"
+  cap: "block"
+  cap_colour: "#10141f"
+  accent: "#1a1e28"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d02030"
+  source: "sd_page"
