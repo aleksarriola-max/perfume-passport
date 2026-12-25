@@ -1,0 +1,128 @@
+id: olfactive-studio-panorama-edp
+house: olfactive-studio
+name: Panorama
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - os
+launch_year:
+  status: not_verified
+perfumer:
+  value: Clément Gavarry
+  status: verified
+  sources:
+  - os
+notes:
+  basis: published
+  top:
+  - note: fig leaf
+    display: Fig Leaf Accord
+    status: verified
+    sources:
+    - os
+  - note: bamboo
+    display: Bamboo Leaf Accord
+    status: verified
+    sources:
+    - os
+  - note: bergamot
+    status: verified
+    sources:
+    - os
+  - note: lemon
+    status: verified
+    sources:
+    - os
+  heart:
+  - note: galbanum
+    status: verified
+    sources:
+    - os
+  - note: cardamom
+    status: verified
+    sources:
+    - os
+  - note: violet leaf
+    status: verified
+    sources:
+    - os
+  - note: grass
+    display: Fresh cut Grass Accord
+    status: verified
+    sources:
+    - os
+  base:
+  - note: myrrh
+    display: Myrrh Absolute
+    status: verified
+    sources:
+    - os
+  - note: fir balsam
+    status: verified
+    sources:
+    - os
+  - note: patchouli
+    status: verified
+    sources:
+    - os
+  - note: tonka bean
+    status: verified
+    sources:
+    - os
+  - note: vanilla
+    status: verified
+    sources:
+    - os
+  - note: labdanum
+    status: verified
+    sources:
+    - os
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  os:
+    kind: official
+    title: Panorama Eau de Parfum — Olfactive Studio (official site)
+    url: https://www.olfactivestudio.com/products/panorama-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels top, heart and base notes (tabs) and prints 'Eau de Parfum' in the heading. Perfumer is named on the
+  page. The top also lists 'Wasabi Accord', which is not recorded (no note id for it).
+- Launch year not stated on the page; not verified. Prices and marketing text not copied.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e6e6e0"
+  juice: "#b8c43a"
+  cap: "faceted"
+  cap_colour: "#3a3a3a"
+  accent: "#1e1e1e"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1e1e1e"
+  source: "os"

@@ -85,3 +85,15 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - "Concentration (Perfume) is printed on the house's own product page (category and heading). Launch year and perfumer are not stated on the page, so they are not_verified."
 - 'Notes are those named in the house description prose; ''Lemon Leaves'' is stored as lemon tree leaves and ''Broom Flower Absolute'' as broom. The page prints no labelled pyramid, so notes are kept unlayered (D-011).'
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f5df5c"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#f7e46a"
+  accent: "#d8c08a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#d8c06a"
+  source: "ca_intenso_di_ginestra_perfume"

@@ -1,0 +1,111 @@
+id: olfactive-studio-woody-mood-edp
+house: olfactive-studio
+name: Woody Mood
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - os
+launch_year:
+  status: not_verified
+perfumer:
+  value: Bertrand Duchaufour
+  status: verified
+  sources:
+  - os
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - os
+  - note: ginger
+    status: verified
+    sources:
+    - os
+  - note: clary sage
+    status: verified
+    sources:
+    - os
+  - note: saffron
+    status: verified
+    sources:
+    - os
+  heart:
+  - note: black tea
+    status: verified
+    sources:
+    - os
+  - note: incense
+    status: verified
+    sources:
+    - os
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - os
+  - note: styrax
+    status: verified
+    sources:
+    - os
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - os
+  - note: cocoa
+    display: Cocoa Powder Accord
+    status: verified
+    sources:
+    - os
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  os:
+    kind: official
+    title: Woody Mood Eau de Parfum — Olfactive Studio (official site)
+    url: https://www.olfactivestudio.com/products/woody-mood-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels top, heart and base notes (tabs) and prints 'Eau de Parfum' in the heading. Perfumer is named on the
+  page. The heart also lists 'Sequoia Accord' and 'Jatamansi Accord'; neither is recorded (no note id for them).
+- Launch year not stated on the page; not verified. Prices and marketing text not copied.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e6e2dc"
+  juice: "#c8a020"
+  cap: "faceted"
+  cap_colour: "#2a2a2a"
+  accent: "#1e1e1e"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1e1e1e"
+  source: "os"

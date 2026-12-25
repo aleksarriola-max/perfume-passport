@@ -1,0 +1,79 @@
+id: diptyque-l-eau-trois-edt
+house: diptyque
+name: "L'Eau Trois"
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dq_trois
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: myrrh
+    status: verified
+    sources:
+    - dq_trois
+  - note: cistus
+    display: "Rockrose"
+    status: verified
+    sources:
+    - dq_trois
+  - note: incense
+    status: verified
+    sources:
+    - dq_trois
+  - note: rosemary
+    status: verified
+    sources:
+    - dq_trois
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dq_trois:
+    kind: official
+    title: "L'Eau Trois Eau de Toilette | Diptyque Paris (us.diptyqueparis.com)"
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-toilette-eau-trois-trois100v2
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration and the four notes are the house's own heading and note line on the product page. The page prints no top/heart/base labels, so notes are unlayered (D-011)."
+- Launch year and perfumer are not on the page, so they are not_verified.
+bottle:
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f4f4f0"
+  juice: "#e8a83a"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#141414"
+  source: "dq_trois"

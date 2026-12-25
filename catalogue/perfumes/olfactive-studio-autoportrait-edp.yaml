@@ -1,0 +1,103 @@
+id: olfactive-studio-autoportrait-edp
+house: olfactive-studio
+name: Autoportrait
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - os
+launch_year:
+  status: not_verified
+perfumer:
+  value: Nathalie Lorson
+  status: verified
+  sources:
+  - os
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - os
+  - note: elemi
+    status: verified
+    sources:
+    - os
+  heart:
+  - note: benzoin
+    display: Benzoin Siam
+    status: verified
+    sources:
+    - os
+  - note: incense
+    status: verified
+    sources:
+    - os
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - os
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - os
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - os
+  - note: vetiver
+    status: verified
+    sources:
+    - os
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  os:
+    kind: official
+    title: Autoportrait Eau de Parfum — Olfactive Studio (official site)
+    url: https://www.olfactivestudio.com/products/autoportrait-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels top, heart and base notes (tabs) and prints 'Eau de Parfum' in the heading. Perfumer is named on the
+  page. Notes taken from the Top, Heart and Base tabs. Resin and wood fragrance; no generic note on the page.
+- Launch year not stated on the page; not verified. Prices and marketing text not copied.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e6e6e2"
+  juice: "#c9b56a"
+  cap: "faceted"
+  cap_colour: "#4a4a4a"
+  accent: "#4a4a4a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  source: "os"
