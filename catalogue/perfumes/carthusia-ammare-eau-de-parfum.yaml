@@ -1,0 +1,93 @@
+id: carthusia-ammare-eau-de-parfum
+house: carthusia
+name: "A'mmare"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_ammare
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - ca_ammare
+  - note: rosemary
+    status: verified
+    sources:
+    - ca_ammare
+  - note: mint
+    display: Mint leaves
+    status: verified
+    sources:
+    - ca_ammare
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - ca_ammare
+  - note: guaiac wood
+    display: Guaiac
+    status: verified
+    sources:
+    - ca_ammare
+  - note: patchouli
+    status: verified
+    sources:
+    - ca_ammare
+  - note: musk
+    status: verified
+    sources:
+    - ca_ammare
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_ammare:
+    kind: official
+    title: "A'mmare - Eau De Parfum | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/ammare-eau-de-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed on the house's own product page under the name. Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose; the text also mentions salt, which is not a catalogue note and is left out. No pyramid is printed, so notes are unlayered (D-011).'
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f4f4f0"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#f2f2f0"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f4f0"
+  source: "ca_ammare"

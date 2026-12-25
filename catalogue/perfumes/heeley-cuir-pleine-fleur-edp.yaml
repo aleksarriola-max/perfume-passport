@@ -1,0 +1,103 @@
+id: heeley-cuir-pleine-fleur-edp
+house: heeley
+name: Cuir Pleine Fleur
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: violet leaf
+    status: verified
+    sources:
+    - jh
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - jh
+  - note: mimosa
+    status: verified
+    sources:
+    - jh
+  - note: suede
+    status: verified
+    sources:
+    - jh
+  - note: rose
+    status: verified
+    sources:
+    - jh
+  - note: vetiver
+    status: verified
+    sources:
+    - jh
+  - note: castoreum
+    status: verified
+    sources:
+    - jh
+  - note: birch
+    status: verified
+    sources:
+    - jh
+  - note: cedar
+    display: Atlas Cedar
+    status: verified
+    sources:
+    - jh
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: Cuir Pleine Fleur - Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/eau-de-parfum/14-cuir-pleine-fleur.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on jamesheeley.com. The page prints its notes in lines without
+  layer labels, so they are kept as one unlayered list (D-011).
+- Launch year and perfumer are not stated on the page, so they are not_verified.
+- The house sells the 100 ml on request only (the page says to email); the product page is still current. The description
+  also mentions acacia, aubepine and honeysuckle; only the printed note list is used.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f2ee"
+  juice: "#d8b830"
+  cap: "cylinder"
+  cap_colour: "#1c1c1c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1c1c1c"
+  source: "jh"

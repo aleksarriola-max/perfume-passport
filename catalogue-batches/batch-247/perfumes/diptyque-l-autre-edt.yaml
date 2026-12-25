@@ -1,0 +1,67 @@
+id: diptyque-l-autre-edt
+house: diptyque
+name: "L'Autre"
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - dq_autre
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: nutmeg
+    status: verified
+    sources:
+    - dq_autre
+  - note: cumin
+    status: verified
+    sources:
+    - dq_autre
+  - note: caraway
+    status: verified
+    sources:
+    - dq_autre
+  - note: clary sage
+    status: verified
+    sources:
+    - dq_autre
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dq_autre:
+    kind: official
+    title: "L'Autre Eau de Toilette | Diptyque Paris (us.diptyqueparis.com)"
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-toilette-autre-autre100v2
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration and the four notes are the house's own heading and note line on the product page. The page prints no top/heart/base labels, so notes are unlayered (D-011)."
+- Launch year and perfumer are not on the page, so they are not_verified.

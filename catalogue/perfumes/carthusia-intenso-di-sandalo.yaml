@@ -1,0 +1,67 @@
+id: carthusia-intenso-di-sandalo
+house: carthusia
+name: Intenso di Sandalo
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ca_intenso_di_sandalo
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: sichuan pepper
+    status: verified
+    sources:
+    - ca_intenso_di_sandalo
+  - note: helichrysum
+    status: verified
+    sources:
+    - ca_intenso_di_sandalo
+  - note: licorice
+    status: verified
+    sources:
+    - ca_intenso_di_sandalo
+  - note: sandalwood
+    status: verified
+    sources:
+    - ca_intenso_di_sandalo
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_intenso_di_sandalo:
+    kind: official
+    title: "Intenso di Sandalo Perfume | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/intenso-di-sandalo/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume) is printed on the house's own product page (category and heading). Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose (Sichuan pepper, helichrysum, licorice, sandalwood). The page prints no labelled pyramid, so notes are kept unlayered (D-011).'

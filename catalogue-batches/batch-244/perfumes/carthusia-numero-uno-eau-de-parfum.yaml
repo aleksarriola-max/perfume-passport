@@ -1,0 +1,67 @@
+id: carthusia-numero-uno-eau-de-parfum
+house: carthusia
+name: Numero Uno
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_numero_uno_eau_de_parfum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - ca_numero_uno_eau_de_parfum
+  - note: rosemary
+    status: verified
+    sources:
+    - ca_numero_uno_eau_de_parfum
+  - note: orange
+    status: verified
+    sources:
+    - ca_numero_uno_eau_de_parfum
+  - note: lavender
+    status: verified
+    sources:
+    - ca_numero_uno_eau_de_parfum
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_numero_uno_eau_de_parfum:
+    kind: official
+    title: "Numero Uno - Eau de Parfum | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/numero-uno-eau-de-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed on the house's own product page (category and heading). Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose (musk, rosemary, orange, lavender); the page prints no pyramid, so notes are unlayered (D-011).'

@@ -1,0 +1,87 @@
+id: carthusia-intenso-di-basilico-perfume
+house: carthusia
+name: Intenso di Basilico
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ca_intenso_di_basilico_perfume
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+  - note: mandarin
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+  - note: pink pepper
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+  - note: basil
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+  - note: tea
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+  - note: jasmine
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+  - note: cashmeran
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+  - note: patchouli
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+  - note: vetiver
+    status: verified
+    sources:
+    - ca_intenso_di_basilico_perfume
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_intenso_di_basilico_perfume:
+    kind: official
+    title: "Intenso di Basilico Perfume | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/intenso-di-basilico-perfume/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume) is printed on the house's own product page (category and heading). Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose; ''Tea Leaves'' is stored as tea. The prose walks through opening, heart and base, but the page prints no labelled pyramid, so notes are kept unlayered (D-011).'

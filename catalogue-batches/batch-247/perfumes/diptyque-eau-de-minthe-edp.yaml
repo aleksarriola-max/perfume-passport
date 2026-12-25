@@ -1,0 +1,67 @@
+id: diptyque-eau-de-minthe-edp
+house: diptyque
+name: "Eau de Minthé"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - dq_minthe
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: patchouli
+    status: verified
+    sources:
+    - dq_minthe
+  - note: geranium
+    status: verified
+    sources:
+    - dq_minthe
+  - note: mint
+    status: verified
+    sources:
+    - dq_minthe
+  - note: rose oxide
+    status: verified
+    sources:
+    - dq_minthe
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  dq_minthe:
+    kind: official
+    title: "Eau de Minthé Eau de Parfum | Diptyque Paris (us.diptyqueparis.com)"
+    url: https://us.diptyqueparis.com/en-us/products/eau-de-parfum-eau-de-minthe-mintp75cv2
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration and the four notes are the house's own heading and note line on the product page. The page prints no top/heart/base labels, so notes are unlayered (D-011)."
+- Launch year and perfumer are not on the page, so they are not_verified.

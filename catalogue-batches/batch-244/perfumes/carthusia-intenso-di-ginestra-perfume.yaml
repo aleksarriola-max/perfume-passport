@@ -1,0 +1,87 @@
+id: carthusia-intenso-di-ginestra-perfume
+house: carthusia
+name: Intenso di Ginestra
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ca_intenso_di_ginestra_perfume
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+  - note: bergamot
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+  - note: lemon tree leaves
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+  - note: broom
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+  - note: jasmine
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+  - note: tuberose
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+  - note: vanilla
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+  - note: sandalwood
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+  - note: musk
+    status: verified
+    sources:
+    - ca_intenso_di_ginestra_perfume
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_intenso_di_ginestra_perfume:
+    kind: official
+    title: "Intenso di Ginestra Perfume | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/intenso-di-ginestra-perfume/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume) is printed on the house's own product page (category and heading). Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose; ''Lemon Leaves'' is stored as lemon tree leaves and ''Broom Flower Absolute'' as broom. The page prints no labelled pyramid, so notes are kept unlayered (D-011).'

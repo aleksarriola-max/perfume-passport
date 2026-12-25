@@ -1,0 +1,70 @@
+id: atelier-des-ors-aube-rubis-eau-de-parfum
+house: atelier-des-ors
+name: Aube Rubis
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ado_aube_rubis
+launch_year:
+  status: not_verified
+perfumer:
+  value: Marie Salamagne
+  status: verified
+  sources:
+  - ado_aube_rubis
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources:
+    - ado_aube_rubis
+  - note: blackcurrant
+    status: verified
+    sources:
+    - ado_aube_rubis
+  - note: patchouli
+    status: verified
+    sources:
+    - ado_aube_rubis
+  - note: vetiver
+    status: verified
+    sources:
+    - ado_aube_rubis
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bright
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ado_aube_rubis:
+    kind: official
+    title: "Aube Rubis | Atelier des Ors (atelierdesors.com)"
+    url: https://atelierdesors.com/en-intl/products/aube-rubis
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed under the name on the house's own product page. Perfumer Marie Salamagne is named in the house quote. Launch year is not stated."
+- 'Notes are those named in the house description prose (grapefruit, blackcurrant, patchouli, vetiver); the page also has an Olfactory notes tab that could not be read in this run, so notes are unlayered (D-011) and the list may be incomplete.'

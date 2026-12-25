@@ -1,0 +1,98 @@
+id: olfactive-studio-chambre-noire-edp
+house: olfactive-studio
+name: Chambre Noire
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - os
+launch_year:
+  status: not_verified
+perfumer:
+  value: Dorothée Piot
+  status: verified
+  sources:
+  - os
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - os
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - os
+  - note: papyrus
+    status: verified
+    sources:
+    - os
+  - note: violet
+    status: verified
+    sources:
+    - os
+  - note: incense
+    status: verified
+    sources:
+    - os
+  - note: prune
+    display: Prune Accord
+    status: verified
+    sources:
+    - os
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - os
+  - note: patchouli
+    status: verified
+    sources:
+    - os
+  - note: musk
+    status: verified
+    sources:
+    - os
+  - note: vanilla
+    status: verified
+    sources:
+    - os
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  os:
+    kind: official
+    title: Chambre Noire Eau de Parfum — Olfactive Studio (official site)
+    url: https://www.olfactivestudio.com/products/chambre-noire-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels top, heart and base notes (tabs) and prints 'Eau de Parfum' in the heading. Perfumer is named on the
+  page. The base also lists 'Leathery Notes', which is generic and not recorded.
+- Launch year not stated on the page; not verified. Prices and marketing text not copied.

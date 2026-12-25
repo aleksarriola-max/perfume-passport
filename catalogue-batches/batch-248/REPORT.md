@@ -1,0 +1,11 @@
+# Batch 248 - Kayali additions; Initio, Le Labo, Lorenzo Villoresi checked
+
+**Counts:** 5 new files, 5 live, 0 draft. 0 new houses, 0 new notes.
+
+**Kayali** (kayali.com, redirects to the en-ae storefront). robots.txt read first: crawling allowed, no ClaudeBot/anthropic-ai block, no AI reservation. Pages read one at a time in my own Chrome tab, about 4 s apart. New: Freedom Musk Santal 34, Yum Boujee Marshmallow 81, Lovefest Burning Cherry 48, Eden Sparkling Lychee 39, Yum Vanilla Cupcake 108, all Eau de Parfum. Concentration is named in the description for Marshmallow, Lychee and Cupcake; for Santal and Cherry it appears only in the product tiles printed on the same page (noted in review_notes). Each page shows three unlabelled note groups, so notes are unlayered (D-011). Perfumers are the "Nose" printed on each page. No launch years, no prices, no bottle blocks. The collection holds 37 items (only 24 listed on page 1 of the grid); about 10 more Kayali perfumes remain unmade (Eden Sweet Peach 35, Invite Only Amber 23, Sweet Diamond Pink Pepper 25, Fleur Majesty Rose Royale 31, Deja Vu White Flower 57, Capri in a Bottle Lemon Sugar 14, Freedom Musk Latte 41, Freedom Musk Matcha 45, Boujee Kitty Caramel Milk 22, Oudgasm Cafe Oud 19 and Chocolate Oud 11 (Eau de Parfum Intense), Maui 37, Maldives 20, Website Exclusive Musk 12, Vanilla Candy Rock Sugar 42, Utopia Vanilla Coco 21, Freedom Musk Bouquet 27, The Wedding Silk Santal 36, page 2 of the grid). Worth a follow-up batch.
+
+**Initio** (initioparfums.com): robots.txt allows crawling. All 77 listed products compared; every perfume is already in the catalogue except Magnetic Blend 7, whose page names only musk (skipped). Hair perfumes, body creams, sets and samples are not perfumes for the catalogue.
+
+**Le Labo** (lelabofragrances.com): robots.txt allows; the fine-fragrances page returned 403 Forbidden. Stopped, no retry. Papyrus 20 (new on the home page) not checked.
+
+**Lorenzo Villoresi** (lorenzovilloresi.it): robots.txt disallows query-string pages, so page 2 of the fragrance list was not opened. All 18 families on page 1 are already in the catalogue. The house sells "Eau de Toilette Extra" for many families; that label is not in lists.yaml, so nothing was added (see skipped.csv).

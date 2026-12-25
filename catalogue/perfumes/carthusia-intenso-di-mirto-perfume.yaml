@@ -1,0 +1,87 @@
+id: carthusia-intenso-di-mirto-perfume
+house: carthusia
+name: Intenso di Mirto
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ca_intenso_di_mirto_perfume
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: juniper
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+  - note: davana
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+  - note: ginger
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+  - note: myrtle
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+  - note: rose
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+  - note: osmanthus
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+  - note: musk
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+  - note: cedar
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+  - note: patchouli
+    status: verified
+    sources:
+    - ca_intenso_di_mirto_perfume
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_intenso_di_mirto_perfume:
+    kind: official
+    title: "Intenso di Mirto Perfume | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/intenso-di-mirto-perfume/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume) is printed on the house's own product page (category and heading). Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose; ''Juniper Berries'' is stored as juniper and ''Cedarwood'' as cedar. The page prints no labelled pyramid, so notes are kept unlayered (D-011).'

@@ -1,0 +1,103 @@
+id: heeley-esprit-du-tigre-edp
+house: heeley
+name: Esprit du Tigre
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: camphor
+    status: verified
+    sources:
+    - jh
+  - note: peppermint
+    status: verified
+    sources:
+    - jh
+  - note: spearmint
+    status: verified
+    sources:
+    - jh
+  - note: wintergreen
+    display: Winter Green
+    status: verified
+    sources:
+    - jh
+  - note: cardamom
+    display: Cardamon
+    status: verified
+    sources:
+    - jh
+  - note: clove
+    status: verified
+    sources:
+    - jh
+  - note: black pepper
+    status: verified
+    sources:
+    - jh
+  - note: vetiver
+    status: verified
+    sources:
+    - jh
+  - note: cinnamon
+    status: verified
+    sources:
+    - jh
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - winter
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: Esprit du Tigre - Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/eau-de-parfum/16-esprit-du-tigre.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on jamesheeley.com. The page prints its notes in lines without
+  layer labels, so they are kept as one unlayered list (D-011).
+- Launch year and perfumer are not stated on the page, so they are not_verified.
+- Winter green is a new vocabulary note (wintergreen).
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f2ee"
+  juice: "#e0dc7a"
+  cap: "cylinder"
+  cap_colour: "#1c1c1c"
+  accent: "#c0c0c0"
+  label: "band"
+  label_size: "large"
+  label_colour: "#d4d4d0"
+  source: "jh"

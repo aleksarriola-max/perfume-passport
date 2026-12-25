@@ -1,0 +1,83 @@
+id: carthusia-intenso-di-nero
+house: carthusia
+name: Intenso di Nero
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - ca_intenso_di_nero
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: saffron
+    status: verified
+    sources:
+    - ca_intenso_di_nero
+  - note: cassis
+    status: verified
+    sources:
+    - ca_intenso_di_nero
+  - note: chocolate
+    status: verified
+    sources:
+    - ca_intenso_di_nero
+  - note: rose
+    status: verified
+    sources:
+    - ca_intenso_di_nero
+  - note: oud
+    status: verified
+    sources:
+    - ca_intenso_di_nero
+  - note: tonka bean
+    status: verified
+    sources:
+    - ca_intenso_di_nero
+  - note: vanilla
+    status: verified
+    sources:
+    - ca_intenso_di_nero
+  - note: benzoin
+    status: verified
+    sources:
+    - ca_intenso_di_nero
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_intenso_di_nero:
+    kind: official
+    title: "Intenso di Nero Perfume | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/intenso-di-nero/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume) is printed on the house's own product page (category and heading). Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose; the generic words ''spices'' and ''woods'' are not stored as notes. The page prints no labelled pyramid, so notes are kept unlayered (D-011).'

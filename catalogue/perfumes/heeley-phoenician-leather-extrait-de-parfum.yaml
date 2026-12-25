@@ -1,0 +1,97 @@
+id: heeley-phoenician-leather-extrait-de-parfum
+house: heeley
+name: Phoenician Leather
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    display: Smokey Incense
+    status: verified
+    sources:
+    - jh
+  - note: leather
+    status: verified
+    sources:
+    - jh
+  - note: labdanum
+    status: verified
+    sources:
+    - jh
+  - note: dates
+    status: verified
+    sources:
+    - jh
+  - note: honey
+    status: verified
+    sources:
+    - jh
+  - note: vetiver
+    display: Java Vetiver
+    status: verified
+    sources:
+    - jh
+  - note: sandalwood
+    status: verified
+    sources:
+    - jh
+  - note: amber
+    status: verified
+    sources:
+    - jh
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: Phoenician Leather - Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/extrait-de-parfum/171-phoenician-leather.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on jamesheeley.com. The page prints its notes in lines without
+  layer labels, so they are kept as one unlayered list (D-011).
+- Launch year and perfumer are not stated on the page, so they are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f2ee"
+  juice: "#e8d460"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "band"
+  label_size: "large"
+  label_colour: "#141414"
+  source: "jh"

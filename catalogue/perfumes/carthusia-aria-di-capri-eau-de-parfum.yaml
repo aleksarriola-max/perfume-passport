@@ -1,0 +1,83 @@
+id: carthusia-aria-di-capri-eau-de-parfum
+house: carthusia
+name: Aria di Capri
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_aria_di_capri
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: mimosa
+    status: verified
+    sources:
+    - ca_aria_di_capri
+  - note: iris
+    status: verified
+    sources:
+    - ca_aria_di_capri
+  - note: lemon
+    status: verified
+    sources:
+    - ca_aria_di_capri
+  - note: orange
+    status: verified
+    sources:
+    - ca_aria_di_capri
+  - note: peach
+    status: verified
+    sources:
+    - ca_aria_di_capri
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_aria_di_capri:
+    kind: official
+    title: "Aria Di Capri - Eau De Parfum | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/aria-di-capri-eau-de-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed on the house's own product page under the name. Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose (mimosa, iris, lemon, orange, peach); the page prints no pyramid, so notes are unlayered (D-011).'
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f2f2ee"
+  juice: "#f2e03a"
+  cap: "faceted"
+  cap_colour: "#f0c42a"
+  accent: "#c9a24a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#13a8c8"
+  source: "ca_aria_di_capri"

@@ -1,0 +1,85 @@
+id: heeley-agarwoud-extrait-de-parfum
+house: heeley
+name: Agarwoud
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    status: verified
+    sources:
+    - jh
+  - note: rose
+    status: verified
+    sources:
+    - jh
+  - note: amber
+    status: verified
+    sources:
+    - jh
+  - note: incense
+    status: verified
+    sources:
+    - jh
+  - note: benzoin
+    status: verified
+    sources:
+    - jh
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: Agarwoud - Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/extrait-de-parfum/106-agarwoud.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on jamesheeley.com. The page prints its notes in lines without
+  layer labels, so they are kept as one unlayered list (D-011).
+- Launch year and perfumer are not stated on the page, so they are not_verified.
+- The page's note line gives oud, rose, amber and incense; the description also names Bulgarian rose, amber and benzoin, so
+  benzoin is added as a house-named note (D-011).
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f2ee"
+  juice: "#e8d890"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "band"
+  label_size: "large"
+  label_colour: "#141414"
+  source: "jh"

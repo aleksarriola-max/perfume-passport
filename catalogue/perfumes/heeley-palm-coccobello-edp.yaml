@@ -1,0 +1,98 @@
+id: heeley-palm-coccobello-edp
+house: heeley
+name: Palm (Coccobello)
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: palm leaves
+    status: verified
+    sources:
+    - jh
+  - note: gardenia
+    status: verified
+    sources:
+    - jh
+  - note: coconut
+    display: Fresh Coconut
+    status: verified
+    sources:
+    - jh
+  - note: sea salt
+    status: verified
+    sources:
+    - jh
+  - note: vanilla
+    display: Bourbon Vanilla
+    status: verified
+    sources:
+    - jh
+  - note: cedar
+    display: Virginian Cedarwood
+    status: verified
+    sources:
+    - jh
+  - note: benzoin
+    display: Benjoin
+    status: verified
+    sources:
+    - jh
+  - note: sandalwood
+    status: verified
+    sources:
+    - jh
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: Palm (Coccobello) - Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/eau-de-parfum/64-palm-coccobello.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on jamesheeley.com. The page prints its notes in lines without
+  layer labels, so they are kept as one unlayered list (D-011).
+- Launch year and perfumer are not stated on the page, so they are not_verified.
+bottle:
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f2ee"
+  juice: "#f0e030"
+  cap: "cylinder"
+  cap_colour: "#6a5a52"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#ffffff"
+  source: "jh"
