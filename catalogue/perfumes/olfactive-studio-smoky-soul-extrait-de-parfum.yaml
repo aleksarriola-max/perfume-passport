@@ -94,3 +94,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - The house page prints 'Extrait de Parfum' in the heading and labels top, heart and base notes (tabs); perfumer is named
   on the page. Launch year not stated; not verified. Prices and marketing text not copied.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#c4602f"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#b8582c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#e3d27a"
+  source: "os"

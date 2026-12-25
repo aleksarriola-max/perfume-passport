@@ -97,3 +97,14 @@ review_notes:
 - The house page prints 'Eau de Parfum' in the heading and labels top, heart and base notes (tabs); perfumer is named on the
   page. Launch year not stated; not verified. Prices and marketing text not copied.
 - Heart also lists 'Leathery Notes' and base 'Ambery Notes', generic family terms, not recorded.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#e6f0f2"
+  juice: "#157f89"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#141414"
+  source: "os"
