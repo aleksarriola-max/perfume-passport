@@ -1,0 +1,91 @@
+id: perfumer-h-bergamot-edp
+house: perfumer-h
+name: Bergamot
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_bergamot
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: 'bergamot (Calabria)'
+    status: verified
+    sources:
+    - ph_bergamot
+  - note: aldehydes
+    status: verified
+    sources:
+    - ph_bergamot
+  - note: petitgrain
+    display: 'petitgrain (Paraguay)'
+    status: verified
+    sources:
+    - ph_bergamot
+  - note: lemon
+    display: 'lemon (Sicily)'
+    status: verified
+    sources:
+    - ph_bergamot
+  - note: clove
+    status: verified
+    sources:
+    - ph_bergamot
+  - note: frankincense
+    status: verified
+    sources:
+    - ph_bergamot
+  - note: juniper wood
+    status: verified
+    sources:
+    - ph_bergamot
+  - note: tonka bean
+    display: 'tonka (Venezuela)'
+    status: verified
+    sources:
+    - ph_bergamot
+  - note: lavender
+    display: 'lavender (France)'
+    status: verified
+    sources:
+    - ph_bergamot
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_bergamot:
+    kind: official
+    title: 'Bergamot Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/bergamot
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

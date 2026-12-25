@@ -1,0 +1,73 @@
+id: raahi-parfums-white-oud-edp
+house: raahi-parfums
+name: White Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_white_oud
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: citrus
+    display: Citrus spark
+    status: verified
+    sources:
+    - rh_white_oud
+  heart:
+  - note: musk
+    display: White musk
+    status: verified
+    sources:
+    - rh_white_oud
+  base:
+  - note: oud
+    display: Subtle oud
+    status: verified
+    sources:
+    - rh_white_oud
+  - note: amber
+    display: Warm amber
+    status: verified
+    sources:
+    - rh_white_oud
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_white_oud:
+    kind: official
+    title: "White Oud | Eau De Parfum | 50ml - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/white-oud-eau-de-parfum-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page labels top, heart and base, so the published layers are kept.
+- "\"Soft florals\" and \"creamy woods\" are not single materials and are left out."

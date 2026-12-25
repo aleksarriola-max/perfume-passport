@@ -1,0 +1,128 @@
+id: beaufort-london-rake-and-ruin-edp
+house: beaufort-london
+name: "Rake & Ruin"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bf_rake_and_ruin
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: angelica
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: licorice
+    display: Liquorice
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: juniper
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: coriander
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: sichuan pepper
+    display: Szechuan Pepper
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: pink pepper
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: orange
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: lemon
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  heart:
+  - note: cypress
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: pine
+    display: Pine Needles
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: castoreum
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: labdanum
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: cade
+    display: Cade Oil
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: costus
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: iris
+    display: Violet Orris
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  base:
+  - note: ambrarome
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: sandalwood
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+  - note: musk
+    status: verified
+    sources:
+    - bf_rake_and_ruin
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bf_rake_and_ruin:
+    kind: official
+    title: "Rake & Ruin Eau de Parfum - BeauFort London (beaufortlondon.com)"
+    url: https://beaufortlondon.com/products/rake-ruin-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. No perfumer is named on the page, so it is not_verified.
+- "Generic or non-material entries the house lists are excluded: Dark Woods."

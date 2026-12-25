@@ -1,0 +1,86 @@
+id: perfumer-h-patchouli-edp
+house: perfumer-h
+name: Patchouli
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_patchouli
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: black pepper
+    status: verified
+    sources:
+    - ph_patchouli
+  - note: juniper wood
+    status: verified
+    sources:
+    - ph_patchouli
+  - note: galbanum
+    display: 'galbanum (Iran)'
+    status: verified
+    sources:
+    - ph_patchouli
+  - note: iris
+    display: 'iris absolute (Morocco)'
+    status: verified
+    sources:
+    - ph_patchouli
+  - note: ylang-ylang
+    display: ylang ylang absolute
+    status: verified
+    sources:
+    - ph_patchouli
+  - note: angelica
+    status: verified
+    sources:
+    - ph_patchouli
+  - note: patchouli
+    display: 'patchouli (Indonesia)'
+    status: verified
+    sources:
+    - ph_patchouli
+  - note: cedar
+    display: 'cedar wood (Virginia)'
+    status: verified
+    sources:
+    - ph_patchouli
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_patchouli:
+    kind: official
+    title: 'Patchouli Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/patchouli
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

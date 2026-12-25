@@ -1,0 +1,72 @@
+id: raahi-parfums-mogra-madness-edp
+house: raahi-parfums
+name: Mogra Madness
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_mogra_madness
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: jasmine
+    display: Jasmine buds
+    status: verified
+    sources:
+    - rh_mogra_madness
+  heart:
+  - note: jasmine sambac
+    display: Mogra absolute
+    status: verified
+    sources:
+    - rh_mogra_madness
+  base:
+  - note: musk
+    display: Soft musk
+    status: verified
+    sources:
+    - rh_mogra_madness
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_mogra_madness
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_mogra_madness:
+    kind: official
+    title: "Mogra Madness | Eau De Parfum | 50ml - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/mogra-madness-eau-de-parfum-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page labels top, heart and base, so the published layers are kept.
+- "Mogra is the house's name for the Indian jasmine flower, stored as jasmine sambac with the house wording as display."

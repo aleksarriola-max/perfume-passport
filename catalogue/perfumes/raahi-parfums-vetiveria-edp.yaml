@@ -1,0 +1,69 @@
+id: raahi-parfums-vetiveria-edp
+house: raahi-parfums
+name: Vetiveria
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_vetiveria
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vetiver
+    status: verified
+    sources:
+    - rh_vetiveria
+  - note: oud
+    display: Smoky oud
+    status: verified
+    sources:
+    - rh_vetiveria
+  - note: citrus
+    status: verified
+    sources:
+    - rh_vetiveria
+  - note: amber
+    display: Warm amber
+    status: verified
+    sources:
+    - rh_vetiveria
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_vetiveria:
+    kind: official
+    title: "Vetiveria | Eau De Parfum - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/vetiveria-x-eau-de-parfum-kannauj-attar
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
+- "Vetiver, smoky oud and citrus come from the page \"Perfume Notes\" list; amber is named in the description (\"soft woods and warm amber\"). \"Earthy wood\" is not a single material. The description gives a loose order only, so the notes are unlayered (D-001 house_prose not used)."

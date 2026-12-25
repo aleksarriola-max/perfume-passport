@@ -1,0 +1,91 @@
+id: frau-tonis-parfum-si-tu-savais-edp
+house: frau-tonis-parfum
+name: No 11 Si tu Savais
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ft_si_tu_savais
+  - ft_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: hyacinth
+    status: verified
+    sources:
+    - ft_si_tu_savais
+  - note: lemon
+    status: verified
+    sources:
+    - ft_si_tu_savais
+  - note: mandarin
+    status: verified
+    sources:
+    - ft_si_tu_savais
+  - note: green apple
+    status: verified
+    sources:
+    - ft_si_tu_savais
+  - note: rose
+    status: verified
+    sources:
+    - ft_si_tu_savais
+  - note: ambergris
+    status: verified
+    sources:
+    - ft_si_tu_savais
+  - note: wood musk
+    display: cedarwood musk
+    status: verified
+    sources:
+    - ft_si_tu_savais
+  - note: musk
+    display: white musk
+    status: verified
+    sources:
+    - ft_si_tu_savais
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ft_si_tu_savais:
+    kind: official
+    title: No 11 Si tu Savais - Frau Tonis Parfum online shop (frau-tonis-parfum.com)
+    url: https://www.frau-tonis-parfum.com/shop/en/Si-tu-Savais/Citrus.html
+    accessed: '2026-12-24'
+  ft_list:
+    kind: official
+    title: Perfumes, Eau de Parfum filter - Frau Tonis Parfum online shop (frau-tonis-parfum.com)
+    url: https://www.frau-tonis-parfum.com/en/perfumes/all/eau-de-parfum/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page gives one flat Notes list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The page writes the concentration only as the abbreviation EdP (Eau de Parfum); the house's own Eau de Parfum filter page lists this perfume, so the concentration is Eau de Parfum.

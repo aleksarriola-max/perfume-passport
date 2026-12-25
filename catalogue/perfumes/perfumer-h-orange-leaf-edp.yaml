@@ -1,0 +1,85 @@
+id: perfumer-h-orange-leaf-edp
+house: perfumer-h
+name: Orange Leaf
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_orange_leaf
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: elemi
+    display: 'elemi (Iran)'
+    status: verified
+    sources:
+    - ph_orange_leaf
+  - note: incense
+    display: encens
+    status: verified
+    sources:
+    - ph_orange_leaf
+  - note: cedar
+    display: 'cedar wood (Virginia)'
+    status: verified
+    sources:
+    - ph_orange_leaf
+  - note: orange
+    display: 'orange (Valencia)'
+    status: verified
+    sources:
+    - ph_orange_leaf
+  - note: petitgrain
+    status: verified
+    sources:
+    - ph_orange_leaf
+  - note: green leaf
+    status: verified
+    sources:
+    - ph_orange_leaf
+  - note: basil
+    status: verified
+    sources:
+    - ph_orange_leaf
+  - note: angelica
+    status: verified
+    sources:
+    - ph_orange_leaf
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_orange_leaf:
+    kind: official
+    title: 'Orange Leaf Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/orange-leaf
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

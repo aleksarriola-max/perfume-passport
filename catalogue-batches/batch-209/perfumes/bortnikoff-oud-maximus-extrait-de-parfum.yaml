@@ -1,0 +1,123 @@
+id: bortnikoff-oud-maximus-extrait-de-parfum
+house: bortnikoff
+name: Oud Maximus
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_oud_maximus
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: orange
+    display: Sweet Orange
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: pink pepper
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: cardamom
+    status: verified
+    sources:
+    - bo_oud_maximus
+  heart:
+  - note: rose
+    display: Rose de Mai
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: magnolia
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: frangipani
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: clove
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: tonka bean
+    status: verified
+    sources:
+    - bo_oud_maximus
+  base:
+  - note: oud
+    display: Indian Oud
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: birch tar
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: tolu balsam
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: musk
+    display: Natural Siberian Deer Musk
+    status: verified
+    sources:
+    - bo_oud_maximus
+  - note: civet
+    status: verified
+    sources:
+    - bo_oud_maximus
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_oud_maximus:
+    kind: official
+    title: Oud Maximus - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/oud-maximus-2020/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- 'Listed by the house as separate items but the same note in the same layer, so stored once with the first display: Himalayan Rose (heart); Indian Rose (heart); Hybrid Rose (heart); Attar Gulab (heart);
+  Oud Roots Trat (base); Oud Purple co Chang (Feel-oud) (base); Oud from Sri Lanka (Feel-oud) (base).'

@@ -1,0 +1,95 @@
+id: beaufort-london-absent-presence-edp
+house: beaufort-london
+name: Absent Presence
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bf_absent_presence
+launch_year:
+  status: not_verified
+perfumer:
+  value: Julie Dunkley
+  status: verified
+  sources:
+  - bf_absent_presence
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bf_absent_presence
+  - note: galbanum
+    status: verified
+    sources:
+    - bf_absent_presence
+  - note: pepper
+    status: verified
+    sources:
+    - bf_absent_presence
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - bf_absent_presence
+  - note: violet
+    status: verified
+    sources:
+    - bf_absent_presence
+  base:
+  - note: leather
+    status: verified
+    sources:
+    - bf_absent_presence
+  - note: sandalwood
+    status: verified
+    sources:
+    - bf_absent_presence
+  - note: musk
+    status: verified
+    sources:
+    - bf_absent_presence
+  - note: amber
+    status: verified
+    sources:
+    - bf_absent_presence
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - bf_absent_presence
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bf_absent_presence:
+    kind: official
+    title: Absent Presence Eau de Parfum - BeauFort London (beaufortlondon.com)
+    url: https://beaufortlondon.com/products/absent-presence-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the page line \"Perfumer:\"."

@@ -1,0 +1,94 @@
+id: bortnikoff-oud-al-sultan-extrait-de-parfum
+house: bortnikoff
+name: Oud Al Sultan
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_oud_al_sultan
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+  - note: mandarin
+    display: Red Mandarin
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+  - note: rose
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+  - note: saffron
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+  base:
+  - note: oud
+    display: Oud Thailand
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - bo_oud_al_sultan
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_oud_al_sultan:
+    kind: official
+    title: Oud Al Sultan - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/oud-al-sultan/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- 'Listed by the house as separate items but the same note in the same layer, so stored once with the first display: Green Mandarin (top).'

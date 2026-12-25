@@ -1,0 +1,141 @@
+id: bortnikoff-mysterious-oud-extrait-de-parfum
+house: bortnikoff
+name: Mysterious Oud
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_mysterious_oud
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: cardamom
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: amber
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: orange
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: jasmine
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: cinnamon
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: clove
+    display: Cloves
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: myrrh
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: castoreum
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: pink pepper
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: nutmeg
+    display: Nut Meg
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: tonka bean
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  base:
+  - note: oud
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: sandalwood
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: tolu balsam
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: opoponax
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: cedar
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: lotus
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: labdanum
+    status: verified
+    sources:
+    - bo_mysterious_oud
+  - note: vanilla
+    display: Vanila
+    status: verified
+    sources:
+    - bo_mysterious_oud
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_mysterious_oud:
+    kind: official
+    title: Mysterious Oud - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/mysterious-oud/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- 'Listed by the house as separate items but the same note in the same layer, so stored once with the first display: Indian Oud (base).'

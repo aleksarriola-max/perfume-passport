@@ -1,0 +1,83 @@
+id: bortnikoff-zemfira-extrait-de-parfum
+house: bortnikoff
+name: Zemfira
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_zemfira
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_zemfira
+  - note: pink pepper
+    status: verified
+    sources:
+    - bo_zemfira
+  heart:
+  - note: rose
+    display: Rose de Mai
+    status: verified
+    sources:
+    - bo_zemfira
+  - note: cedar
+    display: Atlas Cedar
+    status: verified
+    sources:
+    - bo_zemfira
+  base:
+  - note: sandalwood
+    display: Bengalian Sandalwood
+    status: verified
+    sources:
+    - bo_zemfira
+  - note: oud
+    display: Vietnamese Oud
+    status: verified
+    sources:
+    - bo_zemfira
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_zemfira:
+    kind: official
+    title: Zemfira - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/zemfira/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- 'Listed by the house as separate items but the same note in the same layer, so stored once with the first display: Hybrid Tea Rose (heart).'

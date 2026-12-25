@@ -1,0 +1,88 @@
+id: perfumer-h-steam-edp
+house: perfumer-h
+name: Steam
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_steam
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: plum
+    display: dewy plum
+    status: verified
+    sources:
+    - ph_steam
+  - note: mandarin
+    status: verified
+    sources:
+    - ph_steam
+  - note: coriander
+    status: verified
+    sources:
+    - ph_steam
+  - note: grapefruit
+    status: verified
+    sources:
+    - ph_steam
+  - note: reseda
+    status: verified
+    sources:
+    - ph_steam
+  - note: magnolia
+    display: white magnolia
+    status: verified
+    sources:
+    - ph_steam
+  - note: cedar
+    status: verified
+    sources:
+    - ph_steam
+  - note: birch
+    status: verified
+    sources:
+    - ph_steam
+  - note: green tea
+    status: verified
+    sources:
+    - ph_steam
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_steam:
+    kind: official
+    title: 'Steam Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/steam-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified. The page read is the 50 ml listing.

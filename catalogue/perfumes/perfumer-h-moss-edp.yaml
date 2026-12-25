@@ -1,0 +1,89 @@
+id: perfumer-h-moss-edp
+house: perfumer-h
+name: Moss
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_moss
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    display: bitter grapefruit
+    status: verified
+    sources:
+    - ph_moss
+  - note: mandarin
+    display: mandarin zest
+    status: verified
+    sources:
+    - ph_moss
+  - note: pine
+    display: pine needle
+    status: verified
+    sources:
+    - ph_moss
+  - note: lavender
+    status: verified
+    sources:
+    - ph_moss
+  - note: patchouli
+    status: verified
+    sources:
+    - ph_moss
+  - note: treemoss
+    display: tree moss
+    status: verified
+    sources:
+    - ph_moss
+  - note: vetiver
+    status: verified
+    sources:
+    - ph_moss
+  - note: amber
+    status: verified
+    sources:
+    - ph_moss
+  - note: sea moss
+    status: verified
+    sources:
+    - ph_moss
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_moss:
+    kind: official
+    title: 'Moss Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/moss
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

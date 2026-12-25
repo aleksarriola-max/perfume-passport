@@ -1,0 +1,11 @@
+id,reason
+skandinavisk,"skandinavisk.com: robots.txt allows crawling, but the seven Eau de Parfum products (Koepenhagen, Nordik Nights, Oh! Midsummar, Deep Forest, Distant Shores, Arctic Odyssaey, Polar Dance) are all marked COMING SOON so not currently on sale, and the listing shows only 3 notes each; product pages not read"
+humiecki-and-graef,"humieckiandgraef.com: robots.txt allows all. Askew and Eau Radieuse pages (read) state the concentration as Eau de Toilette Concentree, which is not in catalogue/lists.yaml (D-020: a new label needs Aleks); the other 7 fragrances not read; also flat note lists with no layers"
+bois-1920,"bois1920.it (bois1920.com redirects there): robots.txt names ClaudeBot and anthropic-ai with Disallow and carries Content-Signal ai-train=no with an Article 4 rights reservation; skipped without reading product pages"
+agonist,"Agonist (Sweden): no official site reached; agonistparfums.com connection was reset, nothing retried; searches only returned retailers"
+beaufort-london-sunken-tobacco,"beaufortlondon.com Sunken Tobacco page names the perfumer (Euan McCall) but lists no notes, only story text, so under the 4-note minimum"
+beaufort-london-fathom-v-directors-cut,"beaufortlondon.com lists Fathom V Director's Cut as a 50 ml size option of the same Fathom V product, not read separately"
+beaufort-london-candles-sets-samples,"Not perfumes: Fathom V and other candles, Force Majeure / Revenants / Come Hell or High Water discovery sets, gift card, 2 ml samples and 7.5 ml travel sizes of the same perfumes"
+xerjoff,"Xerjoff is already in catalogue/houses.yaml (found only after 35 pages were read), so it is not a new house; none of its pages from this batch are included"
+frau-tonis-parfum-linde-berlin-edp,"frau-tonis-parfum.com No 10 Linde Berlin: Notes list has only 3 notes (lime blossom, honey, green foliage), under the 4-note minimum"
+frau-tonis-parfum-rest,"Frau Tonis: not read this batch: Eau de Cologne and Parfum Intense products, the other Eau de Parfum numbers (Portissol, Sminta, Berlin, Hamburg, Bouquin, Yellow Cordt, Red Cordt, The Arabique, Vild, Veilchen, Rose de France, Orange, Feige, Larissa, Gentle Moss, About Emerald, Habanera, Cochabamba, Bahia), travel vials"

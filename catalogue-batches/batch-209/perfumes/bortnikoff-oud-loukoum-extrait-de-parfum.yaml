@@ -1,0 +1,84 @@
+id: bortnikoff-oud-loukoum-extrait-de-parfum
+house: bortnikoff
+name: Oud Loukoum
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_oud_loukoum
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: tobacco
+    status: verified
+    sources:
+    - bo_oud_loukoum
+  - note: dried fruit
+    display: Dried Fruits
+    status: verified
+    sources:
+    - bo_oud_loukoum
+  heart:
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - bo_oud_loukoum
+  base:
+  - note: oud
+    display: Organic Oud from Trat
+    status: verified
+    sources:
+    - bo_oud_loukoum
+  - note: cedar
+    status: verified
+    sources:
+    - bo_oud_loukoum
+  - note: guaiac wood
+    status: verified
+    sources:
+    - bo_oud_loukoum
+  - note: peru balsam
+    status: verified
+    sources:
+    - bo_oud_loukoum
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_oud_loukoum:
+    kind: official
+    title: Oud Loukoum - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/oud-loukoum/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- 'Listed by the house as separate items but the same note in the same layer, so stored once with the first display: Indian Wild Oud (distilled by Bortnikoff) (base).'

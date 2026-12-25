@@ -1,0 +1,87 @@
+id: beaufort-london-tonnerre-edp
+house: beaufort-london
+name: Tonnerre
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bf_tonnerre
+launch_year:
+  status: not_verified
+perfumer:
+  value: Julie Marlowe
+  status: verified
+  sources:
+  - bf_tonnerre
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - bf_tonnerre
+  - note: brandy
+    status: verified
+    sources:
+    - bf_tonnerre
+  - note: gunpowder
+    status: verified
+    sources:
+    - bf_tonnerre
+  heart:
+  - note: lime
+    status: verified
+    sources:
+    - bf_tonnerre
+  - note: bergamot
+    status: verified
+    sources:
+    - bf_tonnerre
+  base:
+  - note: amber
+    display: Dark Amber
+    status: verified
+    sources:
+    - bf_tonnerre
+  - note: fir balsam
+    status: verified
+    sources:
+    - bf_tonnerre
+  - note: birch
+    status: verified
+    sources:
+    - bf_tonnerre
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bf_tonnerre:
+    kind: official
+    title: Tonnerre Eau de Parfum - BeauFort London (beaufortlondon.com)
+    url: https://beaufortlondon.com/products/tonnerre-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the page line \"Perfumer:\"."

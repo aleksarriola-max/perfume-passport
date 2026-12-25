@@ -1,0 +1,75 @@
+id: perfumer-h-charcoal-edp
+house: perfumer-h
+name: Charcoal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_charcoal
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cade
+    status: verified
+    sources:
+    - ph_charcoal
+  - note: juniper wood
+    status: verified
+    sources:
+    - ph_charcoal
+  - note: galbanum
+    status: verified
+    sources:
+    - ph_charcoal
+  - note: elemi
+    display: elemi Iran
+    status: verified
+    sources:
+    - ph_charcoal
+  - note: isobutyl quinoline
+    status: verified
+    sources:
+    - ph_charcoal
+  - note: cistus
+    display: cistus absolute
+    status: verified
+    sources:
+    - ph_charcoal
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - smoky
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_charcoal:
+    kind: official
+    title: 'Charcoal Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/charcoal-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified. The page read is the 50 ml listing.

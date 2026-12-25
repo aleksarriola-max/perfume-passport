@@ -1,0 +1,89 @@
+id: perfumer-h-heliotrope-edp
+house: perfumer-h
+name: Heliotrope
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_heliotrope
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tangerine
+    status: verified
+    sources:
+    - ph_heliotrope
+  - note: neroli
+    status: verified
+    sources:
+    - ph_heliotrope
+  - note: bergamot
+    status: verified
+    sources:
+    - ph_heliotrope
+  - note: iris
+    display: iris absolute
+    status: verified
+    sources:
+    - ph_heliotrope
+  - note: heliotrope
+    status: verified
+    sources:
+    - ph_heliotrope
+  - note: frankincense
+    status: verified
+    sources:
+    - ph_heliotrope
+  - note: amber
+    status: verified
+    sources:
+    - ph_heliotrope
+  - note: vanilla
+    display: vanilla absolute
+    status: verified
+    sources:
+    - ph_heliotrope
+  - note: musk
+    display: sweet musk
+    status: verified
+    sources:
+    - ph_heliotrope
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_heliotrope:
+    kind: official
+    title: 'Heliotrope Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/heliotrope
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

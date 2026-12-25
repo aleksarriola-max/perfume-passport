@@ -1,0 +1,93 @@
+id: bortnikoff-oud-sinharaja-extrait-de-parfum
+house: bortnikoff
+name: Oud Sinharaja
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_oud_sinharaja
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+  - note: grapefruit
+    display: Pink Grapefruit
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+  - note: cardamom
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+  heart:
+  - note: frangipani
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+  - note: magnolia
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+  base:
+  - note: oud
+    display: Essential oil of Wild Oud from Sri Lanka, India and Philippines
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+  - note: cedar
+    display: Atlas Cedar
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+  - note: labdanum
+    status: verified
+    sources:
+    - bo_oud_sinharaja
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_oud_sinharaja:
+    kind: official
+    title: Oud Sinharaja - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/oud-sinharaja/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.

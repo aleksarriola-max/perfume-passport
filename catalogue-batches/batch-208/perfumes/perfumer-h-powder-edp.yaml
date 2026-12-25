@@ -1,0 +1,84 @@
+id: perfumer-h-powder-edp
+house: perfumer-h
+name: Powder
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_powder
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - ph_powder
+  - note: mandarin
+    status: verified
+    sources:
+    - ph_powder
+  - note: raspberry leaf
+    status: verified
+    sources:
+    - ph_powder
+  - note: rose
+    display: Turkish rose essence
+    status: verified
+    sources:
+    - ph_powder
+  - note: orange blossom
+    display: 'orange flower (Tunisia)'
+    status: verified
+    sources:
+    - ph_powder
+  - note: iris
+    display: iris absolute
+    status: verified
+    sources:
+    - ph_powder
+  - note: vanilla
+    status: verified
+    sources:
+    - ph_powder
+  - note: musk
+    status: verified
+    sources:
+    - ph_powder
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_powder:
+    kind: official
+    title: 'Powder Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/powder
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

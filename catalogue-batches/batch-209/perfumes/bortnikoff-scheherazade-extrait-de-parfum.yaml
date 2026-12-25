@@ -1,0 +1,89 @@
+id: bortnikoff-scheherazade-extrait-de-parfum
+house: bortnikoff
+name: Scheherazade
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_scheherazade
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    display: Black Currant
+    status: verified
+    sources:
+    - bo_scheherazade
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_scheherazade
+  - note: mandarin
+    display: Red Mandarin
+    status: verified
+    sources:
+    - bo_scheherazade
+  heart:
+  - note: apricot
+    status: verified
+    sources:
+    - bo_scheherazade
+  - note: pepper
+    status: verified
+    sources:
+    - bo_scheherazade
+  base:
+  - note: cedar
+    status: verified
+    sources:
+    - bo_scheherazade
+  - note: sandalwood
+    display: Sandal Wood
+    status: verified
+    sources:
+    - bo_scheherazade
+  - note: oud
+    display: Wild Oud
+    status: verified
+    sources:
+    - bo_scheherazade
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_scheherazade:
+    kind: official
+    title: Scheherazade - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/scheherazade/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.

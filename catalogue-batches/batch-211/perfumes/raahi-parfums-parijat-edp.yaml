@@ -1,0 +1,65 @@
+id: raahi-parfums-parijat-edp
+house: raahi-parfums
+name: Parijat
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_parijat
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: night-blooming jasmine
+    display: Night-flowering jasmine
+    status: verified
+    sources:
+    - rh_parijat
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_parijat
+  - note: musk
+    display: Soft musk
+    status: verified
+    sources:
+    - rh_parijat
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_parijat:
+    kind: official
+    title: "Parijat | Eau De Parfum | 50ml - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/parijat-eau-de-parfum-50ml-1
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
+- "The page labels top, heart and base but names only 3 materials (the heart is \"white florals and honeyed petals\", not materials), so the list is unlayered (D-011) and the passport stays a draft under the 4-note minimum."

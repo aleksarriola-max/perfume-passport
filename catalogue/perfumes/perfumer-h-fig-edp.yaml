@@ -1,0 +1,75 @@
+id: perfumer-h-fig-edp
+house: perfumer-h
+name: Fig
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_fig
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fig sap
+    status: verified
+    sources:
+    - ph_fig
+  - note: fig leaf
+    display: leaves of the fig tree
+    status: verified
+    sources:
+    - ph_fig
+  - note: rose
+    status: verified
+    sources:
+    - ph_fig
+  - note: cedar
+    display: 'cedar wood (Atlas)'
+    status: verified
+    sources:
+    - ph_fig
+  - note: black pepper
+    status: verified
+    sources:
+    - ph_fig
+  - note: frankincense
+    status: verified
+    sources:
+    - ph_fig
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_fig:
+    kind: official
+    title: 'Fig Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/fig
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

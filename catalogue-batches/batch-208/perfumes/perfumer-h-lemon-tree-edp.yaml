@@ -1,0 +1,82 @@
+id: perfumer-h-lemon-tree-edp
+house: perfumer-h
+name: Lemon Tree
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_lemon_tree
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    display: Sicilian lemon rind
+    status: verified
+    sources:
+    - ph_lemon_tree
+  - note: bergamot
+    status: verified
+    sources:
+    - ph_lemon_tree
+  - note: neroli
+    display: neroli flowers
+    status: verified
+    sources:
+    - ph_lemon_tree
+  - note: jasmine
+    status: verified
+    sources:
+    - ph_lemon_tree
+  - note: cedar
+    display: cedar wood Virginia
+    status: verified
+    sources:
+    - ph_lemon_tree
+  - note: musk
+    status: verified
+    sources:
+    - ph_lemon_tree
+  - note: vanilla
+    display: vanilla bourbon
+    status: verified
+    sources:
+    - ph_lemon_tree
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_lemon_tree:
+    kind: official
+    title: 'Lemon Tree Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/lemon-tree
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

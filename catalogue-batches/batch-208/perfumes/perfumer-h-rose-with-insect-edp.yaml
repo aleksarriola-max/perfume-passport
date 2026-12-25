@@ -1,0 +1,78 @@
+id: perfumer-h-rose-with-insect-edp
+house: perfumer-h
+name: Rose With Insect
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_rose_with_insect
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: rose isolates
+    status: verified
+    sources:
+    - ph_rose_with_insect
+  - note: peach
+    status: verified
+    sources:
+    - ph_rose_with_insect
+  - note: neroli
+    status: verified
+    sources:
+    - ph_rose_with_insect
+  - note: musk
+    status: verified
+    sources:
+    - ph_rose_with_insect
+  - note: cardamom
+    status: verified
+    sources:
+    - ph_rose_with_insect
+  - note: sandalwood
+    status: verified
+    sources:
+    - ph_rose_with_insect
+  - note: birch
+    status: verified
+    sources:
+    - ph_rose_with_insect
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_rose_with_insect:
+    kind: official
+    title: 'Rose With Insect Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/rose-with-insect-100ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

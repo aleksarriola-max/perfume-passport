@@ -1,0 +1,105 @@
+id: bortnikoff-vetiver-nocturne-extrait-de-parfum
+house: bortnikoff
+name: Vétiver Nocturne
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_vetiver_nocturne
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: vetiver
+    display: Indonesian Vetiver
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  - note: neroli
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  heart:
+  - note: vetiver
+    display: Indian Vetiver
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  - note: jasmine sambac
+    display: Jasmin Sambac
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  - note: champaca
+    display: Champaca Flowers and Leaves infused in Sandalwood oil
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  base:
+  - note: sandalwood
+    display: Bengalian Sandalwood
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  - note: grey amber
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  - note: white amber
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  - note: oakmoss
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  - note: oud
+    display: Sweet Oud from Trat
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+  - note: myrrh
+    status: verified
+    sources:
+    - bo_vetiver_nocturne
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - dark
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_vetiver_nocturne:
+    kind: official
+    title: Vétiver Nocturne - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/vetiver-nocturne-absolu/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- 'Listed by the house as separate items but the same note in the same layer, so stored once with the first display: Indonesian Sandalwood (base).'
+- The page lists "Grey and White Amber" in the base; stored as the two notes grey amber and white amber.

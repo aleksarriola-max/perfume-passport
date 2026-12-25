@@ -1,0 +1,90 @@
+id: perfumer-h-rhubarb-edp
+house: perfumer-h
+name: Rhubarb
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_rhubarb
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rhubarb
+    status: verified
+    sources:
+    - ph_rhubarb
+  - note: red fruits
+    status: verified
+    sources:
+    - ph_rhubarb
+  - note: rosewater
+    display: rose water
+    status: verified
+    sources:
+    - ph_rhubarb
+  - note: rosemary
+    status: verified
+    sources:
+    - ph_rhubarb
+  - note: orange blossom
+    display: orange flower absolute
+    status: verified
+    sources:
+    - ph_rhubarb
+  - note: juniper
+    status: verified
+    sources:
+    - ph_rhubarb
+  - note: cedar
+    display: cedar wood
+    status: verified
+    sources:
+    - ph_rhubarb
+  - note: vetiver
+    display: vetiver grass
+    status: verified
+    sources:
+    - ph_rhubarb
+  - note: lemon
+    display: lemon zest
+    status: verified
+    sources:
+    - ph_rhubarb
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_rhubarb:
+    kind: official
+    title: 'Rhubarb Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/rhubarb
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

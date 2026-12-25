@@ -1,0 +1,90 @@
+id: perfumer-h-angelica-edp
+house: perfumer-h
+name: Angelica
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_angelica
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    status: verified
+    sources:
+    - ph_angelica
+  - note: rosemary
+    status: verified
+    sources:
+    - ph_angelica
+  - note: angelica
+    display: angelica root
+    status: verified
+    sources:
+    - ph_angelica
+  - note: black pepper
+    status: verified
+    sources:
+    - ph_angelica
+  - note: grapefruit
+    status: verified
+    sources:
+    - ph_angelica
+  - note: bitter orange
+    display: orange bigarade
+    status: verified
+    sources:
+    - ph_angelica
+  - note: cedar
+    display: 'cedar wood (Texas)'
+    status: verified
+    sources:
+    - ph_angelica
+  - note: elemi
+    display: 'elemi (Iran)'
+    status: verified
+    sources:
+    - ph_angelica
+  - note: ambrette
+    display: ambrette seed
+    status: verified
+    sources:
+    - ph_angelica
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_angelica:
+    kind: official
+    title: 'Angelica Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/angelica
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

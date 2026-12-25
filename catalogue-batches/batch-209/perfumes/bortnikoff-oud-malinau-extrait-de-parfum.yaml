@@ -1,0 +1,93 @@
+id: bortnikoff-oud-malinau-extrait-de-parfum
+house: bortnikoff
+name: Oud Malinau
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_oud_malinau
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mimosa
+    status: verified
+    sources:
+    - bo_oud_malinau
+  - note: cardamom
+    display: Cardamon
+    status: verified
+    sources:
+    - bo_oud_malinau
+  heart:
+  - note: raspberry
+    status: verified
+    sources:
+    - bo_oud_malinau
+  - note: beeswax
+    status: verified
+    sources:
+    - bo_oud_malinau
+  - note: cinnamon
+    display: Cinnamon Ceylon
+    status: verified
+    sources:
+    - bo_oud_malinau
+  base:
+  - note: oud
+    display: Oud Malinau
+    status: verified
+    sources:
+    - bo_oud_malinau
+  - note: benzoin
+    display: Benzoin Siam
+    status: verified
+    sources:
+    - bo_oud_malinau
+  - note: black pepper
+    status: verified
+    sources:
+    - bo_oud_malinau
+  - note: pink pepper
+    status: verified
+    sources:
+    - bo_oud_malinau
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_oud_malinau:
+    kind: official
+    title: Oud Malinau - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/oud-malinau/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- The page lists no "Extrait de Parfum" category tag, but the product line under the title states Extrait de Parfum. Vanilla is named only in the description (tincture), not the pyramid, so it is excluded.

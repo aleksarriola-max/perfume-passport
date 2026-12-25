@@ -1,0 +1,66 @@
+id: raahi-parfums-pink-lotus-edp
+house: raahi-parfums
+name: Pink Lotus
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_pink_lotus
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lotus
+    display: Pink lotus absolute
+    status: verified
+    sources:
+    - rh_pink_lotus
+  - note: musk
+    display: White musk
+    status: verified
+    sources:
+    - rh_pink_lotus
+  - note: sandalwood
+    display: Creamy sandalwood
+    status: verified
+    sources:
+    - rh_pink_lotus
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_pink_lotus:
+    kind: official
+    title: "Pink Lotus | Eau De Parfum | 50ml - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/pink-lotus-eau-de-parfum-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
+- "Only 3 materials are named (fresh dew and soft petals are not materials), so the passport is a draft under the 4-note minimum."

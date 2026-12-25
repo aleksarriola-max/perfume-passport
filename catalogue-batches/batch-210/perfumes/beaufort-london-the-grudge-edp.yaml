@@ -1,0 +1,103 @@
+id: beaufort-london-the-grudge-edp
+house: beaufort-london
+name: The Grudge
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bf_the_grudge
+launch_year:
+  status: not_verified
+perfumer:
+  value: Euan McCall
+  status: verified
+  sources:
+  - bf_the_grudge
+notes:
+  basis: published
+  top:
+  - note: wormwood
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: frankincense
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: copal
+    display: Copal resin
+    status: verified
+    sources:
+    - bf_the_grudge
+  heart:
+  - note: tea
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: seaweed
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: calamus
+    status: verified
+    sources:
+    - bf_the_grudge
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: tobacco
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: oud
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: musk
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: oakmoss
+    status: verified
+    sources:
+    - bf_the_grudge
+  - note: labdanum
+    display: Labdanum Absolute
+    status: verified
+    sources:
+    - bf_the_grudge
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bf_the_grudge:
+    kind: official
+    title: The Grudge Eau de Parfum - BeauFort London (beaufortlondon.com)
+    url: https://beaufortlondon.com/products/the-grudge-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the page line \"Perfumer:\"."

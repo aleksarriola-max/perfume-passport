@@ -1,0 +1,81 @@
+id: perfumer-h-dust-edp
+house: perfumer-h
+name: Dust
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_dust
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    display: 'iris absolute (Italy)'
+    status: verified
+    sources:
+    - ph_dust
+  - note: raspberry leaf
+    status: verified
+    sources:
+    - ph_dust
+  - note: orange blossom
+    display: orange flower
+    status: verified
+    sources:
+    - ph_dust
+  - note: opoponax
+    status: verified
+    sources:
+    - ph_dust
+  - note: benzoin
+    display: benjoin absolute
+    status: verified
+    sources:
+    - ph_dust
+  - note: vanilla
+    status: verified
+    sources:
+    - ph_dust
+  - note: musk
+    display: sweet musk
+    status: verified
+    sources:
+    - ph_dust
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_dust:
+    kind: official
+    title: 'Dust Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/dust
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

@@ -1,0 +1,94 @@
+id: bortnikoff-chypre-du-nord-extrait-de-parfum
+house: bortnikoff
+name: Chypre du Nord
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_chypre_du_nord
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  - note: orange
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  heart:
+  - note: peach
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  - note: nutmeg
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  - note: benzoin
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  - note: musk
+    display: Natural Siberian Deer Musk
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  - note: cedar
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  - note: birch tar
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+  - note: tonka bean
+    status: verified
+    sources:
+    - bo_chypre_du_nord
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - formal
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - dark
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_chypre_du_nord:
+    kind: official
+    title: Chypre du Nord - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/chypre-du-nord/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.

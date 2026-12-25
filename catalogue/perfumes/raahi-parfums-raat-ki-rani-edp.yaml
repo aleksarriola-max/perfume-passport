@@ -1,0 +1,71 @@
+id: raahi-parfums-raat-ki-rani-edp
+house: raahi-parfums
+name: Raat Ki Rani
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_raat_ki_rani
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: night-blooming jasmine
+    status: verified
+    sources:
+    - rh_raat_ki_rani
+  heart:
+  - note: jasmine sambac
+    display: Mogra
+    status: verified
+    sources:
+    - rh_raat_ki_rani
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_raat_ki_rani
+  - note: musk
+    display: Soft musk
+    status: verified
+    sources:
+    - rh_raat_ki_rani
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_raat_ki_rani:
+    kind: official
+    title: "Raat Ki Rani | Eau De Parfum | 50ml - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/raat-ki-rani-eau-de-parfum-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page labels top, heart and base, so the published layers are kept.
+- "The heart also names \"white florals\", which is not a single material and is left out."

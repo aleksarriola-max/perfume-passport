@@ -1,0 +1,96 @@
+id: bortnikoff-siberia-extrait-de-parfum
+house: bortnikoff
+name: Siberia
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_siberia
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_siberia
+  - note: black pepper
+    status: verified
+    sources:
+    - bo_siberia
+  - note: orange
+    status: verified
+    sources:
+    - bo_siberia
+  - note: pink pepper
+    status: verified
+    sources:
+    - bo_siberia
+  heart:
+  - note: benzoin
+    status: verified
+    sources:
+    - bo_siberia
+  - note: musk
+    display: Natural Siberian Deer Musk (Kabarga)
+    status: verified
+    sources:
+    - bo_siberia
+  - note: oakmoss
+    status: verified
+    sources:
+    - bo_siberia
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_siberia
+  base:
+  - note: oud
+    display: Burma Oud
+    status: verified
+    sources:
+    - bo_siberia
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - bo_siberia
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_siberia:
+    kind: official
+    title: Siberia - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/siberia/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.

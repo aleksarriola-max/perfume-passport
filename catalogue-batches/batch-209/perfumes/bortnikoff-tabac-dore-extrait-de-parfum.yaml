@@ -1,0 +1,106 @@
+id: bortnikoff-tabac-dore-extrait-de-parfum
+house: bortnikoff
+name: Tabac Doré
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_tabac_dore
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: ambrette
+    status: verified
+    sources:
+    - bo_tabac_dore
+  heart:
+  - note: cinnamon
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: tobacco
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: benzoin
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: fig
+    status: verified
+    sources:
+    - bo_tabac_dore
+  base:
+  - note: cedar
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: labdanum
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: sandalwood
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: tolu balsam
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: peru balsam
+    status: verified
+    sources:
+    - bo_tabac_dore
+  - note: oud
+    display: Wild Oud from Thailand and Vietnam
+    status: verified
+    sources:
+    - bo_tabac_dore
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_tabac_dore:
+    kind: official
+    title: Tabac Doré - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/tabac-dore/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.

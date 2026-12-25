@@ -1,0 +1,98 @@
+id: raahi-parfums-forest-rush-edp
+house: raahi-parfums
+name: Forest Rush
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_forest_rush
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - rh_forest_rush
+  - note: bergamot
+    status: verified
+    sources:
+    - rh_forest_rush
+  - note: mint
+    status: verified
+    sources:
+    - rh_forest_rush
+  - note: orange
+    display: Orange peel
+    status: verified
+    sources:
+    - rh_forest_rush
+  - note: rhubarb
+    status: verified
+    sources:
+    - rh_forest_rush
+  heart:
+  - note: green tea
+    status: verified
+    sources:
+    - rh_forest_rush
+  - note: jasmine
+    status: verified
+    sources:
+    - rh_forest_rush
+  - note: oakmoss
+    status: verified
+    sources:
+    - rh_forest_rush
+  - note: fennel
+    status: verified
+    sources:
+    - rh_forest_rush
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - rh_forest_rush
+  - note: musk
+    status: verified
+    sources:
+    - rh_forest_rush
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_forest_rush:
+    kind: official
+    title: "Forest Rush | Eau De Parfum | 50ml - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/forest-rush-eau-de-parfum-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page labels top, heart and base, so the published layers are kept.
+- "The page shows a short \"Perfume Notes\" list (green tea, citrus zest, vetiver, aromatic herbs) and a separate labelled top/heart/base pyramid. The labelled pyramid is used; vetiver and aromatic herbs appear only in the short list and are not added."

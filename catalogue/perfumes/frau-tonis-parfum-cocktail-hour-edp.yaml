@@ -1,0 +1,76 @@
+id: frau-tonis-parfum-cocktail-hour-edp
+house: frau-tonis-parfum
+name: No 04 Cocktail Hour
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ft_cocktail_hour
+  - ft_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: coumarin
+    status: verified
+    sources:
+    - ft_cocktail_hour
+  - note: tonka bean
+    status: verified
+    sources:
+    - ft_cocktail_hour
+  - note: bergamot
+    status: verified
+    sources:
+    - ft_cocktail_hour
+  - note: patchouli
+    status: verified
+    sources:
+    - ft_cocktail_hour
+  - note: musk
+    status: verified
+    sources:
+    - ft_cocktail_hour
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ft_cocktail_hour:
+    kind: official
+    title: No 04 Cocktail Hour - Frau Tonis Parfum online shop (frau-tonis-parfum.com)
+    url: https://www.frau-tonis-parfum.com/shop/Oriental/Cocktail-Hour.html
+    accessed: '2026-12-24'
+  ft_list:
+    kind: official
+    title: Perfumes, Eau de Parfum filter - Frau Tonis Parfum online shop (frau-tonis-parfum.com)
+    url: https://www.frau-tonis-parfum.com/en/perfumes/all/eau-de-parfum/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page gives one flat Notes list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- The page writes the concentration only as the abbreviation EdP (Eau de Parfum); the house's own Eau de Parfum filter page lists this perfume, so the concentration is Eau de Parfum.

@@ -1,0 +1,69 @@
+id: raahi-parfums-sambac-noix-edp
+house: raahi-parfums
+name: Sambac Noix
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_sambac_noix
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine sambac
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - rh_sambac_noix
+  - note: almond
+    status: verified
+    sources:
+    - rh_sambac_noix
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_sambac_noix
+  - note: vanilla
+    display: Vanilla bean
+    status: verified
+    sources:
+    - rh_sambac_noix
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_sambac_noix:
+    kind: official
+    title: "Sambac Noix | Eau De Parfum - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/sambac-noix-x-eau-de-parfum-kannauj-attar
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
+- "The page also sells a 50 ml and a 100 ml size; one passport covers the Eau de Parfum."

@@ -1,0 +1,89 @@
+id: perfumer-h-pepper-edp
+house: perfumer-h
+name: Pepper
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_pepper
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pink pepper
+    display: pink peppercorn
+    status: verified
+    sources:
+    - ph_pepper
+  - note: black pepper
+    display: black peppercorn
+    status: verified
+    sources:
+    - ph_pepper
+  - note: elemi
+    status: verified
+    sources:
+    - ph_pepper
+  - note: coriander
+    status: verified
+    sources:
+    - ph_pepper
+  - note: carrot seed
+    status: verified
+    sources:
+    - ph_pepper
+  - note: iris
+    status: verified
+    sources:
+    - ph_pepper
+  - note: gurjun balsam
+    display: gurjum balm
+    status: verified
+    sources:
+    - ph_pepper
+  - note: cedar
+    display: 'cedar wood (Virginia)'
+    status: verified
+    sources:
+    - ph_pepper
+  - note: frankincense
+    status: verified
+    sources:
+    - ph_pepper
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_pepper:
+    kind: official
+    title: 'Pepper Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/pepper-1
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

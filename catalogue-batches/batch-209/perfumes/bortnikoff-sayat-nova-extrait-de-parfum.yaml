@@ -1,0 +1,79 @@
+id: bortnikoff-sayat-nova-extrait-de-parfum
+house: bortnikoff
+name: Sayat Nova
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_sayat_nova
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apricot
+    status: verified
+    sources:
+    - bo_sayat_nova
+  - note: narcissus
+    status: verified
+    sources:
+    - bo_sayat_nova
+  heart:
+  - note: rum
+    status: verified
+    sources:
+    - bo_sayat_nova
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_sayat_nova
+  base:
+  - note: oud
+    display: Oud from Laos
+    status: verified
+    sources:
+    - bo_sayat_nova
+  - note: oakmoss
+    status: verified
+    sources:
+    - bo_sayat_nova
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_sayat_nova:
+    kind: official
+    title: Sayat Nova - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/sayat-nova/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- 'Listed by the house as separate items but the same note in the same layer, so stored once with the first display: Bengal Oud (base); Oud from Trat (base).'

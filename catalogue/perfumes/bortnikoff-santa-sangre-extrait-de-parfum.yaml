@@ -1,0 +1,88 @@
+id: bortnikoff-santa-sangre-extrait-de-parfum
+house: bortnikoff
+name: Santa Sangre
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_santa_sangre
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    display: Pink Grapefruit
+    status: verified
+    sources:
+    - bo_santa_sangre
+  - note: vanilla
+    display: Tahitian Vanilla Flower
+    status: verified
+    sources:
+    - bo_santa_sangre
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - bo_santa_sangre
+  heart:
+  - note: lotus
+    display: Himalayan Pink Lotus Absolute
+    status: verified
+    sources:
+    - bo_santa_sangre
+  base:
+  - note: sandalwood
+    display: Sandalwood (mixture of Mysore and Indonesian)
+    status: verified
+    sources:
+    - bo_santa_sangre
+  - note: dragon's blood
+    display: Dragon’s Blood Incense
+    status: verified
+    sources:
+    - bo_santa_sangre
+  - note: benzoin
+    display: Red Siam Benzoin
+    status: verified
+    sources:
+    - bo_santa_sangre
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_santa_sangre:
+    kind: official
+    title: Santa Sangre - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/santa-sangre/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- 'Listed by the house as separate items but the same note in the same layer, so stored once with the first display: Thailand White Lotus (heart).'

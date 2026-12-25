@@ -1,0 +1,79 @@
+id: bortnikoff-sir-winston-extrait-de-parfum
+house: bortnikoff
+name: Sir Winston
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_sir_winston
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: green tea
+    status: verified
+    sources:
+    - bo_sir_winston
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - bo_sir_winston
+  - note: ambergris
+    display: Somali Ambergris
+    status: verified
+    sources:
+    - bo_sir_winston
+  base:
+  - note: tobacco
+    status: verified
+    sources:
+    - bo_sir_winston
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_sir_winston
+  - note: oud
+    display: Indonesian Bouya
+    status: verified
+    sources:
+    - bo_sir_winston
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_sir_winston:
+    kind: official
+    title: Sir Winston - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/sir-winston/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.

@@ -1,0 +1,98 @@
+id: beaufort-london-sirenide-edp
+house: beaufort-london
+name: Sirenide
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bf_sirenide
+launch_year:
+  status: not_verified
+perfumer:
+  value: Euan McCall
+  status: verified
+  sources:
+  - bf_sirenide
+notes:
+  basis: published
+  top:
+  - note: iris
+    display: Blue Flag Iris
+    status: verified
+    sources:
+    - bf_sirenide
+  - note: water hawthorn
+    status: verified
+    sources:
+    - bf_sirenide
+  - note: almond
+    display: Bitter Almond
+    status: verified
+    sources:
+    - bf_sirenide
+  - note: aniseed
+    status: verified
+    sources:
+    - bf_sirenide
+  heart:
+  - note: water lily
+    status: verified
+    sources:
+    - bf_sirenide
+  - note: lotus
+    display: Pink Lotus
+    status: verified
+    sources:
+    - bf_sirenide
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - bf_sirenide
+  - note: cedar
+    display: Cedar Atlas
+    status: verified
+    sources:
+    - bf_sirenide
+  - note: woodruff
+    status: verified
+    sources:
+    - bf_sirenide
+  - note: pinseal
+    status: verified
+    sources:
+    - bf_sirenide
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bf_sirenide:
+    kind: official
+    title: Sirenide Eau de Parfum - BeauFort London (beaufortlondon.com)
+    url: https://beaufortlondon.com/products/sirenide-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the page line \"Perfumer:\"."

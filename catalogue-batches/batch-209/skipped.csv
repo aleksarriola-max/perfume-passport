@@ -1,0 +1,9 @@
+id,reason
+bortnikoff-coup-de-foudre,"bortnikoff.com: header and category say Extrait de Parfum but the description calls it an Eau de Parfum; concentration contradictory so not stored"
+bortnikoff-colognes,"Cologne-named products (Yuzu, Cologne de Feu, Musk, Oud, Vesna, Moss, Amber Cologne) not read: concentration likely cologne, not in this batch's theme"
+bortnikoff-other-extraits-not-read,"Cuir de Cerise, Sambac Rouge, Golden Saffron, Millennium Santal, Tiger Blue, Spanish Honey, Manie du Cafe, Marrakesh, Rich, Dream, L'Heure Exquise, Oud Monarch, Musk Khabib not read this batch (volume)"
+bortnikoff-attars-sets-samples,"Attars and sample sets not perfumes for this batch"
+papillon-perfumery,"papillonperfumery: concentration not written on the product page text (Intensity selector only); robots allow all; not used"
+aftelier,"aftelier.com robots.txt blocks ClaudeBot and anthropic-ai and sets Content-Signal ai-train=no; skipped"
+vero-profumo,"veroprofumo.com redirected to a hosting page behind a Cloudflare check ('Just a moment'); stopped, not retried"
+hiram-green,"hiramgreen.com sells Eau de Parfum (not in this theme); robots allow all; left for another batch"

@@ -1,0 +1,77 @@
+id: raahi-parfums-sunset-desert-oud-vanilla-edp
+house: raahi-parfums
+name: "Sunset Desert Oud & Vanilla"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_sunset_desert_oud_vanilla
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: amber
+    display: Spiced amber
+    status: verified
+    sources:
+    - rh_sunset_desert_oud_vanilla
+  - note: vanilla
+    display: Warm vanilla
+    status: verified
+    sources:
+    - rh_sunset_desert_oud_vanilla
+  heart:
+  - note: oud
+    display: Smoky oud
+    status: verified
+    sources:
+    - rh_sunset_desert_oud_vanilla
+  base:
+  - note: vanilla
+    display: Vanilla bean
+    status: verified
+    sources:
+    - rh_sunset_desert_oud_vanilla
+  - note: musk
+    status: verified
+    sources:
+    - rh_sunset_desert_oud_vanilla
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_sunset_desert_oud_vanilla:
+    kind: official
+    title: "Sunset Desert Oud & Vanilla | Eau De Parfum | 50ml - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/sunset-desert-oud-vanilla-eau-de-parfum-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page labels top, heart and base, so the published layers are kept.
+- "Vanilla appears in two different layers on the page, so it is listed in each. \"Soft woods\" is not a single material and is left out."

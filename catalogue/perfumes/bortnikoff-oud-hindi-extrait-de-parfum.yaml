@@ -1,0 +1,91 @@
+id: bortnikoff-oud-hindi-extrait-de-parfum
+house: bortnikoff
+name: Oud Hindi
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_oud_hindi
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: amber
+    status: verified
+    sources:
+    - bo_oud_hindi
+  - note: lotus
+    display: Pink Lotus
+    status: verified
+    sources:
+    - bo_oud_hindi
+  - note: orange blossom
+    status: verified
+    sources:
+    - bo_oud_hindi
+  heart:
+  - note: cherry
+    display: Sour Cherry
+    status: verified
+    sources:
+    - bo_oud_hindi
+  - note: vanilla
+    display: Vanilla Indonesia
+    status: verified
+    sources:
+    - bo_oud_hindi
+  - note: guaiac wood
+    status: verified
+    sources:
+    - bo_oud_hindi
+  base:
+  - note: oud
+    display: Oud Hindi (40 years old)
+    status: verified
+    sources:
+    - bo_oud_hindi
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - bo_oud_hindi
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_oud_hindi:
+    kind: official
+    title: Oud Hindi - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/oud-hindi/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- The page lists no "Extrait de Parfum" category tag, but the product line under the title states Extrait de Parfum.

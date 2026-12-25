@@ -1,0 +1,100 @@
+id: perfumer-h-neroli-edp
+house: perfumer-h
+name: Neroli
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_neroli
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: 'bergamot (Italy)'
+    status: verified
+    sources:
+    - ph_neroli
+  - note: orange
+    display: 'orange (Florida)'
+    status: verified
+    sources:
+    - ph_neroli
+  - note: petitgrain
+    display: petitgrain water
+    status: verified
+    sources:
+    - ph_neroli
+  - note: rosemary
+    display: 'rosemary (Spain)'
+    status: verified
+    sources:
+    - ph_neroli
+  - note: chamomile
+    display: roman chamomile
+    status: verified
+    sources:
+    - ph_neroli
+  - note: lavender
+    display: 'lavender (France)'
+    status: verified
+    sources:
+    - ph_neroli
+  - note: neroli
+    display: 'neroli (Tunisia)'
+    status: verified
+    sources:
+    - ph_neroli
+  - note: vetiver
+    display: 'vetiver (Haiti)'
+    status: verified
+    sources:
+    - ph_neroli
+  - note: oakmoss
+    display: oak moss
+    status: verified
+    sources:
+    - ph_neroli
+  - note: patchouli
+    display: patchouli leaves
+    status: verified
+    sources:
+    - ph_neroli
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_neroli:
+    kind: official
+    title: 'Neroli Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/neroli
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

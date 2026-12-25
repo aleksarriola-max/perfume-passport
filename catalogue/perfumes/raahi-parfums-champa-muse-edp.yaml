@@ -1,0 +1,66 @@
+id: raahi-parfums-champa-muse-edp
+house: raahi-parfums
+name: Champa Muse
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_champa_muse
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: champaca
+    status: verified
+    sources:
+    - rh_champa_muse
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_champa_muse
+  - note: citrus
+    status: verified
+    sources:
+    - rh_champa_muse
+  - note: musk
+    status: verified
+    sources:
+    - rh_champa_muse
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_champa_muse:
+    kind: official
+    title: "Champa Muse | Eau De Parfum - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/champa-muse-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).

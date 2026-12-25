@@ -1,0 +1,69 @@
+id: perfumer-h-clay-edp
+house: perfumer-h
+name: Clay
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_clay
+launch_year:
+  status: not_verified
+perfumer:
+  value: Lyn Harris
+  status: verified
+  sources:
+  - ph_clay
+notes:
+  basis: unlayered
+  unlayered:
+  - note: sandalwood
+    status: verified
+    sources:
+    - ph_clay
+  - note: ambroxan
+    status: verified
+    sources:
+    - ph_clay
+  - note: maltol
+    status: verified
+    sources:
+    - ph_clay
+  - note: orange blossom
+    display: orange flower
+    status: verified
+    sources:
+    - ph_clay
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_clay:
+    kind: official
+    title: 'Clay Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/clay
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated; the perfumer is taken from the page line naming Lyn Harris.

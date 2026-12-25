@@ -1,0 +1,83 @@
+id: perfumer-h-flower-no-1-edp
+house: perfumer-h
+name: 'Flower No.1'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_flower_no_1
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tuberose
+    display: 'tuberose (India)'
+    status: verified
+    sources:
+    - ph_flower_no_1
+  - note: jasmine
+    display: 'jasmine (Egypt)'
+    status: verified
+    sources:
+    - ph_flower_no_1
+  - note: orange blossom
+    display: 'orange flower (Tunisia)'
+    status: verified
+    sources:
+    - ph_flower_no_1
+  - note: rose
+    display: 'rose oil (Turkey)'
+    status: verified
+    sources:
+    - ph_flower_no_1
+  - note: sandalwood
+    status: verified
+    sources:
+    - ph_flower_no_1
+  - note: vanilla
+    display: vanilla bourbon
+    status: verified
+    sources:
+    - ph_flower_no_1
+  - note: musk
+    display: white musk
+    status: verified
+    sources:
+    - ph_flower_no_1
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_flower_no_1:
+    kind: official
+    title: 'Flower No.1 Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/flower-no-1
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

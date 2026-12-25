@@ -1,0 +1,98 @@
+id: perfumer-h-gold-edp
+house: perfumer-h
+name: Gold
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_gold
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - ph_gold
+  - note: lemon
+    display: 'lemon (Argentina)'
+    status: verified
+    sources:
+    - ph_gold
+  - note: bitter orange
+    display: 'bitter orange (Seville)'
+    status: verified
+    sources:
+    - ph_gold
+  - note: angelica
+    display: angelica root
+    status: verified
+    sources:
+    - ph_gold
+  - note: lavender
+    display: 'lavender (France)'
+    status: verified
+    sources:
+    - ph_gold
+  - note: geranium
+    status: verified
+    sources:
+    - ph_gold
+  - note: opoponax
+    status: verified
+    sources:
+    - ph_gold
+  - note: patchouli
+    status: verified
+    sources:
+    - ph_gold
+  - note: neroli
+    display: 'neroli (Tunisia)'
+    status: verified
+    sources:
+    - ph_gold
+  - note: cinnamon leaf
+    status: verified
+    sources:
+    - ph_gold
+  - note: frankincense
+    status: verified
+    sources:
+    - ph_gold
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_gold:
+    kind: official
+    title: 'Gold Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/gold
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

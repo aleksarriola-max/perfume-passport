@@ -1,0 +1,104 @@
+id: beaufort-london-cape-wrath-edp
+house: beaufort-london
+name: Cape Wrath
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bf_cape_wrath
+launch_year:
+  status: not_verified
+perfumer:
+  value: Euan McCall
+  status: verified
+  sources:
+  - bf_cape_wrath
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: elemi
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: galbanum
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: angelica
+    display: Angelica Root
+    status: verified
+    sources:
+    - bf_cape_wrath
+  heart:
+  - note: frankincense
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: mastic
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: geranium
+    status: verified
+    sources:
+    - bf_cape_wrath
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: vetiver
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: ambrette
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: seaweed
+    status: verified
+    sources:
+    - bf_cape_wrath
+  - note: oakmoss
+    display: Oakmoss Absolute
+    status: verified
+    sources:
+    - bf_cape_wrath
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bf_cape_wrath:
+    kind: official
+    title: Cape Wrath Eau de Parfum - BeauFort London (beaufortlondon.com)
+    url: https://beaufortlondon.com/products/cape-wrath-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the page line \"Perfumer:\"."

@@ -1,0 +1,99 @@
+id: beaufort-london-fathom-v-edp
+house: beaufort-london
+name: Fathom V
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bf_fathom_v
+launch_year:
+  status: not_verified
+perfumer:
+  value: Julie Marlowe
+  status: verified
+  sources:
+  - bf_fathom_v
+notes:
+  basis: published
+  top:
+  - note: juniper
+    status: verified
+    sources:
+    - bf_fathom_v
+  - note: blackcurrant
+    status: verified
+    sources:
+    - bf_fathom_v
+  - note: green leaves
+    status: verified
+    sources:
+    - bf_fathom_v
+  - note: aquatic
+    status: verified
+    sources:
+    - bf_fathom_v
+  heart:
+  - note: lily
+    status: verified
+    sources:
+    - bf_fathom_v
+  - note: jasmine
+    status: verified
+    sources:
+    - bf_fathom_v
+  - note: cumin
+    status: verified
+    sources:
+    - bf_fathom_v
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - bf_fathom_v
+  - note: moss
+    status: verified
+    sources:
+    - bf_fathom_v
+  - note: salt
+    status: verified
+    sources:
+    - bf_fathom_v
+  - note: cedar
+    display: Atlas Cedar
+    status: verified
+    sources:
+    - bf_fathom_v
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bf_fathom_v:
+    kind: official
+    title: Fathom V Eau de Parfum - BeauFort London (beaufortlondon.com)
+    url: https://beaufortlondon.com/products/fathom-v-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers. Launch year is not stated, so it is not_verified. The perfumer is taken from the page line \"Perfumer:\"."

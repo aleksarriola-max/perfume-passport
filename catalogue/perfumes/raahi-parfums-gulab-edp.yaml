@@ -1,0 +1,65 @@
+id: raahi-parfums-gulab-edp
+house: raahi-parfums
+name: Gulab
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_gulab
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Red rose
+    status: verified
+    sources:
+    - rh_gulab
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - rh_gulab
+  - note: musk
+    status: verified
+    sources:
+    - rh_gulab
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_gulab:
+    kind: official
+    title: "Gulab | Eau De Parfum - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/rose-bark-x-eau-de-parfum-kannauj-attar
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
+- "\"Floral dew\", \"soft spices\" and \"delicate florals\" are not single materials and are left out. Only 3 notes, so the passport is a draft. The product URL slug still reads rose-bark-x, but the page title and name are Gulab."

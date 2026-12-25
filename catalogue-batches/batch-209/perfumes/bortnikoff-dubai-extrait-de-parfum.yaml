@@ -1,0 +1,143 @@
+id: bortnikoff-dubai-extrait-de-parfum
+house: bortnikoff
+name: Dubai
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_dubai
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    status: verified
+    sources:
+    - bo_dubai
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_dubai
+  - note: davana
+    status: verified
+    sources:
+    - bo_dubai
+  - note: ginger
+    status: verified
+    sources:
+    - bo_dubai
+  - note: lemon
+    status: verified
+    sources:
+    - bo_dubai
+  - note: pomelo
+    status: verified
+    sources:
+    - bo_dubai
+  heart:
+  - note: cardamom
+    status: verified
+    sources:
+    - bo_dubai
+  - note: gurjum balsam
+    status: verified
+    sources:
+    - bo_dubai
+  - note: jasmine
+    status: verified
+    sources:
+    - bo_dubai
+  - note: passion fruit
+    status: verified
+    sources:
+    - bo_dubai
+  - note: peach
+    status: verified
+    sources:
+    - bo_dubai
+  - note: rose
+    status: verified
+    sources:
+    - bo_dubai
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - bo_dubai
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - bo_dubai
+  - note: nagarmotha
+    status: verified
+    sources:
+    - bo_dubai
+  - note: leather
+    status: verified
+    sources:
+    - bo_dubai
+  - note: musk
+    status: verified
+    sources:
+    - bo_dubai
+  - note: oud
+    display: Oud Hindi
+    status: verified
+    sources:
+    - bo_dubai
+  - note: patchouli
+    status: verified
+    sources:
+    - bo_dubai
+  - note: sandalwood
+    status: verified
+    sources:
+    - bo_dubai
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_dubai
+  - note: vetiver
+    status: verified
+    sources:
+    - bo_dubai
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_dubai:
+    kind: official
+    title: Dubai - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/dubai/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration, notes and the top, heart and base layers come from the house's own product page, which labels the three layers and gives the line "Extrait de Parfum". Launch year and perfumer are not stated
+  on the page, so they are not_verified.
+- The page lists no "Extrait de Parfum" category tag, but the product line under the title states Extrait de Parfum.

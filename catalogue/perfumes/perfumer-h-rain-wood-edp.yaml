@@ -1,0 +1,79 @@
+id: perfumer-h-rain-wood-edp
+house: perfumer-h
+name: Rain Wood
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_rain_wood
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: galbanum
+    status: verified
+    sources:
+    - ph_rain_wood
+  - note: elemi
+    status: verified
+    sources:
+    - ph_rain_wood
+  - note: pepper
+    status: verified
+    sources:
+    - ph_rain_wood
+  - note: myrrh
+    status: verified
+    sources:
+    - ph_rain_wood
+  - note: juniper
+    status: verified
+    sources:
+    - ph_rain_wood
+  - note: cedar
+    display: cedar wood
+    status: verified
+    sources:
+    - ph_rain_wood
+  - note: patchouli
+    display: patchouli leaves
+    status: verified
+    sources:
+    - ph_rain_wood
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_rain_wood:
+    kind: official
+    title: 'Rain Wood Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/rain-wood
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.

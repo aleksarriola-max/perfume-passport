@@ -1,0 +1,66 @@
+id: raahi-parfums-rumis-rose-oud-edp
+house: raahi-parfums
+name: "Rumi's Rose Oud"
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - rh_rumis_rose_oud
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Red rose
+    status: verified
+    sources:
+    - rh_rumis_rose_oud
+  - note: oud
+    display: Smoky oud
+    status: verified
+    sources:
+    - rh_rumis_rose_oud
+  - note: amber
+    display: Soft amber
+    status: verified
+    sources:
+    - rh_rumis_rose_oud
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_rumis_rose_oud:
+    kind: official
+    title: "Rumi's Rose Oud | Eau De Parfum | 50ml - Raahi Parfums (raahiparfums.com)"
+    url: https://raahiparfums.com/products/rose-oud-eau-de-parfum-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
+- The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
+- "Red rose and rose absolute are the same note, listed once. \"Warm spices\" is not a single material and is left out. Only 3 notes, so the passport is a draft."

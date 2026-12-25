@@ -1,0 +1,85 @@
+id: perfumer-h-salt-edp
+house: perfumer-h
+name: Salt
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_salt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rosemary
+    display: rosemary Spain
+    status: verified
+    sources:
+    - ph_salt
+  - note: coriander
+    status: verified
+    sources:
+    - ph_salt
+  - note: white sage
+    status: verified
+    sources:
+    - ph_salt
+  - note: cardamom
+    status: verified
+    sources:
+    - ph_salt
+  - note: angelica
+    display: angelica seed
+    status: verified
+    sources:
+    - ph_salt
+  - note: iris
+    display: iris root
+    status: verified
+    sources:
+    - ph_salt
+  - note: patchouli
+    status: verified
+    sources:
+    - ph_salt
+  - note: cistus
+    display: cistus absolute
+    status: verified
+    sources:
+    - ph_salt
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_salt:
+    kind: official
+    title: 'Salt Eau de Parfum - Perfumer H (perfumerh.com)'
+    url: https://www.perfumerh.com/en-us/products/salt
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, with layer words only for some of them, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.
