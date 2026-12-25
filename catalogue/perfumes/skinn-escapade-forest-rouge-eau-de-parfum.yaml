@@ -1,0 +1,83 @@
+id: skinn-escapade-forest-rouge-eau-de-parfum
+house: skinn
+name: Escapade Forest Rouge
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_escapade_forest_rouge
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - skinn_escapade_forest_rouge
+  - note: lemon
+    status: verified
+    sources:
+    - skinn_escapade_forest_rouge
+  - note: nutmeg
+    status: verified
+    sources:
+    - skinn_escapade_forest_rouge
+  heart:
+  - note: sandalwood
+    status: verified
+    sources:
+    - skinn_escapade_forest_rouge
+  - note: violet
+    status: verified
+    sources:
+    - skinn_escapade_forest_rouge
+  - note: lavender
+    status: verified
+    sources:
+    - skinn_escapade_forest_rouge
+  base:
+  - note: suede
+    display: Suede Leather Accord
+    status: verified
+    sources:
+    - skinn_escapade_forest_rouge
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_escapade_forest_rouge:
+    kind: official
+    title: SKINN Escapade Forest Rouge 100 ml Perfume for Men EDP - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-escapade-forest-rouge-100-ml-perfume-for-men-edp-fesm02pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.
+- The base layer also lists "Vanilla Amber" and "Smoky Woods"; not stored (not single note ids).

@@ -1,0 +1,72 @@
+id: carthusia-fiori-di-capri-eau-de-parfum
+house: carthusia
+name: Fiori di Capri
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_fiori_di_capri
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - ca_fiori_di_capri
+  - note: carnation
+    display: Wild carnation
+    status: verified
+    sources:
+    - ca_fiori_di_capri
+  - note: amber
+    status: verified
+    sources:
+    - ca_fiori_di_capri
+  - note: sandalwood
+    status: verified
+    sources:
+    - ca_fiori_di_capri
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - ca_fiori_di_capri
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_fiori_di_capri:
+    kind: official
+    title: "Fiori di Capri - Eau de Parfum | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/fiori-di-capri-eau-de-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed on the house's own product page under the name. Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose. The text also lists "oak", which names no clear material (oakmoss or oak wood), so it is left out. No pyramid is printed, so notes are unlayered (D-011).'

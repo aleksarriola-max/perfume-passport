@@ -1,0 +1,94 @@
+id: sana-jardin-vanilla-nomad-eau-de-parfum
+house: sana-jardin
+name: Vanilla Nomad
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sj_vanilla_nomad
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  - note: coriander
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  - note: cardamom
+    display: Cardamon
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  heart:
+  - note: jasmine
+    display: Jasmine Absolute Morocco
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  - note: frankincense
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  - note: benzoin
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  - note: vanilla
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  - note: vetiver
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+  - note: patchouli
+    status: verified
+    sources:
+    - sj_vanilla_nomad
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sj_vanilla_nomad:
+    kind: official
+    title: Vanilla Nomad Eau de Parfum - Sana Jardin UK (sanajardin.com)
+    url: https://sanajardin.com/products/vanilla-nomad
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the fragrance notes tab lists top, heart and base). Launch year and perfumer are not stated on the page, so they are not_verified.

@@ -1,0 +1,97 @@
+id: skinn-pristine-eau-de-parfum
+house: skinn
+name: Pristine
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_pristine
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - skinn_pristine
+  - note: lemon
+    status: verified
+    sources:
+    - skinn_pristine
+  - note: cardamom
+    status: verified
+    sources:
+    - skinn_pristine
+  heart:
+  - note: marine
+    display: Marine Hearts
+    status: verified
+    sources:
+    - skinn_pristine
+  - note: geranium
+    status: verified
+    sources:
+    - skinn_pristine
+  - note: clove
+    status: verified
+    sources:
+    - skinn_pristine
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_pristine
+  - note: guaiac wood
+    display: Gaiac
+    status: verified
+    sources:
+    - skinn_pristine
+  - note: cedar
+    display: Cedar Wood
+    status: verified
+    sources:
+    - skinn_pristine
+  - note: musk
+    status: verified
+    sources:
+    - skinn_pristine
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_pristine:
+    kind: official
+    title: Skinn by Titan Pristine 100 ML Perfume for Women EDP - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-by-titan-pristine-100-ml-perfume-for-women-edp-fclw04pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.
+- The house also lists green accords in the top layer; not stored (not a named material in the vocabulary).

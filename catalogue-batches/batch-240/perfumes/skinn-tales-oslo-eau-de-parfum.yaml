@@ -1,0 +1,82 @@
+id: skinn-tales-oslo-eau-de-parfum
+house: skinn
+name: Tales Oslo
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_tales_oslo
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: citrus
+    status: verified
+    sources:
+    - skinn_tales_oslo
+  - note: ginger
+    status: verified
+    sources:
+    - skinn_tales_oslo
+  - note: cardamom
+    status: verified
+    sources:
+    - skinn_tales_oslo
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - skinn_tales_oslo
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - skinn_tales_oslo
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_tales_oslo
+  - note: musk
+    status: verified
+    sources:
+    - skinn_tales_oslo
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_tales_oslo:
+    kind: official
+    title: SKINN Tales Oslo Eau De Parfum for Men 100 ml - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-tales-oslo-eau-de-parfum-for-men-100-ml-ftlm01pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.

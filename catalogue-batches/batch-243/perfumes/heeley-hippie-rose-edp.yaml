@@ -1,0 +1,88 @@
+id: heeley-hippie-rose-edp
+house: heeley
+name: Hippie Rose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Italian Bergamot
+    status: verified
+    sources:
+    - jh
+  - note: moss
+    display: Green Moss
+    status: verified
+    sources:
+    - jh
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - jh
+  - note: patchouli
+    status: verified
+    sources:
+    - jh
+  - note: incense
+    status: verified
+    sources:
+    - jh
+  - note: amber
+    status: verified
+    sources:
+    - jh
+  - note: vetiver
+    status: verified
+    sources:
+    - jh
+  - note: musk
+    status: verified
+    sources:
+    - jh
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: Hippie Rose - Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/eau-de-parfum/19-hippie-rose.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on jamesheeley.com. The page prints its notes in lines without
+  layer labels, so they are kept as one unlayered list (D-011).
+- Launch year and perfumer are not stated on the page, so they are not_verified.
+- The page prints 'talian Bergamot' (a typo); read as Italian Bergamot.

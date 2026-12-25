@@ -1,0 +1,73 @@
+id: skandinavisk-kopenhagen-eau-de-parfum
+house: skandinavisk
+name: KØPENHAGEN
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sk_kopenhagen
+launch_year:
+  status: not_verified
+perfumer:
+  value: Véronique Nyberg
+  status: verified
+  sources:
+  - sk_kopenhagen
+notes:
+  basis: published
+  heart:
+  - note: cypress
+    status: verified
+    sources:
+    - sk_kopenhagen
+  - note: moss
+    status: verified
+    sources:
+    - sk_kopenhagen
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - sk_kopenhagen
+  - note: guaiac wood
+    display: Gaiacwood
+    status: verified
+    sources:
+    - sk_kopenhagen
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sk_kopenhagen:
+    kind: official
+    title: KØPENHAGEN Eau de Parfum - Skandinavisk (skandinavisk.com)
+    url: https://www.skandinavisk.com/en-us/kopenhagen-50ml-eau-de-parfum.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum), the top/middle/base note list and the signed perfumer come from the house's own product page. Launch year is not stated, so it is not_verified. Items the house calls accords or captive ingredients are stored under the base material only where the page names a material.
+- 'Excluded from the layers: climbing rose (named on the card line, not in the published pyramid; the top note is the "blue aluminium accord", which is not a material).'

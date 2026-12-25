@@ -1,0 +1,91 @@
+id: skinn-tales-ibiza-eau-de-parfum
+house: skinn
+name: Tales Ibiza
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_tales_ibiza
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+  - note: melon
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+  - note: ginger
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+  heart:
+  - note: cinnamon
+    display: Cinnamon Bark
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+  - note: rose
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+  - note: amber
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+  - note: musk
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+  - note: sandalwood
+    status: verified
+    sources:
+    - skinn_tales_ibiza
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_tales_ibiza:
+    kind: official
+    title: SKINN Tales Ibiza Eau De Parfum for Women 100 ml - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-tales-ibiza-eau-de-parfum-for-women-100-ml-ftlw01pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.

@@ -1,0 +1,92 @@
+id: skinn-nova-eau-de-parfum
+house: skinn
+name: Nova
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_nova
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarin Orange
+    status: verified
+    sources:
+    - skinn_nova
+  - note: saffron
+    status: verified
+    sources:
+    - skinn_nova
+  - note: nutmeg
+    status: verified
+    sources:
+    - skinn_nova
+  heart:
+  - note: osmanthus
+    status: verified
+    sources:
+    - skinn_nova
+  - note: violet leaf
+    status: verified
+    sources:
+    - skinn_nova
+  - note: mineral
+    display: Mineral Accord
+    status: verified
+    sources:
+    - skinn_nova
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_nova
+  - note: cypriol
+    status: verified
+    sources:
+    - skinn_nova
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - skinn_nova
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_nova:
+    kind: official
+    title: Skinn by Titan Nova for Men - 100 ml - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-by-titan-nova-for-men---100-ml-fclm04pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.

@@ -1,0 +1,90 @@
+id: skinn-tales-rio-eau-de-parfum
+house: skinn
+name: Tales Rio
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_tales_rio
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - skinn_tales_rio
+  - note: lavandin
+    status: verified
+    sources:
+    - skinn_tales_rio
+  - note: tarragon
+    status: verified
+    sources:
+    - skinn_tales_rio
+  - note: cardamom
+    status: verified
+    sources:
+    - skinn_tales_rio
+  heart:
+  - note: apple
+    status: verified
+    sources:
+    - skinn_tales_rio
+  - note: marine
+    status: verified
+    sources:
+    - skinn_tales_rio
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_tales_rio
+  - note: oakmoss
+    display: Oak Moss
+    status: verified
+    sources:
+    - skinn_tales_rio
+  - note: tonka bean
+    status: verified
+    sources:
+    - skinn_tales_rio
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_tales_rio:
+    kind: official
+    title: SKINN Tales Rio Eau De Parfum for Men 100 ml - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-tales-rio-eau-de-parfum-for-men-100-ml-ftlm02pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.

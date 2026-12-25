@@ -1,0 +1,87 @@
+id: fueguia-1833-negus-yasiin-bey-perfume
+house: fueguia-1833
+name: Negus - Yasiin Bey
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2019
+  status: verified
+  sources:
+  - h
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: olibanum
+    status: verified
+    sources:
+    - h
+  - note: oud
+    status: verified
+    sources:
+    - h
+  - note: grapefruit
+    status: verified
+    sources:
+    - h
+  - note: ambrette
+    display: Ambrette seed
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Negus - Yasiin Bey
+    url: https://www.fueguia.eu/products/negus-yasiin-bey
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page lists the 100 ml and 30 ml sizes as "Perfume" (D-017) and sells the 8 ml Pura Esencia and 5 ml Bitácora de Composición as separate products; only the Perfume is covered here.
+- The house gives an Acorde (tonic, dominant, sub-dominant) and a Melodía, not top, heart and base, so notes are one unlayered list of the Melodía (D-011); acorde-only materials are not stored.
+- Year launched is printed on the page. No perfumer named.
+- "House wording kept as display; stored as: Ambrette seed as ambrette."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e6eef0"
+  juice: "#a8741c"
+  cap: "cylinder"
+  cap_colour: "#eeeeea"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8dfd8"
+  source: "h"

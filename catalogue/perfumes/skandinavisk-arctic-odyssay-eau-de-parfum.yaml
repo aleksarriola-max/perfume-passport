@@ -1,0 +1,76 @@
+id: skandinavisk-arctic-odyssay-eau-de-parfum
+house: skandinavisk
+name: ARCTIC ODYSSÆY
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sk_arctic_odyssay
+launch_year:
+  status: not_verified
+perfumer:
+  value: Véronique Nyberg
+  status: verified
+  sources:
+  - sk_arctic_odyssay
+notes:
+  basis: published
+  top:
+  - note: black pepper
+    status: verified
+    sources:
+    - sk_arctic_odyssay
+  - note: cedar leaf
+    status: verified
+    sources:
+    - sk_arctic_odyssay
+  heart:
+  - note: clary sage
+    status: verified
+    sources:
+    - sk_arctic_odyssay
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - sk_arctic_odyssay
+  - note: vetiver
+    display: Vetiver Bourbon
+    status: verified
+    sources:
+    - sk_arctic_odyssay
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sk_arctic_odyssay:
+    kind: official
+    title: ARCTIC ODYSSÆY Eau de Parfum - Skandinavisk (skandinavisk.com)
+    url: https://www.skandinavisk.com/en-us/arctic-odyssay-50ml-eau-de-parfum.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum), the top/middle/base note list and the signed perfumer come from the house's own product page. Launch year is not stated, so it is not_verified. Items the house calls accords or captive ingredients are stored under the base material only where the page names a material.
+- 'Left out: the snowflakes accord (snowflake accord is an accord, not a material), sea spray and arctic sage from the card line, which the published pyramid does not list.'

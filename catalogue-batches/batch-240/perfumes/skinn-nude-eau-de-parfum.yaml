@@ -1,0 +1,94 @@
+id: skinn-nude-eau-de-parfum
+house: skinn
+name: Nude
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_nude
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lychee
+    status: verified
+    sources:
+    - skinn_nude
+  - note: bergamot
+    status: verified
+    sources:
+    - skinn_nude
+  - note: raspberry
+    status: verified
+    sources:
+    - skinn_nude
+  heart:
+  - note: rose
+    display: Rose Petals
+    status: verified
+    sources:
+    - skinn_nude
+  - note: hedione
+    display: Super Hedione
+    status: verified
+    sources:
+    - skinn_nude
+  - note: violet
+    display: Violets
+    status: verified
+    sources:
+    - skinn_nude
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - skinn_nude
+  - note: tonka bean
+    display: Tonka Beans
+    status: verified
+    sources:
+    - skinn_nude
+  - note: musk
+    display: Firmenich Musk
+    status: verified
+    sources:
+    - skinn_nude
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_nude:
+    kind: official
+    title: Skinn by Titan Nude 100 ML Perfume for Women EDP - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-by-titan-nude-100-ml-perfume-for-women-edp-nfclw02pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.

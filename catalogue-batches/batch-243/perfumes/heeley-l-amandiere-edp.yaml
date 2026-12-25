@@ -1,0 +1,80 @@
+id: heeley-l-amandiere-edp
+house: heeley
+name: L'Amandière
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - jh
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: almond
+    display: Green Almond
+    status: verified
+    sources:
+    - jh
+  - note: mint
+    display: Mint Leaves
+    status: verified
+    sources:
+    - jh
+  - note: bluebell
+    display: Bluebells
+    status: verified
+    sources:
+    - jh
+  - note: osmanthus
+    status: verified
+    sources:
+    - jh
+  - note: linden blossom
+    status: verified
+    sources:
+    - jh
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - jh
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  jh:
+    kind: official
+    title: L'Amandière - Heeley (jamesheeley.com)
+    url: https://www.jamesheeley.com/en/eau-de-parfum/114-l-amandiere.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and notes come from the house's own product page on jamesheeley.com. The page prints its notes in lines without
+  layer labels, so they are kept as one unlayered list (D-011).
+- Launch year and perfumer are not stated on the page, so they are not_verified.
+- '''Green Almond'' is mapped to the nearest catalogue note, almond.'

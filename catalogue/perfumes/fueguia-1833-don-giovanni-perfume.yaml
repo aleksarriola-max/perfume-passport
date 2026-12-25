@@ -1,0 +1,91 @@
+id: fueguia-1833-don-giovanni-perfume
+house: fueguia-1833
+name: Don Giovanni
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2016
+  status: verified
+  sources:
+  - h
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: passion flower
+    status: verified
+    sources:
+    - h
+  - note: oud
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Don Giovanni
+    url: https://www.fueguia.eu/products/dongiovanni
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page lists the 100 ml and 30 ml sizes as "Perfume" (D-017) and sells the 8 ml Pura Esencia and 5 ml Bitácora de Composición as separate products; only the Perfume is covered here.
+- The house gives an Acorde (tonic, dominant, sub-dominant) and a Melodía, not top, heart and base, so notes are one unlayered list of the Melodía (D-011); acorde-only materials are not stored.
+- Year launched is printed on the page. No perfumer named.
+- "House wording kept as display; stored as: Tonka as tonka bean."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0e8"
+  juice: "#d8d6a0"
+  cap: "cylinder"
+  cap_colour: "#ece8e8"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e0dfd6"
+  source: "h"

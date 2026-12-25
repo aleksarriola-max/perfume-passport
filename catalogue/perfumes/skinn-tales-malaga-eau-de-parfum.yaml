@@ -1,0 +1,82 @@
+id: skinn-tales-malaga-eau-de-parfum
+house: skinn
+name: Tales Malaga
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_tales_malaga
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange
+    status: verified
+    sources:
+    - skinn_tales_malaga
+  - note: raspberry
+    status: verified
+    sources:
+    - skinn_tales_malaga
+  heart:
+  - note: caramel
+    status: verified
+    sources:
+    - skinn_tales_malaga
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_tales_malaga
+  - note: white flowers
+    display: White Floral
+    status: verified
+    sources:
+    - skinn_tales_malaga
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - skinn_tales_malaga
+  - note: vanilla
+    status: verified
+    sources:
+    - skinn_tales_malaga
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_tales_malaga:
+    kind: official
+    title: SKINN Tales Malaga Eau De Parfum for Women 100 ml - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-tales-malaga-eau-de-parfum-for-women-100-ml-nftlw02pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.

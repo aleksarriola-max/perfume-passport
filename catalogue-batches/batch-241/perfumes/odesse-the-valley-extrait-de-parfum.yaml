@@ -1,0 +1,90 @@
+id: odesse-the-valley-extrait-de-parfum
+house: odesse
+name: The Valley
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - od_valley
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: spice
+    status: verified
+    sources:
+    - od_valley
+  - note: cannabis
+    status: verified
+    sources:
+    - od_valley
+  - note: incense
+    status: verified
+    sources:
+    - od_valley
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - od_valley
+  - note: amber
+    status: verified
+    sources:
+    - od_valley
+  - note: patchouli
+    status: verified
+    sources:
+    - od_valley
+  base:
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - od_valley
+  - note: musk
+    status: verified
+    sources:
+    - od_valley
+  - note: vanilla
+    status: verified
+    sources:
+    - od_valley
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  od_valley:
+    kind: official
+    title: The Valley Extrait De Parfum - odesse (odesse.com.au)
+    url: https://odesse.com.au/products/the-valley-extrait-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Extrait de Parfum) and the head, heart and base notes come from the house's own product page. Launch year and perfumer are not stated on the page, so they are not_verified.

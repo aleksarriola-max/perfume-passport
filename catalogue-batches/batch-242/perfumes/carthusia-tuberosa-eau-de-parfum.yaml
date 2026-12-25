@@ -1,0 +1,79 @@
+id: carthusia-tuberosa-eau-de-parfum
+house: carthusia
+name: Tuberosa
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ca_tuberosa
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tuberose
+    status: verified
+    sources:
+    - ca_tuberosa
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - ca_tuberosa
+  - note: cinnamon
+    status: verified
+    sources:
+    - ca_tuberosa
+  - note: vetiver
+    status: verified
+    sources:
+    - ca_tuberosa
+  - note: vanilla
+    status: verified
+    sources:
+    - ca_tuberosa
+  - note: ambroxan
+    status: verified
+    sources:
+    - ca_tuberosa
+  - note: musk
+    status: verified
+    sources:
+    - ca_tuberosa
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ca_tuberosa:
+    kind: official
+    title: "Tuberosa - Eau de Parfum | Carthusia (carthusia.it)"
+    url: https://www.carthusia.it/en/product/tuberosa-eau-de-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed on the house's own product page under the name. Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house description prose (tuberose as protagonist, then the warm closing notes). No pyramid is printed, so notes are unlayered (D-011).'

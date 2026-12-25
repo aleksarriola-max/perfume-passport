@@ -1,0 +1,78 @@
+id: skinn-24seven-floral-eau-de-parfum
+house: skinn
+name: 24Seven Floral
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_24seven_floral
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - skinn_24seven_floral
+  - note: lychee
+    status: verified
+    sources:
+    - skinn_24seven_floral
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - skinn_24seven_floral
+  - note: peony
+    status: verified
+    sources:
+    - skinn_24seven_floral
+  base:
+  - note: tuberose
+    status: verified
+    sources:
+    - skinn_24seven_floral
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - skinn_24seven_floral
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_24seven_floral:
+    kind: official
+    title: SKINN 24Seven Floral 100 ml Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-24seven-floral-100-ml-eau-de-parfum-ftsw01pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.

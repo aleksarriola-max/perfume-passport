@@ -1,0 +1,106 @@
+id: skinn-celeste-eau-de-parfum
+house: skinn
+name: Celeste
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_celeste
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: pear
+    display: Green Pear
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: ginger
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: blood orange
+    status: verified
+    sources:
+    - skinn_celeste
+  heart:
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: water lily
+    display: Waterlily
+    status: verified
+    sources:
+    - skinn_celeste
+  base:
+  - note: apricot
+    display: Apricot Nectar
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: amber
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: sandalwood
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_celeste
+  - note: musk
+    display: White Musk
+    status: verified
+    sources:
+    - skinn_celeste
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - sweet
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_celeste:
+    kind: official
+    title: Skinn by Titan Celeste 100 ML Perfume for Women EDP - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-by-titan-celeste-100-ml-perfume-for-women-edp-nfclw01pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.

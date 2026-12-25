@@ -1,0 +1,90 @@
+id: skinn-raw-eau-de-parfum
+house: skinn
+name: Raw
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_raw
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - skinn_raw
+  - note: water fruits
+    display: Watery Fruits
+    status: verified
+    sources:
+    - skinn_raw
+  - note: mandarin
+    status: verified
+    sources:
+    - skinn_raw
+  heart:
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - skinn_raw
+  - note: pomarose
+    status: verified
+    sources:
+    - skinn_raw
+  base:
+  - note: patchouli
+    display: Indonesian Patchouli
+    status: verified
+    sources:
+    - skinn_raw
+  - note: cashmeran
+    status: verified
+    sources:
+    - skinn_raw
+  - note: guaiac wood
+    display: Gaiac Wood
+    status: verified
+    sources:
+    - skinn_raw
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_raw:
+    kind: official
+    title: Skinn by Titan Raw 100 ML Perfume for Men EDP - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-by-titan-raw-100-ml-perfume-for-men-edp-nfclm01pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
+  they are not_verified.
+- The heart layer also lists "Carnation Geranium" (not clearly one or two notes); not stored.
