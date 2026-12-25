@@ -1,0 +1,87 @@
+id: korres-kyma-edt
+house: korres
+name: Kyma
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kr_kyma
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lime
+    status: verified
+    sources:
+    - kr_kyma
+  - note: mandarin
+    status: verified
+    sources:
+    - kr_kyma
+  - note: orange
+    status: verified
+    sources:
+    - kr_kyma
+  heart:
+  - note: marine
+    status: verified
+    sources:
+    - kr_kyma
+  - note: pepper
+    status: verified
+    sources:
+    - kr_kyma
+  base:
+  - note: cedar
+    status: verified
+    sources:
+    - kr_kyma
+  - note: vetiver
+    status: verified
+    sources:
+    - kr_kyma
+  - note: nutmeg
+    status: verified
+    sources:
+    - kr_kyma
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kr_kyma:
+    kind: official
+    title: Eau de Toilette Kyma - KORRES (korres.com)
+    url: https://www.korres.com/products/eau-de-toilette-kyma
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.
+- Heart note Watery is a generic descriptor, not a named material, so it is left out
+  (as in batch 210).

@@ -1,0 +1,93 @@
+id: korres-black-sugar-edt
+house: korres
+name: Black Sugar
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kr_black_sugar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily
+    display: Oriental Lily
+    status: verified
+    sources:
+    - kr_black_sugar
+  - note: caramel
+    status: verified
+    sources:
+    - kr_black_sugar
+  - note: heliotrope
+    status: verified
+    sources:
+    - kr_black_sugar
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - kr_black_sugar
+  - note: black sugar
+    status: verified
+    sources:
+    - kr_black_sugar
+  - note: rosewood
+    display: Brazilian Rosewood
+    status: verified
+    sources:
+    - kr_black_sugar
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - kr_black_sugar
+  - note: vanilla
+    display: Vanilla Bean
+    status: verified
+    sources:
+    - kr_black_sugar
+  - note: tonka bean
+    status: verified
+    sources:
+    - kr_black_sugar
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kr_black_sugar:
+    kind: official
+    title: Eau de Toilette Black Sugar - KORRES (korres.com)
+    url: https://www.korres.com/products/eau-de-toilette-black-sugar
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.

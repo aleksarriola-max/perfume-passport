@@ -1,0 +1,82 @@
+id: bortnikoff-manie-du-cafe-extrait-de-parfum
+house: bortnikoff
+name: Manie du Café
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: castoreum
+    status: verified
+    sources:
+    - bo_page
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_page
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - bo_page
+  - note: hyraceum
+    status: verified
+    sources:
+    - bo_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - bo_page
+  base:
+  - note: coffee
+    status: verified
+    sources:
+    - bo_page
+  - note: musk
+    display: Natural Siberian Deer Musk (Kabarga)
+    status: verified
+    sources:
+    - bo_page
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_page:
+    kind: official
+    title: Manie du Café - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/manie-du-cafe/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and the top, heart and base pyramid come from the house''s own product page, which labels the three layers. Launch year and perfumer are not stated, so they are not_verified.'

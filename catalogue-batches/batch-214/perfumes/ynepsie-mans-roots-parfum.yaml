@@ -1,0 +1,81 @@
+id: ynepsie-mans-roots-parfum
+house: ynepsie
+name: Man's Roots
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - yn_mans_roots
+launch_year:
+  status: not_verified
+perfumer:
+  value: Bertrand Duchaufour
+  status: verified
+  sources:
+  - yn_mans_roots
+notes:
+  basis: unlayered
+  unlayered:
+  - note: citrus
+    status: verified
+    sources:
+    - yn_mans_roots
+  - note: cardamom
+    status: verified
+    sources:
+    - yn_mans_roots
+  - note: pink pepper
+    status: verified
+    sources:
+    - yn_mans_roots
+  - note: lavender
+    status: verified
+    sources:
+    - yn_mans_roots
+  - note: artemisia
+    status: verified
+    sources:
+    - yn_mans_roots
+  - note: sage
+    status: verified
+    sources:
+    - yn_mans_roots
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  yn_mans_roots:
+    kind: official
+    title: Man's Roots - Ynepsie (ynepsie.com)
+    url: https://ynepsie.com/products/mans-roots
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in French and names the notes in running text, not as a labelled pyramid,
+  so the notes are unlayered (D-011). Launch year is not stated, so it is not_verified.
+  The perfumer is named under the page's 'Le mot de l'artiste parfumeur'.
+- 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
+  stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
+- The page names a woody base without a material; no woody note is stored.

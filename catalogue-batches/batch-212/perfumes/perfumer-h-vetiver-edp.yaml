@@ -1,0 +1,83 @@
+id: perfumer-h-vetiver-edp
+house: perfumer-h
+name: Vetiver
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources:
+    - ph_page
+  - note: galbanum
+    status: verified
+    sources:
+    - ph_page
+  - note: vetiver
+    status: verified
+    sources:
+    - ph_page
+  - note: moss
+    status: verified
+    sources:
+    - ph_page
+  - note: amber
+    status: verified
+    sources:
+    - ph_page
+  - note: musk
+    status: verified
+    sources:
+    - ph_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - ph_page
+  - note: isobutyl quinoline
+    status: verified
+    sources:
+    - ph_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - smoky
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_page:
+    kind: official
+    title: Vetiver Eau de Parfum - Perfumer H (perfumerh.com)
+    url: https://www.perfumerh.com/en-us/products/vetiver
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.
+- 'The text labels only the top notes ("Top notes of grapefruit and galbanum"), so no pyramid is published and the notes stay unlayered (D-011).'

@@ -1,0 +1,91 @@
+id: korres-avgoustos-edt
+house: korres
+name: Avgoustos
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kr_avgoustos
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - kr_avgoustos
+  - note: lavender
+    status: verified
+    sources:
+    - kr_avgoustos
+  - note: bergamot
+    status: verified
+    sources:
+    - kr_avgoustos
+  heart:
+  - note: fig
+    status: verified
+    sources:
+    - kr_avgoustos
+  - note: lemon tree leaves
+    status: verified
+    sources:
+    - kr_avgoustos
+  - note: orange blossom
+    status: verified
+    sources:
+    - kr_avgoustos
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - kr_avgoustos
+  - note: musk
+    display: Musky
+    status: verified
+    sources:
+    - kr_avgoustos
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - kr_avgoustos
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kr_avgoustos:
+    kind: official
+    title: Eau de Toilette Avgoustos - KORRES (korres.com)
+    url: https://www.korres.com/products/eau-de-toilette-avgoustos
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.

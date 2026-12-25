@@ -1,0 +1,88 @@
+id: korres-cretan-blue-edt
+house: korres
+name: Cretan Blue
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kr_cretan_blue
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: sea salt
+    status: verified
+    sources:
+    - kr_cretan_blue
+  - note: bergamot
+    status: verified
+    sources:
+    - kr_cretan_blue
+  - note: ginger
+    status: verified
+    sources:
+    - kr_cretan_blue
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - kr_cretan_blue
+  - note: rose
+    status: verified
+    sources:
+    - kr_cretan_blue
+  base:
+  - note: ambergris
+    status: verified
+    sources:
+    - kr_cretan_blue
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - kr_cretan_blue
+  - note: sandalwood
+    status: verified
+    sources:
+    - kr_cretan_blue
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kr_cretan_blue:
+    kind: official
+    title: Eau de Toilette Cretan Blue - KORRES (korres.com)
+    url: https://www.korres.com/products/eau-de-toilette-cretan-blue
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.

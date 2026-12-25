@@ -1,0 +1,88 @@
+id: frau-tonis-parfum-bouquin-edp
+house: frau-tonis-parfum
+name: No 25 Bouquin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ft_page
+  - ft_list
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cardamom
+    status: verified
+    sources:
+    - ft_page
+  - note: vanilla
+    display: Madagascan vanilla
+    status: verified
+    sources:
+    - ft_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - ft_page
+  - note: ambergris
+    status: verified
+    sources:
+    - ft_page
+  - note: bergamot
+    status: verified
+    sources:
+    - ft_page
+  - note: lemon
+    display: Sicilian lemon
+    status: verified
+    sources:
+    - ft_page
+  - note: musk
+    display: White musk
+    status: verified
+    sources:
+    - ft_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ft_page:
+    kind: official
+    title: No 25 Bouquin - Frau Tonis Parfum online shop (frau-tonis-parfum.com)
+    url: https://www.frau-tonis-parfum.com/shop/en/Green/Bouquin.html
+    accessed: '2026-12-24'
+  ft_list:
+    kind: official
+    title: Perfumes, Eau de Parfum filter - Frau Tonis Parfum online shop (frau-tonis-parfum.com)
+    url: https://www.frau-tonis-parfum.com/en/perfumes/all/eau-de-parfum/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page gives one flat Notes list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
+- 'The page writes the concentration only as the abbreviation EdP (Eau de Parfum); the house''s own Eau de Parfum filter page lists this perfume, so the concentration is Eau de Parfum (same reading as batch 210).'

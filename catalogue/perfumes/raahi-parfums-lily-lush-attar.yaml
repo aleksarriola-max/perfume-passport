@@ -1,0 +1,63 @@
+id: raahi-parfums-lily-lush-attar
+house: raahi-parfums
+name: Lily Lush
+live: false
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - rh_lily_lush_attar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lily
+    status: verified
+    sources:
+    - rh_lily_lush_attar
+  - note: champaca
+    display: Champa flower
+    status: verified
+    sources:
+    - rh_lily_lush_attar
+  - note: musk
+    status: verified
+    sources:
+    - rh_lily_lush_attar
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_lily_lush_attar:
+    kind: official
+    title: Lily Lush | Lily Attar from Kannauj | Raahi Parfums (raahiparfums.com)
+    url: https://raahiparfums.com/products/lily-lush-10ml-handcrafted-fragrance-from-kannauj
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the word \"Attar\" in the house's own product title (Attar is in lists.yaml, D-020). Launch year and perfumer are not stated, so they are not_verified. The page gives a flat 'Perfume Notes' list, so the notes are unlayered (D-011). 'Essential oils' is not a note, so only 3: draft. Champa flower is mapped to champaca (curator mapping)."
+- "Draft: fewer than 4 verified notes (MIN_NOTES_TO_SHIP)."

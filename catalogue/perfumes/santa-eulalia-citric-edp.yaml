@@ -1,0 +1,90 @@
+id: santa-eulalia-citric-edp
+house: santa-eulalia
+name: Citric
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_citric
+launch_year:
+  status: not_verified
+perfumer:
+  value: Celine Ripert
+  status: verified
+  sources:
+  - se_citric
+notes:
+  basis: published
+  top:
+  - note: petitgrain
+    status: verified
+    sources:
+    - se_citric
+  - note: lemon
+    status: verified
+    sources:
+    - se_citric
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - se_citric
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - se_citric
+  - note: verbena
+    status: verified
+    sources:
+    - se_citric
+  - note: juniper
+    status: verified
+    sources:
+    - se_citric
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - se_citric
+  - note: patchouli
+    status: verified
+    sources:
+    - se_citric
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_citric:
+    kind: official
+    title: Citric Perfume 15ml - Santa Eulalia (santaeulalia.com)
+    url: https://www.santaeulalia.com/en/products/santa-eulalia-citric-perfume-890-001124-01
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Source page is the 15 ml vial listing; the house also sells Citric Perfume in 75 ml.
+- 'Named only in the house prose, not in its pyramid, so excluded: moss (prose only).'
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

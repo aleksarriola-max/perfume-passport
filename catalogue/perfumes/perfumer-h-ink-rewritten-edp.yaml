@@ -1,0 +1,77 @@
+id: perfumer-h-ink-rewritten-edp
+house: perfumer-h
+name: Ink Rewritten by Nigel Slater
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: juniper wood
+    status: verified
+    sources:
+    - ph_page
+  - note: angelica
+    status: verified
+    sources:
+    - ph_page
+  - note: rose
+    display: Rose absolute
+    status: verified
+    sources:
+    - ph_page
+  - note: black pepper
+    status: verified
+    sources:
+    - ph_page
+  - note: cedar
+    display: Cedar wood
+    status: verified
+    sources:
+    - ph_page
+  - note: papyrus
+    status: verified
+    sources:
+    - ph_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_page:
+    kind: official
+    title: Ink Rewritten by Nigel Slater 50ml Eau de Parfum - Perfumer H (perfumerh.com)
+    url: https://www.perfumerh.com/en-us/products/ink-rewritten-by-nigel-slater-50ml-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.
+- Limited-edition reimagining of INK; the page lists these six materials in one sentence with no layer words. The page is a 50ml Eau de Parfum listing.

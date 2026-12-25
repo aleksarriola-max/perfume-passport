@@ -1,0 +1,96 @@
+id: santa-eulalia-175-forte-extrait-de-parfum
+house: santa-eulalia
+name: 175 Forte
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - se_175_forte
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - se_175_forte
+  - note: orange blossom
+    status: verified
+    sources:
+    - se_175_forte
+  - note: coriander
+    status: verified
+    sources:
+    - se_175_forte
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - se_175_forte
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - se_175_forte
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - se_175_forte
+  base:
+  - note: cedar
+    status: verified
+    sources:
+    - se_175_forte
+  - note: sandalwood
+    status: verified
+    sources:
+    - se_175_forte
+  - note: vanilla
+    status: verified
+    sources:
+    - se_175_forte
+  - note: oud
+    status: verified
+    sources:
+    - se_175_forte
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_175_forte:
+    kind: official
+    title: 175 Forte Perfume - Santa Eulalia (santaeulalia.com)
+    url: https://www.santaeulalia.com/en/products/santa-eulalia-perfum-175-forte-890-001066-01
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page names the product "Extrait de Parfum" in its details; the house also says the concentration exceeds 35 per cent. The page names no perfumer.
+- 'Named only in the house prose, not in its pyramid, so excluded: saffron (prose only).'
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

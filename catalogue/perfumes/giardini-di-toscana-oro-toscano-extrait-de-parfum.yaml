@@ -1,0 +1,82 @@
+id: giardini-di-toscana-oro-toscano-extrait-de-parfum
+house: giardini-di-toscana
+name: Oro Toscano
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - gdt_oro_toscano
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: iris
+    display: Florentine Iris pallida from Chianti and the Casentino
+    status: verified
+    sources:
+    - gdt_oro_toscano
+  heart:
+  - note: iris
+    display: Florentine Iris pallida from Chianti and the Casentino
+    status: verified
+    sources:
+    - gdt_oro_toscano
+  - note: heliotrope
+    status: verified
+    sources:
+    - gdt_oro_toscano
+  - note: vanilla
+    status: verified
+    sources:
+    - gdt_oro_toscano
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - gdt_oro_toscano
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - gdt_oro_toscano
+  - note: vanilla
+    status: verified
+    sources:
+    - gdt_oro_toscano
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gdt_oro_toscano:
+    kind: official
+    title: Oro Toscano - Extrait de Parfum 30 ml - Giardini di Toscana (giardiniditoscana.com)
+    url: https://www.giardiniditoscana.com/en/products/oro-toscano-extrait-de-parfum-30-ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is 'Extrait de Parfum' in the house's product title. The page's Olfactory Pyramid gives top, heart and base (iris in top and heart, vanilla in heart and base; each appears once per layer). Olfactory family on the page: powdery, musky. The text calls the dry down Silvia Martinelli's signature and the perfume her personal tribute, but does not name a perfumer, so perfumer is not_verified. Launch year is not stated. The page showed 'Sold out' on 2026-12-24 but is still on the house site."

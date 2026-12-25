@@ -1,0 +1,76 @@
+id: korres-lefko-edt
+house: korres
+name: Lefko
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kr_lefko
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - kr_lefko
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - kr_lefko
+  - note: peony
+    status: verified
+    sources:
+    - kr_lefko
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - kr_lefko
+  - note: sandalwood
+    display: White sandalwood
+    status: verified
+    sources:
+    - kr_lefko
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kr_lefko:
+    kind: official
+    title: Eau de Toilette Lefko - KORRES (korres.com)
+    url: https://www.korres.com/products/lefko-edt-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.
+- Base note Powder is a generic descriptor, not a named material, so it is left out
+  (as in batch 210).

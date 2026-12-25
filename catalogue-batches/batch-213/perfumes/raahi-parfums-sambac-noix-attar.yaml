@@ -1,0 +1,67 @@
+id: raahi-parfums-sambac-noix-attar
+house: raahi-parfums
+name: Sambac Noix
+live: true
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - rh_sambac_noix_attar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine sambac
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - rh_sambac_noix_attar
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_sambac_noix_attar
+  - note: vanilla
+    display: Vanilla bean
+    status: verified
+    sources:
+    - rh_sambac_noix_attar
+  - note: almond
+    status: verified
+    sources:
+    - rh_sambac_noix_attar
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_sambac_noix_attar:
+    kind: official
+    title: Sambac Noix | Sambac Attar from Kannauj | Raahi Parfums (raahiparfums.com)
+    url: https://raahiparfums.com/products/sambac-noix-x-modern-indian-attar-kannauj-attar
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the word \"Attar\" in the house's own product title (Attar is in lists.yaml, D-020). Launch year and perfumer are not stated, so they are not_verified. The page gives a flat 'Perfume Notes' list, so the notes are unlayered (D-011). "

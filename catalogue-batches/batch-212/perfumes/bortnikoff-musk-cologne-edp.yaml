@@ -1,0 +1,104 @@
+id: bortnikoff-musk-cologne-edp
+house: bortnikoff
+name: Musk Cologne
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_page
+  - note: lemon
+    status: verified
+    sources:
+    - bo_page
+  - note: tangerine
+    status: verified
+    sources:
+    - bo_page
+  - note: orange
+    display: Sweet Orange
+    status: verified
+    sources:
+    - bo_page
+  heart:
+  - note: green tea
+    status: verified
+    sources:
+    - bo_page
+  - note: lily of the valley
+    status: verified
+    sources:
+    - bo_page
+  - note: magnolia
+    status: verified
+    sources:
+    - bo_page
+  - note: tuberose
+    status: verified
+    sources:
+    - bo_page
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - bo_page
+  base:
+  - note: musk
+    display: Natural Siberian Deer Musk
+    status: verified
+    sources:
+    - bo_page
+  - note: sandalwood
+    display: Indian Sandalwood
+    status: verified
+    sources:
+    - bo_page
+  - note: guaiac wood
+    status: verified
+    sources:
+    - bo_page
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_page:
+    kind: official
+    title: Musk Cologne - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/musk-cologne/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and the top, heart and base pyramid come from the house''s own product page, which labels the three layers. Launch year and perfumer are not stated, so they are not_verified.'
+- This is a 3rd Collection product that the page labels Eau de Parfum (not Extrait de Parfum); it was reached from the related-products row on another Extrait page.

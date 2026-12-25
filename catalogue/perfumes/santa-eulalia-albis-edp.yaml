@@ -1,0 +1,96 @@
+id: santa-eulalia-albis-edp
+house: santa-eulalia
+name: Albis
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_albis
+launch_year:
+  status: not_verified
+perfumer:
+  value: Sophie Truitard
+  status: verified
+  sources:
+  - se_albis
+notes:
+  basis: published
+  top:
+  - note: lily of the valley
+    display: Lirio de los Valles
+    status: verified
+    sources:
+    - se_albis
+  - note: lilac
+    status: verified
+    sources:
+    - se_albis
+  - note: cotton
+    display: Flor de Algodon
+    status: verified
+    sources:
+    - se_albis
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - se_albis
+  - note: violet
+    status: verified
+    sources:
+    - se_albis
+  - note: heliotrope
+    status: verified
+    sources:
+    - se_albis
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - se_albis
+  - note: sandalwood
+    status: verified
+    sources:
+    - se_albis
+  - note: musk
+    display: Almizcle
+    status: verified
+    sources:
+    - se_albis
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_albis:
+    kind: official
+    title: Perfume Albis - Santa Eulalia (santaeulalia.com, Spanish page)
+    url: https://www.santaeulalia.com/products/santa-eulalia-perfume-albis
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in Spanish; the note names are translated to the catalogue note ids.
+- The house prose names white musk in the base; the labelled list says musk, which is kept.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

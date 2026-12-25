@@ -1,0 +1,11 @@
+id,reason
+frau-tonis-parfum-veilchen,"No 37 Veilchen: product page lists 3 notes (intense violet, raspberry, licorice); under the 4-note minimum"
+frau-tonis-parfum-rose-de-france,"No 39 Rose de France: product page lists 3 notes (rose, eucalyptus, neroli); under 4"
+frau-tonis-parfum-orange,"No 41 Orange: product page lists 2 notes (intense orange, pure panicle aroma); under 4"
+frau-tonis-parfum-eau-de-berlin,"No 65 Eau de Berlin: product page lists 3 notes (caraway, oak moss, fern); under 4"
+frau-tonis-parfum-linde-berlin,"No 10 Linde Berlin: 3 notes (already skipped in batch 210); not re-read"
+frau-tonis-parfum-parfum-variants,"Parfum versions of Aventure, Jardin Vertical, Laundrette, Bogota Berlin and Oud Weiss (listed on the shop page as separate Parfum products) not read in this batch; only Thé Arabique Parfum was added"
+perfumer-h-dandelion,"perfumerh.com Dandelion 100ml Eau de Parfum: the page text gives no named materials (only a mood description); no notes to verify"
+perfumer-h-amber,"perfumerh.com Amber: the guessed address /products/amber returned 404; the real product address was not found in the sitemap by name (amber-50ml and amber-refill exist); not read"
+tauer-perfumes-absolue,"Tauer Perfumes: the three Absolue perfumes are not added; the concentration word Absolue is not in catalogue/lists.yaml (only Absolu and Cologne Absolue are, D-020); a new label needs Aleks. Tauer pages not opened."
+bortnikoff-coup-de-foudre-extrait-de-parfum,Coup de Foudre,page contradicts itself (Extrait de Parfum header vs Eau de Parfum text); skipped as in batch 209

@@ -1,0 +1,89 @@
+id: miller-harris-tea-tonique-perfume-oil
+house: miller-harris
+name: Tea Tonique
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - mh_tea_tonique_perfume_oil
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot EO
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+  - note: lemon
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+  - note: petitgrain
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+  heart:
+  - note: green tea
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+  - note: earl grey tea
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+  - note: mate tea
+    display: Mate tea
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+  - note: nutmeg
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+  base:
+  - note: birch tar
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+  - note: musk
+    status: verified
+    sources:
+    - mh_tea_tonique_perfume_oil
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_tea_tonique_perfume_oil:
+    kind: official
+    title: Tea Tonique Travel Size Perfume Oil - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/tea-tonique-perfume-oil
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the house's own product name (\"Perfume Oil 9ml\"; the page says the oil is carried in coconut oil instead of alcohol). The page's HEAD NOTES, HEART NOTES and LASTING IMPRESSIONS lists give the layers (the house's base label is 'Lasting Impressions'). Perfumer and launch year are not stated, so they are not_verified."

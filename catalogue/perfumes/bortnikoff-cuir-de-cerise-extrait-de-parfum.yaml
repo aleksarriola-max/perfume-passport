@@ -1,0 +1,87 @@
+id: bortnikoff-cuir-de-cerise-extrait-de-parfum
+house: bortnikoff
+name: Cuir de Cerise
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    display: Sour Cherry
+    status: verified
+    sources:
+    - bo_page
+  - note: saffron
+    status: verified
+    sources:
+    - bo_page
+  heart:
+  - note: leather
+    status: verified
+    sources:
+    - bo_page
+  - note: olive
+    status: verified
+    sources:
+    - bo_page
+  - note: osmanthus
+    status: verified
+    sources:
+    - bo_page
+  - note: apricot
+    status: verified
+    sources:
+    - bo_page
+  base:
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - bo_page
+  - note: nagarmotha
+    status: verified
+    sources:
+    - bo_page
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_page:
+    kind: official
+    title: Cuir de Cerise - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/cuir-de-cerise/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and the top, heart and base pyramid come from the house''s own product page, which labels the three layers. Launch year and perfumer are not stated, so they are not_verified.'
+- '"Olive" is a new note (no existing id); the house description calls it an olive accord.'

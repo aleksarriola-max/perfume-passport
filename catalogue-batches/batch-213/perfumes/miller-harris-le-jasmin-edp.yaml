@@ -1,0 +1,89 @@
+id: miller-harris-le-jasmin-edp
+house: miller-harris
+name: Le Jasmin
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_le_jasmin_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+  - note: lavender
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+  - note: rosemary
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+  heart:
+  - note: jasmine
+    display: Jasmine
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+  - note: orange blossom
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+  - note: ylang-ylang
+    display: Ylang-Ylang
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+  - note: cedar
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+  - note: musk
+    status: verified
+    sources:
+    - mh_le_jasmin_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_le_jasmin_edp:
+    kind: official
+    title: Le Jasmin Eau de Parfum - Miller Harris (millerharris.com)
+    url: https://www.millerharris.com/products/le-jasmin-1
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the house's statement on its product page that all its fragrances are Eau de Parfum, repeated in the page title. The HEAD NOTES, HEART NOTES and LASTING IMPRESSIONS lists give the layers. Perfumer and launch year are not stated."

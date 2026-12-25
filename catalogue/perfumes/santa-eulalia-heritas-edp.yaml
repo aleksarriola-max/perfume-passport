@@ -1,0 +1,91 @@
+id: santa-eulalia-heritas-edp
+house: santa-eulalia
+name: Heritas
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_heritas
+launch_year:
+  status: not_verified
+perfumer:
+  value: Chris Maurice
+  status: verified
+  sources:
+  - se_heritas
+notes:
+  basis: published
+  top:
+  - note: frangipani
+    status: verified
+    sources:
+    - se_heritas
+  - note: jasmine
+    status: verified
+    sources:
+    - se_heritas
+  - note: rose
+    status: verified
+    sources:
+    - se_heritas
+  heart:
+  - note: vanilla
+    status: verified
+    sources:
+    - se_heritas
+  - note: iris
+    display: Orris Root
+    status: verified
+    sources:
+    - se_heritas
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - se_heritas
+  - note: benzoin
+    status: verified
+    sources:
+    - se_heritas
+  - note: musk
+    status: verified
+    sources:
+    - se_heritas
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_heritas:
+    kind: official
+    title: Perfume Heritas - Santa Eulalia (santaeulalia.com, Spanish page)
+    url: https://www.santaeulalia.com/products/santa-eulalia-perfume-heritas-890-001182-01
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in Spanish. Its top line reads "Frangipani, flores limpias (jazmin, rosa)"; the bracketed jasmine and rose are taken as the named flowers.
+- The house's own layer labels put vanilla and orris in the heart; recorded as published.
+- Launched in 2026 per the house's Heritas page; the product page gives no explicit launch year, so launch year is not_verified.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

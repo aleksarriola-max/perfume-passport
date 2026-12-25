@@ -1,0 +1,92 @@
+id: miller-harris-leau-magnetic-edp
+house: miller-harris
+name: "L'Eau Magnetic"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mh_leau_magnetic_edp
+launch_year:
+  status: not_verified
+perfumer:
+  value: Angeline Leporini
+  status: verified
+  sources:
+  - mh_leau_magnetic_edp
+notes:
+  basis: published
+  top:
+  - note: pink berries
+    display: Baies roses
+    status: verified
+    sources:
+    - mh_leau_magnetic_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - mh_leau_magnetic_edp
+  - note: aquatic
+    display: Lemon aquatic accord
+    status: verified
+    sources:
+    - mh_leau_magnetic_edp
+  heart:
+  - note: petitgrain
+    display: Petit grain
+    status: verified
+    sources:
+    - mh_leau_magnetic_edp
+  - note: cedar
+    display: Cedre bois blanc
+    status: verified
+    sources:
+    - mh_leau_magnetic_edp
+  base:
+  - note: tobacco
+    display: Accord tabac
+    status: verified
+    sources:
+    - mh_leau_magnetic_edp
+  - note: vanilla
+    display: Vanille bourbon
+    status: verified
+    sources:
+    - mh_leau_magnetic_edp
+  - note: tonka bean
+    status: verified
+    sources:
+    - mh_leau_magnetic_edp
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mh_leau_magnetic_edp:
+    kind: official
+    title: "L'Eau Magnetic Eau de Parfum - Miller Harris (millerharris.com)"
+    url: https://www.millerharris.com/products/leau-magnetic-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the house's statement on its product page that all its fragrances are Eau de Parfum, repeated in the page title. The HEAD NOTES, HEART NOTES and LASTING IMPRESSIONS lists give the layers. The page names Angeline Leporini as the perfumer ('the only fragrance in the range created by'). Launch year is not stated. 'Baies roses' is kept as pink berries (the house's own term for the note; not mapped to pink pepper)."

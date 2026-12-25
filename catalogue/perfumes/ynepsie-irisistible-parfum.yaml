@@ -1,0 +1,78 @@
+id: ynepsie-irisistible-parfum
+house: ynepsie
+name: Irisistible
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - yn_irisistible
+launch_year:
+  status: not_verified
+perfumer:
+  value: Irène Farmachidi
+  status: verified
+  sources:
+  - yn_irisistible
+notes:
+  basis: unlayered
+  unlayered:
+  - note: iris
+    status: verified
+    sources:
+    - yn_irisistible
+  - note: rose
+    display: White Rose
+    status: verified
+    sources:
+    - yn_irisistible
+  - note: heliotrope
+    status: verified
+    sources:
+    - yn_irisistible
+  - note: sandalwood
+    status: verified
+    sources:
+    - yn_irisistible
+  - note: tonka bean
+    status: verified
+    sources:
+    - yn_irisistible
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  yn_irisistible:
+    kind: official
+    title: Irisistible - Ynepsie (ynepsie.com)
+    url: https://ynepsie.com/products/irisistible
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in French and names the notes in running text, not as a labelled pyramid,
+  so the notes are unlayered (D-011). Launch year is not stated, so it is not_verified.
+  The perfumer is named under the page's 'Le mot de l'artiste parfumeur'.
+- 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
+  stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
+- The page names white rose, stored as rose with the display White Rose.

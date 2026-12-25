@@ -1,0 +1,65 @@
+id: raahi-parfums-oud-raga-attar
+house: raahi-parfums
+name: Oud Raga
+live: true
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - rh_oud_raga_attar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    status: verified
+    sources:
+    - rh_oud_raga_attar
+  - note: saffron
+    status: verified
+    sources:
+    - rh_oud_raga_attar
+  - note: nutmeg
+    status: verified
+    sources:
+    - rh_oud_raga_attar
+  - note: lavender
+    status: verified
+    sources:
+    - rh_oud_raga_attar
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_oud_raga_attar:
+    kind: official
+    title: Oud Raga | Oud Attar from Kannauj | Raahi Parfums (raahiparfums.com)
+    url: https://raahiparfums.com/products/oud-raga-indian-attar-12ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the word \"Attar\" in the house's own product title (Attar is in lists.yaml, D-020). Launch year and perfumer are not stated, so they are not_verified. The page gives a flat 'Perfume Notes' list, so the notes are unlayered (D-011). "

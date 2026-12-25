@@ -1,0 +1,95 @@
+id: fresh-hesperides-grapefruit-edp
+house: fresh
+name: Hesperides Grapefruit
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_hesperides_grapefruit
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+  - note: lemon
+    display: Italian lemon
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+  - note: mandarin
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+  heart:
+  - note: bergamot
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+  - note: jasmine
+    display: Transparent jasmine
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+  - note: lotus
+    display: Lotus flower
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+  base:
+  - note: rhubarb
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+  - note: peach
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+  - note: musk
+    status: verified
+    sources:
+    - fr_hesperides_grapefruit
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_hesperides_grapefruit:
+    kind: official
+    title: Hesperides Grapefruit Eau de Parfum - fresh (fresh.com)
+    url: https://www.fresh.com/us/shop/fragrance/hesperides-grapefruit-eau-de-parfum-H00006868.html
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.
+- The house labels its base layer 'soul notes'; it is stored as the base layer. Launch
+  year and perfumer are not stated, so they are not_verified.

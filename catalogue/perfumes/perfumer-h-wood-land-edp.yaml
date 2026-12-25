@@ -1,0 +1,85 @@
+id: perfumer-h-wood-land-edp
+house: perfumer-h
+name: Wood Land
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bitter orange
+    display: Bigarade orange
+    status: verified
+    sources:
+    - ph_page
+  - note: juniper wood
+    status: verified
+    sources:
+    - ph_page
+  - note: black pepper
+    status: verified
+    sources:
+    - ph_page
+  - note: eucalyptus
+    status: verified
+    sources:
+    - ph_page
+  - note: moss
+    display: Wet moss
+    status: verified
+    sources:
+    - ph_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - ph_page
+  - note: cedar
+    status: verified
+    sources:
+    - ph_page
+  - note: frankincense
+    status: verified
+    sources:
+    - ph_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_page:
+    kind: official
+    title: Wood Land Eau de Parfum - Perfumer H (perfumerh.com)
+    url: https://www.perfumerh.com/en-us/products/wood-land
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.
+- Bigarade orange is stored as bitter orange. The page describes a collaboration with Arts & Science; that is not stored.

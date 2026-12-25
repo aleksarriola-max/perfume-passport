@@ -1,0 +1,92 @@
+id: fresh-citron-de-vigne-edp
+house: fresh
+name: Citron de Vigne
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_citron_de_vigne
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+  - note: neroli
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+  - note: orange
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+  heart:
+  - note: pinot accord
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+  - note: lemongrass
+    display: Lemon grass
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+  - note: jasmine
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+  - note: amber
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+  - note: sandalwood
+    status: verified
+    sources:
+    - fr_citron_de_vigne
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_citron_de_vigne:
+    kind: official
+    title: Citron de Vigne Eau de Parfum - fresh (fresh.com)
+    url: https://www.fresh.com/us/shop/fragrance/citron-de-vigne-eau-de-parfum-H00006865.html
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.
+- The house labels its base layer 'soul notes'; it is stored as the base layer. Launch
+  year and perfumer are not stated, so they are not_verified.

@@ -1,0 +1,90 @@
+id: korres-sikinos-edt
+house: korres
+name: Sikinos
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kr_sikinos
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: watermelon
+    status: verified
+    sources:
+    - kr_sikinos
+  - note: freesia
+    status: verified
+    sources:
+    - kr_sikinos
+  - note: bamboo
+    status: verified
+    sources:
+    - kr_sikinos
+  heart:
+  - note: mimosa
+    status: verified
+    sources:
+    - kr_sikinos
+  - note: lotus
+    display: Lotus Flower
+    status: verified
+    sources:
+    - kr_sikinos
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - kr_sikinos
+  - note: sandalwood
+    status: verified
+    sources:
+    - kr_sikinos
+  - note: musk
+    status: verified
+    sources:
+    - kr_sikinos
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kr_sikinos:
+    kind: official
+    title: Eau de Toilette Sikinos - KORRES (korres.com)
+    url: https://www.korres.com/products/eau-de-toilette-sikinos
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.
+- Heart note Salty Notes is a generic descriptor, not a named material, so it is left
+  out (as in batch 210).

@@ -1,0 +1,62 @@
+id: raahi-parfums-musk-amber-attar
+house: raahi-parfums
+name: Musk Amber
+live: false
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - rh_musk_amber_attar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - rh_musk_amber_attar
+  - note: amber
+    status: verified
+    sources:
+    - rh_musk_amber_attar
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_musk_amber_attar
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_musk_amber_attar:
+    kind: official
+    title: Musk Amber Attar | Pure Musk Amber Attar from Kannauj | Raahi Parfums (raahiparfums.com)
+    url: https://raahiparfums.com/products/musk-amber-attar-10ml-handcrafted-fragrance-from-kannauj
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the word \"Attar\" in the house's own product title (Attar is in lists.yaml, D-020). Launch year and perfumer are not stated, so they are not_verified. The page gives a flat 'Perfume Notes' list, so the notes are unlayered (D-011). 'Spice' is generic and left out, so only 3: draft."
+- "Draft: fewer than 4 verified notes (MIN_NOTES_TO_SHIP)."

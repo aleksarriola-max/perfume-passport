@@ -1,0 +1,86 @@
+id: geo-f-trumper-spanish-leather-edp
+house: geo-f-trumper
+name: Spanish Leather
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - gt_spanish_leather_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: clove
+    status: verified
+    sources:
+    - gt_spanish_leather_edp
+  - note: lavender
+    status: verified
+    sources:
+    - gt_spanish_leather_edp
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - gt_spanish_leather_edp
+  - note: rosemary
+    status: verified
+    sources:
+    - gt_spanish_leather_edp
+  - note: rose
+    status: verified
+    sources:
+    - gt_spanish_leather_edp
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - gt_spanish_leather_edp
+  - note: sandalwood
+    status: verified
+    sources:
+    - gt_spanish_leather_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - gt_spanish_leather_edp
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gt_spanish_leather_edp:
+    kind: official
+    title: Spanish Leather Eau de Parfum - Geo. F. Trumper (trumpers.com)
+    url: https://www.trumpers.com/product/spanish-leather-eau-de-parfum/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Named only in the house prose, not in its pyramid, so excluded: musk (prose only).'
+- The page says it is a new Eau de Parfum of the Spanish Leather Cologne scent at 20% fragrance oil (tagged New In 2025), so the launch year is not stated and is not_verified.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

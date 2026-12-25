@@ -1,0 +1,83 @@
+id: ynepsie-chypre-cosmic-parfum
+house: ynepsie
+name: Chypre Cosmic
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - yn_chypre_cosmic
+launch_year:
+  status: not_verified
+perfumer:
+  value: Bertrand Duchaufour
+  status: verified
+  sources:
+  - yn_chypre_cosmic
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pear
+    status: verified
+    sources:
+    - yn_chypre_cosmic
+  - note: carambola
+    display: Carambola
+    status: verified
+    sources:
+    - yn_chypre_cosmic
+  - note: hyacinth
+    status: verified
+    sources:
+    - yn_chypre_cosmic
+  - note: jasmine
+    status: verified
+    sources:
+    - yn_chypre_cosmic
+  - note: peony
+    status: verified
+    sources:
+    - yn_chypre_cosmic
+  - note: musk
+    status: verified
+    sources:
+    - yn_chypre_cosmic
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  yn_chypre_cosmic:
+    kind: official
+    title: Chypre Cosmic - Ynepsie (ynepsie.com)
+    url: https://ynepsie.com/products/chypre-cosmic
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in French and names the notes in running text, not as a labelled pyramid,
+  so the notes are unlayered (D-011). Launch year is not stated, so it is not_verified.
+  The perfumer is named under the page's 'Le mot de l'artiste parfumeur'.
+- 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
+  stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
+- The page names a woody base without a material; no woody note is stored. Nashi pear
+  is stored as pear and carambola is the house's own word for starfruit.

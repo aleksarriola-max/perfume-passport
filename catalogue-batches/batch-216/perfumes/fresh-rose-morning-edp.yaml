@@ -1,0 +1,93 @@
+id: fresh-rose-morning-edp
+house: fresh
+name: Rose Morning
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_rose_morning
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - fr_rose_morning
+  - note: blackcurrant
+    display: Black currant
+    status: verified
+    sources:
+    - fr_rose_morning
+  - note: violet leaf
+    status: verified
+    sources:
+    - fr_rose_morning
+  heart:
+  - note: rose
+    display: Bulgarian rose
+    status: verified
+    sources:
+    - fr_rose_morning
+  - note: peach blossom
+    status: verified
+    sources:
+    - fr_rose_morning
+  - note: freesia
+    status: verified
+    sources:
+    - fr_rose_morning
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - fr_rose_morning
+  - note: white tea
+    status: verified
+    sources:
+    - fr_rose_morning
+  - note: amber
+    status: verified
+    sources:
+    - fr_rose_morning
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - date
+  - day
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_rose_morning:
+    kind: official
+    title: Rose Morning Eau de Parfum - fresh (fresh.com)
+    url: https://www.fresh.com/us/shop/fragrance/rose-morning-eau-de-parfum-H00006876.html
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.
+- The house labels its base layer 'soul notes'; it is stored as the base layer. Launch
+  year and perfumer are not stated, so they are not_verified.

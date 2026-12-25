@@ -1,0 +1,115 @@
+id: bortnikoff-oud-cologne-extrait-de-parfum
+house: bortnikoff
+name: Oud Cologne
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - bo_page
+  - note: grapefruit
+    display: White Grapefruit
+    status: verified
+    sources:
+    - bo_page
+  - note: bitter orange
+    status: verified
+    sources:
+    - bo_page
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - bo_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - bo_page
+  heart:
+  - note: pine
+    display: Pine Needles
+    status: verified
+    sources:
+    - bo_page
+  - note: geranium
+    status: verified
+    sources:
+    - bo_page
+  - note: rose
+    status: verified
+    sources:
+    - bo_page
+  - note: nutmeg
+    status: verified
+    sources:
+    - bo_page
+  base:
+  - note: ambergris
+    display: White Ambergris
+    status: verified
+    sources:
+    - bo_page
+  - note: benzoin
+    display: Benzoin from Siam
+    status: verified
+    sources:
+    - bo_page
+  - note: oud
+    display: Wild Oud from Thailand
+    status: verified
+    sources:
+    - bo_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - bo_page
+  - note: vetiver
+    status: verified
+    sources:
+    - bo_page
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_page:
+    kind: official
+    title: Oud Cologne - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/oud-cologne/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and the top, heart and base pyramid come from the house''s own product page, which labels the three layers. Launch year and perfumer are not stated, so they are not_verified.'
+- The product name says Cologne, but the page labels it Extrait de Parfum, so that is the concentration.

@@ -1,0 +1,85 @@
+id: geo-f-trumper-eucris-edt
+house: geo-f-trumper
+name: Eucris
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - gt_eucris_edt
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - gt_eucris_edt
+  - note: cassis
+    status: verified
+    sources:
+    - gt_eucris_edt
+  heart:
+  - note: clove
+    status: verified
+    sources:
+    - gt_eucris_edt
+  - note: marjoram
+    status: verified
+    sources:
+    - gt_eucris_edt
+  - note: thyme
+    status: verified
+    sources:
+    - gt_eucris_edt
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - gt_eucris_edt
+  - note: patchouli
+    status: verified
+    sources:
+    - gt_eucris_edt
+  - note: amber
+    status: verified
+    sources:
+    - gt_eucris_edt
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gt_eucris_edt:
+    kind: official
+    title: Eucris Eau de Toilette - Geo. F. Trumper (trumpers.com)
+    url: https://www.trumpers.com/product/eucris-eau-de-toilette/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Named only in the house prose, not in its pyramid, so excluded: musk, moss, jasmine, muguet, cumin, coriander (prose; the prose and the pyramid differ).'
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

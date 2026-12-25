@@ -1,0 +1,74 @@
+id: raahi-parfums-frangipani-attar
+house: raahi-parfums
+name: Frangipani
+live: true
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - rh_frangipani_attar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: frangipani
+    status: verified
+    sources:
+    - rh_frangipani_attar
+  - note: jasmine
+    status: verified
+    sources:
+    - rh_frangipani_attar
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_frangipani_attar
+  - note: bergamot
+    status: verified
+    sources:
+    - rh_frangipani_attar
+  - note: orange
+    display: Sweet orange
+    status: verified
+    sources:
+    - rh_frangipani_attar
+  - note: musk
+    status: verified
+    sources:
+    - rh_frangipani_attar
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_frangipani_attar:
+    kind: official
+    title: Frangipani Attar | Pure Plumeria Attar from Kannauj | Raahi Parfums (raahiparfums.com)
+    url: https://raahiparfums.com/products/frangipani-10ml-handcrafted-fragrance-from-kannauj
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the word \"Attar\" in the house's own product title (Attar is in lists.yaml, D-020). Launch year and perfumer are not stated, so they are not_verified. The 'Perfume Notes' list (frangipani, jasmine, sandalwood, bergamot) and the description (sweet orange, musk; it also describes top, heart and base) are merged into one unlayered list because the list and description do not match."

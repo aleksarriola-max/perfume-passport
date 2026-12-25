@@ -1,0 +1,88 @@
+id: korres-aegean-bronze-edp
+house: korres
+name: Aegean Bronze
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - kr_aegean_bronze
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cedrat
+    status: verified
+    sources:
+    - kr_aegean_bronze
+  - note: bergamot
+    status: verified
+    sources:
+    - kr_aegean_bronze
+  heart:
+  - note: freesia
+    status: verified
+    sources:
+    - kr_aegean_bronze
+  - note: burnt sugar
+    status: verified
+    sources:
+    - kr_aegean_bronze
+  - note: frangipani
+    status: verified
+    sources:
+    - kr_aegean_bronze
+  base:
+  - note: sand
+    display: Sand accord
+    status: verified
+    sources:
+    - kr_aegean_bronze
+  - note: vanilla
+    status: verified
+    sources:
+    - kr_aegean_bronze
+  - note: musk
+    status: verified
+    sources:
+    - kr_aegean_bronze
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kr_aegean_bronze:
+    kind: official
+    title: Eau de Parfum Aegean Bronze - KORRES (korres.com)
+    url: https://www.korres.com/products/aegean-bronze-edp-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.
+- The prose line on the page says cedar where the labelled Top Notes list says Cedrat;
+  the labelled list is used.

@@ -1,0 +1,90 @@
+id: korres-vanilla-freesia-edt
+house: korres
+name: Vanilla Freesia
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - kr_vanilla_freesia
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+  - note: tea
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+  - note: lychee
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+  - note: peach
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+  - note: freesia
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+  - note: patchouli
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+  - note: musk
+    status: verified
+    sources:
+    - kr_vanilla_freesia
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  kr_vanilla_freesia:
+    kind: official
+    title: Eau de Toilette Vanilla Freesia - KORRES (korres.com)
+    url: https://www.korres.com/products/eau-de-toilette-vanilla-freesia
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration and the top, heart and base notes come from the house's own product
+  page, which labels the three layers. Launch year and perfumer are not stated, so
+  they are not_verified.

@@ -1,0 +1,81 @@
+id: raahi-parfums-amber-aura-attar
+house: raahi-parfums
+name: Amber Aura
+live: true
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - rh_amber_aura_attar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - rh_amber_aura_attar
+  - note: lavender
+    status: verified
+    sources:
+    - rh_amber_aura_attar
+  - note: cardamom
+    status: verified
+    sources:
+    - rh_amber_aura_attar
+  - note: nutmeg
+    status: verified
+    sources:
+    - rh_amber_aura_attar
+  - note: amber
+    status: verified
+    sources:
+    - rh_amber_aura_attar
+  - note: frankincense
+    status: verified
+    sources:
+    - rh_amber_aura_attar
+  - note: sandalwood
+    status: verified
+    sources:
+    - rh_amber_aura_attar
+  - note: patchouli
+    status: verified
+    sources:
+    - rh_amber_aura_attar
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_amber_aura_attar:
+    kind: official
+    title: Amber Aura | Pure Amber Attar from Kannauj | Raahi Parfums (raahiparfums.com)
+    url: https://raahiparfums.com/products/amber-aura-10ml-handcrafted-fragrance-from-kannauj
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the word \"Attar\" in the house's own product title (Attar is in lists.yaml, D-020). Launch year and perfumer are not stated, so they are not_verified. The page's 'Perfume Notes' list (bergamot, cardamom, amber, sacred resin) and its description (which names lavender, nutmeg, frankincense, sandalwood and patchouli and describes top, heart and base) are merged into one unlayered list; the layers are not used because the list and the description do not match. 'Sacred resin' is generic and left out."

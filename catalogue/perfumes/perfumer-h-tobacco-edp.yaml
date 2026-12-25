@@ -1,0 +1,76 @@
+id: perfumer-h-tobacco-edp
+house: perfumer-h
+name: Tobacco
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ph_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: patchouli
+    status: verified
+    sources:
+    - ph_page
+  - note: tobacco
+    status: verified
+    sources:
+    - ph_page
+  - note: tonka bean
+    status: verified
+    sources:
+    - ph_page
+  - note: treemoss
+    display: Tree moss
+    status: verified
+    sources:
+    - ph_page
+  - note: labdanum
+    status: verified
+    sources:
+    - ph_page
+  - note: amber
+    status: verified
+    sources:
+    - ph_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ph_page:
+    kind: official
+    title: Tobacco Eau de Parfum - Perfumer H (perfumerh.com)
+    url: https://www.perfumerh.com/en-us/products/tobacco
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The product page is labelled Eau de Parfum and names its materials in running text, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.
+- '"Dried herbs and spices" is a generic phrase and is excluded.'

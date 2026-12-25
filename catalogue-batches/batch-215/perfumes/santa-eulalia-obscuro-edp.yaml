@@ -1,0 +1,88 @@
+id: santa-eulalia-obscuro-edp
+house: santa-eulalia
+name: Obscuro
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_obscuro
+launch_year:
+  status: not_verified
+perfumer:
+  value: Cyrill Rolland
+  status: verified
+  sources:
+  - se_obscuro
+notes:
+  basis: published
+  top:
+  - note: star anise
+    status: verified
+    sources:
+    - se_obscuro
+  - note: saffron
+    status: verified
+    sources:
+    - se_obscuro
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - se_obscuro
+  - note: heliotrope
+    status: verified
+    sources:
+    - se_obscuro
+  - note: orange blossom
+    status: verified
+    sources:
+    - se_obscuro
+  base:
+  - note: incense
+    status: verified
+    sources:
+    - se_obscuro
+  - note: amber
+    status: verified
+    sources:
+    - se_obscuro
+  - note: caramel
+    status: verified
+    sources:
+    - se_obscuro
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_obscuro:
+    kind: official
+    title: Obscuro Perfume - Santa Eulalia (santaeulalia.com)
+    url: https://www.santaeulalia.com/en/products/santa-eulalia-perfum-obscuro-890-000351-01
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Named only in the house prose, not in its pyramid, so excluded: leather (prose only).'
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

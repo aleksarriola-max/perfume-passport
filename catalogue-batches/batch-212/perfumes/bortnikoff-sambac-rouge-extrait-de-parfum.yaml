@@ -1,0 +1,84 @@
+id: bortnikoff-sambac-rouge-extrait-de-parfum
+house: bortnikoff
+name: Sambac Rouge
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    status: verified
+    sources:
+    - bo_page
+  - note: pink pepper
+    status: verified
+    sources:
+    - bo_page
+  - note: ginger
+    status: verified
+    sources:
+    - bo_page
+  heart:
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - bo_page
+  - note: amber
+    status: verified
+    sources:
+    - bo_page
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - bo_page
+  - note: raspberry
+    status: verified
+    sources:
+    - bo_page
+  - note: sandalwood
+    status: verified
+    sources:
+    - bo_page
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_page:
+    kind: official
+    title: Sambac Rouge - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/sambac-rouge/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and the top, heart and base pyramid come from the house''s own product page, which labels the three layers. Launch year and perfumer are not stated, so they are not_verified.'

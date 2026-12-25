@@ -1,0 +1,90 @@
+id: ynepsie-ambre-magnetic-parfum
+house: ynepsie
+name: Ambre Magnetic
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - yn_ambre_magnetic
+launch_year:
+  status: not_verified
+perfumer:
+  value: Irène Farmachidi
+  status: verified
+  sources:
+  - yn_ambre_magnetic
+notes:
+  basis: unlayered
+  unlayered:
+  - note: citrus
+    status: verified
+    sources:
+    - yn_ambre_magnetic
+  - note: incense
+    status: verified
+    sources:
+    - yn_ambre_magnetic
+  - note: cinnamon
+    status: verified
+    sources:
+    - yn_ambre_magnetic
+  - note: nutmeg
+    status: verified
+    sources:
+    - yn_ambre_magnetic
+  - note: acacia
+    status: verified
+    sources:
+    - yn_ambre_magnetic
+  - note: cedar
+    status: verified
+    sources:
+    - yn_ambre_magnetic
+  - note: sandalwood
+    status: verified
+    sources:
+    - yn_ambre_magnetic
+  - note: amber
+    status: verified
+    sources:
+    - yn_ambre_magnetic
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  yn_ambre_magnetic:
+    kind: official
+    title: Ambre Magnetic - Ynepsie (ynepsie.com)
+    url: https://ynepsie.com/products/ambre-magnetic
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in French and names the notes in running text, not as a labelled pyramid,
+  so the notes are unlayered (D-011). Launch year is not stated, so it is not_verified.
+  The perfumer is named under the page's 'Le mot de l'artiste parfumeur'.
+- 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
+  stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
+- The house's notes tab names amber and sandalwood; the description names the other
+  notes. Notes are listed unlayered.

@@ -1,0 +1,76 @@
+id: raahi-parfums-raas-leela-attar
+house: raahi-parfums
+name: Raas Leela
+live: true
+concentration:
+  value: Attar
+  status: verified
+  sources:
+  - rh_raas_leela_attar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    display: Red rose
+    status: verified
+    sources:
+    - rh_raas_leela_attar
+  - note: jasmine
+    status: verified
+    sources:
+    - rh_raas_leela_attar
+  - note: ylang-ylang
+    display: ylang ylang
+    status: verified
+    sources:
+    - rh_raas_leela_attar
+  - note: marigold
+    status: verified
+    sources:
+    - rh_raas_leela_attar
+  - note: lotus
+    display: Pink lotus
+    status: verified
+    sources:
+    - rh_raas_leela_attar
+  - note: saffron
+    status: verified
+    sources:
+    - rh_raas_leela_attar
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  rh_raas_leela_attar:
+    kind: official
+    title: Raas Leela | Pure Indian Attar from Kannauj | Raahi Parfums (raahiparfums.com)
+    url: https://raahiparfums.com/products/raas-leela-indian-attar-12ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration is the word \"Attar\" in the house's own product title (Attar is in lists.yaml, D-020). Launch year and perfumer are not stated, so they are not_verified. The 'Perfume Notes' list (red rose, jasmine, ylang ylang) and the description (rose, mogra, marigold, pink lotus, jasmine, ylang-ylang, saffron) are merged into one unlayered list. 'Mogra' is the house's name for the jasmine already listed, so it is not added twice."

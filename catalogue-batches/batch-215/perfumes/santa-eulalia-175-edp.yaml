@@ -1,0 +1,104 @@
+id: santa-eulalia-175-edp
+house: santa-eulalia
+name: '175'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_175
+launch_year:
+  status: not_verified
+perfumer:
+  value: Christian Provenzano
+  status: verified
+  sources:
+  - se_175
+notes:
+  basis: published
+  top:
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - se_175
+  - note: cardamom
+    status: verified
+    sources:
+    - se_175
+  - note: coriander
+    display: Coriander Seeds
+    status: verified
+    sources:
+    - se_175
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - se_175
+  - note: cardamom
+    status: verified
+    sources:
+    - se_175
+  - note: saffron
+    status: verified
+    sources:
+    - se_175
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - se_175
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - se_175
+  - note: vanilla
+    status: verified
+    sources:
+    - se_175
+  - note: musk
+    status: verified
+    sources:
+    - se_175
+  - note: sandalwood
+    status: verified
+    sources:
+    - se_175
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_175:
+    kind: official
+    title: 175 Perfume - Santa Eulalia (santaeulalia.com)
+    url: https://www.santaeulalia.com/en/products/santa-eulalia-perfum-175-890-000447-01
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house lists a generic top note "Fruits"; it names no specific material, so it is excluded.
+- Created to celebrate the house's 175 years; the page gives no launch year, so it is not_verified.
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

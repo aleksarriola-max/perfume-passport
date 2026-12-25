@@ -1,0 +1,89 @@
+id: santa-eulalia-obscuro-forte-extrait-de-parfum
+house: santa-eulalia
+name: Obscuro Forte
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - se_obscuro_forte
+launch_year:
+  status: not_verified
+perfumer:
+  value: Cyrill Rolland
+  status: verified
+  sources:
+  - se_obscuro_forte
+notes:
+  basis: published
+  top:
+  - note: star anise
+    status: verified
+    sources:
+    - se_obscuro_forte
+  - note: saffron
+    status: verified
+    sources:
+    - se_obscuro_forte
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - se_obscuro_forte
+  - note: heliotrope
+    status: verified
+    sources:
+    - se_obscuro_forte
+  - note: orange blossom
+    status: verified
+    sources:
+    - se_obscuro_forte
+  base:
+  - note: incense
+    status: verified
+    sources:
+    - se_obscuro_forte
+  - note: amber
+    status: verified
+    sources:
+    - se_obscuro_forte
+  - note: caramel
+    status: verified
+    sources:
+    - se_obscuro_forte
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_obscuro_forte:
+    kind: official
+    title: Obscuro Forte Perfume - Santa Eulalia (santaeulalia.com)
+    url: https://www.santaeulalia.com/en/products/santa-eulalia-perfum-obscuro-forte-890-000673-01
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page labels it Extrait de Parfum (the details line says "Parfum, 75 ml. 70% vol." and the text says extrait de parfum with over 35%).
+- 'Named only in the house prose, not in its pyramid, so excluded: pink pepper, cistus (prose only).'
+- Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.

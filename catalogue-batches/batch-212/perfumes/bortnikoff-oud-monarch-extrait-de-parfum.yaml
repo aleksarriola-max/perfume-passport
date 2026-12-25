@@ -1,0 +1,99 @@
+id: bortnikoff-oud-monarch-extrait-de-parfum
+house: bortnikoff
+name: Oud Monarch
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - bo_page
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: magnolia
+    status: verified
+    sources:
+    - bo_page
+  - note: frangipani
+    status: verified
+    sources:
+    - bo_page
+  heart:
+  - note: rose
+    display: Rose de Mai, Himalayan Rose
+    status: verified
+    sources:
+    - bo_page
+  - note: cinnamon
+    status: verified
+    sources:
+    - bo_page
+  - note: tobacco
+    status: verified
+    sources:
+    - bo_page
+  base:
+  - note: oud
+    display: Oud Merauke, Oud co Chang (Feel-oud)
+    status: verified
+    sources:
+    - bo_page
+  - note: cocoa
+    status: verified
+    sources:
+    - bo_page
+  - note: civet
+    status: verified
+    sources:
+    - bo_page
+  - note: castoreum
+    status: verified
+    sources:
+    - bo_page
+  - note: labdanum
+    status: verified
+    sources:
+    - bo_page
+  - note: vanilla
+    status: verified
+    sources:
+    - bo_page
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bo_page:
+    kind: official
+    title: Oud Monarch - Bortnikoff Parfum (bortnikoff.com)
+    url: https://bortnikoff.com/product/oud-monarch/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and the top, heart and base pyramid come from the house''s own product page, which labels the three layers. Launch year and perfumer are not stated, so they are not_verified.'
+- 'The two roses in the heart and the two ouds in the base each share one entry (a note id cannot repeat in a layer). "Cacao" is stored as cocoa.'

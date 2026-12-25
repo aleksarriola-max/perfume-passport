@@ -1,0 +1,85 @@
+id: ynepsie-sucrilege-parfum
+house: ynepsie
+name: Sucrilège
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - yn_sucrilege
+launch_year:
+  status: not_verified
+perfumer:
+  value: Bertrand Duchaufour
+  status: verified
+  sources:
+  - yn_sucrilege
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bitter orange
+    status: verified
+    sources:
+    - yn_sucrilege
+  - note: dragon fruit
+    status: verified
+    sources:
+    - yn_sucrilege
+  - note: chocolate
+    status: verified
+    sources:
+    - yn_sucrilege
+  - note: tonka bean
+    status: verified
+    sources:
+    - yn_sucrilege
+  - note: vanilla
+    status: verified
+    sources:
+    - yn_sucrilege
+  - note: orchid
+    status: verified
+    sources:
+    - yn_sucrilege
+  - note: musk
+    status: verified
+    sources:
+    - yn_sucrilege
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  yn_sucrilege:
+    kind: official
+    title: Sucrilège - Ynepsie (ynepsie.com)
+    url: https://ynepsie.com/products/sucrilege
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in French and names the notes in running text, not as a labelled pyramid,
+  so the notes are unlayered (D-011). Launch year is not stated, so it is not_verified.
+  The perfumer is named under the page's 'Le mot de l'artiste parfumeur'.
+- 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
+  stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'

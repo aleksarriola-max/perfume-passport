@@ -1,0 +1,81 @@
+id: ynepsie-neroliberee-parfum
+house: ynepsie
+name: Nerolibérée
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - yn_neroliberee
+launch_year:
+  status: not_verified
+perfumer:
+  value: Irène Farmachidi
+  status: verified
+  sources:
+  - yn_neroliberee
+notes:
+  basis: unlayered
+  unlayered:
+  - note: orange blossom
+    status: verified
+    sources:
+    - yn_neroliberee
+  - note: citrus
+    status: verified
+    sources:
+    - yn_neroliberee
+  - note: cardamom
+    status: verified
+    sources:
+    - yn_neroliberee
+  - note: lavender
+    status: verified
+    sources:
+    - yn_neroliberee
+  - note: jasmine
+    status: verified
+    sources:
+    - yn_neroliberee
+  - note: musk
+    status: verified
+    sources:
+    - yn_neroliberee
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  yn_neroliberee:
+    kind: official
+    title: Nerolibérée - Ynepsie (ynepsie.com)
+    url: https://ynepsie.com/products/neroliberee
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in French and names the notes in running text, not as a labelled pyramid,
+  so the notes are unlayered (D-011). Launch year is not stated, so it is not_verified.
+  The perfumer is named under the page's 'Le mot de l'artiste parfumeur'.
+- 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
+  stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
+- The page names sparkling citrus without a material, stored as citrus.
