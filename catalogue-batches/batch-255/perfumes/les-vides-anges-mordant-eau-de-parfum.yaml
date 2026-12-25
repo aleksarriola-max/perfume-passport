@@ -1,0 +1,75 @@
+id: les-vides-anges-mordant-eau-de-parfum
+house: les-vides-anges
+name: "Mordant"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lva_mordant
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: ginger
+    status: verified
+    sources:
+    - lva_mordant
+  - note: coconut
+    status: verified
+    sources:
+    - lva_mordant
+  - note: vanilla milk
+    status: verified
+    sources:
+    - lva_mordant
+  - note: mango
+    status: verified
+    sources:
+    - lva_mordant
+  - note: caramel
+    status: verified
+    sources:
+    - lva_mordant
+  - note: musk mallow
+    status: verified
+    sources:
+    - lva_mordant
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lva_mordant:
+    kind: official
+    title: "Mordant EDP | Parfums Les Vides Anges (videsanges.com)"
+    url: https://www.videsanges.com/products/mordant-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed on the house's own product page and on the bottle label. Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house page (ginger, coconut and vanilla milk accord, mango, caramel, musk mallow). The page prints no pyramid, so notes are unlayered (D-011).'

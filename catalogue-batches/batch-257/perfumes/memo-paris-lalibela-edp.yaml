@@ -1,0 +1,93 @@
+id: memo-paris-lalibela-edp
+house: memo-paris
+name: Lalibela
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: freesia
+    status: verified
+    sources:
+    - mp
+  - note: jasmine
+    display: Fresh Jasmine
+    status: verified
+    sources:
+    - mp
+  heart:
+  - note: orange blossom
+    display: Orange Flower
+    status: verified
+    sources:
+    - mp
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - mp
+  - note: rose
+    status: verified
+    sources:
+    - mp
+  - note: heliotrope
+    status: verified
+    sources:
+    - mp
+  base:
+  - note: patchouli
+    display: Patchouli Essence
+    status: verified
+    sources:
+    - mp
+  - note: vanilla
+    status: verified
+    sources:
+    - mp
+  - note: musk
+    status: verified
+    sources:
+    - mp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mp:
+    kind: official
+    title: Lalibela Eau de Parfum Sample 1.5ml — Memo Paris (official site)
+    url: https://us.memoparis.com/products/lalibela-eau-de-parfum-sample-1-5ml
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page prints 'Eau de Parfum' in its heading and labels an olfactive pyramid (Top, Heart, Base) under Notes. Top also
+  lists 'green notes' (generic, not stored). Full-size bottle shows 'back soon'; the page read is the 1.5ml sample of the
+  same Eau de Parfum.
+- Perfumer and launch year not stated on the page; not verified. Prices and marketing text not copied.

@@ -1,0 +1,79 @@
+id: black-phoenix-alchemy-lab-a-hymn-to-the-evening-perfume-oil
+house: black-phoenix-alchemy-lab
+name: "A Hymn to the Evening"
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - bpal_a_hymn_to_the_evening
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lavender
+    status: verified
+    sources:
+    - bpal_a_hymn_to_the_evening
+  - note: labdanum
+    status: verified
+    sources:
+    - bpal_a_hymn_to_the_evening
+  - note: hops
+    status: verified
+    sources:
+    - bpal_a_hymn_to_the_evening
+  - note: benzoin
+    status: verified
+    sources:
+    - bpal_a_hymn_to_the_evening
+  - note: patchouli
+    status: verified
+    sources:
+    - bpal_a_hymn_to_the_evening
+  - note: sandalwood
+    status: verified
+    sources:
+    - bpal_a_hymn_to_the_evening
+  - note: vanilla
+    status: verified
+    sources:
+    - bpal_a_hymn_to_the_evening
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bpal_a_hymn_to_the_evening:
+    kind: official
+    title: "A Hymn to the Evening Perfume Oil – Black Phoenix Alchemy Lab (blackphoenixalchemylab.com)"
+    url: https://blackphoenixalchemylab.com/products/a-hymn-to-the-evening
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume Oil) is printed in the house's own product title and on the 5ml format label (D-017). Launch year and perfumer are not stated on the page, so they are not_verified."
+- "Notes are those named in the house description (lavender bud, labdanum, hops, red benzoin, patchouli, Mysore sandalwood, vanilla bean), mapped to lavender, labdanum, hops, benzoin, patchouli, sandalwood, vanilla. The page prints no pyramid, so notes are unlayered (D-011)."

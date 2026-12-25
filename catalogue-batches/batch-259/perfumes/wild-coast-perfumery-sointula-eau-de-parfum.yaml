@@ -1,0 +1,100 @@
+id: wild-coast-perfumery-sointula-eau-de-parfum
+house: wild-coast-perfumery
+name: "Sointula"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_sointula
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: osmanthus
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: yuzu
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: mandarin
+    display: "Green Mandarin"
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: lemon
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: neroli
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: gardenia
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: violet
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: cocoa
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: vanilla
+    display: "Vanilla Pods"
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: tonka bean
+    display: "Tonka Beans"
+    status: verified
+    sources:
+    - wcp_sointula
+  - note: cedar
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - wcp_sointula
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_sointula:
+    kind: official
+    title: "Sointula eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/sombrio-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'
+- "The house's 'plant musk accord' is a blend and is left out. Previously sold as Sombrio (the page address still says sombrio). Apricot appears in the prose but not in the Notes line, so it is not used."

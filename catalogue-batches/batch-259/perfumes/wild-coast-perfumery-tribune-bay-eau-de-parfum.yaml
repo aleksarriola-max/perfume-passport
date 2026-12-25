@@ -1,0 +1,76 @@
+id: wild-coast-perfumery-tribune-bay-eau-de-parfum
+house: wild-coast-perfumery
+name: "Tribune Bay"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_tribune_bay
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: vanilla
+    status: verified
+    sources:
+    - wcp_tribune_bay
+  - note: coconut
+    status: verified
+    sources:
+    - wcp_tribune_bay
+  - note: mandarin
+    status: verified
+    sources:
+    - wcp_tribune_bay
+  - note: palmarosa
+    display: "Palmerosa"
+    status: verified
+    sources:
+    - wcp_tribune_bay
+  - note: pineapple
+    status: verified
+    sources:
+    - wcp_tribune_bay
+  - note: cottonwood
+    display: "Cottonwood Buds"
+    status: verified
+    sources:
+    - wcp_tribune_bay
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_tribune_bay:
+    kind: official
+    title: "Tribune Bay eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/tribune-bay-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'

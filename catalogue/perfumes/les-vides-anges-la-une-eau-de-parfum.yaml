@@ -1,0 +1,67 @@
+id: les-vides-anges-la-une-eau-de-parfum
+house: les-vides-anges
+name: "la Un.e"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lva_la_une
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: labdanum
+    status: verified
+    sources:
+    - lva_la_une
+  - note: amber
+    status: verified
+    sources:
+    - lva_la_une
+  - note: ambergris
+    status: verified
+    sources:
+    - lva_la_une
+  - note: iso e super
+    status: verified
+    sources:
+    - lva_la_une
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lva_la_une:
+    kind: official
+    title: "la Un.e EDP | Parfums Les Vides Anges (videsanges.com)"
+    url: https://www.videsanges.com/products/la-1e-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed on the house's own product page and on the bottle label. Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house page (Notes line: labdanum, warm woody amber, ambergris; description prose names Iso E Super). The page prints no pyramid, so notes are unlayered (D-011). The page also mentions marine notes, which are not a named material and are left out.'

@@ -1,0 +1,79 @@
+id: black-phoenix-alchemy-lab-angora-perfume-oil
+house: black-phoenix-alchemy-lab
+name: "Angora"
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - bpal_angora
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tea
+    status: verified
+    sources:
+    - bpal_angora
+  - note: matcha
+    status: verified
+    sources:
+    - bpal_angora
+  - note: blackcurrant
+    status: verified
+    sources:
+    - bpal_angora
+  - note: sandalwood
+    status: verified
+    sources:
+    - bpal_angora
+  - note: rose
+    status: verified
+    sources:
+    - bpal_angora
+  - note: honeysuckle
+    status: verified
+    sources:
+    - bpal_angora
+  - note: musk
+    status: verified
+    sources:
+    - bpal_angora
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bpal_angora:
+    kind: official
+    title: "Angora Perfume Oil – Black Phoenix Alchemy Lab (blackphoenixalchemylab.com)"
+    url: https://blackphoenixalchemylab.com/products/angora
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume Oil) is printed in the house's own product title and on the 5ml format label (D-017). Launch year and perfumer are not stated on the page, so they are not_verified."
+- "Notes are those named in the house description (Earl Grey tea, matcha, blackcurrant bud, white sandalwood, pink rose petals, honeysuckle, white musk). The page prints no pyramid, so notes are unlayered (D-011)."

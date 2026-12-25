@@ -1,0 +1,79 @@
+id: black-phoenix-alchemy-lab-a-rovin-perfume-oil
+house: black-phoenix-alchemy-lab
+name: "A-Rovin'"
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - bpal_a_rovin
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - bpal_a_rovin
+  - note: jasmine
+    status: verified
+    sources:
+    - bpal_a_rovin
+  - note: tobacco
+    status: verified
+    sources:
+    - bpal_a_rovin
+  - note: sandalwood
+    status: verified
+    sources:
+    - bpal_a_rovin
+  - note: honey
+    status: verified
+    sources:
+    - bpal_a_rovin
+  - note: carnation
+    status: verified
+    sources:
+    - bpal_a_rovin
+  - note: leather
+    status: verified
+    sources:
+    - bpal_a_rovin
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bpal_a_rovin:
+    kind: official
+    title: "A-Rovin' Perfume Oil – Black Phoenix Alchemy Lab (blackphoenixalchemylab.com)"
+    url: https://blackphoenixalchemylab.com/products/a-rovin
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume Oil) is printed in the house's own product title and on the 5ml format label (D-017). Launch year and perfumer are not stated on the page, so they are not_verified."
+- "Notes are those named in the house description (red musk, jasmine, tobacco leaf, red sandalwood, golden honey, carnations, leather) mapped to musk, jasmine, tobacco, sandalwood, honey, carnation, leather. 'Hay sugar' is also named but has no matching note id, so it is left out. The page prints no pyramid, so notes are unlayered (D-011)."

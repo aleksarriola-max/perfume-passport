@@ -1,0 +1,111 @@
+id: wild-coast-perfumery-lunenburg-eau-de-parfum
+house: wild-coast-perfumery
+name: "Lunenburg"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_lunenburg
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: apple
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: laurel leaf
+    display: "Bay Laurel"
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: petitgrain
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: clove
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: bergamot
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: orange
+    display: "Sweet Orange"
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: allspice
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: cocoa
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: vanilla
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: ginger
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: ambrette
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: rose
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: tonka bean
+    status: verified
+    sources:
+    - wcp_lunenburg
+  - note: coffee
+    display: "Coffee Beans"
+    status: verified
+    sources:
+    - wcp_lunenburg
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_lunenburg:
+    kind: official
+    title: "Lunenburg eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/lunenburg
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'
+- "The house's 'spiced apple and rum accord' and 'bay rum notes' are blends and are left out; apple is taken from the page's text about freshly harvested apples. The product was sold out when read; the page is still live."

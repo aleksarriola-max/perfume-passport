@@ -1,0 +1,92 @@
+id: memo-paris-shams-oud-edp
+house: memo-paris
+name: Shams Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Pepper CO2 Extract
+    status: verified
+    sources:
+    - mp
+  - note: ginger
+    display: Ginger Essence
+    status: verified
+    sources:
+    - mp
+  heart:
+  - note: cypriol
+    display: Cypriol Essence
+    status: verified
+    sources:
+    - mp
+  - note: cashmeran
+    status: verified
+    sources:
+    - mp
+  base:
+  - note: styrax
+    display: Styrax Resinoid
+    status: verified
+    sources:
+    - mp
+  - note: peru balsam
+    display: Peru Balsam Essence
+    status: verified
+    sources:
+    - mp
+  - note: vetiver
+    display: Vetiver Essence
+    status: verified
+    sources:
+    - mp
+  - note: oud
+    status: verified
+    sources:
+    - mp
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mp:
+    kind: official
+    title: Shams Oud Sample 1.5ml — Memo Paris (official site)
+    url: https://us.memoparis.com/products/shams-oud-sample
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page prints 'Eau de Parfum' in its heading and labels an olfactive pyramid (Top, Heart, Base) under Notes. Only the
+  sample page was read; the full-size bottle is not listed as available.
+- Perfumer and launch year not stated on the page; not verified. Prices and marketing text not copied.

@@ -1,0 +1,67 @@
+id: les-vides-anges-obscur-eau-de-parfum
+house: les-vides-anges
+name: "Obscur"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - lva_obscur
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - lva_obscur
+  - note: pineapple
+    status: verified
+    sources:
+    - lva_obscur
+  - note: musk
+    status: verified
+    sources:
+    - lva_obscur
+  - note: karmawood
+    status: verified
+    sources:
+    - lva_obscur
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  lva_obscur:
+    kind: official
+    title: "Obscur EDP | Parfums Les Vides Anges (videsanges.com)"
+    url: https://www.videsanges.com/products/obscur-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Eau de Parfum) is printed on the house's own product page and on the bottle label. Launch year and perfumer are not stated on the page, so they are not_verified."
+- 'Notes are those named in the house page Notes line (jasmine sambac, dried pineapple flowers, animalic musk, karmawood). The page prints no pyramid, so notes are unlayered (D-011). Pineapple flowers is stored as pineapple.'
