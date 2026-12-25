@@ -2,7 +2,7 @@
 // shape, glass, juice, cap and label colours, observed on the house's own page), it is drawn from that.
 // Otherwise a generic silhouette by concentration, tinted by the main accords.
 // Either way it's our own drawing: the house name in our type, no logos or brand artwork.
-import { useId } from "react";
+import { useId, type ReactElement } from "react";
 import { tint } from "../lib/tints";
 import type { BottleLook } from "../data/types";
 
@@ -11,6 +11,7 @@ const BASE = 188; // bottom of the bottle
 
 interface Props {
   house: string;
+  name?: string;
   concentration: string;
   accords: { accord: string }[];
   look?: BottleLook | null;
@@ -137,57 +138,154 @@ const luminance = (hex: string) => {
   return 0.2126 * r! + 0.7152 * g! + 0.0722 * b!;
 };
 
-function DescribedBottle({ look, house, id }: { look: BottleLook; house: string; id: string }) {
+// Fit a perfume name onto a label: wrap greedily, shrink the type until it fits.
+function fitLines(text: string, maxW: number, maxLines: number, maxFont: number, minFont: number) {
+  const words = text.split(/\s+/).filter(Boolean);
+  for (let size = maxFont; size >= minFont - 0.01; size -= 0.4) {
+    const cw = size * 0.56;
+    const cap = Math.max(3, Math.floor(maxW / cw));
+    const lines: string[] = [];
+    let cur = "";
+    let ok = true;
+    for (const w of words) {
+      if (w.length > cap) { ok = false; break; }
+      if (!cur) cur = w;
+      else if ((cur + " " + w).length <= cap) cur += " " + w;
+      else { lines.push(cur); cur = w; }
+    }
+    if (cur) lines.push(cur);
+    if (ok && lines.length <= maxLines) return { lines, size };
+  }
+  const size = minFont;
+  const cap = Math.max(3, Math.floor(maxW / (size * 0.56)));
+  const lines: string[] = [];
+  let cur = "";
+  for (const w of words) {
+    if (!cur) cur = w;
+    else if ((cur + " " + w).length <= cap) cur += " " + w;
+    else { lines.push(cur); cur = w; }
+  }
+  if (cur) lines.push(cur);
+  const kept = lines.slice(0, maxLines).map((l) => (l.length > cap ? l.slice(0, cap - 1) + "…" : l));
+  return { lines: kept, size };
+}
+
+const shade = (hex: string, amt: number) => {
+  const n = parseInt(hex.slice(1), 16);
+  const f = (v: number) => Math.max(0, Math.min(255, Math.round(amt >= 0 ? v + (255 - v) * amt : v * (1 + amt))));
+  const r = f((n >> 16) & 255), g = f((n >> 8) & 255), b = f(n & 255);
+  return `#${((1 << 24) | (r << 16) | (g << 8) | b).toString(16).slice(1)}`;
+};
+
+function DescribedBottle({ look, house, name, id }: { look: BottleLook; house: string; name?: string; id: string }) {
   const body = bodyPath(look);
   const cap = capPath(look, body.top, body.w);
   const label = look.label_colour ?? "#f3ecdd";
-  const short = house.length > 14 ? house.split(" ").map((w) => w[0]).join("") : house;
-  const juiceTop = body.top + body.h * 0.12;
-  const lw = look.label_size === "large" ? body.w * 0.62 : body.w * 0.46;
-  const lh = look.label_size === "large" ? body.h * 0.34 : body.h * 0.18;
-  const ly = body.top + body.h * (look.label_size === "large" ? 0.38 : 0.45);
+  const shortHouse = house.length > 18 ? house.split(" ").map((w) => w[0]).join("") : house;
+  const juiceTop = body.top + body.h * 0.14;
+  const large = look.label_size === "large";
+  const lw = large ? body.w * 0.7 : body.w * 0.54;
+  const lh = large ? body.h * 0.42 : body.h * 0.26;
+  const ly = body.top + body.h * (large ? 0.3 : 0.4);
+  const lx = (W - lw) / 2;
   const onLabel = luminance(label) > 0.5 ? "#1c2340" : "#f3ecdd";
-  const onGlass = luminance(look.opaque ? look.glass : (look.juice ?? look.glass)) > 0.5 ? "#1c2340" : "#f3ecdd";
+  const surface = look.opaque ? look.glass : (look.juice ?? look.glass);
+  const onGlass = luminance(surface) > 0.5 ? "#1c2340" : "#f3ecdd";
+  const showName = (name ?? "").trim();
+  const glassBase = shade(look.glass, look.opaque ? 0 : -0.12);
+  const capLight = shade(look.cap_colour, 0.35);
+  const capDark = shade(look.cap_colour, -0.35);
+  const juice = look.juice;
+
+  // Text blocks, by label kind
+  let text: ReactElement | null = null;
+  if (look.label === "plate") {
+    const hs = 4.4;
+    const f = fitLines(showName, lw - 6, 3, 8.6, 4.4);
+    const blockH = hs + 3 + f.lines.length * (f.size * 1.18);
+    let y = ly + (lh - blockH) / 2 + hs;
+    text = (
+      <g fill={onLabel} fontFamily="var(--font-display)" textAnchor="middle">
+        <text x={W / 2} y={y} fontSize={hs} opacity="0.75" letterSpacing="0.3">{shortHouse}</text>
+        {f.lines.map((l, i) => {
+          const yy = (y += i === 0 ? 3 + f.size : f.size * 1.18);
+          return <text key={i} x={W / 2} y={yy} fontSize={f.size}>{l}</text>;
+        })}
+      </g>
+    );
+  } else if (look.label === "band") {
+    const f = fitLines(showName, body.w - 10, 2, 8, 4.6);
+    const bh = 6 + f.lines.length * (f.size * 1.2) + 6;
+    text = (
+      <g fontFamily="var(--font-display)" textAnchor="middle">
+        <rect x={body.x} y={ly} width={body.w} height={bh} fill={label} clipPath={`url(#body-${id})`} />
+        <text x={W / 2} y={ly + 5} fontSize="3.8" fill={onLabel} opacity="0.75">{shortHouse}</text>
+        {f.lines.map((l, i) => (
+          <text key={i} x={W / 2} y={ly + 5 + (i + 1) * f.size * 1.2} fontSize={f.size} fill={onLabel}>{l}</text>
+        ))}
+      </g>
+    );
+  } else if (look.label === "printed") {
+    const f = fitLines(showName, body.w - 14, 3, 8.6, 4.6);
+    const y0 = ly + 4;
+    text = (
+      <g fontFamily="var(--font-display)" textAnchor="middle" fill={onGlass}>
+        <text x={W / 2} y={y0} fontSize="4" opacity="0.8">{shortHouse}</text>
+        {f.lines.map((l, i) => (
+          <text key={i} x={W / 2} y={y0 + 3 + (i + 1) * f.size * 1.18} fontSize={f.size}>{l}</text>
+        ))}
+      </g>
+    );
+  }
+
   return (
     <>
       <defs>
         <clipPath id={`body-${id}`}><path d={body.d} /></clipPath>
-        <linearGradient id={`shine-${id}`} x1="0" x2="1">
-          <stop offset="0" stopColor="#fff" stopOpacity="0.5" />
-          <stop offset="0.3" stopColor="#fff" stopOpacity="0" />
-          <stop offset="0.85" stopColor="#000" stopOpacity="0" />
-          <stop offset="1" stopColor="#000" stopOpacity="0.18" />
+        <linearGradient id={`light-${id}`} x1="0" x2="1">
+          <stop offset="0" stopColor="#000" stopOpacity="0.16" />
+          <stop offset="0.12" stopColor="#fff" stopOpacity="0.42" />
+          <stop offset="0.2" stopColor="#fff" stopOpacity="0.05" />
+          <stop offset="0.72" stopColor="#fff" stopOpacity="0" />
+          <stop offset="0.86" stopColor="#fff" stopOpacity="0.18" />
+          <stop offset="1" stopColor="#000" stopOpacity="0.28" />
+        </linearGradient>
+        <linearGradient id={`juice-${id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={juice ? shade(juice, 0.12) : "#fff"} />
+          <stop offset="1" stopColor={juice ? shade(juice, -0.18) : "#fff"} />
+        </linearGradient>
+        <linearGradient id={`cap-${id}`} x1="0" x2="1">
+          <stop offset="0" stopColor={capDark} stopOpacity="0.55" />
+          <stop offset="0.22" stopColor={capLight} stopOpacity="0.75" />
+          <stop offset="0.5" stopColor={look.cap_colour} stopOpacity="0" />
+          <stop offset="1" stopColor={capDark} stopOpacity="0.6" />
         </linearGradient>
       </defs>
-      <ellipse cx={W / 2} cy={BASE + 3} rx={body.w / 2 + 6} ry="4" fill="#1c2340" opacity="0.12" />
+      <ellipse cx={W / 2} cy={BASE + 3} rx={body.w / 2 + 6} ry="4" fill="#1c2340" opacity="0.14" />
       <path d={cap.neck} fill={look.accent ?? "#c9bc9b"} />
+      <path d={cap.neck} fill="#000" opacity="0.18" />
       <g clipPath={`url(#body-${id})`}>
         <path d={body.d} fill={look.glass} />
-        {!look.opaque && look.juice && (
-          <rect x={body.x} y={juiceTop} width={body.w} height={BASE - juiceTop} fill={look.juice} opacity="0.88" />
+        {!look.opaque && juice && (
+          <>
+            <rect x={body.x} y={juiceTop} width={body.w} height={BASE - juiceTop} fill={`url(#juice-${id})`} opacity="0.92" />
+            <rect x={body.x} y={juiceTop} width={body.w} height="1.6" fill="#fff" opacity="0.55" />
+          </>
         )}
-        {look.label === "band" && <rect x={body.x} y={ly} width={body.w} height={14} fill={label} />}
-        <path d={body.d} fill={`url(#shine-${id})`} />
+        {!look.opaque && <rect x={body.x} y={BASE - 9} width={body.w} height="9" fill={glassBase} opacity="0.35" />}
+        {!look.opaque && <rect x={body.x} y={BASE - 9} width={body.w} height="1" fill="#fff" opacity="0.5" />}
+        <path d={body.d} fill={`url(#light-${id})`} />
+        <rect x={body.x + body.w * 0.78} y={body.top + 8} width="1.6" height={body.h * 0.55} rx="0.8" fill="#fff" opacity="0.28" />
       </g>
-      <path d={body.d} fill="none" stroke="#1c2340" strokeOpacity="0.4" />
-      <path d={cap.d} fill={look.cap_colour} stroke="#1c2340" strokeOpacity="0.3" />
+      {look.label === "plate" && (
+        <rect x={lx} y={ly} width={lw} height={lh} fill={label} stroke="#1c2340" strokeOpacity="0.28" strokeWidth="0.6" />
+      )}
+      {text}
+      <path d={body.d} fill="none" stroke="#1c2340" strokeOpacity="0.42" />
+      <path d={cap.d} fill={look.cap_colour} stroke="#1c2340" strokeOpacity="0.32" />
+      <path d={cap.d} fill={`url(#cap-${id})`} />
       {look.accent && look.cap !== "sphere" && look.cap !== "sculpted" && (
         <path d={cap.neck} fill="none" stroke={look.accent} strokeWidth="2" />
-      )}
-      {look.label === "plate" && (
-        <rect x={(W - lw) / 2} y={ly} width={lw} height={lh} fill={label} stroke="#1c2340" strokeOpacity="0.25" strokeWidth="0.6" />
-      )}
-      {look.label !== "none" && (
-        <text
-          x={W / 2}
-          y={look.label === "band" ? ly + 10 : look.label === "plate" ? ly + lh / 2 + 3.5 : ly + 4}
-          textAnchor="middle"
-          fontFamily="var(--font-display)"
-          fontSize={short.length > 9 ? 7 : 9}
-          fill={look.label === "printed" ? onGlass : onLabel}
-        >
-          {short}
-        </text>
       )}
     </>
   );
@@ -250,12 +348,12 @@ function GenericBottle({ house, concentration, accords, id }: { house: string; c
   );
 }
 
-export function Bottle({ house, concentration, accords, look, className, title }: Props) {
+export function Bottle({ house, name, concentration, accords, look, className, title }: Props) {
   const id = useId().replace(/:/g, "");
   const label = title ?? (look ? `Drawing of the ${concentration} bottle by ${house}` : `Illustration of a ${concentration} bottle by ${house}`);
   return (
     <svg viewBox="0 0 120 200" className={className} {...(title === "" ? { "aria-hidden": true } : { role: "img", "aria-label": label })}>
-      {look ? <DescribedBottle look={look} house={house} id={id} /> : <GenericBottle house={house} concentration={concentration} accords={accords} id={id} />}
+      {look ? <DescribedBottle look={look} house={house} name={name} id={id} /> : <GenericBottle house={house} concentration={concentration} accords={accords} id={id} />}
     </svg>
   );
 }

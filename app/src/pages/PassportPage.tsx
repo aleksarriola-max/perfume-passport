@@ -91,7 +91,7 @@ export function PassportPage() {
           <div className="relative border-b border-rule p-6 pt-14 sm:pt-6 md:p-9 lg:border-b-0 lg:border-r">
             <div className="lg:sticky lg:top-6">
             <div className="grid gap-6 sm:grid-cols-[minmax(0,10rem)_1fr] sm:items-end">
-              <Bottle look={p.bottle} house={p.house.name} concentration={p.concentration} accords={p.accords} className="mx-auto h-60 w-36 sm:mx-0" />
+              <Bottle look={p.bottle} house={p.house.name} name={p.name} concentration={p.concentration} accords={p.accords} className="mx-auto h-60 w-36 sm:mx-0" />
               <div>
                 <p className="field-label text-sm">{p.house.name}</p>
                 <h1 className="display mt-1 text-4xl leading-[1.02] text-ink md:text-5xl">{p.name}</h1>
