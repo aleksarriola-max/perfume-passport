@@ -109,3 +109,14 @@ review_notes:
 - "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
 - 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'
 - "The house's 'spiced apple and rum accord' and 'bay rum notes' are blends and are left out; apple is taken from the page's text about freshly harvested apples. The product was sold out when read; the page is still live."
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0f0"
+  juice: "#d9bf5a"
+  cap: "block"
+  cap_colour: "#7a4a32"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#6e2024"
+  source: "wcp_lunenburg"
