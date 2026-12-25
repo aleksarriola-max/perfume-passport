@@ -1,0 +1,94 @@
+id: fulton-and-roark-lovers-lane-extrait-de-parfum
+house: fulton-and-roark
+name: Lovers Lane
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_lovers_lane
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: plum
+    display: Black Plum
+    status: verified
+    sources:
+    - fr_lovers_lane
+  - note: coconut
+    display: Coconut Milk
+    status: verified
+    sources:
+    - fr_lovers_lane
+  - note: pink pepper
+    display: Madagascan Pink Pepper
+    status: verified
+    sources:
+    - fr_lovers_lane
+  heart:
+  - note: rose
+    display: Turkish Rose
+    status: verified
+    sources:
+    - fr_lovers_lane
+  - note: peony
+    status: verified
+    sources:
+    - fr_lovers_lane
+  - note: brown sugar
+    status: verified
+    sources:
+    - fr_lovers_lane
+  base:
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - fr_lovers_lane
+  - note: sandalwood
+    status: verified
+    sources:
+    - fr_lovers_lane
+  - note: tonka bean
+    status: verified
+    sources:
+    - fr_lovers_lane
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_lovers_lane:
+    kind: official
+    title: Lovers Lane Extrait de Parfum - Fulton & Roark (fultonandroark.com)
+    url: https://fultonandroark.com/products/lovers-lane-extrait
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are
+  not stated on the page, so they are not_verified.

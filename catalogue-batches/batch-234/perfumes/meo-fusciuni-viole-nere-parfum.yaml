@@ -1,0 +1,75 @@
+id: meo-fusciuni-viole-nere-parfum
+house: meo-fusciuni
+name: "Viole Nere"
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - mf_viole_nere
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "violet"
+    status: verified
+    sources:
+    - mf_viole_nere
+  - note: "cassis"
+    status: verified
+    sources:
+    - mf_viole_nere
+  - note: "vetiver"
+    display: "Vetiver accord"
+    status: verified
+    sources:
+    - mf_viole_nere
+  - note: "patchouli"
+    status: verified
+    sources:
+    - mf_viole_nere
+  - note: "incense"
+    status: verified
+    sources:
+    - mf_viole_nere
+  - note: "iris"
+    status: verified
+    sources:
+    - mf_viole_nere
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mf_viole_nere:
+    kind: official
+    title: "Viole Nere Parfum - Meo Fusciuni (meofusciuni.com)"
+    url: https://www.meofusciuni.com/en/product/viole-nere-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified."

@@ -88,3 +88,14 @@ review_notes:
 - 'Launch year and perfumer not verified: not given in the page text read.'
 - 'Left out of the notes (not a single usable material, or a duplicate of a note already in the same layer): Crema Catalana
   Accord (no single material named).'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#0c0c0e"
+  opaque: true
+  cap: "block"
+  cap_colour: "#1c1713"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c9a44c"
+  source: "h"

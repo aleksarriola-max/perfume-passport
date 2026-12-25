@@ -1,0 +1,105 @@
+id: d-s-durga-d-s-edp
+house: d-s-durga
+name: D.S.
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: frangipani
+    status: verified
+    sources:
+    - h
+  - note: gardenia
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: lotus
+    display: Yellow Lotus
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - h
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Musc Ambrette
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: D.S. - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/d-s
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- Agarwood is mapped to the oud note.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#e8dc98"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e2c8a8"
+  source: "h"

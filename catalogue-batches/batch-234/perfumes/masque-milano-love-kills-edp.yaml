@@ -1,0 +1,87 @@
+id: masque-milano-love-kills-edp
+house: masque-milano
+name: "Love Kills"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_love_kills
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Caroline Dumur"
+  status: verified
+  sources:
+  - mm_love_kills
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "rose"
+    display: "Rose oil and absolute Turkish"
+    status: verified
+    sources:
+    - mm_love_kills
+  - note: "geranium"
+    display: "Geranium oil Egypt"
+    status: verified
+    sources:
+    - mm_love_kills
+  - note: "ambrette"
+    display: "Ambrette Absolute"
+    status: verified
+    sources:
+    - mm_love_kills
+  - note: "rose oxide"
+    status: verified
+    sources:
+    - mm_love_kills
+  - note: "patchouli"
+    display: "Patchouli Oil"
+    status: verified
+    sources:
+    - mm_love_kills
+  - note: "cedar"
+    display: "Cedarwood oil"
+    status: verified
+    sources:
+    - mm_love_kills
+  - note: "musk"
+    display: "animalic musks"
+    status: verified
+    sources:
+    - mm_love_kills
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_love_kills:
+    kind: official
+    title: "Love Kills Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/love-kills/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page splits the formula into two halves (Love... and ...Kills), not top, heart and base, so notes are stored unlayered (D-011). Ambrarome is not recorded."

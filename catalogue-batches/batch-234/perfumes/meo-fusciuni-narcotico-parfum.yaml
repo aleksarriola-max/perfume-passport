@@ -1,0 +1,87 @@
+id: meo-fusciuni-narcotico-parfum
+house: meo-fusciuni
+name: "Narcotico"
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - mf_narcotico
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "incense"
+    status: verified
+    sources:
+    - mf_narcotico
+  - note: "thyme"
+    status: verified
+    sources:
+    - mf_narcotico
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - mf_narcotico
+  - note: "benzoin"
+    status: verified
+    sources:
+    - mf_narcotico
+  - note: "patchouli"
+    status: verified
+    sources:
+    - mf_narcotico
+  - note: "oud"
+    status: verified
+    sources:
+    - mf_narcotico
+  - note: "guaiac wood"
+    display: "Guaiac Wood"
+    status: verified
+    sources:
+    - mf_narcotico
+  - note: "vetiver"
+    status: verified
+    sources:
+    - mf_narcotico
+  - note: "labdanum"
+    status: verified
+    sources:
+    - mf_narcotico
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mf_narcotico:
+    kind: official
+    title: "Narcotico Parfum - Meo Fusciuni (meofusciuni.com)"
+    url: https://www.meofusciuni.com/en/product/narcotico-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified. The floral accord is not recorded."

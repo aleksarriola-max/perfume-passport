@@ -1,6 +1,6 @@
-id: santa-maria-novella-ambra-edp
-house: santa-maria-novella
-name: Ambra
+id: atelier-rebul-nuits-en-rose-edp
+house: atelier-rebul
+name: Nuits en Rose
 live: true
 concentration:
   value: Eau de Parfum
@@ -14,30 +14,27 @@ perfumer:
 notes:
   basis: published
   top:
-  - note: bergamot
+  - note: rose
     status: verified
     sources:
     - h
   heart:
-  - note: amber
-    status: verified
-    sources:
-    - h
-  - note: myrrh
+  - note: tonka bean
     status: verified
     sources:
     - h
   base:
-  - note: patchouli
+  - note: oud
+    display: Agarwood
     status: verified
     sources:
     - h
-  - note: sandalwood
+  - note: musk
     status: verified
     sources:
     - h
 family:
-  value: Amber
+  value: Floral
   status: editorial
 seasons:
   value:
@@ -51,9 +48,8 @@ occasions:
   status: editorial
 tags:
   value:
-  - warm
-  - cosy
-  - elegant
+  - dark
+  - bold
   status: editorial
 longevity:
   status: not_reported
@@ -64,10 +60,12 @@ image:
 sources:
   h:
     kind: official
-    title: Ambra - Santa Maria Novella (official site)
-    url: https://us.smnovella.com/products/edpambra
-    accessed: '2026-12-24'
+    title: "Nuits en Rose Women's Perfume 100 ml | Atelier Rebul"
+    url: https://atelierrebul.be/en/products/nuits-en-rose-damesparfum-100ml
+    accessed: '2026-12-25'
 review_notes:
 - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
-- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
-  the house page lists Top, Heart and Base notes under ''The notes''.'
+- The page prints "EAU DE PARFUM" and labels Top, Heart and Base notes; the title uses the generic words "Perfume" and the page's intro text agrees with the labelled notes.
+- Launch year and perfumer not given on the page.
+- Read on the brand's Belgian webshop atelierrebul.be (titled "Official Webshop").
+- Agarwood stored as oud (display kept). Exactly 4 notes, the ship minimum.

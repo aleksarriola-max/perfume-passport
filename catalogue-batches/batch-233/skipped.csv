@@ -1,0 +1,8 @@
+id,reason
+gallivant,"gallivant.co: robots.txt allows crawling but points to /llms.txt, which carries Disallow-Training: / (AI training reservation); skipped, no product pages read"
+ineke,"ineke.com: robots.txt names ClaudeBot and anthropic-ai among blocked agents; skipped, no pages read"
+pinrose,"pinrose.com: robots.txt allows crawling; product page read (Merry Maker) shows 3 unlayered notes only (nectarine, violet, tonka bean) so it cannot reach 4 verified notes; house not added"
+joya-studio,"joyastudio.com: robots.txt and home page did not load (blank); not read"
+olympic-orchids,"olympicorchids.com: an orchid plant shop, not a perfume house; not used"
+fulton-and-roark-other-extraits,"Not attempted within this batch's budget: Ghost Trees, Hwy 190, Cloudland, Kiawah, Ramble, Sterling, 226 Club, Devil's Garden, Perpetua, Mahana, Blue Ridge, Palmetto, Lost Man, Matia, Thousand Palms, The Window, Narada Extrait de Parfum pages (same page layout)"
+fulton-and-roark-solid-fragrance,"Solid Fragrance, Formula 5 Oil, deodorant, soap, ensembles and sets: not read; solid and oil formats are separate products and no page was read for them"

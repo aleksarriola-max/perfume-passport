@@ -1,0 +1,104 @@
+id: masque-milano-terralba-edp
+house: masque-milano
+name: "Terralba"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_terralba
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Delphine Thierry"
+  status: verified
+  sources:
+  - mm_terralba
+notes:
+  basis: published
+  top:
+  - note: "clary sage"
+    status: verified
+    sources:
+    - mm_terralba
+  - note: "lemon"
+    status: verified
+    sources:
+    - mm_terralba
+  - note: "tangerine"
+    display: "Green tangerine"
+    status: verified
+    sources:
+    - mm_terralba
+  heart:
+  - note: "myrtle"
+    status: verified
+    sources:
+    - mm_terralba
+  - note: "thyme"
+    status: verified
+    sources:
+    - mm_terralba
+  - note: "curry leaf"
+    display: "Curry leaves"
+    status: verified
+    sources:
+    - mm_terralba
+  - note: "immortelle"
+    display: "Everlasting flower"
+    status: verified
+    sources:
+    - mm_terralba
+  base:
+  - note: "lentiscus"
+    display: "Lentisc"
+    status: verified
+    sources:
+    - mm_terralba
+  - note: "juniper"
+    status: verified
+    sources:
+    - mm_terralba
+  - note: "cypress"
+    status: verified
+    sources:
+    - mm_terralba
+  - note: "cedar"
+    display: "Cedar wood"
+    status: verified
+    sources:
+    - mm_terralba
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_terralba:
+    kind: official
+    title: "Terralba Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/terralba/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Eau de Parfum comes from the product page title ("Buy ... an Eau de Parfum"); the top, heart and base notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note.
+- "Page carries no sizes beyond 35 ml and 100 ml; not recorded."

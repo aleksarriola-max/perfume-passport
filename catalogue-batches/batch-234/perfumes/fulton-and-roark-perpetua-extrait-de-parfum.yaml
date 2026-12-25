@@ -1,0 +1,77 @@
+id: fulton-and-roark-perpetua-extrait-de-parfum
+house: fulton-and-roark
+name: "Perpetua"
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_perpetua
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "neroli"
+    status: verified
+    sources:
+    - fr_perpetua
+  - note: "lemon"
+    status: verified
+    sources:
+    - fr_perpetua
+  heart:
+  - note: "amber"
+    status: verified
+    sources:
+    - fr_perpetua
+  - note: "jasmine"
+    status: verified
+    sources:
+    - fr_perpetua
+  base:
+  - note: "coumarin"
+    status: verified
+    sources:
+    - fr_perpetua
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - fr_perpetua
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_perpetua:
+    kind: official
+    title: "Perpetua Extrait de Parfum - Fulton & Roark (fultonandroark.com)"
+    url: https://fultonandroark.com/products/perpetua-extrait-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated on the page, so they are not_verified. House wording kept as display where it differs from the catalogue note."

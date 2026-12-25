@@ -1,0 +1,94 @@
+id: masque-milano-lattesa-edp
+house: masque-milano
+name: "L'Attesa"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_lattesa
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Luca Maffei"
+  status: verified
+  sources:
+  - mm_lattesa
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Italian Bergamot"
+    status: verified
+    sources:
+    - mm_lattesa
+  - note: "neroli"
+    display: "Moroccan Neroli"
+    status: verified
+    sources:
+    - mm_lattesa
+  heart:
+  - note: "iris"
+    display: "Italian Iris abs. and iris root butters"
+    status: verified
+    sources:
+    - mm_lattesa
+  - note: "tuberose"
+    display: "Tuberose abs."
+    status: verified
+    sources:
+    - mm_lattesa
+  - note: "ylang-ylang"
+    display: "Ylang Ylang Madagascar"
+    status: verified
+    sources:
+    - mm_lattesa
+  base:
+  - note: "sandalwood"
+    display: "Sandalwood Mysore"
+    status: verified
+    sources:
+    - mm_lattesa
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - mm_lattesa
+  - note: "leather"
+    display: "Leather accord"
+    status: verified
+    sources:
+    - mm_lattesa
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_lattesa:
+    kind: official
+    title: "L'Attesa Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/lattesa/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. The champagne accord is not recorded as a note. The several iris materials are one note."

@@ -1,0 +1,90 @@
+id: fulton-and-roark-contrabando-extrait-de-parfum
+house: fulton-and-roark
+name: Contrabando
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_contrabando
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Zest
+    status: verified
+    sources:
+    - fr_contrabando
+  - note: cucumber
+    status: verified
+    sources:
+    - fr_contrabando
+  - note: ambrette
+    status: verified
+    sources:
+    - fr_contrabando
+  heart:
+  - note: galbanum
+    status: verified
+    sources:
+    - fr_contrabando
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - fr_contrabando
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_contrabando
+  - note: patchouli
+    status: verified
+    sources:
+    - fr_contrabando
+  - note: leather
+    display: Soft Leather
+    status: verified
+    sources:
+    - fr_contrabando
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_contrabando:
+    kind: official
+    title: Contrabando Extrait de Parfum - Fulton & Roark (fultonandroark.com)
+    url: https://fultonandroark.com/products/contrabando-extrait
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are
+  not stated on the page, so they are not_verified.
+- Ocotillo (heart) is a house-named desert plant note not in the vocabulary, so it is not stored.

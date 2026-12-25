@@ -1,0 +1,111 @@
+id: atelier-rebul-tugra-edp
+house: atelier-rebul
+name: Tugra
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: grapefruit
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: cypress
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    display: Bulgarian rose
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: nutmeg
+    status: verified
+    sources:
+    - h
+  base:
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: leather
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Tugra Men's Perfume 100ml | Atelier Rebul Webshop
+    url: https://atelierrebul.be/en/products/tugra-herenparfum-100ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page prints "EAU DE PARFUM" and labels Top, Heart and Base notes; the title uses the generic words "Men's Perfume".
+- Agarwood stored as oud (display kept).
+- Launch year and perfumer not given on the page.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f0f0ee"
+  juice: "#e6d8b0"
+  cap: "block"
+  cap_colour: "#1a1a1c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#0e0e10"
+  source: "h"

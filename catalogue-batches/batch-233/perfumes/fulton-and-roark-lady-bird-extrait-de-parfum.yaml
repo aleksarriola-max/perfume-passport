@@ -1,0 +1,89 @@
+id: fulton-and-roark-lady-bird-extrait-de-parfum
+house: fulton-and-roark
+name: Lady Bird
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_lady_bird
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: raspberry
+    display: Fresh Raspberry
+    status: verified
+    sources:
+    - fr_lady_bird
+  - note: pink pepper
+    display: Pink Peppercorn
+    status: verified
+    sources:
+    - fr_lady_bird
+  heart:
+  - note: bluebonnet
+    status: verified
+    sources:
+    - fr_lady_bird
+  - note: freesia
+    status: verified
+    sources:
+    - fr_lady_bird
+  - note: rose
+    status: verified
+    sources:
+    - fr_lady_bird
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - fr_lady_bird
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - fr_lady_bird
+  - note: musk
+    status: verified
+    sources:
+    - fr_lady_bird
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_lady_bird:
+    kind: official
+    title: Lady Bird Extrait de Parfum - Fulton & Roark (fultonandroark.com)
+    url: https://fultonandroark.com/products/lady-bird-extrait
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are
+  not stated on the page, so they are not_verified.
+- Black Jack (top) is a house-named plant note not in the vocabulary, so it is not stored.

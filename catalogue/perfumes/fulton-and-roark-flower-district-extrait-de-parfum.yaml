@@ -1,0 +1,93 @@
+id: fulton-and-roark-flower-district-extrait-de-parfum
+house: fulton-and-roark
+name: Flower District
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_flower_district
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rhubarb
+    status: verified
+    sources:
+    - fr_flower_district
+  - note: grapefruit
+    display: Ruby Grapefruit
+    status: verified
+    sources:
+    - fr_flower_district
+  - note: lemon
+    display: Italian Lemon
+    status: verified
+    sources:
+    - fr_flower_district
+  heart:
+  - note: tomato leaf
+    status: verified
+    sources:
+    - fr_flower_district
+  - note: rose
+    status: verified
+    sources:
+    - fr_flower_district
+  - note: violet leaf
+    display: Violet Leaves
+    status: verified
+    sources:
+    - fr_flower_district
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - fr_flower_district
+  - note: amber
+    display: Amber Resins
+    status: verified
+    sources:
+    - fr_flower_district
+  - note: birch
+    status: verified
+    sources:
+    - fr_flower_district
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_flower_district:
+    kind: official
+    title: Flower District Extrait de Parfum - Fulton & Roark (fultonandroark.com)
+    url: https://fultonandroark.com/products/flower-district-extrait
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are
+  not stated on the page, so they are not_verified.

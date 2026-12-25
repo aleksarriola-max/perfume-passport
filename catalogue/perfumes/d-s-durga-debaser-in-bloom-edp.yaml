@@ -1,0 +1,95 @@
+id: d-s-durga-debaser-in-bloom-edp
+house: d-s-durga
+name: Debaser In Bloom
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: white currant
+    status: verified
+    sources:
+    - h
+  - note: rosemary
+    display: Rosemary Flower
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: fig
+    status: verified
+    sources:
+    - h
+  - note: gardenia
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: coconut
+    display: Coconut Husk
+    status: verified
+    sources:
+    - h
+  - note: raspberry leaf
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - playful
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Debaser In Bloom - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/debaser-in-bloom
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- 'Left out: Tapes and Cream (accord names, not materials).'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#f0ece4"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#4a4448"
+  source: "h"

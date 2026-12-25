@@ -1,6 +1,6 @@
-id: santa-maria-novella-incenso-edp
-house: santa-maria-novella
-name: Incenso
+id: atelier-rebul-majeste-edp
+house: atelier-rebul
+name: Majesté
 live: true
 concentration:
   value: Eau de Parfum
@@ -14,25 +14,37 @@ perfumer:
 notes:
   basis: published
   top:
-  - note: cardamom
+  - note: ginger
     status: verified
     sources:
     - h
-  - note: pink pepper
+  - note: pear
+    status: verified
+    sources:
+    - h
+  - note: bergamot
     status: verified
     sources:
     - h
   heart:
-  - note: incense
+  - note: orange blossom
     status: verified
     sources:
     - h
-  - note: cypriol
+  - note: jasmine
     status: verified
     sources:
     - h
   base:
-  - note: vetiver
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: amber
     status: verified
     sources:
     - h
@@ -47,13 +59,12 @@ seasons:
 occasions:
   value:
   - night
-  - formal
+  - date
   status: editorial
 tags:
   value:
-  - dark
-  - smoky
   - warm
+  - elegant
   status: editorial
 longevity:
   status: not_reported
@@ -64,10 +75,11 @@ image:
 sources:
   h:
     kind: official
-    title: Incenso - Santa Maria Novella (official site)
-    url: https://us.smnovella.com/products/edpincenso
-    accessed: '2026-12-24'
+    title: "Majesté men's perfume 100 ml | Atelier Rebul"
+    url: https://atelierrebul.be/en/products/majeste-herenparfum-100-ml
+    accessed: '2026-12-25'
 review_notes:
 - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
-- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
-  the house page lists Top, Heart and Base notes under ''The notes''.'
+- The page prints "EAU DE PARFUM" and labels Top, Heart and Base notes; the title uses the generic words "Perfume" and the page's intro text agrees with the labelled notes.
+- Launch year and perfumer not given on the page.
+- Read on the brand's Belgian webshop atelierrebul.be (titled "Official Webshop").

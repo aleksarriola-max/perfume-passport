@@ -1,0 +1,98 @@
+id: abel-cobalt-amber-edp
+house: abel
+name: Cobalt Amber
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - abel_cobalt_amber
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - abel_cobalt_amber
+  - note: juniper
+    display: Juniper berry
+    status: verified
+    sources:
+    - abel_cobalt_amber
+  heart:
+  - note: cocoa
+    display: Cacao
+    status: verified
+    sources:
+    - abel_cobalt_amber
+  - note: peru balsam
+    status: verified
+    sources:
+    - abel_cobalt_amber
+  - note: sandalwood
+    status: verified
+    sources:
+    - abel_cobalt_amber
+  base:
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - abel_cobalt_amber
+  - note: amber
+    status: verified
+    sources:
+    - abel_cobalt_amber
+  - note: leather
+    status: verified
+    sources:
+    - abel_cobalt_amber
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  abel_cobalt_amber:
+    kind: official
+    title: Cobalt Amber Eau de Parfum - Abel (abelfragrance.com)
+    url: https://abelfragrance.com/products/cobalt-amber
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum in the page title and header) and the top, heart and base notes come from the house's own product page, which labels the three layers. The page sells 6 mL and 50 mL of the
+  same perfume; sizes are not recorded. Launch year and perfumer are not stated on the page, so they are not_verified.
+bottle:
+  body: "pyramid"
+  shoulders: "square"
+  glass: "#eeeae2"
+  juice: "#ece0b4"
+  cap: "cylinder"
+  cap_colour: "#f1eee2"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#2a2a28"
+  source: "abel_cobalt_amber"

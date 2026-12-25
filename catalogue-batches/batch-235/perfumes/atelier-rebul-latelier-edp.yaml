@@ -1,0 +1,99 @@
+id: atelier-rebul-latelier-edp
+house: atelier-rebul
+name: "L'Atelier"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pineapple
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: ylang-ylang
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: tuberose
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  base:
+  - note: rosewood
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "L'atelier Men's Perfume 100 ml | Atelier Rebul"
+    url: https://atelierrebul.be/en/products/latelier-herenparfum-100ml
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page prints "EAU DE PARFUM" and labels Top, Heart and Base notes; the title uses the generic words "Perfume" and the page's intro text agrees with the labelled notes.
+- Launch year and perfumer not given on the page.
+- Read on the brand's Belgian webshop atelierrebul.be (titled "Official Webshop").
+- The house writes the name as l'Atelier (Collection Atelier).

@@ -1,0 +1,88 @@
+id: masque-milano-lost-alice-edp
+house: masque-milano
+name: "Lost Alice"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_lost_alice
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Mackenzie Reilly"
+  status: verified
+  sources:
+  - mm_lost_alice
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - mm_lost_alice
+  - note: "ambrette"
+    display: "Ambrette Seed"
+    status: verified
+    sources:
+    - mm_lost_alice
+  - note: "clary sage"
+    status: verified
+    sources:
+    - mm_lost_alice
+  - note: "black pepper"
+    display: "Black Pepper"
+    status: verified
+    sources:
+    - mm_lost_alice
+  heart:
+  - note: "iris"
+    display: "Orris Concrete"
+    status: verified
+    sources:
+    - mm_lost_alice
+  - note: "rose"
+    display: "White Roses"
+    status: verified
+    sources:
+    - mm_lost_alice
+  base:
+  - note: "sandalwood"
+    display: "Sandalwood India"
+    status: verified
+    sources:
+    - mm_lost_alice
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_lost_alice:
+    kind: official
+    title: "Lost Alice Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/lost-alice/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and bottom notes (smell me, drink me, eat me); bottom is taken as base. Carrot heart, English tea, broom absolute and the milk accord are not recorded."

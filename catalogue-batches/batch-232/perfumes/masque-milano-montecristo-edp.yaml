@@ -1,0 +1,105 @@
+id: masque-milano-montecristo-edp
+house: masque-milano
+name: "Montecristo"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_montecristo
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Delphine Thierry"
+  status: verified
+  sources:
+  - mm_montecristo
+notes:
+  basis: published
+  top:
+  - note: "cabreuva"
+    status: verified
+    sources:
+    - mm_montecristo
+  - note: "ambrette"
+    display: "Ambrette seeds"
+    status: verified
+    sources:
+    - mm_montecristo
+  - note: "rum"
+    status: verified
+    sources:
+    - mm_montecristo
+  heart:
+  - note: "tobacco"
+    display: "Tobacco leaves"
+    status: verified
+    sources:
+    - mm_montecristo
+  - note: "celery seed"
+    display: "Celery seeds"
+    status: verified
+    sources:
+    - mm_montecristo
+  - note: "cistus"
+    status: verified
+    sources:
+    - mm_montecristo
+  - note: "benzoin"
+    status: verified
+    sources:
+    - mm_montecristo
+  base:
+  - note: "styrax"
+    display: "Styrax gum"
+    status: verified
+    sources:
+    - mm_montecristo
+  - note: "guaiac wood"
+    display: "Gaiac wood"
+    status: verified
+    sources:
+    - mm_montecristo
+  - note: "cedar"
+    display: "Cedar wood"
+    status: verified
+    sources:
+    - mm_montecristo
+  - note: "patchouli"
+    status: verified
+    sources:
+    - mm_montecristo
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_montecristo:
+    kind: official
+    title: "Montecristo Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/montecristo/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Eau de Parfum comes from the product page title ("Buy ... an Eau de Parfum"); the top, heart and base notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note.
+- "The base list also names 'Golden Stone', which is not a catalogue note and is not recorded."

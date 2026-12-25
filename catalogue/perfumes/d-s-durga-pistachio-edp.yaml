@@ -1,0 +1,107 @@
+id: d-s-durga-pistachio-edp
+house: d-s-durga
+name: Pistachio
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pistachio
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: sugar
+    display: Raw Sugar
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: pistachio
+    display: More Pistachio
+    status: verified
+    sources:
+    - h
+  - note: almond
+    display: Roasted Almond
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  base:
+  - note: pistachio
+    display: Even More Pistachio
+    status: verified
+    sources:
+    - h
+  - note: musk
+    display: Warm Musk
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla Creme
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Pistachio - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/pistachio
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- Pistachio is listed once in each layer by the house, so it appears once per layer.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#e4e8a0"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#9cc860"
+  source: "h"

@@ -1,0 +1,94 @@
+id: meo-fusciuni-notturno-parfum
+house: meo-fusciuni
+name: "Notturno"
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - mf_notturno
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "rum"
+    display: "Rhum"
+    status: verified
+    sources:
+    - mf_notturno
+  - note: "birch"
+    display: "Betulla"
+    status: verified
+    sources:
+    - mf_notturno
+  - note: "leather"
+    display: "Cuoio"
+    status: verified
+    sources:
+    - mf_notturno
+  - note: "ink"
+    display: "Inchiostro"
+    status: verified
+    sources:
+    - mf_notturno
+  - note: "amber"
+    display: "Ambra"
+    status: verified
+    sources:
+    - mf_notturno
+  - note: "musk"
+    display: "Muschio"
+    status: verified
+    sources:
+    - mf_notturno
+  - note: "sandalwood"
+    display: "Sandalo"
+    status: verified
+    sources:
+    - mf_notturno
+  - note: "cedar"
+    display: "Cedro"
+    status: verified
+    sources:
+    - mf_notturno
+  - note: "incense"
+    display: "Incenso"
+    status: verified
+    sources:
+    - mf_notturno
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mf_notturno:
+    kind: official
+    title: "Notturno Parfum - Meo Fusciuni (meofusciuni.com)"
+    url: https://www.meofusciuni.com/prodotto/notturno-parfum/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011) and the house's Italian wording is kept as display. Generic 'spezie' and 'fiori' are not recorded. Launch year (2012) and sizes are not recorded as facts here; perfumer not named.

@@ -1,0 +1,95 @@
+id: fulton-and-roark-hwy-190-extrait-de-parfum
+house: fulton-and-roark
+name: "Hwy 190"
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_hwy_190
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "orange"
+    display: "Fresh Orange"
+    status: verified
+    sources:
+    - fr_hwy_190
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - fr_hwy_190
+  - note: "freesia"
+    display: "White Freesia"
+    status: verified
+    sources:
+    - fr_hwy_190
+  heart:
+  - note: "myrrh"
+    status: verified
+    sources:
+    - fr_hwy_190
+  - note: "labdanum"
+    display: "Cistus Labdanum"
+    status: verified
+    sources:
+    - fr_hwy_190
+  - note: "cypriol"
+    display: "Cypriol Heart"
+    status: verified
+    sources:
+    - fr_hwy_190
+  base:
+  - note: "vanilla"
+    display: "Vanilla Beans"
+    status: verified
+    sources:
+    - fr_hwy_190
+  - note: "vetiver"
+    display: "Vetiver Java"
+    status: verified
+    sources:
+    - fr_hwy_190
+  - note: "cedar"
+    display: "Cedarwood Virginia"
+    status: verified
+    sources:
+    - fr_hwy_190
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_hwy_190:
+    kind: official
+    title: "Hwy 190 Extrait de Parfum - Fulton & Roark (fultonandroark.com)"
+    url: https://fultonandroark.com/products/hwy-190-extrait-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated on the page, so they are not_verified. House wording kept as display where it differs from the catalogue note."

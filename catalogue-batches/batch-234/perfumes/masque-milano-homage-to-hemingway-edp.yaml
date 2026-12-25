@@ -1,0 +1,88 @@
+id: masque-milano-homage-to-hemingway-edp
+house: masque-milano
+name: "(homage to) Hemingway"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_homage_to_hemingway
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Fanny Bal"
+  status: verified
+  sources:
+  - mm_homage_to_hemingway
+notes:
+  basis: published
+  top:
+  - note: "ginger"
+    display: "Ginger oil fresh LMR"
+    status: verified
+    sources:
+    - mm_homage_to_hemingway
+  - note: "rhubarb"
+    status: verified
+    sources:
+    - mm_homage_to_hemingway
+  heart:
+  - note: "vetiver"
+    display: "Vetiver heart LMR"
+    status: verified
+    sources:
+    - mm_homage_to_hemingway
+  base:
+  - note: "vetiver"
+    display: "Vetiver oil Haiti LMR and Java"
+    status: verified
+    sources:
+    - mm_homage_to_hemingway
+  - note: "cedar"
+    display: "Cedar wood oil"
+    status: verified
+    sources:
+    - mm_homage_to_hemingway
+  - note: "patchouli"
+    display: "Patchouli oil"
+    status: verified
+    sources:
+    - mm_homage_to_hemingway
+  - note: "leather"
+    status: verified
+    sources:
+    - mm_homage_to_hemingway
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_homage_to_hemingway:
+    kind: official
+    title: "(homage to) Hemingway Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/homage-to-hemingway/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. The two base vetivers (Haiti and Java) are one note."

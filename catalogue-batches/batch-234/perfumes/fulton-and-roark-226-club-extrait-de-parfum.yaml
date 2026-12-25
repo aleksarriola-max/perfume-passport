@@ -1,0 +1,87 @@
+id: fulton-and-roark-226-club-extrait-de-parfum
+house: fulton-and-roark
+name: "226 Club"
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_226_club
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "lemon"
+    status: verified
+    sources:
+    - fr_226_club
+  - note: "black pepper"
+    status: verified
+    sources:
+    - fr_226_club
+  - note: "bitter orange"
+    display: "Orange Bitters"
+    status: verified
+    sources:
+    - fr_226_club
+  heart:
+  - note: "geranium"
+    status: verified
+    sources:
+    - fr_226_club
+  - note: "star anise"
+    status: verified
+    sources:
+    - fr_226_club
+  base:
+  - note: "vetiver"
+    status: verified
+    sources:
+    - fr_226_club
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - fr_226_club
+  - note: "cashmere wood"
+    display: "Cashmere Woods"
+    status: verified
+    sources:
+    - fr_226_club
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_226_club:
+    kind: official
+    title: "226 Club Extrait de Parfum - Fulton & Roark (fultonandroark.com)"
+    url: https://fultonandroark.com/products/226-club-extrait
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated on the page, so they are not_verified. House wording kept as display where it differs from the catalogue note."

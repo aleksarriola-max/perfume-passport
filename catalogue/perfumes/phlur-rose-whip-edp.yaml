@@ -87,3 +87,14 @@ review_notes:
 - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
 - House page labels top, heart and base notes. The page says 50mL Eau de Parfum and credits the perfumer in its "Perfumer" quote.
 - Launch year not on the page.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#1c1c1e"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#242426"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d8607c"
+  source: "h"

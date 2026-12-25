@@ -92,3 +92,14 @@ review_notes:
   the house page labels the notes Top, Heart and Base.'
 - Eucalyptus is listed twice by the house, as Eucalyptus Globulous in the top and Eucalyptus Cone in the base; one note id,
   once per layer.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#e6dca0"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e2c9a0"
+  source: "h"

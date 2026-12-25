@@ -1,6 +1,6 @@
-id: santa-maria-novella-magnolia-edp
-house: santa-maria-novella
-name: Magnolia
+id: d-s-durga-cowgirl-grass-edp
+house: d-s-durga
+name: Cowgirl Grass
 live: true
 concentration:
   value: Eau de Parfum
@@ -14,32 +14,43 @@ perfumer:
 notes:
   basis: published
   top:
-  - note: rose
-    display: White Rose Accord
+  - note: bergamot
+    display: Bergamot Peel
+    status: verified
+    sources:
+    - h
+  - note: lychee
     status: verified
     sources:
     - h
   - note: geranium
+    display: Pink Geranium
     status: verified
     sources:
     - h
   heart:
-  - note: magnolia
-    display: Magnolia Grandiflora
+  - note: peony
     status: verified
     sources:
     - h
-  - note: champaca
-    display: Magnolia Champaca
+  - note: jasmine
+    display: Jasmine Water
     status: verified
     sources:
     - h
-  - note: jasmine sambac
+  - note: grass
+    display: Flowering Grass
     status: verified
     sources:
     - h
   base:
+  - note: vetiver
+    display: Vetyver
+    status: verified
+    sources:
+    - h
   - note: amber
+    display: Amber Crystals
     status: verified
     sources:
     - h
@@ -58,13 +69,13 @@ seasons:
 occasions:
   value:
   - day
-  - date
+  - casual
   status: editorial
 tags:
   value:
-  - soft
-  - elegant
-  - bright
+  - bold
+  - playful
+  - fresh
   status: editorial
 longevity:
   status: not_reported
@@ -75,10 +86,21 @@ image:
 sources:
   h:
     kind: official
-    title: Magnolia - Santa Maria Novella (official site)
-    url: https://us.smnovella.com/products/edpmagno
+    title: Cowgirl Grass - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/cowgirl-grass
     accessed: '2026-12-24'
 review_notes:
 - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
-- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
-  the house page lists Top, Heart and Base notes under ''The notes''.'
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#ece09c"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#8a2c48"
+  source: "h"

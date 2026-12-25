@@ -1,0 +1,98 @@
+id: masque-milano-russian-tea-edp
+house: masque-milano
+name: "Russian Tea"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_russian_tea
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Julien Rasquinet"
+  status: verified
+  sources:
+  - mm_russian_tea
+notes:
+  basis: published
+  top:
+  - note: "mint"
+    status: verified
+    sources:
+    - mm_russian_tea
+  - note: "black pepper"
+    status: verified
+    sources:
+    - mm_russian_tea
+  - note: "raspberry"
+    status: verified
+    sources:
+    - mm_russian_tea
+  heart:
+  - note: "black tea"
+    status: verified
+    sources:
+    - mm_russian_tea
+  - note: "magnolia"
+    status: verified
+    sources:
+    - mm_russian_tea
+  - note: "immortelle"
+    display: "Everlasting flower"
+    status: verified
+    sources:
+    - mm_russian_tea
+  base:
+  - note: "leather"
+    display: "Leather accord"
+    status: verified
+    sources:
+    - mm_russian_tea
+  - note: "incense"
+    status: verified
+    sources:
+    - mm_russian_tea
+  - note: "birch"
+    display: "Birchwood"
+    status: verified
+    sources:
+    - mm_russian_tea
+  - note: "cistus"
+    display: "Cistus-labdanum"
+    status: verified
+    sources:
+    - mm_russian_tea
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - smoky
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_russian_tea:
+    kind: official
+    title: "Russian Tea Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/russian-tea/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Eau de Parfum comes from the product page title ("Buy ... an Eau de Parfum"); the top, heart and base notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note.

@@ -1,0 +1,86 @@
+id: fulton-and-roark-ramble-extrait-de-parfum
+house: fulton-and-roark
+name: "Ramble"
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_ramble
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "black pepper"
+    status: verified
+    sources:
+    - fr_ramble
+  - note: "bamboo"
+    display: "Bamboo Leaf"
+    status: verified
+    sources:
+    - fr_ramble
+  - note: "pomelo"
+    status: verified
+    sources:
+    - fr_ramble
+  heart:
+  - note: "fir balsam"
+    display: "Balsam Fir"
+    status: verified
+    sources:
+    - fr_ramble
+  - note: "elemi"
+    status: verified
+    sources:
+    - fr_ramble
+  - note: "lavender"
+    status: verified
+    sources:
+    - fr_ramble
+  base:
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - fr_ramble
+  - note: "patchouli"
+    status: verified
+    sources:
+    - fr_ramble
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_ramble:
+    kind: official
+    title: "Ramble Extrait de Parfum - Fulton & Roark (fultonandroark.com)"
+    url: https://fultonandroark.com/products/ramble-extrait-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated on the page, so they are not_verified. House wording kept as display where it differs from the catalogue note."

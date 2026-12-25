@@ -1,0 +1,103 @@
+id: masque-milano-petra-edp
+house: masque-milano
+name: "Petra"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_petra
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Cécile Zarokian"
+  status: verified
+  sources:
+  - mm_petra
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - mm_petra
+  - note: "mandarin"
+    display: "Yellow Mandarin"
+    status: verified
+    sources:
+    - mm_petra
+  - note: "pink pepper"
+    status: verified
+    sources:
+    - mm_petra
+  heart:
+  - note: "jasmine"
+    display: "Sambac Jasmine abs."
+    status: verified
+    sources:
+    - mm_petra
+  - note: "rose"
+    display: "Rose Maroc abs."
+    status: verified
+    sources:
+    - mm_petra
+  base:
+  - note: "incense"
+    status: verified
+    sources:
+    - mm_petra
+  - note: "patchouli"
+    status: verified
+    sources:
+    - mm_petra
+  - note: "benzoin"
+    status: verified
+    sources:
+    - mm_petra
+  - note: "myrrh"
+    status: verified
+    sources:
+    - mm_petra
+  - note: "leather"
+    status: verified
+    sources:
+    - mm_petra
+  - note: "ambergris"
+    display: "Ambergris infusion"
+    status: verified
+    sources:
+    - mm_petra
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_petra:
+    kind: official
+    title: "Petra Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/le-donne/petra/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. The luqaimat accord and generic fruity notes are not recorded."

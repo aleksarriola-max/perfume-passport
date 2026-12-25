@@ -59,6 +59,7 @@ artemisia:           {family: aromatic, layer_habit: top, primary: aromatic, sec
 artichoke:           {family: green, layer_habit: heart, primary: green, secondary: sweet}
 astilbe:             {family: floral, layer_habit: heart, primary: floral, secondary: green}
 azuki bean:          {family: gourmand, layer_habit: heart, primary: sweet, secondary: powdery}
+"baby's breath":     {family: floral, layer_habit: top, primary: floral, secondary: fresh}
 balsa wood:          {family: woody, layer_habit: base, primary: woody, secondary: fresh}
 balsam:              {family: amber, layer_habit: base, primary: amber, secondary: sweet}
 bamboo:              {family: green, layer_habit: top, primary: green, secondary: fresh}
@@ -106,6 +107,7 @@ blood:               {family: animalic, layer_habit: heart, primary: musky}
 blue pepper:         {family: spicy, layer_habit: top, primary: spicy, secondary: fresh}
 bluebell:            {family: floral, layer_habit: top, primary: floral, secondary: green}
 blueberry:           {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
+bluebonnet:          {family: floral, layer_habit: heart, primary: floral}
 boronia:             {family: floral, layer_habit: heart, primary: floral, secondary: fruity}
 bourbon pepper:      {family: spicy, layer_habit: heart, primary: spicy}
 bourbon:             {family: gourmand, layer_habit: base, primary: sweet, secondary: woody}
@@ -128,6 +130,8 @@ buttercup:           {family: floral, layer_habit: heart, primary: floral, secon
 butterfly lily:      {family: floral, layer_habit: heart, primary: floral, secondary: fresh}
 buttermilk:          {family: gourmand, layer_habit: top, primary: sweet}
 butternut:           {family: gourmand, layer_habit: heart, primary: sweet, secondary: green}
+butterscotch:        {family: gourmand, layer_habit: heart, primary: sweet}
+cabreuva:            {family: woody, layer_habit: top, primary: woody}
 cactus flower:       {family: floral, layer_habit: top, primary: floral, secondary: green}
 cade:                {family: woody, layer_habit: base, primary: smoky, secondary: leathery}
 caffe latte:         {family: gourmand, layer_habit: heart, primary: sweet}
@@ -240,6 +244,7 @@ cumaru:              {family: gourmand, layer_habit: base, primary: amber, secon
 cumin:               {family: spicy, layer_habit: heart, primary: spicy}
 cupcake:             {family: gourmand, layer_habit: heart, primary: sweet}
 currant:             {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
+curry leaf:          {family: spicy, layer_habit: heart, primary: spicy, secondary: green}
 cut grass:           {family: green, layer_habit: top, primary: green, secondary: fresh}
 cyclamen:            {family: floral, layer_habit: heart, primary: floral, secondary: fresh}
 cyperus:             {family: woody, layer_habit: heart, primary: woody, secondary: green}
@@ -833,11 +838,13 @@ wine lees:           {family: gourmand, layer_habit: heart, primary: fruity, sec
 wine must:           {family: fruity, layer_habit: heart, primary: fruity, secondary: sweet}
 wine:                {family: fruity, layer_habit: top, primary: fruity, secondary: sweet}
 wisteria:            {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
+witch hazel:         {family: green, layer_habit: heart, primary: green, secondary: woody}
 wolfwood:            {family: woody, layer_habit: base, primary: woody}
 wood musk:           {family: musk, layer_habit: base, primary: musky, secondary: woody}
 woodruff:            {family: green, layer_habit: base, primary: green, secondary: sweet}
 wormwood:            {family: aromatic, layer_habit: top, primary: aromatic, secondary: green}
 wrinkled leaves:     {family: green, layer_habit: top, primary: green, secondary: fresh}
+yarrow:              {family: green, layer_habit: heart, primary: green, secondary: aromatic}
 ylang jasmine:       {family: floral, layer_habit: top, primary: floral, secondary: sweet}
 ylang-ylang:         {family: floral, layer_habit: heart, primary: floral, secondary: sweet}
 yuzu blossom:        {family: citrus, layer_habit: top, primary: citrus, secondary: floral}

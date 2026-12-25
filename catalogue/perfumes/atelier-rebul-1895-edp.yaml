@@ -1,0 +1,108 @@
+id: atelier-rebul-1895-edp
+house: atelier-rebul
+name: '1895'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: lemon
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: rhubarb
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 1895 Eau de Parfum 125ml | Atelier Rebul Webshop
+    url: https://atelierrebul.be/en/products/1895-eau-de-parfum-125ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page heading and the label under the notes both say Eau de Parfum; the browser tab title says "1895 Perfume 125ml" (generic
+  wording, not a different concentration).
+- Cedarwood stored as cedar (display kept).
+- Launch year and perfumer not given in the page text (the page says the name refers to the founding year of the house, which
+  is not a launch year).
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#f2f2ee"
+  juice: "#e8e6e2"
+  cap: "cylinder"
+  cap_colour: "#c9a44c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c8c6c0"
+  source: "h"

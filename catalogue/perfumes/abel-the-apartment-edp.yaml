@@ -1,0 +1,104 @@
+id: abel-the-apartment-edp
+house: abel
+name: The Apartment
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - abel_the_apartment
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    display: Tart cherry
+    status: verified
+    sources:
+    - abel_the_apartment
+  - note: rum
+    status: verified
+    sources:
+    - abel_the_apartment
+  - note: cocoa
+    display: Cacao
+    status: verified
+    sources:
+    - abel_the_apartment
+  heart:
+  - note: jasmine
+    display: Jasmin
+    status: verified
+    sources:
+    - abel_the_apartment
+  - note: tuberose
+    status: verified
+    sources:
+    - abel_the_apartment
+  - note: gurjun balsam
+    status: verified
+    sources:
+    - abel_the_apartment
+  base:
+  - note: myrrh
+    status: verified
+    sources:
+    - abel_the_apartment
+  - note: tolu balsam
+    status: verified
+    sources:
+    - abel_the_apartment
+  - note: vanilla
+    status: verified
+    sources:
+    - abel_the_apartment
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  abel_the_apartment:
+    kind: official
+    title: The Apartment Eau de Parfum - Abel (abelfragrance.com)
+    url: https://abelfragrance.com/products/the-apartment
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum in the page title and header) and the top, heart and base notes come from the house's own product page, which labels the three layers. The page sells 6 mL and 50 mL of the
+  same perfume; sizes are not recorded. Launch year and perfumer are not stated on the page, so they are not_verified.
+- The house's page text spells the heart balsam two ways (Gurjun in the product block, Gurgan in the notes list); it is the same balsam, stored as gurjun balsam.
+bottle:
+  body: "pyramid"
+  shoulders: "square"
+  glass: "#eeeae2"
+  juice: "#e6e8c0"
+  cap: "cylinder"
+  cap_colour: "#f1eee2"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#2a2a28"
+  source: "abel_the_apartment"

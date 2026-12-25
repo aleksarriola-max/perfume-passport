@@ -1,0 +1,103 @@
+id: d-s-durga-steamed-rainbow-edp
+house: d-s-durga
+name: Steamed Rainbow
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Red Mandarin
+    status: verified
+    sources:
+    - h
+  - note: orange
+    status: verified
+    sources:
+    - h
+  - note: elemi
+    display: Yellow Elemi Resin
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cedar
+    display: Green Cedar
+    status: verified
+    sources:
+    - h
+  - note: almond blossom
+    display: Blue Almond Flower
+    status: verified
+    sources:
+    - h
+  - note: grass
+    display: Indigo Grass
+    status: verified
+    sources:
+    - h
+  base:
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    display: Vetyver
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Steamed Rainbow - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/steamed-rainbow
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- 'Left out: Vapors (not a material). The page shows a pre-order notice.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#f0ecdc"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#a8b4c8"
+  source: "h"

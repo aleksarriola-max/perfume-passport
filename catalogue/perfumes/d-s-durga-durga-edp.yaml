@@ -1,6 +1,6 @@
-id: santa-maria-novella-gelsomino-edp
-house: santa-maria-novella
-name: Gelsomino
+id: d-s-durga-durga-edp
+house: d-s-durga
+name: Durga
 live: true
 concentration:
   value: Eau de Parfum
@@ -14,38 +14,47 @@ perfumer:
 notes:
   basis: published
   top:
-  - note: bergamot
+  - note: tuberose
+    display: Green Tuberose
     status: verified
     sources:
     - h
-  - note: tangerine
+  - note: melon
     status: verified
     sources:
     - h
-  - note: pink pepper
+  - note: chrysanthemum
     status: verified
     sources:
     - h
   heart:
-  - note: jasmine sambac
-    status: verified
-    sources:
-    - h
-  - note: geranium
-    status: verified
-    sources:
-    - h
   - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
     status: verified
     sources:
     - h
   base:
-  - note: cedar
-    display: Cedarwood
+  - note: tuberose
+    display: Tuberose Absolute
+    status: verified
+    sources:
+    - h
+  - note: jasmine sambac
+    display: Sambac Jasmine
     status: verified
     sources:
     - h
   - note: musk
+    display: Fine Musc
     status: verified
     sources:
     - h
@@ -59,14 +68,14 @@ seasons:
   status: editorial
 occasions:
   value:
-  - day
+  - night
   - date
   status: editorial
 tags:
   value:
-  - bright
-  - soft
+  - bold
   - elegant
+  - sweet
   status: editorial
 longevity:
   status: not_reported
@@ -77,10 +86,21 @@ image:
 sources:
   h:
     kind: official
-    title: Gelsomino - Santa Maria Novella (official site)
-    url: https://us.smnovella.com/products/edpgelso
+    title: Durga - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/durga
     accessed: '2026-12-24'
 review_notes:
 - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
-- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
-  the house page lists Top, Heart and Base notes under ''The notes''.'
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#ece0a0"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e2c0a0"
+  source: "h"

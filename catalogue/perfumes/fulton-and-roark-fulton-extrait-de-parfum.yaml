@@ -1,0 +1,93 @@
+id: fulton-and-roark-fulton-extrait-de-parfum
+house: fulton-and-roark
+name: Fulton
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_fulton
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarin Rind
+    status: verified
+    sources:
+    - fr_fulton
+  - note: white pepper
+    display: White Peppercorn
+    status: verified
+    sources:
+    - fr_fulton
+  - note: saffron
+    status: verified
+    sources:
+    - fr_fulton
+  heart:
+  - note: lily of the valley
+    status: verified
+    sources:
+    - fr_fulton
+  - note: osmanthus
+    status: verified
+    sources:
+    - fr_fulton
+  - note: incense
+    status: verified
+    sources:
+    - fr_fulton
+  base:
+  - note: amber
+    display: Amber Resin
+    status: verified
+    sources:
+    - fr_fulton
+  - note: guaiac wood
+    display: Guaiacwood
+    status: verified
+    sources:
+    - fr_fulton
+  - note: vanilla orchid
+    status: verified
+    sources:
+    - fr_fulton
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - formal
+  - day
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_fulton:
+    kind: official
+    title: Fulton Extrait de Parfum - Fulton & Roark (fultonandroark.com)
+    url: https://fultonandroark.com/products/fulton-extrait
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are
+  not stated on the page, so they are not_verified.

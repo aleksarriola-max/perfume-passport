@@ -82,3 +82,14 @@ review_notes:
 - The house page labels Top, Mid (or Heart) and Base notes and prints the product line as "EXTRAIT DE PARFUM"; mid is shown
   as the heart.
 - 'Launch year and perfumer not verified: not given in the page text read.'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#1c1c1c"
+  opaque: true
+  cap: "block"
+  cap_colour: "#26231f"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8701c"
+  source: "h"

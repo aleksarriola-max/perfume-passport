@@ -1,6 +1,6 @@
-id: santa-maria-novella-l-iris-edp
-house: santa-maria-novella
-name: L'Iris
+id: d-s-durga-radio-bombay-edp
+house: d-s-durga
+name: Radio Bombay
 live: true
 concentration:
   value: Eau de Parfum
@@ -14,40 +14,27 @@ perfumer:
 notes:
   basis: published
   top:
-  - note: galbanum
-    status: verified
-    sources:
-    - h
-  - note: timur
-    display: Timur Pepper
-    status: verified
-    sources:
-    - h
-  - note: neroli
+  - note: cedar
     status: verified
     sources:
     - h
   heart:
-  - note: geranium
+  - note: sandalwood
     status: verified
     sources:
     - h
-  - note: champaca
-    display: Magnolia Champaca
+  - note: iris
+    display: Radiant Iris
     status: verified
     sources:
     - h
-  - note: jasmine sambac
+  - note: boronia
     status: verified
     sources:
     - h
   base:
-  - note: iris
-    display: Iris Fiorentina
-    status: verified
-    sources:
-    - h
-  - note: musk
+  - note: fir balsam
+    display: Balsam Fir Absolute
     status: verified
     sources:
     - h
@@ -56,23 +43,23 @@ notes:
     sources:
     - h
 family:
-  value: Floral
+  value: Woody
   status: editorial
 seasons:
   value:
-  - spring
   - autumn
+  - winter
   status: editorial
 occasions:
   value:
   - day
-  - formal
+  - casual
   status: editorial
 tags:
   value:
+  - warm
   - soft
   - elegant
-  - bright
   status: editorial
 longevity:
   status: not_reported
@@ -83,10 +70,22 @@ image:
 sources:
   h:
     kind: official
-    title: L'Iris - Santa Maria Novella (official site)
-    url: https://us.smnovella.com/products/edpliris
+    title: Radio Bombay - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/radio-bombay
     accessed: '2026-12-24'
 review_notes:
 - Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
-- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
-  the house page lists Top, Heart and Base notes under ''The notes''.'
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- 'Left out: Radiant Wood (accord), Copper (no matching note) and Coconut Musc (a musk, not named as coconut).'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#f0e8d0"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e2c8a0"
+  source: "h"

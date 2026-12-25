@@ -1,0 +1,104 @@
+id: d-s-durga-cowboy-grass-edp
+house: d-s-durga
+name: Cowboy Grass
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rosewood
+    status: verified
+    sources:
+    - h
+  - note: thyme
+    display: Wild Thyme
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: sagebrush
+    status: verified
+    sources:
+    - h
+  - note: basil
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rose Otto
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vetiver
+    display: Vetyver
+    status: verified
+    sources:
+    - h
+  - note: grass
+    status: verified
+    sources:
+    - h
+  - note: ambergris
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - fresh
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cowboy Grass - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/cowboy-grass
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f2eee4"
+  juice: "#e8e0a0"
+  cap: "cylinder"
+  cap_colour: "#101010"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e2c0a0"
+  source: "h"

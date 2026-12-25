@@ -1,0 +1,104 @@
+id: masque-milano-kintsugi-edp
+house: masque-milano
+name: "Kintsugi"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_kintsugi
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Vanina Muracciole"
+  status: verified
+  sources:
+  - mm_kintsugi
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    display: "Bergamot E.O."
+    status: verified
+    sources:
+    - mm_kintsugi
+  - note: "magnolia"
+    display: "Magnolia China E.O."
+    status: verified
+    sources:
+    - mm_kintsugi
+  - note: "amber"
+    display: "Savoury amber"
+    status: verified
+    sources:
+    - mm_kintsugi
+  heart:
+  - note: "suede"
+    display: "Golden suede"
+    status: verified
+    sources:
+    - mm_kintsugi
+  - note: "rose"
+    display: "Centifolia rose Grasse abs."
+    status: verified
+    sources:
+    - mm_kintsugi
+  - note: "violet leaf"
+    display: "Violet leaves abs."
+    status: verified
+    sources:
+    - mm_kintsugi
+  base:
+  - note: "benzoin"
+    display: "Benzoin Siam"
+    status: verified
+    sources:
+    - mm_kintsugi
+  - note: "raspberry leaf"
+    display: "Raspberry leaves abs."
+    status: verified
+    sources:
+    - mm_kintsugi
+  - note: "patchouli"
+    display: "Patchouli coeur"
+    status: verified
+    sources:
+    - mm_kintsugi
+  - note: "vanilla"
+    display: "Vanilla abs."
+    status: verified
+    sources:
+    - mm_kintsugi
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - night
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_kintsugi:
+    kind: official
+    title: "Kintsugi Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/kintsugi/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Eau de Parfum comes from the product page title ("Buy ... an Eau de Parfum"); the top, heart and base notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note.

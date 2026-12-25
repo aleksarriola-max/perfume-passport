@@ -1,0 +1,100 @@
+id: fueguia-1833-alba-perfume
+house: fueguia-1833
+name: Alba
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2017
+  status: verified
+  sources:
+  - h
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pine
+    status: verified
+    sources:
+    - h
+  - note: myrtle
+    display: Bog Myrtle
+    status: verified
+    sources:
+    - h
+  - note: heather
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    status: verified
+    sources:
+    - h
+  - note: fir
+    display: Fir Needles
+    status: verified
+    sources:
+    - h
+  - note: oak
+    display: Oakwood
+    status: verified
+    sources:
+    - h
+  - note: juniper
+    display: Juniper Berries
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Alba
+    url: https://www.fueguia.eu/products/alba
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page lists the 100 ml and 30 ml sizes as "Perfume" (D-017) and sells the 8 ml Pura Esencia and 5 ml Bitácora de Composición
+  as separate products; only the Perfume is covered here.
+- The house gives an Acorde (tonic, dominant, sub-dominant) and a Melodía, not top, heart and base, so notes are one unlayered
+  list (D-011).
+- Year launched is printed on the page. No perfumer named.
+- Bog myrtle stored as myrtle, oakwood as oak, fir needles as fir, juniper berries as juniper (house wording kept as display).
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e8ecee"
+  juice: "#6a5c10"
+  cap: "cylinder"
+  cap_colour: "#f2f2f0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8e4dc"
+  source: "h"

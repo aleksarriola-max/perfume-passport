@@ -1,0 +1,79 @@
+id: meo-fusciuni-sogni-parfum
+house: meo-fusciuni
+name: "Sogni"
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - mf_sogni
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "pine"
+    display: "Japanese pine needles"
+    status: verified
+    sources:
+    - mf_sogni
+  - note: "rice"
+    status: verified
+    sources:
+    - mf_sogni
+  - note: "bamboo"
+    status: verified
+    sources:
+    - mf_sogni
+  - note: "peony"
+    status: verified
+    sources:
+    - mf_sogni
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - mf_sogni
+  - note: "cedar"
+    status: verified
+    sources:
+    - mf_sogni
+  - note: "incense"
+    status: verified
+    sources:
+    - mf_sogni
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mf_sogni:
+    kind: official
+    title: "Sogni Parfum - Meo Fusciuni (meofusciuni.com)"
+    url: https://www.meofusciuni.com/en/product/sogni-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified. Tatami wood is not recorded."

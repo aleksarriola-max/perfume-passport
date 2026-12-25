@@ -1,0 +1,94 @@
+id: masque-milano-ray-flection-edp
+house: masque-milano
+name: "Ray-Flection"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_ray_flection
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Alex Lee"
+  status: verified
+  sources:
+  - mm_ray_flection
+notes:
+  basis: published
+  top:
+  - note: "mandarin"
+    display: "Mandarin Essence"
+    status: verified
+    sources:
+    - mm_ray_flection
+  - note: "aldehydes"
+    display: "Sparkling Aldehydes"
+    status: verified
+    sources:
+    - mm_ray_flection
+  - note: "cardamom"
+    status: verified
+    sources:
+    - mm_ray_flection
+  heart:
+  - note: "mimosa"
+    display: "Mimosa Absolute"
+    status: verified
+    sources:
+    - mm_ray_flection
+  - note: "violet leaf"
+    display: "Violette Leaves Absolute"
+    status: verified
+    sources:
+    - mm_ray_flection
+  base:
+  - note: "beeswax"
+    display: "Beeswax Absolute"
+    status: verified
+    sources:
+    - mm_ray_flection
+  - note: "cedar"
+    display: "Cedarwood Essence"
+    status: verified
+    sources:
+    - mm_ray_flection
+  - note: "musk"
+    display: "Musk Accord"
+    status: verified
+    sources:
+    - mm_ray_flection
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_ray_flection:
+    kind: official
+    title: "Ray-Flection Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/ray-flection/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. The solar rays accord is not recorded."

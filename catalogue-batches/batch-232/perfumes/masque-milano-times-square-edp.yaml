@@ -1,0 +1,81 @@
+id: masque-milano-times-square-edp
+house: masque-milano
+name: "Times Square"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_times_square
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Bruno Jovanovic"
+  status: verified
+  sources:
+  - mm_times_square
+notes:
+  basis: published
+  top:
+  - note: "hazelnut"
+    display: "Hazelnut accord"
+    status: verified
+    sources:
+    - mm_times_square
+  heart:
+  - note: "osmanthus"
+    status: verified
+    sources:
+    - mm_times_square
+  - note: "tuberose"
+    status: verified
+    sources:
+    - mm_times_square
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - mm_times_square
+  - note: "guaiac wood"
+    display: "Gajacwood"
+    status: verified
+    sources:
+    - mm_times_square
+  - note: "styrax"
+    status: verified
+    sources:
+    - mm_times_square
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_times_square:
+    kind: official
+    title: "Times Square Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/times-square/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Eau de Parfum comes from the product page title ("Buy ... an Eau de Parfum"); the top, heart and base notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note.
+- "The top list also names a 'Glossy Lipstick Accord', which is not a catalogue note and is not recorded."
