@@ -1,0 +1,83 @@
+id: black-phoenix-alchemy-lab-alien-siren-perfume-oil
+house: black-phoenix-alchemy-lab
+name: "Alien/Siren"
+live: true
+concentration:
+  value: Perfume Oil
+  status: verified
+  sources:
+  - bpal_alien_siren
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: musk
+    status: verified
+    sources:
+    - bpal_alien_siren
+  - note: kelp
+    status: verified
+    sources:
+    - bpal_alien_siren
+  - note: salt
+    status: verified
+    sources:
+    - bpal_alien_siren
+  - note: opoponax
+    status: verified
+    sources:
+    - bpal_alien_siren
+  - note: benzoin
+    status: verified
+    sources:
+    - bpal_alien_siren
+  - note: davana
+    status: verified
+    sources:
+    - bpal_alien_siren
+  - note: ink
+    status: verified
+    sources:
+    - bpal_alien_siren
+  - note: ambergris
+    status: verified
+    sources:
+    - bpal_alien_siren
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - summer
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bpal_alien_siren:
+    kind: official
+    title: "Alien/Siren Perfume Oil – Black Phoenix Alchemy Lab (blackphoenixalchemylab.com)"
+    url: https://blackphoenixalchemylab.com/products/alien-siren
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Perfume Oil) is printed in the house's own product title and on the 5ml format label (D-017). Launch year and perfumer are not stated on the page, so they are not_verified."
+- "Notes are those named in the house description (vegetal musks, kelp, sea salt, opoponax, red benzoin, davana, squid ink, ambergris accord (violet leaf not mapped)). The page prints no pyramid, so notes are unlayered (D-011)."

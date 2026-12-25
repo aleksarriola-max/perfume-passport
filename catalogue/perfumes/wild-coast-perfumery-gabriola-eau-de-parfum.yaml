@@ -1,0 +1,88 @@
+id: wild-coast-perfumery-gabriola-eau-de-parfum
+house: wild-coast-perfumery
+name: "Gabriola"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_gabriola
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fig
+    status: verified
+    sources:
+    - wcp_gabriola
+  - note: hay
+    status: verified
+    sources:
+    - wcp_gabriola
+  - note: petitgrain
+    status: verified
+    sources:
+    - wcp_gabriola
+  - note: mandarin
+    display: "Green Mandarin"
+    status: verified
+    sources:
+    - wcp_gabriola
+  - note: boronia
+    status: verified
+    sources:
+    - wcp_gabriola
+  - note: oakmoss
+    status: verified
+    sources:
+    - wcp_gabriola
+  - note: linden blossom
+    status: verified
+    sources:
+    - wcp_gabriola
+  - note: cocoa
+    status: verified
+    sources:
+    - wcp_gabriola
+  - note: mango myrtle
+    status: verified
+    sources:
+    - wcp_gabriola
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_gabriola:
+    kind: official
+    title: "Gabriola eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/gabriola-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'

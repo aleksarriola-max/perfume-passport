@@ -1,0 +1,81 @@
+id: wild-coast-perfumery-cowichan-rose-eau-de-parfum
+house: wild-coast-perfumery
+name: "Cowichan Rose"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_cowichan_rose
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rose
+    status: verified
+    sources:
+    - wcp_cowichan_rose
+  - note: saffron
+    status: verified
+    sources:
+    - wcp_cowichan_rose
+  - note: lemon
+    status: verified
+    sources:
+    - wcp_cowichan_rose
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - wcp_cowichan_rose
+  - note: vanilla
+    status: verified
+    sources:
+    - wcp_cowichan_rose
+  - note: sandalwood
+    status: verified
+    sources:
+    - wcp_cowichan_rose
+  - note: cedar
+    display: "Western Red Cedar"
+    status: verified
+    sources:
+    - wcp_cowichan_rose
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_cowichan_rose:
+    kind: official
+    title: "Cowichan Rose eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/cowichan-rose-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'
+- "The product page opens on the 10 ml size; the 50 ml and 2 ml sample are also sold."

@@ -1,0 +1,79 @@
+id: wild-coast-perfumery-saltspring-eau-de-parfum
+house: wild-coast-perfumery
+name: "Saltspring"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_saltspring
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: violet
+    status: verified
+    sources:
+    - wcp_saltspring
+  - note: lavender
+    status: verified
+    sources:
+    - wcp_saltspring
+  - note: rose
+    status: verified
+    sources:
+    - wcp_saltspring
+  - note: frankincense
+    status: verified
+    sources:
+    - wcp_saltspring
+  - note: vanilla
+    status: verified
+    sources:
+    - wcp_saltspring
+  - note: sandalwood
+    status: verified
+    sources:
+    - wcp_saltspring
+  - note: oakmoss
+    status: verified
+    sources:
+    - wcp_saltspring
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_saltspring:
+    kind: official
+    title: "Saltspring eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/saltspring-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'

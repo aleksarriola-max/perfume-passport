@@ -1,0 +1,85 @@
+id: wild-coast-perfumery-sunshine-coast-eau-de-parfum
+house: wild-coast-perfumery
+name: "Sunshine Coast"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_sunshine_coast
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tangerine
+    status: verified
+    sources:
+    - wcp_sunshine_coast
+  - note: neroli
+    status: verified
+    sources:
+    - wcp_sunshine_coast
+  - note: geranium
+    status: verified
+    sources:
+    - wcp_sunshine_coast
+  - note: bitter orange
+    status: verified
+    sources:
+    - wcp_sunshine_coast
+  - note: vetiver
+    display: "Haitian Vetiver"
+    status: verified
+    sources:
+    - wcp_sunshine_coast
+  - note: amyris
+    status: verified
+    sources:
+    - wcp_sunshine_coast
+  - note: cedar leaf
+    status: verified
+    sources:
+    - wcp_sunshine_coast
+  - note: fir
+    display: "Douglas Fir Spring Tips"
+    status: verified
+    sources:
+    - wcp_sunshine_coast
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - summer
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_sunshine_coast:
+    kind: official
+    title: "Sunshine Coast eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/sunshine-coast-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'

@@ -1,0 +1,81 @@
+id: wild-coast-perfumery-tofino-eau-de-parfum
+house: wild-coast-perfumery
+name: "Tofino"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_tofino
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: neroli
+    status: verified
+    sources:
+    - wcp_tofino
+  - note: rose
+    status: verified
+    sources:
+    - wcp_tofino
+  - note: juniper
+    display: "Juniper Berry"
+    status: verified
+    sources:
+    - wcp_tofino
+  - note: mandarin
+    status: verified
+    sources:
+    - wcp_tofino
+  - note: lime
+    status: verified
+    sources:
+    - wcp_tofino
+  - note: geranium
+    status: verified
+    sources:
+    - wcp_tofino
+  - note: cedar
+    display: "Western Red Cedar Leaf"
+    status: verified
+    sources:
+    - wcp_tofino
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_tofino:
+    kind: official
+    title: "Tofino eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/tofino-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'

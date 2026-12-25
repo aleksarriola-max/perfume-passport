@@ -1,0 +1,102 @@
+id: wild-coast-perfumery-elora-eau-de-parfum
+house: wild-coast-perfumery
+name: "Elora"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_elora
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: "Sicilian Bergamot"
+    status: verified
+    sources:
+    - wcp_elora
+  - note: mandarin
+    status: verified
+    sources:
+    - wcp_elora
+  - note: ginger grass
+    status: verified
+    sources:
+    - wcp_elora
+  - note: champaca
+    display: "Red Champaka"
+    status: verified
+    sources:
+    - wcp_elora
+  - note: neroli
+    status: verified
+    sources:
+    - wcp_elora
+  - note: oud
+    display: "Indian Oud"
+    status: verified
+    sources:
+    - wcp_elora
+  - note: patchouli
+    status: verified
+    sources:
+    - wcp_elora
+  - note: opoponax
+    status: verified
+    sources:
+    - wcp_elora
+  - note: sandalwood
+    display: "Australian Sandalwood"
+    status: verified
+    sources:
+    - wcp_elora
+  - note: cottonwood
+    display: "Cottonwood (Canadian Tonka)"
+    status: verified
+    sources:
+    - wcp_elora
+  - note: vanilla
+    display: "Madagascar Vanilla"
+    status: verified
+    sources:
+    - wcp_elora
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_elora:
+    kind: official
+    title: "Elora eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/arora-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'
+- "The page names two groups, 'Playful Lure' and 'Heart & Soul', which are not top/heart/base layers, so notes are unlayered (D-011). The house's own 'Beach Accord' and 'Vegan Musk Accord' are blends, not single materials, and are left out. Previously sold as Arora."

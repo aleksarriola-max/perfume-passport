@@ -1,0 +1,77 @@
+id: wild-coast-perfumery-abkhazi-eau-de-parfum
+house: wild-coast-perfumery
+name: "Abkhazi"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - wcp_abkhazi
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: jasmine
+    status: verified
+    sources:
+    - wcp_abkhazi
+  - note: mimosa
+    status: verified
+    sources:
+    - wcp_abkhazi
+  - note: narcissus
+    status: verified
+    sources:
+    - wcp_abkhazi
+  - note: amber
+    status: verified
+    sources:
+    - wcp_abkhazi
+  - note: oud
+    status: verified
+    sources:
+    - wcp_abkhazi
+  - note: cedar
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - wcp_abkhazi
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  wcp_abkhazi:
+    kind: official
+    title: "Abkhazi eau de parfum | Wild Coast Perfumery (wildcoastperfumes.com)"
+    url: https://www.wildcoastperfumes.com/products/abakhazi-eau-de-toilette
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (eau de parfum) is printed in the product name and text of the house's own product page. Launch year and perfumer are not stated, so they are not_verified."
+- 'The page prints a Notes line and no pyramid, so notes are unlayered (D-011).'
+- "The page's address contains 'eau-de-toilette', but its title and text say eau de parfum, so the visible label is used."

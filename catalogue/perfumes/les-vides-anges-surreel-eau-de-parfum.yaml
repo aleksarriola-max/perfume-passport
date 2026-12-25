@@ -65,3 +65,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - "Concentration (Eau de Parfum) is printed on the house's own product page and on the bottle label. Launch year and perfumer are not stated on the page, so they are not_verified."
 - 'Notes are those named in the house page Notes line (elemi, lemony citrus, clean musk, balsam wood). The page also says spice, which is left out as it names no material. No pyramid is printed, so notes are unlayered (D-011).'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2f4f4"
+  juice: "#e9eded"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#141414"
+  source: "lva_surreel"
