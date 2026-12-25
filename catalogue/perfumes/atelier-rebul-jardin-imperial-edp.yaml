@@ -1,0 +1,110 @@
+id: atelier-rebul-jardin-imperial-edp
+house: atelier-rebul
+name: Jardin Imperial
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: peach
+    status: verified
+    sources:
+    - h
+  - note: tuberose
+    status: verified
+    sources:
+    - h
+  - note: apple
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: peony
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: freesia
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Jardin Imperial Women's Perfume 12ml | Atelier Rebul"
+    url: https://atelierrebul.be/en/products/jardin-imperial-damesparfum-12ml
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page prints "EAU DE PARFUM" and labels Top, Heart and Base notes; the title uses the generic words "Perfume" and the page's intro text agrees with the labelled notes.
+- Launch year and perfumer not given on the page.
+- Read on the brand's Belgian webshop atelierrebul.be (titled "Official Webshop").
+- The 12 ml page was read; the 100 ml page is the same product.
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#e8ecee"
+  juice: "#f0ead2"
+  cap: "cylinder"
+  cap_colour: "#c99a6a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d2a868"
+  source: "h"

@@ -1,0 +1,116 @@
+id: meo-fusciuni-varanasi-parfum
+house: meo-fusciuni
+name: "Varanasi"
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - mf_varanasi
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "ambergris"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "saffron"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "nutmeg"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "cardamom"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "rose"
+    display: "Roses"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "jasmine"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "ambrette"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "cypriol"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "spikenard"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "incense"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "oud"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "vetiver"
+    status: verified
+    sources:
+    - mf_varanasi
+  - note: "leather"
+    display: "Leather accord"
+    status: verified
+    sources:
+    - mf_varanasi
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mf_varanasi:
+    kind: official
+    title: "Varanasi Parfum - Meo Fusciuni (meofusciuni.com)"
+    url: https://www.meofusciuni.com/en/product/varanasi-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified. Gurjum is not recorded."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#2e2012"
+  juice: "#7a5220"
+  cap: "cylinder"
+  cap_colour: "#0c0c0c"
+  accent: "#c9a44c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#111111"
+  source: "mf_varanasi"

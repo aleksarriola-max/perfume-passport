@@ -1,0 +1,97 @@
+id: skinn-nox-oud-for-him-eau-de-parfum
+house: skinn
+name: Nox Oud For Him
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_nox_oud_for_him
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bitter orange
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  - note: pepper
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  - note: cardamom
+    display: Cardomom
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  heart:
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  - note: cinnamon
+    display: Cinnamon Bark
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  - note: violet leaf
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  - note: tonka bean
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+  - note: amber
+    status: verified
+    sources:
+    - skinn_nox_oud_for_him
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_nox_oud_for_him:
+    kind: official
+    title: Skinn Nox Oud For Him Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-nox-oud-100-ml-eau-de-parfum-for-him-fnxm02pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau De Parfum in the product name on the page) and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not
+  stated on the page, so they are not_verified.

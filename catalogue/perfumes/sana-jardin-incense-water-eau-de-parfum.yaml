@@ -1,0 +1,84 @@
+id: sana-jardin-incense-water-eau-de-parfum
+house: sana-jardin
+name: Incense Water
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sj_incense
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - sj_incense
+  - note: pimento
+    display: Pimento Berry
+    status: verified
+    sources:
+    - sj_incense
+  heart:
+  - note: rose
+    display: Rose Absolute and Rose Oil
+    status: verified
+    sources:
+    - sj_incense
+  - note: rosewater
+    display: Rose Water
+    status: verified
+    sources:
+    - sj_incense
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - sj_incense
+  - note: sandalwood
+    status: verified
+    sources:
+    - sj_incense
+  - note: patchouli
+    status: verified
+    sources:
+    - sj_incense
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sj_incense:
+    kind: official
+    title: Incense Water Eau de Parfum - Sana Jardin UK (sanajardin.com)
+    url: https://sanajardin.com/products/incense-water-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the notes tab lists top, heart and base). Launch year and perfumer are not stated on the page, so they are not_verified.
+- 'Raspberry Leaf (top) is not stored as a note: the catalogue has no leaf note for it and raspberry is a different material.'

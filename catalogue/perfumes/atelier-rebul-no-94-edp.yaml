@@ -1,0 +1,87 @@
+id: atelier-rebul-no-94-edp
+house: atelier-rebul
+name: No. 94
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: amberwood
+    status: verified
+    sources:
+    - h
+  base:
+  - note: pine
+    display: Pine resin
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "No. 94 Women's Perfume 100 ml | Atelier Rebul"
+    url: https://atelierrebul.be/en/products/no-94-damesparfum-100ml
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page prints "EAU DE PARFUM" and labels Top, Heart and Base notes; the title uses the generic words "Perfume" and the page's intro text agrees with the labelled notes.
+- Launch year and perfumer not given on the page.
+- Read on the brand's Belgian webshop atelierrebul.be (titled "Official Webshop").
+- Pine resin stored as pine (house wording kept as display), cedarwood as cedar. The 12 ml and 100 ml pages share the same text.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#e8ecee"
+  juice: "#ead9a2"
+  cap: "block"
+  cap_colour: "#b4b6ba"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c9a96a"
+  source: "h"

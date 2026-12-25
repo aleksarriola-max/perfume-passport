@@ -1,0 +1,90 @@
+id: skinn-nox-pour-homme-eau-de-parfum
+house: skinn
+name: Nox Pour Homme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_nox_pour_homme
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+  - note: cardamom
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+  - note: cinnamon
+    display: Cinnamon Bark
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+  heart:
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+  - note: sandalwood
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+  - note: caramel
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+  - note: vanilla
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+  - note: musk
+    status: verified
+    sources:
+    - skinn_nox_pour_homme
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_nox_pour_homme:
+    kind: official
+    title: Skinn Nox Pour Homme Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-nox-pour-homme-eau-de-parfum-100-ml-fm21pc1.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau De Parfum in the product name on the page) and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not
+  stated on the page, so they are not_verified.

@@ -1,0 +1,89 @@
+id: sana-jardin-air-of-aquarius-eau-de-parfum
+house: sana-jardin
+name: Air of Aquarius
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sj_aquarius
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - sj_aquarius
+  - note: tangerine
+    status: verified
+    sources:
+    - sj_aquarius
+  - note: petitgrain
+    display: Petitgrain Bigarade
+    status: verified
+    sources:
+    - sj_aquarius
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - sj_aquarius
+  - note: rosemary
+    status: verified
+    sources:
+    - sj_aquarius
+  - note: neroli
+    status: verified
+    sources:
+    - sj_aquarius
+  - note: jasmine
+    status: verified
+    sources:
+    - sj_aquarius
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - sj_aquarius
+  - note: ambroxan
+    status: verified
+    sources:
+    - sj_aquarius
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sj_aquarius:
+    kind: official
+    title: Air of Aquarius Eau de Parfum - Sana Jardin UK (sanajardin.com)
+    url: https://sanajardin.com/products/air-of-aquarius-eau-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the notes tab lists top, heart and base). Launch year and perfumer are not stated on the page, so they are not_verified.

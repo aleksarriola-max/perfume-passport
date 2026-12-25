@@ -1,0 +1,125 @@
+id: masque-milano-dolceacqua-edp
+house: masque-milano
+name: "Dolceacqua"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_dolceacqua
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Delphine Thierry"
+  status: verified
+  sources:
+  - mm_dolceacqua
+notes:
+  basis: published
+  top:
+  - note: "lily of the valley"
+    display: "Muguet"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "ivy"
+    display: "Ivy Leaves"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "marjoram"
+    display: "Mediterranean Marjoram"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  heart:
+  - note: "mimosa"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "almond blossom"
+    display: "Almond Flower"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "rose"
+    display: "White Rose"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "ylang-ylang"
+    display: "Ylang-Ylang Nosy Be"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  base:
+  - note: "saffron"
+    display: "Saffron Flower"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "cedar"
+    display: "Cedarwood Virginia"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "benzoin"
+    display: "Benjoin Siam"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "oakmoss"
+    status: verified
+    sources:
+    - mm_dolceacqua
+  - note: "musk"
+    display: "Silky Musks"
+    status: verified
+    sources:
+    - mm_dolceacqua
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_dolceacqua:
+    kind: official
+    title: "Dolceacqua Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/le-donne/dolceacqua/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. The coastal breeze accord is not recorded."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f3efdc"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#f1f1ee"
+  accent: "#d8c9a0"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#6b6a3a"
+  source: "mm_dolceacqua"

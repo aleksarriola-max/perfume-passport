@@ -1,0 +1,124 @@
+id: masque-milano-tango-edp
+house: masque-milano
+name: "Tango"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_tango
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Cécile Zarokian"
+  status: verified
+  sources:
+  - mm_tango
+notes:
+  basis: published
+  top:
+  - note: "bergamot"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "black pepper"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "cardamom"
+    status: verified
+    sources:
+    - mm_tango
+  heart:
+  - note: "jasmine"
+    display: "Sambac jasmine abs"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "rose"
+    display: "Damascena rose oil"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "cumin"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "patchouli"
+    status: verified
+    sources:
+    - mm_tango
+  base:
+  - note: "vanilla"
+    display: "Vanilla bean"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "amber"
+    display: "Amber accord"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "leather"
+    display: "Leather accord"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "benzoin"
+    status: verified
+    sources:
+    - mm_tango
+  - note: "musk"
+    status: verified
+    sources:
+    - mm_tango
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_tango:
+    kind: official
+    title: "Tango Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/tango/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. Melilot is not in the note vocabulary and is left out."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef2f4"
+  juice: "#c8741a"
+  cap: "sculpted"
+  cap_colour: "#141416"
+  accent: "#a9afb8"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#8a8a8a"
+  source: "mm_tango"

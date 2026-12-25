@@ -1,0 +1,90 @@
+id: skinn-sea-breeze-eau-de-parfum
+house: skinn
+name: Sea Breeze
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_sea_breeze
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - skinn_sea_breeze
+  - note: grapefruit
+    status: verified
+    sources:
+    - skinn_sea_breeze
+  - note: tangerine
+    status: verified
+    sources:
+    - skinn_sea_breeze
+  heart:
+  - note: pink pepper
+    status: verified
+    sources:
+    - skinn_sea_breeze
+  - note: clary sage
+    status: verified
+    sources:
+    - skinn_sea_breeze
+  - note: olibanum
+    status: verified
+    sources:
+    - skinn_sea_breeze
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_sea_breeze
+  - note: sandalwood
+    status: verified
+    sources:
+    - skinn_sea_breeze
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - skinn_sea_breeze
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_sea_breeze:
+    kind: official
+    title: Skinn Sea Breeze Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-sea-breeze-eau-de-parfum-pour-homme---100-ml-fcsm01pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau De Parfum in the product name on the page) and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not
+  stated on the page, so they are not_verified.

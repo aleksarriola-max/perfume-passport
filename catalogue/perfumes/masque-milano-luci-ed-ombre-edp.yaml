@@ -1,0 +1,94 @@
+id: masque-milano-luci-ed-ombre-edp
+house: masque-milano
+name: "Luci ed Ombre"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_luci_ed_ombre
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Meo Fusciuni"
+  status: verified
+  sources:
+  - mm_luci_ed_ombre
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "incense"
+    status: verified
+    sources:
+    - mm_luci_ed_ombre
+  - note: "ginger"
+    status: verified
+    sources:
+    - mm_luci_ed_ombre
+  - note: "tuberose"
+    status: verified
+    sources:
+    - mm_luci_ed_ombre
+  - note: "jasmine"
+    status: verified
+    sources:
+    - mm_luci_ed_ombre
+  - note: "moss"
+    status: verified
+    sources:
+    - mm_luci_ed_ombre
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - mm_luci_ed_ombre
+  - note: "patchouli"
+    status: verified
+    sources:
+    - mm_luci_ed_ombre
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_luci_ed_ombre:
+    kind: official
+    title: "Luci ed Ombre Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/luci-ed-ombre/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page groups notes as light notes, chiaroscuros and dark notes rather than top, heart and base, so they are stored unlayered (D-011); incense is named twice and recorded once."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0ee"
+  juice: "#ece6b4"
+  cap: "sculpted"
+  cap_colour: "#0c0c0c"
+  accent: "#b8bcc0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c4c4c4"
+  source: "mm_luci_ed_ombre"

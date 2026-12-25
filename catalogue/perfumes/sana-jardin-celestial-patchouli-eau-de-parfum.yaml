@@ -1,0 +1,93 @@
+id: sana-jardin-celestial-patchouli-eau-de-parfum
+house: sana-jardin
+name: Celestial Patchouli
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sj_patchouli
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coriander
+    display: Coriander Seed
+    status: verified
+    sources:
+    - sj_patchouli
+  heart:
+  - note: iris
+    display: Orris Absolute
+    status: verified
+    sources:
+    - sj_patchouli
+  - note: osmanthus
+    status: verified
+    sources:
+    - sj_patchouli
+  - note: rose
+    status: verified
+    sources:
+    - sj_patchouli
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - sj_patchouli
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - sj_patchouli
+  - note: cinnamon
+    display: Cinnamon Bark
+    status: verified
+    sources:
+    - sj_patchouli
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - sj_patchouli
+  - note: sandalwood
+    status: verified
+    sources:
+    - sj_patchouli
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sj_patchouli:
+    kind: official
+    title: Celestial Patchouli Eau de Parfum - Sana Jardin UK (sanajardin.com)
+    url: https://sanajardin.com/products/celestial-patchouli
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the notes tab lists top, heart and base). Launch year and perfumer are not stated on the page, so they are not_verified.

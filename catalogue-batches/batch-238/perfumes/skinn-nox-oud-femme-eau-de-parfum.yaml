@@ -1,0 +1,113 @@
+id: skinn-nox-oud-femme-eau-de-parfum
+house: skinn
+name: Nox Oud Femme
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_nox_oud_femme
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    display: Pink Pepper Corn
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: apple
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: rum
+    display: Rum Accord
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: raisin
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: saffron
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: incense
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: violet
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: oud
+    display: Oud Wood
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  base:
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: vanilla
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: amber
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+  - note: musk
+    status: verified
+    sources:
+    - skinn_nox_oud_femme
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_nox_oud_femme:
+    kind: official
+    title: Skinn Nox Oud Femme Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-nox-oud-femme-100-ml-eau-de-parfum-for-her-fnxw02pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau De Parfum in the product name on the page) and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not
+  stated on the page, so they are not_verified.

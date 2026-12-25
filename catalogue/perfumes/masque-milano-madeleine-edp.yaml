@@ -1,0 +1,102 @@
+id: masque-milano-madeleine-edp
+house: masque-milano
+name: "Madeleine"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_madeleine
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Fanny Bal"
+  status: verified
+  sources:
+  - mm_madeleine
+notes:
+  basis: published
+  top:
+  - note: "cumin"
+    display: "Cumin Seed Oil"
+    status: verified
+    sources:
+    - mm_madeleine
+  heart:
+  - note: "tuberose"
+    display: "Tuberose Abs"
+    status: verified
+    sources:
+    - mm_madeleine
+  - note: "cypress"
+    display: "Cypress Oil"
+    status: verified
+    sources:
+    - mm_madeleine
+  - note: "geranium"
+    display: "Geranium Oil Egypt"
+    status: verified
+    sources:
+    - mm_madeleine
+  base:
+  - note: "tonka bean"
+    display: "Tonka Bean Abs"
+    status: verified
+    sources:
+    - mm_madeleine
+  - note: "musk"
+    display: "Milky Musks"
+    status: verified
+    sources:
+    - mm_madeleine
+  - note: "vanilla"
+    display: "Vanilla Pods Extract"
+    status: verified
+    sources:
+    - mm_madeleine
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_madeleine:
+    kind: official
+    title: "Madeleine Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/le-donne/madeleine/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. The chestnut and chantilly accords are not recorded."
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f6f1e2"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#d9bf74"
+  accent: "#d9bf74"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c9b878"
+  source: "mm_madeleine"

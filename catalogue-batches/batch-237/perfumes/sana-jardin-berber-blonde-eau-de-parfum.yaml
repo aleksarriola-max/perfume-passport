@@ -1,0 +1,74 @@
+id: sana-jardin-berber-blonde-eau-de-parfum
+house: sana-jardin
+name: Berber Blonde
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sj_berber
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - sj_berber
+  - note: bitter orange
+    status: verified
+    sources:
+    - sj_berber
+  heart:
+  - note: neroli
+    status: verified
+    sources:
+    - sj_berber
+  - note: orange blossom
+    display: Orange Flower Water
+    status: verified
+    sources:
+    - sj_berber
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - sj_berber
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sj_berber:
+    kind: official
+    title: Berber Blonde Eau de Parfum - Sana Jardin UK (sanajardin.com)
+    url: https://sanajardin.com/products/berber-blonde
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the notes tab lists top, heart and base). Launch year and perfumer are not stated on the page, so they are not_verified.
+- Orange Flower Water is stored as orange blossom, as its nearest catalogue note.

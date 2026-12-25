@@ -1,0 +1,92 @@
+id: skinn-noura-nectar-eau-de-parfum
+house: skinn
+name: Noura Nectar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_noura_nectar
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: apple
+    display: Red Apple
+    status: verified
+    sources:
+    - skinn_noura_nectar
+  - note: jasmine sambac
+    status: verified
+    sources:
+    - skinn_noura_nectar
+  - note: cherry
+    status: verified
+    sources:
+    - skinn_noura_nectar
+  heart:
+  - note: tonka bean
+    display: Tonka Bean
+    status: verified
+    sources:
+    - skinn_noura_nectar
+  - note: hazelnut
+    status: verified
+    sources:
+    - skinn_noura_nectar
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_noura_nectar
+  base:
+  - note: cocoa
+    display: Coco Bean
+    status: verified
+    sources:
+    - skinn_noura_nectar
+  - note: vanilla
+    status: verified
+    sources:
+    - skinn_noura_nectar
+  - note: sandalwood
+    status: verified
+    sources:
+    - skinn_noura_nectar
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_noura_nectar:
+    kind: official
+    title: Skinn Noura Nectar Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-noura-nectar-eau-de-parfum-for-her---100-ml-fnrw03pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau De Parfum in the product name on the page) and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not
+  stated on the page, so they are not_verified.

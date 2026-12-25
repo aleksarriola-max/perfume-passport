@@ -92,3 +92,15 @@ sources:
 review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011) and the house's Italian wording is kept as display. Generic 'spezie' and 'fiori' are not recorded. Launch year (2012) and sizes are not recorded as facts here; perfumer not named.
+bottle:
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#2a2110"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#0a0a0a"
+  accent: "#c9a44c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#0e0e0e"
+  source: "mf_notturno"

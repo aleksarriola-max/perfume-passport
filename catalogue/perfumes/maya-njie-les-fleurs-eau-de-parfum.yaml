@@ -1,0 +1,74 @@
+id: maya-njie-les-fleurs-eau-de-parfum
+house: maya-njie
+name: Les Fleurs
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mn_les_fleurs
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mn_les_fleurs
+  - note: neroli
+    status: verified
+    sources:
+    - mn_les_fleurs
+  - note: fig
+    display: Pulpy Fig
+    status: verified
+    sources:
+    - mn_les_fleurs
+  - note: magnolia
+    display: Citrusy Magnolia
+    status: verified
+    sources:
+    - mn_les_fleurs
+  - note: musk
+    display: Floral Musk
+    status: verified
+    sources:
+    - mn_les_fleurs
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mn_les_fleurs:
+    kind: official
+    title: Les Fleurs 50ml - Maya Njie (mayanjie.com)
+    url: https://www.mayanjie.com/products/les-fleurs-cedar-50ml
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page. Launch year and perfumer are not stated on the page, so they are not_verified.
+- House key notes are one list with no layer order, so the notes are unlayered. The key notes also name 'unwilted Wood', a generic wood with no named material, which is not recorded.

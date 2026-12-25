@@ -1,0 +1,100 @@
+id: fulton-and-roark-cloudland-extrait-de-parfum
+house: fulton-and-roark
+name: "Cloudland"
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_cloudland
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "citrus"
+    display: "Citrus Zest"
+    status: verified
+    sources:
+    - fr_cloudland
+  - note: "jasmine"
+    display: "Transparent Jasmine"
+    status: verified
+    sources:
+    - fr_cloudland
+  heart:
+  - note: "jasmine"
+    status: verified
+    sources:
+    - fr_cloudland
+  - note: "ylang-ylang"
+    display: "Ylang Ylang"
+    status: verified
+    sources:
+    - fr_cloudland
+  - note: "cashmeran"
+    status: verified
+    sources:
+    - fr_cloudland
+  base:
+  - note: "patchouli"
+    status: verified
+    sources:
+    - fr_cloudland
+  - note: "musk"
+    display: "Skin Musks"
+    status: verified
+    sources:
+    - fr_cloudland
+  - note: "ambroxan"
+    display: "Ambrox Super"
+    status: verified
+    sources:
+    - fr_cloudland
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_cloudland:
+    kind: official
+    title: "Cloudland Extrait de Parfum - Fulton & Roark (fultonandroark.com)"
+    url: https://fultonandroark.com/products/cloudland-extrait-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated on the page, so they are not_verified. House wording kept as display where it differs from the catalogue note."
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#eef0f0"
+  juice: "#d4d5d0"
+  cap: "cylinder"
+  cap_colour: "#101012"
+  label: "band"
+  label_size: "small"
+  label_colour: "#f2f2f0"
+  source: "fr_cloudland"

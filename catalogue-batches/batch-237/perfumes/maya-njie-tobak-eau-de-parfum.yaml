@@ -1,0 +1,77 @@
+id: maya-njie-tobak-eau-de-parfum
+house: maya-njie
+name: Tobak
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mn_tobak
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tobacco
+    display: Tobacco Leaf
+    status: verified
+    sources:
+    - mn_tobak
+  - note: vetiver
+    status: verified
+    sources:
+    - mn_tobak
+  - note: cinnamon
+    status: verified
+    sources:
+    - mn_tobak
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - mn_tobak
+  - note: musk
+    status: verified
+    sources:
+    - mn_tobak
+  - note: leather
+    status: verified
+    sources:
+    - mn_tobak
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mn_tobak:
+    kind: official
+    title: Tobak 50ml - Maya Njie (mayanjie.com)
+    url: https://www.mayanjie.com/products/tobak-50ml
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page. Launch year and perfumer are not stated on the page, so they are not_verified.
+- House key notes are one list with no layer order, so the notes are unlayered.

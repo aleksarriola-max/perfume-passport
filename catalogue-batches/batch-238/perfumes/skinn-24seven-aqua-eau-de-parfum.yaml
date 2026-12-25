@@ -1,0 +1,76 @@
+id: skinn-24seven-aqua-eau-de-parfum
+house: skinn
+name: 24Seven Aqua
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_24seven_aqua
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grapefruit
+    status: verified
+    sources:
+    - skinn_24seven_aqua
+  - note: bitter orange
+    status: verified
+    sources:
+    - skinn_24seven_aqua
+  heart:
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - skinn_24seven_aqua
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - skinn_24seven_aqua
+  - note: tonka bean
+    status: verified
+    sources:
+    - skinn_24seven_aqua
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_24seven_aqua:
+    kind: official
+    title: Skinn 24Seven Aqua Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-24seven-aqua-100-ml-eau-de-parfum-ftsm01pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau De Parfum in the product name on the page) and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not
+  stated on the page, so they are not_verified.
+- 'House-named notes not stored because they are not in the vocabulary: Spices (heart).'

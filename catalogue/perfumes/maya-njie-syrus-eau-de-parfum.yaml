@@ -1,0 +1,101 @@
+id: maya-njie-syrus-eau-de-parfum
+house: maya-njie
+name: Syrus
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mn_syrus
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mn_syrus
+  - note: peach
+    status: verified
+    sources:
+    - mn_syrus
+  - note: jasmine
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - mn_syrus
+  - note: lilac
+    status: verified
+    sources:
+    - mn_syrus
+  - note: sea salt
+    status: verified
+    sources:
+    - mn_syrus
+  - note: clary sage
+    status: verified
+    sources:
+    - mn_syrus
+  - note: iris
+    status: verified
+    sources:
+    - mn_syrus
+  - note: ambergris
+    status: verified
+    sources:
+    - mn_syrus
+  - note: rosewood
+    status: verified
+    sources:
+    - mn_syrus
+  - note: cedar
+    display: Virginian Cedar
+    status: verified
+    sources:
+    - mn_syrus
+  - note: oakmoss
+    status: verified
+    sources:
+    - mn_syrus
+  - note: sandalwood
+    status: verified
+    sources:
+    - mn_syrus
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mn_syrus:
+    kind: official
+    title: Syrus 50ml - Maya Njie (mayanjie.com)
+    url: https://www.mayanjie.com/products/syrus-50ml-copy
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page. Launch year and perfumer are not stated on the page, so they are not_verified.
+- House key notes are one list with no layer order, so the notes are unlayered.

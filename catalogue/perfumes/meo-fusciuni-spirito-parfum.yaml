@@ -1,0 +1,113 @@
+id: meo-fusciuni-spirito-parfum
+house: meo-fusciuni
+name: "Spirito"
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - mf_spirito
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "angelica"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "chamomile"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "carrot seed"
+    display: "Carrot Seeds"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "cypress"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "myrtle"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "hyssop"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "lavender"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "vetiver"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "guaiac wood"
+    display: "Guaiac Wood"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "elemi"
+    status: verified
+    sources:
+    - mf_spirito
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - mf_spirito
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mf_spirito:
+    kind: official
+    title: "Spirito Parfum - Meo Fusciuni (meofusciuni.com)"
+    url: https://www.meofusciuni.com/en/product/spirito-parfum/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#2e2012"
+  juice: "#7a5220"
+  cap: "cylinder"
+  cap_colour: "#0c0c0c"
+  accent: "#c9a44c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#111111"
+  source: "mf_spirito"

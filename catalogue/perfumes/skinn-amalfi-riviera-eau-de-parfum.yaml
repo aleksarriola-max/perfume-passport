@@ -1,0 +1,92 @@
+id: skinn-amalfi-riviera-eau-de-parfum
+house: skinn
+name: Amalfi Riviera
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_amalfi_riviera
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+  - note: lemon
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+  - note: mandarin
+    display: Green Mandarin
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+  heart:
+  - note: ginger
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+  - note: vetiver
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+  - note: black pepper
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+  - note: sea salt
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+  - note: marine
+    display: Marine Accord
+    status: verified
+    sources:
+    - skinn_amalfi_riviera
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_amalfi_riviera:
+    kind: official
+    title: Skinn Amalfi Riviera Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-amalfi-riviera-unisex-eau-de-parfum-90-ml-faqu02pk.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau De Parfum in the product name on the page) and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not
+  stated on the page, so they are not_verified.

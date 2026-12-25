@@ -1,0 +1,79 @@
+id: sana-jardin-jaipur-chant-eau-de-parfum
+house: sana-jardin
+name: Jaipur Chant
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sj_jaipur
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - sj_jaipur
+  - note: clove
+    display: Clove Leaf
+    status: verified
+    sources:
+    - sj_jaipur
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - sj_jaipur
+  - note: jasmine
+    display: Jasmine Absolute
+    status: verified
+    sources:
+    - sj_jaipur
+  - note: narcissus
+    display: Narcisse
+    status: verified
+    sources:
+    - sj_jaipur
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - sj_jaipur
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sj_jaipur:
+    kind: official
+    title: Jaipur Chant Eau de Parfum - Sana Jardin UK (sanajardin.com)
+    url: https://sanajardin.com/products/jaipur-chant
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the notes tab lists top, heart and base). Launch year and perfumer are not stated on the page, so they are not_verified.

@@ -1,0 +1,79 @@
+id: skinn-24seven-woody-eau-de-parfum
+house: skinn
+name: 24Seven Woody
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - skinn_24seven_woody
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lavender
+    status: verified
+    sources:
+    - skinn_24seven_woody
+  - note: patchouli
+    status: verified
+    sources:
+    - skinn_24seven_woody
+  heart:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - skinn_24seven_woody
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - skinn_24seven_woody
+  base:
+  - note: amber
+    status: verified
+    sources:
+    - skinn_24seven_woody
+  - note: vanilla
+    status: verified
+    sources:
+    - skinn_24seven_woody
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  skinn_24seven_woody:
+    kind: official
+    title: Skinn 24Seven Woody Eau De Parfum - SKINN by Titan (skinn.in)
+    url: https://www.skinn.in/product/skinn-24seven-woody-100-ml-eau-de-parfum-ftsm02pc.html
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau De Parfum in the product name on the page) and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not
+  stated on the page, so they are not_verified.

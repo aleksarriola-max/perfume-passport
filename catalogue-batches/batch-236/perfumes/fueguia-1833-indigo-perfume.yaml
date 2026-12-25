@@ -1,0 +1,78 @@
+id: fueguia-1833-indigo-perfume
+house: fueguia-1833
+name: Indigo
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2022
+  status: verified
+  sources:
+  - h
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: indigofera
+    status: verified
+    sources:
+    - h
+  - note: sage
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    status: verified
+    sources:
+    - h
+  - note: geranium
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Indigo
+    url: https://www.fueguia.eu/products/indigo
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page lists the 100 ml and 30 ml sizes as "Perfume" (D-017) and sells the 8 ml Pura Esencia and 5 ml Bitácora de Composición as separate products; only the Perfume is covered here.
+- The house gives an Acorde (tonic, dominant, sub-dominant) and a Melodía, not top, heart and base, so notes are one unlayered list of the Melodía (D-011); acorde-only materials are not stored.
+- Year launched is printed on the page. No perfumer named.

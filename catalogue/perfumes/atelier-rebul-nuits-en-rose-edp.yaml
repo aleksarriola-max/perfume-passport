@@ -1,0 +1,82 @@
+id: atelier-rebul-nuits-en-rose-edp
+house: atelier-rebul
+name: Nuits en Rose
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  base:
+  - note: oud
+    display: Agarwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: "Nuits en Rose Women's Perfume 100 ml | Atelier Rebul"
+    url: https://atelierrebul.be/en/products/nuits-en-rose-damesparfum-100ml
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page prints "EAU DE PARFUM" and labels Top, Heart and Base notes; the title uses the generic words "Perfume" and the page's intro text agrees with the labelled notes.
+- Launch year and perfumer not given on the page.
+- Read on the brand's Belgian webshop atelierrebul.be (titled "Official Webshop").
+- Agarwood stored as oud (display kept). Exactly 4 notes, the ship minimum.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#e8ecee"
+  juice: "#e6d490"
+  cap: "block"
+  cap_colour: "#c4c6ca"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c9a35e"
+  source: "h"

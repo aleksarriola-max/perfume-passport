@@ -1,0 +1,88 @@
+id: meo-fusciuni-amara-vita-parfum
+house: meo-fusciuni
+name: "Amara Vita"
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - mf_amara_vita
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "cocoa"
+    display: "Cocoa"
+    status: verified
+    sources:
+    - mf_amara_vita
+  - note: "raspberry"
+    status: verified
+    sources:
+    - mf_amara_vita
+  - note: "orange"
+    display: "Candied Orange"
+    status: verified
+    sources:
+    - mf_amara_vita
+  - note: "iris"
+    status: verified
+    sources:
+    - mf_amara_vita
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - mf_amara_vita
+  - note: "tonka bean"
+    status: verified
+    sources:
+    - mf_amara_vita
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mf_amara_vita:
+    kind: official
+    title: "Amara Vita Parfum - Meo Fusciuni (meofusciuni.com)"
+    url: https://www.meofusciuni.com/en/product/amara-vita/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#2e2012"
+  juice: "#7a5220"
+  cap: "cylinder"
+  cap_colour: "#0c0c0c"
+  accent: "#c9a44c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#111111"
+  source: "mf_amara_vita"

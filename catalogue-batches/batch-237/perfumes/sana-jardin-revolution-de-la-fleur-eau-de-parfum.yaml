@@ -1,0 +1,83 @@
+id: sana-jardin-revolution-de-la-fleur-eau-de-parfum
+house: sana-jardin
+name: Revolution de la Fleur
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - sj_revolution
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: rose
+    status: verified
+    sources:
+    - sj_revolution
+  - note: frangipani
+    status: verified
+    sources:
+    - sj_revolution
+  heart:
+  - note: orange blossom
+    display: Orange Flower Absolute
+    status: verified
+    sources:
+    - sj_revolution
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - sj_revolution
+  - note: jasmine
+    status: verified
+    sources:
+    - sj_revolution
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - sj_revolution
+  - note: sandalwood
+    status: verified
+    sources:
+    - sj_revolution
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  sj_revolution:
+    kind: official
+    title: Revolution De La Fleur Eau de Parfum - Sana Jardin UK (sanajardin.com)
+    url: https://sanajardin.com/products/revolution-de-la-fleur
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum) and notes come from the house's own product page (the notes tab lists top, heart and base). Launch year and perfumer are not stated on the page, so they are not_verified.
+- Orange Flower Absolute is stored as orange blossom, as its nearest catalogue note.

@@ -1,0 +1,114 @@
+id: masque-milano-romanza-edp
+house: masque-milano
+name: "Romanza"
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mm_romanza
+launch_year:
+  status: not_verified
+perfumer:
+  value: "Cristiano Canali"
+  status: verified
+  sources:
+  - mm_romanza
+notes:
+  basis: unlayered
+  unlayered:
+  - note: "absinthe"
+    display: "Absinth (Artemisia)"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "orange blossom"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "angelica"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "narcissus"
+    display: "French Narcissus Abs."
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "violet leaf"
+    display: "Violet Leaves"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "jasmine"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "vetiver"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "cedar"
+    display: "Cedarwood"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "patchouli"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "amber"
+    display: "Amber Accord"
+    status: verified
+    sources:
+    - mm_romanza
+  - note: "myrrh"
+    status: verified
+    sources:
+    - mm_romanza
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mm_romanza:
+    kind: official
+    title: "Romanza Eau de Parfum - MASQUE Milano (masquemilano.com)"
+    url: https://masquemilano.com/opera/romanza/
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page groups notes under three named parts (the appearance, the soul, the ineluctable), not top, heart and base, so they are stored unlayered (D-011)."
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef2f4"
+  juice: "#dccb1e"
+  cap: "sculpted"
+  cap_colour: "#141416"
+  accent: "#a9afb8"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#8a8a8a"
+  source: "mm_romanza"

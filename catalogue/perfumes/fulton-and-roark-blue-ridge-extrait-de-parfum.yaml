@@ -1,0 +1,88 @@
+id: fulton-and-roark-blue-ridge-extrait-de-parfum
+house: fulton-and-roark
+name: "Blue Ridge"
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - fr_blue_ridge
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: "citron"
+    status: verified
+    sources:
+    - fr_blue_ridge
+  - note: "musk"
+    display: "White Musk"
+    status: verified
+    sources:
+    - fr_blue_ridge
+  heart:
+  - note: "sage"
+    status: verified
+    sources:
+    - fr_blue_ridge
+  - note: "jasmine"
+    status: verified
+    sources:
+    - fr_blue_ridge
+  base:
+  - note: "sandalwood"
+    status: verified
+    sources:
+    - fr_blue_ridge
+  - note: "amber"
+    status: verified
+    sources:
+    - fr_blue_ridge
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_blue_ridge:
+    kind: official
+    title: "Blue Ridge Extrait de Parfum - Fulton & Roark (fultonandroark.com)"
+    url: https://fultonandroark.com/products/blue-ridge-extrait-de-parfum
+    accessed: '2026-12-25'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- "Concentration (Extrait de Parfum in the page title and product line) and the top, heart and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated on the page, so they are not_verified. House wording kept as display where it differs from the catalogue note."
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#17171a"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#101012"
+  label: "band"
+  label_size: "small"
+  label_colour: "#f2f2f0"
+  source: "fr_blue_ridge"
