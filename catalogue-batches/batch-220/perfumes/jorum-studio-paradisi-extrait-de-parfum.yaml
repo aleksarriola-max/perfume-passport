@@ -1,0 +1,109 @@
+id: jorum-studio-paradisi-extrait-de-parfum
+house: jorum-studio
+name: Paradisi
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - js_paradisi
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: grapefruit
+    status: verified
+    sources:
+    - js_paradisi
+  - note: orange
+    status: verified
+    sources:
+    - js_paradisi
+  - note: guava
+    status: verified
+    sources:
+    - js_paradisi
+  - note: honeysuckle
+    status: verified
+    sources:
+    - js_paradisi
+  - note: cucumber
+    status: verified
+    sources:
+    - js_paradisi
+  - note: pink pepper
+    status: verified
+    sources:
+    - js_paradisi
+  - note: magnolia
+    status: verified
+    sources:
+    - js_paradisi
+  - note: passion flower
+    display: 'Passionflower'
+    status: verified
+    sources:
+    - js_paradisi
+  - note: treemoss
+    display: 'Tree Moss'
+    status: verified
+    sources:
+    - js_paradisi
+  - note: mushroom
+    status: verified
+    sources:
+    - js_paradisi
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - js_paradisi
+  - note: patchouli
+    status: verified
+    sources:
+    - js_paradisi
+  - note: soil
+    status: verified
+    sources:
+    - js_paradisi
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_paradisi:
+    kind: official
+    title: 'Paradisi Extrait de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/paradisi-extrait-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Extrait de Parfum).'
+- '"Tree Moss Absolute" is stored as treemoss (D-015). Mushroom is a new note.'
+- Launch year and perfumer are not stated on the product page.

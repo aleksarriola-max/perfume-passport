@@ -1,0 +1,92 @@
+id: santa-eulalia-marinis-edp
+house: santa-eulalia
+name: Marinis
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_marinis
+launch_year:
+  status: not_verified
+perfumer:
+  value: Christian Vermorel
+  status: verified
+  sources:
+  - se_marinis
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - se_marinis
+  - note: marine
+    display: 'Marine Accord'
+    status: verified
+    sources:
+    - se_marinis
+  - note: fennel
+    status: verified
+    sources:
+    - se_marinis
+  heart:
+  - note: heliotrope
+    status: verified
+    sources:
+    - se_marinis
+  - note: orange blossom
+    status: verified
+    sources:
+    - se_marinis
+  - note: laurel leaf
+    display: 'Laurel'
+    status: verified
+    sources:
+    - se_marinis
+  base:
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - se_marinis
+  - note: musk
+    display: 'White Musk'
+    status: verified
+    sources:
+    - se_marinis
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_marinis:
+    kind: official
+    title: 'Perfume Marinis - Santa Eulalia (santaeulalia.com, Spanish page)'
+    url: https://www.santaeulalia.com/products/santa-eulalia-perfume-marinis
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers as labelled; seaweed and salt appear only in the prose and are excluded. Laurel is stored as laurel leaf with a display name; marine accord as marine.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: seaweed, salt.'

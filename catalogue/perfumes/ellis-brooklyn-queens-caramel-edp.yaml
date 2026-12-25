@@ -1,0 +1,119 @@
+id: ellis-brooklyn-queens-caramel-edp
+house: ellis-brooklyn
+name: Queens Caramel
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_queens_caramel
+launch_year:
+  status: not_verified
+perfumer:
+  value: Gabriela Chelariu
+  status: verified
+  sources:
+  - eb_queens_caramel
+notes:
+  basis: published
+  top:
+  - note: caramel
+    status: verified
+    sources:
+    - eb_queens_caramel
+  - note: honey
+    display: Wild Honey
+    status: verified
+    sources:
+    - eb_queens_caramel
+  - note: salt
+    display: Pink Salt
+    status: verified
+    sources:
+    - eb_queens_caramel
+  heart:
+  - note: coconut
+    display: Whipped Coconut
+    status: verified
+    sources:
+    - eb_queens_caramel
+  - note: vanilla orchid
+    status: verified
+    sources:
+    - eb_queens_caramel
+  - note: white chocolate
+    status: verified
+    sources:
+    - eb_queens_caramel
+  - note: jasmine
+    status: verified
+    sources:
+    - eb_queens_caramel
+  base:
+  - note: vanilla
+    display: Vanilla Bourbon
+    status: verified
+    sources:
+    - eb_queens_caramel
+  - note: amber woods
+    status: verified
+    sources:
+    - eb_queens_caramel
+  - note: tonka bean
+    status: verified
+    sources:
+    - eb_queens_caramel
+  - note: musk
+    display: Milky Musks
+    status: verified
+    sources:
+    - eb_queens_caramel
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_queens_caramel:
+    kind: official
+    title: Queens Caramel Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/queens-caramel-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- 'House-named entries with no catalogue note are excluded: Maple Sugar.'
+- Perfumer taken from the page's Perfumer line (one official source). Launch year is not on the page.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f0a050"
+  juice: "#f08020"
+  cap: "cylinder"
+  cap_colour: "#f8f8f8"
+  accent: "#c9a43c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#fafafa"
+  source: "eb_queens_caramel"

@@ -1,0 +1,76 @@
+id: d-s-durga-crush-balls-edp
+house: d-s-durga
+name: Crush Balls
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: grass
+    display: Green Grass
+    status: verified
+    sources:
+    - h
+  - note: rosemary
+    status: verified
+    sources:
+    - h
+  - note: pine
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cotton
+    display: White Cotton
+    status: verified
+    sources:
+    - h
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Crush Balls - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/crush-balls
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- 'Left out: Yellow Fuzz, Hedge Flowers, Sporty Accord and Hard Court (accords or too generic). Limited edition.'

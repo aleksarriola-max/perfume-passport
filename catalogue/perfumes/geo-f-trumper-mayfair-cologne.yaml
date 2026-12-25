@@ -1,0 +1,91 @@
+id: geo-f-trumper-mayfair-cologne
+house: geo-f-trumper
+name: Mayfair
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - gft_mayfair
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tonka bean
+    status: verified
+    sources:
+    - gft_mayfair
+  - note: honey
+    display: 'White Honey'
+    status: verified
+    sources:
+    - gft_mayfair
+  - note: lotus
+    status: verified
+    sources:
+    - gft_mayfair
+  - note: pear
+    status: verified
+    sources:
+    - gft_mayfair
+  - note: amber
+    status: verified
+    sources:
+    - gft_mayfair
+  - note: sandalwood
+    status: verified
+    sources:
+    - gft_mayfair
+  - note: musk
+    status: verified
+    sources:
+    - gft_mayfair
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gft_mayfair:
+    kind: official
+    title: 'Mayfair Cologne - Geo. F. Trumper (trumpers.com)'
+    url: https://www.trumpers.com/product/mayfair-cologne/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The page contradicts itself on layers: the short text puts lotus and pear in the finish, the long text puts them in the opening. No layers are used; all notes are unlayered (D-011).'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#d8d8d0"
+  juice: "#ece6a0"
+  cap: "tall-cylinder"
+  cap_colour: "#c9a64a"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a2858"
+  source: "gft_mayfair"

@@ -1,0 +1,56 @@
+id: stora-skuggan-pine-edp
+house: stora-skuggan
+name: Pine
+live: false
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ss_pine
+launch_year:
+  value: 2024
+  status: verified
+  sources:
+  - ss_pine
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pine
+    status: verified
+    sources:
+    - ss_pine
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ss_pine:
+    kind: official
+    title: Pine - STORA SKUGGAN (storaskuggan.com)
+    url: https://www.storaskuggan.com/products/pine
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Draft: the page''s NOTES list is the single word PINE repeated ten times, so only one distinct note
+  can be verified (minimum to ship is 4). Concentration (Eau de Parfum) and launch year (2024) are printed
+  on the page. Shown as sold out on the collection page.'

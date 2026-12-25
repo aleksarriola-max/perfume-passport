@@ -1,0 +1,93 @@
+id: ellis-brooklyn-sweet-edp
+house: ellis-brooklyn
+name: Sweet
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Jerome Epinette
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - h
+  - note: ambrette
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - h
+  - note: heliotrope
+    status: verified
+    sources:
+    - h
+  base:
+  - note: marshmallow
+    status: verified
+    sources:
+    - h
+  - note: white amber
+    status: verified
+    sources:
+    - h
+  - note: cashmere
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Sweet Eau de Parfum — Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/sweet-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- Layers are the house's Top, Mid and Dry lists, mapped to top, heart and base. The page heading reads "SWEET EAU DE PARFUM".
+- Perfumer Jerome Epinette is named on the house page; launch year is not given.

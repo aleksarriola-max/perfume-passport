@@ -1,0 +1,8 @@
+id,reason
+aesop,"aesop.com: robots.txt allows crawling (Crawl-delay 5) but the fragrance category page returned a Cloudflare 'Just a moment / performing security verification' bot check; stopped, not retried, no Aesop page read. Replaced by Santa Maria Novella"
+dossier,"dossier.co: robots.txt names ClaudeBot and Claude-SearchBot/Claude-User (Allow rules, but named); skipped unread per batch rule"
+shiseido,"shiseido.com US robots.txt allows crawling but the US fragrance category returns 'no results'; shiseido.co.uk /gb/en/fragrance/ redirects to a makeup category with no perfumes listed. No current official fragrance listing found, so no new perfumes; not retried"
+d-s-durga-remaining-parfums,"Further D.S. & Durga eau de parfum pages (about 10 more on the collection page, plus the 'Collection' pages 2-4 not opened) not read in this batch: volume, not a block. Candles, auto fragrance, hand soap and lotion, samples, bundles and 10 mL sizes are not perfumes and are out of scope"
+santa-maria-novella-edp-acqua,"Acqua Eau de Parfum (us.smnovella.com/products/edpacqua) not read in this batch: volume, not a block"
+santa-maria-novella-edp-quercia,"Quercia Eau de Parfum (us.smnovella.com/products/edpquercia) not read in this batch: volume, not a block"
+santa-maria-novella-eau-de-cologne-range,"Eau de Cologne line (collection /collections/eau-de-cologne), Acqua della Regina, Tabacco Toscano and Angeli di Firenze not read in this batch: volume, not a block"

@@ -1,0 +1,90 @@
+id: jorum-studio-pentimento-edp
+house: jorum-studio
+name: Pentimento
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - js_pentimento
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: tiare
+    status: verified
+    sources:
+    - js_pentimento
+  - note: orchid
+    status: verified
+    sources:
+    - js_pentimento
+  - note: hazelnut
+    status: verified
+    sources:
+    - js_pentimento
+  - note: broom
+    status: verified
+    sources:
+    - js_pentimento
+  - note: carob
+    status: verified
+    sources:
+    - js_pentimento
+  - note: tobacco flower
+    status: verified
+    sources:
+    - js_pentimento
+  - note: vanilla
+    status: verified
+    sources:
+    - js_pentimento
+  - note: rum
+    status: verified
+    sources:
+    - js_pentimento
+  - note: tonka bean
+    status: verified
+    sources:
+    - js_pentimento
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_pentimento:
+    kind: official
+    title: 'Pentimento Eau de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/pentimento-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Eau de Parfum).'
+- 'Carob is a new note.'
+- Launch year and perfumer are not stated on the product page.

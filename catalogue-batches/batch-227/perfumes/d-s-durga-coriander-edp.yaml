@@ -1,0 +1,91 @@
+id: d-s-durga-coriander-edp
+house: d-s-durga
+name: Coriander
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: coriander
+    status: verified
+    sources:
+    - h
+  - note: pepper
+    status: verified
+    sources:
+    - h
+  - note: juniper
+    display: Juniper Needle
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: geranium
+    status: verified
+    sources:
+    - h
+  - note: clove
+    display: Clove Stem
+    status: verified
+    sources:
+    - h
+  - note: clary sage
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: magnolia
+    status: verified
+    sources:
+    - h
+  - note: mace
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Coriander - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/coriander
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
+  the house page labels the notes Top, Heart and Base.'

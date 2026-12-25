@@ -1,0 +1,126 @@
+id: jorum-studio-askr-extrait-de-parfum
+house: jorum-studio
+name: Askr
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - js_askr
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: chamomile
+    status: verified
+    sources:
+    - js_askr
+  - note: angelica
+    status: verified
+    sources:
+    - js_askr
+  - note: elemi
+    status: verified
+    sources:
+    - js_askr
+  - note: sichuan pepper
+    status: verified
+    sources:
+    - js_askr
+  - note: galbanum
+    status: verified
+    sources:
+    - js_askr
+  - note: salt
+    status: verified
+    sources:
+    - js_askr
+  - note: elm
+    status: verified
+    sources:
+    - js_askr
+  - note: calamus
+    status: verified
+    sources:
+    - js_askr
+  - note: cedar
+    display: 'Atlas Cedar'
+    status: verified
+    sources:
+    - js_askr
+  - note: iris
+    display: 'Orris'
+    status: verified
+    sources:
+    - js_askr
+  - note: copal
+    status: verified
+    sources:
+    - js_askr
+  - note: driftwood
+    status: verified
+    sources:
+    - js_askr
+  - note: sea moss
+    display: 'Seamoss'
+    status: verified
+    sources:
+    - js_askr
+  - note: ambergris
+    status: verified
+    sources:
+    - js_askr
+  - note: papyrus
+    status: verified
+    sources:
+    - js_askr
+  - note: vetiver
+    status: verified
+    sources:
+    - js_askr
+  - note: woodruff
+    status: verified
+    sources:
+    - js_askr
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - smoky
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_askr:
+    kind: official
+    title: 'Askr Extrait de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/askr
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Extrait de Parfum).'
+- 'Ash is excluded (the tree or a smoke note is not clear from the page). Prose mentions of fresh hay are not in the lists and are excluded.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: ash.'
+- Launch year and perfumer are not stated on the product page.

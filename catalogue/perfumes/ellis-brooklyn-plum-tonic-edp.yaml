@@ -1,0 +1,113 @@
+id: ellis-brooklyn-plum-tonic-edp
+house: ellis-brooklyn
+name: Plum Tonic
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_plum_tonic
+launch_year:
+  status: not_verified
+perfumer:
+  value: Nicole Mancini
+  status: verified
+  sources:
+  - eb_plum_tonic
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Sparkling Mandarin
+    status: verified
+    sources:
+    - eb_plum_tonic
+  - note: plum
+    display: Plum Nectar
+    status: verified
+    sources:
+    - eb_plum_tonic
+  - note: acai
+    display: Açaí
+    status: verified
+    sources:
+    - eb_plum_tonic
+  heart:
+  - note: peony
+    display: Peony Petals
+    status: verified
+    sources:
+    - eb_plum_tonic
+  - note: iris
+    display: Iris Flower
+    status: verified
+    sources:
+    - eb_plum_tonic
+  - note: violet leaf
+    status: verified
+    sources:
+    - eb_plum_tonic
+  base:
+  - note: amber
+    display: Amber Crystals
+    status: verified
+    sources:
+    - eb_plum_tonic
+  - note: cashmere wood
+    display: Cashmere Woods
+    status: verified
+    sources:
+    - eb_plum_tonic
+  - note: musk
+    display: Sugared Musks
+    status: verified
+    sources:
+    - eb_plum_tonic
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_plum_tonic:
+    kind: official
+    title: Plum Tonic Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/plum-tonic-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- Perfumer taken from the page's Perfumer line (one official source). Launch year is not on the page.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#c06088"
+  juice: "#8a1040"
+  cap: "cylinder"
+  cap_colour: "#f8f8f8"
+  accent: "#c9a43c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#fafafa"
+  source: "eb_plum_tonic"

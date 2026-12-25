@@ -1,0 +1,90 @@
+id: fueguia-1833-alhambra-perfume
+house: fueguia-1833
+name: Alhambra
+live: true
+concentration:
+  value: Perfume
+  status: verified
+  sources:
+  - h
+launch_year:
+  value: 2018
+  status: verified
+  sources:
+  - h
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: broom
+    display: Retama Negra
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rosa del Monte
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    display: Santalum
+    status: verified
+    sources:
+    - h
+  - note: cistus
+    status: verified
+    sources:
+    - h
+  - note: olibanum
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Alhambra
+    url: https://www.fueguia.eu/products/alhambra
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The page lists the 100 ml and 30 ml sizes as "Perfume" (D-017) and sells the 8 ml Pura Esencia and 5 ml Bitácora de Composición
+  as separate products; only the Perfume is covered here.
+- The house gives an Acorde (tonic, dominant, sub-dominant) and a Melodía, not top, heart and base, so notes are one unlayered
+  list (D-011).
+- Year launched is printed on the page. No perfumer named.
+- Retama negra stored as broom. Rose and sandalwood each appear twice on the page (as Rosa del Monte / Rose and Santalum /
+  Sandalwood) and are stored once.

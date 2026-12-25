@@ -1,0 +1,88 @@
+id: monegal-black-sheep-edp
+house: monegal
+name: Black Sheep
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_black_sheep
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: citrus
+    status: verified
+    sources:
+    - mo_black_sheep
+  - note: rum
+    status: verified
+    sources:
+    - mo_black_sheep
+  - note: cassis
+    status: verified
+    sources:
+    - mo_black_sheep
+  - note: coconut
+    status: verified
+    sources:
+    - mo_black_sheep
+  - note: jasmine
+    status: verified
+    sources:
+    - mo_black_sheep
+  - note: artemisia
+    status: verified
+    sources:
+    - mo_black_sheep
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - mo_black_sheep
+  - note: patchouli
+    status: verified
+    sources:
+    - mo_black_sheep
+  - note: musk
+    status: verified
+    sources:
+    - mo_black_sheep
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - playful
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_black_sheep:
+    kind: official
+    title: 'Black Sheep Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/black-sheep/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- Launch year and perfumer are not stated on the product page.

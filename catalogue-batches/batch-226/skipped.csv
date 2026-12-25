@@ -1,0 +1,12 @@
+id,reason
+bdk-parfums-oud-paradisio-absolue-de-parfum,"Oud Paradisio: the house prints the label 'Absolue de Parfum', which is not in catalogue/lists.yaml; not read"
+bdk-parfums-silver-ceremony-absolue-de-parfum,"Silver Ceremony: the house prints the label 'Absolue de Parfum', which is not in catalogue/lists.yaml; not read"
+bdk-parfums-stellar-silk-absolue-de-parfum,"Stellar Silk: the page prints 'Absolue de Parfum', which is not in catalogue/lists.yaml; notes not stored"
+bdk-parfums-sets-bodycare-candles-laundry,"BDK sitemap items that are not perfumes (hair mists, bodycare, cleansing gels and milks, candles, Eau de Lessive, coffrets and discovery sets, gift card, the -parfums/-perfume/-soin-parfume family sets) were not read"
+vilhelm-parfumerie-all-new,"vilhelmparfumerie.com redirected my tab to us.vilhelmparfumerie.com on every product and collection load (lucky-yellow gave a 404 on .com, 125th-bloom redirected to us.). The us. pages print no concentration in text (earlier finding), so no new Vilhelm passport was written. The .com product sitemap URL could not be used either (the tool redacted its range value). Seen in listings but not created: 125th & Bloom, Chimilka, Lucky Yellow, Poet of Berlin, Morning Chess, Room Service, Dear Lord, The Gold Collection"
+ellis-brooklyn-vanilla-milk-vial,"Vanilla Milk 1.5 ml vial page (/products/vanilla-milk) read once by mistake; it is a sample vial, not used as the source. The passport uses the full-size Eau de Parfum page"
+ellis-brooklyn-mini-guava-granita-edp,"Mini and travel-spray sizes, 1.5 ml vials, duos, trios and sets are the same perfumes in other sizes or gift sets; not separate passports"
+ellis-brooklyn-mist-oil,"Mist and oil products are out of scope for this batch (task rule); none read"
+carner-barcelona-non-perfume,"Carner sitemap items that are candles, room perfumes, hair perfume (Costarela Hair Perfume), hand and body care, shampoo, sample sets, miniature sets, 15 ml/10 ml roll-on size listings, gift card and bags were not read. Costarela, Cuirs, D600, Fig Man and Helix already have passports"
+carner-barcelona-bestial-full-collection-set,"Bestial Full Collection Set is a set of the Bestium, Felino and Drakon Extraits, not a separate perfume"
+carner-barcelona-valcone,"Valcone is mentioned in a customer review but /products/valcone-perfume gave a 404 and it is not in the sitemap; nothing to read"

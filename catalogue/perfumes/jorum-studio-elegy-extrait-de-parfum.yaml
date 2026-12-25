@@ -1,0 +1,135 @@
+id: jorum-studio-elegy-extrait-de-parfum
+house: jorum-studio
+name: Elegy
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - js_elegy
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - js_elegy
+  - note: lavender
+    status: verified
+    sources:
+    - js_elegy
+  - note: petitgrain
+    status: verified
+    sources:
+    - js_elegy
+  - note: heather
+    status: verified
+    sources:
+    - js_elegy
+  - note: rose
+    status: verified
+    sources:
+    - js_elegy
+  - note: jasmine
+    status: verified
+    sources:
+    - js_elegy
+  - note: orange blossom
+    display: 'Orange Flower'
+    status: verified
+    sources:
+    - js_elegy
+  - note: geranium
+    display: 'Geranium Bourbon'
+    status: verified
+    sources:
+    - js_elegy
+  - note: ambrette
+    status: verified
+    sources:
+    - js_elegy
+  - note: benzoin
+    status: verified
+    sources:
+    - js_elegy
+  - note: cedar
+    status: verified
+    sources:
+    - js_elegy
+  - note: patchouli
+    status: verified
+    sources:
+    - js_elegy
+  - note: hay
+    status: verified
+    sources:
+    - js_elegy
+  - note: oakmoss
+    status: verified
+    sources:
+    - js_elegy
+  - note: musk
+    status: verified
+    sources:
+    - js_elegy
+  - note: labdanum
+    status: verified
+    sources:
+    - js_elegy
+  - note: ambergris
+    status: verified
+    sources:
+    - js_elegy
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - formal
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_elegy:
+    kind: official
+    title: 'Elegy Extrait de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/elegy-extrait-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Extrait de Parfum).'
+- 'The page marks musk and ambergris as of synthetic origin; they are kept as notes. Heather is a new note; "Heather Absolute" and other absolutes are display names.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0f2"
+  juice: "#e8ecd0"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f4f4f6"
+  source: "js_elegy"

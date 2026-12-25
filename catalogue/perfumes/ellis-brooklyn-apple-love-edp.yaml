@@ -1,0 +1,124 @@
+id: ellis-brooklyn-apple-love-edp
+house: ellis-brooklyn
+name: Apple Love
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_apple_love
+launch_year:
+  status: not_verified
+perfumer:
+  value: Pierre Negrin
+  status: verified
+  sources:
+  - eb_apple_love
+notes:
+  basis: published
+  top:
+  - note: apple
+    display: Red Apple
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: mandarin
+    display: Mandarin Sfuma
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: peach
+    display: Peach Skin
+    status: verified
+    sources:
+    - eb_apple_love
+  heart:
+  - note: plum blossom
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: osmanthus
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: lily of the valley
+    display: Muguet
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: sugar cane
+    status: verified
+    sources:
+    - eb_apple_love
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: vanilla
+    display: Vanilla Madagascar
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: praline
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: ambroxan
+    display: Ambrox
+    status: verified
+    sources:
+    - eb_apple_love
+  - note: musk
+    display: Musks
+    status: verified
+    sources:
+    - eb_apple_love
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_apple_love:
+    kind: official
+    title: Apple Love Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/apple-love-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- Perfumer taken from the page's Perfumer line (one official source). Launch year is not on the page.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#c8101c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#f8f8f8"
+  accent: "#c9a43c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#fafafa"
+  source: "eb_apple_love"

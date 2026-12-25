@@ -1,0 +1,89 @@
+id: monegal-lovereaction-edp
+house: monegal
+name: '#Lovereaction'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_lovereaction
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mo_lovereaction
+  - note: jasmine
+    status: verified
+    sources:
+    - mo_lovereaction
+  - note: cedar
+    status: verified
+    sources:
+    - mo_lovereaction
+  - note: sandalwood
+    status: verified
+    sources:
+    - mo_lovereaction
+  - note: moss
+    status: verified
+    sources:
+    - mo_lovereaction
+  - note: vanilla
+    status: verified
+    sources:
+    - mo_lovereaction
+  - note: cotton candy
+    status: verified
+    sources:
+    - mo_lovereaction
+  - note: musk
+    status: verified
+    sources:
+    - mo_lovereaction
+  - note: caramel
+    status: verified
+    sources:
+    - mo_lovereaction
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_lovereaction:
+    kind: official
+    title: '#Lovereaction Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/lovereaction/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'The page heading reads "Eau du parfum" (a typo for Eau de Parfum); the concentration is taken as Eau de Parfum.'
+- 'Plain "moss" stays moss (D-015).'
+- Launch year and perfumer are not stated on the product page.

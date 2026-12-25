@@ -1,0 +1,100 @@
+id: bdk-parfums-villa-neroli-edp
+house: bdk-parfums
+name: Villa Néroli
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    display: Verdelli lemon from Calabria
+    status: verified
+    sources:
+    - h
+  - note: neroli
+    display: Tunisian neroli essence
+    status: verified
+    sources:
+    - h
+  - note: petitgrain
+    display: Paraguayan petit-grain essence
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: orange blossom
+    display: Moroccan orange blossom absolute
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Bulgarian rose absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    display: Madagascan vanilla absolute
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    display: Madagascan vetiver
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Sulawesian patchouli
+    status: verified
+    sources:
+    - h
+  - note: labdanum
+    display: Spanish labdanum resinoid
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Villa Néroli | BDK Parfums | Official Website
+    url: https://us.bdkparfums.com/products/villa-neroli
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels Top, Heart and Base notes and prints "EAU DE PARFUM" under the product name.
+- 'Launch year and perfumer not verified: not given in the page text read.'
+- Read on us.bdkparfums.com (bdkparfums.com redirects there); the "The Perfumer" section is collapsed in the page text, so
+  no perfumer is stored.

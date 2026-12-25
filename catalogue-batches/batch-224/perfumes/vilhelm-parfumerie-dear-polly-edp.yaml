@@ -1,0 +1,79 @@
+id: vilhelm-parfumerie-dear-polly-edp
+house: vilhelm-parfumerie
+name: Dear Polly
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vp_dear_polly
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - vp_dear_polly
+  - note: apple
+    status: verified
+    sources:
+    - vp_dear_polly
+  heart:
+  - note: black tea
+    display: Ceylon Black Tea
+    status: verified
+    sources:
+    - vp_dear_polly
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - vp_dear_polly
+  - note: musk
+    status: verified
+    sources:
+    - vp_dear_polly
+  - note: amber
+    display: Black Amber
+    status: verified
+    sources:
+    - vp_dear_polly
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vp_dear_polly:
+    kind: official
+    title: Dear Polly Eau de Parfum 100ml | Vilhelm - Vilhelm Parfumerie (vilhelmparfumerie.com)
+    url: https://vilhelmparfumerie.com/products/dear-polly
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels top, heart and base notes. 'Black Amber' is mapped to amber with the house wording
+  as display. A Red limited edition is offered on the same page; not a separate passport. Launch year
+  and perfumer are not on the page.

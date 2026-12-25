@@ -1,0 +1,72 @@
+id: abel-miami-split-edp
+house: abel
+name: Miami Split
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - abel_miami_split
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: banana
+    display: Green banana
+    status: verified
+    sources:
+    - abel_miami_split
+  - note: caramel
+    display: Burnt caramel
+    status: verified
+    sources:
+    - abel_miami_split
+  heart:
+  - note: oud
+    display: White oud (boya agarwood)
+    status: verified
+    sources:
+    - abel_miami_split
+  base:
+  - note: labdanum
+    display: Trio of labdanum
+    status: verified
+    sources:
+    - abel_miami_split
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  abel_miami_split:
+    kind: official
+    title: Miami Split Eau de Parfum - Abel (abelfragrance.com)
+    url: https://abelfragrance.com/products/miami-split
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum in the page title and header) and the top, heart and base notes come from the house's own product page, which labels the three layers. The page sells 6 mL and 50 mL of the
+  same perfume; sizes are not recorded. Launch year and perfumer are not stated on the page, so they are not_verified.

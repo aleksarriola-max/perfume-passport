@@ -1,0 +1,100 @@
+id: monegal-eleven-forever-edp
+house: monegal
+name: Eleven Forever
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_eleven_forever
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: gingerbread
+    status: verified
+    sources:
+    - mo_eleven_forever
+  - note: lemon
+    status: verified
+    sources:
+    - mo_eleven_forever
+  - note: pink pepper
+    status: verified
+    sources:
+    - mo_eleven_forever
+  - note: cocoa
+    status: verified
+    sources:
+    - mo_eleven_forever
+  - note: waffle
+    status: verified
+    sources:
+    - mo_eleven_forever
+  - note: tuberose
+    status: verified
+    sources:
+    - mo_eleven_forever
+  - note: marshmallow
+    status: verified
+    sources:
+    - mo_eleven_forever
+  - note: tonka bean
+    status: verified
+    sources:
+    - mo_eleven_forever
+  - note: vanilla
+    status: verified
+    sources:
+    - mo_eleven_forever
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_eleven_forever:
+    kind: official
+    title: 'Eleven Forever Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/eleven-forever/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'Waffle is a new vocabulary note.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "faceted"
+  shoulders: "square"
+  glass: "#f0f0f0"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#f2f2f2"
+  accent: "#1c1c1e"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#6ab8e0"
+  source: "mo_eleven_forever"

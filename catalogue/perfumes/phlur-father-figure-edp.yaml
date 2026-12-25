@@ -1,0 +1,112 @@
+id: phlur-father-figure-edp
+house: phlur
+name: Father Figure
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Frank Voelkl
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: water lily
+    display: Waterlily
+    status: verified
+    sources:
+    - h
+  - note: fig
+    display: Lush Fig
+    status: verified
+    sources:
+    - h
+  - note: cassis
+    display: Cassis Buds
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: iris
+    display: Orris Root
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Jasmine Dew
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    display: Skin Musks
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla Madagascar
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Patchouli Leaf
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Father Figure - Phlur (official site)
+    url: https://phlur.com/products/father-figure-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels the notes TOP, HEART and BASE. Concentration is the '50mL Eau de Parfum' line on the product page.
+- The heart lists both Orris Root and Iris Flower; both map to the note iris, so it appears once (display Orris Root).
+- 'Perfumer: the page quotes Frank Voelkl as ''Father Figure Perfumer''. Launch year not on the page.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#b8d8c8"
+  juice: "#8cc4a0"
+  cap: "cylinder"
+  cap_colour: "#f8f8f8"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  source: "h"

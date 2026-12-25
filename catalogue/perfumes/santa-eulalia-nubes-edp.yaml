@@ -1,0 +1,116 @@
+id: santa-eulalia-nubes-edp
+house: santa-eulalia
+name: Nubes
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_nubes
+launch_year:
+  status: not_verified
+perfumer:
+  value: Stephane Bengana
+  status: verified
+  sources:
+  - se_nubes
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - se_nubes
+  - note: orange
+    status: verified
+    sources:
+    - se_nubes
+  - note: pepper
+    status: verified
+    sources:
+    - se_nubes
+  - note: green tea
+    status: verified
+    sources:
+    - se_nubes
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - se_nubes
+  - note: geranium
+    status: verified
+    sources:
+    - se_nubes
+  - note: rose
+    status: verified
+    sources:
+    - se_nubes
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - se_nubes
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - se_nubes
+  - note: vanilla
+    status: verified
+    sources:
+    - se_nubes
+  - note: patchouli
+    status: verified
+    sources:
+    - se_nubes
+  - note: amber
+    status: verified
+    sources:
+    - se_nubes
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_nubes:
+    kind: official
+    title: 'Perfume Nubes - Santa Eulalia (santaeulalia.com, Spanish page)'
+    url: https://www.santaeulalia.com/products/santa-eulalia-perfume-nubes
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers as labelled; freesia and elemi appear only in the prose and are excluded.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: freesia, elemi.'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f2f0ea"
+  juice: "#e8e2b8"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f4f4f6"
+  source: "se_nubes"

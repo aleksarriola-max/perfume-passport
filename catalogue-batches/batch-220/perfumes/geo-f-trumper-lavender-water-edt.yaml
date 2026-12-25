@@ -1,0 +1,82 @@
+id: geo-f-trumper-lavender-water-edt
+house: geo-f-trumper
+name: Lavender Water
+live: true
+concentration:
+  value: Eau de Toilette
+  status: verified
+  sources:
+  - gft_lavender_water
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: petitgrain
+    status: verified
+    sources:
+    - gft_lavender_water
+  heart:
+  - note: lavender
+    status: verified
+    sources:
+    - gft_lavender_water
+  - note: geranium
+    status: verified
+    sources:
+    - gft_lavender_water
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - gft_lavender_water
+  - note: moss
+    status: verified
+    sources:
+    - gft_lavender_water
+  - note: sandalwood
+    status: verified
+    sources:
+    - gft_lavender_water
+  - note: patchouli
+    status: verified
+    sources:
+    - gft_lavender_water
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gft_lavender_water:
+    kind: official
+    title: 'Lavender Water Eau de Toilette - Geo. F. Trumper (trumpers.com)'
+    url: https://www.trumpers.com/product/lavender-water/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration is read from the product text ("An eau de toilette"); the product name does not carry it. Layers as labelled; the prose also names clary sage and peppermint, which are not in a labelled layer, so they are excluded. The prose says "Oak Moss" while the labelled base says "Moss"; the labelled word is kept (moss).'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: clary sage, peppermint.'
+- Launch year and perfumer are not stated on the product page.

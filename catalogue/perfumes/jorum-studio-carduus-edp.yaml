@@ -94,3 +94,14 @@ review_notes:
 - 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
 - 'Concentration is read from the product title ("Eau de Parfum") and the size options (50ml and 30ml Eau de Parfum).'
 - 'Excluded as not in the note vocabulary or not a clear single note: Bengal pepper, vetch, hart''s tongue, musk-thistle, tormentil, deertongue, cherrywood.'
+bottle:
+  body: "tall"
+  shoulders: "square"
+  glass: "#f4f6f6"
+  juice: "#e6d27a"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#eef0f2"
+  source: "js_carduus"

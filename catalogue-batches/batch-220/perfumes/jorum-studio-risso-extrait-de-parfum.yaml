@@ -1,0 +1,112 @@
+id: jorum-studio-risso-extrait-de-parfum
+house: jorum-studio
+name: Risso
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - js_risso
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fir
+    display: 'Douglas Fir'
+    status: verified
+    sources:
+    - js_risso
+  - note: pear
+    status: verified
+    sources:
+    - js_risso
+  - note: cypress
+    status: verified
+    sources:
+    - js_risso
+  - note: mastic
+    status: verified
+    sources:
+    - js_risso
+  - note: petitgrain
+    status: verified
+    sources:
+    - js_risso
+  - note: bigarade
+    status: verified
+    sources:
+    - js_risso
+  - note: carrot
+    status: verified
+    sources:
+    - js_risso
+  - note: angelica
+    status: verified
+    sources:
+    - js_risso
+  - note: oleander
+    status: verified
+    sources:
+    - js_risso
+  - note: pearwood
+    status: verified
+    sources:
+    - js_risso
+  - note: olive
+    status: verified
+    sources:
+    - js_risso
+  - note: neroli
+    status: verified
+    sources:
+    - js_risso
+  - note: orange blossom
+    display: 'Orange Flower'
+    status: verified
+    sources:
+    - js_risso
+  - note: ambrette
+    status: verified
+    sources:
+    - js_risso
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_risso:
+    kind: official
+    title: 'Risso Extrait de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/risso
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Extrait de Parfum).'
+- '"Angelica seed" is stored as angelica. Bigarade, oleander and pearwood are new notes. "Orange Flower absolute" and neroli are kept as two notes because the page lists both.'
+- Launch year and perfumer are not stated on the product page.

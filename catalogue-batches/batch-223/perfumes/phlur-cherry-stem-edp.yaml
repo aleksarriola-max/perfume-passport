@@ -1,0 +1,94 @@
+id: phlur-cherry-stem-edp
+house: phlur
+name: Cherry Stem
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cherry
+    display: Black Cherry
+    status: verified
+    sources:
+    - h
+  - note: brandy
+    display: Orange Brandy
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: freesia
+    display: Red Freesia
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Sugared Jasmine
+    status: verified
+    sources:
+    - h
+  - note: plum
+    display: Plum Nectar
+    status: verified
+    sources:
+    - h
+  base:
+  - note: ebony
+    display: Ebony Woods
+    status: verified
+    sources:
+    - h
+  - note: caramel
+    display: Warm Caramel
+    status: verified
+    sources:
+    - h
+  - note: leather
+    display: Soft Leather Accord
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - dark
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Cherry Stem - Phlur (official site)
+    url: https://phlur.com/products/cherry-stem-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels the notes TOP, HEART and BASE. Concentration is the '50mL Eau de Parfum' line on the product page.
+- '''Orange Brandy'' is mapped to brandy with the house wording as display; a reviewer may prefer to drop it. Launch year
+  and perfumer not on the page.'

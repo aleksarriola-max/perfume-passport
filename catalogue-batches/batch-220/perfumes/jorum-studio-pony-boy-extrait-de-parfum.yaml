@@ -1,0 +1,110 @@
+id: jorum-studio-pony-boy-extrait-de-parfum
+house: jorum-studio
+name: Pony Boy
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - js_pony_boy
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rhubarb
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: coriander
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: fig
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: grapefruit
+    display: 'Pink Grapefruit'
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: champaca
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: pink pepper
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: beetroot
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: lotus
+    display: 'Pink Lotus'
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: vetiver
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: ambrette
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: cedar
+    display: 'Atlas Cedarwood'
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: raspberry leaf
+    status: verified
+    sources:
+    - js_pony_boy
+  - note: calamus
+    status: verified
+    sources:
+    - js_pony_boy
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_pony_boy:
+    kind: official
+    title: 'Pony Boy Extrait de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/pony-boy
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Extrait de Parfum).'
+- 'Atlas and red cedarwood both map to cedar; only one cedar note is kept (atlas), so red cedarwood is excluded.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: red cedarwood.'
+- Launch year and perfumer are not stated on the product page.

@@ -1,0 +1,96 @@
+id: jorum-studio-boswellia-scotia-extrait-de-parfum
+house: jorum-studio
+name: Boswellia Scotia
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - js_boswellia_scotia
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: frankincense
+    display: 'Royal Green Hojari Frankincense'
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: pink pepper
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: saffron
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: cistus
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: sandalwood
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: cypriol
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: patchouli
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: hemlock
+    display: 'Black Hemlock'
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: fir balsam
+    status: verified
+    sources:
+    - js_boswellia_scotia
+  - note: olibanum
+    status: verified
+    sources:
+    - js_boswellia_scotia
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - smoky
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_boswellia_scotia:
+    kind: official
+    title: 'Boswellia Scotia Extrait de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/boswellia-scotia
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Extrait de Parfum).'
+- 'Frankincense and olibanum are two separate notes on the page. "Sandalwood Mysore" is stored as sandalwood with a display name.'
+- Launch year and perfumer are not stated on the product page.

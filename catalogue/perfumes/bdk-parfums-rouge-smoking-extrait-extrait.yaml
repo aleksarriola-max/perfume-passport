@@ -1,0 +1,145 @@
+id: bdk-parfums-rouge-smoking-extrait-extrait
+house: bdk-parfums
+name: Rouge Smoking Extrait
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Red mandarin essence
+    status: verified
+    sources:
+    - h
+  - note: cherry
+    display: Napoleon Cherry
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: almond
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    display: Indian pink peppercorn extract
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    display: Italian Bergamot essence
+    status: verified
+    sources:
+    - h
+  - note: elemi
+    display: Elemi Essence
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: milk
+    display: Milk accord
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    display: Tonka Bean absolute
+    status: verified
+    sources:
+    - h
+  - note: peru balsam
+    status: verified
+    sources:
+    - h
+  - note: labdanum
+    display: Labdanum absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: oud
+    display: Oud Wood from Thailand essence
+    status: verified
+    sources:
+    - h
+  - note: amber woods
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Black vanilla absolute
+    status: verified
+    sources:
+    - h
+  - note: rum
+    display: Martinique rum extract
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    display: Indonesian patchouli essence
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    display: Siam benzoin resin
+    status: verified
+    sources:
+    - h
+  - note: cypriol
+    display: Indian cypriol essence
+    status: verified
+    sources:
+    - h
+  - note: ambroxan
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Rouge Smoking Extrait | BDK Parfums | Official Website
+    url: https://us.bdkparfums.com/products/rouge-smoking-extrait
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels Top, Heart and Base notes and prints "EXTRAIT DE PARFUM" under the product name.
+- 'Launch year and perfumer not verified: not given in the page text read.'
+- Read on us.bdkparfums.com (bdkparfums.com redirects there); the "The Perfumer" section is collapsed in the page text, so
+  no perfumer is stored.

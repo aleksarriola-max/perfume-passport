@@ -1,0 +1,121 @@
+id: jorum-studio-healing-berry-extrait-de-parfum
+house: jorum-studio
+name: Healing Berry
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - js_healing_berry
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: tayberry
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: willowherb
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: sloe
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: mint
+    display: 'Wild Mint'
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: rose
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: loganberry
+    display: 'Logan Berry'
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: fern
+    display: 'Buckler Fern'
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: violet leaf
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: artemisia
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: raspberry leaf
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: iris
+    status: verified
+    sources:
+    - js_healing_berry
+  - note: cereal
+    status: verified
+    sources:
+    - js_healing_berry
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - soft
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_healing_berry:
+    kind: official
+    title: 'Healing Berry Extrait de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/healing-berry
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Extrait de Parfum).'
+- 'Himalayan balsam is excluded (no clear note mapping). Tayberry, loganberry, sloe and willowherb are new notes; "Orris Butter" is stored as iris.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: himalayan balsam.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0f2"
+  juice: "#ece4f0"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c8b4e8"
+  source: "js_healing_berry"

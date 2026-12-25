@@ -74,3 +74,15 @@ review_notes:
 - 'Cassia Flower (middle) is not mapped: the note vocabulary has cassia (cinnamon-like) and cassie (mimosa-type flower) and the page does not say which, so it is excluded.'
 - 'Caramel is named only in the house prose, not in the notes list, so excluded.'
 - 'The page URL ends in "perfume" but the product title and heading both read Eau de Parfum; concentration taken from those.'
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#7c7c80"
+  opaque: true
+  cap: "block"
+  cap_colour: "#f4f4f2"
+  accent: "#d8c0a0"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f6f6f4"
+  source: "ck_castana"

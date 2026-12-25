@@ -1,0 +1,90 @@
+id: d-s-durga-wipeout-edp
+house: d-s-durga
+name: Wipeout!
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: ginger lily
+    status: verified
+    sources:
+    - h
+  - note: guava
+    display: Guava Flower
+    status: verified
+    sources:
+    - h
+  - note: sea spray
+    display: Surf Spray
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    status: verified
+    sources:
+    - h
+  - note: coconut
+    display: Coconut Milk
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla orchid
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    display: Javanese Vetyver
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Wipeout! - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/wipeout
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- 'Left out: Bustin'' Surfboards (not a material). The page shows the product as sold out online.'

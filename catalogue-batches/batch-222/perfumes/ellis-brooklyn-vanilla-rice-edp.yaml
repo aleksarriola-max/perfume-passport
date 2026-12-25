@@ -1,0 +1,99 @@
+id: ellis-brooklyn-vanilla-rice-edp
+house: ellis-brooklyn
+name: Vanilla Rice
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_vanilla_rice
+launch_year:
+  status: not_verified
+perfumer:
+  value: Nicole Mancini
+  status: verified
+  sources:
+  - eb_vanilla_rice
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - eb_vanilla_rice
+  - note: freesia
+    display: Freesia Dew
+    status: verified
+    sources:
+    - eb_vanilla_rice
+  - note: rice
+    display: Toasted Rice
+    status: verified
+    sources:
+    - eb_vanilla_rice
+  heart:
+  - note: sakura
+    display: Sakura Blossom
+    status: verified
+    sources:
+    - eb_vanilla_rice
+  - note: coconut
+    display: Coconut Milk
+    status: verified
+    sources:
+    - eb_vanilla_rice
+  - note: jasmine
+    display: Jasmine Nectar
+    status: verified
+    sources:
+    - eb_vanilla_rice
+  base:
+  - note: musk
+    display: Skin Musks
+    status: verified
+    sources:
+    - eb_vanilla_rice
+  - note: tonka bean
+    status: verified
+    sources:
+    - eb_vanilla_rice
+  - note: vanilla
+    status: verified
+    sources:
+    - eb_vanilla_rice
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_vanilla_rice:
+    kind: official
+    title: Vanilla Rice Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/vanilla-rice-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- Perfumer taken from the page's Perfumer line (one official source). Launch year is not on the page.

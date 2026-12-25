@@ -1,0 +1,94 @@
+id: d-s-durga-big-sur-eucalyptus-edp
+house: d-s-durga
+name: Big Sur Eucalyptus
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: wet wood
+    status: verified
+    sources:
+    - h
+  - note: sea spray
+    display: Pacific Spray
+    status: verified
+    sources:
+    - h
+  - note: eucalyptus
+    display: Eucalyptus Globulous
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: rosemary
+    status: verified
+    sources:
+    - h
+  - note: magnolia
+    status: verified
+    sources:
+    - h
+  base:
+  - note: eucalyptus
+    display: Eucalyptus Cone
+    status: verified
+    sources:
+    - h
+  - note: cypress
+    status: verified
+    sources:
+    - h
+  - note: dry leaves
+    status: verified
+    sources:
+    - h
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Big Sur Eucalyptus - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/big-sur-eucalyptus
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
+  the house page labels the notes Top, Heart and Base.'
+- Eucalyptus is listed twice by the house, as Eucalyptus Globulous in the top and Eucalyptus Cone in the base; one note id,
+  once per layer.

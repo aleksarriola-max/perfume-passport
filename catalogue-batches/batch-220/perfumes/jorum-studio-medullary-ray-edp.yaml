@@ -1,0 +1,121 @@
+id: jorum-studio-medullary-ray-edp
+house: jorum-studio
+name: Medullary-Ray
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - js_medullary_ray
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fig leaf
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: cardamom
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: olive
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: juniper
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: frankincense
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: pomegranate
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: myrrh
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: vetiver
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: guaiac wood
+    display: 'Guaiacwood'
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: papyrus
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: hay
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: birch
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: castoreum
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: valerian
+    status: verified
+    sources:
+    - js_medullary_ray
+  - note: sandalwood
+    display: 'Sandalwood Oil'
+    status: verified
+    sources:
+    - js_medullary_ray
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_medullary_ray:
+    kind: official
+    title: 'Medullary-Ray Eau de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/medullary-ray-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Eau de Parfum).'
+- 'Castoreum is marked as of synthetic origin on the page; it is kept as a note. Valerian is a new note.'
+- Launch year and perfumer are not stated on the product page.

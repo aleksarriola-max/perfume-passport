@@ -1,0 +1,85 @@
+id: monegal-sunsetcafe-edp
+house: monegal
+name: '#Sunsetcafe'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_sunsetcafe
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: coconut
+    status: verified
+    sources:
+    - mo_sunsetcafe
+  - note: coffee
+    status: verified
+    sources:
+    - mo_sunsetcafe
+  - note: seaweed
+    status: verified
+    sources:
+    - mo_sunsetcafe
+  - note: jasmine
+    status: verified
+    sources:
+    - mo_sunsetcafe
+  - note: rose
+    status: verified
+    sources:
+    - mo_sunsetcafe
+  - note: strawberry
+    status: verified
+    sources:
+    - mo_sunsetcafe
+  - note: oakmoss
+    status: verified
+    sources:
+    - mo_sunsetcafe
+  - note: amberwood
+    status: verified
+    sources:
+    - mo_sunsetcafe
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - casual
+  - day
+  status: editorial
+tags:
+  value:
+  - sweet
+  - playful
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_sunsetcafe:
+    kind: official
+    title: '#Sunsetcafe Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/sunsetcafe/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'The page heading reads "Eau du parfum" (a typo for Eau de Parfum); the concentration is taken as Eau de Parfum.'
+- 'The page says "Holm Oak Moss"; it is stored as oakmoss with a display name, following batch 217 (Olé). A "musk cocktail" is excluded.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: musk cocktail.'
+- Launch year and perfumer are not stated on the product page.

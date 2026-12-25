@@ -1,0 +1,80 @@
+id: carner-barcelona-marbella-edp
+house: carner-barcelona
+name: Marbella
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Bulgarian Rose
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: peony
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Jasmine Vintage
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: peach
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Marbella Eau de Parfum - Carner Barcelona (official site)
+    url: https://carnerbarcelona.com/products/marbella-perfume
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels Top, Mid (or Heart) and Base notes and prints the product line as "EAU DE PARFUM"; mid is shown as
+  the heart.
+- 'Launch year and perfumer not verified: not given in the page text read.'

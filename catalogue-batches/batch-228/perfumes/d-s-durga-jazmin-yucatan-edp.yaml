@@ -1,0 +1,78 @@
+id: d-s-durga-jazmin-yucatan-edp
+house: d-s-durga
+name: Jazmin Yucatan
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: passion flower
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine sambac
+    display: Sambac
+    status: verified
+    sources:
+    - h
+  - note: clove
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: copal
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Jazmin Yucatan - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/jazmin-yucatan
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- 'Left out: Water (not a material), Jazmin Yucateco (species not stated, left unmapped) and Snake Plant (no matching note). The page shows a pre-order notice.'

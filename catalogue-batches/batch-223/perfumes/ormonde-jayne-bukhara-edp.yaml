@@ -1,0 +1,103 @@
+id: ormonde-jayne-bukhara-edp
+house: ormonde-jayne
+name: Bukhara
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: peach
+    status: verified
+    sources:
+    - h
+  - note: blackcurrant
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: jasmine sambac
+    display: Jasmine Sambac
+    status: verified
+    sources:
+    - h
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: White Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: oud
+    display: Oudh
+    status: verified
+    sources:
+    - h
+  - note: amber
+    display: Dry Amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Bukhara - Ormonde Jayne (official site)
+    url: https://ormondejayne.com/en-us/products/bukhara
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Layers are the house''s head, heart and soul (soul read as base), as in the existing Ormonde Jayne passports. Launch year
+  and perfumer are not on the product page: not_verified.'
+- The head list reads 'Bergamot, Peach Blackcurrant' with no comma; the house description names peach and blackcurrant as
+  separate notes, so they are recorded separately.

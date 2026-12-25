@@ -1,0 +1,85 @@
+id: santa-maria-novella-bizzarria-edp
+house: santa-maria-novella
+name: Bizzarria
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: timur
+    display: Timur Pepper
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: orange blossom
+    display: Orange Blossom Absolute
+    status: verified
+    sources:
+    - h
+  - note: ginger
+    status: verified
+    sources:
+    - h
+  - note: davana
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Bizzarria - Santa Maria Novella (official site)
+    url: https://us.smnovella.com/products/edpbizzaria
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
+  the house page lists Top, Heart and Base notes under ''The notes''.'
+- The top layer also lists a "Bizzaria Accord", the house's own accord; left out as it names no material.

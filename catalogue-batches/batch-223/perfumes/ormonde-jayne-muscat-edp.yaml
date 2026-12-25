@@ -1,0 +1,101 @@
+id: ormonde-jayne-muscat-edp
+house: ormonde-jayne
+name: Muscat
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: cinnamon
+    status: verified
+    sources:
+    - h
+  - note: dates
+    display: Date Oil
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - h
+  - note: frankincense
+    status: verified
+    sources:
+    - h
+  - note: incense
+    status: verified
+    sources:
+    - h
+  - note: halwa
+    status: verified
+    sources:
+    - h
+  base:
+  - note: oud
+    display: Oudh
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: oakmoss
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - warm
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Muscat - Ormonde Jayne (official site)
+    url: https://ormondejayne.com/en-us/products/muscat
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Layers are the house''s head, heart and soul (soul read as base), as in the existing Ormonde Jayne passports. Launch year
+  and perfumer are not on the product page: not_verified.'
+- Halwa is a new note in this batch's notes.yaml.

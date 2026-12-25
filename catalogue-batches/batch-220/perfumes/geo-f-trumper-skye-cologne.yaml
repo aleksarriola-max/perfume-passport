@@ -1,0 +1,68 @@
+id: geo-f-trumper-skye-cologne
+house: geo-f-trumper
+name: Skye
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - gft_skye
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rosemary
+    status: verified
+    sources:
+    - gft_skye
+  - note: geranium
+    status: verified
+    sources:
+    - gft_skye
+  - note: ylang-ylang
+    display: 'Ylang Ylang'
+    status: verified
+    sources:
+    - gft_skye
+  - note: musk
+    status: verified
+    sources:
+    - gft_skye
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gft_skye:
+    kind: official
+    title: 'Skye Cologne - Geo. F. Trumper (trumpers.com)'
+    url: https://www.trumpers.com/product/skye-cologne/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The page lists the notes without layers, so they are unlayered (D-011). "Geranium Bourbon" on the page is stored as geranium with a display name.'
+- Launch year and perfumer are not stated on the product page.

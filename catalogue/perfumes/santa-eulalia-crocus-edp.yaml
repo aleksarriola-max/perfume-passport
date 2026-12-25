@@ -1,0 +1,123 @@
+id: santa-eulalia-crocus-edp
+house: santa-eulalia
+name: Crocus
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_crocus
+launch_year:
+  status: not_verified
+perfumer:
+  value: Christian Provenzano
+  status: verified
+  sources:
+  - se_crocus
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - se_crocus
+  - note: red berries
+    status: verified
+    sources:
+    - se_crocus
+  - note: juniper
+    display: 'Juniper Berries'
+    status: verified
+    sources:
+    - se_crocus
+  - note: rum
+    status: verified
+    sources:
+    - se_crocus
+  heart:
+  - note: cypress
+    status: verified
+    sources:
+    - se_crocus
+  - note: patchouli
+    status: verified
+    sources:
+    - se_crocus
+  - note: petitgrain
+    status: verified
+    sources:
+    - se_crocus
+  - note: violet
+    status: verified
+    sources:
+    - se_crocus
+  - note: moss
+    status: verified
+    sources:
+    - se_crocus
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - se_crocus
+  - note: musk
+    status: verified
+    sources:
+    - se_crocus
+  - note: sandalwood
+    status: verified
+    sources:
+    - se_crocus
+  - note: vetiver
+    status: verified
+    sources:
+    - se_crocus
+  - note: incense
+    status: verified
+    sources:
+    - se_crocus
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_crocus:
+    kind: official
+    title: 'Perfume Crocus - Santa Eulalia (santaeulalia.com, Spanish page)'
+    url: https://www.santaeulalia.com/products/santa-eulalia-perfume-crocus
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Limited edition for Harvey Nichols (500 units, per the page). The pyramid lists rum in the top but the prose places it in the heart; the labelled pyramid is kept. Plain "moss" stays moss (D-015).'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#f2f0ea"
+  juice: "#f0a830"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f4f4f6"
+  source: "se_crocus"

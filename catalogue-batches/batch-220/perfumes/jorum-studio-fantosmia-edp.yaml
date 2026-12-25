@@ -1,0 +1,108 @@
+id: jorum-studio-fantosmia-edp
+house: jorum-studio
+name: Fantosmia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - js_fantosmia
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: black pepper
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: cardamom
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: pimento
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: fennel
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: shiso
+    display: 'Shiso Leaf'
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: mate
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: cascarilla
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: nutmeg
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: aetoxylon
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: castoreum
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: saffron
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: tobacco
+    status: verified
+    sources:
+    - js_fantosmia
+  - note: leather
+    status: verified
+    sources:
+    - js_fantosmia
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_fantosmia:
+    kind: official
+    title: 'Fantosmia Eau de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/fantosmia-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Eau de Parfum).'
+- 'Castoreum is marked as of synthetic origin on the page; it is kept as a note. Annatto is excluded (not a clear scent note). Shiso is a new note.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: annatto.'
+- Launch year and perfumer are not stated on the product page.

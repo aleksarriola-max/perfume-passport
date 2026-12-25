@@ -1,0 +1,77 @@
+id: monegal-lucky-spray-edp
+house: monegal
+name: Lucky Spray
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_lucky_spray
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mo_lucky_spray
+  - note: coconut water
+    status: verified
+    sources:
+    - mo_lucky_spray
+  - note: rose
+    status: verified
+    sources:
+    - mo_lucky_spray
+  - note: jasmine
+    status: verified
+    sources:
+    - mo_lucky_spray
+  - note: oud
+    status: verified
+    sources:
+    - mo_lucky_spray
+  - note: amber
+    status: verified
+    sources:
+    - mo_lucky_spray
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - playful
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_lucky_spray:
+    kind: official
+    title: 'Lucky Spray Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/lucky-spray/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'Cascalone, an ambiguous "amber wood" and a "musk cocktail" are excluded.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: cascalone, amber wood, musk cocktail.'
+- Launch year and perfumer are not stated on the product page.

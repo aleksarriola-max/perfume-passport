@@ -1,0 +1,86 @@
+id: eau-d-italie-rosa-greta-edp
+house: eau-d-italie
+name: Rosa Greta
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ei_rosa_greta
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lychee
+    display: 'Litchi'
+    status: verified
+    sources:
+    - ei_rosa_greta
+  - note: white tea
+    status: verified
+    sources:
+    - ei_rosa_greta
+  - note: rose
+    status: verified
+    sources:
+    - ei_rosa_greta
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - ei_rosa_greta
+  - note: ambroxan
+    display: 'Ambrox'
+    status: verified
+    sources:
+    - ei_rosa_greta
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ei_rosa_greta:
+    kind: official
+    title: 'Rosa Greta Eau de Parfum - Eau d''Italie (eauditalie.com)'
+    url: https://eauditalie.com/en/products/rosagreta
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house page gives one notes list with no top, heart or base labels, so all notes are kept unlayered (D-011); no pyramid is published. The page reads "Eau de Parfum Spray".'
+- 'Rose bud and Damascus rose infusion are merged into one rose note; "ambrox" is stored as ambroxan with a display name. The page address is /en/products/rosagreta.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#efe6dc"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#c9a43c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#dcd0e4"
+  source: "ei_rosa_greta"

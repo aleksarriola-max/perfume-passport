@@ -1,0 +1,107 @@
+id: ormonde-jayne-qi-intensivo-edp
+house: ormonde-jayne
+name: Qi Intensivo
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon blossom
+    display: Green Lemon Blossom
+    status: verified
+    sources:
+    - h
+  - note: neroli
+    status: verified
+    sources:
+    - h
+  - note: freesia
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: tea
+    display: Tea notes
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: hedione
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  base:
+  - note: mate
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: myrrh
+    status: verified
+    sources:
+    - h
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Qi Intensivo Eau de Parfum — Ormonde Jayne'
+    url: https://ormondejayne.com/products/qi-intensivo
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels head, heart and soul; soul is read as base, as in the existing Ormonde Jayne passports. Concentration Eau de Parfum is written on the product page (header line or page title).
+- Launch year not on the page. No perfumer named on the page.

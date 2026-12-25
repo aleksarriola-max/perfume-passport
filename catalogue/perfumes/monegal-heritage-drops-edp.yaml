@@ -1,0 +1,104 @@
+id: monegal-heritage-drops-edp
+house: monegal
+name: Heritage Drops
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_heritage_drops
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: lemon
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: tangerine
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: petitgrain
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: thyme
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: rosemary
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: lavender
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: geranium
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: neroli
+    status: verified
+    sources:
+    - mo_heritage_drops
+  - note: amber
+    status: verified
+    sources:
+    - mo_heritage_drops
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_heritage_drops:
+    kind: official
+    title: 'Heritage Drops Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/heritage-drops/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'The page heading reads "Eau du parfum" (a typo for Eau de Parfum); the concentration is taken as Eau de Parfum.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "faceted"
+  shoulders: "square"
+  glass: "#f4f4f0"
+  juice: "#eee8a8"
+  cap: "dome"
+  cap_colour: "#f2f2f2"
+  accent: "#d4b060"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#2a2418"
+  source: "mo_heritage_drops"

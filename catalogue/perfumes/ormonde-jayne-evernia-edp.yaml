@@ -1,0 +1,127 @@
+id: ormonde-jayne-evernia-edp
+house: ormonde-jayne
+name: Evernia
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cassis
+    display: Cassis Absolute
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    display: Sicilian Bergamot
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: coriander
+    display: Coriander Seed
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: iris
+    display: Orris Butter
+    status: verified
+    sources:
+    - h
+  - note: lily of the valley
+    status: verified
+    sources:
+    - h
+  - note: freesia
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: violet
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Moroccan Rose Absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: oakmoss
+    status: verified
+    sources:
+    - h
+  - note: cashmeran
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: opoponax
+    status: verified
+    sources:
+    - h
+  - note: iso e super
+    display: Iso-E-Super
+    status: verified
+    sources:
+    - h
+family:
+  value: Chypre
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - formal
+  status: editorial
+tags:
+  value:
+  - elegant
+  - dark
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Evernia Eau de Parfum — Ormonde Jayne'
+    url: https://ormondejayne.com/products/evernia
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels head, heart and soul; soul is read as base, as in the existing Ormonde Jayne passports. Concentration Eau de Parfum is written on the product page (header line or page title).
+- Launch year not on the page. No perfumer named on the page.

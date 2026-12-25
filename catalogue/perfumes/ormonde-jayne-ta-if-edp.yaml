@@ -1,0 +1,96 @@
+id: ormonde-jayne-ta-if-edp
+house: ormonde-jayne
+name: Ta'if
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: dates
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    display: Rose accord
+    status: verified
+    sources:
+    - h
+  - note: freesia
+    status: verified
+    sources:
+    - h
+  - note: orange blossom
+    display: Orange Flower Absolute
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    display: Ugandan Vanilla Absolute
+    status: verified
+    sources:
+    - h
+  - note: broom
+    status: verified
+    sources:
+    - h
+  - note: amber
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Ta''if Eau de Parfum — Ormonde Jayne'
+    url: https://ormondejayne.com/products/ta-if-1
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels head, heart and soul; soul is read as base, as in the existing Ormonde Jayne passports. Concentration Eau de Parfum is written on the product page (header line or page title).
+- Launch year not on the page. No perfumer named on the page.

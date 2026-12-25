@@ -1,0 +1,89 @@
+id: ormonde-jayne-byzance-edp
+house: ormonde-jayne
+name: Byzance
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant bud
+    display: Blackcurrant Buds
+    status: verified
+    sources:
+    - h
+  - note: pink berries
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: white wood
+    status: verified
+    sources:
+    - h
+  - note: cashmeran
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Iris Butter
+    status: verified
+    sources:
+    - h
+  base:
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: suede
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Madagascar Vanilla
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Byzance Eau de Parfum — Ormonde Jayne'
+    url: https://ormondejayne.com/products/byzance
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels head, heart and soul; soul is read as base, as in the existing Ormonde Jayne passports. Concentration Eau de Parfum is written on the product page (header line or page title).
+- Launch year not on the page. No perfumer named on the page.
+- 'Left out as generic accords or not matched to a catalogue note: Milky Accord, Balsamic Accord.'

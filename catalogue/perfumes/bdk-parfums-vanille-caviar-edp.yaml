@@ -1,0 +1,96 @@
+id: bdk-parfums-vanille-caviar-edp
+house: bdk-parfums
+name: Vanille Caviar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    display: Blackcurrant bud
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: calamus
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: vanilla
+    display: Vanilla caviar
+    status: verified
+    sources:
+    - h
+  - note: cocoa
+    display: Cocoa bean
+    status: verified
+    sources:
+    - h
+  - note: osmanthus
+    status: verified
+    sources:
+    - h
+  base:
+  - note: vanilla
+    display: Vanilla from Madagascar
+    status: verified
+    sources:
+    - h
+  - note: peru balsam
+    status: verified
+    sources:
+    - h
+  - note: labdanum
+    display: Cistus labdanum
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - dark
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Vanille Caviar | BDK Parfums | Official Website
+    url: https://us.bdkparfums.com/products/vanille-caviar
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels Top, Heart and Base notes and prints "EAU DE PARFUM" under the product name.
+- 'Launch year and perfumer not verified: not given in the page text read.'
+- Read on us.bdkparfums.com (bdkparfums.com redirects there); the "The Perfumer" section is collapsed in the page text, so
+  no perfumer is stored.

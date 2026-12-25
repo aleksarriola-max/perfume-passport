@@ -1,0 +1,96 @@
+id: ormonde-jayne-arabesque-edp
+house: ormonde-jayne
+name: Arabesque
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - h
+  - note: bergamot
+    display: Italian bergamot
+    status: verified
+    sources:
+    - h
+  - note: black pepper
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: rose
+    display: Rose Absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: oud
+    display: Oudh
+    status: verified
+    sources:
+    - h
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: 'Arabesque Eau de Parfum — Ormonde Jayne'
+    url: https://ormondejayne.com/products/arabesque
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels head, heart and soul; soul is read as base, as in the existing Ormonde Jayne passports. Concentration Eau de Parfum is written on the product page (header line or page title).
+- Launch year not on the page. No perfumer named on the page.

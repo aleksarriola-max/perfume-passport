@@ -1,0 +1,92 @@
+id: bdk-parfums-velvet-tonka-edp
+house: bdk-parfums
+name: Velvet Tonka
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: orange blossom
+    status: verified
+    sources:
+    - h
+  - note: almond
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: rose
+    display: Rose absolute
+    status: verified
+    sources:
+    - h
+  - note: tobacco
+    display: Balkan tobacco absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: tonka bean
+    display: Tonka bean absolute
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Madagascan vanilla absolute
+    status: verified
+    sources:
+    - h
+  - note: amyris
+    display: Amyris wood essence
+    status: verified
+    sources:
+    - h
+  - note: amber woods
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Velvet Tonka | BDK Parfums | Official Website
+    url: https://us.bdkparfums.com/products/velvet-tonka
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels Top, Heart and Base notes and prints "EAU DE PARFUM" under the product name.
+- 'Launch year and perfumer not verified: not given in the page text read.'
+- Read on us.bdkparfums.com (bdkparfums.com redirects there); the "The Perfumer" section is collapsed in the page text, so
+  no perfumer is stored.

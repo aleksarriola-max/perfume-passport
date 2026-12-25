@@ -1,0 +1,84 @@
+id: d-s-durga-debaser-edp
+house: d-s-durga
+name: Debaser
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: green leaf
+    display: Green Leaf
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: fig
+    status: verified
+    sources:
+    - h
+  - note: coconut
+    display: Coconut Milk
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - summer
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Debaser - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/debaser
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Layers: the house page labels the notes Top, Heart and Base.'
+- 'Launch year and perfumer not verified: not given on the page.'
+- 'Left out: Pear Stem (no matching note) and Blond Woods (generic).'

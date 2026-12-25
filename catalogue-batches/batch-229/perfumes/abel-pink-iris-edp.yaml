@@ -1,0 +1,85 @@
+id: abel-pink-iris-edp
+house: abel
+name: Pink Iris
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - abel_pink_iris
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: sichuan pepper
+    status: verified
+    sources:
+    - abel_pink_iris
+  - note: raspberry leaf
+    status: verified
+    sources:
+    - abel_pink_iris
+  - note: basil
+    status: verified
+    sources:
+    - abel_pink_iris
+  heart:
+  - note: iris
+    display: Orris root (iris)
+    status: verified
+    sources:
+    - abel_pink_iris
+  - note: rose
+    status: verified
+    sources:
+    - abel_pink_iris
+  - note: jasmine
+    status: verified
+    sources:
+    - abel_pink_iris
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - abel_pink_iris
+  - note: musk
+    status: verified
+    sources:
+    - abel_pink_iris
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  abel_pink_iris:
+    kind: official
+    title: Pink Iris Eau de Parfum - Abel (abelfragrance.com)
+    url: https://abelfragrance.com/products/pink-iris
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum in the page title and header) and the top, heart and base notes come from the house's own product page, which labels the three layers. The page sells 6 mL and 50 mL of the
+  same perfume; sizes are not recorded. Launch year and perfumer are not stated on the page, so they are not_verified.

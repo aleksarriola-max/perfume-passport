@@ -1,0 +1,84 @@
+id: carner-barcelona-felino-extrait-de-parfum
+house: carner-barcelona
+name: Felino
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: absinthe
+    display: Morroccan Absinth Herb
+    status: verified
+    sources:
+    - h
+  - note: papyrus
+    display: Papyrus Extract
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: night-blooming jasmine
+    display: Night Blooming Jasmine
+    status: verified
+    sources:
+    - h
+  - note: ylang-ylang
+    display: Madagascan Ylang Ylang
+    status: verified
+    sources:
+    - h
+  base:
+  - note: myrrh
+    display: Myrrh Absolute
+    status: verified
+    sources:
+    - h
+  - note: opoponax
+    display: Opoponax Absolute
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Felino Extrait de Parfum - Carner Barcelona (official site)
+    url: https://carnerbarcelona.com/products/felino-perfume
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels Top, Mid (or Heart) and Base notes and prints the product line as "EXTRAIT DE PARFUM"; mid is shown
+  as the heart.
+- 'Launch year and perfumer not verified: not given in the page text read.'

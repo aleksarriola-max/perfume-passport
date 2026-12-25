@@ -1,0 +1,116 @@
+id: jorum-studio-gorseland-extrait-de-parfum
+house: jorum-studio
+name: Gorseland
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - js_gorseland
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: pineapple weed
+    status: verified
+    sources:
+    - js_gorseland
+  - note: neroli
+    status: verified
+    sources:
+    - js_gorseland
+  - note: chamomile
+    status: verified
+    sources:
+    - js_gorseland
+  - note: gorse
+    display: 'Gorseflower'
+    status: verified
+    sources:
+    - js_gorseland
+  - note: apple
+    display: 'Crab Apple'
+    status: verified
+    sources:
+    - js_gorseland
+  - note: lemon
+    status: verified
+    sources:
+    - js_gorseland
+  - note: astilbe
+    status: verified
+    sources:
+    - js_gorseland
+  - note: lavender
+    status: verified
+    sources:
+    - js_gorseland
+  - note: gooseberry
+    status: verified
+    sources:
+    - js_gorseland
+  - note: elderflower
+    status: verified
+    sources:
+    - js_gorseland
+  - note: catchfly
+    status: verified
+    sources:
+    - js_gorseland
+  - note: woodruff
+    status: verified
+    sources:
+    - js_gorseland
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_gorseland:
+    kind: official
+    title: 'Gorseland Extrait de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/gorseland
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Launch year and perfumer are not stated on the product page.'
+- 'Concentration is read from the size options on the product page (50ml and 30ml Extrait de Parfum).'
+- 'Excluded as not a clear single note or duplicate of another note: milk-vetch, gorsewood (gorse is already used), zdravetz, kush. Pineapple weed, astilbe, catchfly, gooseberry and gorse are new notes.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: milk-vetch, gorsewood, zdravetz, kush.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0f2"
+  juice: "#f0e070"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f0e000"
+  source: "js_gorseland"

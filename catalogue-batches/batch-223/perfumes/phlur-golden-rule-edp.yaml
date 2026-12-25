@@ -1,0 +1,95 @@
+id: phlur-golden-rule-edp
+house: phlur
+name: Golden Rule
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Mandarin Splash
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  - note: pear
+    display: Golden Pear
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: orange blossom
+    display: Orange Flower Water
+    status: verified
+    sources:
+    - h
+  - note: jasmine
+    display: Jasmine Blossom
+    status: verified
+    sources:
+    - h
+  - note: coconut
+    display: Coconut Milk
+    status: verified
+    sources:
+    - h
+  base:
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    display: Vanilla Cream
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - date
+  - night
+  status: editorial
+tags:
+  value:
+  - warm
+  - sweet
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Golden Rule - Phlur (official site)
+    url: https://phlur.com/products/golden-rule-50ml
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels the notes TOP, HEART and BASE. Concentration is the '50mL Eau de Parfum' line on the product page.
+- Launch year and perfumer not on the page.

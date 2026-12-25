@@ -1,0 +1,98 @@
+id: ellis-brooklyn-dear-sky-edp
+house: ellis-brooklyn
+name: Dear Sky
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_dear_sky
+launch_year:
+  status: not_verified
+perfumer:
+  value: Honorine Blanc
+  status: verified
+  sources:
+  - eb_dear_sky
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: Bergamot Essence
+    status: verified
+    sources:
+    - eb_dear_sky
+  - note: rhubarb
+    status: verified
+    sources:
+    - eb_dear_sky
+  - note: melon
+    display: Honeydew Melon
+    status: verified
+    sources:
+    - eb_dear_sky
+  heart:
+  - note: tuberose
+    status: verified
+    sources:
+    - eb_dear_sky
+  - note: peony
+    display: White Peony
+    status: verified
+    sources:
+    - eb_dear_sky
+  - note: pink pepper
+    status: verified
+    sources:
+    - eb_dear_sky
+  base:
+  - note: ambrette
+    status: verified
+    sources:
+    - eb_dear_sky
+  - note: galbanum
+    status: verified
+    sources:
+    - eb_dear_sky
+  - note: cedar
+    display: Upcycled Cedarwood
+    status: verified
+    sources:
+    - eb_dear_sky
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_dear_sky:
+    kind: official
+    title: Dear Sky Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/dear-sky-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- 'House-named entries with no catalogue note are excluded: Strawberry Leaf.'
+- Perfumer taken from the page's Perfumer line (one official source). Launch year is not on the page.

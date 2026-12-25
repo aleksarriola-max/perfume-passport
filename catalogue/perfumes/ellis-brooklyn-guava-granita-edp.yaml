@@ -1,0 +1,110 @@
+id: ellis-brooklyn-guava-granita-edp
+house: ellis-brooklyn
+name: Guava Granita
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_guava_granita
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: guava
+    display: Guava Juice
+    status: verified
+    sources:
+    - eb_guava_granita
+  - note: banana
+    status: verified
+    sources:
+    - eb_guava_granita
+  - note: bergamot
+    status: verified
+    sources:
+    - eb_guava_granita
+  - note: water lily
+    display: Tropical Waterlily
+    status: verified
+    sources:
+    - eb_guava_granita
+  heart:
+  - note: melon
+    display: Cavaillon Melon
+    status: verified
+    sources:
+    - eb_guava_granita
+  - note: coconut
+    display: Coconut Palm
+    status: verified
+    sources:
+    - eb_guava_granita
+  - note: mango blossom
+    status: verified
+    sources:
+    - eb_guava_granita
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - eb_guava_granita
+  - note: sandalwood
+    status: verified
+    sources:
+    - eb_guava_granita
+  - note: almond milk
+    status: verified
+    sources:
+    - eb_guava_granita
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_guava_granita:
+    kind: official
+    title: Guava Granita Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/guava-granita-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- The Guava Granita page read did not show a perfumer line, so the perfumer is not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#ff6a8a"
+  juice: "#ff3a6a"
+  cap: "cylinder"
+  cap_colour: "#f8f8f8"
+  accent: "#c9a43c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#fafafa"
+  source: "eb_guava_granita"

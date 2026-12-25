@@ -1,0 +1,90 @@
+id: geo-f-trumper-ajaccio-violets-cologne
+house: geo-f-trumper
+name: Ajaccio Violets
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - gft_ajaccio_violets
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+  - note: bergamot
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+  - note: violet
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+  - note: geranium
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+  - note: jasmine
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+  - note: ylang-ylang
+    display: 'Ylang Ylang'
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+  - note: musk
+    status: verified
+    sources:
+    - gft_ajaccio_violets
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gft_ajaccio_violets:
+    kind: official
+    title: 'Ajaccio Violets Cologne - Geo. F. Trumper (trumpers.com)'
+    url: https://www.trumpers.com/product/ajaccio-violets-cologne/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers as labelled on the page.'
+- Launch year and perfumer are not stated on the product page.

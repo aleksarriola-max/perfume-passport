@@ -1,0 +1,89 @@
+id: geo-f-trumper-gft-cologne
+house: geo-f-trumper
+name: GFT
+live: true
+concentration:
+  value: Cologne
+  status: verified
+  sources:
+  - gft_gft
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    status: verified
+    sources:
+    - gft_gft
+  - note: bergamot
+    status: verified
+    sources:
+    - gft_gft
+  - note: lemon
+    status: verified
+    sources:
+    - gft_gft
+  heart:
+  - note: tarragon
+    status: verified
+    sources:
+    - gft_gft
+  - note: lavender
+    status: verified
+    sources:
+    - gft_gft
+  - note: cypress
+    status: verified
+    sources:
+    - gft_gft
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - gft_gft
+  - note: cedar
+    status: verified
+    sources:
+    - gft_gft
+  - note: moss
+    status: verified
+    sources:
+    - gft_gft
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gft_gft:
+    kind: official
+    title: 'GFT Cologne - Geo. F. Trumper (trumpers.com)'
+    url: https://www.trumpers.com/product/gft-cologne/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The product page labels top, heart and base notes; they are kept as published. The notes list names "Moss" plainly, so it stays moss (D-015).'
+- Launch year and perfumer are not stated on the product page.

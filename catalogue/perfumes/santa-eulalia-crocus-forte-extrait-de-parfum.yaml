@@ -1,0 +1,105 @@
+id: santa-eulalia-crocus-forte-extrait-de-parfum
+house: santa-eulalia
+name: Crocus Forte
+live: true
+concentration:
+  value: Extrait de Parfum
+  status: verified
+  sources:
+  - se_crocus_forte
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - se_crocus_forte
+  - note: bergamot
+    status: verified
+    sources:
+    - se_crocus_forte
+  - note: juniper
+    status: verified
+    sources:
+    - se_crocus_forte
+  heart:
+  - note: ylang-ylang
+    display: 'Ylang Ylang'
+    status: verified
+    sources:
+    - se_crocus_forte
+  - note: patchouli
+    status: verified
+    sources:
+    - se_crocus_forte
+  - note: rum
+    status: verified
+    sources:
+    - se_crocus_forte
+  - note: moss
+    status: verified
+    sources:
+    - se_crocus_forte
+  base:
+  - note: vanilla
+    status: verified
+    sources:
+    - se_crocus_forte
+  - note: sandalwood
+    status: verified
+    sources:
+    - se_crocus_forte
+  - note: clove
+    status: verified
+    sources:
+    - se_crocus_forte
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_crocus_forte:
+    kind: official
+    title: 'Perfume Crocus Forte - Santa Eulalia (santaeulalia.com, Spanish page)'
+    url: https://www.santaeulalia.com/products/santa-eulalia-perfume-crocus-forte
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The page also gives "70% vol." and a concentration above 35%; the house label Extrait de Parfum is used. Layers as labelled; plain "moss" stays moss (D-015). The perfumer is not named on this page.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#161616"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#c8c8cc"
+  source: "se_crocus_forte"

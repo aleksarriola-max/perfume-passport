@@ -1,0 +1,108 @@
+id: ellis-brooklyn-vanilla-salt-edp
+house: ellis-brooklyn
+name: Vanilla Salt
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_vanilla_salt
+launch_year:
+  status: not_verified
+perfumer:
+  value: Adriana Medina
+  status: verified
+  sources:
+  - eb_vanilla_salt
+notes:
+  basis: published
+  top:
+  - note: mineral
+    display: Mineral Accord
+    status: verified
+    sources:
+    - eb_vanilla_salt
+  - note: sea salt
+    display: Sea Salt Accord
+    status: verified
+    sources:
+    - eb_vanilla_salt
+  heart:
+  - note: jasmine
+    display: Jasmine Petals
+    status: verified
+    sources:
+    - eb_vanilla_salt
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - eb_vanilla_salt
+  - note: whipped cream
+    status: verified
+    sources:
+    - eb_vanilla_salt
+  base:
+  - note: vanilla
+    display: Vanilla Madagascar Absolute
+    status: verified
+    sources:
+    - eb_vanilla_salt
+  - note: benzoin
+    status: verified
+    sources:
+    - eb_vanilla_salt
+  - note: musk
+    display: Luminous Musk
+    status: verified
+    sources:
+    - eb_vanilla_salt
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - soft
+  - sweet
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_vanilla_salt:
+    kind: official
+    title: Vanilla Salt Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/vanilla-salt-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- 'House-named entries with no catalogue note are excluded: Desert Water, Blonde Woods.'
+- Perfumer taken from the page's Perfumer line (one official source). Launch year is not on the page.
+bottle:
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f6f2d0"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#f8f8f8"
+  accent: "#c9a43c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#fafafa"
+  source: "eb_vanilla_salt"

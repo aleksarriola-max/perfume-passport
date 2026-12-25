@@ -1,0 +1,89 @@
+id: monegal-mon-egal-edp
+house: monegal
+name: Mon Égal
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_mon_egal
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: fig
+    status: verified
+    sources:
+    - mo_mon_egal
+  - note: coconut
+    status: verified
+    sources:
+    - mo_mon_egal
+  - note: red berries
+    status: verified
+    sources:
+    - mo_mon_egal
+  - note: osmanthus
+    status: verified
+    sources:
+    - mo_mon_egal
+  - note: oud
+    status: verified
+    sources:
+    - mo_mon_egal
+  - note: sandalwood
+    status: verified
+    sources:
+    - mo_mon_egal
+  - note: vanilla
+    status: verified
+    sources:
+    - mo_mon_egal
+  - note: burnt sugar
+    status: verified
+    sources:
+    - mo_mon_egal
+  - note: musk
+    status: verified
+    sources:
+    - mo_mon_egal
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - warm
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_mon_egal:
+    kind: official
+    title: 'Mon Égal Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/mon-egal/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'The page heading reads "Eau du parfum" (a typo for Eau de Parfum); the concentration is taken as Eau de Parfum.'
+- '"Oud buaya" is stored as oud.'
+- Launch year and perfumer are not stated on the product page.

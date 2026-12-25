@@ -1,0 +1,99 @@
+id: ellis-brooklyn-vanilla-man-edp
+house: ellis-brooklyn
+name: Vanilla Man
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_vanilla_man
+launch_year:
+  status: not_verified
+perfumer:
+  value: Ilias Ermenidis & Hamid Merati Kashani
+  status: verified
+  sources:
+  - eb_vanilla_man
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - eb_vanilla_man
+  - note: mandarin leaf
+    display: Mandarin Leaves
+    status: verified
+    sources:
+    - eb_vanilla_man
+  - note: juniper
+    display: Fresh Juniper
+    status: verified
+    sources:
+    - eb_vanilla_man
+  heart:
+  - note: clary sage
+    status: verified
+    sources:
+    - eb_vanilla_man
+  - note: lavender
+    display: Lavender Bud
+    status: verified
+    sources:
+    - eb_vanilla_man
+  - note: elemi
+    display: Elemi Resin
+    status: verified
+    sources:
+    - eb_vanilla_man
+  base:
+  - note: vanilla
+    display: Vanilla Absolute
+    status: verified
+    sources:
+    - eb_vanilla_man
+  - note: cedar
+    display: Cedarwood Atlas
+    status: verified
+    sources:
+    - eb_vanilla_man
+  - note: olibanum
+    status: verified
+    sources:
+    - eb_vanilla_man
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_vanilla_man:
+    kind: official
+    title: Vanilla Man Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/vanilla-man-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- Perfumer taken from the page's Perfumer line (one official source). Launch year is not on the page.

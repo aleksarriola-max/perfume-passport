@@ -85,3 +85,14 @@ review_notes:
 - The house page gives one notes list with no top, heart or base labels, so all notes
   are kept unlayered (D-011); no pyramid is published.
 - '''Solar Wood'' is a house-named material with no catalogue id and is excluded.'
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2f2f4"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#2e2820"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#2a3a8a"
+  source: "eau_d_italie_un_bateau_pour_capri_edp"

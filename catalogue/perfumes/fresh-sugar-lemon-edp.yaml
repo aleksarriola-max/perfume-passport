@@ -1,0 +1,103 @@
+id: fresh-sugar-lemon-edp
+house: fresh
+name: Sugar Lemon
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - fr_sugar_lemon
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - fr_sugar_lemon
+  - note: yuzu
+    status: verified
+    sources:
+    - fr_sugar_lemon
+  - note: mandarin
+    display: 'Mandarin Orange'
+    status: verified
+    sources:
+    - fr_sugar_lemon
+  heart:
+  - note: lychee
+    status: verified
+    sources:
+    - fr_sugar_lemon
+  - note: ginger
+    status: verified
+    sources:
+    - fr_sugar_lemon
+  - note: orange blossom
+    display: 'African Orange Flower'
+    status: verified
+    sources:
+    - fr_sugar_lemon
+  base:
+  - note: caramel
+    status: verified
+    sources:
+    - fr_sugar_lemon
+  - note: oakmoss
+    display: 'Oak Moss'
+    status: verified
+    sources:
+    - fr_sugar_lemon
+  - note: sandalwood
+    status: verified
+    sources:
+    - fr_sugar_lemon
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - bright
+  - sweet
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  fr_sugar_lemon:
+    kind: official
+    title: 'Sugar Lemon Eau de Parfum - fresh (fresh.com)'
+    url: https://www.fresh.com/us/shop/fragrance/sugar-lemon-eau-de-parfum-H00006877.html
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Concentration and the three layers come from the house''s own product page; the base layer is labelled ''soul notes'' and stored as base. Launch year and perfumer are not stated. The page also lists a 9 ml and a 30 ml size, one product.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#eef0f0"
+  juice: "#f2f0e4"
+  cap: "cylinder"
+  cap_colour: "#b8bcc4"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f0f0d0"
+  source: "fr_sugar_lemon"

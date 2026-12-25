@@ -1,0 +1,100 @@
+id: ellis-brooklyn-vanilla-milk-edp
+house: ellis-brooklyn
+name: Vanilla Milk
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Meabh McCurtin
+  status: verified
+  sources:
+  - h
+notes:
+  basis: published
+  top:
+  - note: milk
+    display: Creamy Milk Accord
+    status: verified
+    sources:
+    - h
+  - note: frangipani
+    status: verified
+    sources:
+    - h
+  - note: peony
+    display: Peony Rose
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: vanilla
+    display: Bourbon Vanilla Bean
+    status: verified
+    sources:
+    - h
+  - note: cocoa
+    display: Upcycled Cocoa Shell Extract
+    status: verified
+    sources:
+    - h
+  base:
+  - note: benzoin
+    display: Benzoin Resinoid
+    status: verified
+    sources:
+    - h
+  - note: amyris
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - casual
+  - date
+  status: editorial
+tags:
+  value:
+  - sweet
+  - cosy
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Vanilla Milk Eau de Parfum — Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/eau-de-parfum-vanilla-milk
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- Layers are the house's Top, Mid and Dry lists, mapped to top, heart and base. The page heading reads "VANILLA MILK EAU DE
+  PARFUM".
+- Perfumer Meabh McCurtin is named on the house page; launch year is not given.
+- 'Left out of the notes (not a single usable material, or a duplicate of a note already in the same layer): Madagascar Vanilla
+  Bean Extract (same note as vanilla already in this layer).'

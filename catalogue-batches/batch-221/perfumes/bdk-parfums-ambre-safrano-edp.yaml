@@ -1,0 +1,99 @@
+id: bdk-parfums-ambre-safrano-edp
+house: bdk-parfums
+name: Ambre Safrano
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bdk
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    display: Saffron accord
+    status: verified
+    sources:
+    - bdk
+  - note: black pepper
+    display: Madagascan black pepper oil
+    status: verified
+    sources:
+    - bdk
+  - note: plum
+    display: Plum accord
+    status: verified
+    sources:
+    - bdk
+  heart:
+  - note: rose
+    display: Turkish rose absolute
+    status: verified
+    sources:
+    - bdk
+  - note: olibanum
+    display: Olibanum absolute
+    status: verified
+    sources:
+    - bdk
+  - note: leather
+    display: Black leather accord
+    status: verified
+    sources:
+    - bdk
+  base:
+  - note: oak
+    display: French oakwood CO2
+    status: verified
+    sources:
+    - bdk
+  - note: sandalwood
+    display: New Caledonian sandalwood oil
+    status: verified
+    sources:
+    - bdk
+  - note: vanilla
+    display: Madagascan vanilla bean extract CO2
+    status: verified
+    sources:
+    - bdk
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - dark
+  - bold
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bdk:
+    kind: official
+    title: Ambre Safrano Eau de Parfum - BDK Parfums (official site)
+    url: https://us.bdkparfums.com/products/ambre-safrano
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the layers (Top, Heart/Mid, Base) and names the product "Eau de Parfum".
+- 'Launch year and perfumer not verified: not given in the page text read.'
+- Suede is named only in the house prose, not in its pyramid, so it is excluded.

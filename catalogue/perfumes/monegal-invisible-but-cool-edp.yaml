@@ -1,0 +1,100 @@
+id: monegal-invisible-but-cool-edp
+house: monegal
+name: Invisible But Cool
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_invisible_but_cool
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+  - note: orange
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+  - note: coriander
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+  - note: jasmine
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+  - note: neroli
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+  - note: violet
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+  - note: sandalwood
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+  - note: mate
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+  - note: oakmoss
+    status: verified
+    sources:
+    - mo_invisible_but_cool
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_invisible_but_cool:
+    kind: official
+    title: 'Invisible But Cool Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/invisible-but-cool/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'The page heading reads "Eau du parfum" (a typo for Eau de Parfum); the concentration is taken as Eau de Parfum.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "faceted"
+  shoulders: "square"
+  glass: "#f4f4f0"
+  juice: "#ece6a8"
+  cap: "dome"
+  cap_colour: "#f2f2f2"
+  accent: "#d4b060"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#2a2418"
+  source: "mo_invisible_but_cool"

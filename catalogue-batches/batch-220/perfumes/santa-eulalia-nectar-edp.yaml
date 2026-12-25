@@ -1,0 +1,84 @@
+id: santa-eulalia-nectar-edp
+house: santa-eulalia
+name: Nectar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_nectar
+launch_year:
+  status: not_verified
+perfumer:
+  value: Cyrill Rolland
+  status: verified
+  sources:
+  - se_nectar
+notes:
+  basis: published
+  top:
+  - note: tropical fruits
+    status: verified
+    sources:
+    - se_nectar
+  - note: lemon
+    status: verified
+    sources:
+    - se_nectar
+  heart:
+  - note: freesia
+    status: verified
+    sources:
+    - se_nectar
+  - note: ylang-ylang
+    display: 'Ylang Ylang'
+    status: verified
+    sources:
+    - se_nectar
+  - note: coconut water
+    status: verified
+    sources:
+    - se_nectar
+  base:
+  - note: tonka bean
+    status: verified
+    sources:
+    - se_nectar
+  - note: vanilla
+    status: verified
+    sources:
+    - se_nectar
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_nectar:
+    kind: official
+    title: 'Perfume Nectar - Santa Eulalia (santaeulalia.com, Spanish page)'
+    url: https://www.santaeulalia.com/products/santa-eulalia-perfume-nectar
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers as labelled; "tropical fruits" is a new vocabulary note.'

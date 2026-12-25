@@ -1,0 +1,98 @@
+id: ellis-brooklyn-miami-nectar-edp
+house: ellis-brooklyn
+name: Miami Nectar
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eb_miami_nectar
+launch_year:
+  status: not_verified
+perfumer:
+  value: Clement Gavarry & Gabriela Chelariu
+  status: verified
+  sources:
+  - eb_miami_nectar
+notes:
+  basis: published
+  top:
+  - note: pineapple
+    display: Pink Pineapple
+    status: verified
+    sources:
+    - eb_miami_nectar
+  - note: palm leaves
+    status: verified
+    sources:
+    - eb_miami_nectar
+  - note: coconut water
+    status: verified
+    sources:
+    - eb_miami_nectar
+  heart:
+  - note: jasmine
+    display: Wild Jasmine
+    status: verified
+    sources:
+    - eb_miami_nectar
+  - note: plumeria
+    status: verified
+    sources:
+    - eb_miami_nectar
+  - note: lily of the valley
+    status: verified
+    sources:
+    - eb_miami_nectar
+  base:
+  - note: treemoss
+    display: Tree Moss
+    status: verified
+    sources:
+    - eb_miami_nectar
+  - note: amber woods
+    display: Sweet Amber Woods
+    status: verified
+    sources:
+    - eb_miami_nectar
+  - note: vanilla
+    status: verified
+    sources:
+    - eb_miami_nectar
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - sweet
+  - bright
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eb_miami_nectar:
+    kind: official
+    title: Miami Nectar Eau de Parfum - Ellis Brooklyn
+    url: https://www.ellisbrooklyn.com/products/miami-nectar-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the pyramid Top, Mid and Dry; Mid is stored as heart and Dry as base. The page heading and title both
+  give Eau de Parfum.
+- 'House-named entries with no catalogue note are excluded: Salted Woods.'
+- Perfumer taken from the page's Perfumer line (one official source). Launch year is not on the page.

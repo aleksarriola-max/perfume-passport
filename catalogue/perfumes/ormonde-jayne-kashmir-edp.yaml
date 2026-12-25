@@ -1,0 +1,146 @@
+id: ormonde-jayne-kashmir-edp
+house: ormonde-jayne
+name: Kashmir
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - h
+  - note: cardamom
+    status: verified
+    sources:
+    - h
+  - note: coriander
+    display: Coriander Seed
+    status: verified
+    sources:
+    - h
+  - note: saffron
+    status: verified
+    sources:
+    - h
+  - note: pink pepper
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - h
+  - note: iris
+    status: verified
+    sources:
+    - h
+  - note: rose
+    status: verified
+    sources:
+    - h
+  - note: poppy
+    display: Blue Poppy
+    status: verified
+    sources:
+    - h
+  - note: fir
+    display: Himalayan Fir
+    status: verified
+    sources:
+    - h
+  base:
+  - note: cedar
+    display: Deodar
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+  - note: cashmeran
+    status: verified
+    sources:
+    - h
+  - note: benzoin
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: patchouli
+    status: verified
+    sources:
+    - h
+  - note: incense
+    status: verified
+    sources:
+    - h
+  - note: myrrh
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - soft
+  - cosy
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Kashmir - Ormonde Jayne (official site)
+    url: https://ormondejayne.com/en-us/products/kashmir
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Layers are the house''s head, heart and soul (soul read as base), as in the existing Ormonde Jayne passports. Launch year
+  and perfumer are not on the product page: not_verified.'
+- Deodar is mapped to cedar; the house text says it is 'from the cedar wood family'.
+bottle:
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f4e0cc"
+  juice: "#e07a20"
+  cap: "block"
+  cap_colour: "#c8ccd0"
+  accent: "#a8acb4"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f4e8d8"
+  source: "h"

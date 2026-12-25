@@ -1,0 +1,80 @@
+id: ynepsie-sea-storm-parfum
+house: ynepsie
+name: Sea Storm
+live: true
+concentration:
+  value: Parfum
+  status: verified
+  sources:
+  - yn_sea_storm
+launch_year:
+  status: not_verified
+perfumer:
+  value: Bertrand Duchaufour
+  status: verified
+  sources:
+  - yn_sea_storm
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bergamot
+    display: Calabrian Bergamot
+    status: verified
+    sources:
+    - yn_sea_storm
+  - note: marine
+    display: Marine Notes
+    status: verified
+    sources:
+    - yn_sea_storm
+  - note: patchouli
+    status: verified
+    sources:
+    - yn_sea_storm
+  - note: ambergris
+    status: verified
+    sources:
+    - yn_sea_storm
+  - note: sandalwood
+    status: verified
+    sources:
+    - yn_sea_storm
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  yn_sea_storm:
+    kind: official
+    title: Sea Storm - Ynepsie (ynepsie.com)
+    url: https://ynepsie.com/products/seastorm
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The page is in French and names the notes in running text (opening, aromatic heart, warmer base), not
+  as a labelled pyramid, so the notes are unlayered (D-011). The aromatic heart names no material, so
+  none is stored.
+- 'Concentration: the page''s label is ''Parfum rechargeable'' and its title ''Sea Storm parfum'', stored
+  as Parfum (same call as the other Ynepsie passports). One customer review calls it an eau de toilette;
+  that is not the house''s wording and is ignored. Perfumer is named under ''Le mot de l''artiste parfumeur''.
+  Launch year is not stated.'

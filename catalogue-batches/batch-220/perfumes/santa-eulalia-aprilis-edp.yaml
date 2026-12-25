@@ -1,0 +1,87 @@
+id: santa-eulalia-aprilis-edp
+house: santa-eulalia
+name: Aprilis
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - se_aprilis
+launch_year:
+  status: not_verified
+perfumer:
+  value: Arturetto Landi
+  status: verified
+  sources:
+  - se_aprilis
+notes:
+  basis: published
+  top:
+  - note: pink pepper
+    status: verified
+    sources:
+    - se_aprilis
+  - note: pear
+    status: verified
+    sources:
+    - se_aprilis
+  heart:
+  - note: rose
+    status: verified
+    sources:
+    - se_aprilis
+  - note: lily of the valley
+    status: verified
+    sources:
+    - se_aprilis
+  - note: carnation
+    status: verified
+    sources:
+    - se_aprilis
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - se_aprilis
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - se_aprilis
+  - note: ambergris
+    status: verified
+    sources:
+    - se_aprilis
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  se_aprilis:
+    kind: official
+    title: 'Perfume Aprilis - Santa Eulalia (santaeulalia.com, Spanish page)'
+    url: https://www.santaeulalia.com/products/santa-eulalia-perfume-aprilis
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Layers as labelled.'

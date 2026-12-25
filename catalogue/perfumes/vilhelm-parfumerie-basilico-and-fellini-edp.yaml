@@ -1,0 +1,90 @@
+id: vilhelm-parfumerie-basilico-and-fellini-edp
+house: vilhelm-parfumerie
+name: Basilico & Fellini
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vp_basilico_fellini
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: dragon fruit
+    status: verified
+    sources:
+    - vp_basilico_fellini
+  - note: basil
+    status: verified
+    sources:
+    - vp_basilico_fellini
+  heart:
+  - note: violet
+    status: verified
+    sources:
+    - vp_basilico_fellini
+  - note: fig
+    display: Wild Fig
+    status: verified
+    sources:
+    - vp_basilico_fellini
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - vp_basilico_fellini
+  - note: hay
+    display: Green Hay
+    status: verified
+    sources:
+    - vp_basilico_fellini
+family:
+  value: Aromatic
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - playful
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vp_basilico_fellini:
+    kind: official
+    title: Basilico & Fellini Eau de Parfum 100ml | Vilhelm - Vilhelm Parfumerie (vilhelmparfumerie.com)
+    url: https://vilhelmparfumerie.com/products/basilico-fellini
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels top, middle and base notes. 'Middle notes' is stored as heart. Launch year and
+  perfumer are not on the page.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f4f0e0"
+  juice: "#ece0a8"
+  cap: "cylinder"
+  cap_colour: "#e8b030"
+  accent: "#b8bcc4"
+  label: "band"
+  label_size: "large"
+  label_colour: "#e0a838"
+  source: "vp_basilico_fellini"

@@ -1,0 +1,90 @@
+id: d-s-durga-bowmakers-edp
+house: d-s-durga
+name: Bowmakers
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: varnish accord
+    display: Violin Varnish
+    status: verified
+    sources:
+    - h
+  - note: mahogany
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: pine rosin
+    display: Amber Pine Rosin
+    status: verified
+    sources:
+    - h
+  - note: maple wood
+    display: Maplewood
+    status: verified
+    sources:
+    - h
+  - note: cypress
+    status: verified
+    sources:
+    - h
+  base:
+  - note: tree resin
+    display: Spiced Tree Resin
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    status: verified
+    sources:
+    - h
+  - note: moss
+    status: verified
+    sources:
+    - h
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Bowmakers - D.S. & Durga (official site)
+    url: https://www.dsanddurga.com/products/bowmakers
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
+  the house page labels the notes Top, Heart and Base.'
+- The top layer also lists an "Outdoors Accord"; left out as too generic to be a note.

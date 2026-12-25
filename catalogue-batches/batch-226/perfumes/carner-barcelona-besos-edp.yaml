@@ -1,0 +1,87 @@
+id: carner-barcelona-besos-edp
+house: carner-barcelona
+name: Besos
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: mandarin
+    display: Italian mandarin
+    status: verified
+    sources:
+    - h
+  - note: black pepper
+    display: Madagascan black pepper
+    status: verified
+    sources:
+    - h
+  heart:
+  - note: jasmine sambac
+    display: Jasmine sambac absolute from India
+    status: verified
+    sources:
+    - h
+  - note: iris
+    display: Iris absolute
+    status: verified
+    sources:
+    - h
+  base:
+  - note: benzoin
+    display: Benzoin from Laos
+    status: verified
+    sources:
+    - h
+  - note: vanilla
+    status: verified
+    sources:
+    - h
+  - note: musk
+    status: verified
+    sources:
+    - h
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - autumn
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Besos Eau de Parfum - Carner Barcelona (official site)
+    url: https://carnerbarcelona.com/products/besos-perfume
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page labels Top, Mid (or Heart) and Base notes and prints the product line as "EAU DE PARFUM"; mid is shown as
+  the heart.
+- 'Launch year and perfumer not verified: not given in the page text read.'

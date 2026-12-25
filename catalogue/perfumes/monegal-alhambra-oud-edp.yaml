@@ -1,0 +1,93 @@
+id: monegal-alhambra-oud-edp
+house: monegal
+name: Alhambra Oud
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_alhambra_oud
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: oud
+    status: verified
+    sources:
+    - mo_alhambra_oud
+  - note: apple
+    status: verified
+    sources:
+    - mo_alhambra_oud
+  - note: orange blossom
+    status: verified
+    sources:
+    - mo_alhambra_oud
+  - note: rose
+    status: verified
+    sources:
+    - mo_alhambra_oud
+  - note: jasmine
+    status: verified
+    sources:
+    - mo_alhambra_oud
+  - note: ambroxan
+    status: verified
+    sources:
+    - mo_alhambra_oud
+  - note: birch
+    status: verified
+    sources:
+    - mo_alhambra_oud
+family:
+  value: Amber
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_alhambra_oud:
+    kind: official
+    title: 'Alhambra Oud Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/alhambra-oud/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'The page heading reads "Eau du parfum" (a typo for Eau de Parfum); the concentration is taken as Eau de Parfum.'
+- 'Oud is listed three times (including a vintage Assam oud); it is stored once.'
+- Launch year and perfumer are not stated on the product page.
+bottle:
+  body: "faceted"
+  shoulders: "square"
+  glass: "#16161a"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#f2f2f2"
+  accent: "#d4b060"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f2f2f2"
+  source: "mo_alhambra_oud"

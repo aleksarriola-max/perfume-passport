@@ -93,3 +93,14 @@ review_notes:
   are kept unlayered (D-011); no pyramid is published.
 - The house lists 'Mineral Amber' as one note; it is mapped to amber with the house
   wording kept as display, a reviewer may prefer to leave it out.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f4e4dc"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#d4af37"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9a0b4"
+  source: "eau_d_italie_au_lac_edp"

@@ -1,0 +1,73 @@
+id: geo-f-trumper-eau-de-cologne
+house: geo-f-trumper
+name: Eau de Cologne
+live: true
+concentration:
+  value: Eau de Cologne
+  status: verified
+  sources:
+  - gft_eau_de_cologne
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: lemon
+    status: verified
+    sources:
+    - gft_eau_de_cologne
+  - note: bergamot
+    status: verified
+    sources:
+    - gft_eau_de_cologne
+  - note: orange
+    status: verified
+    sources:
+    - gft_eau_de_cologne
+  heart:
+  - note: rosemary
+    status: verified
+    sources:
+    - gft_eau_de_cologne
+  - note: orange blossom
+    status: verified
+    sources:
+    - gft_eau_de_cologne
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  gft_eau_de_cologne:
+    kind: official
+    title: 'Eau de Cologne - Geo. F. Trumper (trumpers.com)'
+    url: https://www.trumpers.com/product/eau-de-cologne/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The page labels top and heart only, with five notes in total; no base is published. The prose also names neroli, which is not in a labelled layer, so it is excluded.'
+- 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: neroli.'
+- Launch year and perfumer are not stated on the product page.

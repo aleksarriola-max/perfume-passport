@@ -1,0 +1,86 @@
+id: abel-laundry-day-edp
+house: abel
+name: Laundry Day
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - abel_laundry_day
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cut grass
+    status: verified
+    sources:
+    - abel_laundry_day
+  - note: aldehydes
+    status: verified
+    sources:
+    - abel_laundry_day
+  - note: neroli
+    status: verified
+    sources:
+    - abel_laundry_day
+  heart:
+  - note: lime
+    status: verified
+    sources:
+    - abel_laundry_day
+  - note: bergamot
+    status: verified
+    sources:
+    - abel_laundry_day
+  - note: passion fruit
+    display: Passionfruit
+    status: verified
+    sources:
+    - abel_laundry_day
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - abel_laundry_day
+  - note: ambroxan
+    status: verified
+    sources:
+    - abel_laundry_day
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  abel_laundry_day:
+    kind: official
+    title: Laundry Day Eau de Parfum - Abel (abelfragrance.com)
+    url: https://abelfragrance.com/products/laundry-day
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum in the page title and header) and the top, heart and base notes come from the house's own product page, which labels the three layers. The page sells 6 mL and 50 mL of the
+  same perfume; sizes are not recorded. Launch year and perfumer are not stated on the page, so they are not_verified.

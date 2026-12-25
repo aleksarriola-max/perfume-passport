@@ -1,0 +1,100 @@
+id: bdk-parfums-bouquet-de-hongrie-edp
+house: bdk-parfums
+name: Bouquet de Hongrie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - bdk
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: pear
+    status: verified
+    sources:
+    - bdk
+  - note: blackcurrant
+    status: verified
+    sources:
+    - bdk
+  - note: strawberry
+    status: verified
+    sources:
+    - bdk
+  heart:
+  - note: rose
+    display: Turkish rose
+    status: verified
+    sources:
+    - bdk
+  - note: jasmine sambac
+    display: Sambac jasmine
+    status: verified
+    sources:
+    - bdk
+  base:
+  - note: musk
+    status: verified
+    sources:
+    - bdk
+  - note: cedar
+    status: verified
+    sources:
+    - bdk
+  - note: amber
+    status: verified
+    sources:
+    - bdk
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - fresh
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  bdk:
+    kind: official
+    title: Bouquet de Hongrie Eau de Parfum - BDK Parfums (official site)
+    url: https://us.bdkparfums.com/products/bouquet-de-hongrie
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels the layers (Top, Heart/Mid, Base) and names the product "Eau de Parfum".
+- 'Launch year and perfumer not verified: not given in the page text read.'
+- '''Lorenox'' (heart) is a trade name for an aroma material, not a note in the vocabulary, so it is left out; 6 of 9 mapped
+  notes are kept in their layers.'
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#eef2f4"
+  juice: "#f2c0c8"
+  cap: "block"
+  cap_colour: "#141414"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f8f8f8"
+  source: "bdk"

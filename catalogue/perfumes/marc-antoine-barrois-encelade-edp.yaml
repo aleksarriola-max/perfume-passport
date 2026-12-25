@@ -1,0 +1,94 @@
+id: marc-antoine-barrois-encelade-edp
+house: marc-antoine-barrois
+name: Encelade
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - h
+launch_year:
+  status: not_verified
+perfumer:
+  value: Quentin Bisch
+  status: verified
+  sources:
+  - h
+notes:
+  basis: unlayered
+  unlayered:
+  - note: rhubarb
+    status: verified
+    sources:
+    - h
+  - note: cedar
+    display: Atlas Cedar
+    status: verified
+    sources:
+    - h
+  - note: vetiver
+    status: verified
+    sources:
+    - h
+  - note: leather
+    display: Leather Accord
+    status: verified
+    sources:
+    - h
+  - note: tonka bean
+    status: verified
+    sources:
+    - h
+  - note: sandalwood
+    status: verified
+    sources:
+    - h
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - bold
+  - dark
+  - smoky
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  h:
+    kind: official
+    title: Encelade - Marc-Antoine Barrois (official site)
+    url: https://marcantoinebarrois.com/en/products/encelade
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values (family, seasons, occasions, tags) are a curator draft for Aleks to overwrite.
+- The house page gives one 'Olfactory notes' list with no layers, so it is unlayered (D-011). Concentration comes from the
+  page's 'Eaux De Parfum' category line above the product name; the product text itself does not repeat it. Launch year not
+  on the page.
+- Perfumer Quentin Bisch is named in the house text as the nose of Encelade.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#eef0f2"
+  juice: "#e8d890"
+  cap: "cylinder"
+  cap_colour: "#d4aa50"
+  accent: "#a01030"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e0b860"
+  source: "h"

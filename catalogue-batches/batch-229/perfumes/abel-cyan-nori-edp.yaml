@@ -1,0 +1,70 @@
+id: abel-cyan-nori-edp
+house: abel
+name: Cyan Nori
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - abel_cyan_nori
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: peach
+    display: White Peach
+    status: verified
+    sources:
+    - abel_cyan_nori
+  - note: tangerine
+    status: verified
+    sources:
+    - abel_cyan_nori
+  heart:
+  - note: musk
+    status: verified
+    sources:
+    - abel_cyan_nori
+  base:
+  - note: seaweed
+    display: Nori
+    status: verified
+    sources:
+    - abel_cyan_nori
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  abel_cyan_nori:
+    kind: official
+    title: Cyan Nori Eau de Parfum - Abel (abelfragrance.com)
+    url: https://abelfragrance.com/products/cyan-nori
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Concentration (Eau de Parfum in the page title and header) and the top, heart and base notes come from the house's own product page, which labels the three layers. The page sells 6 mL and 50 mL of the
+  same perfume; sizes are not recorded. Launch year and perfumer are not stated on the page, so they are not_verified.

@@ -1,0 +1,90 @@
+id: monegal-velodrom-edp
+house: monegal
+name: Velodrom
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - mo_velodrom
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: blackcurrant
+    status: verified
+    sources:
+    - mo_velodrom
+  - note: cinnamon
+    status: verified
+    sources:
+    - mo_velodrom
+  - note: coconut
+    status: verified
+    sources:
+    - mo_velodrom
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - mo_velodrom
+  - note: jasmine
+    status: verified
+    sources:
+    - mo_velodrom
+  - note: sandalwood
+    status: verified
+    sources:
+    - mo_velodrom
+  - note: leather
+    status: verified
+    sources:
+    - mo_velodrom
+  - note: vanilla
+    status: verified
+    sources:
+    - mo_velodrom
+  - note: vetiver
+    status: verified
+    sources:
+    - mo_velodrom
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  mo_velodrom:
+    kind: official
+    title: 'Velodrom Eau de Parfum - Monegal (monegalperfumes.com)'
+    url: https://monegalperfumes.com/product/velodrom/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'Each Monegal product page gives one "Key notes" list without layers, so all notes are unlayered (D-011).'
+- 'The page heading reads "Eau du parfum" (a typo for Eau de Parfum); the concentration is taken as Eau de Parfum.'
+- '"Vainilla" on the page is vanilla.'
+- Launch year and perfumer are not stated on the product page.

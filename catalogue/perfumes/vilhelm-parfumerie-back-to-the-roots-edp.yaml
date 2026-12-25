@@ -1,0 +1,112 @@
+id: vilhelm-parfumerie-back-to-the-roots-edp
+house: vilhelm-parfumerie
+name: Back to the Roots
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - vp_back_to_the_roots
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: angelica
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  - note: galbanum
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  - note: petitgrain
+    display: Petit Grain
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  - note: ambrette
+    display: Ambrette Seeds
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  heart:
+  - note: iris
+    display: Orris
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  - note: violet
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  - note: ginger
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  - note: white tea
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  base:
+  - note: sandalwood
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  - note: driftwood
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+  - note: musk
+    status: verified
+    sources:
+    - vp_back_to_the_roots
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - soft
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  vp_back_to_the_roots:
+    kind: official
+    title: Back to the Roots Eau de Parfum 100ml | Vilhelm - Vilhelm Parfumerie (vilhelmparfumerie.com)
+    url: https://vilhelmparfumerie.com/products/back-to-the-roots
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page labels top, heart and base notes. 'Orris' is mapped to iris, 'petit grain' to petitgrain
+  and 'ambrette seeds' to ambrette. Launch year and perfumer are not on the page.
+bottle:
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f4f0e0"
+  juice: "#ece0a0"
+  cap: "cylinder"
+  cap_colour: "#e8b020"
+  accent: "#b8bcc4"
+  label: "band"
+  label_size: "large"
+  label_colour: "#e0a02c"
+  source: "vp_back_to_the_roots"

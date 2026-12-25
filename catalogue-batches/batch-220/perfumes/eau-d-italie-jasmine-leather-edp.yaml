@@ -1,0 +1,76 @@
+id: eau-d-italie-jasmine-leather-edp
+house: eau-d-italie
+name: Jasmine Leather
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ei_jasmine_leather
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: elemi
+    status: verified
+    sources:
+    - ei_jasmine_leather
+  - note: saffron
+    status: verified
+    sources:
+    - ei_jasmine_leather
+  - note: jasmine
+    status: verified
+    sources:
+    - ei_jasmine_leather
+  - note: leather
+    status: verified
+    sources:
+    - ei_jasmine_leather
+  - note: patchouli
+    status: verified
+    sources:
+    - ei_jasmine_leather
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - ei_jasmine_leather
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bold
+  - dark
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ei_jasmine_leather:
+    kind: official
+    title: 'Jasmine Leather Eau de Parfum - Eau d''Italie (eauditalie.com)'
+    url: https://eauditalie.com/en/products/jasmine-leather
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- 'The house page gives one notes list with no top, heart or base labels, so all notes are kept unlayered (D-011); no pyramid is published. The page reads "Eau de Parfum Spray".'
+- Launch year and perfumer are not stated on the product page.
