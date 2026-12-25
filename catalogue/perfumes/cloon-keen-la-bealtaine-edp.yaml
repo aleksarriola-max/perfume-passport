@@ -1,0 +1,101 @@
+id: cloon-keen-la-bealtaine-edp
+house: cloon-keen
+name: 'Lá Bealtaine'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ck_la_bealtaine
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    display: 'Bergamot Oil'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  - note: mandarin
+    display: 'Mandarin Oil'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  - note: neroli
+    display: 'Neroli Oil'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  - note: 'pink pepper'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  - note: angelica
+    display: 'Angelica Seed Oil'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  heart:
+  - note: angelica
+    display: 'Angelica Root Oil'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  - note: jasmine
+    display: 'Jasmine Absolute'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  - note: rose
+    display: 'Rose Oil'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  base:
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - ck_la_bealtaine
+  - note: patchouli
+    status: verified
+    sources:
+    - ck_la_bealtaine
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - bright
+  - soft
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ck_la_bealtaine:
+    kind: official
+    title: 'Lá Bealtaine Eau de Parfum - Cloon Keen (cloonkeen.com)'
+    url: https://cloonkeen.com/products/la-bealtaine
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not stated on the product page.
+- 'The product page lists angelica in two layers (seed oil in the top, root oil in the heart); both are kept, one per layer.'

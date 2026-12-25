@@ -1,0 +1,84 @@
+id: eau-d-italie-acqua-decima-edp
+house: eau-d-italie
+name: Acqua Decima
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eau_d_italie_acqua_decima_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - eau_d_italie_acqua_decima_edp
+  - note: mandarin
+    status: verified
+    sources:
+    - eau_d_italie_acqua_decima_edp
+  - note: mint
+    display: Mint Leaves
+    status: verified
+    sources:
+    - eau_d_italie_acqua_decima_edp
+  - note: neroli
+    status: verified
+    sources:
+    - eau_d_italie_acqua_decima_edp
+  - note: petitgrain
+    status: verified
+    sources:
+    - eau_d_italie_acqua_decima_edp
+  - note: hedione
+    status: verified
+    sources:
+    - eau_d_italie_acqua_decima_edp
+  - note: white wood
+    status: verified
+    sources:
+    - eau_d_italie_acqua_decima_edp
+  - note: vetiver
+    status: verified
+    sources:
+    - eau_d_italie_acqua_decima_edp
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eau_d_italie_acqua_decima_edp:
+    kind: official
+    title: Acqua Decima Eau de Parfum - Eau d'Italie (eauditalie.com)
+    url: https://eauditalie.com/en/products/acqua-decima
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one notes list with no top, heart or base labels, so all notes
+  are kept unlayered (D-011); no pyramid is published.

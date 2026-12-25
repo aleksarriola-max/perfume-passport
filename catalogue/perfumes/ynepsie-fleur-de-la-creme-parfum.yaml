@@ -83,3 +83,14 @@ review_notes:
   The perfumer is named under the page's 'Le mot de l'artiste parfumeur'.
 - 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
   stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f4f2ee"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#161616"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f0a090"
+  source: "yn_fleur_de_la_creme"

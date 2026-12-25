@@ -85,3 +85,14 @@ review_notes:
 - The product page gives one flat Notes list with no layers, so the notes are unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified.
 - 'The page writes the concentration only as the abbreviation EdC; the house''s own filter page spells it Eau de Cologne and lists this perfume, so the concentration is Eau de Cologne.'
 - 'The product page names amber; the list page says ambergris, so the product page is followed. "Reed" is a new note (no existing id).'
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#f0f2ee"
+  cap: "cylinder"
+  cap_colour: "#1c1c1c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f8f8f6"
+  source: "ft_page"

@@ -1,0 +1,129 @@
+id: cloon-keen-bainin-edp
+house: cloon-keen
+name: 'Báinín'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ck_bainin
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: bergamot
+    status: verified
+    sources:
+    - ck_bainin
+  - note: mandarin
+    display: 'Yellow Mandarin'
+    status: verified
+    sources:
+    - ck_bainin
+  - note: lemon
+    status: verified
+    sources:
+    - ck_bainin
+  - note: neroli
+    status: verified
+    sources:
+    - ck_bainin
+  - note: peppermint
+    status: verified
+    sources:
+    - ck_bainin
+  - note: thyme
+    status: verified
+    sources:
+    - ck_bainin
+  - note: 'clary sage'
+    status: verified
+    sources:
+    - ck_bainin
+  heart:
+  - note: jasmine
+    display: 'Jasmine Absolute'
+    status: verified
+    sources:
+    - ck_bainin
+  - note: 'jasmine sambac'
+    display: 'Jasmine Sambac Absolute'
+    status: verified
+    sources:
+    - ck_bainin
+  - note: violet
+    status: verified
+    sources:
+    - ck_bainin
+  - note: pear
+    display: 'Unripened Pear'
+    status: verified
+    sources:
+    - ck_bainin
+  - note: blackcurrant
+    display: 'Blackcurrant Absolute'
+    status: verified
+    sources:
+    - ck_bainin
+  base:
+  - note: musk
+    display: 'Musks'
+    status: verified
+    sources:
+    - ck_bainin
+  - note: cedar
+    display: 'Cedarwood'
+    status: verified
+    sources:
+    - ck_bainin
+  - note: vetiver
+    display: 'Vetiver Haiti Oil'
+    status: verified
+    sources:
+    - ck_bainin
+  - note: sandalwood
+    status: verified
+    sources:
+    - ck_bainin
+  - note: coumarin
+    status: verified
+    sources:
+    - ck_bainin
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - clean
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ck_bainin:
+    kind: official
+    title: 'Báinín Eau de Parfum - Cloon Keen (cloonkeen.com)'
+    url: https://cloonkeen.com/products/bainin-refillable-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not stated on the product page.
+- 'Named by the house but not in the note vocabulary, so excluded: wool accord and gorse (middle layer).'

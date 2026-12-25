@@ -1,0 +1,86 @@
+id: jorum-studio-phloem-edp
+house: jorum-studio
+name: Phloem
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - js_phloem
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: 'passion fruit'
+    status: verified
+    sources:
+    - js_phloem
+  - note: honeysuckle
+    status: verified
+    sources:
+    - js_phloem
+  - note: rhubarb
+    status: verified
+    sources:
+    - js_phloem
+  - note: camellia
+    status: verified
+    sources:
+    - js_phloem
+  - note: ambrette
+    status: verified
+    sources:
+    - js_phloem
+  - note: sesame
+    status: verified
+    sources:
+    - js_phloem
+  - note: amyris
+    status: verified
+    sources:
+    - js_phloem
+  - note: 'tonka bean'
+    display: 'Tonka Bean Absolute'
+    status: verified
+    sources:
+    - js_phloem
+family:
+  value: Fruity
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - playful
+  - bright
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_phloem:
+    kind: official
+    title: 'Phloem Eau de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/phloem-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not stated on the product page.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Concentration is read from the product title ("Eau de Parfum") and the size options (50ml and 30ml Eau de Parfum).'
+- 'Excluded as not in the note vocabulary: mulberry, nasturtium, blaeberry, oysterplant, meadowsweet.'

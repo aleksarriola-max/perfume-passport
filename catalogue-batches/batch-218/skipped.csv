@@ -1,0 +1,13 @@
+id,reason
+smell-bent,"smellbent.com: Cloudflare block page (Attention Required) on robots.txt; stopped, not retried"
+slumberhouse,"slumberhouse.com: browser certificate error (ERR_CERT_COMMON_NAME_INVALID) on robots.txt; stopped, not read"
+fazzolari,"fazzolari.com: certificate error on robots.txt; stopped, not read"
+dame-perfumery,"dameperfumery.com: SSL/cipher error on robots.txt; stopped, not read"
+ayala-moriel,"ayalamoriel.com: SSL/cipher error on robots.txt; stopped, not read"
+olympic-orchids,"olympicorchids.com is a plant shop, not a perfume house; not used"
+aftelier,"aftelier.com: robots.txt names ClaudeBot, anthropic-ai and Claude-Web and carries Content-Signal ai-train=no (EU TDM reservation); skipped without reading product pages"
+granado,"granado.com.br: robots.txt names ClaudeBot, anthropic-ai and Claude-Web and carries Content-Signal ai-train=no; skipped without reading product pages"
+strange-invisible-perfumes,"siperfumes.com (formerly strangeinvisibleperfumes.com): robots.txt allows crawling. Aquarian Rose and Dimanche read; the concentration (Eaux De Parfum) appears only in the browser page title, not in the page text; no concentration on the page, so skipped; remaining 8 signature perfumes not read"
+snif,"snif.co: robots.txt allows crawling. Citrus Circus: page badge says EDP concentration but its FAQ says eau de toilette (self-contradiction, skipped). Vanilla Vice: badge says EDP but FAQ says 'our eau de toilettes' (contradiction, skipped). 2% is consistent (eau de toilette) but no layers and the page states no country; house not taken because the other pages contradict themselves and country is not stated"
+heretic-parfum,"hereticparfum.com: robots.txt allows crawling. Nosferatu (labelled 'Eau de Macabre', not in lists.yaml) and Blood Orange pages state no concentration word; skipped, other products not read"
+sixteen92,"sixteen92.com: robots.txt allows crawling. Decora and Necromancy read: concentration appears only as a size option (30ML PARFUM), notes are partly non-materials (ancient spirit boards, funeral flowers) so a verified 4-note list is doubtful, and the site states no country; not taken"

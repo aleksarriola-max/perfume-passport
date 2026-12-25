@@ -88,3 +88,14 @@ review_notes:
   stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
 - The house's notes tab names amber and sandalwood; the description names the other
   notes. Notes are listed unlayered.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#1c1c20"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#161616"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8b890"
+  source: "yn_ambre_magnetic"

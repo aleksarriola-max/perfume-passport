@@ -1,0 +1,89 @@
+id: eau-d-italie-eau-d-italie-edp
+house: eau-d-italie
+name: Eau d'Italie
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eau_d_italie_eau_d_italie_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: incense
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+  - note: bergamot
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+  - note: blackcurrant bud
+    display: Blackcurrant Buds
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+  - note: mineral
+    display: Mineral Notes
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+  - note: magnolia
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+  - note: tuberose
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+  - note: amber
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+  - note: patchouli
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+  - note: musk
+    status: verified
+    sources:
+    - eau_d_italie_eau_d_italie_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - elegant
+  - soft
+  - bright
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eau_d_italie_eau_d_italie_edp:
+    kind: official
+    title: Eau d'Italie Eau de Parfum - Eau d'Italie (eauditalie.com)
+    url: https://eauditalie.com/en/products/eauditalie
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one notes list with no top, heart or base labels, so all notes
+  are kept unlayered (D-011); no pyramid is published.

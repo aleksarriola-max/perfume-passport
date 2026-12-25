@@ -1,0 +1,95 @@
+id: eau-d-italie-au-lac-edp
+house: eau-d-italie
+name: Au Lac
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eau_d_italie_au_lac_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: water lily
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+  - note: orange leaves
+    display: Bitter Orange Leaf
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+  - note: fig
+    display: Panarea Fig
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+  - note: osmanthus
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+  - note: rose
+    display: Italic Rose Bud
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+  - note: jasmine sambac
+    display: Sambac Jasmin Petals
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+  - note: papyrus
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+  - note: amber
+    display: Mineral Amber
+    status: verified
+    sources:
+    - eau_d_italie_au_lac_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - elegant
+  - fresh
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eau_d_italie_au_lac_edp:
+    kind: official
+    title: Au Lac Eau de Parfum - Eau d'Italie (eauditalie.com)
+    url: https://eauditalie.com/en/products/au-lac
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one notes list with no top, heart or base labels, so all notes
+  are kept unlayered (D-011); no pyramid is published.
+- The house lists 'Mineral Amber' as one note; it is mapped to amber with the house
+  wording kept as display, a reviewer may prefer to leave it out.

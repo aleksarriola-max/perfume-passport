@@ -88,3 +88,14 @@ review_notes:
 - 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
   stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
 - Frosted lemon is stored as lemon. The page also names marine notes.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f4f2ee"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#161616"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#b8cc20"
+  source: "yn_eau_lala"

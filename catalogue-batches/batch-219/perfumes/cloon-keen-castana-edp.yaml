@@ -1,0 +1,76 @@
+id: cloon-keen-castana-edp
+house: cloon-keen
+name: 'Castaña'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ck_castana
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: cardamom
+    status: verified
+    sources:
+    - ck_castana
+  - note: 'red pepper'
+    status: verified
+    sources:
+    - ck_castana
+  - note: chestnut
+    display: 'Roasted Chestnuts'
+    status: verified
+    sources:
+    - ck_castana
+  heart:
+  - note: jasmine
+    status: verified
+    sources:
+    - ck_castana
+  base:
+  - note: vetiver
+    status: verified
+    sources:
+    - ck_castana
+family:
+  value: Gourmand
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - warm
+  - cosy
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ck_castana:
+    kind: official
+    title: 'Castaña Eau de Parfum - Cloon Keen (cloonkeen.com)'
+    url: https://cloonkeen.com/products/castana-perfume
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not stated on the product page.
+- 'Cassia Flower (middle) is not mapped: the note vocabulary has cassia (cinnamon-like) and cassie (mimosa-type flower) and the page does not say which, so it is excluded.'
+- 'Caramel is named only in the house prose, not in the notes list, so excluded.'
+- 'The page URL ends in "perfume" but the product title and heading both read Eau de Parfum; concentration taken from those.'

@@ -1,0 +1,9 @@
+id,reason
+manos-gerakinis,"manosgerakinis.com (Greece): robots.txt absent (404); product pages read (Amandus, Omen) give notes and a pyramid but no concentration word anywhere on the page, so no concentration is verified; whole house skipped"
+masque-milano,"masquemilano.com (Italy): robots.txt allows crawling, but the product pages link to another domain (artisticfragrances.com, a multi-brand site) so no own-shop page was read; skipped"
+bois-1920,"bois1920.it (Italy): robots.txt names ClaudeBot and anthropic-ai and sets Content-Signal ai-train=no; skipped without reading product pages"
+acqua-dell-elba,"acquadellelba.com (Italy): robots.txt names ClaudeBot and anthropic-ai (with empty Disallow); the rule is to skip houses that name them; skipped without reading product pages"
+ach-brito,"achbrito.com (Portugal): soap house; the five colognes read (Atlantico page) are sold out and give only prose with no notes list; not added"
+nobile-1942,"nobile1942.com (Italy): site fails to load (SSL cipher mismatch); no robots.txt could be read; skipped"
+eau-d-italie-candle-body-sets,"eauditalie.com: Acqua di Positano candle, bath salts, body milk, soaps, scarves, discovery sample set are not perfumes; not added"
+monegal-other-collections,"monegalperfumes.com: Katharsis, Musks, Dont Touch My Ouds, Ibiza and Kaleidoscopic collections, perfume oils, candles, diffusers and body items not read in this batch (volume, not a block); only the Spanish collection (7 perfumes) was added"

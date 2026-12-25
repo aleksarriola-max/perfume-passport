@@ -94,3 +94,14 @@ review_notes:
 - The page names the product "Extrait de Parfum" in its details; the house also says the concentration exceeds 35 per cent. The page names no perfumer.
 - 'Named only in the house prose, not in its pyramid, so excluded: saffron (prose only).'
 - Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#1a1a1c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#151515"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#3a3a3e"
+  source: "se_175_forte"

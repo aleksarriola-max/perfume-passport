@@ -81,3 +81,14 @@ review_notes:
   stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
 - The page names a woody base without a material; no woody note is stored. Nashi pear
   is stored as pear and carambola is the house's own word for starfruit.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f4f2ee"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#161616"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#8a4a8a"
+  source: "yn_chypre_cosmic"

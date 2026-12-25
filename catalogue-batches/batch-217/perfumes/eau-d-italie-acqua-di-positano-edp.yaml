@@ -1,0 +1,77 @@
+id: eau-d-italie-acqua-di-positano-edp
+house: eau-d-italie
+name: Acqua di Positano
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eau_d_italie_acqua_di_positano_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: citron
+    status: verified
+    sources:
+    - eau_d_italie_acqua_di_positano_edp
+  - note: petitgrain
+    status: verified
+    sources:
+    - eau_d_italie_acqua_di_positano_edp
+  - note: salt
+    display: Grains of Salt
+    status: verified
+    sources:
+    - eau_d_italie_acqua_di_positano_edp
+  - note: orange blossom
+    display: Orange Flower Absolute
+    status: verified
+    sources:
+    - eau_d_italie_acqua_di_positano_edp
+  - note: hedione
+    status: verified
+    sources:
+    - eau_d_italie_acqua_di_positano_edp
+  - note: driftwood
+    status: verified
+    sources:
+    - eau_d_italie_acqua_di_positano_edp
+family:
+  value: Fresh
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - casual
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eau_d_italie_acqua_di_positano_edp:
+    kind: official
+    title: Acqua di Positano Eau de Parfum - Eau d'Italie (eauditalie.com)
+    url: https://eauditalie.com/en/products/acqua-di-positano
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one notes list with no top, heart or base labels, so all notes
+  are kept unlayered (D-011); no pyramid is published.

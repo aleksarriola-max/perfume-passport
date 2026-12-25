@@ -1,0 +1,106 @@
+id: cloon-keen-enbarr-edp
+house: cloon-keen
+name: 'Énbarr'
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - ck_enbarr
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: published
+  top:
+  - note: saffron
+    status: verified
+    sources:
+    - ck_enbarr
+  - note: thyme
+    display: 'White Thyme (France)'
+    status: verified
+    sources:
+    - ck_enbarr
+  heart:
+  - note: geranium
+    display: 'Geranium Rosat Oil'
+    status: verified
+    sources:
+    - ck_enbarr
+  - note: plum
+    status: verified
+    sources:
+    - ck_enbarr
+  - note: patchouli
+    display: 'Patchouli Oil'
+    status: verified
+    sources:
+    - ck_enbarr
+  base:
+  - note: oud
+    display: 'Agarwood Oil (Vietnam)'
+    status: verified
+    sources:
+    - ck_enbarr
+  - note: leather
+    display: 'Leather Accord'
+    status: verified
+    sources:
+    - ck_enbarr
+  - note: benzoin
+    display: 'Benzoin Siam Resinoid'
+    status: verified
+    sources:
+    - ck_enbarr
+  - note: incense
+    display: 'Incense Extract'
+    status: verified
+    sources:
+    - ck_enbarr
+  - note: oakmoss
+    display: 'Oakmoss Absolute'
+    status: verified
+    sources:
+    - ck_enbarr
+  - note: nagarmotha
+    display: 'Nagarmotha Oil'
+    status: verified
+    sources:
+    - ck_enbarr
+family:
+  value: Leather
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - formal
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  ck_enbarr:
+    kind: official
+    title: 'Énbarr Eau de Parfum - Cloon Keen (cloonkeen.com)'
+    url: https://cloonkeen.com/products/enbarr
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not stated on the product page.
+- 'Agarwood oil is the note oud.'

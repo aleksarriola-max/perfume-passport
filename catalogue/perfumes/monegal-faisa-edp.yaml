@@ -1,0 +1,92 @@
+id: monegal-faisa-edp
+house: monegal
+name: Faïsa
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - monegal_faisa_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: lemon
+    status: verified
+    sources:
+    - monegal_faisa_edp
+  - note: saffron
+    status: verified
+    sources:
+    - monegal_faisa_edp
+  - note: ylang-ylang
+    display: Ylang Ylang
+    status: verified
+    sources:
+    - monegal_faisa_edp
+  - note: jasmine
+    status: verified
+    sources:
+    - monegal_faisa_edp
+  - note: mimosa
+    status: verified
+    sources:
+    - monegal_faisa_edp
+  - note: rose
+    display: Red Rose
+    status: verified
+    sources:
+    - monegal_faisa_edp
+  - note: vanilla
+    status: verified
+    sources:
+    - monegal_faisa_edp
+  - note: amber
+    status: verified
+    sources:
+    - monegal_faisa_edp
+  - note: tonka bean
+    display: Tonka
+    status: verified
+    sources:
+    - monegal_faisa_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - warm
+  - bright
+  - soft
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  monegal_faisa_edp:
+    kind: official
+    title: Faïsa Eau de Parfum - Monegal (monegalperfumes.com)
+    url: https://monegalperfumes.com/product/faisa/
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one notes list with no top, heart or base labels, so all notes
+  are kept unlayered (D-011); no pyramid is published.
+- The description also names patchouli and musks, which the key-notes line does not
+  list, so they are excluded.

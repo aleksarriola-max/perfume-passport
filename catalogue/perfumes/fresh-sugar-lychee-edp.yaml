@@ -91,3 +91,14 @@ review_notes:
   they are not_verified.
 - The house labels its base layer 'soul notes'; it is stored as the base layer. Launch
   year and perfumer are not stated, so they are not_verified.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f0f2f2"
+  juice: "#f6e0e4"
+  cap: "cylinder"
+  cap_colour: "#b8bcc0"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e8a0b0"
+  source: "fr_sugar_lychee"

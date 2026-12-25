@@ -76,3 +76,14 @@ review_notes:
 - 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
   stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
 - The page names white rose, stored as rose with the display White Rose.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f4f2ee"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#161616"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#a898d8"
+  source: "yn_irisistible"

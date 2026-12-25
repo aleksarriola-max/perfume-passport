@@ -88,3 +88,14 @@ review_notes:
 - 'The page writes the concentration only as the abbreviation EdP (Eau de Parfum); the house''s own Eau de Parfum filter page lists this perfume, so the concentration is Eau de Parfum (same reading as batch 210).'
 - 'The English address opened the German-language page (title "No. 33 Vild Eau de Parfum EdP"); notes were read from its "Noten" line and translated: Weihrauch = frankincense, Wildleder = suede. "Röstaromen" (roasted notes) and "Holzaromen" (wood notes) are generic phrases and are excluded.'
 - '"Mitternachtsjasmin" is kept as jasmine with the house wording as display, because no separate note exists for it.'
+bottle:
+  body: "square"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  juice: "#e6d28a"
+  cap: "cylinder"
+  cap_colour: "#1c1c1c"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#f8f8f6"
+  source: "ft_page"

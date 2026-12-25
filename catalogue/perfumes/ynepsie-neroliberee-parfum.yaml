@@ -79,3 +79,14 @@ review_notes:
 - 'Concentration: the page''s only label is ''Parfum rechargeable'' (refillable perfume),
   stored as Parfum; it does not say Eau de Parfum. Judgment call for Aleks.'
 - The page names sparkling citrus without a material, stored as citrus.
+bottle:
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f4f2ee"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#161616"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f08840"
+  source: "yn_neroliberee"

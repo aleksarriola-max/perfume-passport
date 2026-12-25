@@ -1,0 +1,87 @@
+id: eau-d-italie-un-bateau-pour-capri-edp
+house: eau-d-italie
+name: Un Bateau pour Capri
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eau_d_italie_un_bateau_pour_capri_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: peony
+    status: verified
+    sources:
+    - eau_d_italie_un_bateau_pour_capri_edp
+  - note: freesia
+    status: verified
+    sources:
+    - eau_d_italie_un_bateau_pour_capri_edp
+  - note: peach
+    status: verified
+    sources:
+    - eau_d_italie_un_bateau_pour_capri_edp
+  - note: jasmine sambac
+    display: Sambac Jasmin
+    status: verified
+    sources:
+    - eau_d_italie_un_bateau_pour_capri_edp
+  - note: rose
+    display: Rosa Centifolia
+    status: verified
+    sources:
+    - eau_d_italie_un_bateau_pour_capri_edp
+  - note: heliotrope
+    status: verified
+    sources:
+    - eau_d_italie_un_bateau_pour_capri_edp
+  - note: cedar
+    display: Cedarwood
+    status: verified
+    sources:
+    - eau_d_italie_un_bateau_pour_capri_edp
+  - note: musk
+    status: verified
+    sources:
+    - eau_d_italie_un_bateau_pour_capri_edp
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - date
+  status: editorial
+tags:
+  value:
+  - soft
+  - playful
+  - elegant
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eau_d_italie_un_bateau_pour_capri_edp:
+    kind: official
+    title: Un Bateau pour Capri Eau de Parfum - Eau d'Italie (eauditalie.com)
+    url: https://eauditalie.com/en/products/un-bateau-pour-capri
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one notes list with no top, heart or base labels, so all notes
+  are kept unlayered (D-011); no pyramid is published.
+- '''Solar Wood'' is a house-named material with no catalogue id and is excluded.'

@@ -1,0 +1,100 @@
+id: jorum-studio-arborist-edp
+house: jorum-studio
+name: Arborist
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - js_arborist
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: quince
+    status: verified
+    sources:
+    - js_arborist
+  - note: honey
+    status: verified
+    sources:
+    - js_arborist
+  - note: saffron
+    status: verified
+    sources:
+    - js_arborist
+  - note: osmanthus
+    display: 'Osmanthus Absolute'
+    status: verified
+    sources:
+    - js_arborist
+  - note: mugwort
+    status: verified
+    sources:
+    - js_arborist
+  - note: oud
+    status: verified
+    sources:
+    - js_arborist
+  - note: tuberose
+    status: verified
+    sources:
+    - js_arborist
+  - note: myrrh
+    display: 'Myrrh Absolute'
+    status: verified
+    sources:
+    - js_arborist
+  - note: fir
+    display: 'Douglas Fir'
+    status: verified
+    sources:
+    - js_arborist
+  - note: labdanum
+    status: verified
+    sources:
+    - js_arborist
+  - note: malt
+    status: verified
+    sources:
+    - js_arborist
+family:
+  value: Woody
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - winter
+  status: editorial
+occasions:
+  value:
+  - night
+  - casual
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - warm
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_arborist:
+    kind: official
+    title: 'Arborist Eau de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/arborist-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not stated on the product page.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Concentration is read from the product title ("Eau de Parfum") and the size options (50ml and 30ml Eau de Parfum).'
+- 'Named by the house but not in the note vocabulary or not a clear single note, so excluded: burdock, spruce resin, jatamansi, lichen.'

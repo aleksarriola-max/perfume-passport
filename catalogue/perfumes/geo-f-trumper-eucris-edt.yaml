@@ -83,3 +83,14 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Named only in the house prose, not in its pyramid, so excluded: musk, moss, jasmine, muguet, cumin, coriander (prose; the prose and the pyramid differ).'
 - Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.
+bottle:
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#141416"
+  opaque: true
+  cap: "dome"
+  cap_colour: "#b8bcc0"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#2a2a2e"
+  source: "gt_eucris_edt"

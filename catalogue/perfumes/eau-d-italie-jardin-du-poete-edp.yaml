@@ -1,0 +1,90 @@
+id: eau-d-italie-jardin-du-poete-edp
+house: eau-d-italie
+name: Jardin du Poète
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - eau_d_italie_jardin_du_poete_edp
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: bitter orange
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+  - note: grapefruit
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+  - note: basil
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+  - note: angelica
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+  - note: immortelle
+    display: Helicrysum
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+  - note: pink pepper
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+  - note: cypress
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+  - note: vetiver
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+  - note: musk
+    status: verified
+    sources:
+    - eau_d_italie_jardin_du_poete_edp
+family:
+  value: Citrus
+  status: editorial
+seasons:
+  value:
+  - spring
+  - summer
+  status: editorial
+occasions:
+  value:
+  - day
+  - office
+  status: editorial
+tags:
+  value:
+  - fresh
+  - bright
+  - clean
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  eau_d_italie_jardin_du_poete_edp:
+    kind: official
+    title: Jardin du Poète Eau de Parfum - Eau d'Italie (eauditalie.com)
+    url: https://eauditalie.com/en/products/jardin-du-poete
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- The house page gives one notes list with no top, heart or base labels, so all notes
+  are kept unlayered (D-011); no pyramid is published.
+- '''Helicrysum'' (house spelling) is mapped to immortelle, the catalogue''s id for
+  the helichrysum flower.'

@@ -87,3 +87,14 @@ review_notes:
 - The page labels it Extrait de Parfum (the details line says "Parfum, 75 ml. 70% vol." and the text says extrait de parfum with over 35%).
 - 'Named only in the house prose, not in its pyramid, so excluded: pink pepper, cistus (prose only).'
 - Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.
+bottle:
+  body: "square"
+  shoulders: "square"
+  glass: "#1a1a1c"
+  opaque: true
+  cap: "cylinder"
+  cap_colour: "#151515"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#3a3a3e"
+  source: "se_obscuro_forte"

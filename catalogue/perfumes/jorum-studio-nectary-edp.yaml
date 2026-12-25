@@ -1,0 +1,95 @@
+id: jorum-studio-nectary-edp
+house: jorum-studio
+name: Nectary
+live: true
+concentration:
+  value: Eau de Parfum
+  status: verified
+  sources:
+  - js_nectary
+launch_year:
+  status: not_verified
+perfumer:
+  status: not_verified
+notes:
+  basis: unlayered
+  unlayered:
+  - note: cranberry
+    status: verified
+    sources:
+    - js_nectary
+  - note: peach
+    status: verified
+    sources:
+    - js_nectary
+  - note: rose
+    display: 'Rose Absolute'
+    status: verified
+    sources:
+    - js_nectary
+  - note: oud
+    status: verified
+    sources:
+    - js_nectary
+  - note: ambergris
+    status: verified
+    sources:
+    - js_nectary
+  - note: olibanum
+    status: verified
+    sources:
+    - js_nectary
+  - note: castoreum
+    status: verified
+    sources:
+    - js_nectary
+  - note: civet
+    status: verified
+    sources:
+    - js_nectary
+  - note: labdanum
+    display: 'Labdanum Absolute'
+    status: verified
+    sources:
+    - js_nectary
+  - note: musk
+    status: verified
+    sources:
+    - js_nectary
+family:
+  value: Floral
+  status: editorial
+seasons:
+  value:
+  - autumn
+  - spring
+  status: editorial
+occasions:
+  value:
+  - night
+  - date
+  status: editorial
+tags:
+  value:
+  - dark
+  - bold
+  - sweet
+  status: editorial
+longevity:
+  status: not_reported
+sillage:
+  status: not_reported
+image:
+  status: placeholder
+sources:
+  js_nectary:
+    kind: official
+    title: 'Nectary Eau de Parfum - Jorum Studio (jorumstudio.com)'
+    url: https://jorumstudio.com/products/nectary-eau-de-parfum
+    accessed: '2026-12-24'
+review_notes:
+- Editorial values are a curator draft for Aleks to overwrite.
+- Launch year and perfumer are not stated on the product page.
+- 'The house labels its note lists "Impression" and "Fade" instead of top, heart and base; it does not say these are layers, so all named notes are kept unlayered (D-011).'
+- 'Concentration is read from the product title ("Eau de Parfum") and the size options (50ml and 30ml Eau de Parfum).'
+- 'Excluded as not in the note vocabulary: bramble, roseroot, selfheal. The page marks castoreum, civet and musk as of synthetic origin; still notes the house names.'
