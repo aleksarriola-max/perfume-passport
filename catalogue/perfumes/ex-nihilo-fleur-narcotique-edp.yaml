@@ -78,14 +78,18 @@ review_notes:
 - 'Pyramid as labelled on the house page. Petalia™ (heart; a trade-name material) is left out rather than guess its smell, and "transparent wood" (base) is generic. Plain "moss" stays moss (D-015).'
 - 'Launch year not verified: it is usually dated 2014, but searches within the lookup budget found only retailers and aggregators.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#f2f3f3"
-  juice: "#f5f3ea"
-  cap: "tall-cylinder"
-  cap_colour: "#d2b979"
-  accent: "#3a4f9a"
+  glass: "#f2f5f5"
+  opaque: false
+  juice: "#f5f5ee"
+  cap: "cylinder"
+  cap_colour: "#d9c08a"
+  accent: "#3d4d9c"
   label: "plate"
   label_size: "small"
   label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "exn_fleur_narcotique"

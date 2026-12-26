@@ -84,14 +84,16 @@ review_notes:
 - The page gives no usable layer order, so notes are one unlayered list (D-011).
 - The page's note sentence is partly garbled ('...amber wood, ... nd patchouli'); patchouli is read as the last item.
 bottle:
-  body: "faceted"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#141418"
+  glass: "#141414"
   opaque: true
+  juice: "#141414"
   cap: "faceted"
-  cap_colour: "#17171c"
-  accent: "#c9a24a"
+  cap_colour: "#141414"
+  accent: "#c9a227"
   label: "plate"
   label_size: "small"
-  label_colour: "#c9a24a"
+  label_colour: "#c9a227"
+  label_shape: "rect"
   source: "aj_page"

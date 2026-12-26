@@ -75,14 +75,18 @@ review_notes:
 - The page labels one accord of each Prorsum Collection scent 'the raker' and gives no layers, so the notes are unlayered.
   The collection marks Burberry's 170th anniversary; the pages give no launch year.
 bottle:
-  body: "faceted"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f2f0ec"
-  juice: "#f0dcc4"
+  glass: "#f4f0ec"
+  opaque: false
+  juice: "#f2dcc4"
   cap: "cylinder"
-  cap_colour: "#d6c4e4"
+  cap_colour: "#cdbfe3"
   accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f6f4ee"
+  label_colour: "#fbfaf7"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "bb"

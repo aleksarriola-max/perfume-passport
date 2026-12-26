@@ -77,14 +77,17 @@ review_notes:
 - The house says the tea accord carries hints of hay and honey; these describe the accord, so they are not recorded as separate
   notes.
 bottle:
-  body: "rectangle"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#8fb85a"
+  glass: "#b9e2b9"
   opaque: true
-  cap: "flared"
-  cap_colour: "#c03a4a"
-  accent: "#3a6a50"
+  juice: "#b9e2b9"
+  cap: "flat"
+  cap_colour: "#f2698c"
+  accent: "#d9b25a"
   label: "printed"
   label_size: "small"
-  label_colour: "#1a2a1a"
+  label_colour: "#1a1a1a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "lv_page"

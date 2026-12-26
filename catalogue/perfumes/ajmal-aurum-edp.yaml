@@ -71,13 +71,14 @@ review_notes:
 - The page gives no usable layer order, so notes are one unlayered list (D-011).
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#d8b030"
+  shoulders: "rounded"
+  glass: "#d9aa2c"
   opaque: true
+  juice: "#d9aa2c"
   cap: "cylinder"
-  cap_colour: "#d8b030"
-  accent: "#d8b030"
-  label: "plate"
+  cap_colour: "#d9aa2c"
+  label: "printed"
   label_size: "small"
   label_colour: "#8a6a1a"
+  cap_finish: "metal"
   source: "aj_page"

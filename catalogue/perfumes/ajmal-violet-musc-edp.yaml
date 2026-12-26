@@ -76,14 +76,16 @@ review_notes:
   is not stated on the page, so it is not_verified.
 - Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.
 bottle:
-  body: "faceted"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#eeeeee"
+  glass: "#efeeec"
   opaque: true
+  juice: "#efeeec"
   cap: "faceted"
-  cap_colour: "#f4f4f6"
-  accent: "#e0b020"
+  cap_colour: "#f4f4f4"
   label: "plate"
-  label_size: "large"
-  label_colour: "#e0b020"
+  label_size: "small"
+  label_colour: "#d9a520"
+  label_shape: "rect"
+  texture: "crackle"
   source: "aj_page"

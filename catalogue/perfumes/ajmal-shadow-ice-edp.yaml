@@ -85,13 +85,14 @@ review_notes:
 - Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#dfe6e2"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#d8e4dc"
+  opaque: false
+  juice: "#dbe8df"
   cap: "cylinder"
-  cap_colour: "#c4c8cc"
-  accent: "#c4c8cc"
+  cap_colour: "#c0c3c8"
   label: "printed"
-  label_size: "large"
-  label_colour: "#8a8f90"
+  label_size: "small"
+  label_colour: "#5a8a7a"
+  cap_finish: "metal"
   source: "aj_page"

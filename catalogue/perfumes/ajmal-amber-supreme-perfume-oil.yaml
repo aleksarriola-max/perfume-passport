@@ -67,11 +67,13 @@ review_notes:
 bottle:
   body: "faceted"
   shoulders: "rounded"
-  glass: "#eef0f2"
+  glass: "#eef2f4"
+  opaque: false
   juice: "#d9a81c"
   cap: "dome"
-  cap_colour: "#b8705a"
-  accent: "#c98a6a"
+  cap_colour: "#b86f5a"
   label: "none"
   label_size: "small"
+  label_colour: "#b86f5a"
+  cap_finish: "metal"
   source: "aj_page"

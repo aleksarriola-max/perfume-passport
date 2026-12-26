@@ -86,12 +86,15 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "rounded"
-  glass: "#141416"
-  opaque: true
+  glass: "#1a1512"
+  opaque: false
+  juice: "#3a2a20"
   cap: "cylinder"
-  cap_colour: "#c4c6cc"
-  accent: "#141416"
+  cap_colour: "#b8babd"
   label: "plate"
-  label_size: "large"
-  label_colour: "#d8d8dc"
+  label_size: "small"
+  label_colour: "#c8cacc"
+  glass_bottom: "#e8e4e0"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "aj_page"

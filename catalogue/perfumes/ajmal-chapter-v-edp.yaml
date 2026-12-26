@@ -76,11 +76,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#1c2030"
-  opaque: true
+  glass: "#1c1814"
+  opaque: false
+  juice: "#3a2412"
   cap: "block"
-  cap_colour: "#1c1a18"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#3a3d4a"
+  cap_colour: "#2a2420"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#8a8a8a"
+  cap_finish: "wood"
   source: "aj_page"

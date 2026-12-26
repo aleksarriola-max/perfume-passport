@@ -127,12 +127,16 @@ review_notes:
   (30 May 2021) says it goes on sale from 3 June 2021 at Louis Vuitton stores and online; V Magazine (4 June 2021) says it
   debuts that week. Robb Report and Wanted remain as note sources only.'
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#e8f2f0"
-  juice: "#9fd0c8"
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#a5dcd2"
   cap: "cylinder"
   cap_colour: "#141414"
   label: "printed"
   label_size: "large"
+  label_colour: "#2b2b2b"
+  cap_finish: "gloss"
+  collar: "wide"
   source: "lv_imagination"

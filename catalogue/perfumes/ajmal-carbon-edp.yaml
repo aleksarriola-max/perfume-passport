@@ -70,13 +70,16 @@ review_notes:
 - Generic 'fresh citrus', 'green' and 'woody, musky' words are not recorded.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#4a5256"
-  opaque: true
+  shoulders: "square"
+  glass: "#333536"
+  opaque: false
+  juice: "#2a2c2e"
   cap: "cylinder"
-  cap_colour: "#c0c4c8"
-  accent: "#c0c4c8"
+  cap_colour: "#b8bbbd"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8dcdc"
+  label_colour: "#cfd2d2"
+  juice_bottom: "#c8cdcc"
+  glass_bottom: "#dfe3e3"
+  cap_finish: "metal"
   source: "aj_page"

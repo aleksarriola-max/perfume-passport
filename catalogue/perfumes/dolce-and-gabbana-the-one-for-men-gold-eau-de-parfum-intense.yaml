@@ -64,14 +64,17 @@ review_notes:
 - 'Draft: only 3 notes named.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#e8d8a0"
+  glass: "#e6d08a"
   opaque: true
+  juice: "#e6d08a"
   cap: "block"
-  cap_colour: "#e0cc8c"
-  accent: "#c9a860"
+  cap_colour: "#dcc680"
+  accent: "#dcc680"
   label: "printed"
-  label_size: "small"
-  label_colour: "#2a2a2a"
+  label_size: "large"
+  label_colour: "#111111"
+  cap_finish: "metal"
+  collar: "ring"
   source: "dg_page"

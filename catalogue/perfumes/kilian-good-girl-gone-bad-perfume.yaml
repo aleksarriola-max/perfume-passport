@@ -74,12 +74,18 @@ review_notes:
 - 'Launch year not verified: the house page gives no year, and no press source was read within the lookup budget.'
 bottle:
   body: "faceted"
-  shoulders: "chamfered"
-  glass: "#eeece4"
-  juice: "#e6d9a8"
+  shoulders: "rounded"
+  glass: "#f2f0ea"
+  opaque: false
+  juice: "#e5d9b0"
   cap: "sphere"
-  cap_colour: "#d4ac52"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9bf7a"
+  label_colour: "#d9c58a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "kilian_gggb"

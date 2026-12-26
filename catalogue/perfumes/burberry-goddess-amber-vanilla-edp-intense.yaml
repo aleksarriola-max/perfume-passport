@@ -73,14 +73,19 @@ review_notes:
   combining sentence, so the notes are kept unlayered. The Goddess category page calls it 'Amber Vanilla Parfum'; the product
   page label, Eau de Parfum Intense, is used.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#3a1c12"
-  juice: "#4a2416"
-  cap: "dome"
-  cap_colour: "#d4a93a"
-  accent: "#e0b84a"
+  glass: "#2a140c"
+  opaque: false
+  juice: "#4a2012"
+  cap: "sculpted"
+  cap_colour: "#d8b04a"
+  accent: "#d8b04a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9b445"
+  label_colour: "#dcb760"
+  juice_bottom: "#2e150b"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
   source: "bb"

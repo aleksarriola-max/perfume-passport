@@ -93,13 +93,20 @@ review_notes:
   page; they are left out rather than placed in a layer the house doesn't give.
 - The house page spells the perfumer both 'Benoist' and 'Benoit' Lapouza; Now Smell This uses 'Benoist'.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#efe8dc"
-  juice: "#b5652a"
+  glass: "#f0e6dc"
+  opaque: false
+  juice: "#b05a1c"
   cap: "sphere"
-  cap_colour: "#c9a24a"
+  cap_colour: "#c8a35a"
+  accent: "#c9a45c"
   label: "plate"
   label_size: "small"
-  label_colour: "#e9dcc0"
+  label_colour: "#c9a45c"
+  juice_bottom: "#4a2410"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "kilian_as"

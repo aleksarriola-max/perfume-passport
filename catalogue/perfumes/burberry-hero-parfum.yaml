@@ -66,13 +66,16 @@ review_notes:
   unless recorded above.
 - 'Draft: only 3 verified notes; no layers on the page.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#4a2a12"
-  juice: "#5a3414"
+  glass: "#5a4126"
+  opaque: false
+  juice: "#4e3418"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#101010"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9a860"
+  label_colour: "#d9b06a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "bb"

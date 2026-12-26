@@ -75,13 +75,16 @@ review_notes:
 - The page gives no usable layer order, so notes are one unlayered list (D-011).
 - The page labels top and middle notes only (no base), so notes are one unlayered list. Its 'Vanilla, Ozonic & Aquatic' words follow the notes as unlabelled accords and are not recorded.
 bottle:
-  body: "tall"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#d86aa8"
+  glass: "#c8c8cc"
   opaque: true
+  juice: "#c8c8cc"
   cap: "cylinder"
-  cap_colour: "#c0c2c8"
+  cap_colour: "#bfc0c4"
   label: "printed"
   label_size: "small"
-  label_colour: "#ffffff"
+  label_colour: "#6a2a4a"
+  glass_bottom: "#e0409a"
+  cap_finish: "metal"
   source: "aj_page"

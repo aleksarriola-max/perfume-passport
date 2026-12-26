@@ -75,11 +75,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "rounded"
-  glass: "#f2f4f6"
-  juice: "#eef0dc"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#f6f2f2"
   cap: "sphere"
-  cap_colour: "#e8205a"
+  cap_colour: "#e8194f"
   label: "printed"
   label_size: "large"
-  label_colour: "#d8283c"
+  label_colour: "#d9253a"
+  cap_finish: "gloss"
   source: "aj_page"

@@ -80,13 +80,15 @@ review_notes:
   is not stated on the page, so it is not_verified.
 - Notes follow the order of the house's own description (house_prose); the page has no top/heart/base list.
 bottle:
-  body: "sculpted"
-  shoulders: "rounded"
-  glass: "#f3e4b8"
-  juice: "#e0a830"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f3e6bf"
+  opaque: false
+  juice: "#d9a03a"
   cap: "block"
-  cap_colour: "#d9a84a"
+  cap_colour: "#d4a24a"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9a84a"
+  label_colour: "#d4af37"
+  cap_finish: "metal"
   source: "aj_page"

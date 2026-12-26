@@ -64,13 +64,18 @@ review_notes:
 - Only 3 notes, so draft.
 - 'Draft: fewer than 4 house-named notes.'
 bottle:
-  body: "rectangle"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#e8c98a"
-  juice: "#c8883a"
-  cap: "block"
-  cap_colour: "#d9b44a"
+  glass: "#e8c25a"
+  opaque: false
+  juice: "#e0b050"
+  cap: "cylinder"
+  cap_colour: "#d9b040"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9a830"
+  label_colour: "#d4a82a"
+  juice_bottom: "#6a3a1a"
+  glass_bottom: "#6a3a1a"
+  cap_finish: "matte"
+  label_shape: "rect"
   source: "aj_page"

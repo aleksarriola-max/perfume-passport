@@ -86,12 +86,17 @@ review_notes:
 - 'Launch year not verified: 10 Magazine (30 May 2018) says it is on sale now at Harrods. No second source was read within the lookup budget. 2018 is likely.'
 - 'The house also lists a second Ombre Nomade product line (nvprod7290021v, LP0520/LP0529), not read in this pass. It may be a refill or another size; a reviewer may want to check that it is not a separate concentration.'
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#3a2618"
-  juice: "#2a1a10"
-  cap: "tall-cylinder"
+  glass: "#1c1814"
+  opaque: false
+  juice: "#3a2412"
+  cap: "cylinder"
   cap_colour: "#141414"
+  accent: "#c9a15a"
   label: "printed"
   label_size: "large"
+  label_colour: "#c9a15a"
+  cap_finish: "gloss"
+  collar: "wide"
   source: "lv_on"

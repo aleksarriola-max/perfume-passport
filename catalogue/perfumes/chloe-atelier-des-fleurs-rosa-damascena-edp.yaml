@@ -66,14 +66,20 @@ review_notes:
 - Perfumer Amandine Clerc-Marie is named on the house page and by Now Smell This. The collection was announced in August 2019
   (one press source), so the launch year stays not verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f2f0e4"
-  juice: "#eef0dc"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#f1f0dc"
   cap: "cylinder"
-  cap_colour: "#efe4d4"
+  cap_colour: "#efe3d1"
   accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#efe6d6"
+  label_colour: "#f2eadb"
+  glass_bottom: "#e6e6ee"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "h"

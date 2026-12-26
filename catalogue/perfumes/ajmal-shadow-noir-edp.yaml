@@ -80,13 +80,16 @@ review_notes:
   is not stated on the page, so it is not_verified.
 - The page gives no usable layer order, so notes are one unlayered list (D-011).
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#5a3a9a"
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#d0d0d6"
   opaque: true
+  juice: "#d0d0d6"
   cap: "cylinder"
-  cap_colour: "#c8c8d0"
+  cap_colour: "#bfc0c6"
   label: "printed"
-  label_size: "large"
-  label_colour: "#e8e8f0"
+  label_size: "small"
+  label_colour: "#e8e8ee"
+  glass_bottom: "#4b2f7a"
+  cap_finish: "metal"
   source: "aj_page"

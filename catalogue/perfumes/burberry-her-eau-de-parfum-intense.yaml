@@ -78,12 +78,17 @@ review_notes:
 - 'Concentration label from the house page: Eau de Parfum Intense.'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f0d8d2"
+  shoulders: "rounded"
+  glass: "#ecd8d4"
   opaque: true
+  juice: "#ecd8d4"
   cap: "cylinder"
-  cap_colour: "#f0d8d2"
+  cap_colour: "#ecd8d4"
   accent: "#c9a24a"
-  label: "none"
+  label: "printed"
   label_size: "small"
+  label_colour: "#e2cdc8"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "h"

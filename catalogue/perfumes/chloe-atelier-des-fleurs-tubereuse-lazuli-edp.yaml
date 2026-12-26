@@ -76,12 +76,18 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#1f2f5e"
-  opaque: true
+  glass: "#2a3a6a"
+  opaque: false
+  juice: "#1c2d5c"
   cap: "cylinder"
-  cap_colour: "#efe3cc"
+  cap_colour: "#efe3d1"
   accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f1e8d4"
+  label_colour: "#f2eadb"
+  glass_bottom: "#1c2d5c"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "chloe_page"

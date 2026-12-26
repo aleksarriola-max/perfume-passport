@@ -70,13 +70,16 @@ review_notes:
 - The US page showed 'Coming Soon' (not purchasable) when read; the product is in the current Hero listing on the US and INT
   sites.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#4a2a14"
-  juice: "#5a3416"
+  glass: "#8a5a2a"
+  opaque: false
+  juice: "#7a4a1e"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#101010"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b070"
+  label_colour: "#d9b06a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "bb"

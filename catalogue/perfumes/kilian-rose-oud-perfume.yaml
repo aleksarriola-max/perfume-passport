@@ -90,11 +90,16 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#6e0f1c"
-  opaque: true
+  glass: "#7a1020"
+  opaque: false
+  juice: "#8a1426"
   cap: "block"
-  cap_colour: "#cdb98a"
+  cap_colour: "#c9b37e"
+  accent: "#c9b37e"
   label: "plate"
   label_size: "small"
-  label_colour: "#cdb98a"
+  label_colour: "#c9b37e"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "kilian_page"

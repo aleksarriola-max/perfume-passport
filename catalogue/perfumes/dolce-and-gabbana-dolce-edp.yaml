@@ -69,12 +69,13 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#eef3de"
-  juice: "#dfeac0"
+  glass: "#f0f5ea"
+  opaque: false
+  juice: "#dfeccc"
   cap: "sculpted"
-  cap_colour: "#f2e8d0"
-  accent: "#c9a88a"
+  cap_colour: "#f2e4cf"
+  accent: "#1a1a1a"
   label: "printed"
   label_size: "large"
-  label_colour: "#2a2a2a"
+  label_colour: "#1a1a1a"
   source: "dg_page"

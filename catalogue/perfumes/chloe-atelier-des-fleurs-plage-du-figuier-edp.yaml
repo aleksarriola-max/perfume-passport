@@ -62,14 +62,20 @@ review_notes:
 - The page names the fig (flower and pulp) and orange blossom only.
 - 'Draft: only 2 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#8c8a2a"
-  opaque: true
+  glass: "#d8d6a0"
+  opaque: false
+  juice: "#95921f"
   cap: "cylinder"
-  cap_colour: "#efe4d0"
+  cap_colour: "#efe3d1"
   accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f1e8d6"
+  label_colour: "#f2eadb"
+  glass_bottom: "#b9b36a"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "chloe_page"

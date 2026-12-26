@@ -95,13 +95,17 @@ review_notes:
   Eau de Parfum, an existing passport), so the name is 'Weekend for Men'. The UK page was marked 'Coming Soon' (not purchasable)
   when read; currency is unconfirmed (D-019).
 bottle:
-  body: "flask"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0d8"
-  juice: "#d3dc8a"
+  glass: "#eef0d0"
+  opaque: false
+  juice: "#c9cf7a"
   cap: "cylinder"
-  cap_colour: "#b9bcc0"
-  accent: "#8c8f94"
+  cap_colour: "#b9b9be"
   label: "printed"
   label_size: "small"
+  label_colour: "#2a2a22"
+  juice_bottom: "#d8dc98"
+  cap_finish: "metal"
+  collar: "none"
   source: "bb"

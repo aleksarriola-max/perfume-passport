@@ -87,14 +87,18 @@ review_notes:
   This lists pear for the Intense; the house EDP page names no pear.
 - Editorial values are a curator draft for Aleks to overwrite.
 bottle:
-  body: "flask"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f2efe8"
-  juice: "#e8cf9c"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#f2d585"
   cap: "cylinder"
-  cap_colour: "#c9a465"
-  accent: "#b8782e"
+  cap_colour: "#c9a24f"
+  accent: "#d9962c"
   label: "plate"
   label_size: "small"
-  label_colour: "#d2ac6c"
+  label_colour: "#c9a24f"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
   source: "chloe_jasmin_naturel"

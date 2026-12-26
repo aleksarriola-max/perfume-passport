@@ -104,12 +104,17 @@ review_notes:
   unless recorded above.
 - The page groups the notes in prose without top/heart/base labels.
 bottle:
-  body: "pyramid"
-  shoulders: "chamfered"
-  glass: "#f3ece4"
-  juice: "#dcc2a6"
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#ead9c6"
+  opaque: false
+  juice: "#d9bfa4"
   cap: "flared"
-  cap_colour: "#3a2a1e"
+  cap_colour: "#3a251c"
   label: "printed"
   label_size: "small"
+  label_colour: "#1a1a1a"
+  juice_bottom: "#efe3d2"
+  glass_bottom: "#f3eee8"
+  cap_finish: "wood"
   source: "bb"

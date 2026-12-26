@@ -85,13 +85,18 @@ review_notes:
   unlayered.
 - 'Perfumer not verified: Now Smell This credits Amandine Clerc-Marie (one source).'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#f3eedc"
-  juice: "#e2c56e"
-  cap: "cylinder"
-  cap_colour: "#c9a24a"
+  glass: "#f2ead2"
+  opaque: false
+  juice: "#e6cf7c"
+  cap: "dome"
+  cap_colour: "#d9b24a"
+  accent: "#d9b24a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d4b25a"
+  label_colour: "#d9b55a"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "round"
   source: "burberry_goddess"

@@ -52,12 +52,14 @@ review_notes:
 bottle:
   body: "faceted"
   shoulders: "chamfered"
-  glass: "#e8ead8"
+  glass: "#eceee6"
   opaque: true
+  juice: "#eceee6"
   cap: "faceted"
-  cap_colour: "#c9ccd0"
-  accent: "#c9ccd0"
+  cap_colour: "#cdbfa5"
   label: "plate"
   label_size: "small"
-  label_colour: "#aab4c0"
+  label_colour: "#9aa8b0"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "lv_page"

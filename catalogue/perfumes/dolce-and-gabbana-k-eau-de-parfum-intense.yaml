@@ -60,14 +60,17 @@ review_notes:
   Parfum passport).'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#2a3a78"
-  juice: "#14245e"
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#0e1a3a"
+  opaque: false
+  juice: "#12296a"
   cap: "sculpted"
-  cap_colour: "#b8bcc8"
-  accent: "#b8bcc8"
+  cap_colour: "#8a8d92"
+  accent: "#2a4fa0"
   label: "printed"
   label_size: "large"
-  label_colour: "#8a94b8"
+  label_colour: "#1a2a50"
+  cap_finish: "metal"
+  collar: "ring"
   source: "dg_page"

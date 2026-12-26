@@ -60,14 +60,16 @@ review_notes:
   text; the product title is ''Intenso Eau de Parfum''.'
 - Launch year and perfumer are not on the house page, so they are left not_verified; no press source was checked.
 bottle:
-  body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#1a1410"
-  opaque: true
-  cap: "block"
-  cap_colour: "#7a4a2c"
-  accent: "#b8794a"
+  body: "square"
+  shoulders: "rounded"
+  glass: "#2a2420"
+  opaque: false
+  juice: "#1c1612"
+  cap: "cylinder"
+  cap_colour: "#8a5a3c"
   label: "printed"
   label_size: "small"
-  label_colour: "#c9954a"
+  label_colour: "#d9a14a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "dg_page"

@@ -57,14 +57,20 @@ review_notes:
 - The page names Serge de Oliveira as the perfumer inspired by the Nosy Be ylang-ylang fields; read as the perfumer credit.
 - 'Draft: only 1 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f2efe6"
-  juice: "#f3e8c0"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#f4efd2"
   cap: "cylinder"
-  cap_colour: "#efe4d0"
+  cap_colour: "#efe3d1"
   accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f1e8d6"
+  label_colour: "#f2eadb"
+  glass_bottom: "#e6e6ee"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "chloe_page"

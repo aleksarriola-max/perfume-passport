@@ -94,13 +94,16 @@ review_notes:
   is unconfirmed (D-019).
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#eef2ea"
-  juice: "#cfe0c0"
+  shoulders: "rounded"
+  glass: "#f1f3ee"
+  opaque: false
+  juice: "#d4e2bf"
   cap: "cylinder"
-  cap_colour: "#f4f4f2"
+  cap_colour: "#f3f3f0"
   accent: "#c9a24a"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#c8d6c0"
+  label: "none"
+  label_size: "small"
+  label_colour: "#f1f3ee"
+  cap_finish: "matte"
+  collar: "ring"
   source: "bb"

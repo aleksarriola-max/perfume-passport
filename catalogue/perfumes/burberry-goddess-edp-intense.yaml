@@ -68,13 +68,17 @@ review_notes:
 - 'Draft: only 3 verified notes; the page gives no layers.'
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#f0ead8"
-  juice: "#e8c65a"
+  shoulders: "rounded"
+  glass: "#f2ead2"
+  opaque: false
+  juice: "#e8b83c"
   cap: "dome"
-  cap_colour: "#d9b445"
-  accent: "#e6c35a"
+  cap_colour: "#d9b24a"
+  accent: "#d9b24a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9b445"
+  label_colour: "#d9b55a"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "round"
   source: "bb"

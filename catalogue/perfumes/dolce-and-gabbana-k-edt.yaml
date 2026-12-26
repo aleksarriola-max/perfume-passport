@@ -70,11 +70,12 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#dfe3f0"
-  juice: "#9aa6d0"
+  glass: "#e8eaf0"
+  opaque: false
+  juice: "#8b95c6"
   cap: "sculpted"
-  cap_colour: "#b08a3c"
-  accent: "#b08a3c"
+  cap_colour: "#1f2a6b"
+  accent: "#a88a3c"
   label: "printed"
   label_size: "large"
   label_colour: "#1a1a1a"

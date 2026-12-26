@@ -67,14 +67,18 @@ review_notes:
 - 'The house labels top: sambac jasmine, heart: rose, base: vanilla (3 notes, under 4), so D-011 applies: one unlayered list. ''Balmy amber tones'' is generic and not recorded.'
 - 'Draft: only 3 house-named notes, so it cannot ship (4 needed); notes are one unlayered list per D-011.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f1f1ea"
-  juice: "#eceed4"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#f2f0d8"
   cap: "flat"
-  cap_colour: "#c4c7ca"
-  accent: "#e6b3a6"
+  cap_colour: "#c3c6c9"
+  accent: "#e8b9b0"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d9d4c4"
+  label_size: "large"
+  label_colour: "#b5b8bb"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "fluted"
   source: "chloe_page"
