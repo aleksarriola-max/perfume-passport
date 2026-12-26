@@ -93,12 +93,15 @@ review_notes:
   Power for Him, so it is its own passport.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#1c1c1e"
+  shoulders: "chamfered"
+  glass: "#1f1f21"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#6a6e76"
-  label: "printed"
+  cap: "tall-cylinder"
+  cap_colour: "#9a9da1"
+  accent: "#b4b7bb"
+  label: "none"
   label_size: "small"
-  label_colour: "#a8acb4"
+  label_colour: "#9a9da1"
+  cap_finish: "metal"
+  collar: "ring"
   source: "mavive_page"

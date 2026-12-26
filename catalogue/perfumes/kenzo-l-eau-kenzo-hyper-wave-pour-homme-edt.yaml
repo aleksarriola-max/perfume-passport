@@ -55,12 +55,16 @@ review_notes:
 - 'Draft: the house names only mandarin as a material; the aquatic and mossy items are accords and are not notes.'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#e6eef5"
-  juice: "#c9dcf0"
-  cap: "cylinder"
-  cap_colour: "#c7ccd2"
-  accent: "#c7ccd2"
+  shoulders: "rounded"
+  glass: "#f1f5f9"
+  opaque: false
+  juice: "#c9ddf0"
+  cap: "block"
+  cap_colour: "#d4d8dc"
+  accent: "#2a4a8c"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#2a4a8c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "kenzo_page"

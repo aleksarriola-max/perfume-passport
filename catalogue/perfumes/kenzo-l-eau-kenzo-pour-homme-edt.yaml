@@ -63,13 +63,17 @@ review_notes:
 - Lotus leaf is recorded as the note lotus with a display variant; a reviewer may prefer a separate note.
 - 'Launch year not verified: no source found within the lookup budget.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#eaf0f4"
-  juice: "#a8c4e4"
+  glass: "#e8eef6"
+  opaque: false
+  juice: "#a9c8ea"
   cap: "cylinder"
-  cap_colour: "#d0d4d8"
+  cap_colour: "#c9d1da"
   label: "printed"
-  label_size: "small"
-  label_colour: "#2a2e34"
+  label_size: "large"
+  label_colour: "#1a2a4a"
+  glass_bottom: "#d8e4f0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "kz_leau"

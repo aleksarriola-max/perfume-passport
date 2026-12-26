@@ -93,12 +93,14 @@ review_notes:
   - "Refresh 02 (2026-12-15), D-011: the current US page labels a pyramid with 5 notes (Top Notes: cypress, vetyveryl acetate; Heart Notes: Haiti and Bourbon vetyver; Dry-down Notes: cashmere wood, musks), so the notes now use it, basis: published, with Dry-down recorded as base. Vetiver stays in the heart; cashmere wood and musk move to the base. The house_prose line above describes the earlier basis."
   - "excluded_no_vocab: vetyveryl acetate (labelled top). It is a vetiver derivative, not the same material as vetiver, and the vocabulary has no entry for it; adding one was outside this refresh. Aleks: add 'vetiveryl acetate' to notes.yaml (woody/smoky) and place it in the top if wanted."
 bottle:
-  body: square
-  shoulders: square
-  glass: "#1b1b1d"
+  body: "square"
+  shoulders: "square"
+  glass: "#15151c"
   opaque: true
-  cap: block
-  cap_colour: "#4a3d35"
-  label: printed
-  label_size: small
-  source: lalique_en
+  cap: "block"
+  cap_colour: "#2e2420"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#2a2a30"
+  cap_finish: "wood"
+  source: "lalique_en"

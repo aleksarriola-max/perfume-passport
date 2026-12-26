@@ -67,13 +67,15 @@ review_notes:
 - Concentration and notes come from the product page on kenzoparfums.com (fr/en site), listed in its All products page on 2026-12-22. The page gives no launch year, so launch year is not verified.
 - No perfumer is named on the house page (or none is labelled as perfumer), so perfumer is not verified.
 bottle:
-  body: "tall"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#eef2f2"
-  juice: "#eef0dc"
+  glass: "#f2f4f6"
+  opaque: false
+  juice: "#f0f2f4"
   cap: "dome"
-  cap_colour: "#efe4d4"
+  cap_colour: "#f4f0e8"
   label: "printed"
   label_size: "small"
-  label_colour: "#8a8f9a"
+  label_colour: "#1a1a1a"
+  cap_finish: "matte"
   source: "kenzo_page"

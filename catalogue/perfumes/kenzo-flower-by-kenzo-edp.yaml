@@ -74,13 +74,15 @@ review_notes:
 - 'excluded_single_source: hawthorn, violet, cassia, opoponax (Bois de Jasmin only).'
 bottle:
   body: "tall"
-  shoulders: "rounded"
-  glass: "#eef1f0"
+  shoulders: "chamfered"
+  glass: "#f3f6f6"
   opaque: false
-  juice: "#f3f3ee"
-  cap: "flat"
-  cap_colour: "#e6e9ea"
-  accent: "#d8231f"
+  juice: "#eef4f2"
+  cap: "block"
+  cap_colour: "#f6f6f6"
+  accent: "#d4121f"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "glass"
   source: "kz_flower"

@@ -70,13 +70,16 @@ review_notes:
   L''Eau par Kenzo is a different, earlier line). The perfumer, Olivier Cresp, is named on the France page only; no launch
   year found.'
 bottle:
-  body: "tall"
-  shoulders: "square"
-  glass: "#eef0f0"
-  juice: "#f0f2f0"
-  cap: "cylinder"
-  cap_colour: "#d0d4d8"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f0f4f6"
+  opaque: false
+  juice: "#eaf0f2"
+  cap: "block"
+  cap_colour: "#d4d8dc"
   label: "printed"
-  label_size: "small"
-  label_colour: "#6a6e72"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

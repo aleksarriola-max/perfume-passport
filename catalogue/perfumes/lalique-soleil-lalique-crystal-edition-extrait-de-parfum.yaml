@@ -102,14 +102,18 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
 - Limited edition of twenty 1500 ml crystal flacons; the page presents the fragrance as an Extrait de Parfum.
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f0c0a0"
-  juice: "#e8a070"
+  glass: "#f6e8d8"
+  opaque: false
+  juice: "#f0b070"
   cap: "dome"
-  cap_colour: "#e8d8c8"
-  accent: "#d4af37"
-  label: "plate"
+  cap_colour: "#f2eee8"
+  accent: "#e8956a"
+  label: "none"
   label_size: "small"
-  label_colour: "#d4af37"
+  label_colour: "#f6e8d8"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "ribbed"
   source: "h"

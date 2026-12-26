@@ -89,16 +89,21 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: rectangle
-  shoulders: square
-  glass: '#6e93b6'
-  opaque: true
-  cap: block
-  cap_colour: '#ececef'
-  label: plate
-  label_size: large
-  label_colour: '#22406a'
-  source: mavive_page
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#e4ecf2"
+  opaque: false
+  juice: "#2a6aa0"
+  cap: "block"
+  cap_colour: "#f0f3f6"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1c2c4c"
+  juice_bottom: "#e6eef4"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  source: "mavive_page"
 image:
   status: placeholder
 sources:

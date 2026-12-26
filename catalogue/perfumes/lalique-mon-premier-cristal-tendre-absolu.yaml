@@ -76,13 +76,18 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified.
 - Three rose wordings in the heart notes are merged into one rose entry (same-layer duplicates are not allowed).
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f0cdd0"
-  opaque: true
+  glass: "#f3cfd2"
+  opaque: false
+  juice: "#f0c4cb"
   cap: "sphere"
-  cap_colour: "#e8b8b8"
-  accent: "#d9b96a"
+  cap_colour: "#eec3c3"
+  accent: "#d9b45a"
   label: "none"
   label_size: "small"
+  label_colour: "#f3cfd2"
+  cap_finish: "matte"
+  collar: "ring"
+  texture: "fluted"
   source: "h"

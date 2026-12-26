@@ -60,12 +60,15 @@ review_notes:
 - 'Page has no pyramid; the description names only caramel and milk, so fewer than 4 verified notes: draft.'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#e8f0f8"
-  opaque: true
-  cap: "block"
-  cap_colour: "#78c0f0"
+  shoulders: "rounded"
+  glass: "#f4f9fc"
+  opaque: false
+  juice: "#f2f7fa"
+  cap: "cylinder"
+  cap_colour: "#6fb8ea"
   label: "printed"
   label_size: "large"
-  label_colour: "#78c0f0"
+  label_colour: "#6fb8ea"
+  cap_finish: "gloss"
+  collar: "none"
   source: "mavive_page"

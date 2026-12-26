@@ -57,14 +57,15 @@ review_notes:
 - 'Draft (not live): fewer than 4 notes named by the house.'
 - 'Draft: the page names only magnolia as a material (described as musky); no notes list.'
 bottle:
-  body: "flask"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f5dcdd"
-  juice: "#f0c3c8"
-  cap: "flared"
-  cap_colour: "#efece6"
-  accent: "#efece6"
+  glass: "#f2dce0"
+  opaque: false
+  juice: "#f0d4d8"
+  cap: "dome"
+  cap_colour: "#f4f4f2"
   label: "plate"
   label_size: "small"
-  label_colour: "#f8eeee"
+  label_colour: "#f4f0f0"
+  cap_finish: "matte"
   source: "kenzo_page"

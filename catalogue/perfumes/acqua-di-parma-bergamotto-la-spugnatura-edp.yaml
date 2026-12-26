@@ -88,12 +88,14 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "rounded"
-  glass: "#1f3fb8"
+  glass: "#1c2ec0"
   opaque: true
+  juice: "#1c2ec0"
   cap: "dome"
-  cap_colour: "#2a4cc4"
-  accent: "#6f86e0"
+  cap_colour: "#3a4fd0"
   label: "plate"
   label_size: "large"
-  label_colour: "#f5f3ee"
+  label_colour: "#f6f6f6"
+  cap_finish: "stone"
+  label_shape: "rect"
   source: "adp_bergamotto_la_spugnatura_edp"

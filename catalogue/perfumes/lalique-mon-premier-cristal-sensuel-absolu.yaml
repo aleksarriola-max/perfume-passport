@@ -90,13 +90,18 @@ review_notes:
   the note name. Perfumer named on the same page.
 - Launch year is not stated on the page and no press was searched, so it is not_verified.
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#e8a6b8"
-  opaque: true
+  glass: "#f4b8c4"
+  opaque: false
+  juice: "#f2a9b8"
   cap: "sphere"
-  cap_colour: "#c2185b"
-  accent: "#d9b96a"
+  cap_colour: "#c0204f"
+  accent: "#d9b45a"
   label: "none"
   label_size: "small"
+  label_colour: "#f4b8c4"
+  cap_finish: "matte"
+  collar: "ring"
+  texture: "fluted"
   source: "h"

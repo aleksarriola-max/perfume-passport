@@ -64,13 +64,16 @@ review_notes:
 - No perfumer is named on the house page (or none is labelled as perfumer), so perfumer is not verified.
 - 'Draft: three notes named by the house (lotus flower, pink grapefruit, orange blossom).'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f3e6ea"
-  juice: "#f4d4dd"
+  glass: "#f3f1f6"
+  opaque: false
+  juice: "#f4d3e0"
   cap: "cylinder"
-  cap_colour: "#c7ccd2"
-  accent: "#c7ccd2"
+  cap_colour: "#d4d8dc"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#c2188a"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "kenzo_page"

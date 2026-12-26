@@ -93,14 +93,16 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
 - Sold as the Crystal Flacon; the page labels it Extrait de parfum. Its volume reads 80 ml in the title line and 100 ml under product information.
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f6e0e0"
-  juice: "#f2d8d8"
-  cap: "dome"
-  cap_colour: "#e8b8b8"
-  accent: "#d4af37"
-  label: "plate"
+  glass: "#f4ece8"
+  opaque: true
+  cap: "sculpted"
+  cap_colour: "#f4ece8"
+  accent: "#ee9a8c"
+  label: "none"
   label_size: "small"
-  label_colour: "#d4af37"
+  label_colour: "#f4ece8"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

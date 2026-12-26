@@ -88,13 +88,15 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#d8eeee"
-  juice: "#bfe4e2"
-  cap: "block"
+  shoulders: "rounded"
+  glass: "#d8eeea"
+  opaque: false
+  juice: "#cfeae6"
+  cap: "cylinder"
   cap_colour: "#b8bcc0"
-  accent: "#b8bcc0"
   label: "printed"
-  label_size: "small"
-  label_colour: "#8a9aa0"
+  label_size: "large"
+  label_colour: "#9aa4ac"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

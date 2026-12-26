@@ -92,13 +92,16 @@ review_notes:
 - Concentration and notes come from the product page on mavive.com, the shop of Mavive S.p.A., the licensee that makes and sells Police fragrances (D-010). The page labels head, heart and foot notes; 'foot'
   is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#f4e8ec"
-  juice: "#f6d0d8"
-  cap: "block"
-  cap_colour: "#c01848"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#fbe6ec"
+  opaque: false
+  juice: "#f7cdd8"
+  cap: "sculpted"
+  cap_colour: "#c8143c"
   label: "printed"
   label_size: "large"
-  label_colour: "#c01848"
+  label_colour: "#c8143c"
+  cap_finish: "gloss"
+  collar: "none"
   source: "mavive_page"

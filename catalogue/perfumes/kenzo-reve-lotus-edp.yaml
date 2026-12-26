@@ -68,14 +68,17 @@ review_notes:
 - '"Cottony flowers" and the lotus of the inspiration quote are not named as notes, so they are left out.'
 - The page credits Shyamala Maisondieu ("imagined by") and quotes Quentin Bisch; neither is labelled "perfumer" outright, so the perfumer is left unverified.
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#e8eef2"
-  juice: "#dfe9f0"
-  cap: "flared"
-  cap_colour: "#efece6"
-  accent: "#efece6"
+  glass: "#eef1f5"
+  opaque: false
+  juice: "#e6ebf2"
+  cap: "block"
+  cap_colour: "#f2f2f0"
+  accent: "#b9c8e3"
   label: "plate"
   label_size: "small"
-  label_colour: "#eef3f8"
+  label_colour: "#e8edf6"
+  cap_finish: "matte"
+  label_shape: "oval"
   source: "kenzo_page"

@@ -96,14 +96,18 @@ review_notes:
 - 'Concentration: the page title says EDT; read as Eau de Toilette. The US men''s list marks this product
   "Available Soon", so check it is on sale. Launch year and perfumer are not on the page.'
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "square"
-  glass: "#d8283a"
-  juice: "#d42030"
+  glass: "#d8242c"
+  opaque: false
+  juice: "#d8242c"
   cap: "cylinder"
-  cap_colour: "#c8ccd0"
-  accent: "#b8bcc2"
-  label: "plate"
+  cap_colour: "#c4c6ca"
+  accent: "#e6252d"
+  label: "band"
   label_size: "small"
-  label_colour: "#e8e8e8"
+  label_colour: "#e6252d"
+  glass_bottom: "#cc2229"
+  cap_finish: "metal"
+  collar: "none"
   source: "prada_page"

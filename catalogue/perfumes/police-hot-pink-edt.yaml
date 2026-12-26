@@ -65,12 +65,14 @@ review_notes:
   draft.'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#f8eaee"
-  juice: "#f8c8d4"
-  cap: "block"
-  cap_colour: "#e81888"
+  shoulders: "rounded"
+  glass: "#f8eef2"
+  opaque: false
+  juice: "#f6dfe8"
+  cap: "flared"
+  cap_colour: "#f01a8c"
   label: "printed"
   label_size: "large"
-  label_colour: "#e81888"
+  label_colour: "#f01a8c"
+  cap_finish: "gloss"
   source: "mavive_page"

@@ -71,12 +71,16 @@ review_notes:
   Page says it comes in the refillable Prada bottle.
 bottle:
   body: "pyramid"
-  shoulders: "chamfered"
-  glass: "#e8c0cc"
-  juice: "#b3123f"
-  cap: "flat"
-  cap_colour: "#141414"
-  accent: "#c9c9c9"
+  shoulders: "rounded"
+  glass: "#d86a8e"
+  opaque: false
+  juice: "#a8204a"
+  cap: "block"
+  cap_colour: "#111114"
+  accent: "#c0c0c4"
   label: "printed"
   label_size: "large"
+  label_colour: "#2a0a14"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "prada_page"

@@ -75,12 +75,15 @@ review_notes:
 - Only the base is labelled (vanilla, white musks), fewer than four labelled notes, so per D-011 one unlayered list.
 bottle:
   body: "tall"
-  shoulders: "square"
-  glass: "#f3ecea"
-  juice: "#f0cfc4"
-  cap: "flat"
-  cap_colour: "#e6ecea"
-  accent: "#c0392b"
+  shoulders: "rounded"
+  glass: "#f6ece8"
+  opaque: false
+  juice: "#f2dccf"
+  cap: "block"
+  cap_colour: "#f4f4f4"
+  accent: "#d8281c"
   label: "none"
   label_size: "small"
+  label_colour: "#f6ece8"
+  cap_finish: "glass"
   source: "kenzo_page"

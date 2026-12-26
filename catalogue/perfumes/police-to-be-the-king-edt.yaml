@@ -77,17 +77,18 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: sculpted
-  shoulders: rounded
-  glass: '#1d1d1f'
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#1c1c1e"
   opaque: true
-  cap: sculpted
-  cap_colour: '#c8a45a'
-  accent: '#c8a45a'
-  label: band
-  label_size: small
-  label_colour: '#c8a45a'
-  source: mavive_page
+  cap: "sculpted"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
+  label: "band"
+  label_size: "small"
+  label_colour: "#d9b45a"
+  cap_finish: "metal"
+  source: "mavive_page"
 image:
   status: placeholder
 sources:

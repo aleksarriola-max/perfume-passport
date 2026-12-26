@@ -73,14 +73,15 @@ review_notes:
 - No perfumer is named on the house page (or none is labelled as perfumer), so perfumer is not verified.
 - Ambrette and vanilla come from the quoted creator (Karine Dubreuil Sereni) on the same house page; she is not labelled "perfumer", so the perfumer is left unverified.
 bottle:
-  body: "flask"
+  body: "round"
   shoulders: "rounded"
-  glass: "#e0e8f1"
-  juice: "#cfdcec"
-  cap: "flared"
-  cap_colour: "#efece6"
-  accent: "#efece6"
+  glass: "#dde6f0"
+  opaque: false
+  juice: "#d4e0ee"
+  cap: "dome"
+  cap_colour: "#f4f4f2"
   label: "plate"
   label_size: "small"
-  label_colour: "#eef1f8"
+  label_colour: "#f4f4f8"
+  cap_finish: "matte"
   source: "kenzo_page"

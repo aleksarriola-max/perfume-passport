@@ -67,14 +67,15 @@ review_notes:
 - 'Draft: the house names three materials only (ginseng tea, powdered iris, white musk). The page describes an opening, a floral heart and a base in prose, but with only three notes it stays unlayered.'
 - Jérôme Di Marino is quoted on the floral notes; not labelled "perfumer", so the perfumer is left unverified.
 bottle:
-  body: "flask"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f1ecc8"
-  juice: "#e6d58a"
-  cap: "flared"
-  cap_colour: "#efece6"
-  accent: "#efece6"
+  glass: "#f4f0d8"
+  opaque: false
+  juice: "#f2e8b0"
+  cap: "dome"
+  cap_colour: "#f4f4f2"
   label: "plate"
   label_size: "small"
-  label_colour: "#f7f3e4"
+  label_colour: "#f4f0f0"
+  cap_finish: "matte"
   source: "kenzo_page"

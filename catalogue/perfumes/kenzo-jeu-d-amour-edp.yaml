@@ -85,11 +85,14 @@ review_notes:
 bottle:
   body: "tall"
   shoulders: "rounded"
-  glass: "#f8e3dc"
-  juice: "#f6cfc4"
+  glass: "#f6e3dd"
+  opaque: false
+  juice: "#f6d3c8"
   cap: "dome"
-  cap_colour: "#ece3d3"
-  accent: "#ece3d3"
+  cap_colour: "#efe6da"
+  accent: "#e0316b"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "matte"
   source: "kenzo_page"

@@ -76,13 +76,15 @@ review_notes:
 - No perfumer is named on the house page (or none is labelled as perfumer), so perfumer is not verified.
 - Order from the house text (sparkles, flowers, settles into a base), so house_prose.
 bottle:
-  body: "round"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#ead98a"
+  glass: "#e8d870"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#e9edf0"
-  accent: "#e9edf0"
+  cap_colour: "#f4f4f4"
   label: "none"
   label_size: "small"
+  label_colour: "#e8d870"
+  glass_bottom: "#d8c85a"
+  cap_finish: "glass"
   source: "kenzo_page"

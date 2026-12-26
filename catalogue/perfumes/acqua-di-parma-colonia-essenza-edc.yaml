@@ -109,13 +109,17 @@ review_notes:
 - 'Launch year and perfumer not verified: the house page gives neither, and no press source was read (one house fetch only; the passport rests on it).'
 - 'Colonia Essenza is a separate product from Colonia (1916), so it is its own passport, linked through other_versions.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#f2f0d0"
-  juice: "#ece6a0"
+  glass: "#f6f4ea"
+  opaque: false
+  juice: "#f0e9a0"
   cap: "cylinder"
-  cap_colour: "#1a1a1c"
+  cap_colour: "#17171a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f0eee6"
+  label_colour: "#f1efe6"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "adp_essenza"

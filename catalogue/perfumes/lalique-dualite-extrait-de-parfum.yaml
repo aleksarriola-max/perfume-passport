@@ -95,11 +95,15 @@ review_notes:
 - Brioni and Lalique limited edition of 18 crystal flacons, each with an 80 ml bottle.
 bottle:
   body: "faceted"
-  shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#eef0dc"
+  shoulders: "chamfered"
+  glass: "#f4f4f6"
+  opaque: false
+  juice: "#f4f4f6"
   cap: "faceted"
-  cap_colour: "#e8eaec"
+  cap_colour: "#f0f0f2"
   label: "none"
   label_size: "small"
+  label_colour: "#f4f4f6"
+  cap_finish: "glass"
+  texture: "crackle"
   source: "h"

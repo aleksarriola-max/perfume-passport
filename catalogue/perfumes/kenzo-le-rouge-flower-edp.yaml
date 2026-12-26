@@ -77,11 +77,13 @@ review_notes:
 bottle:
   body: "tall"
   shoulders: "rounded"
-  glass: "#a81f2a"
-  opaque: true
-  cap: "cylinder"
-  cap_colour: "#8a1520"
+  glass: "#b0101c"
+  opaque: false
+  juice: "#a80c18"
+  cap: "block"
+  cap_colour: "#9a0c18"
   label: "printed"
   label_size: "small"
-  label_colour: "#f0d8d0"
+  label_colour: "#e8c8a0"
+  cap_finish: "glass"
   source: "kenzo_page"

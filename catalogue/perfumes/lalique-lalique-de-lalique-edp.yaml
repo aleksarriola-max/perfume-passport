@@ -102,13 +102,16 @@ review_notes:
 - The prose says floral top notes and a fruity heart, matching the labelled lists.
 bottle:
   body: "tall"
-  shoulders: "rounded"
-  glass: "#f6e4dc"
-  juice: "#f4dcd0"
+  shoulders: "chamfered"
+  glass: "#f7ece4"
+  opaque: false
+  juice: "#f5d9c2"
   cap: "sculpted"
-  cap_colour: "#d9a98f"
-  accent: "#d9a98f"
+  cap_colour: "#efe0d4"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "small"
-  label_colour: "#c89a80"
+  label_colour: "#c9a58a"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

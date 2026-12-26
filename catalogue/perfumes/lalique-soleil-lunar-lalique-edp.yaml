@@ -97,14 +97,20 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified.
 - '"Crystal Moss" is kept as the house wrote it (a note of its own), not folded into plain moss.'
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f4b890"
-  juice: "#e88a70"
-  cap: "dome"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
-  label: "plate"
+  glass: "#f6e0d8"
+  opaque: false
+  juice: "#f0b890"
+  cap: "cylinder"
+  cap_colour: "#cdb067"
+  accent: "#cdb067"
+  label: "none"
   label_size: "small"
-  label_colour: "#d4af37"
+  label_colour: "#f6e0d8"
+  juice_bottom: "#c8407a"
+  glass_bottom: "#c8407a"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "ribbed"
   source: "h"

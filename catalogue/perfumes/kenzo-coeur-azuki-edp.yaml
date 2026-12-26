@@ -67,13 +67,18 @@ review_notes:
 - 'Draft: the house page names only three materials (azuki, blackcurrant buds, vanilla-flavoured rice, the last taken from the quoted creator) and has no notes list.'
 - Delphine Lebau is quoted explaining the creative work; the page does not label her "perfumer", so the perfumer is left unverified.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f0dfe4"
-  juice: "#e6c4ce"
-  cap: "dome"
-  cap_colour: "#f4f2f2"
+  glass: "#f2e4ea"
+  opaque: false
+  juice: "#ecd3dc"
+  cap: "block"
+  cap_colour: "#f4f2ef"
+  accent: "#d9a3b8"
   label: "plate"
-  label_size: "large"
-  label_colour: "#f4f0f4"
+  label_size: "small"
+  label_colour: "#f7eef2"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "oval"
   source: "kenzo_page"

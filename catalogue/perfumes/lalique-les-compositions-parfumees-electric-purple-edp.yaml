@@ -96,13 +96,18 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
+  shoulders: "square"
   glass: "#d8cce8"
-  juice: "#c9b4e2"
+  opaque: false
+  juice: "#cfc0e4"
   cap: "cylinder"
-  cap_colour: "#f5f5f2"
-  accent: "#d9b96a"
+  cap_colour: "#f6f6f4"
+  accent: "#d4af37"
   label: "plate"
   label_size: "small"
-  label_colour: "#f6f4f4"
+  label_colour: "#e8e0ee"
+  glass_bottom: "#efeaf5"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

@@ -69,13 +69,15 @@ review_notes:
 - Limited edition of Flower by Kenzo Eau de Parfum with a ribbon design; notes from the house page.
 bottle:
   body: "tall"
-  shoulders: "rounded"
-  glass: "#f3f6f6"
-  juice: "#eef0dc"
-  cap: "cylinder"
-  cap_colour: "#e6eaec"
-  accent: "#b8bcc0"
-  label: "printed"
+  shoulders: "chamfered"
+  glass: "#f4f7f7"
+  opaque: false
+  juice: "#eef3f3"
+  cap: "block"
+  cap_colour: "#f6f6f6"
+  accent: "#d4121f"
+  label: "none"
   label_size: "small"
-  label_colour: "#d8202a"
+  label_colour: "#ffffff"
+  cap_finish: "glass"
   source: "kenzo_page"

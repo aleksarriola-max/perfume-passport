@@ -68,12 +68,17 @@ review_notes:
 - 'Draft: three named materials. The mapping of the new note indigo ink is a guess at its scent character and is flagged in REPORT.md.'
 bottle:
   body: "tall"
-  shoulders: "rounded"
-  glass: "#e6e4f2"
-  juice: "#b9b3e0"
-  cap: "cylinder"
-  cap_colour: "#e8eaf0"
-  accent: "#b8bcc0"
+  shoulders: "chamfered"
+  glass: "#e6e3f3"
+  opaque: false
+  juice: "#b9b2dc"
+  cap: "block"
+  cap_colour: "#e9e7f2"
+  accent: "#3b3fb5"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  juice_bottom: "#9a92cc"
+  glass_bottom: "#b9b2dc"
+  cap_finish: "glass"
   source: "kenzo_page"

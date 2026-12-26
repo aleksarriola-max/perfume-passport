@@ -109,12 +109,13 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#f4f2ec"
+  glass: "#f6f4ee"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
-  label: "plate"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
+  label: "band"
   label_size: "small"
-  label_colour: "#c0c4cc"
+  label_colour: "#d9b45a"
+  cap_finish: "metal"
   source: "mavive_page"

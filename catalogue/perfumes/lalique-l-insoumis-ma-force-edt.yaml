@@ -88,14 +88,16 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
 - The page also names green camphor in its prose, not in the labelled notes; not used.
 bottle:
-  body: "square"
-  shoulders: "square"
-  glass: "#e4e8e6"
-  opaque: true
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eef0f0"
+  opaque: false
+  juice: "#eceeee"
   cap: "cylinder"
-  cap_colour: "#c4c6c8"
-  accent: "#c4c6c8"
+  cap_colour: "#bfc3c8"
   label: "printed"
-  label_size: "large"
-  label_colour: "#2a2a2a"
+  label_size: "small"
+  label_colour: "#8a9096"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

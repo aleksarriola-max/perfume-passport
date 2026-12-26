@@ -87,11 +87,14 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#f2ecd8"
-  juice: "#d8b860"
-  cap: "flat"
+  glass: "#f6ecc0"
+  opaque: false
+  juice: "#e8d070"
+  cap: "cylinder"
   cap_colour: "#c9a24a"
-  accent: "#b8903c"
+  accent: "#d4af37"
   label: "none"
   label_size: "small"
+  label_colour: "#f6ecc0"
+  cap_finish: "metal"
   source: "h"

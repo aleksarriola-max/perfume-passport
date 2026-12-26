@@ -69,10 +69,12 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#1f4f9a"
+  glass: "#1c5aa8"
   opaque: true
   cap: "block"
-  cap_colour: "#1f4f9a"
+  cap_colour: "#1c5aa8"
   label: "none"
   label_size: "small"
+  label_colour: "#1c5aa8"
+  cap_finish: "gloss"
   source: "kenzo_page"

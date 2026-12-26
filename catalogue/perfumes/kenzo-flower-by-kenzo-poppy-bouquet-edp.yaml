@@ -69,12 +69,15 @@ review_notes:
 - Almond wood is added as its own note (a woody material, not the nut).
 bottle:
   body: "tall"
-  shoulders: "square"
-  glass: "#f4e4ea"
-  juice: "#ecc0d2"
-  cap: "flat"
-  cap_colour: "#e6ecea"
-  accent: "#c2185b"
+  shoulders: "rounded"
+  glass: "#f6e8ee"
+  opaque: false
+  juice: "#f2d0de"
+  cap: "block"
+  cap_colour: "#f4f4f4"
+  accent: "#d0143c"
   label: "none"
   label_size: "small"
+  label_colour: "#f6e8ee"
+  cap_finish: "glass"
   source: "kenzo_page"

@@ -95,11 +95,18 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#1c2a5c"
-  opaque: true
+  glass: "#2a2f66"
+  opaque: false
+  juice: "#27306a"
   cap: "cylinder"
-  cap_colour: "#101018"
+  cap_colour: "#1b2145"
+  accent: "#2d3a80"
   label: "plate"
   label_size: "small"
-  label_colour: "#2a3c80"
+  label_colour: "#2d3a80"
+  juice_bottom: "#d6244f"
+  glass_bottom: "#b5224a"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
   source: "mavive_page"

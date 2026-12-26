@@ -70,12 +70,15 @@ review_notes:
 - Rosewater is recorded as rose with the house wording in display. The house sells this EDT under two URLs (K010330 and K85178500); the first is cited.
 bottle:
   body: "tall"
-  shoulders: "square"
-  glass: "#f2f5f4"
-  juice: "#eef0ee"
-  cap: "flat"
-  cap_colour: "#e6ecea"
-  accent: "#c0392b"
+  shoulders: "chamfered"
+  glass: "#f3f6f6"
+  opaque: false
+  juice: "#eef4f2"
+  cap: "block"
+  cap_colour: "#f6f6f6"
+  accent: "#e04a3c"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "glass"
   source: "kenzo_page"

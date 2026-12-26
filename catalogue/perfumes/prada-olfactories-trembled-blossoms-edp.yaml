@@ -65,14 +65,18 @@ review_notes:
   not used with fewer than 4 notes (D-011).'
 - Launch year and perfumer are not on the page.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#eef0ea"
-  juice: "#8fd24a"
-  cap: "block"
-  cap_colour: "#16161a"
-  accent: "#c9c9c9"
+  glass: "#eef0f2"
+  opaque: false
+  juice: "#a8dc4c"
+  cap: "cylinder"
+  cap_colour: "#1a1a1e"
+  accent: "#c0c0c4"
   label: "plate"
   label_size: "large"
-  label_colour: "#b9cfe6"
+  label_colour: "#b9cbe6"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "prada_page"

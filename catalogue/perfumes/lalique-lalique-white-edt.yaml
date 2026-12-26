@@ -98,14 +98,16 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
 - '"Sicilian Tamarin" is listed in the top notes but is not clearly a known material, so it is not recorded as a note.'
 bottle:
-  body: "oval"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f8f8f8"
+  glass: "#f6f6f6"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#c4c6c8"
-  accent: "#c4c6c8"
+  cap: "block"
+  cap_colour: "#c9ccd0"
+  accent: "#c0282d"
   label: "printed"
   label_size: "large"
-  label_colour: "#c0282d"
+  label_colour: "#f0f0f0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

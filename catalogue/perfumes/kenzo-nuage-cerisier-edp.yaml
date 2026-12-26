@@ -67,14 +67,18 @@ review_notes:
 - 'Draft (not live): fewer than 4 notes named by the house.'
 - 'Draft: sakura and mandarin come from the description, musks from the perfumer quote on the same page. The house URL spells the slug "nuage-ceriser".'
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#efdcee"
-  juice: "#e3bfe3"
-  cap: "flared"
-  cap_colour: "#efece6"
-  accent: "#efece6"
+  glass: "#f3e3ee"
+  opaque: false
+  juice: "#efd3e6"
+  cap: "block"
+  cap_colour: "#f4f2ef"
+  accent: "#b98ad0"
   label: "plate"
   label_size: "small"
-  label_colour: "#f6ecf6"
+  label_colour: "#e8d6f0"
+  glass_bottom: "#e7c5de"
+  cap_finish: "matte"
+  label_shape: "oval"
   source: "kenzo_page"

@@ -66,14 +66,15 @@ review_notes:
 - 'Draft (not live): fewer than 4 notes named by the house.'
 - 'Draft: only three materials named (incense, freesia, saffron flowers). The worn-leather image in the story is not given as a note.'
 bottle:
-  body: "flask"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f1d9a8"
-  juice: "#e3a947"
-  cap: "flared"
-  cap_colour: "#efece6"
-  accent: "#efece6"
+  glass: "#f2dca8"
+  opaque: false
+  juice: "#eec068"
+  cap: "dome"
+  cap_colour: "#f4f4f2"
   label: "plate"
   label_size: "small"
-  label_colour: "#f3e6d8"
+  label_colour: "#f4f0f0"
+  cap_finish: "matte"
   source: "kenzo_page"

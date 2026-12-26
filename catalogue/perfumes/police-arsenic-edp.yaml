@@ -93,13 +93,18 @@ review_notes:
 - Page lists some notes in Italian (Cannella, Cocco, Foglie di Tabacco, Orchidea Viola, Mirra); stored as cinnamon, coconut, tobacco, orchid, myrrh. Top 'Accordo Arsenico' is a house accord and left out.
   Also sold as 50 ml.
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
-  glass: "#c8a8e8"
-  juice: "#8a28d0"
-  cap: "block"
-  cap_colour: "#4a4a52"
-  label: "printed"
+  body: "flask"
+  shoulders: "chamfered"
+  glass: "#a23ae0"
+  opaque: false
+  juice: "#a63fe0"
+  cap: "tall-cylinder"
+  cap_colour: "#3a3a3d"
+  accent: "#9a9a9e"
+  label: "none"
   label_size: "small"
-  label_colour: "#8a8a92"
+  label_colour: "#8a8a8e"
+  glass_bottom: "#c27af0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "mavive_page"

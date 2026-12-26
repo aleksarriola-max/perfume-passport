@@ -88,12 +88,15 @@ review_notes:
   touch' are generic and left out.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#f0e8c0"
-  juice: "#e0b020"
-  cap: "cylinder"
+  shoulders: "rounded"
+  glass: "#f6efc8"
+  opaque: false
+  juice: "#f0d97a"
+  cap: "flared"
   cap_colour: "#1c1c1e"
   label: "printed"
   label_size: "large"
-  label_colour: "#1c1c1e"
+  label_colour: "#1c1c1c"
+  cap_finish: "gloss"
+  collar: "none"
   source: "mavive_page"

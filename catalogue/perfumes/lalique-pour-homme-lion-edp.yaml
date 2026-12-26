@@ -114,12 +114,16 @@ review_notes:
 - The French regional page of the same product showed no notes or year in the saved copy.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f4f4f2"
-  juice: "#eef0e6"
+  shoulders: "rounded"
+  glass: "#f4f4ee"
+  opaque: false
+  juice: "#f1ecde"
   cap: "block"
-  cap_colour: "#cdb06a"
-  accent: "#cdb06a"
-  label: "none"
+  cap_colour: "#d1b45f"
+  accent: "#d1b45f"
+  label: "printed"
   label_size: "small"
+  label_colour: "#f4f4ee"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

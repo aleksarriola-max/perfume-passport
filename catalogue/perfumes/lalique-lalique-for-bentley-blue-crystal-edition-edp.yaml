@@ -91,13 +91,15 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified.
 - Sold as a limited-edition crystal flacon; the house page gives the eau de parfum inside.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#1c2a78"
+  glass: "#1c2a70"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#3a4a9a"
+  cap_colour: "#5d74b8"
   label: "printed"
-  label_size: "small"
-  label_colour: "#c8d0f0"
+  label_size: "large"
+  label_colour: "#aab6e0"
+  cap_finish: "glass"
+  collar: "none"
   source: "h"

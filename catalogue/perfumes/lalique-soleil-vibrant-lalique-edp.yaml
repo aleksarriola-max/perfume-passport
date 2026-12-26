@@ -89,13 +89,20 @@ review_notes:
   the note name.
 - Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f4ecd0"
-  juice: "#eab84a"
-  cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  glass: "#f7f1e4"
+  opaque: false
+  juice: "#f3d08a"
+  cap: "cylinder"
+  cap_colour: "#cdb067"
+  accent: "#cdb067"
   label: "none"
   label_size: "small"
+  label_colour: "#f7f1e4"
+  juice_bottom: "#eeb040"
+  glass_bottom: "#e9a93a"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "ribbed"
   source: "h"

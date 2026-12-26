@@ -77,12 +77,16 @@ review_notes:
 - Launch year and perfumer are not on the page.
 bottle:
   body: "pyramid"
-  shoulders: "chamfered"
-  glass: "#f6e4e2"
-  juice: "#f3cfcb"
-  cap: "flat"
-  cap_colour: "#141414"
-  accent: "#c9c9c9"
+  shoulders: "rounded"
+  glass: "#f8e6e2"
+  opaque: false
+  juice: "#f6dcd8"
+  cap: "block"
+  cap_colour: "#111114"
+  accent: "#c0c0c4"
   label: "printed"
   label_size: "large"
+  label_colour: "#2a1a1a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "prada_page"

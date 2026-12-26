@@ -68,14 +68,18 @@ review_notes:
   here; counting it would make 4 (a reviewer may decide).'
 - Launch year and perfumer are not on the page.
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "square"
-  glass: "#101a2e"
+  glass: "#0c0e1c"
   opaque: true
+  juice: "#0c0e1c"
   cap: "cylinder"
-  cap_colour: "#141416"
-  accent: "#b8bcc2"
-  label: "plate"
+  cap_colour: "#16161a"
+  accent: "#d51e2a"
+  label: "band"
   label_size: "small"
-  label_colour: "#c8202a"
+  label_colour: "#d51e2a"
+  glass_bottom: "#1a2040"
+  cap_finish: "metal"
+  collar: "none"
   source: "prada_page"

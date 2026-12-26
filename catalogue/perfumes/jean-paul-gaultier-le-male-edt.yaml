@@ -80,11 +80,16 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#2a8f86"
-  opaque: true
+  glass: "#1f8a80"
+  opaque: false
+  juice: "#1f8a80"
   cap: "cylinder"
-  cap_colour: "#c4c6ca"
-  label: "band"
-  label_size: "large"
-  label_colour: "#f4f4f0"
+  cap_colour: "#b8bcc4"
+  accent: "#f2f6f5"
+  label: "none"
+  label_size: "small"
+  label_colour: "#1f8a80"
+  glass_bottom: "#1f8a80"
+  cap_finish: "metal"
+  texture: "striped"
   source: "jpg_lemale"

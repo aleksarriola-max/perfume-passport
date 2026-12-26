@@ -73,14 +73,18 @@ review_notes:
   the list is unlayered.
 - Launch year and perfumer are not on the page. The page calls it a new Eau de Parfum.
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "square"
-  glass: "#0e0e10"
+  glass: "#0c0c10"
   opaque: true
+  juice: "#0c0c10"
   cap: "cylinder"
-  cap_colour: "#141416"
-  accent: "#b8bcc2"
-  label: "plate"
+  cap_colour: "#16161a"
+  accent: "#f2f2f2"
+  label: "band"
   label_size: "small"
-  label_colour: "#e6e6e6"
+  label_colour: "#f2f2f2"
+  glass_bottom: "#1c1c20"
+  cap_finish: "metal"
+  collar: "none"
   source: "prada_page"

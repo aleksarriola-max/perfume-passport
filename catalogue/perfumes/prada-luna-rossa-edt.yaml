@@ -84,14 +84,18 @@ review_notes:
   (bitter freshness, aromatic heart, woody ambery) and labels only the heart as such, so the list is unlayered.'
 - Launch year not on the page (the only year is the site footer copyright), so not recorded.
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "square"
-  glass: "#e8eaec"
-  juice: "#dcdedf"
+  glass: "#d6d9dc"
+  opaque: false
+  juice: "#b9bcbf"
   cap: "cylinder"
-  cap_colour: "#c8ccd0"
-  accent: "#b8bcc2"
-  label: "plate"
+  cap_colour: "#c4c6ca"
+  accent: "#d51e2a"
+  label: "band"
   label_size: "small"
-  label_colour: "#c8202a"
+  label_colour: "#d51e2a"
+  glass_bottom: "#c4c6c8"
+  cap_finish: "metal"
+  collar: "none"
   source: "prada_page"

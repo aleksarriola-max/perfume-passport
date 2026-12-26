@@ -64,10 +64,12 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "chamfered"
-  glass: "#3a2fa8"
+  glass: "#2a24a8"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#3a2fa8"
+  cap: "flat"
+  cap_colour: "#3430b8"
   label: "none"
   label_size: "small"
+  label_colour: "#2a24a8"
+  cap_finish: "matte"
   source: "kenzo_page"

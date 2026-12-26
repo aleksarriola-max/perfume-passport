@@ -91,13 +91,17 @@ review_notes:
   is stored as base. Launch year and perfumer are not on the page, so not_verified. The brand site policelifestyle.com sits behind a bot check and was not read.
 - '''Salvia'' is Italian for sage. Also sold as 50 ml.'
 bottle:
-  body: "rectangle"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#c8e8c0"
-  juice: "#58c038"
-  cap: "block"
-  cap_colour: "#4a4a52"
+  glass: "#58c444"
+  opaque: false
+  juice: "#5ccb3e"
+  cap: "cylinder"
+  cap_colour: "#55565a"
+  accent: "#a9acb0"
   label: "printed"
   label_size: "small"
-  label_colour: "#8a8a92"
+  label_colour: "#b8bcc0"
+  cap_finish: "metal"
+  collar: "none"
   source: "mavive_page"

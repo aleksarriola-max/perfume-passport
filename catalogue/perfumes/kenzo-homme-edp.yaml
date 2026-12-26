@@ -58,11 +58,14 @@ review_notes:
 - 'Draft: the current page names only leather (plus unnamed spicy facets). An older house page (K013000) for the same Eau de Parfum names mint and cardamom with a marine heart; that is the earlier formula and is not used.'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#1d2a3c"
-  opaque: true
-  cap: "cylinder"
-  cap_colour: "#1a2433"
+  shoulders: "chamfered"
+  glass: "#1a2430"
+  opaque: false
+  juice: "#1c2836"
+  cap: "flat"
+  cap_colour: "#202c3a"
   label: "none"
   label_size: "small"
+  label_colour: "#1a2430"
+  cap_finish: "glass"
   source: "kenzo_page"

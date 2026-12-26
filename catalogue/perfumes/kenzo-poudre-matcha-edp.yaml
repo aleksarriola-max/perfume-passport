@@ -67,14 +67,17 @@ review_notes:
 - Notes come from the house description and the quoted creator (matcha-and-genmaicha-style tea with musk, rose and vanilla). Genmaicha is treated as part of the tea, not a fifth note.
 - Jean-Christophe Herault is quoted explaining the fragrance; the page does not label him "perfumer", so the perfumer is left unverified.
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#e4ebe2"
-  juice: "#d3e2cf"
-  cap: "flared"
-  cap_colour: "#efece6"
-  accent: "#efece6"
+  glass: "#eaf0ea"
+  opaque: false
+  juice: "#dfe9dc"
+  cap: "block"
+  cap_colour: "#f2f2ef"
+  accent: "#c4d6bf"
   label: "plate"
   label_size: "small"
-  label_colour: "#f4f6f1"
+  label_colour: "#f1f5f1"
+  cap_finish: "matte"
+  label_shape: "oval"
   source: "kenzo_page"

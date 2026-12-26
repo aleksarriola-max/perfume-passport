@@ -107,13 +107,18 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not_verified. The page names no perfumer.
 - Centenary limited edition of ten numbered 20 ml flacons (2022, per the page). Product page title is "Flacon Fusion 20 ml, Perfume Extract"; the product-information line reads Extrait de Parfum.
 bottle:
-  body: "oval"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#f4f0ee"
-  juice: "#d9701a"
+  glass: "#f2f2f2"
+  opaque: false
+  juice: "#d9741a"
   cap: "tall-cylinder"
-  cap_colour: "#111111"
-  accent: "#d4af37"
+  cap_colour: "#121212"
+  accent: "#d4a63c"
   label: "none"
   label_size: "small"
+  label_colour: "#f2f2f2"
+  juice_bottom: "#f0931f"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "h"

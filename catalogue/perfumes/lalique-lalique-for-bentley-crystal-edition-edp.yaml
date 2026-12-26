@@ -87,11 +87,14 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#e4e4e4"
-  opaque: true
+  glass: "#f2f2f4"
+  opaque: false
+  juice: "#f0f0f2"
   cap: "sculpted"
-  cap_colour: "#d8d8d8"
+  cap_colour: "#d4d6da"
   label: "printed"
   label_size: "small"
-  label_colour: "#a0a0a0"
+  label_colour: "#c0c4c8"
+  glass_bottom: "#d8dadd"
+  cap_finish: "glass"
   source: "h"

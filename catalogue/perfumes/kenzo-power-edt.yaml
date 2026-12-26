@@ -68,13 +68,14 @@ review_notes:
 - No perfumer is named on the house page (or none is labelled as perfumer), so perfumer is not verified.
 - The house page labels top notes (cardamom, bergamot), an unnamed floral heart and base notes (cedar, tolu balm). The generic floral heart is not a note, so the layered list has four notes.
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#d6d8dc"
+  glass: "#e1e4e8"
   opaque: true
-  cap: "flat"
-  cap_colour: "#d6d8dc"
+  cap: "cylinder"
+  cap_colour: "#d5d8dc"
   label: "printed"
   label_size: "small"
-  label_colour: "#7a7c82"
+  label_colour: "#2b2b2b"
+  cap_finish: "metal"
   source: "kenzo_page"

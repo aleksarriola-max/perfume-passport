@@ -95,10 +95,16 @@ review_notes:
 - Sold in 30, 50 and 100 ml; one passport.
 bottle:
   body: "round"
-  shoulders: "square"
-  glass: "#d8947c"
+  shoulders: "rounded"
+  glass: "#d9967e"
   opaque: true
+  juice: "#d9967e"
   cap: "cylinder"
-  cap_colour: "#d8947c"
-  label: "none"
+  cap_colour: "#d9967e"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8b4a0"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "mavive_page"

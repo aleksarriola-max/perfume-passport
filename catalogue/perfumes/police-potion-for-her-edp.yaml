@@ -104,12 +104,16 @@ review_notes:
 - Listed on the Mavive 'Him & Her' page; URL slug says 'Potion Love for Her' but the product name is 'Police Potion for Her' and the pyramid differs from Love & Power's Potion Love for Her.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#e8d8e0"
-  juice: "#6a1a4a"
-  cap: "cylinder"
-  cap_colour: "#6a6e76"
-  label: "printed"
+  shoulders: "chamfered"
+  glass: "#7a1f4e"
+  opaque: false
+  juice: "#7a1f50"
+  cap: "tall-cylinder"
+  cap_colour: "#8e9094"
+  accent: "#a0a2a6"
+  label: "none"
   label_size: "small"
-  label_colour: "#a8acb4"
+  label_colour: "#a0a2a6"
+  cap_finish: "metal"
+  collar: "ring"
   source: "mavive_page"
