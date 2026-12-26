@@ -107,13 +107,18 @@ review_notes:
 - Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#e8d486"
+  shoulders: "square"
+  glass: "#f4f0dc"
+  opaque: false
   juice: "#e0c050"
   cap: "faceted"
-  cap_colour: "#d4a84b"
-  accent: "#d4a84b"
+  cap_colour: "#d4b040"
+  accent: "#d4b040"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#e8cc78"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "rehab_page"

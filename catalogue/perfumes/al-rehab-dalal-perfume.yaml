@@ -84,12 +84,13 @@ review_notes:
 bottle:
   body: "pyramid"
   shoulders: "chamfered"
-  glass: "#f0f0d8"
-  juice: "#d8e028"
+  glass: "#f6f6e8"
+  opaque: false
+  juice: "#d8e030"
   cap: "cylinder"
-  cap_colour: "#d4a84b"
-  accent: "#d4a84b"
+  cap_colour: "#c9973a"
   label: "printed"
   label_size: "large"
-  label_colour: "#d8e028"
+  label_colour: "#e6ec40"
+  cap_finish: "metal"
   source: "rehab_page"

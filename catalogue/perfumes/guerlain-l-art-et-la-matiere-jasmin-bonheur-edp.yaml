@@ -72,14 +72,18 @@ review_notes:
   - 'Launch year not verified: not on the house page and no two independent sources found.'
   - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.
 bottle:
-  body: "rectangle"
+  body: "faceted"
   shoulders: "chamfered"
-  glass: "#fae6ea"
-  juice: "#f0788c"
+  glass: "#f6ece6"
+  opaque: false
+  juice: "#f0a6a0"
   cap: "faceted"
-  cap_colour: "#1a1a1a"
-  accent: "#2a2a2a"
+  cap_colour: "#141414"
+  accent: "#141414"
   label: "plate"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#121212"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
   source: "h"

@@ -108,13 +108,16 @@ review_notes:
 - The page's About-the-scent text is about Brown Sugar and does not match the labelled pyramid; the pyramid is used and the prose ignored. The base item 'Ambret' is read as ambrette (Nudo Exotic Flowers lists Ambrette in the same position); a reviewer may check.
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "cylinder"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#eef0f2"
-  juice: "#8a4a14"
+  glass: "#efe8e0"
+  opaque: false
+  juice: "#7a4112"
   cap: "sphere"
-  cap_colour: "#1c1c1c"
+  cap_colour: "#232328"
+  accent: "#c8b58a"
   label: "band"
   label_size: "large"
-  label_colour: "#f6f6f3"
+  label_colour: "#fbfaf8"
+  cap_finish: "matte"
   source: "fa_page"

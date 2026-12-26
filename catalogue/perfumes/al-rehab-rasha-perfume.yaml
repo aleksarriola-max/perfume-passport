@@ -97,14 +97,15 @@ review_notes:
 - Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
 - Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#eeeeea"
-  juice: "#d9a58a"
+  glass: "#f2ebe6"
+  opaque: false
+  juice: "#c89a80"
   cap: "cylinder"
-  cap_colour: "#c9a64a"
-  accent: "#c9a64a"
-  label: "plate"
+  cap_colour: "#c9973a"
+  label: "printed"
   label_size: "large"
-  label_colour: "#7a1f2a"
+  label_colour: "#6e1f2e"
+  cap_finish: "metal"
   source: "rehab_page"

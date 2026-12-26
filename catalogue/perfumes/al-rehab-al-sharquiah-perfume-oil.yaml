@@ -68,13 +68,16 @@ review_notes:
 - The page's own pyramid has fewer than 4 notes, so it is shown as one unlayered list (D-011).
 bottle:
   body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#d4af37"
+  shoulders: "square"
+  glass: "#d9b030"
   opaque: true
-  cap: "faceted"
-  cap_colour: "#e8ecf0"
-  accent: "#d4af37"
-  label: "plate"
+  cap: "sphere"
+  cap_colour: "#f0f0f4"
+  accent: "#d9b030"
+  label: "none"
   label_size: "small"
-  label_colour: "#1a1a1a"
+  label_colour: "#d9b030"
+  cap_finish: "glass"
+  collar: "wide"
+  texture: "smooth"
   source: "rehab_page"

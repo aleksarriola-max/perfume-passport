@@ -85,14 +85,19 @@ review_notes:
   - The page is the UK house page. It was read from a stored copy that shows a 'Temporarily unavailable' label next to an add-to-cart button, so check D-019 on a live page.
   - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f4f4f2"
-  juice: "#ecd070"
+  glass: "#f3f1ea"
+  opaque: false
+  juice: "#f2dc9a"
   cap: "sculpted"
-  cap_colour: "#eaf0f2"
-  accent: "#c8a24a"
+  cap_colour: "#eef0f0"
+  accent: "#c9a14a"
   label: "plate"
   label_size: "large"
-  label_colour: "#1c6a46"
+  label_colour: "#1f6b45"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "round"
+  texture: "smooth"
   source: "h"

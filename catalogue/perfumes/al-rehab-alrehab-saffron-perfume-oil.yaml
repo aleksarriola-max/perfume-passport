@@ -61,14 +61,15 @@ review_notes:
 - 'Draft: fewer than 4 verified notes (2).'
 - The page has no notes tab; the named materials are taken from the description text, and generic words (citrus, woody notes, florals) are left out.
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#e4e4e4"
-  opaque: true
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#e8d890"
   cap: "cylinder"
-  cap_colour: "#b8bcc0"
-  accent: "#b8bcc0"
+  cap_colour: "#c4c6c9"
   label: "printed"
   label_size: "large"
-  label_colour: "#8a8c90"
+  label_colour: "#e8e8e8"
+  cap_finish: "metal"
   source: "rehab_page"

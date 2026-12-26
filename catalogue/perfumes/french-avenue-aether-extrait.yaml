@@ -100,14 +100,18 @@ review_notes:
 - Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
-  body: "square"
-  shoulders: "chamfered"
-  glass: "#bfe0d6"
-  juice: "#8fc4b4"
-  cap: "sculpted"
-  cap_colour: "#e0b88a"
-  accent: "#e0b88a"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#c6e3de"
+  opaque: false
+  juice: "#b4dcd4"
+  cap: "faceted"
+  cap_colour: "#e6bf98"
+  accent: "#8fc9bd"
   label: "plate"
   label_size: "large"
-  label_colour: "#e0b88a"
+  label_colour: "#e2b894"
+  cap_finish: "metal"
+  label_shape: "arch"
+  texture: "crackle"
   source: "fa_page"

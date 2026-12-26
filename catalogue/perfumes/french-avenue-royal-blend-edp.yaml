@@ -88,13 +88,18 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.
 bottle:
-  body: "sculpted"
+  body: "square"
   shoulders: "rounded"
-  glass: "#e4e2ea"
-  juice: "#e39a1e"
-  cap: "sculpted"
-  cap_colour: "#dcd9e4"
+  glass: "#f1ece4"
+  opaque: false
+  juice: "#e49a1c"
+  cap: "faceted"
+  cap_colour: "#ece8e4"
+  accent: "#e8c9a0"
   label: "plate"
   label_size: "small"
   label_colour: "#f0cfa0"
+  cap_finish: "glass"
+  label_shape: "rect"
+  texture: "fluted"
   source: "fa_page"

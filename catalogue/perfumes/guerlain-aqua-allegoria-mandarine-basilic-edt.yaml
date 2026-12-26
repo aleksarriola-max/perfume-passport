@@ -75,14 +75,19 @@ review_notes:
 - 'Draft: only 3 verified notes. The US and UK Guerlain pages name mandarin, basil and green tea, plus generic "woody notes", with no layers or order. The INCI list is ignored.'
 - 'Now Smell This (Feb 2007) is the only press source found within the lookup budget. It gives 2007, Marie Salamagne and a longer note list (orange blossom, white peony, ivy, Roman camomile, amber, sandalwood as well as the three above). With one source each, launch year, perfumer and the extra notes stay unverified. The current pages quote Thierry Wasser as Guerlain Master Perfumer, which may point to a later rework; reviewer check.'
 bottle:
-  body: "flask"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#f2f0e6"
-  juice: "#f2e4a8"
-  cap: "sculpted"
-  cap_colour: "#d8b868"
-  accent: "#c9a24a"
+  glass: "#fbf1cf"
+  opaque: false
+  juice: "#f6dfa0"
+  cap: "sphere"
+  cap_colour: "#d9b35c"
+  accent: "#d9b35c"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f8f6ee"
+  label_size: "large"
+  label_colour: "#fbfaf6"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "guerlain_mb_us"

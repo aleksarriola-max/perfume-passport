@@ -97,14 +97,15 @@ review_notes:
 - The house calls it a unisex concentrated perfume oil (6 ml roll-on); concentration stored as Perfume Oil. Dry Woods is the house's wording for a base wood note (kept as the existing dry woods note). The
   house's separate Royal Blue spray page is not part of this passport.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#eef0dc"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#1f2a5a"
+  opaque: true
   cap: "cylinder"
-  cap_colour: "#b9bcc0"
-  accent: "#8d9094"
+  cap_colour: "#c4c6c9"
+  accent: "#c0c4c8"
   label: "printed"
   label_size: "large"
-  label_colour: "#1d2a6b"
+  label_colour: "#1f2a5a"
+  cap_finish: "metal"
   source: "rehab_page"

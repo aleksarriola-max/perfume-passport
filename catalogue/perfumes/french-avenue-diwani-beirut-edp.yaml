@@ -77,14 +77,15 @@ review_notes:
 - The page labels only heart and base notes (no top list), so only those two layers are published.
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "cylinder"
-  shoulders: "rounded"
-  glass: "#f4f1ee"
+  body: "tall"
+  shoulders: "square"
+  glass: "#f3f0ec"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d89a85"
-  accent: "#d89a85"
+  cap_colour: "#c98a72"
+  accent: "#d9957d"
   label: "printed"
   label_size: "small"
-  label_colour: "#8a1f2b"
+  label_colour: "#8c1f24"
+  cap_finish: "metal"
   source: "fa_page"

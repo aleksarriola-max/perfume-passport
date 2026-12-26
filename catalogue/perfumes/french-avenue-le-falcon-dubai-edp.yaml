@@ -83,14 +83,18 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - Mystikal is a trademarked ingredient that is not in the vocabulary and is not used; the other seven named materials are enough.
 bottle:
-  body: "pyramid"
+  body: "sculpted"
   shoulders: "square"
-  glass: "#b8651c"
-  juice: "#8a3e12"
+  glass: "#8a4a1a"
+  opaque: false
+  juice: "#a85a1c"
   cap: "sculpted"
-  cap_colour: "#6a2c1c"
-  accent: "#e8d29a"
+  cap_colour: "#6a2a1e"
+  accent: "#ead9a8"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8d29a"
+  label_colour: "#f0e3c0"
+  juice_bottom: "#3a1a0a"
+  glass_bottom: "#2a1408"
+  cap_finish: "gloss"
   source: "fa_page"

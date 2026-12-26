@@ -87,13 +87,16 @@ review_notes:
 - Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "cylinder"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#ece8e4"
-  juice: "#6b3a14"
+  glass: "#efe8e0"
+  opaque: false
+  juice: "#6a3510"
   cap: "sphere"
-  cap_colour: "#1f1f1f"
+  cap_colour: "#25252a"
+  accent: "#c8b58a"
   label: "band"
   label_size: "large"
-  label_colour: "#ffffff"
+  label_colour: "#fbfaf8"
+  cap_finish: "matte"
   source: "fa_page"

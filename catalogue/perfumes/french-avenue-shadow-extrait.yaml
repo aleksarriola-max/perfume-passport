@@ -90,13 +90,16 @@ review_notes:
 - The product is sold as a 50 ml 'Les Extraits Absolus' item. The house name on the page is 'Les Extraits Absolus Shadow'.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#1f2a26"
+  shoulders: "rounded"
+  glass: "#1f302a"
   opaque: true
-  cap: "block"
-  cap_colour: "#5a2e22"
-  accent: "#d9b384"
+  cap: "cylinder"
+  cap_colour: "#1a1a1c"
+  accent: "#8a3a2a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b384"
+  label_colour: "#e2c48c"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "oval"
   source: "fa_page"

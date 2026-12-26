@@ -76,11 +76,14 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#eceaf0"
-  juice: "#5f95a0"
+  glass: "#eef2f2"
+  opaque: false
+  juice: "#6fa3a8"
   cap: "block"
-  cap_colour: "#4f8793"
+  cap_colour: "#5b9097"
+  accent: "#5b9097"
   label: "printed"
   label_size: "small"
-  label_colour: "#ffffff"
+  label_colour: "#f2f8f8"
+  cap_finish: "matte"
   source: "fa_page"

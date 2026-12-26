@@ -122,13 +122,17 @@ review_notes:
 - The page's CONCENTRATION field and specification line say Extrait; this passport follows that field, not the browser title.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#efece4"
-  juice: "#d9a420"
+  shoulders: "square"
+  glass: "#eceae4"
+  opaque: false
+  juice: "#d9a21c"
   cap: "faceted"
-  cap_colour: "#d8a98a"
-  accent: "#d8a98a"
+  cap_colour: "#dca98c"
+  accent: "#dca98c"
   label: "plate"
   label_size: "large"
-  label_colour: "#d8a98a"
+  label_colour: "#e0b196"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
   source: "fa_page"

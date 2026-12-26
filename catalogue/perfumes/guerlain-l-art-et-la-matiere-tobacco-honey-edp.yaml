@@ -92,14 +92,20 @@ review_notes:
 - 'Launch year not verified: not on the house page.'
 - 'Doubt: the Swiss page shows an out-of-stock label and also an add-to-bag button (stored copy). Check D-019 on a live page.'
 bottle:
-  body: "rectangle"
+  body: "faceted"
   shoulders: "chamfered"
-  glass: "#f0eae0"
-  juice: "#d8782a"
+  glass: "#f4ebe0"
+  opaque: false
+  juice: "#c4601e"
   cap: "faceted"
-  cap_colour: "#1a1a1a"
-  accent: "#2a2a2a"
+  cap_colour: "#141414"
+  accent: "#d9b35c"
   label: "plate"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#111111"
+  juice_bottom: "#d98a45"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

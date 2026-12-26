@@ -83,14 +83,17 @@ review_notes:
 - The labelled pyramid has 6 stored notes and is kept (D-011). The house description also names cinnamon, mineral, immortelle, patchouli, vanilla, tonka bean and labdanum, which are not placed in the pyramid, so they are excluded here. 'Dried Fruits' in the heart is generic and not stored.
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "tall"
+  body: "pyramid"
   shoulders: "chamfered"
-  glass: "#f0f0f0"
-  juice: "#e0b820"
+  glass: "#f1f1ee"
+  opaque: false
+  juice: "#e9bb2a"
   cap: "sculpted"
-  cap_colour: "#d9a878"
-  accent: "#2a2a2a"
+  cap_colour: "#d4a07e"
+  accent: "#1e1e22"
   label: "printed"
   label_size: "small"
-  label_colour: "#3a3a3a"
+  label_colour: "#2a2418"
+  cap_finish: "metal"
+  collar: "wide"
   source: "fa_page"

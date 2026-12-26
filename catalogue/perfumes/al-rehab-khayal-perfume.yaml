@@ -95,11 +95,16 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#c0261c"
-  opaque: true
+  glass: "#c8161a"
+  opaque: false
+  juice: "#c8161a"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#d4b068"
+  accent: "#d4b068"
   label: "none"
   label_size: "small"
+  label_colour: "#d4b068"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "ribbed"
   source: "rehab_page"

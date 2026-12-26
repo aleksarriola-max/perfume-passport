@@ -77,12 +77,16 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#c4161c"
-  opaque: true
+  glass: "#c4202a"
+  opaque: false
+  juice: "#b8101c"
   cap: "sphere"
-  cap_colour: "#d8b66a"
-  accent: "#c9a24a"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "large"
-  label_colour: "#e8d8a8"
+  label_colour: "#a8121c"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
   source: "h"

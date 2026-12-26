@@ -98,12 +98,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f0a020"
+  glass: "#f2a62a"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#c8ccd2"
-  accent: "#c8ccd2"
+  cap_colour: "#d8dadd"
+  accent: "#d8dadd"
   label: "printed"
   label_size: "large"
-  label_colour: "#f6ead0"
+  label_colour: "#e8e8ea"
+  cap_finish: "metal"
+  collar: "wide"
   source: "fa_page"

@@ -142,14 +142,20 @@ review_notes:
   - Notes beyond Guerlain's page (licorice, smoked black tea, iris, patchouli, tonka, vanilla) are in both 2012 reviews
     of the current EDP. Aniseed is in only one and is left out.
 bottle:
-  body: "rectangle"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#eef1f0"
+  glass: "#f6d8e0"
   opaque: false
-  juice: "#d9607a"
+  juice: "#f0a8b8"
   cap: "sculpted"
-  cap_colour: "#dfe2e5"
-  accent: "#e8a6b6"
+  cap_colour: "#f2f2f4"
+  accent: "#f0c0cb"
   label: "printed"
   label_size: "large"
+  label_colour: "#111111"
+  juice_bottom: "#2a0a18"
+  glass_bottom: "#3a1020"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "guerlain_lprn"

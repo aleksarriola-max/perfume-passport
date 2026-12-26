@@ -65,14 +65,16 @@ review_notes:
 - Only 3 named notes (cardamom, tobacco leaves, vanilla), so this is a draft. The house labels it an essential oil; stored as Perfume Oil.
 - 'Draft: fewer than 4 verified notes.'
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#f2efe8"
-  juice: "#efe3a8"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#efe3b0"
   cap: "cylinder"
-  cap_colour: "#b9bcc0"
-  accent: "#8d9094"
+  cap_colour: "#c4c6c9"
+  accent: "#d8b030"
   label: "printed"
   label_size: "large"
-  label_colour: "#6e1018"
+  label_colour: "#6e1418"
+  cap_finish: "metal"
   source: "rehab_page"

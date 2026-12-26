@@ -74,12 +74,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#e4e6ea"
-  juice: "#d9831f"
+  glass: "#d8dce0"
+  opaque: false
+  juice: "#d98a1a"
   cap: "block"
-  cap_colour: "#5a4a3c"
-  accent: "#7a6a58"
+  cap_colour: "#3a2f28"
   label: "printed"
   label_size: "small"
-  label_colour: "#2a2a2a"
+  label_colour: "#3a2a20"
+  cap_finish: "gloss"
   source: "rehab_page"

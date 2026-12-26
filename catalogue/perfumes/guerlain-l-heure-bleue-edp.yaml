@@ -90,14 +90,20 @@ review_notes:
 - 'Launch year not verified: the house page does not date this Eau de Parfum. It says the original L''Heure Bleue was created in 1912 by Jacques Guerlain; this is a new composition by the current house perfumer, so under D-014 it would carry its own launch year. Only the existing Eau de Toilette passport carries 1912.'
 - 'Doubt: the Swiss page shows an out-of-stock label beside the title and also an add-to-bag button, and the page copy fetched was a stored copy. Check D-019 on a live page.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e8eef6"
-  juice: "#2f5fc4"
+  glass: "#dbe6f4"
+  opaque: false
+  juice: "#cfe0f3"
   cap: "sculpted"
-  cap_colour: "#e6ecf2"
-  accent: "#c8a24a"
+  cap_colour: "#eef0f0"
+  accent: "#c9a14a"
   label: "printed"
   label_size: "large"
-  label_colour: "#d6c28a"
+  label_colour: "#d8c28a"
+  juice_bottom: "#1c46a8"
+  glass_bottom: "#1d4fb0"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "h"

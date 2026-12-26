@@ -70,14 +70,20 @@ review_notes:
   - The house text names the materials without top/heart/base labels, so the notes are one unlayered list.
   - 'Draft: fewer than 4 notes the house names, or another ship-rule gap.'
 bottle:
-  body: "square"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#f0f0f2"
-  juice: "#8c0c2c"
+  glass: "#8a1030"
+  opaque: false
+  juice: "#7a0e24"
   cap: "sculpted"
-  cap_colour: "#e4e8ec"
-  accent: "#b01840"
+  cap_colour: "#f0f0f4"
+  accent: "#b3123c"
   label: "printed"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#111111"
+  juice_bottom: "#b8123c"
+  glass_bottom: "#b8123c"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "h"
