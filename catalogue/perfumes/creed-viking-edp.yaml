@@ -139,14 +139,18 @@ review_notes:
 - Perfumer not named by the house or the two press pieces read.
 - 'New vocabulary: absinthe. Peppermint is recorded as mint with ''Peppermint'' as the display.'
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#f2efe6"
-  juice: "#e8c870"
-  cap: "sculpted"
-  cap_colour: "#dcdfe2"
-  accent: "#c42228"
-  label: "plate"
+  glass: "#f2f3f4"
+  opaque: false
+  juice: "#f0d98a"
+  cap: "faceted"
+  cap_colour: "#e8eaec"
+  accent: "#d9b866"
+  label: "band"
   label_size: "large"
-  label_colour: "#f0eeee"
+  label_colour: "#d02a2a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_vk"

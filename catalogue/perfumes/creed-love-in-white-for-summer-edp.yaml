@@ -104,13 +104,17 @@ review_notes:
 - Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
-  body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#e6e8ea"
-  juice: "#dcdfe2"
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#e4e6e8"
+  opaque: false
+  juice: "#d9dcde"
   cap: "faceted"
-  cap_colour: "#d4d6d9"
-  accent: "#b9bcbf"
-  label: "none"
+  cap_colour: "#c4c7ca"
+  accent: "#b8bcc0"
+  label: "printed"
   label_size: "large"
+  label_colour: "#f2f3f4"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_love_in_white_for_summer"

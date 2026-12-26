@@ -68,14 +68,18 @@ review_notes:
 - 'Concentration: the page gives no separate label; Parfum is taken from "Le Parfum" in the product name.
   Launch year and perfumer are not on the page.'
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "square"
-  glass: "#2a0e12"
-  juice: "#6a1218"
-  cap: "cylinder"
-  cap_colour: "#141416"
-  accent: "#b8bcc2"
-  label: "plate"
+  glass: "#2a0a10"
+  opaque: false
+  juice: "#6a0c18"
+  cap: "sculpted"
+  cap_colour: "#1c1c1e"
+  accent: "#c4112f"
+  label: "band"
   label_size: "small"
-  label_colour: "#c8202a"
+  label_colour: "#c4112f"
+  juice_bottom: "#160608"
+  cap_finish: "gloss"
+  collar: "none"
   source: "prada_page"

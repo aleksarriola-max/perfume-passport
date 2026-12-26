@@ -97,13 +97,17 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#5e1a34"
+  shoulders: "chamfered"
+  glass: "#6a1230"
   opaque: true
+  juice: "#6a1230"
   cap: "faceted"
-  cap_colour: "#d9b96a"
-  accent: "#c9a64a"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
-  label_colour: "#d9c28a"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#4a0c22"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_royal_princess_oud"

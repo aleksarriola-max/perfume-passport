@@ -116,13 +116,17 @@ review_notes:
 - 'Perfumer not verified: no source names one.'
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#1c1c1c"
+  shoulders: "chamfered"
+  glass: "#1c1c1e"
   opaque: true
+  juice: "#1c1c1e"
   cap: "faceted"
-  cap_colour: "#151515"
-  accent: "#bfc2c4"
-  label: "plate"
+  cap_colour: "#101012"
+  accent: "#c4c4c8"
+  label: "band"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#26262a"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_absolu_aventus"

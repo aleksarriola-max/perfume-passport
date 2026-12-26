@@ -99,13 +99,18 @@ review_notes:
 - 'Pyramid as labelled on the house page. "Spicy leather" is recorded as leather.'
 - 'Launch year not verified: Now Smell This announced it as new in June 2015; no second source within the lookup budget.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#3e3842"
+  glass: "#3b3640"
   opaque: true
+  juice: "#3b3640"
   cap: "faceted"
-  cap_colour: "#c9a956"
+  cap_colour: "#c9a54a"
+  accent: "#c9a54a"
   label: "plate"
   label_size: "large"
-  label_colour: "#cfb26a"
+  label_colour: "#b8a070"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "memo_african_leather"

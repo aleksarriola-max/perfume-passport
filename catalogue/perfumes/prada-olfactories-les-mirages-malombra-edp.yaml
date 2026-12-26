@@ -62,13 +62,16 @@ review_notes:
 - Launch year and perfumer are not on the page.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#0e1220"
+  shoulders: "chamfered"
+  glass: "#0c1020"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1a1a1c"
-  accent: "#b8bcc2"
-  label: "plate"
+  cap_colour: "#16181c"
+  accent: "#b8b8bc"
+  label: "printed"
   label_size: "large"
-  label_colour: "#b4c8e6"
+  label_colour: "#b9c8e8"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "prada_page"

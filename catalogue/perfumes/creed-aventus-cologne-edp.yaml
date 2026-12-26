@@ -89,14 +89,18 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 - The page's head list also names a 'Salty Marine Accord', not recorded as a note (generic accord).
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#eef0f0"
-  juice: "#e6eaea"
+  glass: "#f2f3f4"
+  opaque: false
+  juice: "#eceeee"
   cap: "faceted"
-  cap_colour: "#d8dbdd"
-  accent: "#b9bcbf"
+  cap_colour: "#d8dadc"
+  accent: "#c4c4c8"
   label: "band"
   label_size: "large"
-  label_colour: "#b0aa9c"
+  label_colour: "#b3ab9a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_aventus_cologne"

@@ -106,12 +106,16 @@ review_notes:
   judgement).
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#c3c6c8"
+  shoulders: "chamfered"
+  glass: "#b8b8ba"
   opaque: true
+  juice: "#b8b8ba"
   cap: "faceted"
-  cap_colour: "#c3c6c8"
+  cap_colour: "#c4c4c8"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
-  label_colour: "#e4e6e8"
+  label_size: "small"
+  label_colour: "#d9b866"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

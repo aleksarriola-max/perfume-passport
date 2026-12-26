@@ -95,14 +95,18 @@ review_notes:
 - Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#eef0d0"
-  juice: "#e6ecbc"
+  glass: "#f4f6e4"
+  opaque: false
+  juice: "#e6ecc0"
   cap: "faceted"
-  cap_colour: "#d9b868"
-  accent: "#c9a64a"
+  cap_colour: "#d9b866"
+  accent: "#c9a95c"
   label: "band"
   label_size: "large"
-  label_colour: "#f1efe6"
+  label_colour: "#f6f6f2"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_aventus_for_her"

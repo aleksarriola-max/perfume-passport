@@ -76,13 +76,15 @@ review_notes:
 - The house page states no launch year and no perfumer, and no press was searched, so both are not_verified.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#e6e8e8"
-  opaque: true
-  cap: "block"
-  cap_colour: "#d6d8d8"
-  accent: "#c0c3c3"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#e6e8e8"
+  shoulders: "rounded"
+  glass: "#f0f0f0"
+  opaque: false
+  juice: "#ebebe6"
+  cap: "faceted"
+  cap_colour: "#dcdcdc"
+  label: "band"
+  label_size: "small"
+  label_colour: "#f4f4f4"
+  cap_finish: "metal"
+  collar: "none"
   source: "h_page"

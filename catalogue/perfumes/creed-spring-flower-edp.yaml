@@ -92,12 +92,17 @@ review_notes:
 - '''Green Notes'' (head) and ''White Flowers'' (heart) are generic and not recorded.'
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#e8b8cc"
+  shoulders: "chamfered"
+  glass: "#f0c4d4"
   opaque: true
+  juice: "#f0c4d4"
   cap: "faceted"
-  cap_colour: "#c3c6c8"
+  cap_colour: "#c8c8cc"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f1dbe4"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#e8a8be"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_spring_flower"

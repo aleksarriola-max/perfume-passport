@@ -70,12 +70,16 @@ review_notes:
   The house page is the current 146656 page; an older Huntsman-collaboration page (68617) exists.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#f3f3f0"
-  juice: "#f2eec8"
+  shoulders: "square"
+  glass: "#f3f3f1"
+  opaque: false
+  juice: "#efe6b0"
   cap: "dome"
-  cap_colour: "#c9c9c4"
+  cap_colour: "#c9c9cc"
   label: "plate"
   label_size: "large"
-  label_colour: "#f1ebd8"
+  label_colour: "#f1ede3"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

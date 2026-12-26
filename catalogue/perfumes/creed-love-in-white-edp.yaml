@@ -99,12 +99,16 @@ review_notes:
 - Launch year and perfumer are not on the house page and were not verified.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#f2f2ef"
+  shoulders: "chamfered"
+  glass: "#f2f0ec"
   opaque: true
+  juice: "#f2f0ec"
   cap: "faceted"
-  cap_colour: "#eeeeeb"
+  cap_colour: "#eeece8"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
-  label_colour: "#b8b9b8"
+  label_size: "small"
+  label_colour: "#d9b866"
+  cap_finish: "matte"
+  collar: "ring"
   source: "h"

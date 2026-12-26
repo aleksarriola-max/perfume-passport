@@ -107,13 +107,18 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 - Page marks it Limited Edition.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#e8307f"
-  juice: "#d82070"
+  glass: "#e0388a"
+  opaque: false
+  juice: "#e0388a"
   cap: "faceted"
-  cap_colour: "#b9bcc0"
-  accent: "#e0283c"
-  label: "none"
-  label_size: "large"
+  cap_colour: "#c4c4c8"
+  accent: "#d9b866"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#e02850"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_fragaria"

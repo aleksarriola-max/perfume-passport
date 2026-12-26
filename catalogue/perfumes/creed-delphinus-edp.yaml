@@ -103,13 +103,18 @@ review_notes:
 - Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#f59a3c"
-  juice: "#f08a28"
+  glass: "#f08a3a"
+  opaque: false
+  juice: "#f08a3a"
   cap: "faceted"
-  cap_colour: "#d9b868"
-  accent: "#e8602a"
-  label: "none"
-  label_size: "large"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#e8601c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_delphinus"

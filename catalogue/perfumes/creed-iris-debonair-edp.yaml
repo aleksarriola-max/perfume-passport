@@ -97,14 +97,18 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 - The page lists 'Bergamot & Absinthe' as one head entry; recorded as two notes.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#aeb4d6"
-  juice: "#9aa0cc"
+  glass: "#aeb4d4"
+  opaque: false
+  juice: "#a8b0d4"
   cap: "faceted"
-  cap_colour: "#b9bcc4"
-  accent: "#8a90b8"
+  cap_colour: "#b8bcd0"
+  accent: "#9aa0c8"
   label: "band"
   label_size: "large"
-  label_colour: "#1c1c20"
+  label_colour: "#16161a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_iris_debonair"

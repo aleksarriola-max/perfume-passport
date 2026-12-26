@@ -65,13 +65,16 @@ review_notes:
 - 'Draft: the house names only three notes, below the 4-note minimum to ship.'
 - Launch year and perfumer are not on the house page; year not verified. perfumer not verified.
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "square"
-  glass: "#2a4a82"
-  juice: "#1f3d78"
+  glass: "#1b2a52"
+  opaque: true
+  juice: "#1b2a52"
   cap: "sphere"
-  cap_colour: "#d4d6da"
+  cap_colour: "#c9c9cc"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f1e8"
+  label_colour: "#cfd6e6"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "h"

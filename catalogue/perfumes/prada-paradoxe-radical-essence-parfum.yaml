@@ -76,12 +76,16 @@ review_notes:
 - Layers are the page's own top/heart/base labels. Launch year and perfumer are not on the page.
 bottle:
   body: "pyramid"
-  shoulders: "chamfered"
-  glass: "#e8b8b8"
-  juice: "#c8142c"
-  cap: "flat"
-  cap_colour: "#141414"
-  accent: "#c9c9c9"
+  shoulders: "rounded"
+  glass: "#d01830"
+  opaque: false
+  juice: "#c0102a"
+  cap: "block"
+  cap_colour: "#0e0e10"
+  accent: "#c9b27a"
   label: "printed"
   label_size: "large"
+  label_colour: "#2a0a10"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "prada_page"

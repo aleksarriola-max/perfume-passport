@@ -86,13 +86,18 @@ review_notes:
 - Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#f3b49a"
-  juice: "#f0a488"
+  glass: "#f4b79a"
+  opaque: false
+  juice: "#f4b79a"
   cap: "faceted"
-  cap_colour: "#e0c070"
-  accent: "#e8896a"
-  label: "none"
-  label_size: "large"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#f08a5a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_acqua_fiorentina"

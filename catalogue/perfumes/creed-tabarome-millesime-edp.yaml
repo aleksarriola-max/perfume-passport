@@ -91,13 +91,17 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#f1f2e0"
-  juice: "#dcdc8c"
+  shoulders: "chamfered"
+  glass: "#f2f4e0"
+  opaque: false
+  juice: "#e0e0a0"
   cap: "faceted"
-  cap_colour: "#d9b96a"
-  accent: "#c9a64a"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "band"
   label_size: "large"
-  label_colour: "#8a3a28"
+  label_colour: "#8a3a2a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_tabarome_millesime"

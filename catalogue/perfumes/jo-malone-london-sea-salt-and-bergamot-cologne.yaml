@@ -80,12 +80,16 @@ review_notes:
   Walpole mentions everlasting flower and moss in an interview, not on the house page, so they are not recorded.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#f3f3f0"
-  juice: "#eeeed2"
+  shoulders: "square"
+  glass: "#f3f3f1"
+  opaque: false
+  juice: "#eef0dc"
   cap: "dome"
-  cap_colour: "#c9c9c4"
+  cap_colour: "#c9c9cc"
   label: "plate"
   label_size: "large"
-  label_colour: "#f1ebd8"
+  label_colour: "#f1ede3"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

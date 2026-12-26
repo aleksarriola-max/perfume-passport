@@ -74,13 +74,18 @@ review_notes:
   Perfumer not verified: the house names no one.'
 - 'No other_versions: no other Velvet Rose & Oud passport is in the catalogue.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#3a3a3c"
-  opaque: true
+  glass: "#6a6a68"
+  opaque: false
+  juice: "#55524f"
   cap: "dome"
-  cap_colour: "#c4c7ca"
+  cap_colour: "#d4d4d2"
+  accent: "#d4d4d2"
   label: "plate"
   label_size: "large"
-  label_colour: "#b9bbbd"
+  label_colour: "#d8d8d6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "jml_vro"

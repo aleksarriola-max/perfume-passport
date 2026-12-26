@@ -69,11 +69,16 @@ review_notes:
 - Peppermint is recorded as note mint with display Peppermint. A reviewer should decide whether peppermint gets its own note.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#2c302e"
+  shoulders: "chamfered"
+  glass: "#4a4a4c"
   opaque: true
+  juice: "#4a4a4c"
   cap: "faceted"
-  cap_colour: "#1c1e1d"
+  cap_colour: "#101012"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
+  label_colour: "#d9b866"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "creed_git_uk"

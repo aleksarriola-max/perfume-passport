@@ -91,14 +91,19 @@ review_notes:
 - '''Green Notes'' in the head is generic and not recorded; the fetched text split ''Petit Grain, Bigarade'', read here as
   the single material Petit Grain Bigarade (as on Néroli Sauvage).'
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f3efe0"
-  juice: "#efe2a8"
-  cap: "sphere"
-  cap_colour: "#f1ead8"
-  accent: "#c9a64a"
+  body: "square"
+  shoulders: "square"
+  glass: "#f4ecd0"
+  opaque: false
+  juice: "#ecdca4"
+  cap: "dome"
+  cap_colour: "#f3eee0"
+  accent: "#d9b866"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f0"
+  label_colour: "#fbfaf6"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "creed_pure_white_cologne"

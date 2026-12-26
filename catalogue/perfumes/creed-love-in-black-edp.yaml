@@ -93,13 +93,17 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 - '''Leathery Notes'' in the base is generic and not recorded.'
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
   glass: "#2c2c2a"
-  juice: "#1e1e1c"
+  opaque: true
+  juice: "#2c2c2a"
   cap: "faceted"
-  cap_colour: "#b9bcc0"
-  accent: "#1c1c1c"
-  label: "none"
-  label_size: "large"
+  cap_colour: "#c4c4c8"
+  accent: "#d9b866"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9b866"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_love_in_black"

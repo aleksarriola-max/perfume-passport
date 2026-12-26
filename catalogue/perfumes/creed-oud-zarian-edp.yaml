@@ -99,13 +99,17 @@ review_notes:
 - The head list also names a generic 'Spice Accord', not recorded.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#4a2230"
+  shoulders: "chamfered"
+  glass: "#4a2228"
   opaque: true
+  juice: "#4a2228"
   cap: "faceted"
-  cap_colour: "#d9b96a"
-  accent: "#c9a64a"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
-  label_colour: "#d9c28a"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#34161c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_oud_zarian"

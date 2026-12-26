@@ -71,12 +71,17 @@ review_notes:
 - Launch year and perfumer are not on the house page; year not verified. perfumer not verified.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#f3f3f0"
-  juice: "#f0eebc"
+  shoulders: "square"
+  glass: "#f4f4f0"
+  opaque: false
+  juice: "#ece9b8"
   cap: "dome"
-  cap_colour: "#c9c9c4"
+  cap_colour: "#d9d9d6"
+  accent: "#d9d9d6"
   label: "plate"
   label_size: "large"
-  label_colour: "#f1ebd8"
+  label_colour: "#ece4d2"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

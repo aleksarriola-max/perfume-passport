@@ -1,0 +1,378 @@
+ex-nihilo-amber-sky-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#0d0d0d"
+  opaque: true
+  cap: cylinder
+  cap_colour: "#d6bd7e"
+  cap_finish: metal
+  collar: none
+  label: plate
+  label_size: small
+  label_colour: "#cdb06a"
+  source: h
+  label_shape: rect
+  glass_bottom: "#dcdcdc"
+  accent: "#cdb06a"
+
+ex-nihilo-midnight-special-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#0d0d0d"
+  opaque: true
+  cap: cylinder
+  cap_colour: "#d6bd7e"
+  cap_finish: metal
+  collar: none
+  label: plate
+  label_size: small
+  label_colour: "#cdb06a"
+  source: h
+  label_shape: rect
+  glass_bottom: "#dcdcdc"
+  accent: "#cdb06a"
+
+ex-nihilo-rose-hubris-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#f2f5f5"
+  opaque: false
+  juice: "#f5f5ee"
+  cap: cylinder
+  cap_colour: "#d9c08a"
+  cap_finish: metal
+  collar: none
+  label: plate
+  label_size: small
+  label_colour: "#ffffff"
+  source: h
+  label_shape: rect
+  accent: "#3d4d9c"
+
+ex-nihilo-fleur-narcotique-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#f2f5f5"
+  opaque: false
+  juice: "#f5f5ee"
+  cap: cylinder
+  cap_colour: "#d9c08a"
+  cap_finish: metal
+  collar: none
+  label: plate
+  label_size: small
+  label_colour: "#ffffff"
+  source: exn_fleur_narcotique
+  label_shape: rect
+  accent: "#3d4d9c"
+
+ex-nihilo-cuir-celeste-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#f0f4f2"
+  opaque: false
+  juice: "#e2e8cf"
+  cap: cylinder
+  cap_colour: "#c8cbcf"
+  cap_finish: metal
+  collar: none
+  label: printed
+  label_size: large
+  label_colour: "#555555"
+  source: h
+
+ex-nihilo-lust-in-paradise-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#f6f1ee"
+  opaque: false
+  juice: "#f2b8a8"
+  cap: cylinder
+  cap_colour: "#d9c08a"
+  cap_finish: metal
+  collar: none
+  label: plate
+  label_size: small
+  label_colour: "#e4d29c"
+  source: h
+  label_shape: rect
+
+ex-nihilo-outcast-blue-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#f3f5f3"
+  opaque: false
+  juice: "#e1e5bf"
+  cap: cylinder
+  cap_colour: "#c8cbcf"
+  cap_finish: metal
+  collar: none
+  label: plate
+  label_size: small
+  label_colour: "#cfd2d4"
+  source: h
+  label_shape: rect
+
+ex-nihilo-the-hedonist-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#f3f5f3"
+  opaque: false
+  juice: "#dfe3bb"
+  cap: cylinder
+  cap_colour: "#c8cbcf"
+  cap_finish: metal
+  collar: none
+  label: plate
+  label_size: small
+  label_colour: "#cfd2d4"
+  source: h
+  label_shape: rect
+
+ex-nihilo-love-shot-edp:
+  body: rectangle
+  shoulders: chamfered
+  glass: "#f6f3e6"
+  opaque: false
+  juice: "#e8c53c"
+  cap: cylinder
+  cap_colour: "#d9c08a"
+  cap_finish: metal
+  collar: none
+  label: plate
+  label_size: small
+  label_colour: "#dcc178"
+  source: h
+  label_shape: rect
+
+ex-nihilo-rose-perfume-oil:
+  body: square
+  shoulders: chamfered
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#f0dca2"
+  cap: faceted
+  cap_colour: "#eef0f0"
+  cap_finish: glass
+  collar: ring
+  label: plate
+  label_size: small
+  label_colour: "#d9c08a"
+  label_shape: rect
+  source: h
+
+louis-vuitton-imagination-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#a5dcd2"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_imagination
+
+louis-vuitton-sun-song-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#f7a45e"
+  juice_bottom: "#f8d51e"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-ombre-nomade-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#1c1814"
+  opaque: false
+  juice: "#3a2412"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#c9a15a"
+  accent: "#c9a15a"
+  source: lv_on
+
+louis-vuitton-myriad-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#d03a62"
+  juice_bottom: "#b01e4a"
+  cap: sculpted
+  cap_colour: "#c9cbd0"
+  cap_finish: metal
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-elves-louis-vuitton-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#b9b1e6"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-spell-on-you-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#f3a7ba"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-orage-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#d9dcc6"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-sur-la-route-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#dde6b4"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-meteore-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#b8cee6"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-les-sables-roses-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#1c1814"
+  opaque: false
+  juice: "#4a1f28"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#c9a15a"
+  accent: "#c9a15a"
+  source: lv_page
+
+louis-vuitton-limmensite-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#f0cf96"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-matiere-noire-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#f1b6b0"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page
+
+louis-vuitton-nuit-de-feu-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#1c1814"
+  opaque: false
+  juice: "#12384a"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#c9a15a"
+  accent: "#c9a15a"
+  source: lv_page
+
+louis-vuitton-city-of-stars-perfume:
+  body: round
+  shoulders: rounded
+  glass: "#eef3f3"
+  opaque: false
+  juice: "#f48fa2"
+  juice_bottom: "#9a86e8"
+  cap: cylinder
+  cap_colour: "#141414"
+  cap_finish: gloss
+  collar: wide
+  label: printed
+  label_size: large
+  label_colour: "#2b2b2b"
+  source: lv_page

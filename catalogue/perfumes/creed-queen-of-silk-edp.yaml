@@ -110,13 +110,17 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#5b2c96"
-  opaque: true
+  shoulders: "chamfered"
+  glass: "#5a2a9a"
+  opaque: false
+  juice: "#5a2a9a"
   cap: "faceted"
-  cap_colour: "#d9b96a"
-  accent: "#c9a64a"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
-  label_colour: "#e0cfa0"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#3a1c70"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_queen_of_silk"

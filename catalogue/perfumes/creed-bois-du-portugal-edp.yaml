@@ -96,14 +96,18 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 - '''Spices'' in the heart is generic and not recorded.'
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#eef0d0"
-  juice: "#e4e6a8"
+  glass: "#f2f4e0"
+  opaque: false
+  juice: "#e6e2b0"
   cap: "faceted"
-  cap_colour: "#d9b868"
-  accent: "#c9a64a"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "band"
   label_size: "large"
-  label_colour: "#1f5a45"
+  label_colour: "#0f5a4a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_bois_du_portugal"

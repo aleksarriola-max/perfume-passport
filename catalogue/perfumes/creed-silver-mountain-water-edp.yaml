@@ -53,11 +53,16 @@ review_notes:
 - Perfumer not verified. Creed's journal credits only the "sixth-generation master perfumer" of the house, without a name. That is very likely Olivier Creed, but the page doesn't say so.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#f1f2f2"
+  shoulders: "chamfered"
+  glass: "#f4f4f2"
   opaque: true
+  juice: "#f4f4f2"
   cap: "faceted"
-  cap_colour: "#c3c6c8"
+  cap_colour: "#b4b4b8"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
+  label_colour: "#d9b866"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_smw_uk"

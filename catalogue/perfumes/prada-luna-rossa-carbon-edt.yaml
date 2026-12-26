@@ -94,13 +94,17 @@ review_notes:
 - 'House names the perfumer as Daniela Roche-Andrier; recorded as Daniela Andrier, the name used elsewhere in the catalogue.'
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#a7abaf"
-  opaque: true
-  cap: "cylinder"
-  cap_colour: "#c4c7ca"
-  accent: "#2a2a2c"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#c0202e"
+  shoulders: "square"
+  glass: "#e8e9ea"
+  opaque: false
+  juice: "#b4b6b8"
+  cap: "sculpted"
+  cap_colour: "#b8b9bd"
+  accent: "#c4112f"
+  label: "band"
+  label_size: "small"
+  label_colour: "#c4112f"
+  glass_bottom: "#1c1c1e"
+  cap_finish: "metal"
+  collar: "none"
   source: "pradabeauty_lrc"

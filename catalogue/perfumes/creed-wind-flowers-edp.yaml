@@ -99,14 +99,17 @@ review_notes:
 - Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
-  body: "oval"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f6e4e0"
-  juice: "#f0b8a4"
+  glass: "#f6e4dc"
+  opaque: false
+  juice: "#f2b9a6"
   cap: "block"
-  cap_colour: "#dcdcde"
-  accent: "#c3c6c8"
+  cap_colour: "#e8eaec"
+  accent: "#c4c4c8"
   label: "printed"
   label_size: "small"
-  label_colour: "#f4e8e4"
+  label_colour: "#fbf3ee"
+  cap_finish: "glass"
+  collar: "ring"
   source: "creed_wind_flowers"

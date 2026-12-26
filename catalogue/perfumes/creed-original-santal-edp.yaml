@@ -111,13 +111,19 @@ review_notes:
 - Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#b8661e"
-  juice: "#a8561a"
+  glass: "#e8a040"
+  opaque: false
+  juice: "#c9772a"
   cap: "faceted"
-  cap_colour: "#b9bcc0"
-  accent: "#c9923a"
-  label: "none"
-  label_size: "large"
+  cap_colour: "#c4c4c8"
+  accent: "#d9b866"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9b866"
+  juice_bottom: "#e8a840"
+  glass_bottom: "#e0952c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_original_santal"

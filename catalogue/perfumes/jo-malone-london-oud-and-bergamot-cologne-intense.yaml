@@ -79,11 +79,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#2a1f1a"
-  opaque: true
+  glass: "#3a302c"
+  opaque: false
+  juice: "#2a2220"
   cap: "dome"
-  cap_colour: "#c8c9cb"
+  cap_colour: "#d9d9d6"
+  accent: "#d9d9d6"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9cdb8"
+  label_colour: "#e6dccb"
+  cap_finish: "metal"
+  collar: "ring"
   source: "jm"

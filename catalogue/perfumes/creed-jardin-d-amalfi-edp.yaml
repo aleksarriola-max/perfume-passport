@@ -97,14 +97,19 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 - '''Green Notes'' in the head is generic and not recorded.'
 bottle:
-  body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#f3e8c4"
-  juice: "#efdca0"
-  cap: "faceted"
-  cap_colour: "#d9b868"
-  accent: "#c9a64a"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#f4ecd0"
+  opaque: false
+  juice: "#ecdca4"
+  cap: "dome"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f6f3ec"
+  label_size: "large"
+  label_colour: "#fbfaf6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "creed_jardin_d_amalfi"

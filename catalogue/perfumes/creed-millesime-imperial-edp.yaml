@@ -77,11 +77,17 @@ review_notes:
 - 'Launch year and perfumer not verified: the house page gives neither, the one press article found (Esquire Australia) was blocked, and the other results were retailers or Parfumo.'
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#d8b45c"
+  shoulders: "chamfered"
+  glass: "#d4aa3a"
   opaque: true
+  juice: "#d4aa3a"
   cap: "faceted"
-  cap_colour: "#d4b062"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#c09428"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_mi"

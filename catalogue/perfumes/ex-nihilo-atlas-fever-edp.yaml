@@ -86,12 +86,17 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "chamfered"
-  glass: "#14120e"
-  opaque: true
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#0f0f10"
   cap: "cylinder"
-  cap_colour: "#d8c48c"
-  accent: "#d8c48c"
+  cap_colour: "#d9bd7a"
+  accent: "#d9bd7a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d8c48c"
+  label_colour: "#e6cf93"
+  juice_bottom: "#d9bd78"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

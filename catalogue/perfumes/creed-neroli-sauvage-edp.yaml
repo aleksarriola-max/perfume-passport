@@ -113,14 +113,18 @@ review_notes:
 - Concentration, notes and layers (the page's head/heart/base) come from the house's UK product page (creedfragrances.co.uk);
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#e6ecc4"
-  juice: "#e4e6a8"
+  glass: "#f2f4e0"
+  opaque: false
+  juice: "#dfe3b0"
   cap: "faceted"
-  cap_colour: "#d9b868"
-  accent: "#c9a64a"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "band"
   label_size: "large"
-  label_colour: "#f5a83c"
+  label_colour: "#f4a63a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_neroli_sauvage"

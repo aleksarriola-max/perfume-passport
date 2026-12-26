@@ -117,13 +117,18 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 - Heart lists Turkish Rose and Bulgarian Rose; merged into one rose entry. 'Laurel' mapped to bay.
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "chamfered"
-  glass: "#1f4a34"
-  juice: "#163a28"
+  glass: "#1f4a30"
+  opaque: true
+  juice: "#1f4a30"
   cap: "faceted"
-  cap_colour: "#d9b868"
-  accent: "#1c2a20"
-  label: "none"
-  label_size: "large"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9b866"
+  glass_bottom: "#163a24"
+  cap_finish: "metal"
+  collar: "ring"
   source: "creed_millesime_1849"

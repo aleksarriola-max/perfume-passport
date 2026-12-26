@@ -68,13 +68,16 @@ review_notes:
 - Launch year and perfumer are not on the house page; year not verified. perfumer not verified.
 - Part of the vegetable-themed 30ml series; the page shows a price but no stock status, so confirm it is still sold.
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "rounded"
-  glass: "#f2cf7c"
+  glass: "#f3d98a"
   opaque: true
+  juice: "#f3d98a"
   cap: "cylinder"
-  cap_colour: "#f2cf7c"
+  cap_colour: "#f3d98a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#9a6a4a"
+  label_size: "small"
+  label_colour: "#f4ece0"
+  cap_finish: "matte"
+  collar: "none"
   source: "h"

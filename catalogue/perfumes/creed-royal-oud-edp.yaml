@@ -96,13 +96,17 @@ review_notes:
 - 'Launch year 2011: Now Smell This (Jul 2011) and Gentleman''s Gazette (Jul 2011, in stores from October). No perfumer is named by the house or either source; left not_verified rather than not_credited because Creed usually attributes its scents to the Creed family.'
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#eeeee8"
-  juice: "#f2eedc"
+  shoulders: "chamfered"
+  glass: "#f4f2e6"
+  opaque: false
+  juice: "#eee8c8"
   cap: "faceted"
-  cap_colour: "#d8b45a"
-  accent: "#c9a24a"
+  cap_colour: "#d9b866"
+  accent: "#d9b866"
   label: "band"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#141416"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_ro"

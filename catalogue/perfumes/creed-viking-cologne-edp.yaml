@@ -113,13 +113,17 @@ review_notes:
   the page gives no perfumer or launch year, so both stay not_verified.
 bottle:
   body: "flask"
-  shoulders: "rounded"
-  glass: "#f6f0cc"
-  juice: "#ecd36a"
+  shoulders: "chamfered"
+  glass: "#f2f3f4"
+  opaque: false
+  juice: "#f0dc8a"
   cap: "faceted"
-  cap_colour: "#c3c6c8"
-  accent: "#c3c6c8"
+  cap_colour: "#e8eaec"
+  accent: "#d9b866"
   label: "band"
   label_size: "large"
-  label_colour: "#e8553a"
+  label_colour: "#e8512f"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
   source: "creed_viking_cologne"
