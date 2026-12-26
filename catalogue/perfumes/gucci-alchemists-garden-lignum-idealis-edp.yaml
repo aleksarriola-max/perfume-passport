@@ -101,14 +101,17 @@ review_notes:
 - The page text describes the packaging with the name "Rosa Incandescente" (a copy slip on the house page); the title, URL and notes are for Lignum Idealis.
 - Dreamwood and Sequoia Nature Print are the house names of captive ingredients; each is added as its own note.
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#7a1520"
+  glass: "#8a1020"
   opaque: true
-  cap: "flat"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  juice: "#8a1020"
+  cap: "cylinder"
+  cap_colour: "#d8a940"
+  accent: "#d8a940"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#dcb040"
+  cap_finish: "metal"
+  collar: "wide"
   source: "h"

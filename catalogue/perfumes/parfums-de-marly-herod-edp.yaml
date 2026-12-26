@@ -97,13 +97,17 @@ review_notes:
   out when read, so the sold-out label looks site-wide rather than specific to Herod.'
 - 'Launch year and perfumer not verified: one search found only retailers, Scento and excluded databases.'
 bottle:
-  body: "flask"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#5a5258"
+  glass: "#6f6b72"
   opaque: true
-  cap: "tall-cylinder"
-  cap_colour: "#6a6268"
-  accent: "#c4c7ca"
+  cap: "block"
+  cap_colour: "#8d8a90"
+  accent: "#8d8a90"
   label: "printed"
   label_size: "small"
+  label_colour: "#d0cdd2"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "pdm_herod"

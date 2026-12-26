@@ -101,11 +101,14 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "rounded"
-  glass: "#8a929c"
-  juice: "#1f3a6e"
+  glass: "#5a5f66"
+  opaque: false
+  juice: "#2a3f6a"
   cap: "block"
-  cap_colour: "#16223c"
+  cap_colour: "#1f2f4a"
   label: "printed"
   label_size: "large"
-  label_colour: "#d8dde6"
+  label_colour: "#d8dce6"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_page"

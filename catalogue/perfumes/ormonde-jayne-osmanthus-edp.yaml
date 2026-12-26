@@ -102,13 +102,15 @@ review_notes:
   the house page names neither and no second source was found.'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f3f1e0"
-  juice: "#e6d54a"
+  shoulders: "chamfered"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#e8d54a"
   cap: "block"
-  cap_colour: "#c9ccce"
-  accent: "#c9ccce"
+  cap_colour: "#d6d6d2"
   label: "printed"
-  label_size: "large"
-  label_colour: "#8a1f2a"
+  label_size: "small"
+  label_colour: "#b83a30"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

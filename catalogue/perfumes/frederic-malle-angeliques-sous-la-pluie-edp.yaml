@@ -76,14 +76,17 @@ review_notes:
 - Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
 - Headline line names juniper, angelica, pink peppercorn, cedar and white musk. No labelled layers.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#e8ecea"
-  juice: "#eef0ee"
-  cap: "cylinder"
-  cap_colour: "#151515"
-  accent: "#c9ccce"
-  label: "plate"
+  glass: "#f0eee8"
+  opaque: false
+  juice: "#e8e8de"
+  cap: "block"
+  cap_colour: "#141414"
+  accent: "#d8282a"
+  label: "band"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#161616"
+  cap_finish: "gloss"
+  collar: "none"
   source: "malle_angeliques_sous_la_pluie"

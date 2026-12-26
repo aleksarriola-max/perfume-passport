@@ -89,12 +89,15 @@ review_notes:
 - Launch year and perfumer not verified. ÇaFleureBon's page gives 2002 and names Geza Schoen and Linda Pilkington; Now Smell This (2005) credits only Linda Pilkington; Kafkaesque names Schoen only in a comment. No two sources agree on the credit, and 2002 has a single source (the house was founded in 2002).
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f4f1e6"
-  juice: "#e9cf7a"
+  shoulders: "chamfered"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#ecc96a"
   cap: "block"
-  cap_colour: "#c4c6c8"
+  cap_colour: "#d6d6d2"
   label: "printed"
   label_size: "small"
-  label_colour: "#f7f3ea"
+  label_colour: "#b83a30"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

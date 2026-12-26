@@ -100,12 +100,17 @@ review_notes:
 - 'Launch year 2023 from two press sources that both report it as launched (Aug and Sep 2023).'
 - 'Perfumer not verified: Now Smell This credits Hamid Merati-Kashani and Ilias Ermenidis, a single source; the house page names only the founder.'
 bottle:
-  body: "flask"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#b8683c"
+  glass: "#b8683a"
   opaque: true
-  cap: "tall-cylinder"
-  cap_colour: "#c4c7ca"
+  cap: "block"
+  cap_colour: "#c9c9cd"
+  accent: "#c9c9cd"
   label: "printed"
   label_size: "small"
+  label_colour: "#e8c0a0"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "pdm_althair"

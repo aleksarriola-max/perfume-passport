@@ -65,14 +65,17 @@ review_notes:
 - 'Draft: the house names three materials (white peony accord, violet leaves accord, white musk). The text says the scent evokes rose and lily of the valley; that is a comparison, not a note, so it is not added. No perfumer is named on the page.'
 - 'Draft: fewer than 4 verified notes (3).'
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f4f1ea"
+  glass: "#f4f2ec"
   opaque: true
+  juice: "#f4f2ec"
   cap: "flat"
-  cap_colour: "#d4af50"
-  accent: "#d4af50"
+  cap_colour: "#d8b060"
+  accent: "#d8b060"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b960"
+  label_colour: "#d6b066"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

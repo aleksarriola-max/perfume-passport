@@ -95,13 +95,17 @@ review_notes:
 - Concentration and notes come from the house's own product page (narcisorodriguezparfums.com, English). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - Layers from the house's opens/heart/base text.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#9a9a94"
-  juice: "#8c8c86"
+  glass: "#8a8a86"
+  opaque: true
+  juice: "#8a8a86"
   cap: "block"
-  cap_colour: "#3a3a38"
+  cap_colour: "#2f2f2e"
+  accent: "#2f2f2e"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9d9d4"
+  label_colour: "#e8e6e0"
+  cap_finish: "wood"
+  collar: "ring"
   source: "nr_page"

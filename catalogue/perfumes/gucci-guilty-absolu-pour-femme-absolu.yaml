@@ -97,13 +97,17 @@ review_notes:
 - Concentration, notes and perfumer come from the house's US product page (gucci.com). Launch year is not stated on the page and no press was searched, so it is not_verified.
 - The house name is "Gucci Guilty Absolu de Parfum Pour Femme" and the detail line says "Eau de Parfum". Concentration is recorded as Absolu (D-020); reviewer to confirm. "Coffee Amaretto Accord" is recorded as coffee (interpretation; amaretto is not added separately).
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#6a0f1c"
-  juice: "#8a1020"
-  cap: "cylinder"
-  cap_colour: "#0c0c0c"
+  glass: "#5a0f1c"
+  opaque: false
+  juice: "#6b0f1a"
+  cap: "block"
+  cap_colour: "#0b0b0b"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8c060"
+  label_colour: "#e8a080"
+  juice_bottom: "#b0152a"
+  glass_bottom: "#9a1426"
+  cap_finish: "gloss"
   source: "h"

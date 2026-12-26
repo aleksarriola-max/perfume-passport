@@ -72,13 +72,18 @@ review_notes:
 - The page prints the family as "floral woody gourmad" (typo for gourmand).
 - 'Draft: fewer than 4 verified notes (3).'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#f0c070"
-  juice: "#d89030"
-  cap: "cylinder"
-  cap_colour: "#d8b030"
+  glass: "#e8a020"
+  opaque: false
+  juice: "#e49a18"
+  cap: "tall-cylinder"
+  cap_colour: "#d9a82a"
+  accent: "#d9a82a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4eee0"
+  label_colour: "#f2e8d8"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

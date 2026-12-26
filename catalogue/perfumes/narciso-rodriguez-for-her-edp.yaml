@@ -52,11 +52,15 @@ review_notes:
 - Notes are the house's own list, in its order; unlayered because the house gives no layers. "Heart of musc" is recorded as musk with that display.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f2d2ca"
-  opaque: true
+  shoulders: "square"
+  glass: "#f4e4e0"
+  opaque: false
+  juice: "#f2cbc3"
   cap: "block"
-  cap_colour: "#f0cfc6"
+  cap_colour: "#f3cfc6"
   label: "printed"
   label_size: "small"
+  label_colour: "#4a3a38"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_for_her_edp"

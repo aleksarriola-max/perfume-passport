@@ -79,12 +79,16 @@ review_notes:
 - Launch year not on the page. No perfumer named on the page.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f0e4d8"
-  juice: "#e8801c"
+  shoulders: "chamfered"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#e3731a"
   cap: "block"
-  cap_colour: "#c8c8cc"
+  cap_colour: "#d6d6d2"
   label: "printed"
-  label_size: "large"
-  label_colour: "#e8d8c0"
+  label_size: "small"
+  label_colour: "#f5e6d0"
+  juice_bottom: "#f3cf98"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

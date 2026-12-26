@@ -90,13 +90,15 @@ review_notes:
 - Layers from the house's opens/heart/base text. Part of the Narciso collection.
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#f2f2f0"
-  juice: "#ee8f6e"
+  shoulders: "square"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#ec9468"
   cap: "block"
-  cap_colour: "#ee8a66"
-  accent: "#ee8a66"
+  cap_colour: "#ea9266"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#1a1a1a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_page"

@@ -97,13 +97,15 @@ review_notes:
 - Layers from the house's opens/heart/base text. Clove blossom is mapped to the existing 'clove' note and cotton flower to 'cotton'.
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#f2f2f0"
-  juice: "#e8b0e0"
+  shoulders: "square"
+  glass: "#f6eef3"
+  opaque: false
+  juice: "#e9b4dc"
   cap: "block"
-  cap_colour: "#e9d2ec"
-  accent: "#e9d2ec"
+  cap_colour: "#f1cfe6"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#1a1a1a"
+  cap_finish: "glass"
+  collar: "ring"
   source: "nr_page"

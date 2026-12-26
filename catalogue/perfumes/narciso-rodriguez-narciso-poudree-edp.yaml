@@ -74,13 +74,15 @@ review_notes:
 - Part of the Narciso collection.
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#f2f2f0"
-  juice: "#f0c9b8"
+  shoulders: "square"
+  glass: "#f6f0ec"
+  opaque: false
+  juice: "#f6cfb4"
   cap: "block"
-  cap_colour: "#efbfa6"
-  accent: "#efbfa6"
+  cap_colour: "#f2c0a0"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#1a1a1a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_page"

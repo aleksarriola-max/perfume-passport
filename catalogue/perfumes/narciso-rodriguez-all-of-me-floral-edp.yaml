@@ -88,14 +88,16 @@ review_notes:
 - Concentration and notes come from the house's own product page (narcisorodriguezparfums.com, English). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - Layers from the house's opens/heart/base text. House URL slug is 'florale'.
 bottle:
-  body: "tall"
-  shoulders: "chamfered"
-  glass: "#f8d0cc"
-  juice: "#f08a84"
-  cap: "block"
-  cap_colour: "#b87a68"
-  accent: "#b87a68"
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f6b8b0"
+  opaque: false
+  juice: "#f48a82"
+  cap: "sculpted"
+  cap_colour: "#b98c7c"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f08a84"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "nr_page"

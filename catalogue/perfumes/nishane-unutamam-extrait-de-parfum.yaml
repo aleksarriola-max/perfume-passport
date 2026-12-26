@@ -89,12 +89,16 @@ review_notes:
 - Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#1a1a1a"
+  shoulders: "square"
+  glass: "#161616"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#d9b96a"
+  cap_colour: "#d4a63a"
+  accent: "#d4a63a"
   label: "printed"
-  label_size: "small"
-  label_colour: "#e6c880"
+  label_size: "large"
+  label_colour: "#e6c47a"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "nishane_unutamam"

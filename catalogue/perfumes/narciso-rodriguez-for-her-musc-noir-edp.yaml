@@ -94,13 +94,17 @@ review_notes:
   and rose. Together they are one unlayered list (plum is described as the top note, the rest unlabelled).
 - Neither source read names the perfumers.
 bottle:
-  body: "tall"
-  shoulders: "square"
-  glass: "#f3f1f1"
-  juice: "#f3c7d2"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f7eef0"
+  opaque: false
+  juice: "#f4c6d2"
   cap: "block"
-  cap_colour: "#111111"
+  cap_colour: "#0b0b0b"
   label: "printed"
   label_size: "small"
-  label_colour: "#1a1a1a"
+  label_colour: "#3a2a2c"
+  juice_bottom: "#f8e3e8"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "h"

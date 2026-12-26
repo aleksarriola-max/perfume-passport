@@ -102,13 +102,17 @@ review_notes:
 - The house page's notes line is 'violet, rose, white musk, sandalwood' and its description also names iris, raspberry, grapefruit and vanilla; no layer labels, so one unlayered list.
 - The house product page spells the perfumer's name two ways (Schwieger / Schewiger); the anniversary page gives Schwieger.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#eef1f0"
-  juice: "#e8d27c"
+  glass: "#f0eee8"
+  opaque: false
+  juice: "#e4c868"
   cap: "block"
-  cap_colour: "#151515"
-  label: "printed"
+  cap_colour: "#141414"
+  accent: "#d8282a"
+  label: "band"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#161616"
+  cap_finish: "gloss"
+  collar: "none"
   source: "fm_lr"

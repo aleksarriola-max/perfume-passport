@@ -63,14 +63,18 @@ review_notes:
 - 'Draft: three key ingredients named (lavandin, orange blossom, patchouli). House labels an olfactive family of Fougere Woody Ambery.'
 - 'Draft: fewer than 4 verified notes (3).'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#0c0c10"
+  glass: "#0f6a3a"
   opaque: true
+  juice: "#0f6a3a"
   cap: "cylinder"
-  cap_colour: "#0c0c0c"
-  accent: "#1a7a50"
+  cap_colour: "#111111"
   label: "printed"
   label_size: "large"
-  label_colour: "#1a8a58"
+  label_colour: "#2a2a2a"
+  juice_bottom: "#111111"
+  glass_bottom: "#111111"
+  cap_finish: "gloss"
+  collar: "none"
   source: "h"

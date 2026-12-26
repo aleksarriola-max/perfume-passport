@@ -94,13 +94,17 @@ review_notes:
 - The house page showed the 125 ml size as sold out or unavailable when read; the product page itself is current.
 - Launch year and perfumer are not on the house page and were not verified.
 bottle:
-  body: "flask"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#141414"
+  glass: "#171717"
   opaque: true
-  cap: "tall-cylinder"
-  cap_colour: "#c4c7ca"
+  cap: "block"
+  cap_colour: "#c9c9cd"
+  accent: "#c9c9cd"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#c8c8c8"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "h"

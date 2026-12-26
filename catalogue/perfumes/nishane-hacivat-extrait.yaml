@@ -83,10 +83,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#ece4d6"
+  glass: "#e6dccb"
   opaque: true
-  cap: "sculpted"
-  cap_colour: "#c9a043"
+  cap: "block"
+  cap_colour: "#d4a63a"
+  accent: "#d4a63a"
   label: "printed"
   label_size: "large"
+  label_colour: "#6c7378"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "nishane_hacivat"

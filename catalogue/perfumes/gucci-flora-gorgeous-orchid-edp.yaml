@@ -87,13 +87,17 @@ review_notes:
   East (on sale from 1 August, 2024). Perfumer not verified: only Grazia credits Marie
   Salamagne (the house gives none).'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#f2d818"
+  glass: "#f2e11c"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#d8b030"
+  juice: "#f2e11c"
+  cap: "tall-cylinder"
+  cap_colour: "#d9a21b"
+  accent: "#2f6b3a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4eee0"
+  label_colour: "#f4e6d2"
+  cap_finish: "metal"
+  label_shape: "arch"
   source: "h"

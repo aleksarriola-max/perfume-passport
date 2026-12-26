@@ -73,14 +73,16 @@ review_notes:
 - Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
 - Headline line names violet, cashmeran, heliotrope and sandalwood; the description adds musk. No labelled layers.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#e8ecea"
-  juice: "#ebdc78"
-  cap: "block"
-  cap_colour: "#151515"
-  accent: "#c9ccce"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#ecd96a"
+  cap: "cylinder"
+  cap_colour: "#0d0d0d"
   label: "plate"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#161616"
+  cap_finish: "gloss"
+  label_shape: "rect"
   source: "malle_dans_tes_bras"

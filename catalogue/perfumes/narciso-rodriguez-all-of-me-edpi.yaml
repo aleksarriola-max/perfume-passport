@@ -94,14 +94,16 @@ review_notes:
 - Concentration and notes come from the house's own product page (narcisorodriguezparfums.com, English). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - The text gives an opening and a heart, but the base and vanilla placement is loose, so notes are one unlayered list.
 bottle:
-  body: "tall"
-  shoulders: "chamfered"
-  glass: "#f6c8c0"
-  juice: "#e8766a"
-  cap: "block"
-  cap_colour: "#b8896e"
-  accent: "#b8896e"
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f3a8a0"
+  opaque: false
+  juice: "#f08880"
+  cap: "sculpted"
+  cap_colour: "#b98a78"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f6c8c0"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "nr_page"

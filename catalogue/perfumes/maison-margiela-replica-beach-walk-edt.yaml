@@ -99,14 +99,18 @@ review_notes:
 - 'The US page shows a "Preorder" label next to Add to Bag; the product page itself is current.'
 - 'Launch year and perfumer not verified: Now Smell This (May 2012) gives a June 2012 launch and credits Jacques Cavallier and Marie Salamagne for the trio; no second source within the lookup budget.'
 bottle:
-  body: "rectangle"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#eef1f0"
-  juice: "#f0cf98"
+  glass: "#eef2f2"
+  opaque: false
+  juice: "#f0d49c"
   cap: "cylinder"
-  cap_colour: "#d9dcdc"
-  accent: "#b8bcbe"
+  cap_colour: "#f0f0ee"
+  accent: "#b8bab8"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ea"
+  label_colour: "#f4f4f0"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "mm_beach_walk"

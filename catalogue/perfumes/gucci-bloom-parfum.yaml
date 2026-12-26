@@ -94,12 +94,17 @@ review_notes:
 - House labels an olfactive family of Ambery floral.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#111111"
+  shoulders: "rounded"
+  glass: "#141414"
   opaque: true
+  juice: "#141414"
   cap: "cylinder"
-  cap_colour: "#111111"
+  cap_colour: "#1a1a1a"
+  accent: "#d4a82c"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9a84a"
+  label_colour: "#151515"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

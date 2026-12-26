@@ -105,13 +105,17 @@ review_notes:
 - Launch year 2021 from Now Smell This (17 Aug 2021) and Tatler Asia (1 Sep 2021), both calling it new; neither
   states a launch date, so check.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#eef1f0"
-  juice: "#e6dc9c"
+  glass: "#f0eee8"
+  opaque: false
+  juice: "#efe4b8"
   cap: "block"
-  cap_colour: "#151515"
-  label: "printed"
+  cap_colour: "#141414"
+  accent: "#d8282a"
+  label: "band"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#161616"
+  cap_finish: "gloss"
+  collar: "none"
   source: "h"

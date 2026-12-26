@@ -77,14 +77,18 @@ review_notes:
 - 'Launch year and perfumer not verified: the house page gives neither, Dazed (15 Jan 2019) only says the new Pour Femme was on sale then, and no source read names perfumers. The original Gucci Guilty is 2010 (Now Smell This, Dec 2019 Love Edition post), but whether this eau de parfum is the same composition was not checked, so no year is shown.'
 - 'New vocabulary: mandora.'
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f4e0d8"
-  juice: "#f0c4b4"
+  body: "square"
+  shoulders: "square"
+  glass: "#f2d2c2"
+  opaque: false
+  juice: "#efc4b0"
   cap: "cylinder"
-  cap_colour: "#c8a878"
-  accent: "#c8a878"
+  cap_colour: "#c9a566"
+  accent: "#c9a566"
   label: "printed"
   label_size: "large"
-  label_colour: "#f0d8c8"
+  label_colour: "#d0b080"
+  glass_bottom: "#c8a56e"
+  cap_finish: "metal"
+  collar: "none"
   source: "gucci_guilty_pf"

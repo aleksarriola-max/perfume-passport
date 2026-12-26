@@ -100,14 +100,17 @@ review_notes:
 - Concentration, notes and perfumer come from the house's US product page (gucci.com). Launch year is not stated on the page and no press was searched, so it is not_verified.
 - House labels an olfactive family of Citrus Aromatic. Perfumer from the house page.
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#8fae3c"
-  juice: "#5f8a1e"
+  glass: "#7e9c2c"
+  opaque: false
+  juice: "#7e9c2c"
   cap: "cylinder"
-  cap_colour: "#d4af50"
-  accent: "#d4af50"
+  cap_colour: "#d8a940"
+  accent: "#d8a940"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b960"
+  label_colour: "#dcb040"
+  cap_finish: "metal"
+  collar: "wide"
   source: "h"

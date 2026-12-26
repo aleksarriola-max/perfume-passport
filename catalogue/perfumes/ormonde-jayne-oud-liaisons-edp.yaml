@@ -102,11 +102,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "chamfered"
-  glass: "#2a6a68"
+  glass: "#2f5a5a"
   opaque: true
+  juice: "#2f5a5a"
   cap: "block"
-  cap_colour: "#c8c8cc"
+  cap_colour: "#d6d6d2"
   label: "printed"
-  label_size: "large"
-  label_colour: "#e0e0d0"
+  label_size: "small"
+  label_colour: "#d8e4e0"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

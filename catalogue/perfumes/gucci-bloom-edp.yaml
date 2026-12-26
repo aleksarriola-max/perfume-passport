@@ -95,11 +95,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f0c4b8"
+  glass: "#f0b5a0"
   opaque: true
+  juice: "#f0b5a0"
   cap: "cylinder"
-  cap_colour: "#f0c8bc"
+  cap_colour: "#f0b5a0"
+  accent: "#111111"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4eee0"
+  label_colour: "#f3ead8"
+  cap_finish: "matte"
+  label_shape: "rect"
   source: "gucci_bloom"

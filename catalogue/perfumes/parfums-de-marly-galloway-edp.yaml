@@ -96,11 +96,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#f4f4f2"
+  glass: "#f1f1ef"
   opaque: true
   cap: "block"
-  cap_colour: "#c4c7ca"
+  cap_colour: "#c9c9cd"
+  accent: "#c9c9cd"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9d9d6"
+  label_colour: "#c8c8c8"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "pdm"

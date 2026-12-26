@@ -96,13 +96,17 @@ review_notes:
 - 'Launch year disputed: Bois de Jasmin gives 2000; CaFleureBon''s title gives 2002 and its text says the name created buzz in 2001. 2000 shown as the likelier year.'
 - 'Refresh 2026-12-13: source moved to the current US product page (same product id, new path). It confirms Eau de Parfum and Maurice Roucel, names bergamot, mandarin, vanilla, sandalwood and white musk in its description, and keeps the labelled three-note pyramid (top vanilla, middle cinnamon, base musk). All six notes stay verified; no claim changed.'
 bottle:
-  body: rectangle
-  shoulders: square
-  glass: "#f4f2ee"
-  juice: "#d9a21c"
-  cap: cylinder
-  cap_colour: "#1a1a1a"
-  label: plate
-  label_size: large
-  label_colour: "#e8412c"
-  source: malle_musc_ravageur
+  body: "square"
+  shoulders: "square"
+  glass: "#f0eee8"
+  opaque: false
+  juice: "#dea830"
+  cap: "block"
+  cap_colour: "#141414"
+  accent: "#d8282a"
+  label: "band"
+  label_size: "large"
+  label_colour: "#161616"
+  cap_finish: "gloss"
+  collar: "none"
+  source: "malle_musc_ravageur"

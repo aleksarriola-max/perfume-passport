@@ -111,14 +111,17 @@ review_notes:
 - 'House labels an olfactive family of Fruity Chypre. The page also lists "Rose" among main ingredients but not in the layered notes, so rose is not added (excluded: rose).'
 - The page spells the perfumer 'Nadége Le Garlatezec'; written here as Nadège Le Garlantezec (spelling corrected, same person as named on the page). 'Pamarose' read as pomarose.
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#7a1020"
+  glass: "#8a1020"
   opaque: true
-  cap: "flat"
-  cap_colour: "#d4af50"
-  accent: "#d4af50"
+  juice: "#8a1020"
+  cap: "cylinder"
+  cap_colour: "#d8a940"
+  accent: "#d8a940"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b960"
+  label_colour: "#dcb040"
+  cap_finish: "metal"
+  collar: "wide"
   source: "h"

@@ -72,13 +72,15 @@ review_notes:
 - The house presents it as a musk base for layering under other For Her scents.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f8f8f8"
+  shoulders: "rounded"
+  glass: "#f6f6f6"
   opaque: true
+  juice: "#f6f6f6"
   cap: "block"
-  cap_colour: "#1a1a1a"
-  accent: "#1a1a1a"
+  cap_colour: "#0b0b0b"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f8f8f8"
+  label_size: "small"
+  label_colour: "#555555"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_page"

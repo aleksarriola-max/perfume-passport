@@ -72,13 +72,15 @@ review_notes:
 - This is the original For Her. Launch year not verified in this batch.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f2f4f6"
-  juice: "#16161a"
+  shoulders: "rounded"
+  glass: "#f2f2f2"
+  opaque: false
+  juice: "#0d0d0d"
   cap: "block"
-  cap_colour: "#1a1a1a"
-  accent: "#1a1a1a"
+  cap_colour: "#0a0a0a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#16161a"
+  label_size: "small"
+  label_colour: "#e8e0dc"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_page"

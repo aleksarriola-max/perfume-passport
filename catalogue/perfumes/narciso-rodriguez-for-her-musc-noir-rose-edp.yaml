@@ -89,13 +89,16 @@ review_notes:
 - Opening and base are described but the heart is not labelled, so notes are unlayered.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f0c8c8"
-  juice: "#e8847e"
+  shoulders: "rounded"
+  glass: "#f0b8bc"
+  opaque: false
+  juice: "#e8838e"
   cap: "block"
-  cap_colour: "#1a1a1a"
-  accent: "#1a1a1a"
+  cap_colour: "#0b0b0b"
   label: "printed"
-  label_size: "large"
-  label_colour: "#e8847e"
+  label_size: "small"
+  label_colour: "#3a2a2c"
+  juice_bottom: "#f0c0c4"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_page"

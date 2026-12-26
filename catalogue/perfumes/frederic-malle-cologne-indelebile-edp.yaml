@@ -94,13 +94,17 @@ review_notes:
 - 'Launch year 2015 rests on press announcements (Now Smell This 17 Feb 2015: debut April 2015; Kafkaesque blog
   15 May 2015: latest Malle release). Perfumer Dominique Ropion is on the house page and in both articles.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#eef1f0"
-  juice: "#ece3a4"
+  glass: "#f0eee8"
+  opaque: false
+  juice: "#e4d890"
   cap: "block"
-  cap_colour: "#151515"
-  label: "printed"
+  cap_colour: "#141414"
+  accent: "#d8282a"
+  label: "band"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#161616"
+  cap_finish: "gloss"
+  collar: "none"
   source: "h"

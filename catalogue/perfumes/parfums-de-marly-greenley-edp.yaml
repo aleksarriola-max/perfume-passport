@@ -92,12 +92,18 @@ review_notes:
 - 'Launch year not verified: Now Smell This (28 Sep 2020) reports it as launched, Perfumer & Flavorist reports the launch on 30 Mar 2021. Neither states a year outright, and the two dates differ (perhaps a later US or trade announcement), so no year is shown. 2020 is the likelier value.'
 - 'Perfumer not verified: neither the house page nor either press source names one.'
 bottle:
-  body: "flask"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#2aa86a"
-  juice: "#1c9458"
-  cap: "tall-cylinder"
-  cap_colour: "#c4c7ca"
+  glass: "#bfe8d4"
+  opaque: false
+  juice: "#1fa066"
+  cap: "block"
+  cap_colour: "#c9c9cd"
+  accent: "#c9c9cd"
   label: "printed"
   label_size: "small"
+  label_colour: "#bfe8d4"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "pdm_greenley"

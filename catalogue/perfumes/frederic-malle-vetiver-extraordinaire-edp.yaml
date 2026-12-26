@@ -90,13 +90,17 @@ review_notes:
 - The house lists five notes with no layer labels. The two press pieces list a longer pyramid (bergamot, pink pepper, nutmeg, myrrh and others); only the house notes are recorded.
 - The house page lists several possible stock statuses without showing which one applies; the Add to Bag button is present.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#eef1f0"
-  juice: "#e6d078"
+  glass: "#f0eee8"
+  opaque: false
+  juice: "#e4cc70"
   cap: "block"
-  cap_colour: "#151515"
-  label: "printed"
+  cap_colour: "#141414"
+  accent: "#d8282a"
+  label: "band"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#161616"
+  cap_finish: "gloss"
+  collar: "none"
   source: "fm_ve"

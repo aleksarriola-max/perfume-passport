@@ -95,14 +95,17 @@ review_notes:
 - Concentration, notes and perfumer come from the house's US product page (gucci.com). Launch year is not stated on the page and no press was searched, so it is not_verified.
 - House labels an olfactive family of Floral Citrus Woody. The base also lists a "Cereal Accord", which names no material, so it is not added.
 bottle:
-  body: "square"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#e0a040"
-  juice: "#d08a20"
-  cap: "block"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  glass: "#d9820f"
+  opaque: false
+  juice: "#d9820f"
+  cap: "cylinder"
+  cap_colour: "#d8a940"
+  accent: "#d8a940"
   label: "printed"
   label_size: "large"
-  label_colour: "#f0d890"
+  label_colour: "#f0c070"
+  cap_finish: "metal"
+  collar: "wide"
   source: "h"

@@ -91,14 +91,17 @@ review_notes:
   and perfumer are not on the product page: not_verified.'
 - '''Mineral amber'' is mapped to amber with the house wording kept as display.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#f4e0cc"
-  juice: "#e8a030"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#d86a18"
   cap: "block"
-  cap_colour: "#c8ccd0"
-  accent: "#a8acb4"
+  cap_colour: "#d6d6d2"
   label: "printed"
   label_size: "small"
-  label_colour: "#f4e8d8"
+  label_colour: "#f5e6d0"
+  juice_bottom: "#f4d3a0"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

@@ -81,12 +81,13 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#1c1c1e"
+  glass: "#1a1a1c"
   opaque: true
   cap: "sphere"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
-  label: "plate"
+  cap_colour: "#d4b05a"
+  accent: "#1a1a1c"
+  label: "none"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#1a1a1c"
+  cap_finish: "metal"
   source: "pdm_athalia"

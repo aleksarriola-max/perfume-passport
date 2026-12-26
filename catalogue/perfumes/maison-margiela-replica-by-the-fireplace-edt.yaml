@@ -114,15 +114,18 @@ review_notes:
 - 'Launch year 2015: NST (July 2015) announces an October launch; Hypebeast (Nov 2015) gives store dates. Perfumer
   not verified: neither the house nor either press source names one.'
 bottle:
-  body: "rectangle"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#eef1f0"
+  glass: "#eef2f2"
   opaque: false
-  juice: "#c8761e"
+  juice: "#d88a28"
   cap: "cylinder"
-  cap_colour: "#d9dcdc"
-  accent: "#b8bcbe"
+  cap_colour: "#f0f0ee"
+  accent: "#b8bab8"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ea"
+  label_colour: "#f4f4f0"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "mm_fireplace"

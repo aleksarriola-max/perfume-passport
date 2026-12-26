@@ -97,14 +97,18 @@ review_notes:
 - Layers are the house's own Top / Middle / Base specification. Launch year and perfumer are not on the house page
   and were not verified.
 bottle:
-  body: "rectangle"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f4e6ea"
-  juice: "#e8a8b4"
+  glass: "#eef2f2"
+  opaque: false
+  juice: "#f0b4c4"
   cap: "cylinder"
-  cap_colour: "#f0efec"
-  accent: "#b8bcc2"
+  cap_colour: "#f0f0ee"
+  accent: "#b8bab8"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ea"
+  label_colour: "#f4f4f0"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

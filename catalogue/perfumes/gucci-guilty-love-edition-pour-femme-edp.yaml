@@ -60,14 +60,17 @@ review_notes:
 - 'Draft: only lilac accord and patchouli oil name a material; "Musky Ambery Accord" is generic and not added. Limited edition, listed on the house site on the check date.'
 - 'Draft: fewer than 4 verified notes (2).'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#8a6a82"
+  glass: "#9a7488"
   opaque: true
+  juice: "#9a7488"
   cap: "cylinder"
-  cap_colour: "#7a5a74"
-  accent: "#c8c8cc"
+  cap_colour: "#a58090"
+  accent: "#c8cacc"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8d8e0"
+  label_colour: "#d8c6d0"
+  cap_finish: "matte"
+  collar: "ring"
   source: "h"

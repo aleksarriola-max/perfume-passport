@@ -127,12 +127,15 @@ review_notes:
 - 'Left out as generic accords or not matched to a catalogue note: Air note.'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#eef0e6"
-  juice: "#e6e2b8"
+  shoulders: "chamfered"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#efe8c0"
   cap: "block"
-  cap_colour: "#c8c8cc"
+  cap_colour: "#d6d6d2"
   label: "printed"
-  label_size: "large"
-  label_colour: "#b8a888"
+  label_size: "small"
+  label_colour: "#b8a070"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

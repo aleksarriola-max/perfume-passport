@@ -72,13 +72,18 @@ review_notes:
 - 'The fetch tool served a stored copy of the page dated 2026-10-23; the house''s For Him collection page lists this Eau de Parfum and a separate Parfum.'
 - Launch year and perfumer not verified; no press was searched within the lookup budget.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#1f2f7a"
-  opaque: true
+  body: "square"
+  shoulders: "rounded"
+  glass: "#2a6fc0"
+  opaque: false
+  juice: "#0b1a5c"
   cap: "block"
-  cap_colour: "#1a2150"
-  accent: "#3a3f55"
+  cap_colour: "#1a2370"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#e9ecf5"
+  juice_bottom: "#1f4fb0"
+  glass_bottom: "#2a6fc0"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_bleu_noir_edp"

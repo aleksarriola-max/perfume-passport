@@ -95,14 +95,18 @@ review_notes:
 - 'Layers are from the page''s Specifications section. The page''s prose paragraph differs (it mentions cedar and omits some of these), so the structured list was used.'
 - Launch year and perfumer are not on the house page and were not verified.
 bottle:
-  body: "cylinder"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f0f2ea"
-  juice: "#dce5a4"
+  glass: "#eef2f2"
+  opaque: false
+  juice: "#dde29a"
   cap: "cylinder"
-  cap_colour: "#ebe9e2"
-  accent: "#b8bcc2"
+  cap_colour: "#f0f0ee"
+  accent: "#b8bab8"
   label: "plate"
   label_size: "large"
-  label_colour: "#f0efea"
+  label_colour: "#f4f4f0"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

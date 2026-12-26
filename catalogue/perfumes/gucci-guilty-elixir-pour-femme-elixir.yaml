@@ -78,14 +78,15 @@ review_notes:
 - Concentration, notes and perfumer come from the house's US product page (gucci.com). Launch year is not stated on the page and no press was searched, so it is not_verified.
 - The house name is "Gucci Guilty Elixir de Parfum Pour Femme" and the detail line says "Eau de Parfum". Concentration is recorded as Elixir (D-020); reviewer to confirm. Notes are the three key ingredients plus mandora, rose and violet accord from the description; no layers.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#b030c0"
-  juice: "#9a20b0"
+  glass: "#8a1f8f"
+  opaque: false
+  juice: "#9b2a9f"
   cap: "cylinder"
   cap_colour: "#c8c8cc"
-  accent: "#c8c8cc"
   label: "printed"
   label_size: "large"
-  label_colour: "#f0d8f4"
+  label_colour: "#e6b3e8"
+  cap_finish: "metal"
   source: "h"

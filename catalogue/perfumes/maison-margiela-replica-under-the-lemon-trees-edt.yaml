@@ -107,14 +107,18 @@ review_notes:
 - 'Perfumer not verified: Perfumer & Flavorist credits Violaine Collas (Mane), a single source.'
 - 'New vocabulary: kalamansi (the kalamansi lime, a citrus distinct from lime, so kept separate) and mate.'
 bottle:
-  body: "cylinder"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#eef1ea"
-  juice: "#e2e6a0"
+  glass: "#eef2f2"
+  opaque: false
+  juice: "#dce4a8"
   cap: "cylinder"
-  cap_colour: "#e8e8e4"
-  accent: "#b8bcc0"
+  cap_colour: "#f0f0ee"
+  accent: "#b8bab8"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ea"
+  label_colour: "#f4f4f0"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "mm_lemon_trees"

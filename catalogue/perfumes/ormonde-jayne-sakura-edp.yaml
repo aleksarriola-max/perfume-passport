@@ -130,12 +130,16 @@ review_notes:
 - 'Left out as generic accords or not matched to a catalogue note: GREEN NOTES.'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f0dcd8"
-  juice: "#e8667a"
+  shoulders: "chamfered"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#e0566a"
   cap: "block"
-  cap_colour: "#c8c8cc"
+  cap_colour: "#d6d6d2"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f0e0d8"
+  label_size: "small"
+  label_colour: "#f5e6d0"
+  juice_bottom: "#f2b03a"
+  cap_finish: "glass"
+  collar: "ring"
   source: "h"

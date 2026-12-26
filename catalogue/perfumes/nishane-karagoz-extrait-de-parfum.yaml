@@ -85,12 +85,16 @@ review_notes:
 - The house top note "aromatic bouquet" (bouquet garni in the description tab) names no single material and is not recorded. Perfumer and launch year are not on the house page and were not verified.
 bottle:
   body: "square"
-  shoulders: "rounded"
+  shoulders: "square"
   glass: "#1c1c1c"
   opaque: true
-  cap: "sculpted"
-  cap_colour: "#c9a14a"
+  cap: "block"
+  cap_colour: "#d4a63a"
+  accent: "#d4a63a"
   label: "printed"
   label_size: "large"
-  label_colour: "#b4b8bc"
+  label_colour: "#c8c8c8"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "h"

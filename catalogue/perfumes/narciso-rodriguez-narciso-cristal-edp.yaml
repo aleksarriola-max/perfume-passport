@@ -86,13 +86,16 @@ review_notes:
 - Top, heart and drydown are mentioned, but not every note is clearly placed, so notes are unlayered.
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#f2f2f0"
-  juice: "#f1a9a8"
+  shoulders: "square"
+  glass: "#f7e6e6"
+  opaque: false
+  juice: "#f4b2ae"
   cap: "block"
-  cap_colour: "#f4c4c0"
-  accent: "#f4c4c0"
+  cap_colour: "#f4c4bc"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#1a1a1a"
+  glass_bottom: "#f2b8b8"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nr_page"

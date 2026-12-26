@@ -92,12 +92,17 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#a81818"
-  opaque: true
-  cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  glass: "#b8283a"
+  opaque: false
+  juice: "#9a1020"
+  cap: "block"
+  cap_colour: "#d4a63a"
+  accent: "#d4a63a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d8d9de"
+  label_colour: "#d8d8dc"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "nishane_tuberoza"

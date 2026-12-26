@@ -65,14 +65,17 @@ review_notes:
 - Concentration, perfumer and notes come from the house's own US product page (fredericmalle.com), read 2026-12-22 with the description expanded. The page states no launch year, so it is not verified.
 - 'DRAFT: only three materials are named (sandalwood, vanilla, cinnamon). The page labels a pyramid with a ''spicy accord'' top note, sandalwood heart and vanilla base; a ''spicy accord'' names no material and the pyramid has fewer than four notes (D-011), so one unlayered list.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#e8ecea"
-  juice: "#ecd88a"
+  glass: "#f0eee8"
+  opaque: false
+  juice: "#d8bc50"
   cap: "block"
-  cap_colour: "#151515"
-  accent: "#c9ccce"
-  label: "plate"
+  cap_colour: "#141414"
+  accent: "#d8282a"
+  label: "band"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#161616"
+  cap_finish: "gloss"
+  collar: "none"
   source: "malle_northern_love"
