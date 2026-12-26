@@ -85,14 +85,21 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: 17/17 Stone Label.'
 bottle:
-  body: "faceted"
-  shoulders: "chamfered"
-  glass: "#eceae0"
-  juice: "#e0b410"
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f6f4ee"
+  opaque: false
+  juice: "#e6c93c"
   cap: "sculpted"
-  cap_colour: "#d4aa58"
-  accent: "#c9a24a"
+  cap_colour: "#dcb958"
+  accent: "#dcb958"
   label: "plate"
   label_size: "small"
-  label_colour: "#a8a8a4"
+  label_colour: "#e8e6e0"
+  juice_bottom: "#f1e6a6"
+  glass_bottom: "#ecebea"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "xer_page"

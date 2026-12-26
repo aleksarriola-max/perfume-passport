@@ -101,14 +101,19 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: UAE exclusive.'
 bottle:
-  body: "faceted"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#2f7d4a"
-  juice: "#1f5a33"
+  glass: "#2d803f"
+  opaque: true
   cap: "sculpted"
-  cap_colour: "#d8b862"
-  accent: "#c9a64a"
+  cap_colour: "#dcb958"
+  accent: "#dcb958"
   label: "plate"
   label_size: "small"
-  label_colour: "#e2c27c"
+  label_colour: "#e0bc62"
+  glass_bottom: "#1f6431"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "xer_page"

@@ -81,14 +81,19 @@ review_notes:
 - 'Xerjoff collection on the page: Casamorati.'
 - 'Generic or non-material wordings in the house list were left out of the notes: Wild Berries.'
 bottle:
-  body: "tall"
-  shoulders: "chamfered"
-  glass: "#d9309c"
-  juice: "#c8208a"
+  body: "sculpted"
+  shoulders: "square"
+  glass: "#d0198f"
+  opaque: true
   cap: "sculpted"
-  cap_colour: "#d4b060"
-  accent: "#d4b060"
+  cap_colour: "#dcc27a"
+  accent: "#8da36a"
   label: "plate"
-  label_size: "small"
-  label_colour: "#e8a050"
+  label_size: "large"
+  label_colour: "#e8e4e0"
+  glass_bottom: "#e04ab0"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "arch"
+  texture: "smooth"
   source: "xer_page"

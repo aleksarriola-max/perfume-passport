@@ -99,14 +99,20 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: Harrods exclusive.'
 bottle:
-  body: "sculpted"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f1e6c8"
-  juice: "#d9a43a"
+  glass: "#f1ece0"
+  opaque: false
+  juice: "#dca94a"
   cap: "sculpted"
-  cap_colour: "#d9b85c"
-  accent: "#d9b85c"
+  cap_colour: "#d9b455"
+  accent: "#d9b455"
   label: "plate"
   label_size: "small"
-  label_colour: "#b32a2a"
+  label_colour: "#c4262c"
+  juice_bottom: "#c98f32"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "crackle"
   source: "xer_page"

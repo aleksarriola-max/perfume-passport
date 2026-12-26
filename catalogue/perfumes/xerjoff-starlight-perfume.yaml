@@ -77,14 +77,19 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: Spotlight.'
 bottle:
-  body: "faceted"
-  shoulders: "chamfered"
-  glass: "#f0e4b8"
-  juice: "#d8a82c"
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f6f0e0"
+  opaque: false
+  juice: "#e2b13a"
   cap: "sculpted"
-  cap_colour: "#d4aa58"
-  accent: "#c9a24a"
+  cap_colour: "#dcb958"
+  accent: "#dcb958"
   label: "plate"
-  label_size: "large"
-  label_colour: "#d8b868"
+  label_size: "small"
+  label_colour: "#d9b455"
+  juice_bottom: "#b8742a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

@@ -50,14 +50,20 @@ review_notes:
 - 'The house page says the notes are kept secret, so none are recorded. Editorial values rest only on the house''s ''vibrant'' description and are weak.'
 - Launch year and perfumer are not on the house page and were not verified.
 bottle:
-  body: "faceted"
-  shoulders: "chamfered"
-  glass: "#c8d4f0"
-  juice: "#2a46a8"
-  cap: "faceted"
-  cap_colour: "#d4b060"
-  accent: "#c9a24a"
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#eef0f8"
+  opaque: false
+  juice: "#1f35b5"
+  cap: "sculpted"
+  cap_colour: "#dcb958"
+  accent: "#dcb958"
   label: "plate"
   label_size: "small"
-  label_colour: "#d8b878"
+  label_colour: "#e0bc62"
+  juice_bottom: "#c9d0ee"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "h"

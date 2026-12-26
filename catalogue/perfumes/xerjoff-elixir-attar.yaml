@@ -94,14 +94,21 @@ review_notes:
   & oil" (recorded as Attar). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: K Collection.'
 bottle:
-  body: "sculpted"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f0ead2"
-  juice: "#d9a63c"
+  glass: "#f4f2ea"
+  opaque: false
+  juice: "#e2b72e"
   cap: "sculpted"
-  cap_colour: "#6a5a4a"
-  accent: "#b9a58a"
+  cap_colour: "#6f5d47"
+  accent: "#d4b04c"
   label: "plate"
   label_size: "small"
-  label_colour: "#d6b46a"
+  label_colour: "#d9bf78"
+  juice_bottom: "#f2eee0"
+  glass_bottom: "#eef0f1"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "xer_page"

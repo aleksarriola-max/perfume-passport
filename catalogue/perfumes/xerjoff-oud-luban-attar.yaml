@@ -91,14 +91,20 @@ review_notes:
   & oil" (recorded as Attar). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: XJ Oud.'
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#e9eadf"
-  juice: "#e8cf7a"
+  glass: "#f1eee6"
+  opaque: false
+  juice: "#e6cf86"
   cap: "sculpted"
-  cap_colour: "#d9b660"
-  accent: "#c9a24a"
+  cap_colour: "#dcc27a"
+  accent: "#dcc27a"
   label: "printed"
   label_size: "small"
-  label_colour: "#c9a24a"
+  label_colour: "#f0b860"
+  glass_bottom: "#dfe3e6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "xer_page"

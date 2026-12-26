@@ -89,14 +89,21 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: Blends.'
 bottle:
-  body: "sculpted"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f2dcd4"
-  juice: "#d9a79a"
+  glass: "#e8cfc8"
+  opaque: false
+  juice: "#e2c9b8"
   cap: "sculpted"
-  cap_colour: "#d9b85c"
-  accent: "#d9b85c"
+  cap_colour: "#dcc27a"
+  accent: "#dcc27a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d4b25a"
+  label_colour: "#dcc27a"
+  juice_bottom: "#a8807a"
+  glass_bottom: "#a8807a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "xer_page"

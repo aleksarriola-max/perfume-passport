@@ -94,14 +94,19 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: Sketchbook.'
 bottle:
-  body: "faceted"
-  shoulders: "chamfered"
-  glass: "#efe2cf"
-  juice: "#8a4a1c"
-  cap: "sculpted"
-  cap_colour: "#241c18"
-  accent: "#c9a24a"
+  body: "oval"
+  shoulders: "rounded"
+  glass: "#f1f0ee"
+  opaque: false
+  juice: "#b24a14"
+  cap: "cylinder"
+  cap_colour: "#111111"
+  accent: "#111111"
   label: "plate"
-  label_size: "large"
-  label_colour: "#b89a68"
+  label_size: "small"
+  label_colour: "#d9c9a0"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "xer_page"

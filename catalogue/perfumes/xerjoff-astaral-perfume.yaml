@@ -101,14 +101,20 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Generic or non-material wordings in the house list were left out of the notes: Shamama Accord.'
 bottle:
-  body: "faceted"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#b8852a"
-  juice: "#d8a020"
+  glass: "#7a6a58"
+  opaque: false
+  juice: "#e8b618"
   cap: "sculpted"
-  cap_colour: "#6a5a3a"
-  accent: "#8a7a50"
+  cap_colour: "#5e4f35"
+  accent: "#8a8078"
   label: "plate"
   label_size: "small"
-  label_colour: "#4a4030"
+  label_colour: "#4a4640"
+  juice_bottom: "#7a6a58"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "xer_page"

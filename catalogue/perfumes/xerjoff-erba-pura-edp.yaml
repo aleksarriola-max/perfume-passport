@@ -81,14 +81,18 @@ review_notes:
 - 'Reviewer check: the house page is live, but both sizes were marked sold out when fetched (stored copy of 2026-12-15). The page itself is current, so D-019 is met.'
 - Launch year and perfumer not verified; no press was searched within the lookup budget.
 bottle:
-  body: "faceted"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#3fa3b8"
+  glass: "#3f9db4"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d6b85e"
-  accent: "#c9a24a"
+  cap_colour: "#e0bc62"
+  accent: "#e0bc62"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9bf72"
+  label_colour: "#e3c577"
+  glass_bottom: "#2f8399"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xerjoff_erba_pura"

@@ -63,14 +63,19 @@ review_notes:
 - 'Generic or non-material wordings in the house list were left out of the notes: White Flowers.'
 - 'House pyramid as printed: Top: White Flowers; Heart: Iris Butter; Base: White Musk.'
 bottle:
-  body: "faceted"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#c8c8cc"
+  glass: "#d6d8dc"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d8b870"
-  accent: "#d8b870"
+  cap_colour: "#d9b455"
+  accent: "#d9b455"
   label: "plate"
-  label_size: "large"
-  label_colour: "#d4b060"
+  label_size: "small"
+  label_colour: "#d9b455"
+  glass_bottom: "#b9bcc2"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "crackle"
   source: "xer_page"

@@ -100,14 +100,20 @@ review_notes:
 - 'Xerjoff collection on the page: 17/17 Stone Label.'
 - 'Generic or non-material wordings in the house list were left out of the notes: Red Fruits.'
 bottle:
-  body: "sculpted"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f6d6dc"
-  juice: "#f0c4cc"
+  glass: "#f6e0e2"
+  opaque: false
+  juice: "#f0c2c8"
   cap: "sculpted"
-  cap_colour: "#d8b25a"
-  accent: "#d8b25a"
+  cap_colour: "#d9b455"
+  accent: "#d9b455"
   label: "plate"
   label_size: "small"
-  label_colour: "#ece4e0"
+  label_colour: "#e9e6e0"
+  juice_bottom: "#f5d6d9"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "xer_page"

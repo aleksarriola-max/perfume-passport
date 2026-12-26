@@ -113,14 +113,19 @@ review_notes:
 - 'Xerjoff collection on the page: Casamorati.'
 - 'Generic or non-material wordings in the house list were left out of the notes: Green Notes.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#e0502a"
-  juice: "#e8a020"
-  cap: "sculpted"
-  cap_colour: "#d4b060"
-  accent: "#d4b060"
+  glass: "#f6e6dc"
+  opaque: false
+  juice: "#d62a22"
+  cap: "block"
+  cap_colour: "#d9b455"
+  accent: "#d9b455"
   label: "plate"
-  label_size: "small"
-  label_colour: "#e8708a"
+  label_size: "large"
+  label_colour: "#e8574c"
+  juice_bottom: "#f2b625"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "arch"
   source: "xer_page"

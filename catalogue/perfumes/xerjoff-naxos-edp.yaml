@@ -100,13 +100,17 @@ review_notes:
 bottle:
   body: "oval"
   shoulders: "rounded"
-  glass: "#eef1e6"
-  opaque: false
-  juice: "#eee6b0"
+  glass: "#ecdf9c"
+  opaque: true
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#dcc27a"
+  accent: "#dcc27a"
   label: "plate"
   label_size: "small"
-  label_colour: "#c9a24a"
+  label_colour: "#e6cd90"
+  glass_bottom: "#fbfaf6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "xerjoff_naxos"

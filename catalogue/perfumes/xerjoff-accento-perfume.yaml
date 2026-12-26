@@ -92,14 +92,18 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: Vibe.'
 bottle:
-  body: "oval"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#4a2a8a"
-  juice: "#3e2278"
+  glass: "#4b2d9f"
+  opaque: true
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#e0bc62"
+  accent: "#e0bc62"
   label: "plate"
   label_size: "small"
-  label_colour: "#d8c08a"
+  label_colour: "#e3c577"
+  glass_bottom: "#341d80"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"
