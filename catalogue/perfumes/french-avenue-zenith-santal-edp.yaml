@@ -79,13 +79,17 @@ review_notes:
 - The page shows the product as sold out but it is live.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#1f5a3a"
+  shoulders: "rounded"
+  glass: "#1f5a34"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1f5a3a"
-  accent: "#d9bc72"
-  label: "band"
+  cap_colour: "#1f5a34"
+  accent: "#cfae62"
+  label: "plate"
   label_size: "small"
-  label_colour: "#d9bc72"
+  label_colour: "#cfae62"
+  cap_finish: "matte"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "fluted"
   source: "fa_page"

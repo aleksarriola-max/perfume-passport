@@ -82,14 +82,16 @@ review_notes:
 - 'Generic or non-material items on the page are not stored as notes: Spice Blends.'
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#18181a"
+  glass: "#151515"
   opaque: true
   cap: "block"
-  cap_colour: "#18181a"
-  accent: "#303034"
+  cap_colour: "#1a1a1a"
+  accent: "#2a2a2a"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8d8da"
+  label_colour: "#8a8a8a"
+  cap_finish: "matte"
+  collar: "none"
   source: "fa_page"

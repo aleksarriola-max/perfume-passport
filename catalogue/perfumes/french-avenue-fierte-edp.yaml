@@ -93,14 +93,16 @@ review_notes:
 - The page's top line repeats pepper (Black and Pink Pepper, Black Pepper, elemi and Pink Pepper); stored as black pepper, pink pepper and elemi.
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "pyramid"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#141414"
+  glass: "#15130f"
   opaque: true
   cap: "sphere"
-  cap_colour: "#d9a878"
-  accent: "#d9a878"
+  cap_colour: "#e5ae8a"
+  accent: "#e5ae8a"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#d9b98a"
+  cap_finish: "metal"
+  collar: "wide"
   source: "fa_page"

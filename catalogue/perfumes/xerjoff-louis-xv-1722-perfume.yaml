@@ -110,14 +110,19 @@ review_notes:
 - 'Xerjoff collection on the page: Blends.'
 - 'Generic or non-material wordings in the house list were left out of the notes: Liquor, Aromatic Notes.'
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f4efdc"
-  juice: "#e8d49a"
+  glass: "#f2f0e6"
+  opaque: false
+  juice: "#e6d79a"
   cap: "sculpted"
-  cap_colour: "#d9b85c"
-  accent: "#d9b85c"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d4b25a"
+  label_colour: "#d9b45a"
+  juice_bottom: "#f1ecd6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

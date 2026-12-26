@@ -103,14 +103,17 @@ review_notes:
   follows the house's own product label (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - 'The house''s olfactive family line reads: Oriental - Woody. Family, seasons, occasions and tags are drafted from it.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#1c1c20"
+  glass: "#2a2c30"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#c0c4c8"
-  accent: "#1c1c20"
+  cap: "faceted"
+  cap_colour: "#2a2a2e"
+  accent: "#c0c0c4"
   label: "band"
   label_size: "large"
-  label_colour: "#2a3060"
+  label_colour: "#3a4a6a"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "ribbed"
   source: "nabeel_page"

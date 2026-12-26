@@ -90,13 +90,17 @@ review_notes:
   follows the house's own product category (Oil Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - 'The house''s olfactive family line reads: Floral - Powdery. Family, seasons, occasions and tags are drafted from it.'
 bottle:
-  body: "cylinder"
-  shoulders: "rounded"
-  glass: "#f2f0ea"
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f3f3ef"
   opaque: true
+  juice: "#f3f3ef"
   cap: "dome"
-  cap_colour: "#d4af37"
+  cap_colour: "#d6a92b"
+  accent: "#d6a92b"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d4af37"
+  label_size: "large"
+  label_colour: "#d9a92b"
+  cap_finish: "metal"
+  collar: "ring"
   source: "nabeel_page"

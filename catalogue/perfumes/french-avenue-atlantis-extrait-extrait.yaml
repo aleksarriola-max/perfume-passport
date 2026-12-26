@@ -73,13 +73,18 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - '''White flowers'' is generic and not used.'
 bottle:
-  body: "sculpted"
+  body: "square"
   shoulders: "rounded"
-  glass: "#7a78c0"
-  juice: "#7c7cc4"
-  cap: "faceted"
-  cap_colour: "#d8d8dc"
+  glass: "#6a64b8"
+  opaque: false
+  juice: "#6a64b8"
+  cap: "sculpted"
+  cap_colour: "#e4e6ea"
+  accent: "#c8ccd2"
   label: "plate"
-  label_size: "small"
-  label_colour: "#d0d0d4"
+  label_size: "large"
+  label_colour: "#dcdde2"
+  cap_finish: "metal"
+  label_shape: "rect"
+  texture: "crackle"
   source: "fa_page"

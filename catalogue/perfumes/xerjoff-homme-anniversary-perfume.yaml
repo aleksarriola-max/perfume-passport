@@ -92,14 +92,18 @@ review_notes:
 - 'Xerjoff collection on the page: 17/17 Stone Label.'
 - 'Generic or non-material wordings in the house list were left out of the notes: Candied Fruits.'
 bottle:
-  body: "oval"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#d9c36a"
-  juice: "#d4b348"
+  glass: "#8a8a90"
+  opaque: true
   cap: "sculpted"
-  cap_colour: "#c9a64a"
-  accent: "#c9a64a"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#b8b2a8"
+  label_colour: "#d9b45a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "crackle"
   source: "xer_page"

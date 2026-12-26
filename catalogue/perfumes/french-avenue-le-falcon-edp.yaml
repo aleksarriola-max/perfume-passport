@@ -101,13 +101,15 @@ review_notes:
 - The leathery accord maps to leather.
 bottle:
   body: "pyramid"
-  shoulders: "square"
-  glass: "#1f5236"
+  shoulders: "chamfered"
+  glass: "#1f4d34"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#1f5236"
-  accent: "#e0c68a"
+  cap_colour: "#d9bb78"
+  accent: "#d9bb78"
   label: "printed"
   label_size: "small"
-  label_colour: "#e0c68a"
+  label_colour: "#d9bb78"
+  cap_finish: "matte"
+  collar: "none"
   source: "fa_page"

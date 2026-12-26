@@ -98,13 +98,16 @@ review_notes:
 - The page's About-the-scent text is about Hibiscus Magic (cassis, spearmint, waterlily, cinnamon) and does not match the labelled pyramid; the pyramid is used and the prose ignored.
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "cylinder"
-  shoulders: "chamfered"
-  glass: "#ece8e4"
-  juice: "#8a1a24"
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f4f2f6"
+  opaque: false
+  juice: "#8a1f2a"
   cap: "sphere"
-  cap_colour: "#d4d4d4"
+  cap_colour: "#d6d6d6"
   label: "band"
   label_size: "large"
-  label_colour: "#ffffff"
+  label_colour: "#f6f6f6"
+  cap_finish: "matte"
+  texture: "smooth"
   source: "fa_page"

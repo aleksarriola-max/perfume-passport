@@ -102,14 +102,19 @@ review_notes:
 - 'Xerjoff collection on the page: 17/17 Stone Label.'
 - 'Generic or non-material wordings in the house list were left out of the notes: Tonkiphora Balsam.'
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f1f0ea"
-  juice: "#eadfae"
+  glass: "#f4f1e8"
+  opaque: false
+  juice: "#f3e6b0"
   cap: "sculpted"
-  cap_colour: "#d8b25a"
-  accent: "#d8b25a"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#e3cf8a"
+  label_colour: "#d9b45a"
+  juice_bottom: "#f6efd8"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

@@ -84,14 +84,19 @@ review_notes:
 - 'Xerjoff collection on the page: Shooting Stars.'
 - 'Generic or non-material wordings in the house list were left out of the notes: Floral Bouquet.'
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f4efd8"
-  juice: "#e0bd52"
+  glass: "#f3f1e6"
+  opaque: false
+  juice: "#e8c24e"
   cap: "sculpted"
-  cap_colour: "#d9b85c"
-  accent: "#d9b85c"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#c9a24a"
+  label_colour: "#d9b45a"
+  juice_bottom: "#f2eed8"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

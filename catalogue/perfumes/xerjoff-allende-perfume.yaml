@@ -65,14 +65,18 @@ review_notes:
 - 'Xerjoff collection on the page: Shooting Stars.'
 - 'House pyramid as printed: Top: Madagascar Vanilla, Magnolia; Heart: Madagascar Vanilla, Cocoa; Base: Madagascar Vanilla.'
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f4efe0"
-  juice: "#e8c860"
+  glass: "#f4f2ea"
+  opaque: false
+  juice: "#f4efdc"
   cap: "sculpted"
-  cap_colour: "#d8a850"
-  accent: "#c98a50"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#e0c090"
+  label_colour: "#d9b45a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

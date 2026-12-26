@@ -107,14 +107,17 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - Generic 'fruity notes' dropped. The house description mentions violet leaf and currant, which differ from the labelled pyramid; they are excluded.
 bottle:
-  body: "faceted"
+  body: "pyramid"
   shoulders: "chamfered"
-  glass: "#1f3f9a"
+  glass: "#1f3a8c"
   opaque: true
   cap: "faceted"
-  cap_colour: "#1f3f9a"
+  cap_colour: "#1f3a8c"
   accent: "#c8ccd2"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#e8ecf2"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d8dbe0"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "fa_page"

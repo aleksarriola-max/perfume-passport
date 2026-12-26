@@ -98,13 +98,15 @@ review_notes:
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#1a1a1c"
+  shoulders: "chamfered"
+  glass: "#16161a"
   opaque: true
   cap: "sculpted"
   cap_colour: "#c9ccd0"
   accent: "#c9ccd0"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d8dadd"
+  label_size: "large"
+  label_colour: "#cfd2d6"
+  cap_finish: "metal"
+  collar: "ring"
   source: "fa_page"

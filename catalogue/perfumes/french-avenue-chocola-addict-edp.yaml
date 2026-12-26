@@ -82,14 +82,18 @@ review_notes:
 - Concentration, notes and layers come from the house's own product page on frenchavenue.com (the French Avenue / Fragrance World shop). The page labels top, heart and base notes, so layers are published.
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#4a2420"
-  opaque: true
-  cap: "flat"
-  cap_colour: "#4a2220"
-  accent: "#d9b27c"
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#5a2a24"
+  opaque: false
+  juice: "#6a2c22"
+  cap: "cylinder"
+  cap_colour: "#4a2020"
+  accent: "#d9b284"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f3e6c4"
+  label_size: "small"
+  label_colour: "#e6c898"
+  glass_bottom: "#7a3a30"
+  cap_finish: "gloss"
+  collar: "wide"
   source: "fa_page"

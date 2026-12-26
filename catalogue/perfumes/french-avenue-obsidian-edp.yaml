@@ -90,14 +90,17 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - '''Aldehydic Notes'' maps to the existing note aldehydes.'
 bottle:
-  body: "sculpted"
-  shoulders: "square"
-  glass: "#e8e4dc"
-  juice: "#e8cc70"
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#ecebe6"
+  opaque: false
+  juice: "#f0cc6a"
   cap: "sculpted"
-  cap_colour: "#c4c4c0"
-  accent: "#d9b96a"
+  cap_colour: "#c9c8c2"
+  accent: "#d8b878"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9a830"
+  label_colour: "#d9a63a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "fa_page"

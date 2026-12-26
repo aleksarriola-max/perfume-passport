@@ -200,14 +200,18 @@ review_notes:
 - 'The house''s olfactive family line reads: WOODY - Aromatic - Amber - Boise'' - Leathery. Family, seasons, occasions and tags are drafted from it.'
 - 'Generic or unclear entries dropped, not notes: Fruity Notes, White Flowers, Sweet Notes.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#2a2a2a"
+  glass: "#2e2c2a"
   opaque: true
-  cap: "block"
-  cap_colour: "#1a1a1a"
-  accent: "#d4af37"
+  juice: "#2e2c2a"
+  cap: "faceted"
+  cap_colour: "#14120f"
+  accent: "#d4a82c"
   label: "band"
-  label_size: "large"
-  label_colour: "#f0c820"
+  label_size: "small"
+  label_colour: "#e8c51c"
+  cap_finish: "glass"
+  collar: "none"
+  texture: "ribbed"
   source: "nabeel_page"

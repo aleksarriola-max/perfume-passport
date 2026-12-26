@@ -77,14 +77,16 @@ review_notes:
 - 'Generic or non-material items on the page are not stored as notes: Floral, Wood.'
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "square"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#1f6b45"
+  glass: "#1e5a3c"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap: "sculpted"
+  cap_colour: "#e0c48a"
+  accent: "#e0c48a"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8d9a0"
+  label_colour: "#e8d9a8"
+  cap_finish: "metal"
+  collar: "none"
   source: "fa_page"

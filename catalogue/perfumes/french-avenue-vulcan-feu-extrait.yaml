@@ -105,14 +105,16 @@ review_notes:
 - This is the 200 ml Extrait sold on its own page. The existing Vulcan Feu passport (Eau de Parfum, from the 100 ml page) lists the same notes, so the two are different concentrations of one scent; the
   page's field says Extrait. The id uses the product name, not the url slug.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#4cb8c4"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#3cc2cc"
   opaque: true
-  cap: "block"
-  cap_colour: "#2f9aa8"
-  accent: "#d9b384"
-  label: "printed"
+  cap: "cylinder"
+  cap_colour: "#3bb8c4"
+  accent: "#dfc08a"
+  label: "none"
   label_size: "small"
-  label_colour: "#e6c98f"
+  label_colour: "#3cc2cc"
+  cap_finish: "matte"
+  collar: "ring"
   source: "fa_page"

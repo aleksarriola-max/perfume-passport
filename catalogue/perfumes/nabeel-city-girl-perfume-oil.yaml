@@ -82,13 +82,16 @@ review_notes:
 - 'The house''s olfactive family line reads: Floral, Aldehydic, Musky. Family, seasons, occasions and tags are drafted from it.'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#eef0f6"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#e8d9b0"
+  opaque: false
+  juice: "#e8c98a"
   cap: "cylinder"
-  cap_colour: "#d9a820"
-  accent: "#d9a820"
-  label: "printed"
+  cap_colour: "#e2b81c"
+  accent: "#3a8fd0"
+  label: "band"
   label_size: "large"
-  label_colour: "#f4f4f8"
+  label_colour: "#eef0fa"
+  cap_finish: "metal"
+  collar: "none"
   source: "nabeel_page"

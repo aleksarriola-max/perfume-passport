@@ -101,14 +101,20 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: K Collection.'
 bottle:
-  body: "oval"
+  body: "faceted"
   shoulders: "rounded"
-  glass: "#e0a21c"
-  juice: "#e8a812"
+  glass: "#f0e0d0"
+  opaque: false
+  juice: "#e0b020"
   cap: "sculpted"
-  cap_colour: "#6b5a3c"
-  accent: "#8a7448"
+  cap_colour: "#4a443e"
+  accent: "#4a443e"
   label: "plate"
   label_size: "small"
-  label_colour: "#4b412c"
+  label_colour: "#2a2622"
+  juice_bottom: "#d9987a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "xer_page"

@@ -103,13 +103,17 @@ review_notes:
 - 'Xerjoff collection on the page: Blends.'
 bottle:
   body: "faceted"
-  shoulders: "chamfered"
-  glass: "#c8c8cc"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#d8d8da"
+  opaque: false
+  juice: "#cfcfd2"
   cap: "sculpted"
   cap_colour: "#1a1a1c"
-  accent: "#c9966a"
+  accent: "#c8c8cc"
   label: "plate"
-  label_size: "large"
-  label_colour: "#1a1a1c"
+  label_size: "small"
+  label_colour: "#1c1c1e"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

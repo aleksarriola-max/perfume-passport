@@ -164,12 +164,20 @@ review_notes:
 - 'The house''s olfactive family line reads: Woody - Musky - Ambery. Family, seasons, occasions and tags are drafted from it.'
 - 'Generic or unclear entries dropped, not notes: Fresh Notes.'
 bottle:
-  body: "oval"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#cfe8d0"
-  juice: "#3a9a4a"
-  cap: "sculpted"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
-  label: "none"
+  glass: "#1f9a3c"
+  opaque: false
+  juice: "#27a845"
+  cap: "faceted"
+  cap_colour: "#d9b23a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b23a"
+  juice_bottom: "#e8f3e8"
+  glass_bottom: "#eef6ee"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "oval"
+  texture: "fluted"
   source: "nabeel_page"

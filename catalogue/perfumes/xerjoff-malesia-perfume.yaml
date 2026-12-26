@@ -93,14 +93,19 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: Oud Stars.'
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#3a1a12"
-  juice: "#5a2a14"
+  glass: "#f4f1ea"
+  opaque: false
+  juice: "#5a1c10"
   cap: "sculpted"
-  cap_colour: "#d9b85c"
-  accent: "#d9b85c"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#e0c880"
+  label_colour: "#d9b45a"
+  juice_bottom: "#f1e4cc"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

@@ -93,14 +93,17 @@ review_notes:
   the name Casamorati Lira follows the assignment. The page says it is based on a Casamorati perfume of the late
   1800s but gives no launch year for this product, and names no perfumer.
 bottle:
-  body: "sculpted"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#b8924a"
+  glass: "#c9a24a"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d4aa58"
-  accent: "#c9a24a"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
-  label_size: "small"
-  label_colour: "#2e5a3e"
+  label_size: "large"
+  label_colour: "#d8c08a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

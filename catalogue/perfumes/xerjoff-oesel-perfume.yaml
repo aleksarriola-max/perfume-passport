@@ -98,14 +98,19 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: Shooting Stars.'
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f1ecd6"
-  juice: "#e6c04a"
+  glass: "#f3f1e6"
+  opaque: false
+  juice: "#ebcb62"
   cap: "sculpted"
-  cap_colour: "#d9b85c"
-  accent: "#d9b85c"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d4b25a"
+  label_colour: "#d9b45a"
+  juice_bottom: "#f2eed8"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

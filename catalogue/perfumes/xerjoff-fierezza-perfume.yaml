@@ -95,14 +95,19 @@ review_notes:
 - 'Xerjoff collection on the page: Blends.'
 - 'Generic or non-material wordings in the house list were left out of the notes: Marine Note.'
 bottle:
-  body: "faceted"
-  shoulders: "rounded"
-  glass: "#1c1c1e"
-  opaque: true
-  cap: "sculpted"
-  cap_colour: "#1c1c1e"
-  accent: "#c9a64a"
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#2a2a2e"
+  opaque: false
+  juice: "#f07a14"
+  cap: "flat"
+  cap_colour: "#d0d0d4"
+  accent: "#f07a14"
   label: "plate"
   label_size: "small"
   label_colour: "#1a1a1a"
+  juice_bottom: "#d8540a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

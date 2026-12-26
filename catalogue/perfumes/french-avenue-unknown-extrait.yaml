@@ -96,13 +96,16 @@ review_notes:
 - The product is sold as a 50 ml 'Les Extraits Absolus' item. The base list spells 'Ciste' and the description 'cistus', so it is the note cistus. 'Cooked sugar' maps to sugar.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#1f2c26"
+  shoulders: "rounded"
+  glass: "#12301f"
   opaque: true
-  cap: "block"
-  cap_colour: "#1c2420"
-  accent: "#d9b384"
+  cap: "faceted"
+  cap_colour: "#1a2a20"
+  accent: "#d9b87a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b384"
+  label_colour: "#d9b87a"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "oval"
   source: "fa_page"

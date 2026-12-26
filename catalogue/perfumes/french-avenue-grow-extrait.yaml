@@ -137,14 +137,16 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - '''Dry Woods'' is generic and not used. ''Timur Pepper'' is read as Timut pepper (existing note) and shown as the house spells it. The date accords map to dates.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#6a2c10"
-  juice: "#8a3a12"
+  glass: "#f3e9dc"
+  opaque: false
+  juice: "#6e2a10"
   cap: "sculpted"
-  cap_colour: "#d9bb7a"
-  accent: "#d9bb7a"
+  cap_colour: "#d9b878"
+  accent: "#d9b878"
   label: "printed"
   label_size: "large"
-  label_colour: "#e6cfa0"
+  label_colour: "#d9b878"
+  cap_finish: "metal"
   source: "fa_page"

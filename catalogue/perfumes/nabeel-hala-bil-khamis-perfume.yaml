@@ -176,14 +176,18 @@ review_notes:
 - 'The house''s olfactive family line reads: Woody - Oriental - Spicy - Floral. Family, seasons, occasions and tags are drafted from it.'
 - 'Generic or unclear entries dropped, not notes: Fruity Notes, Dried Fruits, Candied Fruit.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#1a2aa0"
-  opaque: true
-  cap: "cylinder"
-  cap_colour: "#d0d4e0"
-  accent: "#1a2aa0"
+  glass: "#1f22b8"
+  opaque: false
+  juice: "#2a2ec0"
+  cap: "faceted"
+  cap_colour: "#1a22c8"
+  accent: "#c0c0c8"
   label: "band"
   label_size: "large"
   label_colour: "#e8ecff"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "ribbed"
   source: "nabeel_page"

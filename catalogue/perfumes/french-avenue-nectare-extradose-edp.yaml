@@ -97,14 +97,18 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - The browser title says 'Extrait de Parfum' but the page's CONCENTRATION field and spec line say Eau de Parfum (EDP); the field is followed. A reviewer may want to compare.
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#d8b050"
-  juice: "#e8a830"
-  cap: "cylinder"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  glass: "#f0c46a"
+  opaque: false
+  juice: "#e8a323"
+  cap: "sculpted"
+  cap_colour: "#d9b36a"
+  accent: "#d9b36a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#d9b36a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "fa_page"

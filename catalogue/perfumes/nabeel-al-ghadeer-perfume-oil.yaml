@@ -86,12 +86,16 @@ review_notes:
 bottle:
   body: "oval"
   shoulders: "rounded"
-  glass: "#b5301a"
-  opaque: true
-  cap: "dome"
-  cap_colour: "#d9a08a"
-  accent: "#d9a08a"
+  glass: "#b8431b"
+  opaque: false
+  juice: "#d9b97a"
+  cap: "sculpted"
+  cap_colour: "#d9a08c"
+  accent: "#5ba02d"
   label: "plate"
   label_size: "small"
-  label_colour: "#e8d4a0"
+  label_colour: "#dcc99c"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "oval"
   source: "nabeel_page"

@@ -113,14 +113,17 @@ review_notes:
   (D-017). The page gives no perfumer or launch year.
 - 'Xerjoff collection on the page: Casamorati.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#efe6c8"
-  juice: "#e3cf8a"
+  glass: "#f1ead6"
+  opaque: true
   cap: "sculpted"
-  cap_colour: "#d4b060"
-  accent: "#d4b060"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
-  label_size: "small"
-  label_colour: "#d8c8a8"
+  label_size: "large"
+  label_colour: "#efe6cc"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

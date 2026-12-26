@@ -110,14 +110,16 @@ review_notes:
   follows the house's own product category (Oil Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - 'The house''s olfactive family line reads: Oriental-Fruity-Woody. Family, seasons, occasions and tags are drafted from it.'
 bottle:
-  body: "rectangle"
+  body: "flask"
   shoulders: "square"
-  glass: "#f6f0d8"
-  juice: "#f5b800"
+  glass: "#f4f2e8"
+  opaque: false
+  juice: "#f0b814"
   cap: "cylinder"
-  cap_colour: "#c8ccd0"
-  accent: "#c8ccd0"
-  label: "plate"
+  cap_colour: "#c9ccd0"
+  label: "band"
   label_size: "small"
-  label_colour: "#d8d8dc"
+  label_colour: "#e9e6ef"
+  cap_finish: "metal"
+  texture: "ribbed"
   source: "nabeel_page"

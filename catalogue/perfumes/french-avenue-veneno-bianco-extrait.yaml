@@ -97,12 +97,16 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.
 bottle:
-  body: "faceted"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#f2f2f0"
+  glass: "#f6f4f0"
   opaque: true
   cap: "faceted"
-  cap_colour: "#f2f2f0"
-  accent: "#e6c59a"
+  cap_colour: "#f6f4f0"
+  accent: "#e5bf98"
   label: "none"
+  label_size: "small"
+  label_colour: "#f6f4f0"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "fa_page"

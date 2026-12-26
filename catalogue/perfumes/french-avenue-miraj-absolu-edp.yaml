@@ -137,13 +137,17 @@ review_notes:
 - Generic 'watery notes' dropped.
 bottle:
   body: "tall"
-  shoulders: "rounded"
-  glass: "#3e4442"
-  opaque: true
+  shoulders: "chamfered"
+  glass: "#4a4f4a"
+  opaque: false
+  juice: "#3a403c"
   cap: "dome"
-  cap_colour: "#585c5a"
-  accent: "#c9cdd1"
+  cap_colour: "#c4c7cc"
+  accent: "#c4c7cc"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#f0f0f0"
+  glass_bottom: "#d4d6da"
+  cap_finish: "metal"
+  collar: "wide"
   source: "fa_page"

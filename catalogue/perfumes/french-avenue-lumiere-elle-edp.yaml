@@ -94,14 +94,18 @@ review_notes:
 - '''Peruvian Blossom'' in the base is not an identifiable material, so it is not stored.'
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "square"
-  shoulders: "rounded"
-  glass: "#f0d4dc"
-  juice: "#f0a8c4"
-  cap: "block"
-  cap_colour: "#d81e6a"
-  accent: "#d9a060"
+  body: "round"
+  shoulders: "chamfered"
+  glass: "#f0b6c6"
+  opaque: false
+  juice: "#f0a8be"
+  cap: "cylinder"
+  cap_colour: "#d81b60"
+  accent: "#e0a070"
   label: "printed"
   label_size: "small"
-  label_colour: "#222222"
+  label_colour: "#2a2a2a"
+  cap_finish: "matte"
+  collar: "wide"
+  texture: "ribbed"
   source: "fa_page"

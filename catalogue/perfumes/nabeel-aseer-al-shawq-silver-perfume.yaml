@@ -93,13 +93,16 @@ review_notes:
 - 'The house''s olfactive family line reads: Woody - Floral. Family, seasons, occasions and tags are drafted from it.'
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#eef0e8"
-  juice: "#d8dc90"
+  shoulders: "rounded"
+  glass: "#eef2e0"
+  opaque: false
+  juice: "#d9dca0"
   cap: "block"
-  cap_colour: "#c0c4c8"
-  accent: "#c0c4c8"
-  label: "plate"
+  cap_colour: "#d8d8dc"
+  accent: "#b8bac0"
+  label: "printed"
   label_size: "small"
-  label_colour: "#8a8e94"
+  label_colour: "#444444"
+  cap_finish: "glass"
+  collar: "wide"
   source: "nabeel_page"

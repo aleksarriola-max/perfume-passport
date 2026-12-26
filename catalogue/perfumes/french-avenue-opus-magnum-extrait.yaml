@@ -108,13 +108,15 @@ review_notes:
 - Concentration follows the page's own CONCENTRATION field and specification line; the browser title of this page may name a different concentration, so a reviewer may want to compare.
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#7a7e84"
+  shoulders: "square"
+  glass: "#6c6f74"
   opaque: true
-  cap: "flat"
-  cap_colour: "#7a7e84"
-  accent: "#202024"
+  cap: "cylinder"
+  cap_colour: "#6c6f74"
+  accent: "#151515"
   label: "printed"
-  label_size: "large"
-  label_colour: "#202024"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  cap_finish: "matte"
+  collar: "wide"
   source: "fa_page"

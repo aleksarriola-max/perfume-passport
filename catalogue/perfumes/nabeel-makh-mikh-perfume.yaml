@@ -105,14 +105,17 @@ review_notes:
   follows the house's own product label (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - 'The house''s olfactive family line reads: Floral - Oriental. Family, seasons, occasions and tags are drafted from it.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f2f2f0"
+  glass: "#f4f4f2"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
+  cap: "faceted"
+  cap_colour: "#f4f4f2"
+  accent: "#c9961e"
   label: "band"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#fbf6e8"
+  cap_finish: "gloss"
+  collar: "wide"
+  texture: "ribbed"
   source: "nabeel_page"

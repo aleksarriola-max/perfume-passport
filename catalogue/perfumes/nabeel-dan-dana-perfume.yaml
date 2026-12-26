@@ -171,14 +171,17 @@ review_notes:
 - 'The house''s olfactive family line reads: Aromatic - Spicy - Woody - Citrusy. Family, seasons, occasions and tags are drafted from it.'
 - 'Generic or unclear entries dropped, not notes: Fresh Notes, Citric, Floral, Chypre, Woody.'
 bottle:
-  body: "flask"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#f4f4f6"
+  glass: "#f6f6f4"
   opaque: true
+  juice: "#f6f6f4"
   cap: "sculpted"
-  cap_colour: "#f0f0f2"
-  accent: "#c0c4c8"
+  cap_colour: "#f6f6f4"
+  accent: "#c8c9cd"
   label: "printed"
   label_size: "small"
-  label_colour: "#c04040"
+  label_colour: "#b8574d"
+  cap_finish: "matte"
+  collar: "wide"
   source: "nabeel_page"

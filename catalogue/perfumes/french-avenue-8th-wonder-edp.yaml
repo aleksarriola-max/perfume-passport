@@ -100,14 +100,18 @@ review_notes:
 - The date liquor accord and 'boozy notes' are generic and are not used. Amberxtrem is a brand ingredient name the house lists; it is added to the vocabulary as an amber note. The page title spells the
   name '8TH Wonder'.
 bottle:
-  body: "tall"
-  shoulders: "rounded"
-  glass: "#5a2412"
-  juice: "#7a2e12"
-  cap: "tall-cylinder"
-  cap_colour: "#6b3a22"
-  accent: "#e6c98f"
-  label: "band"
-  label_size: "large"
-  label_colour: "#7a4a2c"
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#6b2d17"
+  opaque: false
+  juice: "#7a3418"
+  cap: "cylinder"
+  cap_colour: "#6a2e1a"
+  accent: "#d6b878"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d6b878"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "fa_page"

@@ -96,13 +96,15 @@ review_notes:
 - '''Vanilla Milk'' is read as vanilla and shown as the house spells it.'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#5a6458"
+  shoulders: "rounded"
+  glass: "#4a5348"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#2a2a2c"
-  accent: "#2a2a2c"
+  cap_colour: "#3a3a3c"
+  accent: "#3a3a3c"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8dad8"
+  label_colour: "#c9ccc4"
+  cap_finish: "matte"
+  collar: "wide"
   source: "fa_page"

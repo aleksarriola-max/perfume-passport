@@ -73,14 +73,18 @@ review_notes:
   Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - The page title says 'Unisex Extrait De Parfum' and the field says Extrait. 'Red Fruit' is generic and is not used. The house name on the page is 'Chaos Extrait'; the id follows the url slug plus the concentration.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#c4182a"
-  juice: "#c4182a"
-  cap: "block"
-  cap_colour: "#e8cf9c"
-  accent: "#e8cf9c"
+  glass: "#d9261f"
+  opaque: false
+  juice: "#d12a1f"
+  cap: "sculpted"
+  cap_colour: "#e8cda0"
+  accent: "#e6c99a"
   label: "plate"
   label_size: "large"
-  label_colour: "#e3c88e"
+  label_colour: "#e6c99a"
+  cap_finish: "gloss"
+  label_shape: "rect"
+  texture: "crackle"
   source: "fa_page"

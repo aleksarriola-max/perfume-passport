@@ -83,14 +83,17 @@ review_notes:
 - 'Generic or non-material items on the page are not stored as notes: Sweet.'
 - The page's CONCENTRATION field and specification line say Eau de Parfum; this passport follows that field, not the browser title.
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f2c81a"
+  glass: "#f4d21a"
   opaque: true
   cap: "flared"
-  cap_colour: "#f2c81a"
-  accent: "#d9b96a"
+  cap_colour: "#f4d21a"
+  accent: "#e5b98a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#f4d21a"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "arch"
   source: "fa_page"

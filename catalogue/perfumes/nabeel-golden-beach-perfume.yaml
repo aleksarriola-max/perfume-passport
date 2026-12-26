@@ -194,14 +194,18 @@ review_notes:
 - 'The house''s olfactive family line reads: Watery - Boise'' - Amber. Family, seasons, occasions and tags are drafted from it.'
 - 'Generic or unclear entries dropped, not notes: Green Note, Aquatic Notes, Spicy Notes, Vanilla Berries, Precious Woods.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f0e070"
+  glass: "#f3e45a"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#d4af37"
-  accent: "#f0d030"
+  juice: "#f3e45a"
+  cap: "faceted"
+  cap_colour: "#ede24a"
+  accent: "#d4a82c"
   label: "band"
-  label_size: "large"
-  label_colour: "#3ac0c8"
+  label_size: "small"
+  label_colour: "#f0e890"
+  cap_finish: "glass"
+  collar: "none"
+  texture: "ribbed"
   source: "nabeel_page"

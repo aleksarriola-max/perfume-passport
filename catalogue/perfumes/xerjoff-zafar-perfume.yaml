@@ -96,14 +96,19 @@ review_notes:
 - 'Xerjoff collection on the page: Oud Stars.'
 - 'Generic or non-material wordings in the house list were left out of the notes: White Flowers.'
 bottle:
-  body: "sculpted"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#3a1810"
-  opaque: true
+  glass: "#f4f1ea"
+  opaque: false
+  juice: "#5a1f12"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#d9b45a"
+  juice_bottom: "#f1e6cf"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "xer_page"

@@ -102,12 +102,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#c9c07a"
+  glass: "#d8c88a"
   opaque: true
   cap: "block"
-  cap_colour: "#4a1f26"
-  accent: "#d9c98a"
+  cap_colour: "#c8b070"
+  accent: "#4a1a28"
   label: "printed"
   label_size: "large"
-  label_colour: "#4a2a22"
+  label_colour: "#4a1a28"
+  cap_finish: "metal"
+  collar: "ring"
   source: "nabeel_page"

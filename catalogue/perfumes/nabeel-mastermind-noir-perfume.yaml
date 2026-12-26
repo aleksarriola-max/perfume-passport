@@ -132,14 +132,18 @@ review_notes:
 - 'The house''s olfactive family line reads: Woody - Leathery. Family, seasons, occasions and tags are drafted from it.'
 - 'Generic or unclear entries dropped, not notes: Woody Notes, Sweet Notes.'
 bottle:
-  body: "round"
-  shoulders: "rounded"
-  glass: "#141414"
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#0f0f11"
   opaque: true
-  cap: "sculpted"
-  cap_colour: "#c0c0c4"
-  accent: "#c0c0c4"
+  juice: "#0f0f11"
+  cap: "block"
+  cap_colour: "#c6c7cb"
+  accent: "#c6c7cb"
   label: "plate"
   label_size: "large"
-  label_colour: "#c0c0c4"
+  label_colour: "#c9cacd"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "nabeel_page"

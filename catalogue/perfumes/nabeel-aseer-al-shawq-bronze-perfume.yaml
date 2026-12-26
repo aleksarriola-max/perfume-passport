@@ -101,14 +101,18 @@ review_notes:
   follows the house's own product category (Spray Perfumes). Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - 'The house''s olfactive family line reads: Woody - Leather - Floral. Family, seasons, occasions and tags are drafted from it.'
 bottle:
-  body: "square"
-  shoulders: "chamfered"
-  glass: "#eef0e8"
-  juice: "#d8dc90"
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f4f4f0"
+  opaque: false
+  juice: "#e8e2a0"
   cap: "block"
-  cap_colour: "#8a5a3a"
-  accent: "#8a5a3a"
-  label: "plate"
+  cap_colour: "#d8dcdc"
+  accent: "#a8623a"
+  label: "printed"
   label_size: "small"
-  label_colour: "#8a5a3a"
+  label_colour: "#c07a4a"
+  cap_finish: "glass"
+  collar: "wide"
+  texture: "crackle"
   source: "nabeel_page"
