@@ -72,14 +72,20 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - Page cards label mandarin, saffron and tobacco only; oudh and leather are named in the text without a layer, so all are listed unlayered. Maple and caramel are described as tobacco nuances and not listed.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#6b3318"
-  opaque: true
+  glass: "#6a2e12"
+  opaque: false
+  juice: "#6e3414"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#e2c05a"
+  accent: "#e2c05a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#c8943a"
+  glass_bottom: "#4a1e0a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "cc_c_woody_leather"

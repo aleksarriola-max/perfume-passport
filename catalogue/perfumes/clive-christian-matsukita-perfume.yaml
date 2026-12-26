@@ -89,14 +89,18 @@ review_notes:
 - The page labels top, heart and base notes with text under each, so layers are published.
 - The house dates the original to 1892 and calls this a reimagining; launch year left not_verified (see D-014 versus rule 9). 'Woody undertones' is generic and dropped.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#c8161d"
-  opaque: true
+  glass: "#c4121c"
+  opaque: false
+  juice: "#b00f18"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#e2c05a"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d9b96a"
+  label_size: "large"
+  label_colour: "#e8c872"
+  glass_bottom: "#7a0a10"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_matsukita"

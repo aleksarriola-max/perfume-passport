@@ -81,14 +81,19 @@ review_notes:
 - Layers are the order given in the house's own text (house_prose), not a labelled pyramid.
 - Addictive Arts line (25% perfume concentration). Layers are house_prose from the house text. 'Addictive Fusion Accord' and 'Smoke Fusion' are house-named accords with no material and are dropped.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#1a24c8"
-  opaque: true
+  glass: "#1a1fa8"
+  opaque: false
+  juice: "#241a8a"
   cap: "sculpted"
-  cap_colour: "#c9ced2"
-  accent: "#c9ced2"
-  label: "printed"
+  cap_colour: "#cfd2d6"
+  accent: "#cfd2d6"
+  label: "plate"
   label_size: "large"
-  label_colour: "#f2f2f2"
+  label_colour: "#161418"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "cc_strange_heavens_out_of_the_blue"

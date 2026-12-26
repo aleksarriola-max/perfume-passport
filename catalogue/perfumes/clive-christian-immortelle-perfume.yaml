@@ -79,14 +79,17 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - Page cards label three notes only, so all notes named in the house text are listed unlayered.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#2a1c1e"
+  glass: "#1b1a1a"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#2a1a1c"
-  accent: "#c98b6a"
+  cap_colour: "#1c1a1a"
+  accent: "#c98f6a"
   label: "printed"
   label_size: "large"
-  label_colour: "#c8203a"
+  label_colour: "#c43a52"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_immortelle"

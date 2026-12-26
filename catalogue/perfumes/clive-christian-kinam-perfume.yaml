@@ -88,14 +88,16 @@ review_notes:
 - Layers are the order given in the house's own text (house_prose), not a labelled pyramid.
 - 'DRAFT: the house page is marked ''coming soon'' on 2026-12-22 (not yet on sale), so it is held back from live. 40% perfume concentration. ''Metallic accord'' names no material and is dropped. Layers are house_prose.'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#cfd2d6"
+  glass: "#c9ccce"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d4d6da"
-  accent: "#d4d6da"
+  cap_colour: "#cfd2d6"
   label: "printed"
-  label_size: "large"
-  label_colour: "#3a3d44"
+  label_size: "small"
+  label_colour: "#2a2a2a"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_kinam"

@@ -110,12 +110,18 @@ review_notes:
 - 'Perfumer not verified: the house page names no perfumer, and no press source for the Extrait was read within the lookup budget. The Eau de Parfum passport credits Francis Kurkdjian.'
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#a8161e"
-  juice: "#8c1018"
+  shoulders: "square"
+  glass: "#8a1218"
+  opaque: false
+  juice: "#9b141c"
   cap: "block"
-  cap_colour: "#d8bc6c"
+  cap_colour: "#d4af4a"
+  accent: "#d4af4a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d4b464"
+  label_colour: "#d9b85c"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "mfk_br540x"

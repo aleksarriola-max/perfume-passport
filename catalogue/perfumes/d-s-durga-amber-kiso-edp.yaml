@@ -91,13 +91,19 @@ review_notes:
 - 'Concentration is the ''Eau de Parfum'' label on the product page. Launch year and perfumer are not on the page. Layers:
   the house page labels the notes Top, Heart and Base.'
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f2eee4"
-  juice: "#8a3a12"
+  glass: "#f1e8dc"
+  opaque: false
+  juice: "#a8501a"
   cap: "cylinder"
-  cap_colour: "#101010"
+  cap_colour: "#16130f"
+  accent: "#c9a45a"
   label: "plate"
   label_size: "large"
-  label_colour: "#2c2a2a"
+  label_colour: "#2a2826"
+  juice_bottom: "#6a2a0e"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

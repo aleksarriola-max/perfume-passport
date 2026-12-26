@@ -118,14 +118,20 @@ review_notes:
 - The page labels top, heart and base notes with text under each, so layers are published.
 - Layers are the house's labelled top, heart and base text. The overview also names lemon with bergamot, but not in a layer, so lemon is left out.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#1f6b2e"
-  opaque: true
+  glass: "#1f8a2e"
+  opaque: false
+  juice: "#1c7a28"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
-  label: "printed"
+  cap_colour: "#e2c05a"
+  accent: "#e2c05a"
+  label: "plate"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#c8ad6a"
+  glass_bottom: "#146620"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "cc_1872_feminine"

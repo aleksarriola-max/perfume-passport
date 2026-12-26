@@ -76,14 +76,19 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - Page cards label three notes only, so the notes named in the text are listed unlayered. The house mentions 'a trio of peppers' but names only white pepper (black pepper only in contrast), so only white pepper is listed.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#7a3012"
-  opaque: true
+  glass: "#7a3410"
+  opaque: false
+  juice: "#80381a"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#e2c05a"
+  accent: "#e2c05a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#c8943a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "cc_v_amber_fougere"

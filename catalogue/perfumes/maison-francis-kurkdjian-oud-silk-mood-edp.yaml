@@ -75,11 +75,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#141a2c"
-  opaque: true
+  glass: "#16233a"
+  opaque: false
+  juice: "#1c2c46"
   cap: "block"
-  cap_colour: "#d8b860"
+  cap_colour: "#d4af4a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#e2c470"
+  label_size: "small"
+  label_colour: "#1c2c46"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "h"

@@ -80,14 +80,18 @@ review_notes:
 - Layers are the order given in the house's own text (house_prose), not a labelled pyramid.
 - House text describes the opening, heart and base in order (house_prose). It traces the original to 1886; launch year left not_verified because this is a current reformulation (D-014 versus rule 9). 'Sugar accord' is dropped.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#c8161d"
-  opaque: true
+  glass: "#c4121c"
+  opaque: false
+  juice: "#b00f18"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#e2c05a"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d9b96a"
+  label_size: "large"
+  label_colour: "#e8c872"
+  glass_bottom: "#7a0a10"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_crab_apple_blossom"

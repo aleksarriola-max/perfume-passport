@@ -109,12 +109,15 @@ review_notes:
   the lookup budget (batch 11 saw 2002 only in Perfume Intelligence).'
 bottle:
   body: "tall"
-  shoulders: "rounded"
-  glass: "#141414"
+  shoulders: "chamfered"
+  glass: "#1b1a1a"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#d4b25a"
+  cap_colour: "#e2c05a"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#d4af5a"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_x"

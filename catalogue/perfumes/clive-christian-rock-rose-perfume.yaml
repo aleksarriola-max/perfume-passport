@@ -75,14 +75,17 @@ review_notes:
 - The page labels top, heart and base notes with text under each, so layers are published.
 - The overview also names bergamot, black pepper and clary sage without a layer; kept out of the labelled pyramid (excluded, D-011). 'Aromatic herbs' is generic. Rock rose is mapped to cistus.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#2a1c1e"
+  glass: "#1b1a1a"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#2a1a1c"
-  accent: "#c98b6a"
+  cap_colour: "#1c1a1a"
+  accent: "#c98f6a"
   label: "printed"
   label_size: "large"
-  label_colour: "#c8203a"
+  label_colour: "#c43a52"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_rock_rose"

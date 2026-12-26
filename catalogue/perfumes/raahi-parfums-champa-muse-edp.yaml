@@ -65,13 +65,17 @@ review_notes:
 - Concentration is the "Eau De Parfum" label in the house's own product title. Launch year and perfumer are not stated, so they are not_verified.
 - The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f2f4f4"
-  juice: "#c88a30"
-  cap: "sculpted"
-  cap_colour: "#7a4a30"
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f4f0e6"
+  opaque: false
+  juice: "#e8a317"
+  cap: "dome"
+  cap_colour: "#5a3a22"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#fafafa"
+  cap_finish: "wood"
+  collar: "ring"
+  label_shape: "rect"
   source: "rh_champa_muse"

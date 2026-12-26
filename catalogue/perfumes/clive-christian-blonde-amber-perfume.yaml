@@ -77,14 +77,17 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - The page cards label top bitter orange, heart blonde tobacco, base tonka (3 notes, under the 4-note pyramid minimum, D-011), so all house-named notes are listed unlayered. 'Dried fruits' and 'blossoming florals' are generic and dropped.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#17171a"
+  glass: "#1b1a1a"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#17171a"
-  accent: "#c98a5a"
+  cap_colour: "#1c1a1a"
+  accent: "#c98f6a"
   label: "printed"
   label_size: "large"
-  label_colour: "#c8202c"
+  label_colour: "#c43a52"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_blonde_amber"

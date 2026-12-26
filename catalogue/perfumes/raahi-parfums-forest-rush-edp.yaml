@@ -97,13 +97,17 @@ review_notes:
 - The house page labels top, heart and base, so the published layers are kept.
 - "The page shows a short \"Perfume Notes\" list (green tea, citrus zest, vetiver, aromatic herbs) and a separate labelled top/heart/base pyramid. The labelled pyramid is used; vetiver and aromatic herbs appear only in the short list and are not added."
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f2f4f4"
-  juice: "#e6e8e8"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#eef0e6"
   cap: "sculpted"
-  cap_colour: "#7a4a30"
+  cap_colour: "#6a3220"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#f8f8f4"
+  cap_finish: "wood"
+  collar: "ring"
+  label_shape: "rect"
   source: "rh_forest_rush"

@@ -113,16 +113,21 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: pyramid
-  shoulders: rounded
-  glass: '#d4bd78'
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#c9b36a"
   opaque: true
-  cap: flared
-  cap_colour: '#c9a96a'
-  label: plate
-  label_size: small
-  label_colour: '#c9a96a'
-  source: vc_page
+  cap: "flared"
+  cap_colour: "#c9a45c"
+  accent: "#c9a45c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9a45c"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
+  texture: "crackle"
+  source: "vc_page"
 image:
   status: placeholder
 sources:

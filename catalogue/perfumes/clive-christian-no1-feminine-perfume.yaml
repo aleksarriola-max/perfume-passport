@@ -123,14 +123,16 @@ review_notes:
 - The page labels top, heart and base notes with text under each, so layers are published.
 - Layers follow the labelled top, heart and base text. Bergamot (opening) and jasmine (heart) come from the overview paragraph; the overview says 'mirabelle plum' where the layer text says plum.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#d9b96a"
+  glass: "#d8be5a"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#e2c05a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f3ecdd"
+  label_colour: "#f0e2a0"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_no1_feminine"

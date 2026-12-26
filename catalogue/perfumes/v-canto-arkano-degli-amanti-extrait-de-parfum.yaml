@@ -98,15 +98,20 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: flask
-  shoulders: rounded
-  glass: '#f3f1ec'
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f7f5f0"
   opaque: true
-  cap: dome
-  cap_colour: '#d4b48c'
-  label: printed
-  label_size: large
-  source: vc_page
+  cap: "flared"
+  cap_colour: "#d6b98c"
+  accent: "#d9452f"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#dba84a"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "arch"
+  source: "vc_page"
 image:
   status: placeholder
 sources:

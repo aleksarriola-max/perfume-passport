@@ -69,12 +69,17 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#1c2540"
-  opaque: true
+  glass: "#16233a"
+  opaque: false
+  juice: "#1c2c46"
   cap: "block"
-  cap_colour: "#d4b05a"
-  accent: "#c9a54a"
+  cap_colour: "#d4af4a"
+  accent: "#d4af4a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#d9b85c"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "mfk_oud_silk_mood_extrait_de_parfum"

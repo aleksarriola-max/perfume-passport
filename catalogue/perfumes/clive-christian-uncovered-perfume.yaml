@@ -105,13 +105,16 @@ review_notes:
 - Limited edition (40% perfume concentration). Layers come from the house's own sentences saying which materials open the perfume, form the heart and rest in the base (house_prose); the page's note cards name only one material per layer. 'A salty accord' names no material and is dropped.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
+  shoulders: "rounded"
   glass: "#e8ecee"
-  juice: "#eef0dc"
+  opaque: false
+  juice: "#f2f4f5"
   cap: "sculpted"
-  cap_colour: "#c9ced2"
-  accent: "#c9ced2"
+  cap_colour: "#cfd2d6"
   label: "printed"
   label_size: "large"
-  label_colour: "#b8bec4"
+  label_colour: "#7a7d80"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "cc_uncovered"

@@ -86,14 +86,20 @@ review_notes:
 - The house names three materials (petitgrain, clary sage, cedarwood) in top / heart / base, which is fewer than 4. The two press articles list much longer pyramids, but they were copied from a database or are unlabelled, and are not used for notes.
 - Launch year 2001 and perfumer Geza Schoen are the same in both press articles (The Smell of Man, Vivir); the house page gives neither.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#1f5a2c"
-  opaque: true
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#3e5a22"
+  opaque: false
+  juice: "#3a5a1f"
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
-  label: "printed"
+  cap_colour: "#e2c05a"
+  accent: "#e2c05a"
+  label: "plate"
   label_size: "large"
-  label_colour: "#d8c07a"
+  label_colour: "#c8ad6a"
+  glass_bottom: "#2e4a18"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

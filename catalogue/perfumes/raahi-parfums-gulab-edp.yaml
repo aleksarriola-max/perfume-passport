@@ -64,13 +64,17 @@ review_notes:
 - The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
 - "\"Floral dew\", \"soft spices\" and \"delicate florals\" are not single materials and are left out. Only 3 notes, so the passport is a draft. The product URL slug still reads rose-bark-x, but the page title and name are Gulab."
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f2f4f4"
-  juice: "#f2e6e8"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#f6e6ea"
   cap: "sculpted"
-  cap_colour: "#3a2a24"
+  cap_colour: "#4a2e22"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#f8f8f4"
+  cap_finish: "wood"
+  collar: "ring"
+  label_shape: "rect"
   source: "rh_gulab"

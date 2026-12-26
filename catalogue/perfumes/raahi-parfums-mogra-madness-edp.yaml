@@ -71,13 +71,17 @@ review_notes:
 - The house page labels top, heart and base, so the published layers are kept.
 - "Mogra is the house's name for the Indian jasmine flower, stored as jasmine sambac with the house wording as display."
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f2f4f4"
-  juice: "#d8a050"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#f0d890"
   cap: "sculpted"
-  cap_colour: "#5a3424"
+  cap_colour: "#5a3220"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#f8f8f4"
+  cap_finish: "wood"
+  collar: "ring"
+  label_shape: "rect"
   source: "rh_mogra_madness"

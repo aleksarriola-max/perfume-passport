@@ -90,14 +90,19 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - Addictive Arts line (25% perfume concentration). The house text does not give a clear layer order for every note (the cards show only three), so the notes are unlayered.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#1f2a9c"
-  opaque: true
+  glass: "#1a1fa8"
+  opaque: false
+  juice: "#241a8a"
   cap: "sculpted"
-  cap_colour: "#c9ccd2"
-  accent: "#c9ccd2"
-  label: "printed"
+  cap_colour: "#cfd2d6"
+  accent: "#cfd2d6"
+  label: "plate"
   label_size: "large"
-  label_colour: "#e4e6ea"
+  label_colour: "#161418"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "cc_jump_up_and_kiss_me_ecstatic"

@@ -76,14 +76,19 @@ review_notes:
 - Notes come from the house's own product page (clivechristian.com, UK site, read 2026-12-22). Note wording is the house's; materials mapped to the catalogue vocabulary with the house wording in display.
 - Page cards label only three notes (lemon, rooibos, sandalwood), so all house-named notes from the text are listed unlayered.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#5a1f12"
-  opaque: true
+  glass: "#6a2a14"
+  opaque: false
+  juice: "#72301a"
   cap: "sculpted"
-  cap_colour: "#d9b24a"
-  accent: "#d9b24a"
-  label: "printed"
+  cap_colour: "#e2c05a"
+  accent: "#e2c05a"
+  label: "plate"
   label_size: "large"
-  label_colour: "#d9b24a"
+  label_colour: "#c8943a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "cc_l_red_tea_vetiver"

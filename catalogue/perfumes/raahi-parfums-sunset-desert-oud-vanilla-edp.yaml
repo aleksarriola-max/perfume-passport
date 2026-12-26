@@ -76,13 +76,17 @@ review_notes:
 - The house page labels top, heart and base, so the published layers are kept.
 - "Vanilla appears in two different layers on the page, so it is listed in each. \"Soft woods\" is not a single material and is left out."
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f2f4f4"
-  juice: "#ecd890"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#e8d890"
   cap: "sculpted"
-  cap_colour: "#6a3e2a"
+  cap_colour: "#6a3220"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#f8f8f4"
+  cap_finish: "wood"
+  collar: "ring"
+  label_shape: "rect"
   source: "rh_sunset_desert_oud_vanilla"

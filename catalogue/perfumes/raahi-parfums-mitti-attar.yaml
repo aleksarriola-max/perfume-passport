@@ -66,13 +66,16 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - "Concentration is the word \"Attar\" in the house's own product title (Attar is in lists.yaml, D-020). Launch year and perfumer are not stated, so they are not_verified. The page gives a flat 'Perfume Notes' list, so the notes are unlayered (D-011). "
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f0f0ec"
-  juice: "#d8b060"
+  glass: "#f2f2ec"
+  opaque: false
+  juice: "#e8e0a0"
   cap: "sculpted"
-  cap_colour: "#8a4a2a"
+  cap_colour: "#9a4a2a"
   label: "band"
   label_size: "large"
-  label_colour: "#f6f2ec"
+  label_colour: "#e9efe6"
+  cap_finish: "wood"
+  collar: "ring"
   source: "rh_mitti_attar"

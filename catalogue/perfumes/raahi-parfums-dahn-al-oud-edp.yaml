@@ -63,13 +63,17 @@ review_notes:
 - The house page gives a flat "Perfume Notes" list (or fewer than 4 layered materials), so the notes are unlayered (D-011).
 - "The notes list also names \"spice\", which is not a single material, so it is left out."
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f2f4f4"
-  juice: "#e8d060"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#e8d880"
   cap: "sculpted"
-  cap_colour: "#7a4a30"
+  cap_colour: "#6a3220"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#f8f8f4"
+  cap_finish: "wood"
+  collar: "ring"
+  label_shape: "rect"
   source: "rh_dahn_al_oud"

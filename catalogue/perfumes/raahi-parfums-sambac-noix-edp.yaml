@@ -70,11 +70,15 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#f2f4f4"
-  juice: "#e8e090"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#e8e070"
   cap: "sculpted"
   cap_colour: "#8a4a2a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#f8f8f4"
+  cap_finish: "wood"
+  collar: "ring"
+  label_shape: "rect"
   source: "rh_sambac_noix"
