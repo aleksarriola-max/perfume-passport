@@ -92,13 +92,16 @@ review_notes:
 - Perfumer is not on the house page and no press was searched, so not_verified.
 - Launch year is not on the house page and no press was searched, so not_verified.
 bottle:
-  body: "flask"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#c8721e"
-  opaque: true
-  cap: "cylinder"
-  cap_colour: "#0e0e0e"
+  glass: "#8a4a1c"
+  opaque: false
+  juice: "#d9741a"
+  cap: "tall-cylinder"
+  cap_colour: "#111111"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8c9a0"
+  label_colour: "#d9a06a"
+  cap_finish: "gloss"
+  collar: "none"
   source: "h"

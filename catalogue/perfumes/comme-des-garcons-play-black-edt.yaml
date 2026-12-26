@@ -90,11 +90,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#eef0f0"
-  juice: "#e6d49a"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#ecdca0"
   cap: "cylinder"
-  cap_colour: "#c4c7ca"
+  cap_colour: "#c9ccd0"
   label: "printed"
   label_size: "large"
   label_colour: "#111111"
+  cap_finish: "metal"
+  collar: "none"
   source: "h"

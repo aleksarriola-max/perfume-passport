@@ -95,12 +95,14 @@ review_notes:
 - Launch year is not on the house page and no press was searched, so not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#a9acb0"
+  shoulders: "rounded"
+  glass: "#b5b5b5"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1a1a1d"
+  cap_colour: "#c9c9c9"
+  accent: "#f5e800"
   label: "printed"
   label_size: "large"
-  label_colour: "#1a1a1d"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
   source: "h"

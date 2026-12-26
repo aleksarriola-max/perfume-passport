@@ -52,12 +52,14 @@ review_notes:
 - Launch year and perfumer are not on the house page and were not verified.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f0f2f0"
-  juice: "#eef0e8"
+  shoulders: "rounded"
+  glass: "#f1f2f1"
+  opaque: false
+  juice: "#f2f1ee"
   cap: "cylinder"
-  cap_colour: "#c4c6ca"
+  cap_colour: "#c8c8cc"
   label: "printed"
   label_size: "large"
   label_colour: "#1a1a1a"
+  cap_finish: "metal"
   source: "h"

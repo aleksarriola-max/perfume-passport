@@ -84,10 +84,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0f0"
-  juice: "#f6e6e6"
+  glass: "#f3f6f6"
+  opaque: false
+  juice: "#f6ece4"
   cap: "cylinder"
-  cap_colour: "#1c1a1c"
+  cap_colour: "#161616"
+  accent: "#4aa3c6"
   label: "printed"
   label_size: "large"
+  label_colour: "#d8453b"
+  cap_finish: "gloss"
+  texture: "smooth"
   source: "fr_page"

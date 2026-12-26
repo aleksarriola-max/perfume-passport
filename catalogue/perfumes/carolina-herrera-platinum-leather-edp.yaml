@@ -77,14 +77,21 @@ review_notes:
 - Concentration, notes and layers come from the house's own product page (carolinaherrera.com); the page names no perfumer
   or launch year unless recorded above.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#cfa95a"
-  juice: "#3c3a34"
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#e6e2d6"
+  opaque: false
+  juice: "#b89a4e"
   cap: "faceted"
-  cap_colour: "#101012"
-  accent: "#c9a063"
+  cap_colour: "#17171a"
+  accent: "#c8a068"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f2ee"
+  label_colour: "#f7f5f0"
+  juice_bottom: "#3a3a33"
+  glass_bottom: "#f4f1ea"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "ch_platinum_leather_edp"

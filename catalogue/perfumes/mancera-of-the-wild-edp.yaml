@@ -99,12 +99,17 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "rounded"
-  glass: "#15120f"
-  opaque: true
+  glass: "#151515"
+  opaque: false
+  juice: "#d9b050"
   cap: "cylinder"
-  cap_colour: "#1a1a1a"
-  accent: "#b8913a"
+  cap_colour: "#151515"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "small"
-  label_colour: "#16130f"
+  label_colour: "#151515"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "striped"
   source: "man"

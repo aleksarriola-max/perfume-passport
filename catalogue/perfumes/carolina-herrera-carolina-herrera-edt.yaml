@@ -81,14 +81,17 @@ review_notes:
 - Launch year 1988 comes from the page's "did you know" line that the original was Mrs Herrera's first perfume, created in
   1988.
 bottle:
-  body: "tall"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#f2f5dc"
-  juice: "#e3ecb0"
+  glass: "#eef0d8"
+  opaque: false
+  juice: "#d8dc8a"
   cap: "block"
-  cap_colour: "#c9a98a"
-  accent: "#c9a98a"
+  cap_colour: "#c9a07a"
+  accent: "#c9a07a"
   label: "printed"
-  label_size: "small"
-  label_colour: "#2a2a2a"
+  label_size: "large"
+  label_colour: "#3a3a3a"
+  cap_finish: "metal"
+  collar: "wide"
   source: "ch_carolina_herrera_edt"

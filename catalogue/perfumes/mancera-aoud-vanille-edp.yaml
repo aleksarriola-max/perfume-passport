@@ -68,13 +68,17 @@ review_notes:
 - 'Launch year and perfumer not verified: the house page names neither. Two small review sites say 2015 (one adds Pierre Montale)
   but they cite nothing and are not treated as independent press.'
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#3a2430"
-  opaque: true
+  glass: "#f4eeee"
+  opaque: false
+  juice: "#3b1d25"
   cap: "cylinder"
-  cap_colour: "#c9a24a"
+  cap_colour: "#c9a24b"
+  accent: "#c9a24b"
   label: "plate"
   label_size: "large"
-  label_colour: "#c9a24a"
+  label_colour: "#c9a24b"
+  juice_bottom: "#e9dfe1"
+  cap_finish: "metal"
   source: "h"

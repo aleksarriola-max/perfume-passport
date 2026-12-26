@@ -79,11 +79,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#e6edf6"
-  juice: "#b9c9e6"
+  glass: "#e4e9f4"
+  opaque: false
+  juice: "#c3d0ea"
   cap: "block"
-  cap_colour: "#9a9c9e"
+  cap_colour: "#a9abae"
   label: "printed"
   label_size: "large"
-  label_colour: "#9a9c9e"
+  label_colour: "#8a8c90"
+  cap_finish: "metal"
   source: "ch_212_men_nyc_edt"

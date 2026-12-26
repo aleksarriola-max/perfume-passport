@@ -100,14 +100,18 @@ review_notes:
 - The page shows an add-to-cart button for 120 ml and an 'instock' tag, but also a 'temporarily unavailable' restock notice.
   Treated as a current product.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f1e4e0"
-  juice: "#a8321f"
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#c4201e"
+  opaque: false
+  juice: "#c2231f"
   cap: "cylinder"
-  cap_colour: "#111111"
-  accent: "#c9a45a"
+  cap_colour: "#151515"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#151515"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

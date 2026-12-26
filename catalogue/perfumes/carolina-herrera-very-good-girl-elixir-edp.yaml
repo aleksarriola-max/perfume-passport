@@ -80,10 +80,15 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#b3122a"
-  opaque: true
+  glass: "#1a1a1c"
+  opaque: false
+  juice: "#d02030"
   cap: "sculpted"
-  cap_colour: "#141414"
-  accent: "#c9a24a"
+  cap_colour: "#141416"
+  accent: "#c9a24b"
   label: "none"
+  label_size: "small"
+  label_colour: "#141416"
+  glass_bottom: "#e63946"
+  cap_finish: "gloss"
   source: "ch_very_good_girl_elixir_edp"

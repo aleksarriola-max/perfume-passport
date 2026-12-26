@@ -73,13 +73,16 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - The house page labels only heart and base notes (no top). Perfumer and launch year are not on the page and were not verified.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f4f4ee"
-  juice: "#ecd77a"
+  glass: "#f6f4ec"
+  opaque: false
+  juice: "#e8d98a"
   cap: "cylinder"
-  cap_colour: "#1a1a1a"
+  cap_colour: "#18181a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f6f6f2"
+  label_colour: "#f7f5f0"
+  juice_bottom: "#f1ecd0"
+  cap_finish: "metal"
   source: "h"

@@ -60,11 +60,13 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "rounded"
-  glass: "#f6f6f6"
+  glass: "#fafafa"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#c4c7ca"
+  cap: "tall-cylinder"
+  cap_colour: "#c9ccd0"
   label: "printed"
   label_size: "large"
   label_colour: "#111111"
+  cap_finish: "metal"
+  collar: "none"
   source: "h"

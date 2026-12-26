@@ -90,12 +90,15 @@ review_notes:
 - The house calls it a 14th-century composition; that is the historical recipe, not a launch year of this product, so launch year stays not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#b9bdc2"
+  shoulders: "rounded"
+  glass: "#b9bcbf"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#a9adb3"
+  cap_colour: "#c4c6c8"
   label: "plate"
   label_size: "small"
-  label_colour: "#4a4648"
+  label_colour: "#2b2b2b"
+  cap_finish: "metal"
+  label_shape: "rect"
+  texture: "smooth"
   source: "fr_page"
