@@ -111,14 +111,19 @@ review_notes:
   Virginia Cedarwood -> cedar; Indonesian Patchouli -> patchouli; Haiti Vetiver -> vetiver; Ambrette Absolute
   -> ambrette.'
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f4e8a8"
-  juice: "#f0dc78"
+  glass: "#f6e9ae"
+  opaque: false
+  juice: "#f2dc80"
   cap: "sculpted"
-  cap_colour: "#dcb878"
-  accent: "#c9a060"
+  cap_colour: "#e0bd78"
+  accent: "#d9b050"
   label: "printed"
   label_size: "small"
   label_colour: "#c9a060"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

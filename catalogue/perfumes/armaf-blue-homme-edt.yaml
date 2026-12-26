@@ -105,13 +105,17 @@ review_notes:
 - 'Page wording read as the same material: Oak moss -> oakmoss.'
 bottle:
   body: "flask"
-  shoulders: "chamfered"
-  glass: "#7cc8d8"
+  shoulders: "rounded"
+  glass: "#7ccad8"
   opaque: true
   cap: "sphere"
-  cap_colour: "#d5d8dc"
-  accent: "#c9ccd0"
+  cap_colour: "#d8dade"
+  accent: "#cfd2d6"
   label: "band"
   label_size: "small"
-  label_colour: "#1c1c1c"
+  label_colour: "#1a1a1c"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

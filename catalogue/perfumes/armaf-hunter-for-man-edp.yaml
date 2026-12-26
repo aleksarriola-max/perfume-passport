@@ -94,14 +94,20 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Page wording read as the same material: Cedar wood -> cedar.'
 bottle:
-  body: "cylinder"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#e8b050"
-  juice: "#e0a040"
+  glass: "#f0c070"
+  opaque: false
+  juice: "#e8b050"
   cap: "cylinder"
-  cap_colour: "#c8ccd0"
-  accent: "#b07a4a"
+  cap_colour: "#dcdee2"
+  accent: "#b88a5a"
   label: "band"
-  label_size: "small"
-  label_colour: "#b88a5a"
+  label_size: "large"
+  label_colour: "#b8885a"
+  juice_bottom: "#e09020"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

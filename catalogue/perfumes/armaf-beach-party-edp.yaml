@@ -73,13 +73,21 @@ review_notes:
   Notes.'
 - 'Page wording read as the same material: Sea Water -> marine.'
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f6b26a"
-  juice: "#4aa8d8"
-  cap: "cylinder"
-  cap_colour: "#8fd3e0"
-  accent: "#f28a2a"
+  glass: "#f28a2e"
+  opaque: false
+  juice: "#f28a2e"
+  cap: "block"
+  cap_colour: "#8fd6dc"
+  accent: "#f28a2e"
   label: "printed"
   label_size: "small"
+  label_colour: "#f4f4f2"
+  juice_bottom: "#2aa3d8"
+  glass_bottom: "#2aa3d8"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

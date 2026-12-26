@@ -80,14 +80,21 @@ review_notes:
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Aromatic Notes, Green
   Notes, Woody Notes.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#c4452a"
-  juice: "#9c1f12"
+  glass: "#d8321a"
+  opaque: false
+  juice: "#d8321a"
   cap: "block"
-  cap_colour: "#1a1a1a"
-  accent: "#c0c4c8"
-  label: "printed"
+  cap_colour: "#141416"
+  accent: "#c8ccd0"
+  label: "band"
   label_size: "large"
-  label_colour: "#f1ece4"
+  label_colour: "#e8e8e8"
+  juice_bottom: "#2a1410"
+  glass_bottom: "#2a1a18"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

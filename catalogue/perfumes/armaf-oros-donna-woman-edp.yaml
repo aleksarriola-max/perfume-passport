@@ -107,7 +107,12 @@ bottle:
   opaque: true
   cap: "sphere"
   cap_colour: "#f0b6c4"
-  accent: "#d9c07a"
+  accent: "#e0c878"
   label: "printed"
   label_size: "small"
+  label_colour: "#e0a060"
+  cap_finish: "matte"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

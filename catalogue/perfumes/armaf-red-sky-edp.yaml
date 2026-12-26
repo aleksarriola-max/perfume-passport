@@ -95,12 +95,16 @@ review_notes:
 bottle:
   body: "pyramid"
   shoulders: "chamfered"
-  glass: "#a81c24"
+  glass: "#a31c26"
   opaque: true
   cap: "faceted"
-  cap_colour: "#d9bb86"
+  cap_colour: "#dcc088"
   accent: "#d9bb86"
   label: "plate"
   label_size: "small"
   label_colour: "#d9bb86"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

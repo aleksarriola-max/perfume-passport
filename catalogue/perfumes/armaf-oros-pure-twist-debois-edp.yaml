@@ -85,13 +85,17 @@ review_notes:
 - The top line "Woody Musk Bergamot" runs materials together and is left out as ambiguous (bergamot is therefore not listed).
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
+  shoulders: "rounded"
   glass: "#141414"
   opaque: true
   cap: "sphere"
   cap_colour: "#141414"
-  accent: "#d9b34a"
+  accent: "#e0bc48"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b34a"
+  label_colour: "#e6c24e"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

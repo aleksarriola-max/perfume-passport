@@ -87,13 +87,17 @@ review_notes:
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Fruity Notes.'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#c8c8cc"
+  shoulders: "square"
+  glass: "#c8ccd0"
   opaque: true
   cap: "faceted"
-  cap_colour: "#b8b8bc"
-  accent: "#d41f1f"
+  cap_colour: "#c8ccd0"
+  accent: "#e0261f"
   label: "printed"
   label_size: "large"
-  label_colour: "#2a2a2a"
+  label_colour: "#1a1a1c"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

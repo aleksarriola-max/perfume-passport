@@ -86,13 +86,17 @@ review_notes:
 - '"Amber Woody Rose" (top) is a run-together phrase, not a clear single material, and is left out. Agarwood is stored as oud.'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#5a1a12"
+  shoulders: "rounded"
+  glass: "#5c1c14"
   opaque: true
   cap: "sphere"
   cap_colour: "#141414"
-  accent: "#d9b34a"
+  accent: "#e0bc48"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9b34a"
+  label_colour: "#e6c24e"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

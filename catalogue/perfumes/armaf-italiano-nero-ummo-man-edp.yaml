@@ -80,12 +80,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#1c1c1c"
+  glass: "#1e1c1c"
   opaque: true
   cap: "block"
   cap_colour: "#d8dadc"
   accent: "#2a2a2a"
   label: "printed"
   label_size: "small"
-  label_colour: "#8a8a8a"
+  label_colour: "#3a3a3a"
+  cap_finish: "metal"
+  collar: "wide"
+  texture: "crackle"
   source: "h"

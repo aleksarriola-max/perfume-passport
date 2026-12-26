@@ -110,14 +110,18 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
 - '"Aquatic Notes" (heart) is generic and left out.'
 bottle:
-  body: "flask"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#f2c24a"
+  glass: "#f2d44a"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1a1a1c"
-  accent: "#1a1a1c"
-  label: "printed"
-  label_size: "small"
-  label_colour: "#1a1a1a"
+  cap_colour: "#141416"
+  accent: "#141416"
+  label: "band"
+  label_size: "large"
+  label_colour: "#141416"
+  cap_finish: "matte"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

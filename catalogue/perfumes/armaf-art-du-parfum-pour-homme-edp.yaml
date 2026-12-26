@@ -98,12 +98,17 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f0f0ee"
+  shoulders: "rounded"
+  glass: "#f2f2f1"
   opaque: true
   cap: "block"
-  cap_colour: "#1c1c1c"
-  accent: "#c9ccd0"
+  cap_colour: "#c3c6c9"
+  accent: "#c3c6c9"
   label: "printed"
   label_size: "large"
+  label_colour: "#151515"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

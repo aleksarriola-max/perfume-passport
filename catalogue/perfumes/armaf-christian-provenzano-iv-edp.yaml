@@ -90,13 +90,17 @@ review_notes:
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Fruits, Woody.'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#e2b49a"
+  shoulders: "square"
+  glass: "#e8b090"
   opaque: true
   cap: "faceted"
-  cap_colour: "#dca48a"
-  accent: "#b8401a"
+  cap_colour: "#e0a888"
+  accent: "#d84818"
   label: "printed"
   label_size: "large"
-  label_colour: "#2a2a2a"
+  label_colour: "#3a2a2a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

@@ -97,11 +97,16 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#2f4a22"
+  glass: "#2c4a20"
+  opaque: false
   juice: "#3a5a22"
   cap: "sculpted"
   cap_colour: "#1a1a1a"
   accent: "#2a2a2a"
   label: "none"
   label_size: "small"
+  juice_bottom: "#2a4418"
+  cap_finish: "gloss"
+  collar: "wide"
+  texture: "ribbed"
   source: "h"

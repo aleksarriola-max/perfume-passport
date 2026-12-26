@@ -89,14 +89,18 @@ review_notes:
   The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not
   stated on the page and no press was searched, so they are not_verified.
 bottle:
-  body: "cylinder"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#15151a"
+  glass: "#0e0e10"
   opaque: true
   cap: "dome"
-  cap_colour: "#15151a"
-  accent: "#c8c8cc"
+  cap_colour: "#0e0e10"
+  accent: "#c8ccd0"
   label: "printed"
   label_size: "large"
-  label_colour: "#e6e6ea"
+  label_colour: "#f0f0f2"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

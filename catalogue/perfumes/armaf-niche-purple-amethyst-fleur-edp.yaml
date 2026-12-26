@@ -95,14 +95,21 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Page wording read as the same material: Rose essence -> rose; Rose absolute -> rose.'
 bottle:
-  body: "round"
-  shoulders: "chamfered"
-  glass: "#e0d4ec"
-  juice: "#e8c4dc"
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#ece2f2"
+  opaque: false
+  juice: "#e6cbec"
   cap: "cylinder"
-  cap_colour: "#c8c0dc"
+  cap_colour: "#d6d4e0"
   accent: "#c8c0dc"
   label: "plate"
   label_size: "small"
   label_colour: "#16161a"
+  juice_bottom: "#d8b4e6"
+  glass_bottom: "#c8a8e0"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

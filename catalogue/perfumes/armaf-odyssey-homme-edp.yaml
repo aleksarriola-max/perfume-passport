@@ -86,14 +86,19 @@ review_notes:
   Launch year is not stated on the page and no press was searched, so it is not_verified.
 - '''Woody Accords'' in the base is generic and dropped.'
 bottle:
-  body: "flask"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#4a4547"
-  opaque: true
-  cap: "block"
-  cap_colour: "#3a3637"
-  accent: "#3a3637"
+  glass: "#3a3532"
+  opaque: false
+  juice: "#4a4440"
+  cap: "cylinder"
+  cap_colour: "#4a4644"
+  accent: "#4a4644"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8d4d0"
+  label_colour: "#f0f0f0"
+  cap_finish: "matte"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

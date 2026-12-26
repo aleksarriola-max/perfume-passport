@@ -92,14 +92,18 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
 - The house lists "green notes", "salt and mineral notes" in the top; they are generic or ambiguous and left out.
 bottle:
-  body: "flask"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#7f9bb5"
+  glass: "#7a93ad"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#d4d6d8"
-  accent: "#c8cacc"
+  cap_colour: "#d0d4d8"
+  accent: "#d0d4d8"
   label: "printed"
-  label_size: "small"
-  label_colour: "#e8eef4"
+  label_size: "large"
+  label_colour: "#7a93ad"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "dotted"
   source: "h"

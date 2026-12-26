@@ -77,14 +77,18 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Left out of the notes (generic term, typo, ambiguous or conflicting wording): Floral notes.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#d8e6d4"
+  glass: "#f0b4cc"
   opaque: true
   cap: "flat"
-  cap_colour: "#d6cce0"
-  accent: "#d4a838"
-  label: "printed"
-  label_size: "small"
-  label_colour: "#d4a838"
+  cap_colour: "#c8bcd8"
+  accent: "#d9a83a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#cfe8d0"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "round"
+  texture: "dotted"
   source: "h"

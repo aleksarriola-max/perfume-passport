@@ -82,14 +82,21 @@ review_notes:
 - Base note printed 'Andalwood' by the house; read as sandalwood (typo). Agarwood
   stored as oud (same material).
 bottle:
-  body: "flask"
+  body: "faceted"
   shoulders: "rounded"
-  glass: "#f0cf6a"
-  juice: "#e0b030"
-  cap: "faceted"
-  cap_colour: "#d9b878"
-  accent: "#d9b878"
+  glass: "#e0b43a"
+  opaque: false
+  juice: "#e0b43a"
+  cap: "sculpted"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#e8d79a"
+  label_colour: "#e8cf8a"
+  juice_bottom: "#d8d2c0"
+  glass_bottom: "#d8d2c0"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
+  texture: "crackle"
   source: "h"

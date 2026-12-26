@@ -95,13 +95,17 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 bottle:
   body: "pyramid"
-  shoulders: "chamfered"
-  glass: "#e8e8ea"
+  shoulders: "rounded"
+  glass: "#16161a"
   opaque: true
   cap: "flared"
-  cap_colour: "#222222"
-  accent: "#c8ccd0"
+  cap_colour: "#d8dade"
+  accent: "#d8dade"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8e8ea"
+  label_colour: "#f0f0f0"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

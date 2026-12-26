@@ -96,14 +96,18 @@ review_notes:
 - The house page URL spells the slug 'silage'; the title and description spell Sillage. No launch year or perfumer on the
   house page; both not verified (no further lookup beyond the house page).
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#e4e8ee"
+  glass: "#eef0f2"
   opaque: true
   cap: "block"
-  cap_colour: "#c9cdd2"
-  accent: "#2f4a6e"
+  cap_colour: "#c8ccd0"
+  accent: "#3a5f8a"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
   label_colour: "#f4f4f4"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

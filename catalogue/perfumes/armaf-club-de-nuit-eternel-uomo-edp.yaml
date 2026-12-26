@@ -97,7 +97,7 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#b01820"
+  glass: "#c8102a"
   opaque: true
   cap: "block"
   cap_colour: "#c4c8cc"
@@ -105,4 +105,8 @@ bottle:
   label: "plate"
   label_size: "small"
   label_colour: "#c4c8cc"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
+  texture: "ribbed"
   source: "h"

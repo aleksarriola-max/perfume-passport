@@ -78,11 +78,18 @@ review_notes:
 bottle:
   body: "pyramid"
   shoulders: "rounded"
-  glass: "#8a1c3a"
-  opaque: true
+  glass: "#b86a78"
+  opaque: false
+  juice: "#86183a"
   cap: "flared"
-  cap_colour: "#2a2c3a"
-  accent: "#d9b96a"
+  cap_colour: "#23232c"
+  accent: "#d9b050"
   label: "printed"
   label_size: "small"
+  label_colour: "#d9b050"
+  juice_bottom: "#c9552c"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

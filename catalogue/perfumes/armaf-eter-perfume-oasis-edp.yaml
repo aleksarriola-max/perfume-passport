@@ -109,14 +109,19 @@ review_notes:
 - The house's top line also lists 'Pear Plum'; it is ambiguous (pear or plum) so it
   is left out rather than guessed.
 bottle:
-  body: "flask"
+  body: "faceted"
   shoulders: "rounded"
-  glass: "#d9431f"
-  opaque: true
-  cap: "faceted"
-  cap_colour: "#d9b878"
-  accent: "#d9b878"
+  glass: "#e8501f"
+  opaque: false
+  juice: "#e8501f"
+  cap: "sculpted"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9b878"
+  label_colour: "#f0dca0"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
+  texture: "crackle"
   source: "h"

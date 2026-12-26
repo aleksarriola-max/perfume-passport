@@ -79,8 +79,8 @@ review_notes:
 - The top line "Amber Vanilla Bergamot" runs three materials together without separators and is left out as ambiguous.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#e8cf6a"
+  shoulders: "rounded"
+  glass: "#ecd45a"
   opaque: true
   cap: "sphere"
   cap_colour: "#141414"
@@ -88,4 +88,8 @@ bottle:
   label: "plate"
   label_size: "large"
   label_colour: "#141414"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

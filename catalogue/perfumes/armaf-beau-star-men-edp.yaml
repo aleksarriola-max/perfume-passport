@@ -83,12 +83,18 @@ review_notes:
 - 'Page wording read as the same material: Marine note -> marine; Bay Leaf -> bay; is Sandal -> sandalwood.'
 bottle:
   body: "tall"
-  shoulders: "square"
+  shoulders: "rounded"
   glass: "#e8ecf8"
+  opaque: false
   juice: "#a9b0e6"
-  cap: "block"
-  cap_colour: "#c9ccd2"
+  cap: "faceted"
+  cap_colour: "#dfe4f4"
   accent: "#c9ccd2"
-  label: "printed"
+  label: "plate"
   label_size: "small"
+  label_colour: "#c9ccd2"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "round"
+  texture: "smooth"
   source: "h"

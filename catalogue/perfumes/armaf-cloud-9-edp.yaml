@@ -111,14 +111,19 @@ review_notes:
   -> ginger; Indian Sandalwood -> sandalwood; Incense Somalia -> incense; Dry Amber -> amber; Tonka ->
   tonka bean.'
 bottle:
-  body: "cylinder"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#5fd0bc"
+  glass: "#5ed0c0"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#5fd0bc"
+  cap_colour: "#5ed4c4"
   accent: "#c98a60"
   label: "printed"
   label_size: "small"
   label_colour: "#c98a60"
+  glass_bottom: "#4db8d8"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

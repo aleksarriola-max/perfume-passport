@@ -132,14 +132,18 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
 - '"Icy Accord" in the top is generic and left out.'
 bottle:
-  body: "flask"
+  body: "round"
   shoulders: "rounded"
-  glass: "#23418a"
+  glass: "#1f3c8a"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#c9d3de"
-  accent: "#c0c8d2"
+  cap_colour: "#d8dae0"
+  accent: "#d8dae0"
   label: "printed"
-  label_size: "small"
-  label_colour: "#e8e8ea"
+  label_size: "large"
+  label_colour: "#d0d2d8"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

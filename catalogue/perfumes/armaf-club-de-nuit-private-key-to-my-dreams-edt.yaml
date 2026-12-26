@@ -89,14 +89,18 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop), which labels top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no other source was used, so both are not_verified.
 - "Left out: base entry 'Vanilla Patchouli' is ambiguous (one material or two). The page's browser title reads 'Blue Iconic', which is a leftover; the product heading is used."
 bottle:
-  body: "square"
+  body: "round"
   shoulders: "rounded"
-  glass: "#14141a"
+  glass: "#141416"
   opaque: true
   cap: "dome"
-  cap_colour: "#3a3a40"
-  accent: "#7a7a82"
+  cap_colour: "#3a3a3e"
+  accent: "#55555a"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8d8dc"
+  label_colour: "#d8d8d6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

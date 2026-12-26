@@ -68,13 +68,17 @@ review_notes:
 - 'Draft: fewer than 4 named notes on the house page.'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#e0b878"
+  shoulders: "square"
+  glass: "#e8b078"
   opaque: true
   cap: "faceted"
-  cap_colour: "#d9a878"
-  accent: "#d9a878"
+  cap_colour: "#e4a880"
+  accent: "#1c1c2a"
   label: "printed"
   label_size: "large"
-  label_colour: "#1c1c1c"
+  label_colour: "#3a2a22"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

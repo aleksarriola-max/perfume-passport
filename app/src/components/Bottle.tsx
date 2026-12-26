@@ -78,7 +78,7 @@ function bodyPath(look: BottleLook): { d: string; top: number; w: number; h: num
   return { d, top: y, w, h, x };
 }
 
-function capPath(look: BottleLook, top: number, bodyW: number): { d: string; neck: string } {
+function capPath(look: BottleLook, top: number, bodyW: number): { d: string; neck: string; box: [number, number, number, number] } {
   const neckH = 7;
   const neckW = Math.min(22, bodyW * 0.32);
   const ny = top - neckH;
@@ -129,7 +129,9 @@ function capPath(look: BottleLook, top: number, bodyW: number): { d: string; nec
       d = `M${cx - 14} ${by} c-10 -10 -12 -30 0 -40 c8 -7 20 -7 28 0 c12 10 10 30 0 40 z`;
       break;
   }
-  return { d, neck };
+  const bw = { block: Math.max(30, bodyW * 0.55), flared: Math.max(36, bodyW * 0.72), cylinder: 30, "tall-cylinder": 22, dome: 40, sphere: 36, faceted: 36, flat: Math.max(26, bodyW * 0.5), sculpted: 28 }[look.cap];
+  const bh = { block: 30, flared: 40, cylinder: 28, "tall-cylinder": 52, dome: 24, sphere: 36, faceted: 40, flat: 12, sculpted: 40 }[look.cap];
+  return { d, neck, box: [cx - bw / 2, by - bh, bw, bh] };
 }
 
 const luminance = (hex: string) => {
@@ -238,9 +240,64 @@ function DescribedBottle({ look, house, name, id }: { look: BottleLook; house: s
     );
   }
 
+  const tx = look.texture;
+  const lineInk = luminance(surface) > 0.5 ? "#1c2340" : "#ffffff";
+  let texture: ReactElement | null = null;
+  if (tx === "fluted" || tx === "striped") {
+    const step = tx === "fluted" ? 5 : 8;
+    texture = (
+      <g stroke={lineInk} strokeOpacity={tx === "fluted" ? 0.22 : 0.3} strokeWidth={tx === "fluted" ? 0.8 : 2.4}>
+        {Array.from({ length: Math.floor(body.w / step) }, (_, i) => (
+          <line key={i} x1={body.x + step / 2 + i * step} x2={body.x + step / 2 + i * step} y1={body.top + 4} y2={BASE - 3} />
+        ))}
+      </g>
+    );
+  } else if (tx === "ribbed") {
+    texture = (
+      <g stroke={lineInk} strokeOpacity="0.22" strokeWidth="0.8">
+        {Array.from({ length: Math.floor(body.h / 6) }, (_, i) => (
+          <line key={i} x1={body.x} x2={body.x + body.w} y1={body.top + 6 + i * 6} y2={body.top + 6 + i * 6} />
+        ))}
+      </g>
+    );
+  } else if (tx === "dotted") {
+    texture = (
+      <g fill={lineInk} fillOpacity="0.25">
+        {Array.from({ length: Math.floor(body.h / 9) * Math.floor(body.w / 9) }, (_, i) => {
+          const cols = Math.floor(body.w / 9);
+          const r = Math.floor(i / cols), c = i % cols;
+          return <circle key={i} cx={body.x + 5 + c * 9 + (r % 2) * 4} cy={body.top + 8 + r * 9} r="1.2" />;
+        })}
+      </g>
+    );
+  } else if (tx === "crackle") {
+    texture = (
+      <path d={`M${body.x + 6} ${body.top + 20} l14 10 l-6 14 l16 8 M${body.x + body.w - 8} ${body.top + 14} l-12 16 l8 12 l-10 14 M${body.x + 20} ${BASE - 30} l16 -6 l8 12 l18 -4`} fill="none" stroke={lineInk} strokeOpacity="0.28" strokeWidth="0.7" />
+    );
+  }
+  const finish = look.cap_finish;
+  const capGrain = finish === "wood" ? (
+    <g clipPath={`url(#capclip-${id})`} stroke={shade(look.cap_colour, -0.4)} strokeOpacity="0.45" strokeWidth="0.6" fill="none">
+      {Array.from({ length: 8 }, (_, i) => (
+        <path key={i} d={`M${W / 2 - 22 + i * 6} ${cap.box[1]} q3 ${cap.box[3] / 3} 0 ${cap.box[3] / 2} t1 ${cap.box[3] / 2}`} />
+      ))}
+    </g>
+  ) : finish === "stone" ? (
+    <g clipPath={`url(#capclip-${id})`} fill={shade(look.cap_colour, -0.45)} fillOpacity="0.4">
+      {Array.from({ length: 14 }, (_, i) => (
+        <circle key={i} cx={cap.box[0] + ((i * 37) % 100) / 100 * cap.box[2]} cy={cap.box[1] + ((i * 53) % 100) / 100 * cap.box[3]} r="0.7" />
+      ))}
+    </g>
+  ) : null;
+  const capGlow = finish === "gloss" || finish === "glass" ? 0.5 : finish === "metal" ? 0.4 : 0;
+  const collarW = look.collar === "wide" ? body.w * 0.6 : look.collar === "ring" ? Math.min(30, body.w * 0.46) : 0;
+  const collarCol = look.accent ?? (finish === "metal" ? "#c9bc9b" : shade(look.cap_colour, 0.15));
+  const shape = look.label_shape ?? "rect";
+
   return (
     <>
       <defs>
+        <clipPath id={`capclip-${id}`}><path d={cap.d} /></clipPath>
         <clipPath id={`body-${id}`}><path d={body.d} /></clipPath>
         <linearGradient id={`light-${id}`} x1="0" x2="1">
           <stop offset="0" stopColor="#000" stopOpacity="0.16" />
@@ -252,7 +309,11 @@ function DescribedBottle({ look, house, name, id }: { look: BottleLook; house: s
         </linearGradient>
         <linearGradient id={`juice-${id}`} x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor={juice ? shade(juice, 0.12) : "#fff"} />
-          <stop offset="1" stopColor={juice ? shade(juice, -0.18) : "#fff"} />
+          <stop offset="1" stopColor={juice ? (look.juice_bottom ?? shade(juice, -0.18)) : "#fff"} />
+        </linearGradient>
+        <linearGradient id={`glass-${id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0.25" stopColor={look.glass} />
+          <stop offset="1" stopColor={look.glass_bottom ?? look.glass} />
         </linearGradient>
         <linearGradient id={`cap-${id}`} x1="0" x2="1">
           <stop offset="0" stopColor={capDark} stopOpacity="0.55" />
@@ -264,8 +325,9 @@ function DescribedBottle({ look, house, name, id }: { look: BottleLook; house: s
       <ellipse cx={W / 2} cy={BASE + 3} rx={body.w / 2 + 6} ry="4" fill="#1c2340" opacity="0.14" />
       <path d={cap.neck} fill={look.accent ?? "#c9bc9b"} />
       <path d={cap.neck} fill="#000" opacity="0.18" />
+      {collarW > 0 && <rect x={(W - collarW) / 2} y={body.top - 4} width={collarW} height="6" rx="1.5" fill={collarCol} stroke="#1c2340" strokeOpacity="0.35" strokeWidth="0.6" />}
       <g clipPath={`url(#body-${id})`}>
-        <path d={body.d} fill={look.glass} />
+        <path d={body.d} fill={look.glass_bottom ? `url(#glass-${id})` : look.glass} />
         {!look.opaque && juice && (
           <>
             <rect x={body.x} y={juiceTop} width={body.w} height={BASE - juiceTop} fill={`url(#juice-${id})`} opacity="0.92" />
@@ -274,16 +336,29 @@ function DescribedBottle({ look, house, name, id }: { look: BottleLook; house: s
         )}
         {!look.opaque && <rect x={body.x} y={BASE - 9} width={body.w} height="9" fill={glassBase} opacity="0.35" />}
         {!look.opaque && <rect x={body.x} y={BASE - 9} width={body.w} height="1" fill="#fff" opacity="0.5" />}
+        {texture}
         <path d={body.d} fill={`url(#light-${id})`} />
         <rect x={body.x + body.w * 0.78} y={body.top + 8} width="1.6" height={body.h * 0.55} rx="0.8" fill="#fff" opacity="0.28" />
       </g>
-      {look.label === "plate" && (
+      {look.label === "plate" && shape === "rect" && (
         <rect x={lx} y={ly} width={lw} height={lh} fill={label} stroke="#1c2340" strokeOpacity="0.28" strokeWidth="0.6" />
+      )}
+      {look.label === "plate" && shape === "round" && (
+        <ellipse cx={W / 2} cy={ly + lh / 2} rx={Math.min(lw, lh) / 2 + 3} ry={Math.min(lw, lh) / 2 + 3} fill={label} stroke="#1c2340" strokeOpacity="0.28" strokeWidth="0.6" />
+      )}
+      {look.label === "plate" && shape === "oval" && (
+        <ellipse cx={W / 2} cy={ly + lh / 2} rx={lw / 2} ry={lh / 2} fill={label} stroke="#1c2340" strokeOpacity="0.28" strokeWidth="0.6" />
+      )}
+      {look.label === "plate" && shape === "arch" && (
+        <path d={`M${lx} ${ly + lh} v-${lh * 0.7} a${lw / 2} ${lh * 0.3} 0 0 1 ${lw} 0 v${lh * 0.7} z`} fill={label} stroke="#1c2340" strokeOpacity="0.28" strokeWidth="0.6" />
       )}
       {text}
       <path d={body.d} fill="none" stroke="#1c2340" strokeOpacity="0.42" />
       <path d={cap.d} fill={look.cap_colour} stroke="#1c2340" strokeOpacity="0.32" />
       <path d={cap.d} fill={`url(#cap-${id})`} />
+      {capGrain}
+      {capGlow > 0 && <rect x={cap.box[0] + cap.box[2] * 0.2} y={cap.box[1] + 2} width="2" height={cap.box[3] - 4} rx="1" fill="#fff" opacity={capGlow} clipPath={`url(#capclip-${id})`} />}
+      {finish === "matte" && <path d={cap.d} fill={look.cap_colour} opacity="0.35" />}
       {look.accent && look.cap !== "sphere" && look.cap !== "sculpted" && (
         <path d={cap.neck} fill="none" stroke={look.accent} strokeWidth="2" />
       )}

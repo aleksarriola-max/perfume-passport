@@ -102,12 +102,17 @@ review_notes:
 - 'Page wording read as the same material: Litchi -> lychee.'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f4f1ee"
+  shoulders: "rounded"
+  glass: "#f4f4f3"
   opaque: true
   cap: "block"
-  cap_colour: "#d3202a"
-  accent: "#c9ccd0"
+  cap_colour: "#c3c6c9"
+  accent: "#d3202a"
   label: "printed"
   label_size: "large"
+  label_colour: "#d3202a"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

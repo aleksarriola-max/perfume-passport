@@ -86,14 +86,18 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Page wording read as the same material: Cacao -> cocoa.'
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#5a1420"
+  glass: "#5a1422"
   opaque: true
   cap: "dome"
-  cap_colour: "#5a1420"
+  cap_colour: "#5a1422"
   accent: "#d9a07a"
   label: "printed"
   label_size: "large"
-  label_colour: "#e0b890"
+  label_colour: "#e0b080"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

@@ -112,14 +112,18 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
 - '"Citrus Fizz" and "Watery Accords" (top) are generic and left out.'
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#e8801f"
+  glass: "#f0952a"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#c4c8cc"
-  accent: "#c4c8cc"
+  cap_colour: "#d4d6da"
+  accent: "#d4d6da"
   label: "printed"
   label_size: "large"
-  label_colour: "#ffffff"
+  label_colour: "#d0d2d6"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

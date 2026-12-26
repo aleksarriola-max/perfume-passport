@@ -92,13 +92,19 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Page wording read as the same material: Tagetus -> tagetes; Agarwood -> oud.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f0a040"
-  juice: "#d9741c"
+  glass: "#f0a030"
+  opaque: false
+  juice: "#e8801c"
   cap: "cylinder"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#e0cc80"
+  accent: "#e0cc8a"
   label: "printed"
   label_size: "small"
+  label_colour: "#e8b060"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

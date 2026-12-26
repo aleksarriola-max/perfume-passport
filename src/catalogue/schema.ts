@@ -67,6 +67,13 @@ export const BottleSchema = z.strictObject({
   label: z.enum(["none", "plate", "band", "printed"]),
   label_size: z.enum(["small", "large"]).default("small"),
   label_colour: Hex.optional(),
+  // Finer detail, all optional (spec 3.7: what the real bottle looks like, so people can tell bottles apart)
+  juice_bottom: Hex.optional(),       // colour of the liquid at the base when it fades (ombre)
+  glass_bottom: Hex.optional(),       // colour of the glass at the base when it fades or is tinted at the foot
+  cap_finish: z.enum(["matte", "gloss", "metal", "wood", "glass", "stone"]).optional(),
+  collar: z.enum(["none", "ring", "wide"]).optional(), // trim between neck and body
+  label_shape: z.enum(["rect", "round", "oval", "arch"]).optional(),
+  texture: z.enum(["smooth", "fluted", "ribbed", "dotted", "striped", "crackle"]).optional(),
   source: z.string(),                 // key in sources: the official page the bottle was observed on
 });
 

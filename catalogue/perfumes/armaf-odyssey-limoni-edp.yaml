@@ -85,14 +85,18 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
 - Same name on other pages (odyssey-limoni-3-4, odyssey-limoni-311929, size listings); one passport. "Marine Notes" (heart) is generic and "Blue Tea" (base) is not a clearly identified material, so both are left out.
 bottle:
-  body: "flask"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#c8e84a"
+  glass: "#c4e84a"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#f2e21c"
-  accent: "#f2e21c"
-  label: "printed"
-  label_size: "small"
-  label_colour: "#1a1a1a"
+  cap_colour: "#f5e21c"
+  accent: "#f5e21c"
+  label: "band"
+  label_size: "large"
+  label_colour: "#c4e84a"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

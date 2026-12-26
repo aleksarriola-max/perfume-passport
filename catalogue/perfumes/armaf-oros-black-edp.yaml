@@ -93,13 +93,17 @@ review_notes:
 - '"Woody accords" (heart) is generic and left out. The page lists the materials as run-together text; each word is read as one note.'
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#26262a"
+  shoulders: "rounded"
+  glass: "#141416"
   opaque: true
   cap: "block"
-  cap_colour: "#1f1f22"
-  accent: "#c0c0c4"
+  cap_colour: "#141416"
+  accent: "#c8ccd0"
   label: "plate"
   label_size: "large"
-  label_colour: "#c8c8cc"
+  label_colour: "#c8ccd0"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

@@ -72,14 +72,16 @@ review_notes:
   stated on the page and no press was searched, so they are not_verified.
 - 'Page wording read as the same material: Wild Berries -> berries; White Musk -> musk.'
 bottle:
-  body: "sculpted"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#f0a898"
+  glass: "#f0a8a0"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#f0a8a0"
-  accent: "#d9a888"
-  label: "printed"
+  cap_colour: "#f2b0a8"
+  accent: "#e8b888"
+  label: "none"
   label_size: "small"
-  label_colour: "#d9a870"
+  cap_finish: "gloss"
+  collar: "wide"
+  texture: "fluted"
   source: "h"

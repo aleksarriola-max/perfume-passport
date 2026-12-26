@@ -82,5 +82,11 @@ export interface BottleLook {
   label: "none" | "plate" | "band" | "printed";
   label_size: "small" | "large";
   label_colour?: string;
+  juice_bottom?: string;
+  glass_bottom?: string;
+  cap_finish?: "matte" | "gloss" | "metal" | "wood" | "glass" | "stone";
+  collar?: "none" | "ring" | "wide";
+  label_shape?: "rect" | "round" | "oval" | "arch";
+  texture?: "smooth" | "fluted" | "ribbed" | "dotted" | "striped" | "crackle";
   source: string;
 }
