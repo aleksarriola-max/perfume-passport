@@ -76,10 +76,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#d2a95e"
+  glass: "#d8a860"
   opaque: true
   cap: "block"
-  cap_colour: "#d6ae66"
+  cap_colour: "#d8a860"
+  accent: "#e8c890"
   label: "printed"
   label_size: "large"
+  label_colour: "#7a5028"
+  cap_finish: "metal"
   source: "ah_aogold_200"

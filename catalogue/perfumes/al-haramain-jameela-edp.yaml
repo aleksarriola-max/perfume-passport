@@ -81,12 +81,14 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#f3f0e8"
+  glass: "#f6f4ee"
   opaque: true
   cap: "sphere"
-  cap_colour: "#d9b960"
-  accent: "#d9b960"
+  cap_colour: "#d8c070"
+  accent: "#d8b040"
   label: "plate"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#1c1c1c"
+  cap_finish: "metal"
+  label_shape: "arch"
   source: "ah_page"

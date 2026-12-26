@@ -80,12 +80,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#1a7cb8"
-  opaque: true
-  cap: "flared"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  glass: "#1c78c8"
+  opaque: false
+  juice: "#1c78c8"
+  cap: "cylinder"
+  cap_colour: "#d8c068"
+  accent: "#d8c068"
   label: "printed"
-  label_size: "large"
-  label_colour: "#d9b96a"
+  label_size: "small"
+  label_colour: "#c8a850"
+  cap_finish: "metal"
+  collar: "ring"
   source: "kh_page"

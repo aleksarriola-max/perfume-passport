@@ -79,12 +79,16 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#5a4818"
-  opaque: true
+  glass: "#9a6a22"
+  opaque: false
+  juice: "#7a4e14"
   cap: "block"
-  cap_colour: "#3a2a1e"
-  accent: "#d4aa4a"
+  cap_colour: "#3a2418"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f2ead8"
+  label_colour: "#f2e8d8"
+  juice_bottom: "#6a4210"
+  cap_finish: "wood"
+  collar: "ring"
   source: "ah_page"

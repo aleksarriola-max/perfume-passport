@@ -96,11 +96,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#1e1e20"
+  glass: "#1a1a1c"
   opaque: true
   cap: "block"
-  cap_colour: "#26262a"
+  cap_colour: "#1a1a1c"
   label: "plate"
   label_size: "large"
-  label_colour: "#3a3a3e"
+  label_colour: "#2a2a2c"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
   source: "ah_page"

@@ -51,11 +51,14 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "square"
-  glass: "#e8a0b0"
+  glass: "#eaa8b8"
   opaque: true
-  cap: "flared"
-  cap_colour: "#e0b830"
-  accent: "#e0b830"
+  cap: "tall-cylinder"
+  cap_colour: "#d8b030"
+  accent: "#d8b030"
   label: "none"
   label_size: "small"
+  glass_bottom: "#e07a90"
+  cap_finish: "metal"
+  collar: "wide"
   source: "ah_page"

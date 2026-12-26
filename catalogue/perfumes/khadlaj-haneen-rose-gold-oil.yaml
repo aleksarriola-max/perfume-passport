@@ -91,11 +91,15 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#e8a898"
-  opaque: true
+  glass: "#f0d8c0"
+  opaque: false
+  juice: "#e8c8a0"
   cap: "dome"
-  cap_colour: "#e8a898"
-  accent: "#ececec"
+  cap_colour: "#e8b0a0"
+  accent: "#e0507a"
   label: "none"
   label_size: "small"
+  label_colour: "#e8b0a0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "kh_page"

@@ -108,12 +108,15 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "square"
-  glass: "#dcdedf"
-  juice: "#eef0dc"
+  glass: "#e4e6e2"
+  opaque: false
+  juice: "#e8e6c0"
   cap: "sculpted"
   cap_colour: "#d8dadc"
   accent: "#c8cacc"
   label: "printed"
   label_size: "small"
   label_colour: "#d8d4a0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "ah_page"

@@ -49,12 +49,15 @@ review_notes:
 - "Concentration and notes come from the house's own product page on its official shop (shop.alharamainperfumes.com). Launch year and perfumer are not stated there and no other source was used, so both are not_verified."
 - "Draft: the house page lists no notes, so the passport has none. Family, seasons, occasions and tags are placeholders."
 bottle:
-  body: "rectangle"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#e872c0"
+  glass: "#e870c8"
   opaque: true
   cap: "block"
-  cap_colour: "#e872c0"
+  cap_colour: "#e870c8"
+  accent: "#e4e4b8"
   label: "none"
   label_size: "small"
+  cap_finish: "matte"
+  collar: "none"
   source: "ah_page"

@@ -50,12 +50,13 @@ review_notes:
 - "Draft: the house page lists no notes, so the passport has none. Family, seasons, occasions and tags are placeholders."
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f4f4f4"
+  shoulders: "square"
+  glass: "#f2f2f4"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#dcdcdc"
+  cap_colour: "#d0d0d4"
   label: "printed"
-  label_size: "small"
-  label_colour: "#5a2a3a"
+  label_size: "large"
+  label_colour: "#303034"
+  cap_finish: "gloss"
   source: "ah_page"

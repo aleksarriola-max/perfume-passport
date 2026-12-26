@@ -81,14 +81,18 @@ review_notes:
 - The page text gives an explicit order (opens with, heart, base), so layers are house_prose.
 - Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
 bottle:
-  body: "cylinder"
-  shoulders: "rounded"
-  glass: "#6e6a68"
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#8a8a8c"
   opaque: true
-  cap: "dome"
-  cap_colour: "#6e6a68"
-  accent: "#c9ccd0"
+  cap: "block"
+  cap_colour: "#7c7c80"
+  accent: "#c8c8cc"
   label: "printed"
   label_size: "small"
-  label_colour: "#e0e0e0"
+  label_colour: "#e8e4e0"
+  glass_bottom: "#c0bcb8"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "kh_page"

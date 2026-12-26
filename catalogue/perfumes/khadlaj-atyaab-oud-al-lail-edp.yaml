@@ -67,14 +67,19 @@ review_notes:
 - The page names materials but its order is incomplete (a layer is generic or missing), so the notes are one unlayered list.
 - Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#e8b030"
-  juice: "#d98a14"
+  glass: "#e8a020"
+  opaque: false
+  juice: "#e8a020"
   cap: "block"
-  cap_colour: "#e8d3a8"
-  accent: "#d9b96a"
+  cap_colour: "#f0e2b8"
+  accent: "#c9a64a"
   label: "printed"
   label_size: "small"
-  label_colour: "#8a5a14"
+  label_colour: "#c8962a"
+  juice_bottom: "#5a1018"
+  glass_bottom: "#4a0e18"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "kh_page"

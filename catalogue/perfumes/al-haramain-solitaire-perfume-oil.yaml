@@ -51,11 +51,13 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#8a7a4a"
-  juice: "#5a5a4e"
+  glass: "#8a7a4c"
+  opaque: true
   cap: "sculpted"
-  cap_colour: "#8a7a4a"
-  accent: "#1f9a45"
+  cap_colour: "#8a7a4c"
+  accent: "#2fa060"
   label: "none"
   label_size: "small"
+  label_colour: "#8a7a4c"
+  cap_finish: "metal"
   source: "ah_page"

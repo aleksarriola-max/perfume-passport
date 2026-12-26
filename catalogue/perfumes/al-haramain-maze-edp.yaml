@@ -148,11 +148,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#d8b550"
+  glass: "#e0b830"
   opaque: true
   cap: "block"
-  cap_colour: "#d8b550"
-  accent: "#7a1f2a"
+  cap_colour: "#e0b830"
+  accent: "#7a1a30"
   label: "none"
   label_size: "small"
+  cap_finish: "metal"
+  collar: "none"
   source: "ah_page"

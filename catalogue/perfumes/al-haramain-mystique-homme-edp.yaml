@@ -93,12 +93,15 @@ review_notes:
 - "The page labels top, middle and base notes, so layers are published. Generic house words (such as woody notes, floral, sweet) were dropped; named materials are mapped to the catalogue vocabulary with the house wording in display."
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#5a4630"
+  shoulders: "rounded"
+  glass: "#4a3a28"
   opaque: true
   cap: "cylinder"
   cap_colour: "#c8ccd0"
-  accent: "#c8ccd0"
+  accent: "#d8dce0"
   label: "none"
   label_size: "small"
+  label_colour: "#4a3a28"
+  cap_finish: "metal"
+  collar: "ring"
   source: "ah_page"

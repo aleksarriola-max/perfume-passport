@@ -111,11 +111,14 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#c88a70"
+  glass: "#c8806a"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#c88a70"
-  accent: "#3a9a4a"
+  cap: "dome"
+  cap_colour: "#a8d098"
+  accent: "#3a9a50"
   label: "none"
   label_size: "small"
+  label_colour: "#c8806a"
+  cap_finish: "glass"
+  collar: "ring"
   source: "ah_page"

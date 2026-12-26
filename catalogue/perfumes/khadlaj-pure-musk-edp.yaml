@@ -65,14 +65,17 @@ review_notes:
 - Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
 - 'Draft: only 3 house-named notes (4 needed to ship).'
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
-  glass: "#c4c4c4"
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#d4d4d8"
   opaque: true
   cap: "block"
-  cap_colour: "#c4c4c4"
-  accent: "#d8d8d8"
+  cap_colour: "#c0c2c8"
+  accent: "#c0c2c8"
   label: "plate"
   label_size: "small"
-  label_colour: "#1a1a1a"
+  label_colour: "#111111"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
   source: "kh_page"
