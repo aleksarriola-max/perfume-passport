@@ -71,8 +71,10 @@ bottle:
   glass: "#c8e08a"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#d8eaa8"
+  cap_colour: "#d6e8a0"
   label: "printed"
   label_size: "small"
-  label_colour: "#f3ecdd"
+  label_colour: "#2f8a3a"
+  cap_finish: "matte"
+  texture: "smooth"
   source: "z_page"

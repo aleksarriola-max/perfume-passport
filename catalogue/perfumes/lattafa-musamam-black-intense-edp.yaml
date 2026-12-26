@@ -105,11 +105,20 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#46465a"
-  opaque: true
+  shoulders: "square"
+  glass: "#4a4e56"
+  opaque: false
+  juice: "#3a3d44"
   cap: "cylinder"
-  cap_colour: "#1a1a1a"
+  cap_colour: "#0f0f12"
+  accent: "#1a1a1a"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#d8d8dc"
+  juice_bottom: "#585670"
+  glass_bottom: "#5b5870"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_musamam_black_intense_edp_100ml_spray_us"

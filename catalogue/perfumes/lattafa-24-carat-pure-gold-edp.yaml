@@ -93,14 +93,18 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "square"
+  body: "sculpted"
   shoulders: "square"
-  glass: "#d9a83a"
+  glass: "#d4aa2e"
   opaque: true
-  cap: "block"
-  cap_colour: "#eef0f0"
-  accent: "#9a5a3a"
+  cap: "faceted"
+  cap_colour: "#f2f0ec"
+  accent: "#a8683c"
   label: "printed"
   label_size: "large"
-  label_colour: "#3a2a1a"
+  label_colour: "#2a2214"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_24_carat_pure_gold_us"

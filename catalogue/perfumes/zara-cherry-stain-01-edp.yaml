@@ -56,12 +56,16 @@ review_notes:
 - "Draft: the page names only 1 materials; 4 are needed to ship."
 - "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
 bottle:
-  body: "round"
-  shoulders: "rounded"
-  glass: "#8a1a24"
-  opaque: true
-  cap: "block"
-  cap_colour: "#1d1d1f"
+  body: "oval"
+  shoulders: "chamfered"
+  glass: "#8a1020"
+  opaque: false
+  juice: "#8a0f1c"
+  cap: "cylinder"
+  cap_colour: "#14110e"
   label: "printed"
   label_size: "large"
+  label_colour: "#f6f2ee"
+  cap_finish: "matte"
+  texture: "smooth"
   source: "z_page"

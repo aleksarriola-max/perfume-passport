@@ -87,14 +87,18 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2023'). Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#a3382a"
+  glass: "#a8302a"
   opaque: true
   cap: "block"
-  cap_colour: "#9a3a2c"
-  accent: "#e0c070"
-  label: "printed"
+  cap_colour: "#a0302a"
+  accent: "#e0c07a"
+  label: "plate"
   label_size: "large"
-  label_colour: "#e0c070"
+  label_colour: "#d9bc78"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_badee_al_oud_sublime_us"

@@ -97,12 +97,17 @@ review_notes:
 bottle:
   body: "oval"
   shoulders: "rounded"
-  glass: "#1c2457"
-  opaque: true
+  glass: "#2a3a80"
+  opaque: false
+  juice: "#1a2766"
   cap: "block"
   cap_colour: "#4a4440"
-  accent: "#7a7470"
+  accent: "#8a8f9c"
   label: "printed"
-  label_size: "small"
-  label_colour: "#c9a98a"
+  label_size: "large"
+  label_colour: "#c9b79a"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "arch"
+  texture: "smooth"
   source: "lattafa_hayaati_al_maleky_us"

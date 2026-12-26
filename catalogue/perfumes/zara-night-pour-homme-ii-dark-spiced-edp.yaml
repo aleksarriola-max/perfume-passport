@@ -71,13 +71,17 @@ review_notes:
 - "The page names materials without a stated top/heart/base order, so notes are unlayered."
 - "Generic wording on the page (accords of 'woods', 'spices', 'floral', 'amber' without a named material, and sensory adjectives) is not recorded as notes. Name spelling follows the page title."
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#1f2f7a"
-  opaque: true
-  cap: "cylinder"
-  cap_colour: "#16181c"
+  glass: "#2a3a9a"
+  opaque: false
+  juice: "#1f3a9a"
+  cap: "tall-cylinder"
+  cap_colour: "#121214"
   label: "printed"
   label_size: "large"
-  label_colour: "#f3f0ea"
+  label_colour: "#e8ecf4"
+  juice_bottom: "#8cbce8"
+  glass_bottom: "#8cbce8"
+  cap_finish: "matte"
   source: "z_page"

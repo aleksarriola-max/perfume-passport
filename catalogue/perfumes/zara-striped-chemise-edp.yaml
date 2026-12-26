@@ -65,10 +65,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#e6f0ee"
-  juice: "#c4e4e0"
+  glass: "#eef2f2"
+  opaque: false
+  juice: "#d6ecea"
   cap: "block"
-  cap_colour: "#7a4030"
+  cap_colour: "#8a4a30"
   label: "printed"
   label_size: "small"
+  label_colour: "#1a1a1a"
+  cap_finish: "wood"
   source: "z_page"

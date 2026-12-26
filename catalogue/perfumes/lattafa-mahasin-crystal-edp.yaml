@@ -101,13 +101,19 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f4f2ea"
-  juice: "#f1e6a0"
-  cap: "block"
-  cap_colour: "#d4b25a"
-  accent: "#d4b25a"
+  glass: "#f4f0e2"
+  opaque: false
+  juice: "#e8dc9a"
+  cap: "dome"
+  cap_colour: "#d9b25a"
+  accent: "#d9b25a"
   label: "printed"
   label_size: "large"
+  label_colour: "#a8801e"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_mahasin_crystal_us"

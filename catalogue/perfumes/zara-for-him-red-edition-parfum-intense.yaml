@@ -68,11 +68,18 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#8a1018"
-  opaque: true
+  glass: "#b02a24"
+  opaque: false
+  juice: "#9a2020"
   cap: "block"
-  cap_colour: "#1c1214"
+  cap_colour: "#2a0f10"
   label: "printed"
   label_size: "large"
-  label_colour: "#e0a0a0"
+  label_colour: "#e5d3a0"
+  juice_bottom: "#151010"
+  glass_bottom: "#151010"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "z_page"

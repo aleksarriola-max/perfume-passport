@@ -100,14 +100,19 @@ review_notes:
 - Concentration and notes come from the house's own product page (armaf.com, the house's official shop). The page lists top, middle and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so they are not_verified.
 - The page joins some materials with "and" ("Bergamot and Apple", "Patchouli and Vanilla"); each is read as two notes. Other pages with the same name (odyssey-spectra-311930) and a Blue Edition are separate listings; Spectra Blue Edition is a separate passport.
 bottle:
-  body: "flask"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#d9542e"
+  glass: "#4a60a8"
   opaque: true
   cap: "cylinder"
   cap_colour: "#18181a"
   accent: "#18181a"
-  label: "printed"
+  label: "band"
   label_size: "small"
   label_colour: "#1a1a1a"
+  glass_bottom: "#e2452e"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "striped"
   source: "h"

@@ -83,13 +83,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2022'). Perfumer is not named on the page, so not_verified.
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#6b6e72"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#4a4a4e"
+  opaque: false
+  juice: "#2e2e32"
   cap: "block"
-  cap_colour: "#d4d6da"
-  accent: "#d4d6da"
+  cap_colour: "#c8cacd"
+  accent: "#111111"
   label: "plate"
   label_size: "small"
-  label_colour: "#d4d6da"
+  label_colour: "#d6d7d9"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "dotted"
   source: "lattafa_suqraat_us"
