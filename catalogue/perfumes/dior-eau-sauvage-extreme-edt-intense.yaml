@@ -77,14 +77,17 @@ review_notes:
   original Eau Sauvage (1966, rule 9).
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#14161a"
+  glass: "#0b0b0d"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#c4c8cc"
-  accent: "#c4c8cc"
+  cap_colour: "#c4c6ca"
+  accent: "#111111"
   label: "band"
   label_size: "large"
-  label_colour: "#c8ccd0"
+  label_colour: "#c9cbcf"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "ribbed"
   source: "dior_es_extreme"

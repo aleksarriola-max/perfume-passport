@@ -81,14 +81,17 @@ review_notes:
 - The product page labels top, heart and base notes, so layers are published. Note wording is the house's, mapped to catalogue vocabulary with the house wording in display.
 - Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
 bottle:
-  body: "flask"
+  body: "sculpted"
   shoulders: "chamfered"
-  glass: "#d9b96a"
-  juice: "#5a30a0"
+  glass: "#d0a85a"
+  opaque: false
+  juice: "#6a3fb0"
   cap: "flat"
-  cap_colour: "#5a30a0"
-  accent: "#d9b96a"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#d9b96a"
+  cap_colour: "#6a4cc0"
+  accent: "#c8a050"
+  label: "none"
+  label_size: "small"
+  label_colour: "#c8a050"
+  juice_bottom: "#4a2a90"
+  cap_finish: "glass"
   source: "b9"

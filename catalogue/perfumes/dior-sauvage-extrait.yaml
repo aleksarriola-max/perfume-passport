@@ -100,14 +100,16 @@ review_notes:
   itself is the 2026-era release.'
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#101826"
-  opaque: true
+  glass: "#1a2233"
+  opaque: false
+  juice: "#0b1426"
   cap: "cylinder"
-  cap_colour: "#0e0e12"
-  accent: "#1c2433"
+  cap_colour: "#0c0d10"
   label: "printed"
   label_size: "large"
-  label_colour: "#c8d0dc"
+  label_colour: "#cfd5e0"
+  cap_finish: "gloss"
+  collar: "none"
   source: "dior_sauvage_extrait"

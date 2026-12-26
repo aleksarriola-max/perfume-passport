@@ -60,12 +60,18 @@ review_notes:
 - 'Perfumer not verified: the page names Francis Kurkdjian as Perfume Creative Director, not as this perfume''s creator. Launch year not stated. Page copy was a stored copy.'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f4eaec"
-  juice: "#c24a5a"
+  shoulders: "rounded"
+  glass: "#f1f3f2"
+  opaque: false
+  juice: "#b8324f"
   cap: "cylinder"
   cap_colour: "#17171a"
+  accent: "#8a8f94"
   label: "plate"
   label_size: "large"
-  label_colour: "#e8e4e0"
+  label_colour: "#eeeeea"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

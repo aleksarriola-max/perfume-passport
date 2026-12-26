@@ -83,13 +83,18 @@ review_notes:
 - 'Year and perfumer not verified: Now Smell This (Sep 2008) reviews the original and credits François Demachy, but the house page names no one and only that single press source dates it. The current formula (marked on the page with the Dior "Perfumer-Creator") may be a later recomposition; I did not find a source that settles it.'
 - The 2008 review lists a different note set (grapefruit, rosemary, lavender, cedar, vetiver, sandalwood, ginger), so it describes the original, not the current page; it is cited for context only.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#eef0f0"
-  juice: "#e0b870"
+  glass: "#f3f3f1"
+  opaque: false
+  juice: "#e8c47a"
   cap: "block"
-  cap_colour: "#e4e8ea"
-  label: "printed"
+  cap_colour: "#f1f1ef"
+  accent: "#c4343a"
+  label: "plate"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#0c0c0c"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "dior_hs"

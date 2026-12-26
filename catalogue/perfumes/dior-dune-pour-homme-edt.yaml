@@ -71,14 +71,19 @@ review_notes:
   for some sizes.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#eef2e4"
-  juice: "#e2e8b0"
-  cap: "faceted"
-  cap_colour: "#e6ecee"
-  accent: "#bfc3c8"
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#dfe8a8"
+  cap: "dome"
+  cap_colour: "#d8dcdf"
+  accent: "#b9bdc0"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ee"
+  label_colour: "#eeeeea"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
+  texture: "smooth"
   source: "dior_dior_dune_pour_homme_edt"

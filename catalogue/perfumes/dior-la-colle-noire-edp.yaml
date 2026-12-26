@@ -69,13 +69,17 @@ review_notes:
   release.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#eef0ee"
-  juice: "#ec9a82"
+  glass: "#f6efec"
+  opaque: false
+  juice: "#eaa08e"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#101010"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f2f0"
+  label_colour: "#e9e9e7"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "dior_dior_la_colle_noire_edp"

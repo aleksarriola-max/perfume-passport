@@ -66,13 +66,17 @@ review_notes:
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#eceae6"
-  juice: "#c06a1c"
+  shoulders: "square"
+  glass: "#f4efe8"
+  opaque: false
+  juice: "#c8782e"
   cap: "cylinder"
-  cap_colour: "#141414"
-  accent: "#2a2a2a"
+  cap_colour: "#101010"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ec"
+  label_colour: "#ecebe9"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "dior_dior_spice_blend_edp"

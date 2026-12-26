@@ -60,13 +60,19 @@ review_notes:
   Oil". The page also shows a waitlist option.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "square"
-  glass: "#f6f2ee"
-  juice: "#c8661a"
+  glass: "#f3f4f4"
+  opaque: false
+  juice: "#b0541c"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#17171a"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "small"
-  label_colour: "#141414"
+  label_colour: "#1a1a1d"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "dior_oud_elixir"

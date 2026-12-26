@@ -81,14 +81,17 @@ review_notes:
 - 'Generic or non-material wording not recorded as notes: Fresh Citrus Tones.'
 - Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
 bottle:
-  body: "flask"
+  body: "sculpted"
   shoulders: "chamfered"
-  glass: "#f3e5a0"
-  juice: "#e8d040"
+  glass: "#eef0ec"
+  opaque: false
+  juice: "#f0e030"
   cap: "flat"
-  cap_colour: "#c8ccd0"
-  accent: "#c8ccd0"
+  cap_colour: "#d6dadc"
   label: "plate"
   label_size: "small"
-  label_colour: "#e8702a"
+  label_colour: "#e87a2a"
+  juice_bottom: "#e0cc20"
+  cap_finish: "glass"
+  label_shape: "round"
   source: "b9"

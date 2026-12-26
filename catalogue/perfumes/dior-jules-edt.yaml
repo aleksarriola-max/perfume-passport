@@ -72,14 +72,19 @@ review_notes:
 - Black pepper appears only in the page meta description; moss, tonka bean and "spicy notes" in the description.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "square"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f6f2dc"
-  juice: "#dcd24a"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#e0d84a"
   cap: "dome"
-  cap_colour: "#e4eaee"
-  accent: "#c4c8cc"
+  cap_colour: "#d8dcdf"
+  accent: "#b9bdc0"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#eeeeea"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
+  texture: "smooth"
   source: "dior_dior_jules_edt"

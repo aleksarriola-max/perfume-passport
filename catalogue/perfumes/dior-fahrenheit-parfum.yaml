@@ -84,13 +84,19 @@ review_notes:
   no concentration label; the product is named "Fahrenheit Parfum". Launch year is the original Fahrenheit (1988, rule 9).
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#2a0a06"
-  juice: "#c8300c"
-  cap: "tall-cylinder"
-  cap_colour: "#141214"
+  glass: "#1a0d0a"
+  opaque: false
+  juice: "#b2330f"
+  cap: "cylinder"
+  cap_colour: "#16161a"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8e0d8"
+  label_colour: "#e8e8e8"
+  juice_bottom: "#e08a1a"
+  glass_bottom: "#d8a060"
+  cap_finish: "gloss"
+  collar: "none"
+  texture: "smooth"
   source: "dior_fahrenheit_parfum"

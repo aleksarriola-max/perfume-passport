@@ -85,14 +85,19 @@ review_notes:
   for some sizes.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f6e4e6"
-  juice: "#f2b8c0"
-  cap: "faceted"
-  cap_colour: "#e8ecee"
-  accent: "#c8a45a"
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#f2c4c4"
+  cap: "dome"
+  cap_colour: "#d8dcdf"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ee"
+  label_colour: "#eeeeea"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
+  texture: "smooth"
   source: "dior_dior_forever_and_ever_edt"

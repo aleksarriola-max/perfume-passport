@@ -85,12 +85,17 @@ review_notes:
 - "The ÇaFleureBon source was confirmed from its headline (Calice Becker, 1999) only; the page body was not fetched. Reviewer check."
 - "Refresh 2026-12-13: source moved to the current Dior US product page (Y0998031). It confirms the Eau de Parfum and names ylang-ylang, Damascus rose, jasmine grandiflorum (Grasse jasmine) and jasmine sambac, so all four notes stay verified. Displays trimmed to what this page says: the Comoro Islands origin and 'Indian' for the sambac are not on it. The page quotes Francis Kurkdjian also naming violet and lily-of-the-valley in a perfumer's remark; not added (outside this refresh, and a reviewer may judge whether that counts as a note list)."
 bottle:
-  body: sculpted
-  shoulders: rounded
-  glass: "#f8f2e4"
-  juice: "#efc86c"
-  cap: sphere
-  cap_colour: "#f2eee6"
-  accent: "#c9a24a"
-  label: none
-  source: dior_jadore_edp
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#fbf5e6"
+  opaque: false
+  juice: "#f0cf7e"
+  cap: "sphere"
+  cap_colour: "#f4f1ea"
+  accent: "#d4af5a"
+  label: "none"
+  label_size: "small"
+  label_colour: "#d9b45a"
+  cap_finish: "glass"
+  collar: "wide"
+  source: "dior_jadore_edp"

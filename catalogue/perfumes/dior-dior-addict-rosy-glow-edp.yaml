@@ -61,13 +61,17 @@ review_notes:
   pages; no launch year is stated, so not_verified.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f2f2f4"
-  juice: "#f070b0"
-  cap: "sculpted"
-  cap_colour: "#e4e6ea"
-  accent: "#b8bcc4"
+  glass: "#f6dbe8"
+  opaque: false
+  juice: "#f08cbc"
+  cap: "faceted"
+  cap_colour: "#eceef0"
+  accent: "#c4c8cd"
   label: "none"
   label_size: "small"
+  label_colour: "#d5d8dc"
+  cap_finish: "glass"
+  collar: "ring"
   source: "dior_dior_dior_addict_rosy_glow_edp"

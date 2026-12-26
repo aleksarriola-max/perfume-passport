@@ -90,14 +90,19 @@ review_notes:
   Parfum itself is a 2024 Kurkdjian composition (LVMH, Feb 2024; Marie Claire, Jan 2024).'
 - Perfumer Francis Kurkdjian is named on the house page and by both press sources.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f6eaea"
-  juice: "#f4a4ac"
-  cap: "sculpted"
-  cap_colour: "#d8dade"
-  accent: "#c8ccd4"
+  glass: "#f7ecee"
+  opaque: false
+  juice: "#f4b0b0"
+  cap: "flared"
+  cap_colour: "#d5d8dc"
+  accent: "#d5d8dc"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f4f2f0"
+  label_size: "large"
+  label_colour: "#f4f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "dior_miss_dior_edp"

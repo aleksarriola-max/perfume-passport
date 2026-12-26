@@ -54,13 +54,18 @@ review_notes:
   the order button.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#f4eee6"
-  juice: "#b8561c"
+  body: "square"
+  shoulders: "rounded"
+  glass: "#f5f1ea"
+  opaque: false
+  juice: "#8c3a12"
   cap: "cylinder"
-  cap_colour: "#111111"
+  cap_colour: "#101010"
   label: "plate"
-  label_size: "large"
-  label_colour: "#1a1a1a"
+  label_size: "small"
+  label_colour: "#111111"
+  juice_bottom: "#6a2a0c"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "dior_ambre_elixir"

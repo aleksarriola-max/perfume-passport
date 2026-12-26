@@ -122,13 +122,19 @@ review_notes:
   so layers are published. House collection: Comet. House fragrance family label: Floral. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
 - Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
 bottle:
-  body: "oval"
+  body: "round"
   shoulders: "rounded"
-  glass: "#d8b0b8"
-  juice: "#7a1020"
-  cap: "sculpted"
-  cap_colour: "#d4af37"
+  glass: "#8f1030"
+  opaque: false
+  juice: "#86102e"
+  cap: "sphere"
+  cap_colour: "#d4a437"
+  accent: "#d4a437"
   label: "plate"
   label_size: "small"
-  label_colour: "#d4af37"
+  label_colour: "#d4a437"
+  glass_bottom: "#a21c3c"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
   source: "tt_page"

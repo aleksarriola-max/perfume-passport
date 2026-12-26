@@ -133,12 +133,18 @@ review_notes:
   woods''), not a full pyramid. The ''ambery accord'' is generic and left out. Coumarin and licorice rest on the
   house page alone.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#141c34"
-  juice: "#1e3a78"
+  glass: "#eef0f2"
+  opaque: false
+  juice: "#101c3a"
   cap: "cylinder"
-  cap_colour: "#111318"
+  cap_colour: "#17171a"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#e8ecf2"
+  juice_bottom: "#2a4a8a"
+  cap_finish: "gloss"
+  collar: "none"
+  texture: "smooth"
   source: "dior_sauvage_elixir"

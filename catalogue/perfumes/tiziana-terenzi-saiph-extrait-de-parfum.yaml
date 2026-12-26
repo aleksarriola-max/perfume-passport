@@ -100,12 +100,16 @@ review_notes:
 - 'House-named terms not stored as notes (abstract, generic or not materials in the vocabulary): Oxygen; Floral Notes Green Notes.'
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#d9b860"
+  shoulders: "square"
+  glass: "#dcae4c"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#dcc48e"
+  cap_colour: "#e3b957"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "small"
-  label_colour: "#f4f0e4"
+  label_colour: "#f0eee8"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "tt_page"

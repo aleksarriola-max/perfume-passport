@@ -92,14 +92,19 @@ review_notes:
 - Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
 - 'House-named terms not stored as notes (abstract, generic or not materials in the vocabulary): Oxygen.'
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f0ead8"
-  juice: "#d8b868"
-  cap: "sculpted"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
+  glass: "#f4ecd4"
+  opaque: false
+  juice: "#d8aa4c"
+  cap: "sphere"
+  cap_colour: "#d9ac3c"
+  accent: "#f0f0ec"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f4f0e6"
+  label_size: "large"
+  label_colour: "#d6ac48"
+  juice_bottom: "#efe6cf"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "oval"
   source: "tt_page"

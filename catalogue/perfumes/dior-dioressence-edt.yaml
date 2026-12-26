@@ -89,14 +89,19 @@ review_notes:
   calling them top, heart or base, so they are unlayered.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "square"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f4f0e0"
-  juice: "#e4e48a"
-  cap: "sculpted"
-  cap_colour: "#e8ecee"
-  accent: "#c8a860"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#dcd06a"
+  cap: "dome"
+  cap_colour: "#d8dcdf"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#eeeeea"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
+  texture: "smooth"
   source: "dior_dior_dioressence_edt"

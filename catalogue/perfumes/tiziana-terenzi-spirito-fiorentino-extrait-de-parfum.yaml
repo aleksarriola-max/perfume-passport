@@ -111,12 +111,16 @@ review_notes:
 - The page's 'Ylang Ylang Magnolia' has no comma and is read as two notes, ylang-ylang and magnolia.
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#a8182a"
+  shoulders: "square"
+  glass: "#9e1624"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#d8c08a"
+  cap_colour: "#d9c59a"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "small"
-  label_colour: "#b82a3a"
+  label_colour: "#b3202e"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "tt_page"

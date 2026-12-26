@@ -111,12 +111,16 @@ review_notes:
 - 'Launch year re-checked (refresh 04, 2026-12-16): Now Smell This (Nov 2010) says Ambre Nuit, Bois d''Argent and Eau Noire were moved from the Dior Homme cologne collection into the new La Collection Christian Dior, so the perfume now sold as an Eau de Parfum is the 2009 one carried over, not a new composition reusing the name. No qualifying source documents a recomposition, and Kafkaesque (2013) reviews the EDP as the 2009 release. So 2009 stays under rule 9 and D-014 does not apply. Dior''s pages give no year.'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f2efe6"
-  juice: "#d6a85a"
+  shoulders: "square"
+  glass: "#f5f0e6"
+  opaque: false
+  juice: "#d9a43c"
   cap: "cylinder"
-  cap_colour: "#161616"
+  cap_colour: "#101010"
   label: "plate"
   label_size: "large"
   label_colour: "#e8e8e6"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "dior_an"

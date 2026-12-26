@@ -96,12 +96,17 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#14110f"
-  opaque: true
+  glass: "#262628"
+  opaque: false
+  juice: "#2b2b2e"
   cap: "sphere"
-  cap_colour: "#d8b040"
-  accent: "#d8b040"
+  cap_colour: "#d4a437"
+  accent: "#d4a437"
   label: "plate"
   label_size: "small"
-  label_colour: "#e8d080"
+  label_colour: "#d4a437"
+  glass_bottom: "#4a4a4d"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
   source: "tt_page"

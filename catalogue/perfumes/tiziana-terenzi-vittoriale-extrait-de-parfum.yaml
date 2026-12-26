@@ -113,7 +113,11 @@ bottle:
   opaque: true
   cap: "block"
   cap_colour: "#1c1c1e"
+  accent: "#d4af5a"
   label: "plate"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#c9a24a"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
   source: "tt_page"

@@ -82,13 +82,16 @@ review_notes:
 - Launch year and perfumer are not given on the house page and no press was searched, so both are not_verified.
 bottle:
   body: "sculpted"
-  shoulders: "rounded"
-  glass: "#c8202a"
+  shoulders: "chamfered"
+  glass: "#e03038"
   opaque: true
   cap: "flat"
-  cap_colour: "#c8202a"
-  accent: "#c9ccd2"
-  label: "plate"
-  label_size: "small"
-  label_colour: "#3a5fa8"
+  cap_colour: "#d82a30"
+  accent: "#f0c030"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#3a6ac8"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "round"
   source: "b9"

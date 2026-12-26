@@ -151,13 +151,16 @@ review_notes:
 - Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#f4f1ea"
+  shoulders: "square"
+  glass: "#f4f4f1"
   opaque: true
-  cap: "tall-cylinder"
-  cap_colour: "#d9c08a"
-  accent: "#d9c08a"
+  cap: "cylinder"
+  cap_colour: "#d9c59a"
+  accent: "#c9a24a"
   label: "plate"
-  label_size: "large"
-  label_colour: "#f0e8d8"
+  label_size: "small"
+  label_colour: "#efeae0"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "tt_page"

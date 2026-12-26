@@ -93,14 +93,18 @@ review_notes:
   Bitter orange and petitgrain are both kept as listed.
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f2f2e0"
-  juice: "#ecea9a"
+  body: "square"
+  shoulders: "rounded"
+  glass: "#f8f8e8"
+  opaque: false
+  juice: "#e2e49a"
   cap: "faceted"
-  cap_colour: "#e8ecee"
-  accent: "#c8a45a"
+  cap_colour: "#f0eee8"
+  accent: "#c9a85e"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ee"
+  label_colour: "#f3f1ea"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "oval"
   source: "dior_dior_eau_fraiche_edt"

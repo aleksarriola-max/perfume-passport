@@ -75,14 +75,18 @@ review_notes:
   Launch year is the original Eau Sauvage (1966, rule 9).
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#dfeadf"
-  juice: "#c4d8b8"
+  glass: "#e8f0e8"
+  opaque: false
+  juice: "#bcd6bc"
   cap: "cylinder"
-  cap_colour: "#eceeec"
-  accent: "#f0f0ee"
+  cap_colour: "#f2f3f4"
+  accent: "#a9aeb3"
   label: "band"
   label_size: "large"
-  label_colour: "#e6e8e6"
+  label_colour: "#f0f1f2"
+  cap_finish: "matte"
+  collar: "none"
+  texture: "ribbed"
   source: "dior_eau_sauvage_cologne"

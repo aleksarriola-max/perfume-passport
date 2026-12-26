@@ -98,12 +98,16 @@ review_notes:
   never guessed.'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#1a2a4a"
+  shoulders: "chamfered"
+  glass: "#e8eef6"
   opaque: false
-  juice: "#2a4f8a"
+  juice: "#0f1c33"
   cap: "cylinder"
-  cap_colour: "#101418"
+  cap_colour: "#0d0e11"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#e8ecf2"
+  juice_bottom: "#2f78bd"
+  cap_finish: "gloss"
+  collar: "none"
   source: "dior_sauvage_edp"

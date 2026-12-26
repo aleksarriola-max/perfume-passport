@@ -101,10 +101,17 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#c8141c"
-  opaque: true
-  cap: "sculpted"
-  cap_colour: "#4a0a0e"
+  glass: "#6a0d14"
+  opaque: false
+  juice: "#c40f1a"
+  cap: "sphere"
+  cap_colour: "#2a0a10"
+  accent: "#c4c8ce"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#e8c8c8"
+  glass_bottom: "#a00f18"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "dior_hypnotic_poison_edt"

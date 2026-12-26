@@ -63,13 +63,16 @@ review_notes:
   page shows an order/add-to-bag button, which is treated as currently sold.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#e9e4dc"
-  juice: "#e4e1a8"
+  shoulders: "square"
+  glass: "#f4f3ea"
+  opaque: false
+  juice: "#e4e3a8"
   cap: "cylinder"
-  cap_colour: "#111111"
-  accent: "#1a1a1a"
+  cap_colour: "#101010"
   label: "plate"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#121212"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "dior_lucky_us"

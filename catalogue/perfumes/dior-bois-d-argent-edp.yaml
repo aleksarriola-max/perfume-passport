@@ -63,12 +63,18 @@ review_notes:
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f2f0ea"
-  juice: "#e8d070"
+  shoulders: "rounded"
+  glass: "#f1f3f2"
+  opaque: false
+  juice: "#e6c85a"
   cap: "cylinder"
-  cap_colour: "#111111"
+  cap_colour: "#17171a"
+  accent: "#8a8f94"
   label: "plate"
   label_size: "large"
-  label_colour: "#e6e6e6"
+  label_colour: "#eeeeea"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "dior_dior_bois_d_argent_edp"

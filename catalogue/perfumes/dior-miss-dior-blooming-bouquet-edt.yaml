@@ -80,14 +80,19 @@ review_notes:
 - 'Launch year and perfumer not verified: Osmoz gives 2014 and François Demachy for the original, a single source,
   and that may not apply to the current composition (D-014).'
 bottle:
-  body: "square"
-  shoulders: "square"
-  glass: "#f4eef0"
-  juice: "#f2b8d0"
-  cap: "block"
-  cap_colour: "#e9e9ec"
-  accent: "#c0c3c8"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f7ecee"
+  opaque: false
+  juice: "#f3b9d0"
+  cap: "flared"
+  cap_colour: "#d5d8dc"
+  accent: "#d5d8dc"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f7f5f4"
+  label_size: "large"
+  label_colour: "#f4f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "dior_mdbb"

@@ -101,11 +101,16 @@ review_notes:
   credit for the original is not carried over.'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#10151f"
-  juice: "#1f4a96"
+  shoulders: "chamfered"
+  glass: "#e6ecf4"
+  opaque: false
+  juice: "#0a1426"
   cap: "cylinder"
-  cap_colour: "#0e1116"
+  cap_colour: "#0b0c0f"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#e6eaf0"
+  juice_bottom: "#2a78c0"
+  cap_finish: "gloss"
+  collar: "none"
   source: "dior_sauvage_parfum"

@@ -98,14 +98,16 @@ review_notes:
 - The house page labels top, heart and base. Cedarwood is mapped to cedar and cassis to blackcurrant.
 - 'Launch year and perfumer not verified: the house page gives neither.'
 bottle:
-  body: "flask"
+  body: "sculpted"
   shoulders: "chamfered"
-  glass: "#2fa57a"
-  opaque: true
+  glass: "#2aa88a"
+  opaque: false
+  juice: "#7a4aa0"
   cap: "flat"
-  cap_colour: "#3a2358"
-  accent: "#c9b45a"
+  cap_colour: "#3c2a60"
   label: "printed"
   label_size: "large"
-  label_colour: "#b8b66a"
+  label_colour: "#d4d070"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "b9"

@@ -101,13 +101,17 @@ review_notes:
 - 'Independent check, 2026-12-12: Dior labels only 3 notes by layer (mandarin, violet, leather), so per D-011 this
   is one unlayered list; birch, styrax and cade are house-named but were placed by inference.'
 bottle:
-  body: "flask"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#3a1410"
+  glass: "#2a0e0a"
   opaque: false
-  juice: "#c2451a"
+  juice: "#2a0d0a"
   cap: "cylinder"
-  cap_colour: "#141210"
+  cap_colour: "#0c0b0b"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#eee7e2"
+  juice_bottom: "#e08a1c"
+  cap_finish: "gloss"
+  collar: "none"
   source: "dior_fahrenheit_edt"

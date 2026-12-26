@@ -99,14 +99,18 @@ review_notes:
 - Dior and Hermès pages were read through stored copies (WebFetch notes show Oct-Dec 2026 retrieval dates), not live; the
   page shows an order/add-to-bag button, which is treated as currently sold.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f2e6ec"
-  juice: "#e8487e"
+  glass: "#f6e6ec"
+  opaque: false
+  juice: "#ee6f98"
   cap: "block"
-  cap_colour: "#e9edf0"
+  cap_colour: "#eef0f2"
   accent: "#111111"
   label: "plate"
   label_size: "large"
-  label_colour: "#f7f4f2"
+  label_colour: "#f4f2f2"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "rect"
   source: "dior_mde_us"

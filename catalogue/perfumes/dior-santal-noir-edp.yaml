@@ -58,13 +58,17 @@ review_notes:
 - 'Draft: the house page names only 2 usable note(s); at least 4 are needed to go live.'
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#eef0ee"
-  juice: "#e0902c"
+  glass: "#f4efe8"
+  opaque: false
+  juice: "#cf8a40"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#101010"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f2f0"
+  label_colour: "#ecebe9"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "dior_dior_santal_noir_edp"

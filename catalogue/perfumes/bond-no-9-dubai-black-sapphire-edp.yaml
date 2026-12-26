@@ -106,12 +106,14 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "chamfered"
-  glass: "#d9b96a"
-  opaque: true
+  glass: "#d0a85a"
+  opaque: false
+  juice: "#151515"
   cap: "flat"
-  cap_colour: "#1c1c1e"
-  accent: "#d9b96a"
-  label: "band"
+  cap_colour: "#151515"
+  accent: "#c8a050"
+  label: "none"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#c8a050"
+  cap_finish: "gloss"
   source: "b9"

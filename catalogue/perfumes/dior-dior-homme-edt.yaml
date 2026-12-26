@@ -91,13 +91,17 @@ review_notes:
 - Launch year 2005 is the original Dior Homme's (rule 9), cited from the sources already on dior-dior-homme-intense-edp (accessed 2026-12-12).
 - 'Perfumer not verified: Olivier Polge created the 2005 original; the current Eau de Toilette is widely described as a 2020 reworking by François Demachy, but only one press source (Persolaise) was found and not read within the lookup budget. Dior''s pages name no one.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#eef0f0"
-  juice: "#d8a838"
+  glass: "#f3f3f1"
+  opaque: false
+  juice: "#d8a53a"
   cap: "block"
-  cap_colour: "#141414"
+  cap_colour: "#f1f1ef"
   label: "plate"
   label_size: "large"
-  label_colour: "#161616"
+  label_colour: "#0c0c0c"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "dior_homme_edt"

@@ -76,13 +76,19 @@ review_notes:
 - 'Launch year not verified: Now Smell This (3 Jan 2024) says Dior "has launched" it, one source only.'
 - Accessed 2026-12-21 through a stored copy of the house page; stock status was read from the page, not tested.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#eef0ee"
-  juice: "#e6eaea"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f1f3f2"
+  opaque: false
+  juice: "#eceeed"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#17171a"
+  accent: "#8a8f94"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f2f0"
+  label_colour: "#eeeeea"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "dior_dior_new_look_edp"

@@ -94,14 +94,18 @@ review_notes:
 - "Refresh 2026-12-13: the old product page (Y0996347) now returns 'page not available'. The current international page (E000001556) presents Miss Dior Eau de Parfum as reinvented, in a new bottle, and names only Centifolia (Grasse) rose absolute, vanilla, tonka bean absolute and a sandalwood accord. Following the current-formula rule, lily of the valley, peony, iris, musk and benzoin were removed (no other qualifying source in the file supports them); rose, vanilla, tonka bean and sandalwood stay verified on the new page. The page confirms the Eau de Parfum and the 1947 origin of Miss Dior."
 - "Reviewer check: the new page names no perfumer. The perfumer (François Demachy) and the formula_note rest on the Dior Türkiye page about the previous new Miss Dior EDP; since the EDP has been reinvented again, both may now be out of date."
 bottle:
-  body: rectangle
-  shoulders: square
-  glass: "#f6dadc"
-  juice: "#f29ca4"
-  cap: block
-  cap_colour: "#e6e7e9"
-  accent: "#c8cacc"
-  label: plate
-  label_size: small
-  label_colour: "#f5f5f3"
-  source: dior_miss_dior_edp
+  body: "square"
+  shoulders: "square"
+  glass: "#f6eef0"
+  opaque: false
+  juice: "#f4a6ae"
+  cap: "block"
+  cap_colour: "#eef0f2"
+  accent: "#c4c8cf"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#f2f1f0"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "rect"
+  source: "dior_miss_dior_edp"

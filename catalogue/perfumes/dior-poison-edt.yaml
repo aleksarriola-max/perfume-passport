@@ -98,12 +98,16 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#1e1420"
-  opaque: false
-  juice: "#7a1040"
-  cap: "sculpted"
-  cap_colour: "#e8e8e2"
+  glass: "#1b0a1c"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#d9dcdf"
   accent: "#c9a24a"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
+  label_colour: "#d9c48a"
+  glass_bottom: "#7a1f5a"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "dior_poison_edt"

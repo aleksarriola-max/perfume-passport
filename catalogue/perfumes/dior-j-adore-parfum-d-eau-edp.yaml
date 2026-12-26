@@ -81,10 +81,14 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#f6f4ee"
+  glass: "#f7f5ef"
   opaque: true
   cap: "sphere"
-  cap_colour: "#f4f2ee"
-  accent: "#d4b86c"
+  cap_colour: "#f2f2ef"
+  accent: "#d4af5a"
   label: "none"
+  label_size: "small"
+  label_colour: "#f7f5ef"
+  cap_finish: "glass"
+  collar: "wide"
   source: "dior_jadore_pde"
