@@ -74,14 +74,17 @@ review_notes:
 - 'The page says "Created: 2020" and names Christian Provenzano, so launch year and perfumer rest on the house alone (one official source counts).'
 - 'Halfeti Leather is a separate fragrance from Halfeti, linked through other_versions.'
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#2e3a30"
+  glass: "#2a3a2c"
   opaque: true
   cap: "sphere"
-  cap_colour: "#e6ecee"
-  accent: "#b8984c"
+  cap_colour: "#ececea"
+  accent: "#8a1020"
   label: "plate"
   label_size: "large"
-  label_colour: "#8a1a2a"
+  label_colour: "#9a1a2c"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "arch"
   source: "pen_hl"

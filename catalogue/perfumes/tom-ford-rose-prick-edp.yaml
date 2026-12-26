@@ -88,13 +88,16 @@ review_notes:
 - 'Perfumer not verified: neither the house nor either press source names one.'
 - 'New vocabulary: turmeric and tolu balsam.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#f0b8d0"
+  glass: "#f2b6cc"
   opaque: true
   cap: "flared"
-  cap_colour: "#f0b8d0"
+  cap_colour: "#f0b0c8"
   label: "plate"
   label_size: "large"
-  label_colour: "#141416"
+  label_colour: "#111111"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "tf_rose_prick"

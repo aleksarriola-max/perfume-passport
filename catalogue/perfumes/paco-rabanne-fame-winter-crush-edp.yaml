@@ -67,13 +67,15 @@ review_notes:
   is not an explicit launch statement.
 bottle:
   body: "sculpted"
-  shoulders: "rounded"
-  glass: "#c9ccd2"
+  shoulders: "square"
+  glass: "#cfd2d6"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
-  label: "band"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
+  label: "printed"
   label_size: "small"
-  label_colour: "#f2f2f0"
+  label_colour: "#3a3a3a"
+  glass_bottom: "#d9b45a"
+  cap_finish: "metal"
   source: "p"

@@ -93,7 +93,7 @@ review_notes:
 - Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
 - Launch year 2017 is the original Fucking Fabulous (rule 9); the Parfum's own launch year was not looked up.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
   glass: "#141414"
   opaque: true
@@ -101,5 +101,8 @@ bottle:
   cap_colour: "#141414"
   label: "plate"
   label_size: "large"
-  label_colour: "#1c1c1c"
+  label_colour: "#1a1a1a"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

@@ -90,13 +90,18 @@ review_notes:
 - The page mentions 'two perfumers and a master whiskey distiller' without naming them.
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#141414"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#111111"
+  opaque: false
+  juice: "#b04a18"
   cap: "cylinder"
-  cap_colour: "#141414"
-  accent: "#b86a2a"
-  label: "printed"
+  cap_colour: "#111111"
+  accent: "#d8a060"
+  label: "band"
   label_size: "large"
-  label_colour: "#d9a05a"
+  label_colour: "#111111"
+  juice_bottom: "#d07030"
+  glass_bottom: "#f0f0f0"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "giv_page"

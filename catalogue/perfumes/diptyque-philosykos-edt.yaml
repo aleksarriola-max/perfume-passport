@@ -87,14 +87,18 @@ review_notes:
   leaf; a reviewer may prefer to fold them into fig leaf.
 - 'Not used (single source or prose only): galbanum, coriander, coconut, cedar, benzoin from CaFleureBon''s review.'
 bottle:
-  body: "flask"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#eef1f0"
+  glass: "#f4f6f6"
   opaque: false
-  juice: "#f2f0e8"
-  cap: "cylinder"
-  cap_colour: "#151515"
+  juice: "#f2f4ea"
+  cap: "block"
+  cap_colour: "#111111"
+  accent: "#111111"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f1ec"
+  label_colour: "#ffffff"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "oval"
   source: "dip_philo"

@@ -101,14 +101,17 @@ review_notes:
 - '''Solar Accord'' and ''Sinfonide'' name no material in the vocabulary and are left out; the heart also lists centifolia
   rose, recorded as rose.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f8dde6"
-  juice: "#f2a3bf"
+  glass: "#f8c0d4"
+  opaque: false
+  juice: "#f4a8c0"
   cap: "cylinder"
-  cap_colour: "#e8a9a4"
-  accent: "#c98a86"
+  cap_colour: "#e0a8a0"
+  accent: "#e0a8a0"
   label: "printed"
-  label_size: "large"
-  label_colour: "#b4506e"
+  label_size: "small"
+  label_colour: "#d05a70"
+  cap_finish: "metal"
+  collar: "ring"
   source: "giv_page"

@@ -138,12 +138,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "chamfered"
-  glass: "#f1f1ee"
-  opaque: true
+  glass: "#f3f1ea"
+  opaque: false
+  juice: "#f6f2e2"
   cap: "faceted"
-  cap_colour: "#d9902a"
-  accent: "#cfa84a"
+  cap_colour: "#d9964a"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "large"
-  label_colour: "#cfa84a"
+  label_colour: "#c8a24e"
+  cap_finish: "glass"
+  collar: "ring"
   source: "roja_page"

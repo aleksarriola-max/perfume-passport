@@ -72,12 +72,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "rounded"
-  glass: "#f4f6f6"
-  juice: "#eef0ee"
+  glass: "#f4f6f7"
+  opaque: false
+  juice: "#eef1f2"
   cap: "cylinder"
   cap_colour: "#111111"
-  accent: "#d4d8da"
   label: "band"
   label_size: "large"
-  label_colour: "#7a1a2c"
+  label_colour: "#7a1b2b"
+  cap_finish: "gloss"
   source: "giv_page"

@@ -71,13 +71,17 @@ review_notes:
   oils; that is an ingredient list, not a note claim, so those are left out. No launch year or perfumer on the house page;
   both not verified (no further lookup beyond the house page).
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f3ece0"
-  juice: "#d98a24"
-  cap: "block"
-  cap_colour: "#7a4a2a"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#3a2418"
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f4f2e8"
+  opaque: false
+  juice: "#f0e6b0"
+  cap: "cylinder"
+  cap_colour: "#d4a82a"
+  accent: "#d4a82a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#3a2a1a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

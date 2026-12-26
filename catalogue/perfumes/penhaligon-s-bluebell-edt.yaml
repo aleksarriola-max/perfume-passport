@@ -58,14 +58,18 @@ review_notes:
 - The house names hyacinth and clove; "citrus accord" is generic and not recorded. No layers, launch year or perfumer
   on the page.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef3f6"
-  juice: "#c8dcea"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#dfeaf0"
   cap: "sphere"
-  cap_colour: "#e6eef2"
-  accent: "#9fbcd8"
+  cap_colour: "#ececea"
+  accent: "#a9c3dc"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f0ea"
+  label_colour: "#e8eef0"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
   source: "h"

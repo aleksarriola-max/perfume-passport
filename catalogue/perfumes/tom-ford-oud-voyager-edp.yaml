@@ -90,13 +90,18 @@ review_notes:
 - 'Perfumer: the house page carries a quote from Dominique Ropion, Master Perfumer, about this fragrance; the page does not
   use the word ''created''. A reviewer may want a second source.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#7a5a80"
-  juice: "#6a3a30"
+  glass: "#5a3a55"
+  opaque: false
+  juice: "#4a2e38"
   cap: "flared"
-  cap_colour: "#5a3a62"
-  label: "plate"
+  cap_colour: "#5a3a58"
+  label: "printed"
   label_size: "large"
-  label_colour: "#f0e8f2"
+  label_colour: "#e8dce6"
+  juice_bottom: "#6a4036"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

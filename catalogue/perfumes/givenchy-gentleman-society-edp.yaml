@@ -99,13 +99,18 @@ review_notes:
 - Layers are labelled on the Givenchy UK page. Perfumer second name is spelled Dubreuil by Now Smell This and Dubreuil-Sereni
   by Parfums Plus.
 bottle:
-  body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#0f0f11"
+  body: "square"
+  shoulders: "rounded"
+  glass: "#0a0a0a"
   opaque: true
-  cap: "block"
-  cap_colour: "#0f0f11"
+  juice: "#0a0a0a"
+  cap: "cylinder"
+  cap_colour: "#111111"
   label: "plate"
-  label_size: "large"
-  label_colour: "#c9ccd0"
+  label_size: "small"
+  label_colour: "#c0c0c4"
+  glass_bottom: "#f0f0f0"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

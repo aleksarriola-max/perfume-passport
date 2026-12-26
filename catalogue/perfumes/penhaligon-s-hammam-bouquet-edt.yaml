@@ -67,14 +67,18 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - The page showed the product out of stock with a waitlist option and does not state its collection.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0ea"
-  juice: "#ecdf8e"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#ece6a8"
   cap: "sphere"
-  cap_colour: "#e8ecea"
-  accent: "#8a1f4a"
+  cap_colour: "#ececea"
+  accent: "#8f2a52"
   label: "plate"
   label_size: "large"
-  label_colour: "#f1f1ee"
+  label_colour: "#d8d8d4"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
   source: "pen_page"

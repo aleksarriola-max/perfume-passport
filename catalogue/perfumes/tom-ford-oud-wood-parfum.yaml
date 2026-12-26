@@ -103,13 +103,18 @@ review_notes:
   Amber and ''amber resin'' are recorded once as amber.'
 - 'Perfumer not verified: the house names no one; not searched further within budget.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#2a2420"
-  juice: "#33271c"
-  cap: "block"
-  cap_colour: "#2a2420"
+  glass: "#3a342e"
+  opaque: false
+  juice: "#2a241e"
+  cap: "flared"
+  cap_colour: "#3a342e"
+  accent: "#c0c0c0"
   label: "plate"
   label_size: "large"
-  label_colour: "#c4c7ca"
+  label_colour: "#b8b8b8"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf_oud_parfum"

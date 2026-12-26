@@ -67,14 +67,18 @@ review_notes:
 - Part of British Tales. The page names the notes in prose, nectarine, jasmine and violet before caramel and vanilla, with
   no layer labels. The page showed the product out of stock with a waitlist option.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f6f6f2"
-  opaque: true
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#f3f0e8"
   cap: "sphere"
-  cap_colour: "#e8e8e6"
-  accent: "#c9a64a"
+  cap_colour: "#ececea"
+  accent: "#e6d3b8"
   label: "plate"
-  label_size: "small"
-  label_colour: "#c9a64a"
+  label_size: "large"
+  label_colour: "#c9a45c"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "arch"
   source: "pen_page"

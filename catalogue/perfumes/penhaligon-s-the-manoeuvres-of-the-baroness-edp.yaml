@@ -64,14 +64,20 @@ review_notes:
   may prefer a note of its own.
 - The page showed the product out of stock with a waitlist option.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e8dc9c"
-  juice: "#d9c978"
+  glass: "#f0f0ee"
+  opaque: false
+  juice: "#ece3b0"
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f2"
+  label_colour: "#f6f6f2"
+  juice_bottom: "#f4efd8"
+  glass_bottom: "#f0f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "pen_page"

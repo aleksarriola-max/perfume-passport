@@ -120,12 +120,18 @@ review_notes:
 - Now Smell This relays an opening/heart/drydown order from launch marketing, but the current house page gives no
   order, so unlayered.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#a3202a"
-  opaque: true
-  cap: "block"
-  cap_colour: "#c9505a"
-  label: "printed"
+  glass: "#f8dce0"
+  opaque: false
+  juice: "#8a0f1a"
+  cap: "flared"
+  cap_colour: "#f0c0c8"
+  label: "plate"
   label_size: "large"
+  label_colour: "#f6eeee"
+  juice_bottom: "#6a0a14"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf_cherry"

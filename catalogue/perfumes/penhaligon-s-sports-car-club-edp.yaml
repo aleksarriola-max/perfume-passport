@@ -60,14 +60,18 @@ review_notes:
 - Concentration and notes come from the house's own US product page (penhaligons.com/us/en); the page gives no layers and
   no perfumer or launch year unless recorded above.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0ea"
-  juice: "#e6ebc4"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#e3e2b8"
   cap: "sphere"
-  cap_colour: "#e8ecea"
-  accent: "#14141a"
+  cap_colour: "#ececea"
+  accent: "#111111"
   label: "plate"
   label_size: "large"
-  label_colour: "#2b2b2e"
+  label_colour: "#2a2a28"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
   source: "pen_page"

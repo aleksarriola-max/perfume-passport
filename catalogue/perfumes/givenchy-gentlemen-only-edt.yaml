@@ -86,12 +86,15 @@ review_notes:
 - '''Skin Accord'' in the base names no material and is left out.'
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#f2f6fa"
-  juice: "#c4d6ea"
+  shoulders: "rounded"
+  glass: "#f0f4f8"
+  opaque: false
+  juice: "#b8cce0"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#111111"
   label: "band"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#111111"
+  glass_bottom: "#f4f4f4"
+  cap_finish: "gloss"
   source: "giv_page"

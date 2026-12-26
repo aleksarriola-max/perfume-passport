@@ -58,14 +58,18 @@ review_notes:
   is not used. A later check could lift this to a live passport. The page showed the product out of stock with a waitlist
   option.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0ea"
-  juice: "#d6e49a"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#dfe8b8"
   cap: "sphere"
-  cap_colour: "#e8ecea"
-  accent: "#b4d28c"
+  cap_colour: "#ececea"
+  accent: "#b8cf98"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f6ee"
+  label_colour: "#e0e6d8"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
   source: "pen_page"

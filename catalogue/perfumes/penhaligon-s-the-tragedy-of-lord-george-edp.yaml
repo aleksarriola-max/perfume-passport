@@ -81,13 +81,20 @@ review_notes:
 - 'Draft: only 3 verified notes. The house page (US and Saudi pages) names ambrox, rum and tonka bean as key notes, with no layers; Now Smell This gives the same three. FashionNetwork names brandy and shaving soap instead of rum and ambrox, a single source, so neither is added.'
 - 'Launch year 2016 and perfumer Alberto Morillas from Now Smell This and FashionNetwork (Portraits Chapter 1, Sep 2016); the house page credits no one.'
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e8ece0"
-  juice: "#7a7a30"
+  glass: "#f0f0ee"
+  opaque: false
+  juice: "#8a8a3a"
   cap: "sculpted"
-  cap_colour: "#c9b070"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ee"
+  label_colour: "#f6f6f2"
+  juice_bottom: "#c0c080"
+  glass_bottom: "#f0f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "ph_lord_george"

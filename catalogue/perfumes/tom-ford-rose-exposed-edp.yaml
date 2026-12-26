@@ -82,13 +82,19 @@ review_notes:
 - Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
 - House page lists several rose materials (co-distillation, essence, concentrate); recorded once as rose.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#d88a86"
-  opaque: true
+  glass: "#d98f8f"
+  opaque: false
+  juice: "#e6a88a"
   cap: "flared"
-  cap_colour: "#d88a86"
+  cap_colour: "#d9908f"
   label: "plate"
   label_size: "large"
-  label_colour: "#2a2a2a"
+  label_colour: "#1c1a1c"
+  juice_bottom: "#e8b090"
+  glass_bottom: "#e0a08a"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

@@ -84,13 +84,16 @@ review_notes:
 - The US product page showed the item out of stock at the time of access; it is still listed by the house.
 - Now Smell This's 2006 list adds orchid, vanilla and rosewood, which the current house pyramid does not name; excluded.
 bottle:
-  body: "faceted"
-  shoulders: "rounded"
-  glass: "#4a4560"
+  body: "pyramid"
+  shoulders: "chamfered"
+  glass: "#1a1a1a"
   opaque: false
-  juice: "#d6cfe6"
-  cap: "faceted"
-  cap_colour: "#1e1c26"
+  juice: "#c8c4e8"
+  cap: "sculpted"
+  cap_colour: "#1a1a1a"
   label: "printed"
   label_size: "small"
+  label_colour: "#222222"
+  glass_bottom: "#e8e8f4"
+  cap_finish: "glass"
   source: "giv_ange"

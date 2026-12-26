@@ -66,11 +66,14 @@ review_notes:
 bottle:
   body: "tall"
   shoulders: "square"
-  glass: "#f6e6e2"
-  juice: "#f08a3c"
+  glass: "#f6e4dc"
+  opaque: false
+  juice: "#f08030"
   cap: "sculpted"
-  cap_colour: "#d9a441"
-  accent: "#d9a441"
+  cap_colour: "#d4a030"
+  accent: "#8a5a20"
   label: "none"
   label_size: "small"
+  label_colour: "#d4a030"
+  cap_finish: "metal"
   source: "giv_page"

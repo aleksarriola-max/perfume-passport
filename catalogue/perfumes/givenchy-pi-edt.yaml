@@ -74,12 +74,15 @@ review_notes:
 - The US product page showed the item out of stock at the time of access; it is still listed by the house.
 bottle:
   body: "pyramid"
-  shoulders: "rounded"
-  glass: "#eef1f0"
+  shoulders: "square"
+  glass: "#f6e4b8"
   opaque: false
-  juice: "#e8b54a"
+  juice: "#e8a830"
   cap: "sculpted"
-  cap_colour: "#d4a73a"
-  label: "printed"
+  cap_colour: "#d4a017"
+  label: "none"
   label_size: "small"
+  label_colour: "#d4a017"
+  cap_finish: "metal"
+  texture: "crackle"
   source: "giv_pi"

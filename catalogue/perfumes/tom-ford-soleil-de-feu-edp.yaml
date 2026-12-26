@@ -63,13 +63,16 @@ review_notes:
 - 'Draft: the house page names only three key notes (tuberose, sandalwood, benzoin).'
 - 'Launch year not verified: Now Smell This (20 Mar 2023) says it has launched; no second source read.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#f6f5f2"
+  glass: "#f4f2ee"
   opaque: true
   cap: "flared"
-  cap_colour: "#f4f3f0"
+  cap_colour: "#f4f2ee"
   label: "plate"
   label_size: "large"
-  label_colour: "#b87438"
+  label_colour: "#b5703a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

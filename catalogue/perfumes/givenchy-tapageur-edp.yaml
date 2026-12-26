@@ -77,14 +77,16 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - The short heart list says 'Orange'; the detailed text specifies orange blossom extract, which is what is recorded.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#f3f4f4"
-  juice: "#efdc9a"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#e8d890"
   cap: "block"
   cap_colour: "#111111"
-  accent: "#c8ccd0"
   label: "plate"
   label_size: "large"
-  label_colour: "#0e0e0e"
+  label_colour: "#111111"
+  cap_finish: "gloss"
+  label_shape: "rect"
   source: "giv_page"

@@ -72,16 +72,21 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#c0307a"
+  glass: "#b0207a"
   opaque: false
-  juice: "#c0307a"
+  juice: "#e8b0a0"
   cap: "block"
-  cap_colour: "#a9a2b8"
-  label: "none"
+  cap_colour: "#b8b8bc"
+  label: "printed"
   label_size: "small"
-  source: aam_page
+  label_colour: "#f4f0f4"
+  glass_bottom: "#e8c8e8"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

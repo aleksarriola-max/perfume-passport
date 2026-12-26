@@ -79,14 +79,17 @@ review_notes:
 - The house description also names cardamom, Shimoga ginger, tonka bean and guaiacwood; only the Key Notes list is recorded.
 - Launch year and perfumer not verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#e0a838"
+  glass: "#e8a838"
   opaque: true
+  juice: "#e8a838"
   cap: "block"
-  cap_colour: "#d8a840"
-  accent: "#b8862a"
+  cap_colour: "#e0b040"
+  accent: "#e0b040"
   label: "printed"
-  label_size: "large"
-  label_colour: "#1a1208"
+  label_size: "small"
+  label_colour: "#2a1a08"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "tf"

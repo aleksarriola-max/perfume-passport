@@ -83,13 +83,17 @@ review_notes:
 - No launch year or perfumer on the house page; a Now Smell This perfumer page checked did not list this fragrance. Existing
   passport givenchy-irresistible-edp is a different product (Irresistible).
 bottle:
-  body: "faceted"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f1d3ea"
-  juice: "#e7a6d6"
-  cap: "tall-cylinder"
-  cap_colour: "#d9a69a"
+  glass: "#f0c0e4"
+  opaque: false
+  juice: "#eab4dc"
+  cap: "cylinder"
+  cap_colour: "#e8b4a8"
+  accent: "#e8b4a8"
   label: "printed"
   label_size: "small"
-  label_colour: "#f4e2f0"
+  label_colour: "#d8d8d8"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

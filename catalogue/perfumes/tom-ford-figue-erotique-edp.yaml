@@ -88,13 +88,18 @@ review_notes:
   ''created''.'
 - Muscovado is recorded as brown sugar (the same material family); a reviewer may prefer a separate note.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#d8c4de"
-  juice: "#4a0f4a"
+  glass: "#e6dcf2"
+  opaque: false
+  juice: "#4a1250"
   cap: "flared"
-  cap_colour: "#d0b8d8"
+  cap_colour: "#cbb4dc"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2eaf4"
+  label_colour: "#ece4f2"
+  juice_bottom: "#3a0c42"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

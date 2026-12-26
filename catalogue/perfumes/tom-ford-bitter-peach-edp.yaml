@@ -90,14 +90,18 @@ review_notes:
 - 'Now Smell This and The Zoe Report list a longer note list (cardamom, heliotrope, rum, cognac, jasmine, benzoin, cashmeran, vanilla, tonka bean, styrax). Only The Zoe Report labels layers, so the passport stays unlayered on the house notes. A reviewer could add cardamom, heliotrope, benzoin, cashmeran, vanilla and tonka bean, which both press sources name.'
 - 'Launch year 2020 from both press sources (Now Smell This, 29 Sep 2020, "available now"; The Zoe Report, Oct 2020, "new"). No perfumer is credited by the house or either source.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#e8742c"
-  juice: "#d9531f"
-  cap: "block"
-  cap_colour: "#f09a4a"
-  accent: "#c8302a"
+  glass: "#f08a2a"
+  opaque: false
+  juice: "#e8541a"
+  cap: "flared"
+  cap_colour: "#f29a3a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f7c9a0"
+  label_colour: "#f5c8a0"
+  juice_bottom: "#d63a14"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf_bp"

@@ -95,13 +95,16 @@ review_notes:
   so one unlayered list (D-011).'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#c9cacc"
+  shoulders: "square"
+  glass: "#c9cbcf"
   opaque: true
+  juice: "#c9cbcf"
   cap: "block"
-  cap_colour: "#c9cacc"
-  accent: "#d4a94a"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#d4a94a"
+  cap_colour: "#b9bbbf"
+  accent: "#c9a85c"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9a85c"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "p"

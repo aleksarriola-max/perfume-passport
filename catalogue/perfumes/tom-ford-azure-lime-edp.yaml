@@ -85,13 +85,17 @@ review_notes:
 - 'Launch year disputed: Now Smell This reported it as new on 22 Apr 2010; the Tom Ford press room page (Jun 2023, available
   July 2023) presents it as a launch. Kept 2010.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#1f8a62"
-  juice: "#14805a"
+  glass: "#0f8a52"
+  opaque: false
+  juice: "#0f7a4a"
   cap: "flared"
-  cap_colour: "#1a7a58"
+  cap_colour: "#0e6b45"
   label: "plate"
   label_size: "large"
-  label_colour: "#d4a63a"
+  label_colour: "#d9a93a"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

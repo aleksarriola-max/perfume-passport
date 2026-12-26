@@ -66,14 +66,17 @@ review_notes:
 - 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
 - 'LAYERS: page pyramid is top Floral, Citrus; heart Musk, Amber; base Woody (Ambergris, Cashmere Wood). Floral, Citrus and Woody are generic and dropped; only 4 specific notes remain, so under D-011 they are stored unlayered.'
 bottle:
-  body: "tall"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#1a1a22"
+  glass: "#14141a"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#c8a060"
-  accent: "#c8a060"
+  cap_colour: "#c9a050"
   label: "plate"
   label_size: "small"
-  label_colour: "#c8a860"
+  label_colour: "#c9a050"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "oval"
+  texture: "fluted"
   source: "aam_page"

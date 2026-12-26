@@ -79,13 +79,17 @@ review_notes:
 - Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
 - 'Launch year not verified: Now Smell This (8 May 2009) says it has launched, one source only.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#f2ece4"
-  juice: "#e8a24a"
+  glass: "#f4f2ea"
+  opaque: false
+  juice: "#e8943a"
   cap: "flared"
   cap_colour: "#6a3a22"
   label: "plate"
   label_size: "large"
-  label_colour: "#4a2418"
+  label_colour: "#5a2a14"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

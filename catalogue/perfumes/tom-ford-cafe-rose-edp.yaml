@@ -97,13 +97,18 @@ review_notes:
 - 'Launch year 2012: Now Smell This (Aug 2012) reports the Jardin Noir collection, including Café Rose, as available now; Bois de Jasmin (Dec 2012) files it under 2012 launches.'
 - 'Perfumer not verified: Bois de Jasmin credits Antoine Lie, a single source; the house names no perfumer.'
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "rounded"
-  glass: "#c88a80"
-  juice: "#d8a090"
+  glass: "#c8806a"
+  opaque: false
+  juice: "#c47a64"
   cap: "cylinder"
-  cap_colour: "#5a2a2c"
+  cap_colour: "#5a2a2e"
   label: "plate"
-  label_size: "small"
-  label_colour: "#4a2224"
+  label_size: "large"
+  label_colour: "#2a1418"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "tf_cafe_rose"

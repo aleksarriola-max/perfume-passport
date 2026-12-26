@@ -74,14 +74,18 @@ review_notes:
 - Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
 - Treated as its own product (the house name is 'Eau de Grey Vetiver'); launch year not verified.
 bottle:
-  body: "oval"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0e8"
-  juice: "#eef0dc"
+  glass: "#e6e8d4"
+  opaque: false
+  juice: "#e4e8cc"
   cap: "dome"
-  cap_colour: "#dfe2e2"
-  accent: "#b8bcc0"
+  cap_colour: "#c0c0c4"
   label: "plate"
   label_size: "small"
-  label_colour: "#c8ccd0"
+  label_colour: "#ececec"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "tf"

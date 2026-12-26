@@ -60,14 +60,18 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - Made in collaboration with Highgrove Gardens, per the page.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0ea"
-  juice: "#eef0d0"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#f2ecd0"
   cap: "sphere"
-  cap_colour: "#e8ecea"
-  accent: "#d9a92c"
+  cap_colour: "#ececea"
+  accent: "#e0b030"
   label: "plate"
   label_size: "large"
-  label_colour: "#f7f1e0"
+  label_colour: "#efdfa0"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
   source: "pen_page"

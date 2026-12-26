@@ -82,13 +82,16 @@ review_notes:
 - Concentration, notes and layers come from the house's international product page (givenchybeauty.com/int/en); the page gives
   no perfumer or launch year unless recorded above.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f2f2f4"
-  juice: "#d89a24"
-  cap: "cylinder"
-  cap_colour: "#141414"
+  glass: "#f3f3f1"
+  opaque: false
+  juice: "#c8901f"
+  cap: "block"
+  cap_colour: "#111111"
   label: "plate"
   label_size: "large"
-  label_colour: "#0e0e0e"
+  label_colour: "#151515"
+  cap_finish: "gloss"
+  label_shape: "rect"
   source: "giv_page"

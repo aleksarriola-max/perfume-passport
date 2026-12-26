@@ -75,13 +75,19 @@ review_notes:
 - 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
 - 'Not mapped: "SST FLOWER" (top, unclear) and "MUSK AMBER RESINS" (base, one merged item whose meaning is unclear). Labdanum kept.'
 bottle:
-  body: "tall"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#eef0d8"
-  juice: "#d8e070"
+  glass: "#d8e090"
+  opaque: false
+  juice: "#d8dc7a"
   cap: "cylinder"
-  cap_colour: "#c09060"
+  cap_colour: "#c9a878"
   label: "plate"
   label_size: "small"
-  label_colour: "#b88850"
+  label_colour: "#b88a50"
+  juice_bottom: "#e8f0d8"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
+  texture: "smooth"
   source: "aam_page"

@@ -67,12 +67,15 @@ review_notes:
 - The page labels it a limited edition.
 bottle:
   body: "sculpted"
-  shoulders: "rounded"
-  glass: "#1c1a1a"
+  shoulders: "square"
+  glass: "#151515"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#1a1a1a"
+  accent: "#d4ae52"
   label: "none"
   label_size: "small"
+  label_colour: "#d4ae52"
+  glass_bottom: "#d4ae52"
+  cap_finish: "gloss"
   source: "p"

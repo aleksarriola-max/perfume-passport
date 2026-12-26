@@ -64,14 +64,18 @@ review_notes:
 - The page title says 'EDT' but the product label says Eau de Parfum; the label is used. 'Citrus' in the text is generic and
   not recorded.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f2e6c6"
-  juice: "#ecc77a"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#e9c86a"
   cap: "sphere"
-  cap_colour: "#e8ecea"
-  accent: "#b88a4a"
+  cap_colour: "#ececea"
+  accent: "#b98b4a"
   label: "plate"
   label_size: "large"
-  label_colour: "#c9a46a"
+  label_colour: "#cfa97e"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "round"
   source: "pen_page"

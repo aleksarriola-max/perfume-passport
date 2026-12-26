@@ -64,14 +64,18 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - Key notes list names chocolate, rum and vetiver; tonka is named in the description text only.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#2e2a14"
+  glass: "#2a2a1c"
   opaque: true
+  juice: "#2a2a1c"
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
   label_colour: "#111111"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "pen_page"

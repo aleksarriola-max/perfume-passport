@@ -104,14 +104,17 @@ review_notes:
 - Launch year is the 2018 L'Interdit (same name, see givenchy-l-interdit-edp). The description also names bergamot, mandarin
   and sandalwood without a layer label; they are not recorded.
 bottle:
-  body: "square"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f6efe8"
-  juice: "#f0c49a"
+  glass: "#f7f5f3"
+  opaque: false
+  juice: "#f4c7a3"
   cap: "faceted"
-  cap_colour: "#c9ccd0"
+  cap_colour: "#d5d8dc"
   accent: "#1a1a1a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#1a1a1a"
+  label_size: "small"
+  label_colour: "#333333"
+  cap_finish: "glass"
+  collar: "wide"
   source: "giv_page"

@@ -85,13 +85,17 @@ review_notes:
   no perfumer or launch year beyond what is cited unless recorded above.
 - Launch year 2003 is stated on the house page (the original Very Irrésistible).
 bottle:
-  body: "faceted"
-  shoulders: "square"
-  glass: "#f6d6e2"
-  juice: "#f4bfd2"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f6bfd0"
+  opaque: false
+  juice: "#f4b4c8"
   cap: "cylinder"
-  cap_colour: "#e8b6b0"
-  accent: "#e0a99f"
+  cap_colour: "#e8b4a8"
+  accent: "#e8b4a8"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
+  label_colour: "#d8d8d8"
+  cap_finish: "metal"
+  collar: "ring"
   source: "giv_page"

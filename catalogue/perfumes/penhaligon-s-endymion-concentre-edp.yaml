@@ -63,14 +63,18 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - The page names the notes in the order bergamot, suede, coffee, geranium but does not label layers, so the list is unlayered.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#1d2a66"
-  opaque: true
+  glass: "#e4e6f0"
+  opaque: false
+  juice: "#2a3470"
   cap: "sphere"
-  cap_colour: "#e8ecea"
-  accent: "#1c2a6a"
+  cap_colour: "#ececea"
+  accent: "#1c2760"
   label: "plate"
   label_size: "large"
-  label_colour: "#e9ecee"
+  label_colour: "#c8ccd8"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "arch"
   source: "pen_page"

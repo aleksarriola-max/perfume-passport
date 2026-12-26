@@ -78,14 +78,20 @@ review_notes:
   pistachio as head note), so the notes are one unlayered list.'
 - Launch year 2025 is the page's 'Created' year ('Crafted by Caroline Dumur in 2025').
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#6f8f6a"
-  juice: "#7f9d78"
+  glass: "#f0f0ee"
+  opaque: false
+  juice: "#7aa886"
   cap: "sculpted"
-  cap_colour: "#c9b27a"
-  accent: "#c9b27a"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
   label_colour: "#f6f6f2"
+  juice_bottom: "#b8d4bc"
+  glass_bottom: "#f0f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "pen_page"

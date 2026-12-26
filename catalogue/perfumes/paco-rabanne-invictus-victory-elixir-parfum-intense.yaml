@@ -68,13 +68,17 @@ review_notes:
   text and left out as a facet, not a note (D-011: recorded here; notes kept as one unlayered list).'
 bottle:
   body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#14213d"
-  opaque: true
+  shoulders: "square"
+  glass: "#e1e6ee"
+  opaque: false
+  juice: "#0d1020"
   cap: "sculpted"
-  cap_colour: "#101014"
-  accent: "#2a2a2c"
+  cap_colour: "#17181c"
+  accent: "#c8a45a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#d9c48a"
+  label_size: "small"
+  label_colour: "#c8a45a"
+  juice_bottom: "#1c4fd0"
+  cap_finish: "gloss"
+  collar: "wide"
   source: "p"

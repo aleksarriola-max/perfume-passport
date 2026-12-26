@@ -87,14 +87,18 @@ review_notes:
 - The house pages list 'key notes' (cardamom, lavender, patchouli) with no layers. The UK description also names leather, vanilla and tonka bean, so those are added as house-named notes, unlayered. 'Steam' is not a material and is left out. The press pyramids (Now Smell This) were not used for notes.
 - 'Launch year 2010: The Candy Perfume Boy says 2010; the Now Smell This review is dated October 2010 but does not state the year itself (comments call it a 2010 release). Perfumer Bertrand Duchaufour is named by both.'
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f3f1e4"
-  juice: "#e3c92e"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#e0b820"
   cap: "sphere"
-  cap_colour: "#eef0f0"
-  accent: "#c9a24a"
+  cap_colour: "#ececea"
+  accent: "#1a1a1a"
   label: "plate"
   label_size: "large"
-  label_colour: "#26231f"
+  label_colour: "#1a1a1a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

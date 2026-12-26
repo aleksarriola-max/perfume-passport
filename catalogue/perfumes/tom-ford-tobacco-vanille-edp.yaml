@@ -75,13 +75,16 @@ review_notes:
 - 'Excluded as generic: ''spice notes'', ''fruit accord'', ''dry fruit accords'', ''sweet wood sap''. Tobacco flower
   appears only in the 2007 Now Smell This list, not on the current house page.'
 bottle:
-  body: rectangle
-  shoulders: chamfered
-  glass: "#2b1a10"
-  juice: "#3b2414"
-  cap: flared
-  cap_colour: "#24160e"
-  label: plate
-  label_size: large
-  label_colour: "#c9a24a"
-  source: tf_tobacco
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#2a1608"
+  opaque: true
+  cap: "flared"
+  cap_colour: "#1e1208"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#d6a93c"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  source: "tf_tobacco"

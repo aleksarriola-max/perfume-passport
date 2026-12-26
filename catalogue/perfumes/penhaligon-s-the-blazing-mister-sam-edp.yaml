@@ -73,14 +73,20 @@ review_notes:
   notes are one unlayered list; cardamom and cumin come from the key notes and the 'how it wears' text.
 - Launch year 2018 is the page's 'Created' year.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#5f8cc4"
-  juice: "#4a78b4"
+  glass: "#f0f0ee"
+  opaque: false
+  juice: "#5f86be"
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f2"
+  label_colour: "#f6f6f2"
+  juice_bottom: "#a8c0e0"
+  glass_bottom: "#f0f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "pen_page"

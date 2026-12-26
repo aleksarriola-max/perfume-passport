@@ -94,13 +94,16 @@ review_notes:
 - 'The house page lists six key notes (bitter almond oil, tonka resinoid, orris accord, cashmeran, leather accord, clary sage oil) without layers, and its description adds lavender and vanilla. "Blonde woods accord" is generic and left out. Now Smell This lists the same six key notes; Coveteur names lavender, vanilla, almond, orris and clary sage.'
 - 'Launch year: Now Smell This (1 Sep 2017) says it launches the following week; Coveteur (11 Sep 2017) says it was revealed the week before. Neither source nor the house names a perfumer.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
   glass: "#1a1a1a"
   opaque: true
-  cap: "block"
-  cap_colour: "#1c1c1c"
+  cap: "flared"
+  cap_colour: "#1a1a1a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f6f6f4"
+  label_colour: "#f5f5f5"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
   source: "tf_ff"

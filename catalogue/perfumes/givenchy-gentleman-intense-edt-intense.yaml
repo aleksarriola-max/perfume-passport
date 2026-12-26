@@ -85,12 +85,15 @@ review_notes:
   and a reviewer may prefer the full name. The summary section omits basil from the top; the detailed section includes it.
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#e8eef6"
-  juice: "#1f3a6a"
+  shoulders: "rounded"
+  glass: "#eef2f6"
+  opaque: false
+  juice: "#1a2a4a"
   cap: "cylinder"
-  cap_colour: "#141414"
-  label: "band"
+  cap_colour: "#111111"
+  label: "printed"
   label_size: "large"
-  label_colour: "#16264a"
+  label_colour: "#f4f4f4"
+  juice_bottom: "#7fa3c8"
+  cap_finish: "gloss"
   source: "giv_page"

@@ -80,14 +80,18 @@ review_notes:
   description. No layers. A listing card on the US site showed a different short list for Endymion, so double-check
   the notes against the live page.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0f2"
-  juice: "#e8ecee"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#eef0f2"
   cap: "sphere"
-  cap_colour: "#e8eef0"
-  accent: "#b8bcc2"
+  cap_colour: "#ececea"
+  accent: "#1f2a5a"
   label: "plate"
   label_size: "large"
-  label_colour: "#cfd4dc"
+  label_colour: "#c8ccd8"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "arch"
   source: "h"

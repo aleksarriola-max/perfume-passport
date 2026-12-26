@@ -81,14 +81,18 @@ review_notes:
 - The house label is 'Black Orchid Reserve Parfum'; recorded as name Black Orchid Reserve, concentration Parfum.
 - Launch year and perfumer not verified.
 bottle:
-  body: "flask"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#3a3530"
+  glass: "#2b2622"
   opaque: true
   cap: "dome"
-  cap_colour: "#c8982a"
-  accent: "#1a1a1a"
+  cap_colour: "#d4a82a"
+  accent: "#111111"
   label: "plate"
-  label_size: "small"
-  label_colour: "#c8982a"
+  label_size: "large"
+  label_colour: "#c9a24a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "tf"

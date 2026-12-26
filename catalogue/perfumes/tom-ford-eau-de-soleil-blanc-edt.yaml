@@ -93,13 +93,18 @@ review_notes:
 - Cardamom, tuberose and orange blossom come from the house's description text, not its Key Notes list.
 - Treated as its own product (the house name is 'Eau de Soleil Blanc'); launch year not verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f3ecc8"
-  juice: "#f0e6b8"
-  cap: "flat"
-  cap_colour: "#d9ae3a"
+  glass: "#f2e8b8"
+  opaque: false
+  juice: "#f2e8b8"
+  cap: "cylinder"
+  cap_colour: "#d8aa30"
+  accent: "#d8aa30"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9ae3a"
+  label_colour: "#d8aa30"
+  cap_finish: "metal"
+  label_shape: "rect"
+  texture: "fluted"
   source: "tf"

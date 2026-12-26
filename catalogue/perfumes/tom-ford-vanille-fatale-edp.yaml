@@ -99,12 +99,15 @@ review_notes:
   page may be a relaunch or reformulation, which no source documents.'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#4a3a30"
-  juice: "#3a2418"
-  cap: "flared"
-  cap_colour: "#b89a88"
+  shoulders: "square"
+  glass: "#c8b098"
+  opaque: false
+  juice: "#1e140c"
+  cap: "block"
+  cap_colour: "#b8a088"
   label: "plate"
   label_size: "large"
-  label_colour: "#3a2a22"
+  label_colour: "#2a1c10"
+  cap_finish: "glass"
+  label_shape: "rect"
   source: "tf"

@@ -85,11 +85,15 @@ review_notes:
 bottle:
   body: "oval"
   shoulders: "rounded"
-  glass: "#f1f2f2"
+  glass: "#f3f3f1"
   opaque: true
-  cap: "cylinder"
+  cap: "block"
   cap_colour: "#111111"
+  accent: "#111111"
   label: "plate"
   label_size: "large"
-  label_colour: "#f7f7f5"
+  label_colour: "#ffffff"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "oval"
   source: "dp"

@@ -78,14 +78,15 @@ review_notes:
 - 'House pyramid: the page has no labelled pyramid; ''spices'' and ''sensual woods'' are generic and left out.'
 - Only the worldwide page was found for this product (not in the UK/US/FR sitemaps reached).
 bottle:
-  body: "faceted"
-  shoulders: "chamfered"
-  glass: "#e8e8ec"
-  juice: "#9a9aa4"
+  body: "square"
+  shoulders: "square"
+  glass: "#e2e6e9"
+  opaque: false
+  juice: "#b9bcc2"
   cap: "faceted"
-  cap_colour: "#b8b8c0"
-  accent: "#2a2a2e"
+  cap_colour: "#8f9297"
   label: "printed"
-  label_size: "large"
-  label_colour: "#ffffff"
+  label_size: "small"
+  label_colour: "#f2f2f2"
+  cap_finish: "metal"
   source: "p"

@@ -87,14 +87,18 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - Limited edition on the house page. 'Frozen Accord' and 'Mineral Accord' name no material and are left out.
 bottle:
-  body: "square"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f6efe8"
-  juice: "#f0c25e"
+  glass: "#f7f5f3"
+  opaque: false
+  juice: "#e8b455"
   cap: "faceted"
   cap_colour: "#c9ccd0"
   accent: "#1a1a1a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f8f8f6"
+  label_colour: "#fafafa"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "rect"
   source: "giv_page"

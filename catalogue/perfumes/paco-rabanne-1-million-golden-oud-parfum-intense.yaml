@@ -109,13 +109,16 @@ review_notes:
 - The page says it is a limited-quantity, online-exclusive edition.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
+  shoulders: "square"
   glass: "#d9b45a"
   opaque: true
+  juice: "#d9b45a"
   cap: "block"
   cap_colour: "#d9b45a"
-  accent: "#2f7a4a"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#2f7a4a"
+  label_colour: "#1f7a4d"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "p"

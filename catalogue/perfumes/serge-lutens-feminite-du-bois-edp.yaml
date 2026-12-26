@@ -142,15 +142,18 @@ review_notes:
   release's list; one of them may be wrong about which formula it describes.
 - 'Perfumer disputed: NST credits Pierre Bourdon and Christopher Sheldrake; Bois de Jasmin credits Sheldrake only.'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#eef1f0"
+  glass: "#f1f3f4"
   opaque: false
-  juice: "#c9a29e"
+  juice: "#c7a0a2"
   cap: "sphere"
-  cap_colour: "#141414"
-  accent: "#141414"
+  cap_colour: "#0d0d0d"
   label: "plate"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#1d1d1f"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "sl_feminite"

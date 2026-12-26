@@ -110,13 +110,17 @@ review_notes:
 - 'Left out: bitter orange (Bois de Jasmin says bitter orange leaves, CaFleureBon says bitter orange, so the two may mean different materials), pittosporum (CaFleureBon only), and woods/amber (generic, or "woody amber accord" in one source).'
 - 'Launch year 2007 (Private Blend launch) and perfumer Rodrigo Flores-Roux are stated by both press sources. Bois de Jasmin notes a 2011 relaunch in new blue packaging, with no reformulation mentioned.'
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#0f9a9a"
-  juice: "#0c8a8c"
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#1aa3a0"
+  opaque: false
+  juice: "#0f8f93"
   cap: "flared"
-  cap_colour: "#0f9a9a"
+  cap_colour: "#0f7f85"
   label: "plate"
   label_size: "large"
-  label_colour: "#d9a83a"
+  label_colour: "#d9a441"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf_np"

@@ -78,13 +78,17 @@ review_notes:
 - Launch year and perfumer not verified. A blog review (The Candy Perfume Boy, Aug 2014) captions the perfume 'by Calice Becker',
   but that is one non-house source.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#7fd8ee"
-  juice: "#14b8e0"
+  glass: "#14b4e0"
+  opaque: false
+  juice: "#10aadc"
   cap: "flared"
-  cap_colour: "#2a9fd0"
+  cap_colour: "#2aa8d8"
   label: "plate"
   label_size: "large"
-  label_colour: "#e8b84a"
+  label_colour: "#d9a93a"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

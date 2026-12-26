@@ -66,14 +66,20 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - Pimento is mapped to allspice (as in batch 57).
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#9a4a3a"
-  opaque: true
+  glass: "#f0f0ee"
+  opaque: false
+  juice: "#b4705a"
   cap: "sculpted"
-  cap_colour: "#c9b27a"
-  accent: "#c9b27a"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f1ea"
+  label_colour: "#f6f6f2"
+  juice_bottom: "#e0b8a0"
+  glass_bottom: "#f0f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "pen_page"

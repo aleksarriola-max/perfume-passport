@@ -68,14 +68,18 @@ review_notes:
 - The only page found is the 'Lothair Unboxed' 100 ml page (a packaging variant); it is not on the current listing pages and
   showed out of stock with a waitlist option. Currency under D-019 is unconfirmed.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0ea"
-  juice: "#f1f0d4"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#f4f2ea"
   cap: "sphere"
-  cap_colour: "#e8ecea"
-  accent: "#1c2a4a"
+  cap_colour: "#ececea"
+  accent: "#232a52"
   label: "plate"
   label_size: "large"
-  label_colour: "#f3ecd9"
+  label_colour: "#ece4d4"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "round"
   source: "pen_page"

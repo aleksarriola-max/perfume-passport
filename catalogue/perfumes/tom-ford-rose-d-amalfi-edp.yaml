@@ -69,13 +69,16 @@ review_notes:
 - 'Launch year not verified: Now Smell This (30 Dec 2021) says it ''will launch'', with no date; a second source was not read.'
 - House page lists several rose materials (extract, neoabsolute, Rosyfolia); recorded once as rose.
 bottle:
-  body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#eef0f2"
-  juice: "#f6dce2"
-  cap: "flared"
-  cap_colour: "#161618"
+  body: "square"
+  shoulders: "square"
+  glass: "#f6f0f0"
+  opaque: false
+  juice: "#f4d0d6"
+  cap: "block"
+  cap_colour: "#111111"
   label: "plate"
   label_size: "large"
   label_colour: "#fafafa"
+  cap_finish: "gloss"
+  label_shape: "rect"
   source: "tf"

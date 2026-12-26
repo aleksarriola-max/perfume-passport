@@ -78,13 +78,16 @@ review_notes:
 - 'Launch year not verified: Now Smell This (2 Feb 2007) lists Noir de Noir among the original Private Blend launch, but only
   that one press source was read.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#1c120c"
-  juice: "#2a160a"
+  glass: "#1e1008"
+  opaque: true
   cap: "flared"
-  cap_colour: "#140e0a"
+  cap_colour: "#1e1208"
   label: "plate"
   label_size: "large"
-  label_colour: "#e8bc4a"
+  label_colour: "#d6a93c"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

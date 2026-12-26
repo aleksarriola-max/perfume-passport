@@ -106,14 +106,17 @@ review_notes:
   and no vanilla, so the current page is used.
 - 'Perfumer not verified: Tom Ford names no one and neither press source credits anyone.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#2e2620"
+  glass: "#2a2622"
   opaque: false
-  juice: "#3a2a1e"
-  cap: "block"
-  cap_colour: "#2a221c"
+  juice: "#2a2420"
+  cap: "flared"
+  cap_colour: "#2a2622"
   label: "plate"
   label_size: "large"
-  label_colour: "#1c1a18"
+  label_colour: "#3a3a3c"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf_oud"

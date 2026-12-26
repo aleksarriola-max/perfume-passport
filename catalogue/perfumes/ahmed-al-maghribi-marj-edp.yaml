@@ -145,14 +145,20 @@ sillage:
   status: not_reported
 bottle:
   body: "tall"
-  shoulders: "square"
-  glass: "#e9e4e1"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
   opaque: true
   cap: "sphere"
-  cap_colour: "#8a5a4a"
-  label: "none"
+  cap_colour: "#b5695e"
+  accent: "#c9a24a"
+  label: "plate"
   label_size: "small"
-  source: aam_page
+  label_colour: "#a8635a"
+  cap_finish: "matte"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "ribbed"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

@@ -76,14 +76,18 @@ review_notes:
 - 'Notes unlayered under D-011: the house labels top bergamot, heart jasmine accord and base fir balsam (fewer than 4), and lists rose accord and musk as key notes without a layer, so all five form one list.'
 - 'Perfumer and year from the house page ("Created: 2016"). The page spells the perfumer "Alienor Massanet"; recorded as the usual spelling Alienor Massenet. A reviewer may want to confirm.'
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e6dde6"
-  opaque: true
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#dcd2dc"
   cap: "sphere"
-  cap_colour: "#eceef0"
-  accent: "#c8cacc"
+  cap_colour: "#ececea"
+  accent: "#f2f2f2"
   label: "plate"
   label_size: "large"
-  label_colour: "#c9cbce"
+  label_colour: "#cfcfd4"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "round"
   source: "ph_luna"

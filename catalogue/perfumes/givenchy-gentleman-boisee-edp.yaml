@@ -96,13 +96,17 @@ review_notes:
   there. 'Burning Wood' in the base names no material and is left out.
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#141414"
+  shoulders: "rounded"
+  glass: "#111111"
   opaque: true
+  juice: "#4a403c"
   cap: "cylinder"
-  cap_colour: "#141414"
-  accent: "#c9a65a"
-  label: "printed"
+  cap_colour: "#111111"
+  accent: "#c8a050"
+  label: "band"
   label_size: "large"
-  label_colour: "#c9a65a"
+  label_colour: "#1a1a1a"
+  glass_bottom: "#f0f0f0"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "giv_page"

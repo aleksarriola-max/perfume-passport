@@ -93,10 +93,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#c9a043"
+  glass: "#d9b24c"
   opaque: true
-  cap: "flat"
-  cap_colour: "#c9a043"
-  label: "printed"
+  cap: "block"
+  cap_colour: "#c99b3a"
+  label: "none"
   label_size: "small"
+  label_colour: "#d9b24c"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "rabanne_1m_edt"

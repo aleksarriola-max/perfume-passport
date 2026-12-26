@@ -101,13 +101,14 @@ review_notes:
   it to a named perfumer; not confirmed here.'
 - Editorial values are a curator draft for Aleks to overwrite.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#141414"
+  glass: "#151515"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#111111"
+  cap_colour: "#1a1a1a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#c0302a"
+  label_size: "small"
+  label_colour: "#c0202a"
+  cap_finish: "matte"
   source: "molinard_habanita"

@@ -63,14 +63,18 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - Key notes list names tobacco, leather and plum liquor; patchouli is named in the description.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#1f2c55"
+  glass: "#1c2a55"
   opaque: true
+  juice: "#1c2a55"
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
   label_colour: "#111111"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "pen_page"

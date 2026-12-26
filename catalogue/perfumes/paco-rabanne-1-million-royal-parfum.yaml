@@ -67,13 +67,16 @@ review_notes:
 - Page is the US site; the UK site had no listing in the sitemap reached, UK/FR/WW sitemaps carry the same slug.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#d9b45a"
+  shoulders: "square"
+  glass: "#d8aa3c"
   opaque: true
+  juice: "#d8aa3c"
   cap: "block"
-  cap_colour: "#d9b45a"
-  accent: "#b3202a"
+  cap_colour: "#d8aa3c"
+  accent: "#d8aa3c"
   label: "plate"
   label_size: "small"
-  label_colour: "#b3202a"
+  label_colour: "#b3201f"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "p"

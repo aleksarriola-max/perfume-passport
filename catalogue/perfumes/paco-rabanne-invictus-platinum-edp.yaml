@@ -68,13 +68,16 @@ review_notes:
 - The UK page shows the 100 ml as out of stock with a notify option (D-019 page is still live).
 bottle:
   body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#5a5f66"
-  juice: "#4a4f56"
+  shoulders: "square"
+  glass: "#e4e8ec"
+  opaque: false
+  juice: "#8f959b"
   cap: "sculpted"
-  cap_colour: "#c4c8cc"
-  accent: "#c4c8cc"
+  cap_colour: "#c5c8cc"
+  accent: "#c5c8cc"
   label: "printed"
   label_size: "large"
-  label_colour: "#f2f2f0"
+  label_colour: "#e0e3e6"
+  cap_finish: "metal"
+  collar: "wide"
   source: "p"

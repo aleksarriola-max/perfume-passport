@@ -79,12 +79,16 @@ review_notes:
 - Notes are the 'key notes' list on the house page, which has no head/heart/base labels. Perfumer and launch year not stated on the page. The page metadata price differs from the visible price; not used.
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#f0eee8"
-  juice: "#f0c850"
-  cap: "block"
-  cap_colour: "#7a4a32"
+  shoulders: "chamfered"
+  glass: "#f4f2ea"
+  opaque: false
+  juice: "#f0c24a"
+  cap: "flared"
+  cap_colour: "#7a4a2a"
   label: "plate"
   label_size: "large"
-  label_colour: "#5a2a1a"
+  label_colour: "#5a2a14"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

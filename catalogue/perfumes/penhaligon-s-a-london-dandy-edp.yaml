@@ -75,14 +75,18 @@ review_notes:
   labels no layers, so the list is unlayered. 'Smoke' in the prose is not a material and is not recorded. The UK site names
   it 'The Dandy'.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e6d38a"
-  juice: "#b8862c"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#c9972a"
   cap: "sphere"
-  cap_colour: "#e8e8e6"
-  accent: "#c9a64a"
+  cap_colour: "#ececea"
+  accent: "#3a4a2c"
   label: "plate"
   label_size: "large"
-  label_colour: "#3a4a2a"
+  label_colour: "#3a4a30"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
   source: "pen_page"

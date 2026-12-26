@@ -95,12 +95,16 @@ review_notes:
 - 'Perfumer not verified: the Tom Ford press page names none.'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#9a5a26"
-  juice: "#8a4a14"
-  cap: "flared"
-  cap_colour: "#7a4418"
+  shoulders: "square"
+  glass: "#a05a18"
+  opaque: false
+  juice: "#8a4a10"
+  cap: "block"
+  cap_colour: "#a05a18"
+  accent: "#d8a030"
   label: "plate"
   label_size: "large"
-  label_colour: "#6a3418"
+  label_colour: "#7a3a10"
+  cap_finish: "glass"
+  label_shape: "rect"
   source: "tf"

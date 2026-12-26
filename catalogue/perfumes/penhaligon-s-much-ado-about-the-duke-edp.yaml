@@ -66,14 +66,20 @@ review_notes:
   no perfumer or launch year unless recorded above.
 - The page title calls it 'The Duke'; the product name is as shown in its heading.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#8a5fa6"
-  juice: "#8f68ab"
+  glass: "#f0f0ee"
+  opaque: false
+  juice: "#7a5aa0"
   cap: "sculpted"
-  cap_colour: "#c9b27a"
-  accent: "#c9b27a"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
   label_colour: "#f6f6f2"
+  juice_bottom: "#b8a0d0"
+  glass_bottom: "#f0f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "pen_page"

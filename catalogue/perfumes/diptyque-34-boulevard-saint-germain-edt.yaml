@@ -93,13 +93,18 @@ review_notes:
   not added.
 - House page read as a stored copy of the US site on 2026-12-21; it shows an Add to bag button.
 bottle:
-  body: "oval"
-  shoulders: "rounded"
-  glass: "#eef1f0"
-  juice: "#e6d27a"
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#e4d98a"
   cap: "cylinder"
-  cap_colour: "#151515"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#151515"
+  cap_colour: "#111111"
+  accent: "#8a7a3a"
+  label: "none"
+  label_size: "small"
+  label_colour: "#ffffff"
+  glass_bottom: "#e8eceb"
+  cap_finish: "gloss"
+  collar: "none"
   source: "dp"

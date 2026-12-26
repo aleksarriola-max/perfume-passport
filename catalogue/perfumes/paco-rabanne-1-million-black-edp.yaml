@@ -73,13 +73,16 @@ review_notes:
 - Pineapple is how the page glosses 'tropical freshness'; if that gloss is not on the page, the pineapple note should be dropped.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#15130f"
+  shoulders: "square"
+  glass: "#121212"
   opaque: true
+  juice: "#121212"
   cap: "block"
-  cap_colour: "#1a1a1a"
-  accent: "#d4a94a"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#d4a94a"
+  cap_colour: "#141414"
+  accent: "#c9a45a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#c9a45a"
+  cap_finish: "gloss"
+  label_shape: "rect"
   source: "p"

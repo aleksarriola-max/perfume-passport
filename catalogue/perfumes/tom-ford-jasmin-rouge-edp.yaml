@@ -83,13 +83,17 @@ review_notes:
 - 'Launch year not verified: Now Smell This (23 Aug 2011) reports Jasmin Rouge as launched then, but one source only and the
   Private Blend line began in 2007.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#6a0c14"
-  juice: "#8c0f1c"
+  glass: "#6a1016"
+  opaque: false
+  juice: "#7a1015"
   cap: "flared"
-  cap_colour: "#3a0a10"
+  cap_colour: "#4a0d10"
   label: "plate"
   label_size: "large"
-  label_colour: "#e8c15a"
+  label_colour: "#d6a93c"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

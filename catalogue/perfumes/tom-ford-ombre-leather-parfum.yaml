@@ -97,13 +97,16 @@ review_notes:
   no layers.'
 - 'Perfumer not verified: the house names no one.'
 bottle:
-  body: "rectangle"
+  body: "cylinder"
   shoulders: "rounded"
   glass: "#1a1a1a"
   opaque: true
-  cap: "cylinder"
+  cap: "tall-cylinder"
   cap_colour: "#1a1a1a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f2"
+  label_colour: "#f2f2f2"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
   source: "tf_ombre_parfum"

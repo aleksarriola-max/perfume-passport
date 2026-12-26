@@ -89,13 +89,19 @@ review_notes:
   badge, but no second source states the year.'
 - 'Perfumer: the house page quotes Daniela Andrier under a perfumer credit and Now Smell This says she developed it.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#e8c8a0"
-  juice: "#b4561a"
+  glass: "#f0d5b0"
+  opaque: false
+  juice: "#7a3a14"
   cap: "flared"
-  cap_colour: "#e4c49c"
+  cap_colour: "#d9b88a"
+  accent: "#2a1608"
   label: "plate"
   label_size: "large"
-  label_colour: "#2a1408"
+  label_colour: "#4b2a18"
+  juice_bottom: "#5a2a0c"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

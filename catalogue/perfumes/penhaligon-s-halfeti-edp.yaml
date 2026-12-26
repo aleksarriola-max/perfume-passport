@@ -111,14 +111,18 @@ review_notes:
   - The notes come from the product page plus the perfumer interview on the house's own site. 'Levantine spice' is too generic. Now Smell This's longer 2015 list is not used because the house's current text differs.
   - "Refresh 2026-12-13: source moved from the old 30 ml page to the current US 100 ml product page. It confirms the Eau de Parfum and still names grapefruit, oud accord, rose (the 'black rose') and bergamot as key notes. No claim changed."
 bottle:
-  body: cylinder
-  shoulders: rounded
-  glass: "#eeeee8"
-  juice: "#e2c98e"
-  cap: sphere
-  cap_colour: "#e8e9e5"
-  accent: "#a9b89a"
-  label: plate
-  label_size: large
-  label_colour: "#1e1e1e"
-  source: pen_halfeti
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#f0f0dc"
+  cap: "sphere"
+  cap_colour: "#ececea"
+  accent: "#b8d0a8"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "arch"
+  source: "pen_halfeti"

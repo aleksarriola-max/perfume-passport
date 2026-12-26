@@ -64,14 +64,18 @@ review_notes:
 - Source is the 30 ml page (out of stock at the time of the stored copy, not marked discontinued); the 100 ml page was not
   read, but the 100 ml size is on the current listing. Notes are named in the description, with no list.
 bottle:
-  body: "rectangle"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f6e6e8"
-  juice: "#f2d4da"
+  glass: "#f4e4e8"
+  opaque: false
+  juice: "#f0d4dc"
   cap: "sphere"
-  cap_colour: "#eef0f0"
-  accent: "#c9a24a"
+  cap_colour: "#f0f0f0"
+  accent: "#e8b4bc"
   label: "plate"
   label_size: "large"
-  label_colour: "#b01c3c"
+  label_colour: "#b0123a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
   source: "pen_page"

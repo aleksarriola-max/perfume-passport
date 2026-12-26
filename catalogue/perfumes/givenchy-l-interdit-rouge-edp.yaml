@@ -83,12 +83,16 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "rounded"
-  glass: "#a31216"
-  opaque: true
+  glass: "#f2e8e8"
+  opaque: false
+  juice: "#b01010"
   cap: "faceted"
-  cap_colour: "#a31216"
-  accent: "#1a1a1a"
+  cap_colour: "#9a1010"
+  accent: "#111111"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f2e4e0"
+  label_size: "small"
+  label_colour: "#f0f0f0"
+  juice_bottom: "#8a0c0c"
+  cap_finish: "glass"
+  collar: "ring"
   source: "giv_page"

@@ -78,13 +78,17 @@ review_notes:
 - Concentration from the house's own product name on the current Tom Ford Beauty page (Add to bag shown on 2026-12-21).
 - Treated as its own product (the house name is "Eau d'Ombré Leather"); launch year not verified.
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "rounded"
   glass: "#2a2a2c"
-  juice: "#3a342c"
-  cap: "cylinder"
-  cap_colour: "#0e0e0e"
+  opaque: false
+  juice: "#2e2b2a"
+  cap: "tall-cylinder"
+  cap_colour: "#151515"
   label: "plate"
   label_size: "large"
   label_colour: "#141414"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
   source: "tf"

@@ -70,14 +70,20 @@ review_notes:
   the key notes. 'Soft woods' is generic and not recorded.
 - Launch year 2016 is the page's 'Created' year.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#b84a4a"
-  juice: "#a03a3c"
+  glass: "#f0f0ee"
+  opaque: false
+  juice: "#b05a50"
   cap: "sculpted"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#c8a95a"
+  accent: "#c8a95a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f2"
+  label_colour: "#f6f6f2"
+  juice_bottom: "#e8b0a0"
+  glass_bottom: "#f0f0ee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "pen_page"

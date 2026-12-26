@@ -76,14 +76,18 @@ review_notes:
 - The house page labels top lemon, heart lavender and base pine (three notes) and a 'key notes' list that adds black pepper and musk. With fewer than 4 labelled notes the list is unlayered (D-011).
 - 'The page says ''Created: 1902'' and names Walter Penhaligon; it was marked out of stock with a waitlist when read.'
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f0f2ee"
-  juice: "#e8eab8"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#eef0d2"
   cap: "sphere"
-  cap_colour: "#eef0f0"
-  accent: "#b8babc"
+  cap_colour: "#ececea"
+  accent: "#9a9a98"
   label: "plate"
   label_size: "large"
-  label_colour: "#e4e6e4"
+  label_colour: "#dcdcd6"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
   source: "pen_bb"

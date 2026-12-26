@@ -96,13 +96,17 @@ review_notes:
   no perfumer or launch year unless recorded above.
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#0e0e0e"
+  shoulders: "rounded"
+  glass: "#0a0a0a"
   opaque: true
+  juice: "#0a0a0a"
   cap: "cylinder"
-  cap_colour: "#141414"
-  accent: "#8a8a8e"
+  cap_colour: "#111111"
   label: "plate"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#6a6a6e"
+  glass_bottom: "#f0f0f0"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "giv_page"

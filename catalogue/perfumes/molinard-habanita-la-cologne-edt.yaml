@@ -107,12 +107,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#f2f2ee"
-  juice: "#efe6c0"
+  glass: "#f4f4ee"
+  opaque: false
+  juice: "#eee4a8"
   cap: "cylinder"
-  cap_colour: "#c8ccd0"
-  accent: "#c8ccd0"
+  cap_colour: "#c9cdd3"
   label: "printed"
   label_size: "small"
-  label_colour: "#f3ecdd"
+  label_colour: "#b03030"
+  cap_finish: "metal"
   source: "molinard_page"
