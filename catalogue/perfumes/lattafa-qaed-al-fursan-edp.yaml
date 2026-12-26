@@ -76,14 +76,17 @@ review_notes:
 - 'Launch year not verified: the page text as read said it was launched in 2016, but one house sentence is not enough to be
   sure of a first release year, so it stays not verified. No perfumer named.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#1a1a1a"
+  glass: "#141416"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#151515"
-  accent: "#c9a24a"
+  cap_colour: "#18181a"
+  accent: "#d4a53a"
   label: "plate"
   label_size: "large"
-  label_colour: "#c9a24a"
+  label_colour: "#d4a53a"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

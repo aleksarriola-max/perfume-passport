@@ -112,13 +112,15 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "pyramid"
-  shoulders: "square"
-  glass: "#e6e8ec"
+  body: "sculpted"
+  shoulders: "chamfered"
+  glass: "#e8e8ec"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#c8ccd2"
-  accent: "#c8ccd2"
+  cap_colour: "#c4c4cc"
   label: "printed"
   label_size: "small"
+  label_colour: "#2a2a2e"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "lattafa_maahir_legacy_us"

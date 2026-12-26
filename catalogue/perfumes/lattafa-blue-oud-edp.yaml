@@ -100,14 +100,19 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2018'). Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Fruits.'
 bottle:
-  body: "oval"
+  body: "round"
   shoulders: "rounded"
-  glass: "#2a2fb0"
+  glass: "#2c2fb0"
   opaque: true
-  cap: "sculpted"
-  cap_colour: "#6f6c6a"
-  accent: "#4a4846"
+  cap: "cylinder"
+  cap_colour: "#7a7468"
+  accent: "#7a7468"
   label: "plate"
-  label_size: "small"
-  label_colour: "#4a4846"
+  label_size: "large"
+  label_colour: "#8b8578"
+  glass_bottom: "#23258f"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "round"
+  texture: "smooth"
   source: "lattafa_blue_oud_us"

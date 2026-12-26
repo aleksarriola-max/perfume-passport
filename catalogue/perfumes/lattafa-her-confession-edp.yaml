@@ -85,14 +85,17 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Mystikal.'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#f4f1ea"
+  glass: "#f8f6f0"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#f4f1ea"
-  accent: "#d4a537"
+  cap_colour: "#f2f0ea"
+  accent: "#d9aa30"
   label: "printed"
   label_size: "small"
-  label_colour: "#d4a537"
+  label_colour: "#d9aa30"
+  cap_finish: "gloss"
+  collar: "wide"
+  texture: "smooth"
   source: "lattafa_her_confession_us"

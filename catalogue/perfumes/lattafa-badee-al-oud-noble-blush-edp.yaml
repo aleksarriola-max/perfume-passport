@@ -78,14 +78,15 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f0a9a8"
+  glass: "#f2a8ae"
   opaque: true
   cap: "block"
-  cap_colour: "#f0a9a8"
-  accent: "#f6d9d6"
-  label: "printed"
+  cap_colour: "#f2a8ae"
+  label: "band"
   label_size: "large"
-  label_colour: "#f6d9d6"
+  label_colour: "#f8e8e8"
+  cap_finish: "matte"
+  texture: "smooth"
   source: "lattafa_badee_al_oud_noble_blush_us"

@@ -83,12 +83,17 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#a98ad0"
-  opaque: true
+  glass: "#b9a0e0"
+  opaque: false
+  juice: "#b89be0"
   cap: "sculpted"
-  cap_colour: "#b06ad0"
-  accent: "#b06ad0"
+  cap_colour: "#a56fd8"
+  accent: "#f4f0f4"
   label: "plate"
   label_size: "small"
-  label_colour: "#8a5ab8"
+  label_colour: "#a05cc8"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "lattafa_mallow_madness_us"

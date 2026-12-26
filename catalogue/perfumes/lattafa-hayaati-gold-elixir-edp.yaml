@@ -92,14 +92,19 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "oval"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f3efe4"
-  juice: "#c9962e"
+  glass: "#f4f0e4"
+  opaque: false
+  juice: "#dcae45"
   cap: "block"
-  cap_colour: "#d9b650"
-  accent: "#d9b650"
-  label: "printed"
+  cap_colour: "#d9b04a"
+  accent: "#d9b04a"
+  label: "plate"
   label_size: "large"
-  label_colour: "#f2efe8"
+  label_colour: "#f4f1ea"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "arch"
+  texture: "smooth"
   source: "lattafa_hayaati_gold_elixir_us"

@@ -66,14 +66,18 @@ review_notes:
 - 'Stored as one unlayered list (house gave fewer than 4 usable named notes, or no separate layers: D-011).'
 - 'Draft: fewer than 4 house-named notes after dropping generic words.'
 bottle:
-  body: "round"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#c9a0c0"
-  juice: "#d8b070"
-  cap: "dome"
-  cap_colour: "#d8f0e6"
-  accent: "#e8b6d8"
+  glass: "#d9a9c9"
+  opaque: false
+  juice: "#e6cf9a"
+  cap: "sculpted"
+  cap_colour: "#cfe9de"
+  accent: "#6b4a30"
   label: "plate"
   label_size: "small"
-  label_colour: "#e8c0e8"
+  label_colour: "#d98ab0"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
   source: "lattafa_lattafa_give_me_gourmand_harlequin_cream_eau_de_parfum_75ml_us"

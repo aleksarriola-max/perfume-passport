@@ -102,13 +102,16 @@ review_notes:
 - 'Generic words on the page dropped as not notes: Dry Wood.'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#121212"
+  shoulders: "rounded"
+  glass: "#141416"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#121212"
-  accent: "#d9b650"
-  label: "printed"
+  cap_colour: "#141416"
+  accent: "#d8b04a"
+  label: "plate"
   label_size: "small"
-  label_colour: "#d9b650"
+  label_colour: "#d8b04a"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "round"
   source: "lattafa_asad_us"

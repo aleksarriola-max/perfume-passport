@@ -94,14 +94,18 @@ review_notes:
 - Launch year 2020 is stated on lattafa.com. No perfumer is named by the house; none was looked for elsewhere, so left unverified.
 - The US page marks every variant 'sold out or unavailable' while showing 'In stock' and an Add to cart button; lattafa.com shows Add to cart at AED 124 for 100 ml.
 bottle:
-  body: "rectangle"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#f0c4d0"
+  glass: "#f0c4cf"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#f0c4d0"
-  accent: "#c4c6ca"
-  label: "printed"
+  cap_colour: "#f0c4cf"
+  accent: "#c9ccd2"
+  label: "plate"
   label_size: "small"
-  label_colour: "#b8bab8"
+  label_colour: "#d8dade"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "round"
+  texture: "smooth"
   source: "lattafa_yara_com"

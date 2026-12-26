@@ -67,14 +67,16 @@ review_notes:
 - 'Generic words on the page dropped as not notes: Citruses, Floral Notes, Fruits.'
 - 'Draft: fewer than 4 house-named notes after dropping generic words.'
 bottle:
-  body: "flask"
-  shoulders: "rounded"
-  glass: "#eef0f4"
-  juice: "#e6d9a8"
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#e2d49a"
   cap: "faceted"
-  cap_colour: "#d4b76a"
-  accent: "#d4b76a"
+  cap_colour: "#d9b45a"
   label: "band"
-  label_size: "small"
-  label_colour: "#dfe3f0"
+  label_size: "large"
+  label_colour: "#f4f6fa"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "lattafa_musk_mood_us"

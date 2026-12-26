@@ -84,13 +84,17 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#a8d49a"
+  shoulders: "chamfered"
+  glass: "#b3cf94"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#a8d49a"
-  accent: "#d9b96a"
+  cap_colour: "#b3cf94"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "small"
-  label_colour: "#f3ecdd"
+  label_colour: "#c9a24a"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_eclaire_pistache_us"

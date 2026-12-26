@@ -80,12 +80,16 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#a898a8"
-  opaque: true
+  glass: "#b59fb8"
+  opaque: false
+  juice: "#6b35c8"
   cap: "cylinder"
-  cap_colour: "#9a8494"
-  accent: "#9a8494"
-  label: "plate"
+  cap_colour: "#a58ca0"
+  accent: "#a58ca0"
+  label: "band"
   label_size: "small"
-  label_colour: "#9a8494"
+  label_colour: "#a58ca0"
+  juice_bottom: "#8a52d8"
+  cap_finish: "metal"
+  collar: "ring"
   source: "lattafa_mashmoon_oil_us"

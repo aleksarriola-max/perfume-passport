@@ -87,14 +87,19 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2025'). Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Red Fruits.'
 bottle:
-  body: "oval"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#e8e08a"
-  juice: "#d4cd2e"
-  cap: "dome"
-  cap_colour: "#c98a5e"
-  accent: "#c98a5e"
+  glass: "#e8e0a8"
+  opaque: false
+  juice: "#c8c43a"
+  cap: "cylinder"
+  cap_colour: "#c9965a"
+  accent: "#c9965a"
   label: "printed"
   label_size: "small"
-  label_colour: "#c98a5e"
+  label_colour: "#f2efc4"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_esraa_oil_us"

@@ -72,13 +72,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Fruits, Spices, Woodsy Notes.'
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#e6cf7a"
-  juice: "#e0bf58"
-  cap: "cylinder"
-  cap_colour: "#d4b24c"
-  accent: "#2a2a2a"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#d9bc5a"
+  opaque: true
+  cap: "faceted"
+  cap_colour: "#d9bc5a"
+  accent: "#d9bc5a"
   label: "printed"
   label_size: "small"
+  label_colour: "#c8aa4a"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_khaltat_al_arabia_royal_blend_us"

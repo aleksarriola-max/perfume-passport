@@ -78,12 +78,20 @@ review_notes:
 - Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#a0242a"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#e0202c"
+  opaque: false
+  juice: "#e0202c"
   cap: "block"
-  cap_colour: "#4a3a38"
+  cap_colour: "#4a3a3c"
+  accent: "#d01a2c"
   label: "plate"
-  label_size: "small"
-  label_colour: "#4a3a38"
+  label_size: "large"
+  label_colour: "#3c3a3c"
+  juice_bottom: "#e83a24"
+  glass_bottom: "#e83a24"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
+  texture: "dotted"
   source: "kh_page"

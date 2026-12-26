@@ -81,14 +81,19 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: White Flowers.'
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#e07080"
-  opaque: true
+  glass: "#e06a82"
+  opaque: false
+  juice: "#e87a90"
   cap: "sculpted"
-  cap_colour: "#c0272d"
-  accent: "#c0272d"
+  cap_colour: "#d6384a"
+  accent: "#b02535"
   label: "plate"
   label_size: "small"
-  label_colour: "#c0272d"
+  label_colour: "#c42a36"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "fluted"
   source: "lattafa_berry_on_top_us"

@@ -104,11 +104,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "rounded"
-  glass: "#4a1a1a"
+  glass: "#5a1f22"
   opaque: true
   cap: "block"
-  cap_colour: "#d4b258"
+  cap_colour: "#d9b84e"
+  accent: "#d9b84e"
   label: "plate"
   label_size: "small"
-  label_colour: "#e6cf8a"
+  label_colour: "#d9b84e"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "lattafa_ramz_gold_us"

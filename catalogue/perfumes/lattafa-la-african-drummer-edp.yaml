@@ -85,12 +85,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f4f1ea"
+  glass: "#f8f8f8"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#d4aa4a"
-  accent: "#d4aa4a"
+  cap: "flat"
+  cap_colour: "#dcb44a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f4f1ea"
+  label_colour: "#2a2420"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "lattafa_la_african_drummer_us"

@@ -89,11 +89,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#141414"
+  glass: "#141416"
   opaque: true
   cap: "flat"
-  cap_colour: "#d9b96a"
+  cap_colour: "#d6a23c"
+  accent: "#d6a23c"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#141416"
+  cap_finish: "metal"
+  collar: "none"
   source: "lattafa_kashan_us"

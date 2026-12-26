@@ -80,13 +80,15 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#141414"
+  shoulders: "square"
+  glass: "#141416"
   opaque: true
   cap: "flat"
-  cap_colour: "#141414"
-  accent: "#2a2a2a"
+  cap_colour: "#18181a"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "large"
-  label_colour: "#c9a24a"
+  label_colour: "#141416"
+  cap_finish: "matte"
+  collar: "none"
   source: "lattafa_raw_human_us"

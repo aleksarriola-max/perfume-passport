@@ -107,11 +107,18 @@ review_notes:
 - 'Generic words on the page dropped as not notes: White Flowers.'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#e8b890"
+  shoulders: "rounded"
+  glass: "#f6ece6"
+  opaque: false
+  juice: "#e8b896"
   cap: "sculpted"
-  cap_colour: "#e8e4dc"
-  accent: "#d9b96a"
+  cap_colour: "#efe6dc"
+  accent: "#d4af37"
   label: "none"
+  label_size: "small"
+  label_colour: "#d4af37"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_teriaq_us"

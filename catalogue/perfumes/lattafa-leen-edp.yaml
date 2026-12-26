@@ -101,12 +101,16 @@ review_notes:
 bottle:
   body: "tall"
   shoulders: "square"
-  glass: "#efe9cc"
-  juice: "#e6dfae"
+  glass: "#f2eed8"
+  opaque: false
+  juice: "#e8e2b0"
   cap: "dome"
   cap_colour: "#d4a94a"
   accent: "#d4a94a"
   label: "printed"
   label_size: "small"
   label_colour: "#d4a94a"
+  juice_bottom: "#d9d3a0"
+  cap_finish: "metal"
+  collar: "wide"
   source: "lattafa_leen_us"

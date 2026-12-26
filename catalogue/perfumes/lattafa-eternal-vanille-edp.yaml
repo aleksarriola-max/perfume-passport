@@ -102,13 +102,18 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "flask"
+  body: "cylinder"
   shoulders: "rounded"
   glass: "#14110f"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#d4b06a"
-  accent: "#d4b06a"
+  cap_colour: "#d8b878"
+  accent: "#d8b878"
   label: "printed"
   label_size: "small"
+  label_colour: "#d8b878"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_eternal_vanille_us"

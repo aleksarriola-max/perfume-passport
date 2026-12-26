@@ -91,14 +91,18 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#1c1c1e"
+  glass: "#18181a"
   opaque: true
   cap: "block"
-  cap_colour: "#c8cacc"
-  accent: "#c8cacc"
+  cap_colour: "#c4c6c8"
+  accent: "#c4c6c8"
   label: "band"
   label_size: "small"
-  label_colour: "#c8cacc"
+  label_colour: "#c4c6c8"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_al_dur_al_maknoon_silver_us"

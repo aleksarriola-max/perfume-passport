@@ -89,14 +89,20 @@ review_notes:
 - The page labels top, middle and base notes, so layers are published.
 - Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
 bottle:
-  body: "tall"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#dbe6f0"
-  juice: "#b8cfe6"
+  glass: "#d6e0f2"
+  opaque: false
+  juice: "#cbd8f0"
   cap: "sculpted"
-  cap_colour: "#d4c08a"
-  accent: "#d9b96a"
+  cap_colour: "#d6bd7a"
+  accent: "#d6bd7a"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8d9a0"
+  label_colour: "#d6bd7a"
+  juice_bottom: "#e6ecf6"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "kh_page"

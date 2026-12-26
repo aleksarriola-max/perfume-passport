@@ -80,14 +80,20 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Benzoic.'
 bottle:
-  body: "sculpted"
-  shoulders: "square"
-  glass: "#6a3010"
-  opaque: true
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#e0a060"
+  opaque: false
+  juice: "#c8762a"
   cap: "sculpted"
-  cap_colour: "#c08060"
-  accent: "#c08060"
+  cap_colour: "#c4825e"
+  accent: "#c4825e"
   label: "plate"
   label_size: "small"
-  label_colour: "#c08060"
+  label_colour: "#c4825e"
+  juice_bottom: "#4a2412"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
+  texture: "crackle"
   source: "lattafa_ajwaa_us"

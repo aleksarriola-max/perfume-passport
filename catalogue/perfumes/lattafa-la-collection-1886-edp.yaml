@@ -104,12 +104,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f4f2ee"
+  glass: "#f6f6f4"
   opaque: true
   cap: "flat"
-  cap_colour: "#b8714a"
-  accent: "#b8714a"
+  cap_colour: "#b8734a"
   label: "printed"
   label_size: "large"
-  label_colour: "#b8714a"
+  label_colour: "#a8643f"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "lattafa_la_collection_1886_us"

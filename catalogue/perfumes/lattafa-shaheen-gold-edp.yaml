@@ -82,12 +82,17 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#e6cf8a"
-  opaque: true
+  glass: "#efd89a"
+  opaque: false
+  juice: "#e8cc7c"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
-  label: "plate"
+  cap_colour: "#d9b45a"
+  accent: "#d9b45a"
+  label: "printed"
   label_size: "large"
-  label_colour: "#d9b96a"
+  label_colour: "#d9b45a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_shaheen_gold_us"

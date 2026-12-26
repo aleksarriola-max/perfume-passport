@@ -127,14 +127,20 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2019'). Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Herbal Notes.'
 bottle:
-  body: "oval"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f4efe0"
-  juice: "#d9b450"
+  glass: "#f4f2ee"
+  opaque: false
+  juice: "#d4a84a"
   cap: "dome"
-  cap_colour: "#1c2a5c"
-  accent: "#d4af37"
+  cap_colour: "#1c2c5c"
+  accent: "#d9b04a"
   label: "plate"
   label_size: "large"
-  label_colour: "#1c2a5c"
+  label_colour: "#1e2f66"
+  juice_bottom: "#f0ede4"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "round"
+  texture: "smooth"
   source: "lattafa_raed_gold_us"

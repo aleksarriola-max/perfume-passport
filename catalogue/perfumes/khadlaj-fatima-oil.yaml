@@ -79,11 +79,14 @@ review_notes:
 bottle:
   body: "tall"
   shoulders: "chamfered"
-  glass: "#d4a830"
+  glass: "#d8b040"
   opaque: true
   cap: "sphere"
-  cap_colour: "#e8e0cc"
-  accent: "#d4a830"
+  cap_colour: "#efe6d2"
+  accent: "#d8b040"
   label: "none"
   label_size: "small"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "kh_page"

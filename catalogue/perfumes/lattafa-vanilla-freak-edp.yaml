@@ -85,12 +85,17 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#5aa8a8"
-  opaque: true
+  glass: "#78c4c4"
+  opaque: false
+  juice: "#6cc0c2"
   cap: "sculpted"
-  cap_colour: "#c84fc0"
-  accent: "#e0b890"
+  cap_colour: "#d447b4"
+  accent: "#59b8bd"
   label: "plate"
   label_size: "small"
-  label_colour: "#d050c0"
+  label_colour: "#d447b4"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "lattafa_vanilla_freak_us"

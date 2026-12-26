@@ -109,14 +109,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Fruits.'
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "square"
-  glass: "#f4d5c8"
-  juice: "#efb9a6"
-  cap: "sculpted"
-  cap_colour: "#f5f2ee"
-  accent: "#c9a27a"
-  label: "plate"
+  glass: "#f6d3c4"
+  opaque: false
+  juice: "#f1bba6"
+  cap: "tall-cylinder"
+  cap_colour: "#f5f4f2"
+  label: "printed"
   label_size: "small"
-  label_colour: "#f3cdbf"
+  label_colour: "#e9a98f"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "oval"
+  texture: "fluted"
   source: "lattafa_fakhar_perfum_mist_us"

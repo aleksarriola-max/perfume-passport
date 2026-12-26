@@ -99,14 +99,19 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "flask"
+  body: "round"
   shoulders: "rounded"
-  glass: "#7a4a9c"
-  juice: "#6a3a8e"
+  glass: "#8a4fc0"
+  opaque: false
+  juice: "#8346b8"
   cap: "sculpted"
-  cap_colour: "#4b4a50"
-  accent: "#4b4a50"
-  label: "printed"
+  cap_colour: "#5c5a60"
+  accent: "#4a4a50"
+  label: "band"
   label_size: "small"
-  label_colour: "#c9c0c8"
+  label_colour: "#4a4a50"
+  juice_bottom: "#5d2d8c"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "lattafa_habik_for_men_pre_order_us"

@@ -81,12 +81,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#232d6b"
+  glass: "#1f2a5c"
   opaque: true
   cap: "sculpted"
   cap_colour: "#c4c7cc"
   accent: "#c4c7cc"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
   label_colour: "#c4c7cc"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "lattafa_ansaam_silver_us"

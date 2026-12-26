@@ -104,12 +104,18 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#ee3c78"
-  opaque: true
+  glass: "#f2f0f0"
+  opaque: false
+  juice: "#ee3a78"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#d8b850"
+  accent: "#d8b850"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#d8b850"
+  juice_bottom: "#f6f2f2"
+  glass_bottom: "#f4f0f0"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "kh_page"

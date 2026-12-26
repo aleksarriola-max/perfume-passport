@@ -98,14 +98,20 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2021'). Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Citruses, Spices.'
 bottle:
-  body: "square"
+  body: "round"
   shoulders: "rounded"
-  glass: "#e6ebd0"
-  juice: "#d6dc3a"
+  glass: "#f0f0f0"
+  opaque: false
+  juice: "#c4d02a"
   cap: "dome"
-  cap_colour: "#a9a0a8"
-  accent: "#8f8a90"
+  cap_colour: "#aaa4aa"
+  accent: "#c4c0c8"
   label: "plate"
   label_size: "large"
-  label_colour: "#b9afb0"
+  label_colour: "#b8b0a8"
+  juice_bottom: "#e8eadc"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "round"
+  texture: "smooth"
   source: "lattafa_raed_silver_us"

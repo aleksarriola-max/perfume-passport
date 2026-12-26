@@ -106,13 +106,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
   body: "tall"
-  shoulders: "square"
-  glass: "#1a1a1c"
-  opaque: true
+  shoulders: "chamfered"
+  glass: "#e8e8ea"
+  opaque: false
+  juice: "#15151a"
   cap: "faceted"
-  cap_colour: "#e8e4d8"
-  accent: "#c9a45a"
+  cap_colour: "#e8eaee"
+  accent: "#d4aa4e"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d9b96a"
+  label_size: "large"
+  label_colour: "#d4aa4e"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_nasmaat_us"

@@ -87,13 +87,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2024'). Perfumer is not named on the page, so not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#8a8e94"
+  shoulders: "chamfered"
+  glass: "#8a8d92"
   opaque: true
   cap: "faceted"
-  cap_colour: "#e8e8ef"
-  accent: "#5a5e64"
+  cap_colour: "#e4e7ec"
+  accent: "#6b6e73"
   label: "plate"
   label_size: "small"
-  label_colour: "#8a8e94"
+  label_colour: "#7d8085"
+  glass_bottom: "#c9cbcf"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_velvet_musk_us"

@@ -110,13 +110,16 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
   body: "pyramid"
-  shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#9a78d0"
+  shoulders: "chamfered"
+  glass: "#f4f4f6"
+  opaque: false
+  juice: "#8a6fc0"
   cap: "faceted"
-  cap_colour: "#d4d6da"
-  accent: "#141414"
+  cap_colour: "#c8cad0"
+  accent: "#18181a"
   label: "band"
   label_size: "large"
-  label_colour: "#f0a8a8"
+  label_colour: "#eea0a5"
+  cap_finish: "glass"
+  collar: "ring"
   source: "lattafa_washwashah_us"

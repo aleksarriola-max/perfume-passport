@@ -80,14 +80,19 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2019'). Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Fruits, White Flowers.'
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f4e4dc"
-  juice: "#efc4aa"
+  glass: "#f6e6dc"
+  opaque: false
+  juice: "#f0c3a8"
   cap: "faceted"
   cap_colour: "#eef0f2"
-  accent: "#aab0b8"
+  accent: "#a9acb0"
   label: "plate"
   label_size: "small"
-  label_colour: "#f4f4f4"
+  label_colour: "#f4f1ec"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "oval"
+  texture: "crackle"
   source: "lattafa_rout_al_musk_us"

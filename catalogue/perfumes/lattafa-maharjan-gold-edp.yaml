@@ -92,13 +92,16 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2022'). Perfumer is not named on the page, so not_verified.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#d9b45a"
+  shoulders: "square"
+  glass: "#d9b24a"
   opaque: true
-  cap: "dome"
-  cap_colour: "#3a3430"
-  accent: "#3a3430"
+  cap: "sculpted"
+  cap_colour: "#2a2522"
+  accent: "#2a2522"
   label: "plate"
   label_size: "large"
-  label_colour: "#2a2826"
+  label_colour: "#3a332e"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "lattafa_maharjan_gold_us"

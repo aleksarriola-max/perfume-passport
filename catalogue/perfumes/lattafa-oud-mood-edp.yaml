@@ -89,14 +89,17 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Floral Notes, Resins, Woody Notes.'
 bottle:
-  body: "flask"
-  shoulders: "rounded"
-  glass: "#f1e3b8"
-  juice: "#c8923a"
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#f0f0f0"
+  opaque: false
+  juice: "#d9a64a"
   cap: "faceted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#d9b45a"
+  accent: "#f4efe6"
   label: "band"
-  label_size: "small"
-  label_colour: "#1c1c1c"
+  label_size: "large"
+  label_colour: "#1c1a18"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "lattafa_oud_mood_us"

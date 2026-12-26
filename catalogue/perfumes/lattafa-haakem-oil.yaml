@@ -63,13 +63,19 @@ review_notes:
 - 'Generic words on the page dropped as not notes: Spices.'
 - 'Draft: fewer than 4 house-named notes after dropping generic words.'
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#eef0ee"
-  juice: "#e6e070"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#f4f6f6"
+  opaque: false
+  juice: "#e8e35a"
   cap: "sculpted"
-  cap_colour: "#c4c6ca"
-  accent: "#c4c6ca"
+  cap_colour: "#c4c7cc"
+  accent: "#c4c7cc"
   label: "none"
   label_size: "small"
+  label_colour: "#c4c7cc"
+  juice_bottom: "#f4f1c0"
+  cap_finish: "metal"
+  collar: "wide"
+  texture: "fluted"
   source: "lattafa_haakem_oil_us"

@@ -103,14 +103,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: White Flowers.'
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "square"
-  glass: "#f8e4e0"
-  juice: "#f2c4b8"
-  cap: "sculpted"
-  cap_colour: "#b8a88a"
-  accent: "#d9b96a"
+  glass: "#f6dcdc"
+  opaque: false
+  juice: "#f0bcc2"
+  cap: "tall-cylinder"
+  cap_colour: "#a99a82"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#f6ece6"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "oval"
+  texture: "fluted"
   source: "lattafa_teriaq_perfume_mist_us"

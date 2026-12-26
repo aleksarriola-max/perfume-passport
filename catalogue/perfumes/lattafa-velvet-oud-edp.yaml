@@ -76,14 +76,19 @@ review_notes:
 - 'Stored as one unlayered list (house gave fewer than 4 usable named notes, or no separate layers: D-011).'
 - 'Generic words on the page dropped as not notes: Citruses.'
 bottle:
-  body: "cylinder"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f2ecd8"
-  juice: "#e0c470"
-  cap: "faceted"
-  cap_colour: "#e8e8ef"
-  accent: "#d9b96a"
+  glass: "#f0f0f0"
+  opaque: false
+  juice: "#dcc067"
+  cap: "flared"
+  cap_colour: "#e8ecf0"
+  accent: "#d9b04a"
   label: "plate"
   label_size: "small"
-  label_colour: "#c9a860"
+  label_colour: "#b8a05a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_velvet_oud_us"

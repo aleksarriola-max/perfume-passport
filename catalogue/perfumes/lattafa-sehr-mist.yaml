@@ -87,14 +87,18 @@ review_notes:
 - 'Concentration: the house''s product title says Perfume Mist.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#a9a6a8"
-  juice: "#8d8a8e"
-  cap: "sculpted"
-  cap_colour: "#1d1b1e"
-  accent: "#c9a27a"
-  label: "plate"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#a8a6ac"
+  opaque: false
+  juice: "#9d9aa2"
+  cap: "cylinder"
+  cap_colour: "#1c1c1e"
+  accent: "#c8a24c"
+  label: "printed"
   label_size: "small"
-  label_colour: "#c9c3c6"
+  label_colour: "#e6d6b0"
+  cap_finish: "gloss"
+  label_shape: "oval"
+  texture: "fluted"
   source: "lattafa_sehr_perfume_mist_us"

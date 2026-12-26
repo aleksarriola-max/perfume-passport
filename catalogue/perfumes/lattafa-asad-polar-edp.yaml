@@ -100,13 +100,18 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "rectangle"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#efe3c4"
+  glass: "#f3e6c8"
   opaque: true
   cap: "block"
-  cap_colour: "#efe3c4"
-  accent: "#c0c0c4"
+  cap_colour: "#f3e6c8"
+  accent: "#c4c7cc"
   label: "printed"
   label_size: "small"
+  label_colour: "#1a1612"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_lattafa_asad_polar_eau_de_parfum_us"

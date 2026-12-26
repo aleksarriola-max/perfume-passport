@@ -82,14 +82,19 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#e8e4e0"
-  juice: "#a0522d"
+  glass: "#f1eeea"
+  opaque: false
+  juice: "#a34a22"
   cap: "block"
-  cap_colour: "#e6e8ea"
-  accent: "#c9a24a"
+  cap_colour: "#eef0f2"
+  accent: "#d6b04a"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d9b25a"
+  label_size: "large"
+  label_colour: "#d6b04a"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_ser_al_hulood_brown_us"

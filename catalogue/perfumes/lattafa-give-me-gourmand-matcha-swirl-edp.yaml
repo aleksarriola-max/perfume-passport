@@ -85,14 +85,19 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#8fc45a"
-  opaque: true
-  cap: "dome"
-  cap_colour: "#f6f6f2"
-  accent: "#6fb040"
+  glass: "#9ac26a"
+  opaque: false
+  juice: "#b5d68a"
+  cap: "sculpted"
+  cap_colour: "#f4f4f0"
+  accent: "#86b24a"
   label: "plate"
   label_size: "small"
-  label_colour: "#dfeaf2"
+  label_colour: "#eef2e4"
+  cap_finish: "matte"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "fluted"
   source: "lattafa_lattafa_give_me_gourmand_matcha_swirl_eau_de_parfum_75ml_us"

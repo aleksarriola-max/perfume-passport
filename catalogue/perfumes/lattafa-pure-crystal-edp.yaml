@@ -120,11 +120,18 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#8a5a2a"
-  opaque: true
+  glass: "#8a5a2c"
+  opaque: false
+  juice: "#8a5226"
   cap: "sphere"
-  cap_colour: "#f0eee8"
-  accent: "#d4b062"
+  cap_colour: "#f0ece0"
+  accent: "#d4a93c"
   label: "printed"
   label_size: "small"
+  label_colour: "#d9b25a"
+  juice_bottom: "#5e3516"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "round"
+  texture: "smooth"
   source: "lattafa_pure_crystal_us"

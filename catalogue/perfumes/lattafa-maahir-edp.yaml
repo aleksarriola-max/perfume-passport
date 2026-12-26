@@ -92,13 +92,20 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2020'). Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "pyramid"
-  shoulders: "square"
-  glass: "#f5f2e8"
-  juice: "#e2b95a"
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f4f2ec"
+  opaque: false
+  juice: "#e8c25a"
   cap: "sculpted"
-  cap_colour: "#d9b25a"
-  accent: "#d9b25a"
+  cap_colour: "#d9b24a"
+  accent: "#d9b24a"
   label: "printed"
   label_size: "small"
+  label_colour: "#8a6a20"
+  juice_bottom: "#f0ead0"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_maahir_us"

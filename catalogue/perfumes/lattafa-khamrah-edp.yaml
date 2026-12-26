@@ -129,13 +129,19 @@ review_notes:
 - The US page shows an Add to cart button but marks the 100 ml variant 'sold out or unavailable'; a reviewer may want to confirm it is on sale.
 - 'New vocabulary: dates.'
 bottle:
-  body: "faceted"
+  body: "square"
   shoulders: "square"
-  glass: "#eceae6"
-  juice: "#c8841c"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#c8782a"
   cap: "faceted"
-  cap_colour: "#e6e4e0"
+  cap_colour: "#eef0f0"
+  accent: "#f0c860"
   label: "plate"
   label_size: "small"
-  label_colour: "#e8c860"
+  label_colour: "#f0c860"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "lattafa_khamrah_us"

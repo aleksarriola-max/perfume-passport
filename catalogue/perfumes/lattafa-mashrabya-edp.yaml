@@ -89,14 +89,17 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "tall"
-  shoulders: "square"
-  glass: "#1a1a1a"
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#141416"
   opaque: true
   cap: "faceted"
-  cap_colour: "#d9b66a"
-  accent: "#d9b66a"
+  cap_colour: "#d8b052"
+  accent: "#d8b052"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9b66a"
+  label_colour: "#d8b052"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "lattafa_mashrabya_us"

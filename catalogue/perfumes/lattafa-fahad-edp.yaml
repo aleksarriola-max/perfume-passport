@@ -100,11 +100,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#c8ccd8"
-  juice: "#d8c878"
-  cap: "faceted"
-  cap_colour: "#3a3430"
+  shoulders: "chamfered"
+  glass: "#c8ccd4"
+  opaque: false
+  juice: "#cdb468"
+  cap: "sculpted"
+  cap_colour: "#3c3a3d"
+  accent: "#3c3a3d"
   label: "printed"
   label_size: "small"
+  label_colour: "#d9c07a"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_fahad_us"

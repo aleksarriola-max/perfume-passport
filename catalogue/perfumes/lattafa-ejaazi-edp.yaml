@@ -110,12 +110,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#15130f"
-  opaque: true
+  glass: "#e6e6ea"
+  opaque: false
+  juice: "#1b1511"
   cap: "block"
-  cap_colour: "#d9b160"
-  accent: "#d9b160"
+  cap_colour: "#d9b455"
   label: "plate"
   label_size: "large"
-  label_colour: "#e0a86a"
+  label_colour: "#d9a463"
+  cap_finish: "metal"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_ejaazi_us"

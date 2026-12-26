@@ -95,13 +95,20 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "oval"
+  body: "round"
   shoulders: "rounded"
-  glass: "#e8a0c8"
-  juice: "#e090c0"
+  glass: "#f6dcec"
+  opaque: false
+  juice: "#e890c4"
   cap: "flared"
-  cap_colour: "#f4f4f8"
-  accent: "#c9a56a"
+  cap_colour: "#f8f6f8"
+  accent: "#d9b45a"
   label: "printed"
   label_size: "small"
+  label_colour: "#d9a040"
+  juice_bottom: "#f0b8d8"
+  glass_bottom: "#f4f4f6"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "lattafa_petra_viola_us"

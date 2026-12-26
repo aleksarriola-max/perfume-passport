@@ -88,13 +88,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 - 'Generic words on the page dropped as not notes: Precious Woods.'
 bottle:
-  body: "oval"
+  body: "round"
   shoulders: "rounded"
-  glass: "#b8814a"
+  glass: "#f3ece4"
   opaque: true
-  cap: "dome"
-  cap_colour: "#d8741e"
+  cap: "sphere"
+  cap_colour: "#c8601c"
+  accent: "#e07a24"
   label: "printed"
   label_size: "large"
-  label_colour: "#f6f2ee"
+  label_colour: "#f8f8f6"
+  glass_bottom: "#c89a6a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "round"
   source: "lattafa_play_us"

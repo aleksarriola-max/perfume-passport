@@ -91,14 +91,20 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2023'). Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "cylinder"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f4f1e0"
-  juice: "#e0cc70"
+  glass: "#f1ecd2"
+  opaque: false
+  juice: "#d9c46a"
   cap: "cylinder"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#d9b84e"
+  accent: "#f4f4f0"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#d9b84e"
+  juice_bottom: "#ece2a8"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "crackle"
   source: "lattafa_ajayab_dubai_us"

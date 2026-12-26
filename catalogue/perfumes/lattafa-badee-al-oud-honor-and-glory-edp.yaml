@@ -88,13 +88,17 @@ review_notes:
 - House labels top, middle and base; its Middle list is used as the heart. No launch year or perfumer on the house page; both
   not verified (no further lookup beyond the house page).
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f6f5f2"
+  glass: "#f6f4ee"
   opaque: true
   cap: "block"
-  cap_colour: "#f6f5f2"
-  label: "plate"
+  cap_colour: "#f6f4ee"
+  accent: "#d4a93a"
+  label: "printed"
   label_size: "large"
-  label_colour: "#e2bf5e"
+  label_colour: "#d4a93a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

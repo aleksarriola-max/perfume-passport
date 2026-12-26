@@ -79,12 +79,16 @@ review_notes:
 - Generic words (citrus, fruity accord, floral, woods, blossoms, creamy and the like) are not notes and were dropped; where a modifier was part of the wording it is kept in display.
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#3a1a22"
+  shoulders: "rounded"
+  glass: "#3a1620"
   opaque: true
   cap: "sphere"
-  cap_colour: "#d9b96a"
+  cap_colour: "#e0bc58"
+  accent: "#e0bc58"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#d8c8c0"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "kh_page"

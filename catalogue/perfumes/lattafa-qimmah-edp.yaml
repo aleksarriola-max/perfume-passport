@@ -91,13 +91,18 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year from the same page ('launched in 2022'). Perfumer is not named on the page, so not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "square"
+  shoulders: "rounded"
   glass: "#1f5a34"
-  opaque: true
+  opaque: false
+  juice: "#1f5a34"
   cap: "tall-cylinder"
-  cap_colour: "#d4b258"
-  accent: "#d4b258"
+  cap_colour: "#d9b455"
+  accent: "#d9b455"
   label: "printed"
   label_size: "small"
-  label_colour: "#d4b258"
+  label_colour: "#d9b455"
+  juice_bottom: "#164426"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "lattafa_qimmah_us"

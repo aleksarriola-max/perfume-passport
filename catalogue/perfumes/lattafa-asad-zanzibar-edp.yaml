@@ -81,13 +81,17 @@ review_notes:
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#243a8a"
+  shoulders: "rounded"
+  glass: "#1f3a8a"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#243a8a"
-  accent: "#c0c4cc"
+  cap: "block"
+  cap_colour: "#1f3a8a"
+  accent: "#c4c7cc"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8eaee"
+  label_colour: "#d0d3d8"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lattafa_asad_zanzibar_us"

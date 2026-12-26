@@ -92,13 +92,18 @@ review_notes:
 - 'Concentration: the house''s US store lists this fragrance in its own Eau de Parfum collection and/or its product page text says eau de parfum.'
 - Notes come from the house's own US product page (lattafa-usa.com), which labels top, middle and base notes. Launch year is not stated on the page, so not_verified. Perfumer is not named on the page, so not_verified.
 bottle:
-  body: "rectangle"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#d9a8a8"
+  glass: "#d9a09f"
   opaque: true
-  cap: "block"
-  cap_colour: "#d9a8a8"
-  accent: "#c98a78"
-  label: "printed"
+  cap: "tall-cylinder"
+  cap_colour: "#d9a09f"
+  accent: "#c98a7c"
+  label: "plate"
   label_size: "small"
+  label_colour: "#c98a7c"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "round"
+  texture: "smooth"
   source: "lattafa_yara_elixir_us"
