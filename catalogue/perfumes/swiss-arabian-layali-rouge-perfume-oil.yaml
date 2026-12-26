@@ -90,11 +90,15 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#d9ae2a"
+  glass: "#e6c23c"
   opaque: true
+  juice: "#e6c23c"
   cap: "faceted"
-  cap_colour: "#eef0f4"
-  accent: "#e0b520"
+  cap_colour: "#eef2f4"
+  accent: "#d83a2a"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "glass"
+  collar: "ring"
   source: "sa_page"

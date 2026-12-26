@@ -82,12 +82,14 @@ review_notes:
 - Launch year is not on the house page.
 bottle:
   body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#eef0f4"
-  juice: "#f4b8a8"
+  shoulders: "rounded"
+  glass: "#f4f6f8"
+  opaque: false
+  juice: "#f08a78"
   cap: "sculpted"
-  cap_colour: "#c4c8d0"
-  accent: "#c4c8d0"
+  cap_colour: "#c8ccd2"
   label: "none"
-  label_size: "small"
+  juice_bottom: "#f2d8c8"
+  cap_finish: "metal"
+  collar: "none"
   source: "mugler_page"

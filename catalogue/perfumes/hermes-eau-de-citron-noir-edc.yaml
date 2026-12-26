@@ -85,13 +85,16 @@ review_notes:
 - Opened on the French site (the US and UK pages would not load). The house page says 2018; Now Smell
   This agrees.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#2a6c96"
-  opaque: true
+  glass: "#1f6a8e"
+  opaque: false
+  juice: "#22708e"
   cap: "dome"
-  cap_colour: "#2a2a2c"
+  cap_colour: "#1c2428"
   label: "printed"
   label_size: "small"
-  label_colour: "#6fa0c0"
+  label_colour: "#a8c8d8"
+  cap_finish: "gloss"
+  collar: "none"
   source: "h"

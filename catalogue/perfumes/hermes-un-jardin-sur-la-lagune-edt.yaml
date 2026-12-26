@@ -67,14 +67,18 @@ review_notes:
 - 'The page says "Created in 2019" and names Christine Nagel as Hermès perfumer, so year and perfumer rest on the house.'
 - 'New vocabulary: pittosporum (a white flower).'
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0f0"
-  juice: "#f4d8b8"
-  cap: "faceted"
-  cap_colour: "#e8ecee"
-  accent: "#c8a070"
+  glass: "#eceab8"
+  opaque: false
+  juice: "#ece6a8"
+  cap: "dome"
+  cap_colour: "#c8a890"
   label: "printed"
   label_size: "small"
-  label_colour: "#c06a50"
+  label_colour: "#8a5a4a"
+  juice_bottom: "#e8603a"
+  glass_bottom: "#e0542c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "hermes_lagune"

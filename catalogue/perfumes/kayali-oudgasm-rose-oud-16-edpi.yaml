@@ -115,14 +115,16 @@ review_notes:
 - Concentration (Eau de Parfum Intense) is named in the running text of the house product page. The page shows three unlabelled note groups, so notes are unlayered (D-011). Notes come from the key-notes list, the ingredient groups and the description. The "KAYALI Signature Accord" is a house accord, not a material, and is not stored. Rose Damascena (description) and Bulgarian Rose (note list) are both rose; rose is stored once. Rose Oud is stored as oud.
 - Launch year is not stated on the page, so it is not_verified. Perfumer is the "Nose" printed on the page. No prices stored; the house redirects to its UAE storefront.
 bottle:
-  body: "faceted"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#141414"
+  glass: "#101010"
   opaque: true
   cap: "faceted"
   cap_colour: "#111111"
-  accent: "#d9c88a"
+  accent: "#c9b27a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f2a6c4"
+  label_colour: "#f0a0b0"
+  cap_finish: "glass"
+  collar: "ring"
   source: "kayali_oudgasm_rose_oud_16"

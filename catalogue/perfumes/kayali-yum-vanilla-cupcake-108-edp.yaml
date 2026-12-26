@@ -90,11 +90,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "chamfered"
-  glass: "#f4ead8"
+  glass: "#f6efe0"
   opaque: true
   cap: "faceted"
-  cap_colour: "#f2efec"
+  cap_colour: "#f4f0e8"
+  accent: "#c9b27a"
   label: "printed"
   label_size: "large"
-  label_colour: "#fffaf0"
+  label_colour: "#ffffff"
+  cap_finish: "matte"
+  collar: "ring"
   source: "kayali_yum_vanilla_cupcake_108"

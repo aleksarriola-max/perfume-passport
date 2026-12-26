@@ -68,9 +68,16 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#c4c8cc"
-  opaque: true
+  glass: "#f0f0e0"
+  opaque: false
+  juice: "#e8e8c8"
   cap: "cylinder"
-  cap_colour: "#c4c8cc"
-  label: "none"
+  cap_colour: "#c8cacd"
+  accent: "#c8cacd"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#c8cacd"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "arch"
   source: "h_voy"

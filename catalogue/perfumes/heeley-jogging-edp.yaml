@@ -85,11 +85,14 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "square"
-  glass: "#f2f2ee"
-  juice: "#e8e6b8"
+  glass: "#eef0f2"
+  opaque: false
+  juice: "#f0e8b0"
   cap: "cylinder"
-  cap_colour: "#1c1c1c"
+  cap_colour: "#2a2624"
   label: "band"
   label_size: "large"
-  label_colour: "#1a9ee0"
+  label_colour: "#1ea8e6"
+  cap_finish: "wood"
+  collar: "none"
   source: "jh"

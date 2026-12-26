@@ -50,16 +50,22 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: cylinder
-  shoulders: rounded
-  cap: block
-  cap_colour: '#c2b08a'
-  label: plate
-  label_size: small
-  label_colour: '#2a2a2a'
-  glass: '#1a1a1a'
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#0e0e0e"
   opaque: true
-  source: ch_page
+  juice: "#0e0e0e"
+  cap: "cylinder"
+  cap_colour: "#d9bd78"
+  accent: "#d9bd78"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#0e0e0e"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "rect"
+  texture: "fluted"
+  source: "ch_page"
 image:
   status: placeholder
 sources:

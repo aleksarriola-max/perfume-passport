@@ -102,12 +102,16 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#7a1418"
-  opaque: true
-  cap: "dome"
-  cap_colour: "#8a1a1a"
-  accent: "#c98a6a"
+  glass: "#c88a78"
+  opaque: false
+  juice: "#6a0f18"
+  cap: "sphere"
+  cap_colour: "#9b1b22"
+  accent: "#d9a089"
   label: "plate"
-  label_size: "large"
-  label_colour: "#ecd2b4"
+  label_size: "small"
+  label_colour: "#f0d4c4"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "oval"
   source: "sa_page"

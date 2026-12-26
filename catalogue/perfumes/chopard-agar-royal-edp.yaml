@@ -65,18 +65,22 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: rectangle
-  shoulders: chamfered
-  cap: flared
-  cap_colour: '#c8a45a'
-  accent: '#b8964a'
-  label: printed
-  label_size: small
-  label_colour: '#e6d3a0'
-  glass: '#0d5a78'
-  juice: '#176a8a'
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#0f6f98"
   opaque: false
-  source: ch_page
+  juice: "#0e7ba8"
+  cap: "flared"
+  cap_colour: "#d9b44a"
+  accent: "#d9b44a"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#e8cf8a"
+  juice_bottom: "#0a3a4c"
+  glass_bottom: "#0a3a4c"
+  cap_finish: "metal"
+  collar: "none"
+  source: "ch_page"
 image:
   status: placeholder
 sources:

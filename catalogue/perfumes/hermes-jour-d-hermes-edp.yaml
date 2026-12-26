@@ -72,13 +72,17 @@ review_notes:
 - 'Draft: the house names only gardenia and sweet pea (its ''main raw materials''). A Tendance Parfums page lists a fuller pyramid (lemon, white flowers, musk and others), but it is a shop-style source and is not used.'
 - Hermès also sells Jour d'Hermès Absolu and other versions, which are not covered here.
 bottle:
-  body: "flask"
-  shoulders: "rounded"
-  glass: "#f0f2f2"
-  juice: "#f0c898"
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f6f4ee"
+  opaque: false
+  juice: "#f2c898"
   cap: "cylinder"
-  cap_colour: "#f0f0ee"
+  cap_colour: "#f4f4f2"
   label: "printed"
   label_size: "small"
-  label_colour: "#c9a24a"
+  label_colour: "#c8806a"
+  juice_bottom: "#f0dcc0"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "h_jour"

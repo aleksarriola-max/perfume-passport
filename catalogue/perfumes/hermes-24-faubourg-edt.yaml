@@ -100,14 +100,16 @@ review_notes:
   value is shown.'
 - Opened on the UK site (the US page would not load).
 bottle:
-  body: "sculpted"
-  shoulders: "square"
-  glass: "#f4eee0"
-  juice: "#f2cf80"
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#f4f0e6"
+  opaque: false
+  juice: "#eac86a"
   cap: "dome"
-  cap_colour: "#b88060"
-  accent: "#b88a58"
+  cap_colour: "#c8906a"
   label: "printed"
   label_size: "small"
-  label_colour: "#a07a48"
+  label_colour: "#c8a050"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

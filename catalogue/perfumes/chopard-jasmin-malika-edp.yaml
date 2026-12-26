@@ -48,18 +48,23 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: faceted
-  shoulders: chamfered
-  glass: '#c98a2a'
-  juice: '#d6992f'
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#e0902a"
   opaque: false
-  cap: sphere
-  cap_colour: '#c98a2a'
-  accent: '#cdbf92'
-  label: plate
-  label_size: small
-  label_colour: '#e4d6b0'
-  source: ch_page
+  juice: "#e8a030"
+  cap: "sphere"
+  cap_colour: "#d98a22"
+  accent: "#d9c27a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9c27a"
+  juice_bottom: "#c8741a"
+  glass_bottom: "#c8741a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "rect"
+  source: "ch_page"
 image:
   status: placeholder
 sources:

@@ -88,12 +88,13 @@ review_notes:
   want to confirm).'
 bottle:
   body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#f8c6dc"
-  juice: "#f0509a"
+  shoulders: "rounded"
+  glass: "#ff9ac8"
+  opaque: false
+  juice: "#ff5fa8"
   cap: "sculpted"
-  cap_colour: "#b9a0d8"
-  accent: "#b9a0d8"
+  cap_colour: "#b79be0"
   label: "none"
-  label_size: "small"
+  cap_finish: "glass"
+  collar: "none"
   source: "mugler_page"

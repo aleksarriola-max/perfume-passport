@@ -91,14 +91,18 @@ review_notes:
 - Perfumer Jean-Claude Ellena is named on the house Parfum page.
 - 'New vocabulary: shiso.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
   glass: "#eef0f0"
-  juice: "#e0c878"
+  opaque: false
+  juice: "#e6c46a"
   cap: "cylinder"
-  cap_colour: "#3a3a3c"
-  accent: "#b8bcc0"
+  cap_colour: "#2a2220"
+  accent: "#c8cacd"
   label: "printed"
   label_size: "large"
-  label_colour: "#d8703a"
+  label_colour: "#d4602a"
+  glass_bottom: "#d4602a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "hermes_terre_parfum"

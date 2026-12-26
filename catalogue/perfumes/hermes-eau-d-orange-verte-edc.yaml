@@ -73,11 +73,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#0f7a5a"
-  opaque: true
+  glass: "#0e6a50"
+  opaque: false
+  juice: "#0f6a52"
   cap: "dome"
-  cap_colour: "#141414"
+  cap_colour: "#1a1a1a"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8ece2"
+  label_colour: "#a8d8c8"
+  glass_bottom: "#0a3a30"
+  cap_finish: "gloss"
+  collar: "none"
   source: "hermes_eov"

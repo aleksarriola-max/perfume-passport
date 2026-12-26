@@ -145,10 +145,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "chamfered"
-  glass: "#e6f3ea"
-  juice: "#a9e2bf"
+  glass: "#c4efcf"
+  opaque: true
   cap: "faceted"
-  cap_colour: "#f4f5f4"
+  cap_colour: "#f4f6f4"
+  accent: "#c9b27a"
   label: "printed"
   label_size: "large"
+  label_colour: "#ffffff"
+  cap_finish: "matte"
+  collar: "ring"
   source: "kayali_pistachio33"

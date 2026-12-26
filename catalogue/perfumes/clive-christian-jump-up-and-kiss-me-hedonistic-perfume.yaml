@@ -121,12 +121,16 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "chamfered"
-  glass: "#1a24c8"
-  opaque: true
+  glass: "#2a2a8a"
+  opaque: false
+  juice: "#1b1650"
   cap: "sculpted"
-  cap_colour: "#c9ced2"
-  accent: "#c9ced2"
+  cap_colour: "#d2d4d8"
+  accent: "#c8ccd2"
   label: "printed"
   label_size: "large"
-  label_colour: "#f2f2f2"
+  label_colour: "#e8e8ee"
+  glass_bottom: "#1a2cf0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "cc_jump_up_and_kiss_me_hedonistic"

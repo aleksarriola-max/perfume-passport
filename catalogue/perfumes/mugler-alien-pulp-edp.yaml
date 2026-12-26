@@ -77,14 +77,17 @@ review_notes:
   is Eau de Parfum.
 - Launch year is not on the house page.
 bottle:
-  body: "tall"
+  body: "faceted"
   shoulders: "chamfered"
-  glass: "#f2eee6"
-  juice: "#c8239a"
-  cap: "faceted"
-  cap_colour: "#e9e4d6"
-  accent: "#d9b96a"
+  glass: "#f5f0f0"
+  opaque: false
+  juice: "#f8f4f0"
+  cap: "sculpted"
+  cap_colour: "#d4b060"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9c58a"
+  label_colour: "#c9a24a"
+  juice_bottom: "#d0208f"
+  cap_finish: "metal"
+  collar: "none"
   source: "mugler_page"

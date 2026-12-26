@@ -82,12 +82,15 @@ review_notes:
   perfumer are not stated, so not_verified.
 bottle:
   body: "tall"
-  shoulders: "rounded"
-  glass: "#eef0f4"
-  juice: "#e8ecf4"
-  cap: "cylinder"
-  cap_colour: "#d4b46a"
+  shoulders: "square"
+  glass: "#eef0f2"
+  opaque: false
+  juice: "#eef0f2"
+  cap: "tall-cylinder"
+  cap_colour: "#c8a45a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f4f6f8"
+  label_colour: "#e8eaee"
+  cap_finish: "metal"
+  collar: "none"
   source: "pde_eau_de_gloire_cologne"

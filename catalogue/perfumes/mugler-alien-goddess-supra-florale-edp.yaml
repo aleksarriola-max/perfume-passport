@@ -81,14 +81,17 @@ review_notes:
   de Parfum used.'
 - Only the opening (cactus flower) and heart (jasmine grandiflorum) are labelled, so the notes are one unlayered list.
 bottle:
-  body: "tall"
+  body: "faceted"
   shoulders: "chamfered"
-  glass: "#f6e6da"
-  juice: "#f0b898"
-  cap: "faceted"
-  cap_colour: "#eee6d6"
-  accent: "#d9b96a"
+  glass: "#f6e6d6"
+  opaque: false
+  juice: "#f0b888"
+  cap: "sculpted"
+  cap_colour: "#d8c090"
   label: "printed"
   label_size: "large"
-  label_colour: "#e0c070"
+  label_colour: "#c9a24a"
+  juice_bottom: "#f4d090"
+  cap_finish: "metal"
+  collar: "none"
   source: "mugler_page"

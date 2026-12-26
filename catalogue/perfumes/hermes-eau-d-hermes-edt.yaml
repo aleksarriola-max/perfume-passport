@@ -87,13 +87,17 @@ review_notes:
 - The house calls it its first fragrance (1951, Edmond Roudnitska); the Now Smell This and Perfume Intelligence
   lists agree.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f0eed8"
-  juice: "#dcd98a"
+  glass: "#f0f0dc"
+  opaque: false
+  juice: "#e6e2a8"
   cap: "dome"
-  cap_colour: "#1c1a1a"
+  cap_colour: "#1a1a1a"
   label: "plate"
-  label_size: "large"
-  label_colour: "#e8601c"
+  label_size: "small"
+  label_colour: "#e8601a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

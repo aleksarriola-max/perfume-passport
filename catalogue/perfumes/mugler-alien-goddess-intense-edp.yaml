@@ -81,14 +81,17 @@ review_notes:
 - The page's title says Eau de Parfum; a comparison table calls it 'Eau De Parfum Intense'. Eau de Parfum used.
 - All sizes were marked out of stock on the captured page; the page itself is live and not marked discontinued.
 bottle:
-  body: "tall"
+  body: "faceted"
   shoulders: "chamfered"
-  glass: "#efe2b8"
-  juice: "#d8a050"
-  cap: "faceted"
-  cap_colour: "#ece6d2"
-  accent: "#d9b96a"
+  glass: "#f6ecd4"
+  opaque: false
+  juice: "#f0d890"
+  cap: "sculpted"
+  cap_colour: "#e0d0a0"
   label: "printed"
   label_size: "large"
-  label_colour: "#b88a4a"
+  label_colour: "#c9a24a"
+  juice_bottom: "#c88a28"
+  cap_finish: "metal"
+  collar: "none"
   source: "mugler_page"

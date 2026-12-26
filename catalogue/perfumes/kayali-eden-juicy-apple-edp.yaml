@@ -102,14 +102,18 @@ review_notes:
 - 'Launch year not verified: no source read gives it. Harper''s Bazaar Arabia (1 Dec 2021) calls it the ''newest addition'' without a date.'
 - The house page shows 'This is a Pre-Order Product' and 'Out Of Stock' with a Notify Me button, alongside an Add to Bag button, so a reviewer may want to confirm it is on sale.
 bottle:
-  body: "rectangle"
+  body: "faceted"
   shoulders: "chamfered"
-  glass: "#d82a2a"
-  juice: "#c81c20"
+  glass: "#f1dfe3"
+  opaque: false
+  juice: "#c8101e"
   cap: "faceted"
-  cap_colour: "#e6dce4"
-  accent: "#d8b878"
+  cap_colour: "#e9cfd8"
+  accent: "#c9a85c"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8c890"
+  label_colour: "#d9b878"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "kayali_juicy"

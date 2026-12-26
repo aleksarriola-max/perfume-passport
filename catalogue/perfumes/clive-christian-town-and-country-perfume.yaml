@@ -66,12 +66,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "chamfered"
-  glass: "#c8161d"
-  opaque: true
+  glass: "#d0201e"
+  opaque: false
+  juice: "#c8161a"
   cap: "sculpted"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#d9ac2e"
+  accent: "#d9ac2e"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d9b96a"
+  label_size: "large"
+  label_colour: "#e6c26a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "cc_town_and_country"

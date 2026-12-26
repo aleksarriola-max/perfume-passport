@@ -87,12 +87,14 @@ review_notes:
 - Perfumers are not named on the page (Louise Turner and Jacques Huclier appear under a quote only).
 bottle:
   body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#9a9ca2"
-  juice: "#2a2a2e"
+  shoulders: "rounded"
+  glass: "#2a2a2e"
+  opaque: false
+  juice: "#3a3a3e"
   cap: "sculpted"
-  cap_colour: "#d4d6da"
-  accent: "#d4d6da"
+  cap_colour: "#cfd2d6"
   label: "none"
-  label_size: "small"
+  juice_bottom: "#101012"
+  cap_finish: "metal"
+  collar: "none"
   source: "mugler_page"

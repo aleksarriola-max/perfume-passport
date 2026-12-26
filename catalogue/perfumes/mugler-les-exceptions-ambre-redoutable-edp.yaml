@@ -74,14 +74,18 @@ review_notes:
 - Les Exceptions line. Only labdanum is placed (base), so one unlayered list. Vanillin and coumarin are named but are not
   recorded as vanilla or tonka.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f4f0e8"
-  juice: "#d8901c"
-  cap: "block"
-  cap_colour: "#dcdde0"
-  accent: "#b8bac0"
+  glass: "#eef0f2"
+  opaque: false
+  juice: "#d8901e"
+  cap: "faceted"
+  cap_colour: "#e8ecee"
+  accent: "#b5b8bd"
   label: "plate"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#fafafa"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "mugler_page"

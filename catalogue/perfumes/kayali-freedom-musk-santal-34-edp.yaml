@@ -112,11 +112,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "chamfered"
-  glass: "#d9a27a"
+  glass: "#e6b88a"
   opaque: true
   cap: "faceted"
-  cap_colour: "#d9a27a"
+  cap_colour: "#cf9f72"
+  accent: "#c9b27a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f4ebe0"
+  label_colour: "#ffffff"
+  glass_bottom: "#c58a58"
+  cap_finish: "glass"
+  collar: "ring"
   source: "kayali_freedom_musk_santal_34"

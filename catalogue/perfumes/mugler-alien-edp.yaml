@@ -83,11 +83,14 @@ review_notes:
 bottle:
   body: "faceted"
   shoulders: "chamfered"
-  glass: "#4a2a8a"
-  juice: "#5a2fa8"
+  glass: "#3a1f78"
+  opaque: false
+  juice: "#4b2394"
   cap: "sculpted"
   cap_colour: "#c9a24a"
   label: "printed"
   label_size: "large"
-  label_colour: "#e0c070"
+  label_colour: "#c9a24a"
+  cap_finish: "metal"
+  collar: "none"
   source: "mugler_alien"
