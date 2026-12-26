@@ -54,14 +54,18 @@ review_notes:
 - 'Draft: only 1 verified note(s); the ship rule needs 4.'
 - Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Épures de Parfum. Only white lilac is named (the page says it is very lightly rose-tinted, which is not counted as a rose note). The page does not credit a perfumer.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#eef0f0"
-  juice: "#f0e08a"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#f0e8a8"
   cap: "cylinder"
-  cap_colour: "#f1f3f4"
-  accent: "#c9a35a"
+  cap_colour: "#f4f6f6"
+  accent: "#f4f4f4"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b36a"
+  label_colour: "#e0a060"
+  cap_finish: "matte"
+  collar: "ring"
+  texture: "smooth"
   source: "cartier_page"

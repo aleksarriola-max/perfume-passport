@@ -124,13 +124,17 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Launch year is the original Eros's (2012, rule 9); the house page states no year. Perfumer is not named on the house page.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#2a97a8"
-  juice: "#1b7f96"
+  glass: "#2a8aa8"
+  opaque: false
+  juice: "#1c84b0"
   cap: "cylinder"
-  cap_colour: "#1f7a96"
-  accent: "#c9a64a"
-  label: "printed"
+  cap_colour: "#1b4f8c"
+  accent: "#c9a24a"
+  label: "none"
   label_size: "small"
+  label_colour: "#c9a24a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "vers_eros_edp"

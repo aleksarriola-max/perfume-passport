@@ -94,11 +94,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f0e8c8"
-  juice: "#c8a030"
+  glass: "#f2f4f2"
+  opaque: false
+  juice: "#d6cf86"
   cap: "cylinder"
   cap_colour: "#1a1a1a"
   label: "printed"
   label_size: "large"
-  label_colour: "#2a2a2a"
+  label_colour: "#1a1a1a"
+  cap_finish: "gloss"
+  collar: "none"
   source: "mh_feuilles_de_tabac"

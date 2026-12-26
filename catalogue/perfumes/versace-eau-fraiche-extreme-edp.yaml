@@ -96,12 +96,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#1a3b86"
-  opaque: true
+  glass: "#2a58a0"
+  opaque: false
+  juice: "#14306e"
   cap: "block"
-  cap_colour: "#1d4090"
-  accent: "#c9a45c"
+  cap_colour: "#1a3a80"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9bd7c"
+  label_colour: "#d8c080"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "vers_eau_fraiche_extreme_edp"

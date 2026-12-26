@@ -139,12 +139,16 @@ review_notes:
 - 'Perfumer not verified: the house names no one and a search found only retailers.'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#145e6e"
-  opaque: true
+  shoulders: "square"
+  glass: "#2a7a8a"
+  opaque: false
+  juice: "#1a6a7a"
   cap: "cylinder"
-  cap_colour: "#145a6a"
+  cap_colour: "#1a4a78"
   accent: "#c9a24a"
-  label: "printed"
+  label: "none"
   label_size: "small"
+  label_colour: "#c9a24a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "versace_eros_parfum"

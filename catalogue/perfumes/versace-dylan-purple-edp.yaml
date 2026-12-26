@@ -96,11 +96,15 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#8e1fa0"
-  opaque: true
-  cap: "sculpted"
-  cap_colour: "#e2b8a8"
-  accent: "#e2b8a8"
+  glass: "#d8a8e0"
+  opaque: false
+  juice: "#9c1fa8"
+  cap: "flared"
+  cap_colour: "#e0a898"
+  accent: "#e0a898"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "wide"
   source: "vers_dylan_purple_edp"

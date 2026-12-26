@@ -75,13 +75,18 @@ review_notes:
   base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
   page, so it is not_verified. Launch year is not stated, so it is not_verified.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f0ece0"
-  juice: "#e6d9ae"
+  glass: "#f0ece2"
+  opaque: false
+  juice: "#e8dcae"
   cap: "cylinder"
   cap_colour: "#1a1a1a"
   label: "printed"
   label_size: "large"
   label_colour: "#1a1a1a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "mh_rose_silence"

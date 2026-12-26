@@ -93,11 +93,14 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#f0f2f2"
+  glass: "#f2f4f2"
+  opaque: false
   juice: "#eef0e4"
   cap: "cylinder"
-  cap_colour: "#1a1a1a"
-  label: "plate"
+  cap_colour: "#9aa0a4"
+  label: "printed"
   label_size: "large"
   label_colour: "#d6dacc"
+  cap_finish: "metal"
+  collar: "none"
   source: "mh_leau_magnetic_edp"

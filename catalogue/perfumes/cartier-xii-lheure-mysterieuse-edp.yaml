@@ -80,14 +80,18 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Concentration, notes and any year or perfumer come from the house''s own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. Notes are the materials the prose names. Kept unlayered: the text is a story, not a labelled pyramid. Incense and frankincense are both named by the house and kept as separate notes.'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#eef0f0"
-  juice: "#ebd89a"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#efe3b0"
   cap: "cylinder"
-  cap_colour: "#f1f3f4"
-  accent: "#c9a35a"
+  cap_colour: "#e6eef2"
+  accent: "#c8783a"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b36a"
+  label_colour: "#d8b25a"
+  cap_finish: "matte"
+  collar: "ring"
+  texture: "smooth"
   source: "cartier_page"

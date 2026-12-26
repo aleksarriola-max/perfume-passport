@@ -77,13 +77,16 @@ review_notes:
 - Top note "pink berries" left out (the house does not say which berry), so the pyramid has no top layer. No launch year; perfumer not named.
 - Atelier Versace line (house name used without the line prefix).
 bottle:
-  body: "sculpted"
-  shoulders: "square"
-  glass: "#0e0e0e"
+  body: "faceted"
+  shoulders: "rounded"
+  glass: "#2a2a2a"
   opaque: true
-  cap: "sculpted"
-  cap_colour: "#c9a45c"
-  accent: "#c9a45c"
+  cap: "cylinder"
+  cap_colour: "#c9a24a"
+  accent: "#c9a24a"
   label: "none"
   label_size: "small"
+  label_colour: "#c9a24a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "vers_ambre_nectar_edp"

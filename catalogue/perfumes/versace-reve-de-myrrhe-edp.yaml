@@ -81,12 +81,16 @@ review_notes:
 - Atelier Versace line (house name used without the line prefix).
 bottle:
   body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#0e0e0e"
+  shoulders: "rounded"
+  glass: "#141416"
   opaque: true
+  juice: "#141416"
   cap: "cylinder"
-  cap_colour: "#c9a85a"
-  accent: "#d8b86a"
+  cap_colour: "#d4aa4a"
+  accent: "#d4aa4a"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "ring"
   source: "vers_reve_de_myrrhe_edp"

@@ -87,14 +87,18 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Concentration, notes and any year or perfumer come from the house''s own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. Notes are the materials named in the prose (lucerne, magnolia and warm hay appear only as imagery and are not counted). Kept unlayered: the text is a story, not a labelled pyramid. The Épures/Heures pages list this product as Eau de Toilette.'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#eef0f0"
-  juice: "#f2ecd0"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#f6f0dc"
   cap: "cylinder"
-  cap_colour: "#f1f3f4"
-  accent: "#c9a35a"
+  cap_colour: "#f4f6f6"
+  accent: "#8a5a30"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b36a"
+  label_colour: "#d8b25a"
+  cap_finish: "matte"
+  collar: "ring"
+  texture: "smooth"
   source: "cartier_page"

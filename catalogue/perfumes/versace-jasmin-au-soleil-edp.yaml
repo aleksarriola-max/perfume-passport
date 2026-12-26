@@ -85,12 +85,16 @@ review_notes:
 - Atelier Versace line (house name used without the line prefix).
 bottle:
   body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#efe6d2"
+  shoulders: "rounded"
+  glass: "#f0e8d8"
   opaque: true
+  juice: "#f0e8d8"
   cap: "cylinder"
-  cap_colour: "#c9a85a"
-  accent: "#d8b86a"
+  cap_colour: "#d4aa4a"
+  accent: "#d4aa4a"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "ring"
   source: "vers_jasmin_au_soleil_edp"

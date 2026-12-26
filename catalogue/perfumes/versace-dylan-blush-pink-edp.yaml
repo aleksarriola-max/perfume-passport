@@ -85,11 +85,15 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#f2a6cc"
-  opaque: true
-  cap: "sculpted"
-  cap_colour: "#d0a8d0"
-  accent: "#c8bcd0"
+  glass: "#f8c8e0"
+  opaque: false
+  juice: "#f27cb4"
+  cap: "flared"
+  cap_colour: "#cfb6d6"
+  accent: "#cfb6d6"
   label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "wide"
   source: "vers_dylan_blush_pink_edp"

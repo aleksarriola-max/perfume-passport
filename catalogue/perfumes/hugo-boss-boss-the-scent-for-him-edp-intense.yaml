@@ -59,14 +59,17 @@ review_notes:
 - 'Draft: only 2 verified note(s); the ship rule needs 4.'
 - Concentration and notes come from the house's UK product page (hugoboss.com/uk). The page has no top/heart/base note pyramid, so the notes are unlayered. Launch year and perfumer are not stated by the house; not verified.
 bottle:
-  body: "faceted"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#f0c08a"
-  juice: "#b8541a"
+  glass: "#c0581a"
+  opaque: false
+  juice: "#c4601c"
   cap: "cylinder"
-  cap_colour: "#5e5a56"
-  accent: "#5e5a56"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#f0c78a"
+  cap_colour: "#6a645e"
+  accent: "#c9a24a"
+  label: "none"
+  label_size: "small"
+  label_colour: "#c0581a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

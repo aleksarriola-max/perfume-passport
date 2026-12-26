@@ -88,13 +88,18 @@ review_notes:
 - The product page is labelled Eau de Parfum and names its materials in running text, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.
 - 'The text labels only the top notes and a base, with no heart, so no pyramid is published and the notes stay unlayered (D-011). The house address contains the spelling "icnense-water"; the product title reads Incense Water.'
 bottle:
-  body: "sculpted"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e4e8ea"
-  juice: "#5a3010"
+  glass: "#5a2a10"
+  opaque: false
+  juice: "#8a4a16"
   cap: "block"
-  cap_colour: "#e8eef0"
-  label: "printed"
+  cap_colour: "#e6eef0"
+  accent: "#d9a85c"
+  label: "plate"
   label_size: "small"
-  label_colour: "#d9a45a"
+  label_colour: "#d9a85c"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "round"
   source: "ph_page"

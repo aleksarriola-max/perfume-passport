@@ -104,13 +104,16 @@ review_notes:
   year; perfumer not named.
 - Atelier Versace line (house name used without the line prefix).
 bottle:
-  body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#0e0e0e"
+  body: "faceted"
+  shoulders: "rounded"
+  glass: "#1a1a1a"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#c9a85a"
-  accent: "#d8b86a"
+  cap_colour: "#c9a24a"
+  accent: "#c9a24a"
   label: "none"
   label_size: "small"
+  label_colour: "#c9a24a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "vers_iris_d_elite_edp"

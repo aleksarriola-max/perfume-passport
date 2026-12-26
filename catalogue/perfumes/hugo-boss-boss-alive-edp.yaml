@@ -87,12 +87,15 @@ review_notes:
   the Moodie Davitt page is undated in the fetch.'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f6eeea"
-  juice: "#f5c4b0"
-  cap: "block"
-  cap_colour: "#d3b48f"
+  shoulders: "rounded"
+  glass: "#f6eeee"
+  opaque: false
+  juice: "#f2b9a0"
+  cap: "cylinder"
+  cap_colour: "#d8bfa0"
   label: "printed"
   label_size: "large"
-  label_colour: "#fdf8f5"
+  label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

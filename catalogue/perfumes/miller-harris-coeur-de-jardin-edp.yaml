@@ -110,11 +110,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f6e8e4"
-  juice: "#f0b8a8"
+  glass: "#f2f4f2"
+  opaque: false
+  juice: "#eeeeee"
   cap: "cylinder"
   cap_colour: "#1a1a1a"
   label: "printed"
   label_size: "large"
-  label_colour: "#2a2a2a"
+  label_colour: "#1a1a1a"
+  cap_finish: "gloss"
+  collar: "none"
   source: "mh_coeur_de_jardin"

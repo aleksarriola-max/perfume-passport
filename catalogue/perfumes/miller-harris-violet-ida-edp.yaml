@@ -80,11 +80,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#f0f2f2"
+  glass: "#f2f4f2"
+  opaque: false
   juice: "#e6e8c4"
   cap: "cylinder"
   cap_colour: "#1a1a1a"
   label: "plate"
   label_size: "large"
   label_colour: "#d6dacc"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "mh_violet_ida_edp"

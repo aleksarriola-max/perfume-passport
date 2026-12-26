@@ -85,12 +85,17 @@ review_notes:
 - 'Availability: the Canadian page says ''Unavailable online''; the UK page has a checkout. A current official page exists,
   but check it is still on sale before publishing.'
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f4f0ec"
-  juice: "#f0c0b0"
-  cap: "cylinder"
-  cap_colour: "#d8c08a"
+  glass: "#f8f0ec"
+  opaque: false
+  juice: "#f6c8b8"
+  cap: "block"
+  cap_colour: "#dcc690"
   label: "none"
   label_size: "small"
+  label_colour: "#f6c8b8"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "ca"

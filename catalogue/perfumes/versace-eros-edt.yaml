@@ -128,14 +128,17 @@ review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
   - AmberMax is a named Givaudan aroma molecule, so it is kept as its own note. The two cedarwoods (Atlas and Virginia) are one note.
 bottle:
-  body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#1d7a86"
+  body: "square"
+  shoulders: "square"
+  glass: "#1a8ba8"
   opaque: false
-  juice: "#1d7a86"
+  juice: "#0d7f9a"
   cap: "cylinder"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
-  label: "printed"
+  cap_colour: "#1d5fa0"
+  accent: "#c8a040"
+  label: "none"
   label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "vers_eros"

@@ -107,11 +107,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#e8c8bc"
+  glass: "#e8c4b4"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#d4b46a"
+  cap_colour: "#d9b878"
   label: "printed"
   label_size: "large"
-  label_colour: "#c9a890"
+  label_colour: "#c9a070"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "mh_peau_santal"

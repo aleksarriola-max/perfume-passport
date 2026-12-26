@@ -112,11 +112,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#141414"
+  glass: "#1c1c1c"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#c8a45a"
+  cap_colour: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#c8a85c"
+  label_colour: "#d9c27a"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "mh_black_datura"

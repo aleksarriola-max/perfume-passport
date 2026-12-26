@@ -65,10 +65,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef0e4"
-  juice: "#d8d490"
-  cap: "block"
-  cap_colour: "#9a9ca0"
+  glass: "#e6e6c8"
+  opaque: false
+  juice: "#d8d890"
+  cap: "cylinder"
+  cap_colour: "#9a9ea0"
   label: "none"
   label_size: "small"
+  label_colour: "#d8d890"
+  cap_finish: "metal"
+  collar: "ring"
   source: "boss_bottled_us"

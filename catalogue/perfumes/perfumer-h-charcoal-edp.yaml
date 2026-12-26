@@ -76,11 +76,14 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "rounded"
-  glass: "#1a1a1c"
+  glass: "#16100e"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1a1a1c"
-  label: "band"
+  cap_colour: "#0e0e0e"
+  label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f2"
+  label_colour: "#f1f0ec"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "ph_charcoal"

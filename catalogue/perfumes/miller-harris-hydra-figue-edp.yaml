@@ -120,13 +120,15 @@ review_notes:
   base 'Lasting Impressions') come from the same page. Perfumer is not stated on the
   page, so it is not_verified. Launch year is not stated, so it is not_verified.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#b4cad4"
+  glass: "#a8c0cc"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#c8a45a"
+  cap_colour: "#c9a24a"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8d080"
+  label_colour: "#c8d8e0"
+  cap_finish: "metal"
+  collar: "none"
   source: "mh_hydra_figue"

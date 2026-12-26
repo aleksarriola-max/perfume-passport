@@ -94,11 +94,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f0ece0"
-  juice: "#e6d8b0"
+  glass: "#f2f4f2"
+  opaque: false
+  juice: "#e4e4b0"
   cap: "cylinder"
   cap_colour: "#1a1a1a"
   label: "printed"
   label_size: "large"
   label_colour: "#1a1a1a"
+  cap_finish: "gloss"
+  collar: "none"
   source: "mh_lumiere_doree"

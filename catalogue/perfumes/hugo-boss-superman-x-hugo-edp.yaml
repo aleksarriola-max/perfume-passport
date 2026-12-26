@@ -60,12 +60,14 @@ review_notes:
 bottle:
   body: "flask"
   shoulders: "rounded"
-  glass: "#1a1a1c"
+  glass: "#141416"
   opaque: true
-  cap: "block"
+  cap: "cylinder"
   cap_colour: "#b8bcc0"
-  accent: "#d0202a"
+  accent: "#d81e3c"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8e8e8"
+  label_colour: "#c8c8c8"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

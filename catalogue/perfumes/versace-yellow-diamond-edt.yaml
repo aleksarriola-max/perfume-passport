@@ -101,12 +101,16 @@ review_notes:
 - No launch year or perfumer on the house page.
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#f5f3dc"
-  juice: "#f0dc3c"
+  shoulders: "chamfered"
+  glass: "#f4f4ee"
+  opaque: false
+  juice: "#f2d82a"
   cap: "faceted"
-  cap_colour: "#f2de3a"
-  accent: "#d8d8cc"
+  cap_colour: "#f0dc3a"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "large"
+  label_colour: "#c9a24a"
+  cap_finish: "glass"
+  collar: "none"
   source: "vers_yellow_diamond_edt"

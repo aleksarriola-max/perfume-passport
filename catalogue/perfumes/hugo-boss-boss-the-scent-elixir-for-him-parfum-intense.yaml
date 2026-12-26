@@ -64,14 +64,17 @@ review_notes:
 - Concentration and notes come from the house's UK product page (hugoboss.com/uk). The page has no top/heart/base note pyramid, so the notes are unlayered. Launch year and perfumer are not stated by the house; not verified.
 - Title says parfum intense, the details list says Eau de Parfum; the title label is used. The page text gives an order (pimento and lavandin opening, sandalwood base) but fewer than 4 notes, so the list is unlayered.
 bottle:
-  body: "faceted"
+  body: "rectangle"
   shoulders: "chamfered"
-  glass: "#8e1a22"
-  opaque: true
+  glass: "#8a1018"
+  opaque: false
+  juice: "#8a1018"
   cap: "cylinder"
-  cap_colour: "#d2b06a"
-  accent: "#d2b06a"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#d9b97a"
+  cap_colour: "#d8bd80"
+  label: "none"
+  label_size: "small"
+  label_colour: "#8a1018"
+  juice_bottom: "#4a0408"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

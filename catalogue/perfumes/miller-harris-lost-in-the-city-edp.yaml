@@ -93,11 +93,14 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#f0f2f2"
+  glass: "#f2f4f2"
+  opaque: false
   juice: "#eef0ee"
   cap: "cylinder"
-  cap_colour: "#c8a860"
-  label: "plate"
+  cap_colour: "#b8bcc0"
+  label: "printed"
   label_size: "large"
-  label_colour: "#e0508a"
+  label_colour: "#e8e8e4"
+  cap_finish: "metal"
+  collar: "none"
   source: "mh_lost_in_the_city_edp"

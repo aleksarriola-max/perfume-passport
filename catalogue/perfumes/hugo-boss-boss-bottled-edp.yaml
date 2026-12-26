@@ -62,14 +62,16 @@ review_notes:
 - Concentration and notes come from the house's UK product page (hugoboss.com/uk). The page has no top/heart/base note pyramid, so the notes are unlayered. Launch year and perfumer are not stated by the house; not verified.
 - The house text labels a fruity top note and a warm spicy heart without naming materials; only the base (sandalwood, cedar, vetiver) names materials, so the list is unlayered.
 bottle:
-  body: "oval"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e8e4da"
-  juice: "#8a8272"
-  cap: "tall-cylinder"
-  cap_colour: "#cbb98a"
-  accent: "#cbb98a"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#d9d2c0"
+  glass: "#cfc9b8"
+  opaque: false
+  juice: "#8f8672"
+  cap: "cylinder"
+  cap_colour: "#c9b98c"
+  label: "none"
+  label_size: "small"
+  label_colour: "#c9b98c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

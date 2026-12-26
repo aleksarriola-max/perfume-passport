@@ -89,12 +89,15 @@ review_notes:
 - "Concentration is the house's own product name (\"Perfume Oil 9ml\"; the page says the oil is carried in coconut oil instead of alcohol). The page's HEAD NOTES, HEART NOTES and LASTING IMPRESSIONS lists give the layers (the house's base label is 'Lasting Impressions'). Perfumer and launch year are not stated, so they are not_verified."
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
+  shoulders: "square"
   glass: "#eef0f0"
-  juice: "#e4e4b0"
+  opaque: false
+  juice: "#e4e8c8"
   cap: "cylinder"
   cap_colour: "#b8bcc0"
   label: "printed"
   label_size: "small"
   label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  collar: "none"
   source: "mh_tea_tonique_perfume_oil"

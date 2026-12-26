@@ -112,11 +112,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f2e6d0"
-  juice: "#d8b060"
+  glass: "#f2f4f2"
+  opaque: false
+  juice: "#ece4d0"
   cap: "cylinder"
-  cap_colour: "#d4b46a"
+  cap_colour: "#c9a24a"
   label: "printed"
   label_size: "large"
   label_colour: "#efe2c0"
+  cap_finish: "metal"
+  collar: "none"
   source: "mh_soufflot"

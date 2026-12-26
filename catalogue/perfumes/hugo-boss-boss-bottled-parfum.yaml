@@ -59,14 +59,16 @@ review_notes:
 - Concentration and notes come from the house's UK product page (hugoboss.com/uk). The page has no top/heart/base note pyramid, so the notes are unlayered. Launch year and perfumer are not stated by the house; not verified.
 - Title says Parfum, the details list says Eau de Parfum; the title label is used (open doubt). The house labels leather top, orris concrete heart and a rich wood base (generic); only 2 named notes, so unlayered.
 bottle:
-  body: "oval"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#1c1714"
-  opaque: true
-  cap: "tall-cylinder"
-  cap_colour: "#1c1c1e"
-  accent: "#1c1c1e"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#3a322c"
+  glass: "#2a2420"
+  opaque: false
+  juice: "#1c1814"
+  cap: "cylinder"
+  cap_colour: "#2a2622"
+  label: "none"
+  label_size: "small"
+  label_colour: "#1c1814"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

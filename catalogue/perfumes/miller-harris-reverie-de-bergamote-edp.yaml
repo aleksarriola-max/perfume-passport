@@ -111,8 +111,10 @@ bottle:
   glass: "#f0cc2c"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#d4b46a"
+  cap_colour: "#c9a24a"
   label: "printed"
   label_size: "large"
   label_colour: "#f6f0dc"
+  cap_finish: "metal"
+  collar: "none"
   source: "mh_reverie_de_bergamote"

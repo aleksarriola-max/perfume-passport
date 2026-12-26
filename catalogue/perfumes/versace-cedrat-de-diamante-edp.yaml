@@ -74,13 +74,18 @@ review_notes:
 - Page text has stray fragments in the note lines ("SmellTheTaste", "Virginia"); only clear note names are used. Generic "natural woods" left out. No launch year.
 - Atelier Versace line (house name used without the line prefix).
 bottle:
-  body: "sculpted"
-  shoulders: "square"
-  glass: "#f2f4e6"
-  juice: "#e6e8b8"
-  cap: "sculpted"
-  cap_colour: "#c9a45c"
-  accent: "#c9a45c"
+  body: "faceted"
+  shoulders: "rounded"
+  glass: "#eef0e4"
+  opaque: false
+  juice: "#e6e2a8"
+  cap: "cylinder"
+  cap_colour: "#c9a24a"
+  accent: "#c9a24a"
   label: "none"
   label_size: "small"
+  label_colour: "#c9a24a"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "striped"
   source: "vers_cedrat_de_diamante_edp"

@@ -88,13 +88,16 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - No launch year or perfumer on the house page. The house names the top note only as "pepper", so it maps to the generic pepper note.
 bottle:
-  body: "square"
-  shoulders: "chamfered"
-  glass: "#e8d4de"
-  juice: "#a8456a"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#3a1a2a"
+  opaque: false
+  juice: "#b05070"
   cap: "faceted"
-  cap_colour: "#3a1d3e"
-  accent: "#c9a45c"
+  cap_colour: "#3a1830"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
+  label_colour: "#d8b860"
+  cap_finish: "glass"
+  collar: "none"
   source: "vers_crystal_noir_edt"

@@ -81,14 +81,18 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration, notes and any year or perfumer come from the house's own US product page (cartier.com/en-us). The page gives a prose description with no labelled top/heart/base, so the notes are unlayered. Les Heures de Parfum. The page says it won two FIFI awards (Experts Prize and Perfumers Prize). Notes are the materials the prose names; kept unlayered because the text is a story, not a labelled pyramid.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#eef0f0"
-  juice: "#ece4a0"
+  glass: "#f6f6f4"
+  opaque: false
+  juice: "#e8e2a0"
   cap: "cylinder"
-  cap_colour: "#f1f3f4"
-  accent: "#c9a35a"
+  cap_colour: "#f4f6f6"
+  accent: "#7d6c9c"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9b36a"
+  label_colour: "#d8b25a"
+  cap_finish: "matte"
+  collar: "ring"
+  texture: "smooth"
   source: "cartier_page"

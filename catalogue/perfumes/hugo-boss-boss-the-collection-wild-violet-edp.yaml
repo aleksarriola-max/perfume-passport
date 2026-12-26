@@ -59,14 +59,18 @@ review_notes:
 - Concentration and notes come from the house's UK product page (hugoboss.com/uk). The page has no top/heart/base note pyramid, so the notes are unlayered. Launch year and perfumer are not stated by the house; not verified.
 - 'Described by the house as gender-neutral (the page is filed under Men). Prose order: a leather accord, then wild violet.'
 bottle:
-  body: "round"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#ece6f2"
-  juice: "#9a7cc0"
-  cap: "tall-cylinder"
-  cap_colour: "#b8bcc2"
-  accent: "#9da1a8"
+  glass: "#d8d0dc"
+  opaque: false
+  juice: "#7a5a9a"
+  cap: "cylinder"
+  cap_colour: "#b8bcc0"
   label: "plate"
   label_size: "small"
-  label_colour: "#1c1c1e"
+  label_colour: "#1a1a1a"
+  glass_bottom: "#1a1a1a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

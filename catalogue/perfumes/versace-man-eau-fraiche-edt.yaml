@@ -93,14 +93,19 @@ review_notes:
 - Year and perfumer not stated on the house page and not verified elsewhere. The 100 ml page shows "Out of Stock".
 - 'New vocabulary: carambola.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#d8eef8"
-  juice: "#38a8e8"
+  glass: "#cfe8f8"
+  opaque: false
+  juice: "#4aa8e8"
   cap: "block"
-  cap_colour: "#e4f2fa"
-  accent: "#b8c4cc"
+  cap_colour: "#c8ccd0"
+  accent: "#c8ccd0"
   label: "plate"
   label_size: "small"
-  label_colour: "#b8c0c8"
+  label_colour: "#c8ccd0"
+  juice_bottom: "#e8f4fc"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "versace_mef"

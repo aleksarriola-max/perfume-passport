@@ -105,13 +105,18 @@ review_notes:
 - The product page is labelled Eau de Parfum and names its materials in running text, so the notes are kept as one unlayered list (D-011). Launch year is not stated and no perfumer is named on the page, so both are not_verified.
 - '"Smouldering woods" is a generic phrase and is excluded. Orris is stored as iris and benjoin as benzoin.'
 bottle:
-  body: "sculpted"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e4e8ea"
-  juice: "#383b3e"
+  glass: "#2e3032"
+  opaque: false
+  juice: "#55585a"
   cap: "block"
-  cap_colour: "#e8eef0"
-  label: "printed"
+  cap_colour: "#e6eef0"
+  accent: "#d9a85c"
+  label: "plate"
   label_size: "small"
-  label_colour: "#d9a45a"
+  label_colour: "#d9a85c"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "round"
   source: "ph_page"

@@ -101,13 +101,17 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - No launch year or perfumer on the house page.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#c9701f"
-  juice: "#b8570f"
+  glass: "#e0883c"
+  opaque: false
+  juice: "#c85a14"
   cap: "cylinder"
-  cap_colour: "#8a4e30"
-  accent: "#b07048"
-  label: "printed"
+  cap_colour: "#7a4a30"
+  accent: "#7a4a30"
+  label: "none"
   label_size: "small"
+  label_colour: "#c9a24a"
+  cap_finish: "metal"
+  collar: "none"
   source: "vers_eros_najim_parfum"
