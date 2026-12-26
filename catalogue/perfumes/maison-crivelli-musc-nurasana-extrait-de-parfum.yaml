@@ -80,13 +80,17 @@ review_notes:
 - Notes are the page's 'key raw materials' line, which has no top/heart/base labels, so they are unlayered.
 - Launch year is not stated on the page and no press was searched, so it is not verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f3d6d2"
-  juice: "#e0786c"
+  glass: "#f0d0d0"
+  opaque: false
+  juice: "#d9787a"
   cap: "cylinder"
   cap_colour: "#a9acb1"
   label: "plate"
   label_size: "large"
   label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

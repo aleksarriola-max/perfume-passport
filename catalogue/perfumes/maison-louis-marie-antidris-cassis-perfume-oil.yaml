@@ -87,12 +87,16 @@ review_notes:
   found.'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#eef0f0"
-  juice: "#eef0dc"
-  cap: "tall-cylinder"
-  cap_colour: "#0c0c0e"
+  shoulders: "square"
+  glass: "#f3f4f2"
+  opaque: false
+  juice: "#efeed8"
+  cap: "cylinder"
+  cap_colour: "#0e0e0e"
   label: "plate"
   label_size: "large"
-  label_colour: "#d6d6b4"
+  label_colour: "#d9dabb"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

@@ -110,13 +110,18 @@ review_notes:
   - Bois de Jasmin spells the perfumer "Voekl"; Now Smell This spells it "Voelkl". Voelkl is used.
   - "Refresh 2026-12-13: source now points to the www host (same product, reached from the current Santal 33 collection page). It confirms Eau de Parfum and still names cardamom, iris, violet, Australian sandalwood and cedarwood. No claim changed."
 bottle:
-  body: cylinder
-  shoulders: rounded
-  glass: "#eef0ee"
-  juice: "#ede7cf"
-  cap: cylinder
-  cap_colour: "#3d3d3d"
-  label: plate
-  label_size: large
-  label_colour: "#ebe7dc"
-  source: lelabo_santal33
+  body: "cylinder"
+  shoulders: "square"
+  glass: "#f1f3f1"
+  opaque: false
+  juice: "#ecdcaa"
+  cap: "cylinder"
+  cap_colour: "#6d716c"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#ece6d8"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
+  source: "lelabo_santal33"

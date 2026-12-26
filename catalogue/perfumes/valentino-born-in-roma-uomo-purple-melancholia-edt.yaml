@@ -65,14 +65,18 @@ review_notes:
 - 'Draft: only 3 house-named notes (cardamom, lavandin, coconut), ship rule needs 4. The page''s base-note heading is coconut; its text also mentions ambery woods, which names no material and is left out.'
 - The international site (.com) returned an error for this page, so the UK-domain copy of the same page is the source. Launch year and perfumer not stated.
 bottle:
-  body: "square"
+  body: "faceted"
   shoulders: "rounded"
-  glass: "#17131a"
-  opaque: true
-  cap: "block"
-  cap_colour: "#161616"
-  accent: "#b9bcc2"
-  label: "band"
+  glass: "#1c1a20"
+  opaque: false
+  juice: "#a77ad0"
+  cap: "cylinder"
+  cap_colour: "#111111"
+  label: "plate"
   label_size: "large"
-  label_colour: "#141214"
+  label_colour: "#111111"
+  glass_bottom: "#ebe8ee"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
   source: "h"

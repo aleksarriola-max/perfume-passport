@@ -66,14 +66,16 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "Sourced from the 15 ml page. Myrrh comes from the name and the benefits text; no layers given."
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f4f0e0"
-  juice: "#f0e4a8"
-  cap: "tall-cylinder"
-  cap_colour: "#1a1a30"
-  accent: "#d4af37"
+  glass: "#f4ecc0"
+  opaque: false
+  juice: "#f2e3a6"
+  cap: "cylinder"
+  cap_colour: "#14172e"
+  accent: "#c8a030"
   label: "band"
   label_size: "small"
-  label_colour: "#1a1a1a"
+  label_colour: "#14120f"
+  cap_finish: "matte"
   source: "cs_page"

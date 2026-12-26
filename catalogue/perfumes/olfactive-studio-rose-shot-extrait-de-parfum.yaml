@@ -94,13 +94,17 @@ review_notes:
 - The house page prints 'Extrait de Parfum' in the heading and labels top, heart and base notes (tabs); perfumer is named
   on the page. Launch year not stated; not verified. Prices and marketing text not copied.
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
-  glass: "#d9542b"
+  body: "flask"
+  shoulders: "square"
+  glass: "#e4602a"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#e8522a"
+  cap: "tall-cylinder"
+  cap_colour: "#e8581f"
+  accent: "#e9641c"
   label: "plate"
   label_size: "small"
-  label_colour: "#e8c9cf"
+  label_colour: "#e8c4bc"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
   source: "os"

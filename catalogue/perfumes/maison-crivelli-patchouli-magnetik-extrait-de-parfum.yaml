@@ -90,13 +90,17 @@ review_notes:
 - '''White peach accord'' mapped to peach.'
 - Launch year is not stated on the page and no press was searched, so it is not verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f4cdb8"
-  juice: "#e0501c"
+  glass: "#f2c8b4"
+  opaque: false
+  juice: "#d94a1c"
   cap: "cylinder"
   cap_colour: "#a9acb1"
   label: "plate"
   label_size: "large"
   label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

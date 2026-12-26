@@ -84,13 +84,16 @@ review_notes:
 - 'Notes unlayered: the house pages name petit grain, grapefruit, amber, musk and vetiver with no layers or order. The refill page''s description also names bergamot itself as the material, so bergamot is included on that source.'
 - 'Launch year and perfumer not verified: Now Smell This (Apr 2006) credits Daphne Bugey and reviews the line as recently launched; no second source within the lookup budget. Its note list also adds nutmeg, orange blossom, aspic and cedar, which the house pages do not name.'
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#eef0ef"
-  juice: "#f3f0e4"
+  glass: "#eef0ee"
+  opaque: false
+  juice: "#eceadb"
   cap: "cylinder"
-  cap_colour: "#7e8081"
-  label: "plate"
+  cap_colour: "#2b2b2b"
+  label: "printed"
   label_size: "large"
-  label_colour: "#ebe5d3"
+  label_colour: "#e2dac2"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ll_bergamote_22_refill"

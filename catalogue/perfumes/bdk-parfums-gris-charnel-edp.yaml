@@ -93,12 +93,17 @@ review_notes:
   recorded as verified. BDK also sells Gris Charnel Extrait de Parfum (not assigned in this batch).'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#eceae8"
-  juice: "#b89a94"
+  shoulders: "chamfered"
+  glass: "#f2f4f4"
+  opaque: false
+  juice: "#b8a0a0"
   cap: "block"
-  cap_colour: "#141414"
+  cap_colour: "#161616"
+  accent: "#161616"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f2"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "bdk"

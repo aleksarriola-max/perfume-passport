@@ -69,13 +69,16 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "The house gives no layers, so notes are unlayered (D-011). Also sold at 15 ml and 200 ml."
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f4f0e0"
-  juice: "#f0d870"
+  glass: "#f0dc88"
+  opaque: false
+  juice: "#ecd070"
   cap: "cylinder"
-  cap_colour: "#b8bcc4"
-  label: "printed"
+  cap_colour: "#b8bcc0"
+  label: "plate"
   label_size: "large"
-  label_colour: "#808488"
+  label_colour: "#a8acb0"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "cs_page"

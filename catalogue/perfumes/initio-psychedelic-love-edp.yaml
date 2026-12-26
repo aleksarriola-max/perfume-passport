@@ -94,14 +94,19 @@ review_notes:
   so both are not_verified.
 - '''Heliotropin'' mapped to the heliotrope note.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#3a2748"
+  glass: "#3a2a46"
   opaque: true
+  juice: "#3a2a46"
   cap: "block"
-  cap_colour: "#e0c070"
-  accent: "#d9b96a"
+  cap_colour: "#1c1a1e"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#d9b45a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "initio_page"

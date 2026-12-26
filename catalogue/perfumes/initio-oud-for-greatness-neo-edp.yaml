@@ -90,14 +90,19 @@ review_notes:
   so both are not_verified.
 - The description also names Balsam Fir, the same material as Fir Balsam.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#17171a"
+  glass: "#151516"
   opaque: true
+  juice: "#151516"
   cap: "block"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#151516"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d9b96a"
+  label_colour: "#d9b45a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "initio_page"

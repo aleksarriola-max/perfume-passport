@@ -103,13 +103,17 @@ review_notes:
 - '''Cistus labdanum essential oil'' mapped to labdanum; ''torrefied oak chips absolute'' mapped to oak; ''oak moss absolute'' to oakmoss.'
 - Launch year is not stated on the page and no press was searched, so it is not verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f4f0c8"
-  juice: "#ecdc78"
+  glass: "#f4f2d6"
+  opaque: false
+  juice: "#e8dc7a"
   cap: "cylinder"
   cap_colour: "#a9acb1"
   label: "plate"
   label_size: "large"
   label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

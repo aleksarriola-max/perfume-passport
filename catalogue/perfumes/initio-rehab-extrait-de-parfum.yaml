@@ -79,14 +79,19 @@ review_notes:
 - 'Notes are the seven main notes the house lists plus black pepper from its description. No layers, so unlayered. "A hint of spice" is generic and is not a note.'
 - 'Launch year and perfumer not verified: the house names neither, and a search found only retailers, Parfumo and party coverage with no launch facts.'
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
+  body: "square"
+  shoulders: "chamfered"
   glass: "#f4f4f2"
   opaque: true
+  juice: "#f4f4f2"
   cap: "block"
-  cap_colour: "#f4f4f2"
-  accent: "#1a1a1c"
+  cap_colour: "#e9e9e7"
+  accent: "#b9bcc0"
   label: "plate"
   label_size: "small"
-  label_colour: "#b8bcc0"
+  label_colour: "#b9bcc0"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "initio_rehab"

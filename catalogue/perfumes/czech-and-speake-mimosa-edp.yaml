@@ -75,13 +75,15 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "Page also sells a 100 ml size (separate page); one passport covers all sizes. The house describes the order as first blend, heart and base."
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f8ecc0"
-  juice: "#f0b818"
+  glass: "#f2b620"
+  opaque: false
+  juice: "#f0ae10"
   cap: "cylinder"
-  cap_colour: "#d4af37"
+  cap_colour: "#d4a030"
   label: "printed"
   label_size: "large"
-  label_colour: "#b8641c"
+  label_colour: "#c08a2a"
+  cap_finish: "metal"
   source: "cs_page"

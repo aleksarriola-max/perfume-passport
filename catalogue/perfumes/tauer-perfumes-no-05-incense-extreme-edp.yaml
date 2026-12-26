@@ -79,11 +79,16 @@ review_notes:
 bottle:
   body: "pyramid"
   shoulders: "chamfered"
-  glass: "#1a1a8a"
-  opaque: true
+  glass: "#1c1fa0"
+  opaque: false
+  juice: "#16168a"
   cap: "block"
-  cap_colour: "#10201e"
+  cap_colour: "#10262a"
+  accent: "#c0c0c0"
   label: "plate"
   label_size: "small"
-  label_colour: "#9ab8c8"
+  label_colour: "#9fb8c8"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "tp_no_05_incense_extreme_edp"

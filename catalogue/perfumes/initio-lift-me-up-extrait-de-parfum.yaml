@@ -90,14 +90,19 @@ review_notes:
   so both are not_verified.
 - The house sells the same name in a festive set; this passport is the 90 ml bottle.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#f4f2ee"
+  glass: "#f4f4f2"
   opaque: true
+  juice: "#f4f4f2"
   cap: "block"
-  cap_colour: "#1c1c1e"
-  accent: "#e0a58c"
+  cap_colour: "#efc9b4"
+  accent: "#d9a58a"
   label: "plate"
   label_size: "small"
-  label_colour: "#e0a58c"
+  label_colour: "#d9a58a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "initio_page"

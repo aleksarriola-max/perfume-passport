@@ -83,14 +83,19 @@ review_notes:
 - 'Launch year and perfumer not verified: ÇaFleureBon (28 Mar 2019) says the house launched it in 2018, but that is the only
   source; no perfumer is credited for this perfume.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#0e0e10"
+  glass: "#151516"
   opaque: true
+  juice: "#151516"
   cap: "block"
-  cap_colour: "#111111"
-  accent: "#c9a45a"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#c9a45a"
+  cap_colour: "#151516"
+  accent: "#d9b45a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9b45a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "h"

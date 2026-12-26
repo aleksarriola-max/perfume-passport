@@ -95,14 +95,19 @@ review_notes:
 - The house calls it an aromatic fougere. The main-notes line says 'Red fruits' and
   the olfactive-notes list says 'Red berries'; both are one note (red berries).
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#1c2740"
-  opaque: true
+  glass: "#1b2c4a"
+  opaque: false
+  juice: "#1b2c4a"
   cap: "block"
-  cap_colour: "#2a2b2e"
-  accent: "#8a8f96"
+  cap_colour: "#3a3b3d"
+  accent: "#6f88b8"
   label: "plate"
   label_size: "small"
-  label_colour: "#9aa4b8"
+  label_colour: "#6f88b8"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "initio_page"

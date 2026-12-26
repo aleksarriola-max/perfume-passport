@@ -83,13 +83,16 @@ review_notes:
 - 'Notes unlayered: the page contrasts a light side (bergamot, fig, bay leaves) with a deeper side (cedarwood, vetiver, musk) and puts black tea in the dry down, but gives no full top/heart/base order. The tea''s hay and tobacco facets are descriptions, not notes.'
 - Launch year and perfumer not verified; no press was searched within the lookup budget.
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#eef0ef"
-  juice: "#f3f0e4"
+  glass: "#eef0ee"
+  opaque: false
+  juice: "#eceadb"
   cap: "cylinder"
-  cap_colour: "#7e8081"
-  label: "plate"
+  cap_colour: "#2b2b2b"
+  label: "printed"
   label_size: "large"
-  label_colour: "#ebe5d3"
+  label_colour: "#e2dac2"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ll_the_noir_29_refill"

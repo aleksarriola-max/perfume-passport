@@ -98,11 +98,16 @@ review_notes:
 bottle:
   body: "pyramid"
   shoulders: "chamfered"
-  glass: "#1a1a8a"
-  opaque: true
+  glass: "#1a1ea6"
+  opaque: false
+  juice: "#14139a"
   cap: "block"
-  cap_colour: "#10201e"
+  cap_colour: "#0f1818"
+  accent: "#d86a1a"
   label: "printed"
   label_size: "large"
   label_colour: "#101010"
+  glass_bottom: "#0a0830"
+  cap_finish: "gloss"
+  collar: "none"
   source: "tp_ldm_noir_elixir"

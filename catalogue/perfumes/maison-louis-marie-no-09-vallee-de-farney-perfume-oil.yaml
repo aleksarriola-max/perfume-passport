@@ -91,12 +91,16 @@ review_notes:
   - 'Replaced the assigned ''Vallée de Larmes'': the house''s No.09 is Vallée de Farney (D-023: stays as Vallée de Farney).'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#eef0f0"
-  juice: "#eef0dc"
+  shoulders: "square"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#e9e9c8"
   cap: "tall-cylinder"
-  cap_colour: "#0c0c0e"
+  cap_colour: "#0a0a0a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d6d6b4"
+  label_colour: "#d4d4b2"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

@@ -75,11 +75,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#e9ebe6"
-  juice: "#ecdca0"
+  glass: "#eceee9"
+  opaque: false
+  juice: "#efe6c0"
   cap: "cylinder"
-  cap_colour: "#8d8a82"
+  cap_colour: "#8a8780"
   label: "printed"
   label_size: "large"
-  label_colour: "#efe7d2"
+  label_colour: "#ece6d6"
+  cap_finish: "metal"
+  collar: "none"
   source: "lelabo_page"

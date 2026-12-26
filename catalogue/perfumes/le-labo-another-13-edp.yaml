@@ -79,13 +79,16 @@ review_notes:
   - 'Not verified, single source (Bois de Jasmin, 2010): apple, pear, ambrette and the perfumer Nathalie Lorson. A second independent source would make this live.'
   - The house page says An0ther Magazine commissioned the scent in 2010; Now Smell This reported pre-orders in Aug 2010.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#f0f0ec"
-  juice: "#efe4b8"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#eceee9"
+  opaque: false
+  juice: "#e9e3bb"
   cap: "cylinder"
-  cap_colour: "#9a9a98"
-  label: "plate"
+  cap_colour: "#8a8780"
+  label: "printed"
   label_size: "large"
-  label_colour: "#f2efe6"
+  label_colour: "#ece6d6"
+  cap_finish: "metal"
+  collar: "none"
   source: "lelabo_another13"

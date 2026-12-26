@@ -68,13 +68,15 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "Only four materials are named; the text mentions saffron as a middle note and no other layers, so all are unlayered (D-011)."
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#e8dce8"
-  juice: "#8a3a8a"
+  glass: "#7a2a7a"
+  opaque: false
+  juice: "#8a2f86"
   cap: "cylinder"
-  cap_colour: "#d4a838"
+  cap_colour: "#c8a24a"
   label: "printed"
   label_size: "large"
-  label_colour: "#d4af37"
+  label_colour: "#d8c080"
+  cap_finish: "metal"
   source: "cs_page"

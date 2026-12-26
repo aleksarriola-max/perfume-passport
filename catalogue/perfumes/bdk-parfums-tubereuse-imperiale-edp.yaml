@@ -119,13 +119,18 @@ review_notes:
 - 'Launch year and perfumer not verified: not given in the page text read.'
 - '''Somalian incense'' mapped to incense.'
 bottle:
-  body: "square"
-  shoulders: "square"
-  glass: "#eef2f4"
-  juice: "#ece8b8"
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f2f4f4"
+  opaque: false
+  juice: "#eeeab4"
   cap: "block"
-  cap_colour: "#d4b060"
+  cap_colour: "#d8b25a"
+  accent: "#d8b25a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f8f8f8"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "bdk"

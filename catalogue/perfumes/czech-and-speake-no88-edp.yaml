@@ -63,15 +63,17 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#1b1b1b"
+  glass: "#121214"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1b1b1b"
+  cap_colour: "#141414"
   label: "printed"
   label_size: "large"
-  source: cs_page
+  label_colour: "#f0f0f0"
+  cap_finish: "matte"
+  source: "cs_page"
 image:
   status: placeholder
 sources:

@@ -67,14 +67,16 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "Sourced from the 15 ml page. The house mentions mid and base notes without naming them by layer, so notes are unlayered."
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f6eef0"
-  juice: "#f0dce0"
-  cap: "tall-cylinder"
-  cap_colour: "#c8a868"
-  accent: "#c8a838"
+  glass: "#f5dfe2"
+  opaque: false
+  juice: "#f3d9de"
+  cap: "cylinder"
+  cap_colour: "#c9a55c"
+  accent: "#c9a030"
   label: "band"
   label_size: "small"
-  label_colour: "#e8e0e0"
+  label_colour: "#f0e8e0"
+  cap_finish: "matte"
   source: "cs_page"

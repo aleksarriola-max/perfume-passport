@@ -96,12 +96,17 @@ review_notes:
 - 'Launch year 2013 and perfumer Frank Voelkl from Now Smell This and Perfume Shrine (both May 2013, release June 2013).'
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#eef0ee"
-  juice: "#e8d88c"
+  shoulders: "square"
+  glass: "#f1f3f1"
+  opaque: false
+  juice: "#d8b45a"
   cap: "cylinder"
-  cap_colour: "#7a7c7e"
+  cap_colour: "#6d716c"
   label: "plate"
   label_size: "large"
-  label_colour: "#eee9da"
+  label_colour: "#ece6d8"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "lelabo_ylang49"

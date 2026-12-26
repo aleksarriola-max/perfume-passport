@@ -75,11 +75,16 @@ review_notes:
 bottle:
   body: "pyramid"
   shoulders: "chamfered"
-  glass: "#1a1a8a"
-  opaque: true
+  glass: "#1c1fa0"
+  opaque: false
+  juice: "#16168a"
   cap: "block"
-  cap_colour: "#10201e"
+  cap_colour: "#10262a"
+  accent: "#c0c0c0"
   label: "plate"
   label_size: "small"
-  label_colour: "#b87888"
+  label_colour: "#b88a90"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "tp_no_01_le_maroc_pour_elle_edp"

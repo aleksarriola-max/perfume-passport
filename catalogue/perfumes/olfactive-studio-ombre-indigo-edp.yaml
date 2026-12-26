@@ -99,12 +99,15 @@ review_notes:
 - Heart also lists 'Leathery Notes' and base 'Ambery Notes', generic family terms, not recorded.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#e6f0f2"
-  juice: "#157f89"
+  shoulders: "square"
+  glass: "#f2f2f2"
+  opaque: false
+  juice: "#1f9b94"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#151515"
   label: "printed"
   label_size: "large"
-  label_colour: "#141414"
+  label_colour: "#111111"
+  cap_finish: "gloss"
+  collar: "wide"
   source: "os"

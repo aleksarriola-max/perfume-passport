@@ -77,11 +77,14 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "rounded"
-  glass: "#b4b6ba"
+  glass: "#b9bcc0"
   opaque: true
-  cap: "block"
-  cap_colour: "#b8babe"
-  accent: "#8c8c90"
+  cap: "cylinder"
+  cap_colour: "#b8bbbf"
   label: "none"
   label_size: "small"
+  label_colour: "#c7c9cc"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "dotted"
   source: "lacoste_page"

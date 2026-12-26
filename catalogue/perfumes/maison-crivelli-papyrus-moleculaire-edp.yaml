@@ -60,13 +60,17 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not verified.
 - 'Draft: fewer than 4 house-named notes.'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#eef2d4"
-  juice: "#d0e08a"
+  glass: "#eef4de"
+  opaque: false
+  juice: "#cfe3a0"
   cap: "cylinder"
   cap_colour: "#a9acb1"
   label: "plate"
   label_size: "large"
   label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

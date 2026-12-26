@@ -90,11 +90,15 @@ review_notes:
 bottle:
   body: "pyramid"
   shoulders: "chamfered"
-  glass: "#1a1a8a"
-  opaque: true
+  glass: "#1c1fa0"
+  opaque: false
+  juice: "#16168a"
   cap: "block"
-  cap_colour: "#10201e"
+  cap_colour: "#10262a"
+  accent: "#c0c0c0"
   label: "printed"
   label_size: "large"
-  label_colour: "#2a58b0"
+  label_colour: "#1f5fae"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "tp_phtaloblue_edp"

@@ -63,14 +63,18 @@ review_notes:
 - Concentration, notes and layers come from the house's US product page (montblanc.com/en-us). The page names no perfumer or launch year, so both are not verified. No usable top/heart/base layers, so one unlayered list.
 - The page lists top cardamom, heart sandalwood, base oud accord (3 notes); 'warm spices' and 'precious woods' are generic. Listing shows it 'Sold Out Online'.
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f4f5f6"
-  juice: "#e88a20"
+  glass: "#f2f4f5"
+  opaque: false
+  juice: "#d9800f"
   cap: "cylinder"
-  cap_colour: "#16161a"
-  accent: "#c0c3c8"
+  cap_colour: "#111111"
+  accent: "#b8bbbf"
   label: "band"
   label_size: "small"
-  label_colour: "#c8cacf"
+  label_colour: "#c9cbcd"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "mb_page"

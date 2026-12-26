@@ -131,13 +131,15 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "Fig is listed by the house as a fig accord."
 bottle:
-  body: "oval"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f0d8d8"
-  juice: "#c8101c"
+  glass: "#b01020"
+  opaque: false
+  juice: "#b8121e"
   cap: "cylinder"
-  cap_colour: "#d4af37"
+  cap_colour: "#c9a45a"
   label: "printed"
   label_size: "large"
-  label_colour: "#d4af37"
+  label_colour: "#d8b870"
+  cap_finish: "metal"
   source: "cs_page"

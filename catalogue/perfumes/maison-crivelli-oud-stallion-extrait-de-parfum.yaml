@@ -98,13 +98,17 @@ review_notes:
 - Launch year is not stated on the page and no press was searched, so it is not verified.
 - The page showed the 100 ml size as sold out with a notify-me button on 2026-12-22; the page itself is live and listed, so it counts as current (D-019).
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#b8d2bc"
-  juice: "#1c5a30"
+  glass: "#c4d8c8"
+  opaque: false
+  juice: "#12512c"
   cap: "cylinder"
   cap_colour: "#a9acb1"
   label: "plate"
   label_size: "large"
   label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

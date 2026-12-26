@@ -68,14 +68,18 @@ review_notes:
 - 'Concentration conflict on the page: the product tab and the men''s listing say Eau de Toilette, while the page''s metadata and description say Eau de Parfum. Eau de Toilette is used (the listing label); a reviewer should confirm.'
 - Launch year and perfumer not stated (a quote attributed to Pierpaolo Piccioli is not a perfumer credit).
 bottle:
-  body: "square"
+  body: "faceted"
   shoulders: "rounded"
-  glass: "#e4e6e2"
-  juice: "#9bb84a"
-  cap: "block"
-  cap_colour: "#1a1a1a"
-  accent: "#1a1a1a"
-  label: "band"
+  glass: "#1c1f1c"
+  opaque: false
+  juice: "#b4d94a"
+  cap: "cylinder"
+  cap_colour: "#111111"
+  label: "plate"
   label_size: "large"
-  label_colour: "#161616"
+  label_colour: "#111111"
+  glass_bottom: "#e8eee8"
+  cap_finish: "gloss"
+  collar: "wide"
+  label_shape: "rect"
   source: "h"

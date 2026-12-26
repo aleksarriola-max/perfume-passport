@@ -94,14 +94,19 @@ review_notes:
   so both are not_verified.
 - No notes were dropped.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#1f2230"
-  opaque: true
+  glass: "#1e222b"
+  opaque: false
+  juice: "#1e222b"
   cap: "block"
-  cap_colour: "#2a2b2e"
-  accent: "#8a8f96"
+  cap_colour: "#3a3b3d"
+  accent: "#b94a4a"
   label: "plate"
   label_size: "small"
-  label_colour: "#8f94a8"
+  label_colour: "#b94a4a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "initio_page"

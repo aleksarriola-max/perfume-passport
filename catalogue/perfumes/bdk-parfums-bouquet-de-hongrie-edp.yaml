@@ -88,13 +88,18 @@ review_notes:
 - '''Lorenox'' (heart) is a trade name for an aroma material, not a note in the vocabulary, so it is left out; 6 of 9 mapped
   notes are kept in their layers.'
 bottle:
-  body: "square"
-  shoulders: "square"
-  glass: "#eef2f4"
-  juice: "#f2c0c8"
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f2f4f4"
+  opaque: false
+  juice: "#f2cfd0"
   cap: "block"
-  cap_colour: "#141414"
+  cap_colour: "#161616"
+  accent: "#161616"
   label: "plate"
   label_size: "large"
-  label_colour: "#f8f8f8"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "smooth"
   source: "bdk"

@@ -102,13 +102,17 @@ review_notes:
 - 'The only creator credit on the page is ''In collaboration with: Jordi Fernandez''; recorded as the perfumer, worth a reviewer''s check on the wording.'
 - Launch year is not stated on the house page.
 bottle:
-  body: "square"
-  shoulders: "rounded"
-  glass: "#2a4a9a"
-  juice: "#1f3c8a"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#c8cce0"
+  opaque: false
+  juice: "#1f2f78"
   cap: "cylinder"
-  cap_colour: "#a9adb1"
+  cap_colour: "#a9acb1"
   label: "plate"
   label_size: "large"
-  label_colour: "#f6f6f4"
+  label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "h"

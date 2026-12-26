@@ -78,14 +78,19 @@ review_notes:
 - Notes are the house page's 'Main Notes' list plus vanilla from its description; the house gives no layers.
 - 'Launch year and perfumer not verified: the house page names neither, and searches found only retailers and excluded databases.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#3b2c4a"
+  glass: "#3a2a46"
   opaque: true
+  juice: "#3a2a46"
   cap: "block"
-  cap_colour: "#33263f"
-  accent: "#d8bd6a"
+  cap_colour: "#1c1a1e"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#d8bd6a"
+  label_colour: "#d9b45a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "initio_side_effect"

@@ -70,13 +70,15 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "Notes come from the description, headline notes and benefits text; the house gives no layers. \"Charred bark\" is not a clear single note and is left out."
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#e8d8c0"
-  juice: "#6a3a18"
+  glass: "#6e3a14"
+  opaque: false
+  juice: "#7a4216"
   cap: "cylinder"
-  cap_colour: "#101010"
+  cap_colour: "#0e0e0e"
   label: "band"
   label_size: "large"
-  label_colour: "#6a8a48"
+  label_colour: "#98b070"
+  cap_finish: "gloss"
   source: "cs_page"

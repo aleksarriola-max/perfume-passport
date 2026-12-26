@@ -99,12 +99,17 @@ review_notes:
   - "Luxuo's article is about Legend Spirit, and it is used only for the original's 2011 launch year."
   - "Refresh 2026-12-13: the collection source now points to the US collection page (the unlocalised URL no longer resolves). Its expanded text still labels the Legend Eau de Toilette pyramid as top oakmoss and bergamot, heart cedar and pomarose, base sandalwood and tonka bean, and lists the Eau de Toilette for sale. No claim changed. The bottle was observed on the US 100 ml product page (montblanc_legend_100), which still names no materials."
 bottle:
-  body: rectangle
-  shoulders: rounded
-  glass: "#151515"
-  opaque: true
-  cap: cylinder
-  cap_colour: "#c4c7ca"
-  accent: "#b8bbbe"
-  label: none
-  source: montblanc_legend_100
+  body: "square"
+  shoulders: "rounded"
+  glass: "#16161a"
+  opaque: false
+  juice: "#0d0d10"
+  cap: "cylinder"
+  cap_colour: "#c3c6c9"
+  accent: "#b9bcc0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#e8e8e8"
+  cap_finish: "metal"
+  collar: "ring"
+  source: "montblanc_legend_100"

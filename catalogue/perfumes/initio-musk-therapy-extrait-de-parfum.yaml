@@ -83,14 +83,19 @@ review_notes:
 - 'Notes are the seven main notes the house lists, with white musk and pink musk merged into one note, musk (rule 4). No layers. The description names the same materials (with cassis for blackcurrant).'
 - 'Launch year and perfumer not verified: the house names neither, and a search found only retailers and one fashion site, which is not enough on its own.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#f6f6f4"
+  glass: "#f4f4f2"
   opaque: true
+  juice: "#f4f4f2"
   cap: "block"
-  cap_colour: "#f4f4f2"
-  accent: "#161616"
+  cap_colour: "#efe3c0"
+  accent: "#d9b45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#c9a95a"
+  label_colour: "#d9b45a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "initio_mt"

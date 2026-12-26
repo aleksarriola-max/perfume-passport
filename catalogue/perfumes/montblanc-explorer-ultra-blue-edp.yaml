@@ -61,12 +61,18 @@ review_notes:
 - The Canadian page showed the product as sold out online; the French/Belgian URLs redirected to a listing that no longer showed it, so check it is still current.
 - Perfumer and launch year are not on the house page and were not verified.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#2a4fc0"
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#2f56c8"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#b8bcc0"
-  label: "none"
+  juice: "#2f56c8"
+  cap: "tall-cylinder"
+  cap_colour: "#c7cacd"
+  accent: "#c7cacd"
+  label: "printed"
   label_size: "small"
+  label_colour: "#f2f2f2"
+  glass_bottom: "#dfe8f0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

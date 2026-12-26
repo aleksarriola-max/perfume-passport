@@ -78,13 +78,15 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "The page gives notes in prose and headline notes without layers, so they are unlayered (D-011)."
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f0d8b0"
-  juice: "#b8681c"
+  glass: "#b8651a"
+  opaque: false
+  juice: "#c0701c"
   cap: "cylinder"
   cap_colour: "#101010"
   label: "printed"
   label_size: "large"
-  label_colour: "#d87038"
+  label_colour: "#d96a2a"
+  cap_finish: "gloss"
   source: "cs_page"

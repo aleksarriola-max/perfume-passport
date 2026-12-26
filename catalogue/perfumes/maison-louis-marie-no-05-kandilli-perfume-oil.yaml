@@ -74,12 +74,16 @@ review_notes:
   - The house's scent story also mentions warm amber, but only sandalwood is listed in the base, so amber is left out.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#eef0f0"
-  juice: "#eef0b4"
+  shoulders: "square"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#e6e4b0"
   cap: "tall-cylinder"
-  cap_colour: "#0c0c0e"
+  cap_colour: "#0a0a0a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d6d6b4"
+  label_colour: "#d4d4b2"
+  cap_finish: "matte"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

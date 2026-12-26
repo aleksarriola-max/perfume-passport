@@ -84,12 +84,16 @@ review_notes:
 - 'Perfumers and launch year 2020 are stated on the same house page. Voce Viva Intensa and other flankers would be separate passports.'
 bottle:
   body: "faceted"
-  shoulders: "rounded"
-  glass: "#f4efe0"
-  juice: "#f0dc9c"
-  cap: "faceted"
-  cap_colour: "#c9a46c"
-  accent: "#e0245a"
+  shoulders: "square"
+  glass: "#f4ecd0"
+  opaque: false
+  juice: "#f0dc9a"
+  cap: "block"
+  cap_colour: "#d9bb7c"
+  accent: "#e0123f"
   label: "printed"
   label_size: "small"
+  label_colour: "#d0102f"
+  cap_finish: "metal"
+  collar: "ring"
   source: "val_vv"

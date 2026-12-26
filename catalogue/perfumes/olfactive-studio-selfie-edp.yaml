@@ -120,12 +120,15 @@ review_notes:
 - Base also lists 'Leathery Notes', a generic family term, not recorded.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#eef0ee"
-  juice: "#dde1de"
+  shoulders: "square"
+  glass: "#f2f2f2"
+  opaque: false
+  juice: "#c4cdd0"
   cap: "cylinder"
-  cap_colour: "#1a1a1a"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#f0d5cb"
+  cap_colour: "#151515"
+  label: "band"
+  label_size: "small"
+  label_colour: "#f2cdc0"
+  cap_finish: "gloss"
+  collar: "wide"
   source: "os"

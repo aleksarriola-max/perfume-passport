@@ -98,13 +98,16 @@ review_notes:
 - Concentration and notes come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified.
 - "The house calls the layers top, middle and base notes in its text."
 bottle:
-  body: "round"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f0e0e0"
-  juice: "#d01818"
+  glass: "#c4101a"
+  opaque: false
+  juice: "#c8141c"
   cap: "cylinder"
-  cap_colour: "#101010"
-  label: "printed"
+  cap_colour: "#0c0c0c"
+  accent: "#c9a227"
+  label: "band"
   label_size: "large"
-  label_colour: "#111111"
+  label_colour: "#101010"
+  cap_finish: "gloss"
   source: "cs_page"

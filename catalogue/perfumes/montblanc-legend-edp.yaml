@@ -78,11 +78,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "rounded"
-  glass: "#14141a"
-  opaque: true
+  glass: "#0d0d10"
+  opaque: false
+  juice: "#0d0d10"
   cap: "cylinder"
-  cap_colour: "#c0c3c8"
-  accent: "#c0c3c8"
-  label: "none"
-  label_size: "small"
+  cap_colour: "#1a1a1a"
+  accent: "#b9bcc0"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#c9a96a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "mb_page"

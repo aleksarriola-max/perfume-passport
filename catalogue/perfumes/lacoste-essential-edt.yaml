@@ -55,12 +55,15 @@ review_notes:
   - Launch year (2005) and perfumer (Laurent Bruyère) appear only uncited on Wikipedia, so not_verified.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f2f2f0"
-  juice: "#ecece4"
+  shoulders: "rounded"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#ecece6"
   cap: "cylinder"
-  cap_colour: "#b8babe"
+  cap_colour: "#bfc1c3"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f6f6f2"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  collar: "none"
   source: "lacoste_essential"

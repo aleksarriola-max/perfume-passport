@@ -100,13 +100,17 @@ review_notes:
 - The page names no creator, so the perfumer is not verified.
 - Launch year is not stated on the page and no press was searched, so it is not verified.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#cdb0d2"
-  juice: "#6a1a6e"
+  glass: "#d4c0d4"
+  opaque: false
+  juice: "#5a1a5a"
   cap: "cylinder"
   cap_colour: "#a9acb1"
   label: "plate"
   label_size: "large"
   label_colour: "#ffffff"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "h"
