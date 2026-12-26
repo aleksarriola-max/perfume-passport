@@ -102,13 +102,17 @@ review_notes:
   No bottle block drawn (not observed).
 bottle:
   body: "cylinder"
-  shoulders: "chamfered"
-  glass: "#d02880"
+  shoulders: "rounded"
+  glass: "#d91c86"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#d9b060"
-  accent: "#d4af37"
+  juice: "#d91c86"
+  cap: "flared"
+  cap_colour: "#d4af5a"
+  accent: "#d4af5a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d4af37"
+  label_colour: "#d1a850"
+  cap_finish: "metal"
+  collar: "wide"
+  label_shape: "round"
   source: "aw_page"

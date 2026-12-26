@@ -60,14 +60,18 @@ review_notes:
 - 'Draft: fewer than 4 specific named notes (generic descriptors such as fresh, woody,
   floral dropped).'
 bottle:
-  body: "sculpted"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#d9ac60"
-  opaque: true
+  glass: "#ece6e0"
+  opaque: false
+  juice: "#d9a07f"
   cap: "cylinder"
-  cap_colour: "#1c1c20"
-  accent: "#d9a070"
+  cap_colour: "#c99a63"
+  accent: "#c99a63"
   label: "plate"
-  label_size: "small"
-  label_colour: "#d9ac60"
+  label_size: "large"
+  label_colour: "#c8955a"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "round"
   source: "aw_page"

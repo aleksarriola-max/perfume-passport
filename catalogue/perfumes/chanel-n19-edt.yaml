@@ -85,11 +85,13 @@ review_notes:
 bottle:
   body: "tall"
   shoulders: "square"
-  glass: "#eef2ea"
-  juice: "#b8dc98"
-  cap: "flat"
-  cap_colour: "#d4d8da"
+  glass: "#eaf4dc"
+  opaque: false
+  juice: "#bfe08a"
+  cap: "block"
+  cap_colour: "#d8d8dc"
   label: "printed"
   label_size: "large"
-  label_colour: "#2a2a2a"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
   source: "h"

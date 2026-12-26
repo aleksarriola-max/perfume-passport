@@ -82,14 +82,19 @@ review_notes:
   own product page on alwataniah.com. Launch year and perfumer are not stated there.
   No bottle block drawn (not observed).
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#f2f0ec"
+  glass: "#f2f0ea"
   opaque: true
+  juice: "#f1e4b0"
   cap: "sculpted"
-  cap_colour: "#d4aa48"
-  accent: "#d4aa48"
+  cap_colour: "#d6b24e"
+  accent: "#d6b24e"
   label: "plate"
   label_size: "small"
-  label_colour: "#d4aa48"
+  label_colour: "#d6b868"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "aw_page"

@@ -92,13 +92,17 @@ review_notes:
   No bottle block drawn (not observed).
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#a8c8e8"
-  juice: "#1f7fc4"
+  shoulders: "square"
+  glass: "#1a7fd0"
+  opaque: false
+  juice: "#1676c8"
   cap: "faceted"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
+  cap_colour: "#d4b25a"
+  accent: "#d4b25a"
   label: "plate"
   label_size: "large"
-  label_colour: "#d4af37"
+  label_colour: "#cdb06a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "aw_page"

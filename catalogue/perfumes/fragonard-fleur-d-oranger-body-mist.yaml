@@ -82,14 +82,18 @@ review_notes:
 - Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 - The house labels it 'Body mist'; the concentration list has Body Mist.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef4f4"
-  juice: "#eef0dc"
+  glass: "#f4f6f7"
+  opaque: false
+  juice: "#f1f4f5"
   cap: "cylinder"
-  cap_colour: "#f2f4f4"
+  cap_colour: "#f5f5f2"
   accent: "#c9a24a"
   label: "printed"
   label_size: "large"
-  label_colour: "#8fb0d8"
+  label_colour: "#7fa6dc"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "fr_page"

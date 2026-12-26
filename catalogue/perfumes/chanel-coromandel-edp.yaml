@@ -109,12 +109,17 @@ review_notes:
 - 'Launch year 2007 (refresh 04): Now Smell This (2009 review and perfumer index) and Kafkaesque (2012) give 2007 for the original Eau de Toilette in Les Exclusifs. By rule 9 the year is the original''s.'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f2f0e8"
-  juice: "#d9bf5a"
+  shoulders: "square"
+  glass: "#eef1ee"
+  opaque: false
+  juice: "#dcc650"
   cap: "cylinder"
   cap_colour: "#141414"
+  accent: "#c9ccd0"
   label: "plate"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#ffffff"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "chanel_cor"

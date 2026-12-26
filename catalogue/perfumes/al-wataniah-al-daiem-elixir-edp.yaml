@@ -102,14 +102,17 @@ review_notes:
   No bottle block drawn (not observed).
 - Listed on alwataniah.com but shown as Sold out when the collection was read on 2026-12-23.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "rounded"
-  glass: "#d9a07a"
-  opaque: true
-  cap: "sculpted"
-  cap_colour: "#d8a080"
-  accent: "#c8906a"
+  glass: "#d9a089"
+  opaque: false
+  juice: "#e8dfa8"
+  cap: "dome"
+  cap_colour: "#d4977c"
+  accent: "#1c1c1e"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8dca0"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "aw_page"

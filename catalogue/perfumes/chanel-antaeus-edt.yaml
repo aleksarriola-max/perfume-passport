@@ -49,12 +49,15 @@ review_notes:
 - Notes from Chanel's GB page (composition text). "Wood and spices" are too generic to be notes. The US page's staff Q&A answers repeat the same text.
 - Perfumer from NST (2011) and Wikipedia (citing The Scotsman, 2006). Wikipedia's pyramid is uncited and not used.
 bottle:
-  body: "tall"
-  shoulders: "rounded"
-  glass: "#141414"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#0d0d0d"
   opaque: true
-  cap: "flat"
-  cap_colour: "#141414"
+  cap: "cylinder"
+  cap_colour: "#0d0d0d"
   label: "printed"
   label_size: "large"
+  label_colour: "#f2f2f2"
+  cap_finish: "gloss"
+  collar: "none"
   source: "chanel_antaeus_gb"

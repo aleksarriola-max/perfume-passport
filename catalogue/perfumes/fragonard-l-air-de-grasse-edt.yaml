@@ -76,13 +76,17 @@ review_notes:
 - The house presents this as a centenary creation but gives no launch year on the page.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f4f1e4"
-  juice: "#eef0dc"
+  shoulders: "rounded"
+  glass: "#f3f5f6"
+  opaque: false
+  juice: "#f4f6f6"
   cap: "cylinder"
-  cap_colour: "#d4b04a"
-  accent: "#d4b04a"
+  cap_colour: "#d2ad45"
+  accent: "#d8305a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f1dfa0"
+  label_colour: "#f2e9a6"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "fr_page"

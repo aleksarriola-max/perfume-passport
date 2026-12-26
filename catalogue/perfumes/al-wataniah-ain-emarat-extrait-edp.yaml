@@ -100,14 +100,18 @@ review_notes:
 - The product is named Extrait but its page Type field says Eau de Parfum; the page
   field is used.
 bottle:
-  body: "tall"
-  shoulders: "rounded"
-  glass: "#a8cce0"
-  juice: "#3a7ca8"
-  cap: "block"
-  cap_colour: "#3a86b8"
-  accent: "#9a9ea6"
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#6fa3c4"
+  opaque: false
+  juice: "#5a96bf"
+  cap: "flared"
+  cap_colour: "#3b8ccc"
+  accent: "#8a8d92"
   label: "printed"
   label_size: "small"
-  label_colour: "#f0f4f8"
+  label_colour: "#f2f6f8"
+  cap_finish: "gloss"
+  collar: "wide"
+  texture: "fluted"
   source: "aw_page"

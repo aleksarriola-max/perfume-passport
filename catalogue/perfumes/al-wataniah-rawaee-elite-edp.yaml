@@ -86,13 +86,16 @@ review_notes:
   No bottle block drawn (not observed).
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#c8c0e8"
-  juice: "#2a1f8a"
+  shoulders: "square"
+  glass: "#2a1a8a"
+  opaque: false
+  juice: "#2a1c8f"
   cap: "faceted"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
+  cap_colour: "#e0c867"
+  accent: "#d2b04a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f0d9a0"
+  label_size: "small"
+  label_colour: "#f3e3b0"
+  cap_finish: "gloss"
+  collar: "wide"
   source: "aw_page"

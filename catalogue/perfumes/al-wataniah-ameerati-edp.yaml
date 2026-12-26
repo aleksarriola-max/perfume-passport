@@ -60,12 +60,15 @@ review_notes:
 bottle:
   body: "oval"
   shoulders: "rounded"
-  glass: "#ecd8a0"
-  opaque: true
+  glass: "#f2e2b4"
+  opaque: false
+  juice: "#efd9a0"
   cap: "sculpted"
-  cap_colour: "#e0c47c"
-  accent: "#c9a24a"
+  cap_colour: "#e5d093"
+  accent: "#e5d093"
   label: "printed"
   label_size: "large"
-  label_colour: "#c8903a"
+  label_colour: "#b8402a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "aw_page"

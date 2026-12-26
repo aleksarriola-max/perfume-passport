@@ -60,14 +60,18 @@ review_notes:
 - The house's product page gives only a short text naming green tea and jasmine and no labelled pyramid, so fewer than 4 notes can be verified; shipped as a draft. Launch year and perfumer are not stated on the page.
 - The house labels it 'Body mist'; the concentration list has Body Mist.
 bottle:
-  body: "round"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#eef4f4"
-  juice: "#eef0dc"
+  glass: "#f4f6f7"
+  opaque: false
+  juice: "#f1f4f5"
   cap: "cylinder"
-  cap_colour: "#f2f4f4"
+  cap_colour: "#f5f5f2"
   accent: "#c9a24a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f0e6d8"
+  label_colour: "#d9e3f0"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "fr_page"

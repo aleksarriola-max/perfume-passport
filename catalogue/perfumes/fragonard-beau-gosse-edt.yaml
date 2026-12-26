@@ -81,12 +81,16 @@ review_notes:
 - The house description also names cloves, which are not in the labelled pyramid; excluded (D-011).
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#b9bdc2"
+  shoulders: "rounded"
+  glass: "#b9bcbf"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#a9adb3"
+  cap_colour: "#b4b7ba"
+  accent: "#2b9aa8"
   label: "plate"
-  label_size: "small"
-  label_colour: "#2a8fa0"
+  label_size: "large"
+  label_colour: "#2b9aa8"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "fr_page"

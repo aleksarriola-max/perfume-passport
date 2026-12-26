@@ -69,13 +69,17 @@ review_notes:
   to bag button then, so please confirm it is still on sale.
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#f4ead8"
-  juice: "#f0c878"
+  shoulders: "square"
+  glass: "#f7ebd8"
+  opaque: false
+  juice: "#f3d6a6"
   cap: "block"
-  cap_colour: "#e6cfa0"
-  accent: "#d8b878"
+  cap_colour: "#e6cfa5"
+  accent: "#d8b98a"
   label: "plate"
   label_size: "small"
-  label_colour: "#f2e4c4"
+  label_colour: "#d9c08e"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

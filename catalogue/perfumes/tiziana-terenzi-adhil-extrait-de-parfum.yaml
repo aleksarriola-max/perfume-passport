@@ -94,14 +94,19 @@ review_notes:
 - Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
 - 'House-named terms not stored as notes (abstract, generic or not materials in the vocabulary): Green Notes; Breeze.'
 bottle:
-  body: "sculpted"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f0ead8"
-  juice: "#d8b868"
-  cap: "sculpted"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
+  glass: "#f2efe6"
+  opaque: false
+  juice: "#d9ad4f"
+  cap: "sphere"
+  cap_colour: "#d9aa30"
+  accent: "#f2efe8"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f4f0e6"
+  label_size: "large"
+  label_colour: "#d6ae45"
+  glass_bottom: "#f4f2ee"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
   source: "tt_page"

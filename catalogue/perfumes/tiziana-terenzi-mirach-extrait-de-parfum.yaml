@@ -112,12 +112,16 @@ review_notes:
 - 'House-named terms not stored as notes (abstract, generic or not materials in the vocabulary): Warm Sand.'
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
+  shoulders: "square"
   glass: "#d9b45a"
   opaque: true
-  cap: "tall-cylinder"
+  cap: "cylinder"
   cap_colour: "#d9b45a"
+  accent: "#c9a24a"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f4ecd8"
+  label_size: "large"
+  label_colour: "#ecebe6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "tt_page"

@@ -92,13 +92,16 @@ review_notes:
 - Listed on alwataniah.com but shown as Sold out when the collection was read on 2026-12-23.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#6cc4a0"
+  shoulders: "square"
+  glass: "#62c49a"
   opaque: true
+  juice: "#62c49a"
   cap: "sculpted"
-  cap_colour: "#d4c070"
-  accent: "#d4c070"
+  cap_colour: "#d6c07a"
+  accent: "#d6c07a"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8d890"
+  label_colour: "#d9b860"
+  cap_finish: "metal"
+  collar: "ring"
   source: "aw_page"

@@ -80,12 +80,16 @@ review_notes:
 - Concentration and notes come from the house's own product page on fragonard.com (US site, en-us). The page labels top, heart and base notes, so layers are published. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#b9bdc2"
+  shoulders: "rounded"
+  glass: "#b9bcbf"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#a9adb3"
+  cap_colour: "#b4b7ba"
+  accent: "#2f8a3a"
   label: "plate"
-  label_size: "small"
-  label_colour: "#2f7a35"
+  label_size: "large"
+  label_colour: "#2f8a3a"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "fr_page"

@@ -137,14 +137,19 @@ review_notes:
   so layers are published. House collection: Assoluto. House fragrance family label: Oriental. Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.'
 - Vendor line on the shop page is Tiziana Terenzi. Product page is the US storefront; the same product pages are linked from the official site.
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#efe2b8"
-  juice: "#d9b860"
+  glass: "#f2efe6"
+  opaque: false
+  juice: "#d9ad4f"
   cap: "sphere"
-  cap_colour: "#d8b040"
-  accent: "#d8b040"
+  cap_colour: "#d9aa30"
+  accent: "#f2efe8"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f4f0e4"
+  label_size: "large"
+  label_colour: "#d6ae45"
+  glass_bottom: "#f4f2ee"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
   source: "tt_page"

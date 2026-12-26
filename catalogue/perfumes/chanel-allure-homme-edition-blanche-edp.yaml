@@ -91,13 +91,18 @@ review_notes:
 - NST's 2008 list (bergamot, cedar, tonka bean, white musk, ginger, amber, white and pink pepper) describes the earlier concentration
   and is a single source, so it is left out.
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
-  glass: "#d8ccb4"
+  body: "square"
+  shoulders: "square"
+  glass: "#cfc5aa"
   opaque: true
+  juice: "#cfc5aa"
   cap: "cylinder"
-  cap_colour: "#f4f2ee"
-  accent: "#bfc1c3"
+  cap_colour: "#f4f4f2"
+  accent: "#c7c9cd"
   label: "printed"
   label_size: "large"
+  label_colour: "#f5f2e8"
+  glass_bottom: "#e2dac4"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "chanel_aheb_edp"

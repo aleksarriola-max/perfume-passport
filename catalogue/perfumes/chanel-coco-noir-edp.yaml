@@ -104,14 +104,18 @@ review_notes:
 - 'Independent check, 2026-12-13: FashionNetwork (dated 2012, announcing an autumn launch) credits Polge with Christopher
   Sheldrake, so the perfumer is disputed.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#121212"
+  glass: "#1a1a1a"
   opaque: true
+  juice: "#1a1a1a"
   cap: "faceted"
   cap_colour: "#141414"
-  accent: "#c9a24a"
+  accent: "#c9a45a"
   label: "plate"
   label_size: "small"
-  label_colour: "#141414"
+  label_colour: "#111111"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "chanel_cn_edp"

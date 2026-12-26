@@ -103,14 +103,17 @@ review_notes:
 - Chanel's product page was read through a stored copy of the page (Sep-Oct 2026 retrieval); it showed a price and an Add
   to bag button then, so please confirm it is still on sale.
 bottle:
-  body: "square"
-  shoulders: "rounded"
-  glass: "#f6efe2"
-  juice: "#f0d8a8"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2f0e8"
+  opaque: false
+  juice: "#f0d28f"
   cap: "cylinder"
-  cap_colour: "#c8b898"
-  accent: "#c0c4c8"
+  cap_colour: "#b09a80"
+  accent: "#c9ccd0"
   label: "printed"
   label_size: "large"
-  label_colour: "#b8441e"
+  label_colour: "#b5542e"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

@@ -88,12 +88,16 @@ review_notes:
 - Generic items in the house pyramid (woods, spices, white flowers, marine note, wood) are dropped as they are not materials.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#b9bdc2"
+  shoulders: "rounded"
+  glass: "#b9bcbf"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#a9adb3"
+  cap_colour: "#b4b7ba"
+  accent: "#4b3f9a"
   label: "plate"
-  label_size: "small"
-  label_colour: "#4b3f8f"
+  label_size: "large"
+  label_colour: "#4b3f9a"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
   source: "fr_page"

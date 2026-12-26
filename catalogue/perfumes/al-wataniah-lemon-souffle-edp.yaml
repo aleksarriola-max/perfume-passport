@@ -74,12 +74,14 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "square"
-  glass: "#f2d21b"
+  glass: "#f0d238"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#f4ead2"
-  accent: "#2e6b34"
+  cap_colour: "#f1e3c3"
   label: "printed"
   label_size: "large"
   label_colour: "#2a2a2a"
+  glass_bottom: "#3f7a2e"
+  cap_finish: "gloss"
+  collar: "none"
   source: "aw_page"

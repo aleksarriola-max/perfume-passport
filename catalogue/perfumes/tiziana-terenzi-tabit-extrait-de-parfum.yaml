@@ -79,12 +79,16 @@ review_notes:
 - 'House-named terms not stored as notes (abstract, generic or not materials in the vocabulary): Green Notes; Warm Sand; Floral Notes; Candy; Woody Notes.'
 bottle:
   body: "cylinder"
-  shoulders: "rounded"
-  glass: "#d9b860"
+  shoulders: "square"
+  glass: "#d9b45a"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#dcc48e"
+  cap_colour: "#d9b45a"
+  accent: "#c9a24a"
   label: "plate"
-  label_size: "small"
-  label_colour: "#f4f0e4"
+  label_size: "large"
+  label_colour: "#ecebe6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "tt_page"

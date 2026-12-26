@@ -98,13 +98,16 @@ review_notes:
   No bottle block drawn (not observed).
 bottle:
   body: "tall"
-  shoulders: "square"
-  glass: "#e8c4b0"
-  opaque: true
-  cap: "sculpted"
-  cap_colour: "#eba070"
-  accent: "#d89a70"
+  shoulders: "chamfered"
+  glass: "#e5b496"
+  opaque: false
+  juice: "#c85a1c"
+  cap: "flared"
+  cap_colour: "#eab08e"
+  accent: "#c0603a"
   label: "printed"
   label_size: "small"
-  label_colour: "#f8f0e8"
+  label_colour: "#f5e6d8"
+  cap_finish: "gloss"
+  collar: "none"
   source: "aw_page"
