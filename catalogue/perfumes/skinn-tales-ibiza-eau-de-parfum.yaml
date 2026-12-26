@@ -90,14 +90,19 @@ review_notes:
 - Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
   they are not_verified.
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
+  body: "tall"
+  shoulders: "square"
   glass: "#f08a98"
-  opaque: true
+  opaque: false
+  juice: "#f08a98"
   cap: "block"
-  cap_colour: "#f0707e"
-  accent: "#f4a0a8"
+  cap_colour: "#f4707f"
+  accent: "#f4707f"
   label: "printed"
   label_size: "large"
   label_colour: "#ffffff"
+  juice_bottom: "#f9c9cc"
+  glass_bottom: "#f9c9cc"
+  cap_finish: "matte"
+  collar: "ring"
   source: "skinn_tales_ibiza"

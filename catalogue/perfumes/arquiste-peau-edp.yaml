@@ -100,8 +100,10 @@ bottle:
   glass: "#141414"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1a1a1a"
+  cap_colour: "#141414"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8d8e0"
+  label_colour: "#f2f2f2"
+  cap_finish: "matte"
+  collar: "ring"
   source: "arq_peau"

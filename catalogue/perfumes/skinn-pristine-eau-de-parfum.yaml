@@ -96,14 +96,17 @@ review_notes:
   they are not_verified.
 - The house also lists green accords in the top layer; not stored (not a named material in the vocabulary).
 bottle:
-  body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#dfe8e0"
+  body: "round"
+  shoulders: "rounded"
+  glass: "#dfe8e2"
   opaque: true
   cap: "faceted"
-  cap_colour: "#e8ecf0"
-  accent: "#b8bcc4"
+  cap_colour: "#e6edf0"
+  accent: "#b8bcc2"
   label: "printed"
-  label_size: "small"
+  label_size: "large"
   label_colour: "#ffffff"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "skinn_pristine"

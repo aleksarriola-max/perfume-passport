@@ -105,14 +105,19 @@ review_notes:
 - Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
   they are not_verified.
 bottle:
-  body: "sculpted"
-  shoulders: "chamfered"
-  glass: "#f0e4ec"
-  juice: "#8a2a5e"
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f4eef2"
+  opaque: false
+  juice: "#a81f6e"
   cap: "faceted"
-  cap_colour: "#e8ecf0"
-  accent: "#b8bcc4"
+  cap_colour: "#e8edf1"
+  accent: "#b8bcc2"
   label: "printed"
-  label_size: "small"
-  label_colour: "#ffffff"
+  label_size: "large"
+  label_colour: "#f1d4e4"
+  juice_bottom: "#f3d7e6"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "skinn_celeste"

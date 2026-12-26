@@ -89,14 +89,19 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#e9e1d6"
+  glass: "#ece4da"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#c1451e"
+  cap_colour: "#c85a2c"
+  accent: "#c85a2c"
   label: "none"
-  source: lubin_page
+  label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "glass"
+  collar: "none"
+  source: "lubin_page"
 image:
   status: placeholder
 sources:

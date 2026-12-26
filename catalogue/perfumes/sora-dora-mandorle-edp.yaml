@@ -94,14 +94,19 @@ review_notes:
 - '"Sparkling Woods" is generic and is excluded. The EDP page lists "Deer" in the heart where the Extrait page lists "Suede"; it reads as a translation slip, so it is excluded rather than guessed.'
 - 'No bottle block: the 100 ml Eau de Parfum photo was not checked for this scent, so the bottle is not drawn.'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#dce6ee"
-  juice: "#2c4552"
+  glass: "#a3b6c4"
+  opaque: false
+  juice: "#869c90"
   cap: "block"
-  cap_colour: "#10141f"
-  accent: "#1a1e28"
+  cap_colour: "#14121c"
+  accent: "#3a4a5e"
   label: "printed"
   label_size: "small"
-  label_colour: "#a070a0"
+  label_colour: "#4a5a6a"
+  juice_bottom: "#2b3a38"
+  glass_bottom: "#2d4258"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "sd_page"

@@ -75,14 +75,18 @@ review_notes:
   its description (jasmine sambac in the heart), so no layers are used.'
 - Launch year is not on the house page.
 bottle:
-  body: "tall"
+  body: "faceted"
   shoulders: "chamfered"
-  glass: "#8a4fb0"
-  juice: "#8a2fa8"
-  cap: "faceted"
-  cap_colour: "#5a2a8a"
-  accent: "#d9b96a"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#f4e8f4"
+  glass: "#6a2a9a"
+  opaque: false
+  juice: "#7a2fb0"
+  cap: "sculpted"
+  cap_colour: "#d9b26a"
+  accent: "#d9b26a"
+  label: "none"
+  label_size: "small"
+  label_colour: "#d9b26a"
+  juice_bottom: "#e0742a"
+  cap_finish: "metal"
+  collar: "none"
   source: "mugler_page"

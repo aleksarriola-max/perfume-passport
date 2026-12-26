@@ -84,13 +84,17 @@ review_notes:
   patchouli, vanilla) disagree, so every house-named note is listed once.'
 - 'Concentration: page text says eau de parfum; one image alt text says Eau de Toilette. Eau de Parfum used.'
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#1c1c1f"
+  glass: "#1c1c1e"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#1c1c1f"
-  accent: "#b9bcc2"
+  cap: "block"
+  cap_colour: "#1c1c1e"
+  accent: "#b8b8c0"
   label: "none"
   label_size: "small"
+  label_colour: "#1c1c1e"
+  cap_finish: "matte"
+  collar: "none"
+  texture: "smooth"
   source: "mugler_page"

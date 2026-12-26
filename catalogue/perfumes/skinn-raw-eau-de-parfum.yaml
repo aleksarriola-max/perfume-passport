@@ -89,14 +89,17 @@ review_notes:
   they are not_verified.
 - The heart layer also lists "Carnation Geranium" (not clearly one or two notes); not stored.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#f0f0ee"
+  glass: "#eeeeea"
   opaque: true
+  juice: "#eeeeea"
   cap: "cylinder"
-  cap_colour: "#1a1a1c"
-  accent: "#b8bcc4"
+  cap_colour: "#161616"
+  accent: "#b8bcc0"
   label: "printed"
   label_size: "small"
-  label_colour: "#ffffff"
+  label_colour: "#f4f4f4"
+  cap_finish: "matte"
+  collar: "wide"
   source: "skinn_raw"

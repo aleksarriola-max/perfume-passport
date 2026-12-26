@@ -107,15 +107,19 @@ sillage:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#eceff1"
+  glass: "#f1f1ee"
   opaque: false
-  juice: "#efeccb"
+  juice: "#eee8d6"
   cap: "block"
-  cap_colour: "#1a1a1a"
+  cap_colour: "#111111"
+  accent: "#d8c08a"
   label: "plate"
   label_size: "large"
-  label_colour: "#7f9fb5"
-  source: lubin_page
+  label_colour: "#6fa3c4"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  source: "lubin_page"
 image:
   status: placeholder
 sources:

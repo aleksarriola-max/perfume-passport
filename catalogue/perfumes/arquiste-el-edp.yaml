@@ -111,12 +111,14 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#15110f"
+  glass: "#0d0d0d"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#c9a08c"
-  accent: "#c9a08c"
+  cap_colour: "#c9a089"
+  accent: "#c9a089"
   label: "printed"
   label_size: "small"
-  label_colour: "#f4f0ea"
+  label_colour: "#f5f2ea"
+  cap_finish: "metal"
+  collar: "ring"
   source: "arq_el"

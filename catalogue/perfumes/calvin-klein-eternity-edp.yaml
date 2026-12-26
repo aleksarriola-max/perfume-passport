@@ -118,13 +118,18 @@ review_notes:
   - This is the women's Eternity. The house's current note list (Top/Mid/End) differs from the older lists on Perfume Intelligence and Osmoz; the current house page is used.
   - "Refresh 2026-12-13: source moved to the current US product page (style LX000100-000). It still labels top (freesia, mandarin, sage), mid (muguet, white lily, marigold, narcissus) and end notes (patchouli, sandalwood, amber), all as recorded. No claim changed."
 bottle:
-  body: tall
-  shoulders: rounded
-  glass: "#f3f3ec"
-  juice: "#ece8cc"
-  cap: sculpted
-  cap_colour: "#dfe1e2"
-  accent: "#b9bdc1"
-  label: printed
-  label_size: large
-  source: ck_us_eternity
+  body: "tall"
+  shoulders: "square"
+  glass: "#f2f4ee"
+  opaque: false
+  juice: "#efeccc"
+  cap: "flat"
+  cap_colour: "#e6ecef"
+  accent: "#c0c4c8"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#3a3a3a"
+  cap_finish: "glass"
+  collar: "wide"
+  texture: "smooth"
+  source: "ck_us_eternity"

@@ -93,12 +93,16 @@ review_notes:
 - 'The page writes the concentration only as the abbreviation EdP (Eau de Parfum); the house''s own Eau de Parfum filter page lists this perfume, so the concentration is Eau de Parfum (same reading as batch 210).'
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#eef0f2"
-  juice: "#f2f2ee"
+  shoulders: "square"
+  glass: "#eef2f3"
+  opaque: false
+  juice: "#f4f4f2"
   cap: "cylinder"
-  cap_colour: "#1c1c1c"
-  label: "printed"
+  cap_colour: "#141414"
+  label: "plate"
   label_size: "large"
-  label_colour: "#f8f8f6"
+  label_colour: "#ffffff"
+  glass_bottom: "#dfe6e8"
+  cap_finish: "matte"
+  label_shape: "rect"
   source: "ft_page"

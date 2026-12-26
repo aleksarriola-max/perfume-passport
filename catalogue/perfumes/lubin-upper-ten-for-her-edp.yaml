@@ -89,14 +89,18 @@ sillage:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#f4f4f2"
+  glass: "#f3f5f2"
   opaque: false
-  juice: "#f0d98a"
+  juice: "#e6e4a0"
   cap: "flat"
-  cap_colour: "#1a1a1a"
-  accent: "#c9a85c"
+  cap_colour: "#0a0a0a"
+  accent: "#c8a860"
   label: "none"
-  source: lubin_page
+  label_size: "small"
+  label_colour: "#ffffff"
+  cap_finish: "gloss"
+  collar: "none"
+  source: "lubin_page"
 image:
   status: placeholder
 sources:

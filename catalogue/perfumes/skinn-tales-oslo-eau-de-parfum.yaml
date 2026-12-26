@@ -83,12 +83,17 @@ review_notes:
 bottle:
   body: "tall"
   shoulders: "square"
-  glass: "#5a7fb8"
-  opaque: true
+  glass: "#4a6fb0"
+  opaque: false
+  juice: "#4a6fb0"
   cap: "block"
-  cap_colour: "#2f3f8f"
-  accent: "#f0e050"
+  cap_colour: "#3a50a8"
+  accent: "#e8d84a"
   label: "printed"
   label_size: "large"
-  label_colour: "#ffffff"
+  label_colour: "#2a3a98"
+  juice_bottom: "#b9c8e0"
+  glass_bottom: "#b9c8e0"
+  cap_finish: "matte"
+  collar: "ring"
   source: "skinn_tales_oslo"

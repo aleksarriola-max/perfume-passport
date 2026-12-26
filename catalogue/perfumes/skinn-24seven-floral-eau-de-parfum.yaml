@@ -78,13 +78,16 @@ review_notes:
   they are not_verified.
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#4a1a3a"
-  opaque: true
-  cap: "block"
-  cap_colour: "#4a1a3a"
-  accent: "#a89878"
+  shoulders: "square"
+  glass: "#4a1a38"
+  opaque: false
+  juice: "#4a1a38"
+  cap: "cylinder"
+  cap_colour: "#4a1a38"
+  accent: "#c8a860"
   label: "printed"
   label_size: "large"
-  label_colour: "#d4b88a"
+  label_colour: "#d8c090"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "skinn_24seven_floral"

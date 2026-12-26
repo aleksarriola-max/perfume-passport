@@ -107,12 +107,18 @@ review_notes:
 - 'Listed by the house but not stored as notes (not a single material, or the same note twice in one layer): resin.'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#eef0f2"
-  juice: "#e89818"
+  shoulders: "square"
+  glass: "#eef2f5"
+  opaque: false
+  juice: "#e8a020"
   cap: "sculpted"
-  cap_colour: "#d8907a"
+  cap_colour: "#d9967a"
+  accent: "#d9967a"
   label: "plate"
   label_size: "small"
-  label_colour: "#c8a050"
+  label_colour: "#b89a4a"
+  glass_bottom: "#e4eaee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "arch"
   source: "pd_swedish_leather_limited_edition"

@@ -128,12 +128,18 @@ review_notes:
 - Concentration and the top, middle and base notes come from the house's own product page, which labels the three layers. Launch year and perfumer are not stated.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#eef0f2"
-  juice: "#d8a828"
+  shoulders: "square"
+  glass: "#eef2f5"
+  opaque: false
+  juice: "#d9a424"
   cap: "sculpted"
-  cap_colour: "#e8b4a0"
+  cap_colour: "#dba48c"
+  accent: "#dba48c"
   label: "plate"
   label_size: "small"
-  label_colour: "#701c34"
+  label_colour: "#6a1f2c"
+  glass_bottom: "#e4eaee"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "arch"
   source: "pd_oud_republic"

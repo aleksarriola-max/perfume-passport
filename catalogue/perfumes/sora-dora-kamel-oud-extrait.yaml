@@ -109,16 +109,21 @@ sillage:
 image:
   status: placeholder
 bottle:
-  body: rectangle
-  shoulders: square
-  glass: '#7f93a6'
-  juice: '#8c7c3e'
-  cap: block
-  cap_colour: '#15172b'
-  label: printed
-  label_size: small
-  label_colour: '#d8a030'
-  source: sd_page
+  body: "square"
+  shoulders: "square"
+  glass: "#dbe6ee"
+  opaque: false
+  juice: "#8a7a2a"
+  cap: "block"
+  cap_colour: "#151826"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#c8962a"
+  juice_bottom: "#2a2410"
+  glass_bottom: "#5a7890"
+  cap_finish: "stone"
+  collar: "none"
+  source: "sd_page"
 sources:
   sd_page:
     kind: official

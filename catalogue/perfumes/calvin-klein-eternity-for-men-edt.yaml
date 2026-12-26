@@ -86,12 +86,18 @@ review_notes:
 - 'Launch year and perfumer not verified: the Now Smell This perfumer index lists "Calvin Klein Eternity for men (1989)" under Carlos Benaim, but no second qualifying source was found within the lookup budget. Wikipedia''s Eternity article gives neither. The house pages name neither.'
 - 'Not the same perfume as calvin-klein-eternity-edp (Eternity for women), so other_versions is empty.'
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f2f4ea"
-  juice: "#e4e8a8"
-  cap: "cylinder"
-  cap_colour: "#c4c6c8"
+  body: "square"
+  shoulders: "rounded"
+  glass: "#f2f5f0"
+  opaque: false
+  juice: "#dfe58a"
+  cap: "flat"
+  cap_colour: "#c8ccd0"
+  accent: "#c0c4c8"
   label: "printed"
   label_size: "large"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  collar: "wide"
+  texture: "smooth"
   source: "ck_efm"

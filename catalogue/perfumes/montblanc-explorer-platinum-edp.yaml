@@ -63,13 +63,17 @@ review_notes:
 - Listing shows it 'Sold Out Online'; the product page is still up (D-019 check for reviewer).
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#c8cacf"
-  opaque: true
-  cap: "cylinder"
-  cap_colour: "#c0c3c8"
-  accent: "#a8abb0"
-  label: "printed"
-  label_size: "small"
-  label_colour: "#e8e8ea"
+  shoulders: "rounded"
+  glass: "#eef0f2"
+  opaque: false
+  juice: "#e6e8a8"
+  cap: "faceted"
+  cap_colour: "#b9bcc2"
+  accent: "#b9bcc2"
+  label: "band"
+  label_size: "large"
+  label_colour: "#b5b8c2"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "dotted"
   source: "mb_page"

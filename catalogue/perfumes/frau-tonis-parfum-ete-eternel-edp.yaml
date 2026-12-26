@@ -89,13 +89,17 @@ review_notes:
 - The page writes the concentration only as the abbreviation EdP (Eau de Parfum); the house's own Eau de Parfum filter page lists this perfume, so the concentration is Eau de Parfum.
 - "Generic entries the house lists are excluded: sunny accord."
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "square"
-  glass: "#f0f2f2"
-  juice: "#e6e8e8"
+  glass: "#eef2f3"
+  opaque: false
+  juice: "#f4f4f2"
   cap: "cylinder"
-  cap_colour: "#1a1a1c"
+  cap_colour: "#141414"
   label: "plate"
   label_size: "large"
-  label_colour: "#fafafa"
+  label_colour: "#ffffff"
+  glass_bottom: "#dfe6e8"
+  cap_finish: "matte"
+  label_shape: "rect"
   source: "ft_ete_eternel"

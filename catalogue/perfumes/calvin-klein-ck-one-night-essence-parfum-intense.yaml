@@ -91,11 +91,15 @@ review_notes:
 bottle:
   body: "flask"
   shoulders: "rounded"
-  glass: "#1f2740"
+  glass: "#2a3350"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1c1c22"
-  accent: "#2a2a30"
+  cap_colour: "#16181e"
+  accent: "#16181e"
   label: "printed"
   label_size: "large"
+  label_colour: "#b0b4bc"
+  cap_finish: "matte"
+  collar: "none"
+  texture: "smooth"
   source: "ch_page"

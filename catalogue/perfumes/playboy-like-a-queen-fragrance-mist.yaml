@@ -71,14 +71,17 @@ review_notes:
   uses Fragrance Mist.
 - Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
-  body: "tall"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#d9a22c"
-  opaque: true
+  glass: "#eef0f3"
+  opaque: false
+  juice: "#e0a82a"
   cap: "cylinder"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#e9ecf0"
+  accent: "#d4a84a"
   label: "printed"
   label_size: "large"
-  label_colour: "#f4f0ea"
+  label_colour: "#e0a82a"
+  cap_finish: "glass"
+  collar: "ring"
   source: "pb_page"

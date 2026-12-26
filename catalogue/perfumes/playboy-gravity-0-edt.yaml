@@ -64,11 +64,14 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "square"
-  glass: "#dff3e8"
-  juice: "#9fe0bc"
+  glass: "#eef2f5"
+  opaque: false
+  juice: "#a8e0c0"
   cap: "cylinder"
-  cap_colour: "#111111"
+  cap_colour: "#161616"
   label: "band"
   label_size: "large"
-  label_colour: "#1f8a54"
+  label_colour: "#1f9a5a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "pb_page"

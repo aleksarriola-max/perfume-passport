@@ -127,10 +127,15 @@ review_notes:
 bottle:
   body: "flask"
   shoulders: "rounded"
-  glass: "#e4e9df"
+  glass: "#e8ebe3"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#b5b7b8"
+  cap_colour: "#b9bcc0"
+  accent: "#b9bcc0"
   label: "printed"
   label_size: "large"
+  label_colour: "#5a5a5a"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "ck_us_one"

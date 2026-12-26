@@ -81,14 +81,19 @@ review_notes:
 - Concentration (Eau de Parfum) and notes come from the house's own product page (the three layers are labelled Top, Middle and Base on the page). Launch year and perfumer are not stated on the page, so
   they are not_verified.
 bottle:
-  body: "rectangle"
-  shoulders: "rounded"
-  glass: "#b07ac8"
-  opaque: true
+  body: "tall"
+  shoulders: "square"
+  glass: "#9a4fc0"
+  opaque: false
+  juice: "#9a4fc0"
   cap: "block"
-  cap_colour: "#8a5cc0"
-  accent: "#f08a7a"
+  cap_colour: "#7a40b0"
+  accent: "#f06a6a"
   label: "printed"
   label_size: "large"
-  label_colour: "#ffffff"
+  label_colour: "#f4e8f8"
+  juice_bottom: "#f0b8d0"
+  glass_bottom: "#f0b8d0"
+  cap_finish: "matte"
+  collar: "ring"
   source: "skinn_tales_malaga"

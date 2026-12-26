@@ -109,14 +109,18 @@ review_notes:
 - '"White flowers" and "Bois fusants" are generic and are excluded.'
 - 'No bottle block: the 100 ml Eau de Parfum photo was not checked for this scent, so the bottle is not drawn.'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#dce6ee"
-  juice: "#2c4552"
+  glass: "#dfe8ee"
+  opaque: false
+  juice: "#b9cbb9"
   cap: "block"
-  cap_colour: "#10141f"
-  accent: "#1a1e28"
+  cap_colour: "#1e2030"
   label: "printed"
   label_size: "small"
-  label_colour: "#2a6ab0"
+  label_colour: "#2a6aa8"
+  juice_bottom: "#2f4a58"
+  glass_bottom: "#4a6070"
+  cap_finish: "stone"
+  collar: "none"
   source: "sd_page"
