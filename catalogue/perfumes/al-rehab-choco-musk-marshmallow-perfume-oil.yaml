@@ -59,13 +59,16 @@ review_notes:
 - 'Draft: fewer than 4 verified notes.'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#f2efe8"
-  juice: "#ecdca0"
+  shoulders: "rounded"
+  glass: "#f2f4f5"
+  opaque: false
+  juice: "#f1e4b4"
   cap: "cylinder"
-  cap_colour: "#b9bcc0"
-  accent: "#8d9094"
-  label: "printed"
+  cap_colour: "#c4c7cb"
+  accent: "#5a3a3a"
+  label: "band"
   label_size: "large"
-  label_colour: "#d9b8b8"
+  label_colour: "#e8d6d6"
+  cap_finish: "metal"
+  collar: "ring"
   source: "rehab_page"

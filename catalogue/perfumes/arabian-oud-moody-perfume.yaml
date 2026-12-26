@@ -93,13 +93,18 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - 'Generic or non-material wording not kept as notes: citruses, fruity notes, oriental notes, spicy notes.'
 bottle:
-  body: "square"
+  body: "tall"
   shoulders: "square"
-  glass: "#eef0f4"
+  glass: "#f0f0f2"
+  opaque: false
   juice: "#e8dca0"
   cap: "block"
-  cap_colour: "#d8dce6"
-  accent: "#b9bcc4"
-  label: "none"
+  cap_colour: "#b4b6ba"
+  label: "plate"
   label_size: "small"
+  label_colour: "#e8dca0"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "oval"
+  texture: "dotted"
   source: "ao_page"

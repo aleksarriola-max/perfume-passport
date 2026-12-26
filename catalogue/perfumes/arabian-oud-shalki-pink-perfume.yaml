@@ -70,11 +70,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f4c8dc"
-  opaque: true
+  glass: "#f4c4d6"
+  opaque: false
+  juice: "#f4c4d6"
   cap: "cylinder"
   cap_colour: "#1a1a1a"
+  accent: "#e0405a"
   label: "plate"
   label_size: "small"
-  label_colour: "#ffffff"
+  label_colour: "#d9d9d9"
+  cap_finish: "gloss"
+  label_shape: "rect"
   source: "ao_page"

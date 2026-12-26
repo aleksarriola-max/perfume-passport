@@ -90,13 +90,16 @@ review_notes:
 - Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#f0e8cc"
+  shoulders: "rounded"
+  glass: "#f2f4f5"
+  opaque: false
+  juice: "#f1e4b4"
   cap: "cylinder"
-  cap_colour: "#b4b8be"
-  accent: "#b4b8be"
-  label: "printed"
+  cap_colour: "#c4c7cb"
+  accent: "#d6247f"
+  label: "band"
   label_size: "large"
-  label_colour: "#f0a0b8"
+  label_colour: "#f08cb8"
+  cap_finish: "metal"
+  collar: "ring"
   source: "rehab_page"

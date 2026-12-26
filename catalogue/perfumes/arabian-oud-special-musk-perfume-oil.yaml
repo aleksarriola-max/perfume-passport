@@ -79,12 +79,16 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 bottle:
   body: "square"
-  shoulders: "chamfered"
-  glass: "#eef0f2"
-  juice: "#f0ece0"
-  cap: "faceted"
-  cap_colour: "#7a2020"
+  shoulders: "square"
+  glass: "#f3f4f4"
+  opaque: false
+  juice: "#f2f1ec"
+  cap: "block"
+  cap_colour: "#7a2a22"
   label: "plate"
-  label_size: "small"
-  label_colour: "#8a2a2a"
+  label_size: "large"
+  label_colour: "#8a3028"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "ao_page"

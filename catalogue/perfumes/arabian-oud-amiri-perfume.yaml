@@ -66,12 +66,18 @@ review_notes:
 - 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#f0f0ee"
-  juice: "#efe8c4"
+  shoulders: "rounded"
+  glass: "#f6f6f0"
+  opaque: false
+  juice: "#efead0"
   cap: "cylinder"
-  cap_colour: "#a39b88"
+  cap_colour: "#9a9482"
+  accent: "#d8d2bc"
   label: "plate"
   label_size: "small"
-  label_colour: "#b8b090"
+  label_colour: "#d8d2bc"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "round"
+  texture: "dotted"
   source: "ao_page"

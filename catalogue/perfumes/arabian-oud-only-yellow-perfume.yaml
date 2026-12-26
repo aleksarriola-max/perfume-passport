@@ -67,13 +67,15 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f8b810"
+  body: "tall"
+  shoulders: "chamfered"
+  glass: "#f2b81c"
   opaque: true
   cap: "block"
-  cap_colour: "#f8b810"
+  cap_colour: "#f5bf2a"
   label: "printed"
   label_size: "small"
-  label_colour: "#ffffff"
+  label_colour: "#fff6d8"
+  cap_finish: "matte"
+  texture: "smooth"
   source: "ao_page"

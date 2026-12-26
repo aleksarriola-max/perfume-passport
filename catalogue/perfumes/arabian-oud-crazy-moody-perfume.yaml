@@ -163,9 +163,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#7ad0e8"
-  juice: "#38b4d8"
+  glass: "#2fb4e0"
+  opaque: false
+  juice: "#2fb4e0"
   cap: "block"
-  cap_colour: "#3c3c40"
-  label: "none"
+  cap_colour: "#3a3a3c"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#bfe9f5"
+  cap_finish: "gloss"
+  texture: "dotted"
   source: "ao_page"

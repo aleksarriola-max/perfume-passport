@@ -62,14 +62,19 @@ review_notes:
 - 'Draft: fewer than 4 notes named by the house once generic words were dropped (2).'
 - 'Generic or non-material wording not kept as notes: balsamic notes, citruses, floral notes, fruity notes, oriental notes, spicy notes, woody notes.'
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#4a4a50"
-  opaque: true
+  glass: "#8a8c8e"
+  opaque: false
+  juice: "#7a7c80"
   cap: "sphere"
-  cap_colour: "#6d6d74"
-  accent: "#b9b9c0"
+  cap_colour: "#4a4c52"
+  accent: "#4a4c52"
   label: "printed"
   label_size: "small"
-  label_colour: "#d6d6dc"
+  label_colour: "#1e1e22"
+  glass_bottom: "#4a4c50"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "ribbed"
   source: "ao_page"

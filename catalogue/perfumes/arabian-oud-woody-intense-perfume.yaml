@@ -73,12 +73,15 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#d9a24a"
-  juice: "#b8742a"
+  shoulders: "rounded"
+  glass: "#b97a2c"
+  opaque: false
+  juice: "#b9772a"
   cap: "cylinder"
-  cap_colour: "#4a2f2a"
+  cap_colour: "#5a3a30"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8d9a0"
+  label_colour: "#f3e6cc"
+  juice_bottom: "#c98d3c"
+  cap_finish: "matte"
   source: "ao_page"

@@ -123,13 +123,16 @@ review_notes:
   page is not part of this passport.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#e6e6b0"
+  shoulders: "rounded"
+  glass: "#f2f4f5"
+  opaque: false
+  juice: "#f1e4b4"
   cap: "cylinder"
-  cap_colour: "#b9bcc0"
-  accent: "#8d9094"
-  label: "printed"
+  cap_colour: "#c4c7cb"
+  accent: "#e8e8e8"
+  label: "band"
   label_size: "large"
-  label_colour: "#9a9da1"
+  label_colour: "#9a9da0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "rehab_page"

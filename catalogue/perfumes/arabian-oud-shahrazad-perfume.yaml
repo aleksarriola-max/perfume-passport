@@ -90,12 +90,17 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - 'Generic or non-material wording not kept as notes: woody.'
 bottle:
-  body: "cylinder"
-  shoulders: "chamfered"
-  glass: "#8a7a2a"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#8a7326"
   opaque: true
   cap: "dome"
-  cap_colour: "#c8a830"
-  accent: "#c8a830"
-  label: "none"
+  cap_colour: "#b8a02e"
+  accent: "#b8a02e"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#6f5a1c"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "ao_page"

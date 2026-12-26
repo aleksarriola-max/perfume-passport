@@ -74,14 +74,18 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - 'Generic or non-material wording not kept as notes: tropical fruits.'
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f4a898"
-  opaque: true
-  cap: "dome"
-  cap_colour: "#f0a898"
-  accent: "#d8c0c0"
-  label: "printed"
+  glass: "#f4b4a0"
+  opaque: false
+  juice: "#f3b8a6"
+  cap: "flared"
+  cap_colour: "#f0a090"
+  accent: "#e8c4b8"
+  label: "band"
   label_size: "small"
-  label_colour: "#f8e0d8"
+  label_colour: "#e8c4b8"
+  glass_bottom: "#f9d8cc"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "ao_page"

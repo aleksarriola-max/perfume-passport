@@ -72,13 +72,17 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#1f4fd0"
-  opaque: true
+  shoulders: "chamfered"
+  glass: "#1c46c8"
+  opaque: false
+  juice: "#1c46c8"
   cap: "cylinder"
-  cap_colour: "#c9ccd2"
-  accent: "#c9ccd2"
+  cap_colour: "#c4c6ca"
+  accent: "#c4c6ca"
   label: "plate"
-  label_size: "small"
-  label_colour: "#1c2a4a"
+  label_size: "large"
+  label_colour: "#14161c"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "ao_page"

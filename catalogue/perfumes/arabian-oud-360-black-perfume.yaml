@@ -65,13 +65,17 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#eceff1"
-  juice: "#eef0dc"
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f2f3f4"
+  opaque: false
+  juice: "#f4f4f4"
   cap: "cylinder"
-  cap_colour: "#d9dcdf"
+  cap_colour: "#e0e2e4"
+  accent: "#c0c0c0"
   label: "band"
   label_size: "large"
-  label_colour: "#23252b"
+  label_colour: "#1c1c1e"
+  cap_finish: "glass"
+  collar: "ring"
   source: "ao_page"

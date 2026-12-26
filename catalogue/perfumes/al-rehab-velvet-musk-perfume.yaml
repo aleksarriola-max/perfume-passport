@@ -89,14 +89,16 @@ review_notes:
 - Notes come from the house's own product page (alrehab.com), from its labelled top / middle / base notes tab.
 - Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f4f4f4"
+  glass: "#f4f4f2"
   opaque: true
-  cap: "dome"
-  cap_colour: "#b9bcc2"
-  accent: "#b9bcc2"
+  cap: "flared"
+  cap_colour: "#b8bcc4"
+  accent: "#c0c4cc"
   label: "printed"
   label_size: "small"
-  label_colour: "#8a8d92"
+  label_colour: "#3a3a3a"
+  cap_finish: "metal"
+  collar: "wide"
   source: "rehab_page"

@@ -86,13 +86,16 @@ review_notes:
 - Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
   body: "pyramid"
-  shoulders: "rounded"
-  glass: "#f8e8d8"
-  juice: "#e8a868"
+  shoulders: "chamfered"
+  glass: "#eef3f5"
+  opaque: false
+  juice: "#f3cfa4"
   cap: "cylinder"
-  cap_colour: "#d4a050"
-  accent: "#d4a050"
-  label: "printed"
+  cap_colour: "#c9a24e"
+  label: "plate"
   label_size: "large"
-  label_colour: "#e09848"
+  label_colour: "#e0813a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "oval"
   source: "rehab_page"

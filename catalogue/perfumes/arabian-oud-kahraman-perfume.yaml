@@ -78,11 +78,16 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f0d890"
-  juice: "#e8b030"
+  shoulders: "square"
+  glass: "#e8b83a"
+  opaque: true
   cap: "block"
-  cap_colour: "#d8b858"
-  accent: "#d8b858"
-  label: "none"
+  cap_colour: "#e0a828"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#f0d070"
+  glass_bottom: "#d99a20"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "ao_page"

@@ -69,11 +69,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#141414"
+  glass: "#17171a"
   opaque: true
   cap: "block"
-  cap_colour: "#1a1a1a"
+  cap_colour: "#1d1d1f"
+  accent: "#b8962e"
   label: "plate"
   label_size: "small"
-  label_colour: "#d4af37"
+  label_colour: "#b8962e"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
   source: "ao_page"

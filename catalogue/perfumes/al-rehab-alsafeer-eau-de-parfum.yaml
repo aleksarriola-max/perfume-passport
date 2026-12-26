@@ -98,13 +98,14 @@ review_notes:
 - Launch year and perfumer are not stated on the page and no press was searched, so both are not_verified.
 bottle:
   body: "cylinder"
-  shoulders: "chamfered"
-  glass: "#101010"
+  shoulders: "rounded"
+  glass: "#0b0b0b"
   opaque: true
-  cap: "flat"
-  cap_colour: "#101010"
-  accent: "#c8c8c8"
+  cap: "cylinder"
+  cap_colour: "#111111"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8e8e8"
+  label_colour: "#f0f0f0"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "rehab_page"

@@ -66,14 +66,17 @@ review_notes:
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 - 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#f06aa6"
+  glass: "#f58fb0"
   opaque: true
   cap: "block"
-  cap_colour: "#f4a6c6"
-  accent: "#f4a6c6"
+  cap_colour: "#f4a8c0"
+  accent: "#c0c0c0"
   label: "printed"
   label_size: "small"
-  label_colour: "#ffffff"
+  label_colour: "#fbe0ea"
+  cap_finish: "matte"
+  collar: "ring"
+  texture: "smooth"
   source: "ao_page"

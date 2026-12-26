@@ -68,14 +68,18 @@ review_notes:
 - 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'
 - 'Generic or non-material wording not kept as notes: oriental fragrances.'
 bottle:
-  body: "sculpted"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e0b878"
-  juice: "#7a3c12"
+  glass: "#8a4e16"
+  opaque: false
+  juice: "#8a4e16"
   cap: "sculpted"
-  cap_colour: "#d4af37"
-  accent: "#d4af37"
+  cap_colour: "#e8c22a"
+  accent: "#e8c22a"
   label: "printed"
   label_size: "small"
-  label_colour: "#f0d060"
+  label_colour: "#f0d070"
+  juice_bottom: "#6a3a12"
+  cap_finish: "metal"
+  collar: "ring"
   source: "ao_page"

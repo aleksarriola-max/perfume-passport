@@ -68,13 +68,17 @@ review_notes:
 - 'Concentration: the product page states none; per D-017 the label is Perfume (item sold as a spray in the house perfume range).'
 - Notes come from the house's own product page, which labels top, middle and base notes. Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f3f0dc"
-  juice: "#e6d24a"
+  body: "cylinder"
+  shoulders: "rounded"
+  glass: "#f4f4ef"
+  opaque: false
+  juice: "#e8d36a"
   cap: "cylinder"
-  cap_colour: "#3a2a22"
+  cap_colour: "#3a2622"
+  accent: "#b9bcc0"
   label: "printed"
-  label_size: "small"
-  label_colour: "#8a6a2a"
+  label_size: "large"
+  label_colour: "#a58a3a"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ao_page"

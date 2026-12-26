@@ -67,13 +67,16 @@ review_notes:
 - 'Draft: fewer than 4 notes named by the house once generic words were dropped (3).'
 - 'Generic or non-material wording not kept as notes: pomu rose.'
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#1e1e20"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#1c1c1e"
   opaque: true
-  cap: "block"
-  cap_colour: "#1a1a1c"
+  cap: "cylinder"
+  cap_colour: "#1c1c1e"
   label: "printed"
   label_size: "large"
-  label_colour: "#c8ccd0"
+  label_colour: "#d0d0d0"
+  cap_finish: "matte"
+  collar: "none"
+  texture: "smooth"
   source: "ao_page"
