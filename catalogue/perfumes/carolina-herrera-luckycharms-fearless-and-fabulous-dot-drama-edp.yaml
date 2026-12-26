@@ -81,12 +81,16 @@ review_notes:
 - Limited edition with its own note list, different from Luckycharms Fearless & Fabulous.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#1c1c1e"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#f6efe4"
+  opaque: false
+  juice: "#f1d7a8"
   cap: "cylinder"
-  cap_colour: "#f4d93a"
-  accent: "#d4b46a"
-  label: "none"
-  label_size: "small"
+  cap_colour: "#f5dc4a"
+  accent: "#d9b45e"
+  label: "band"
+  label_size: "large"
+  label_colour: "#151518"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ch_luckycharms_fearless_and_fabulous_dot_drama_edp"

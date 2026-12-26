@@ -82,13 +82,16 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Concentration is the page''s own Fragrance Type label ("Concentrated Oil", D-026). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#161616"
+  glass: "#0e0e0e"
   opaque: true
-  cap: "dome"
-  cap_colour: "#c8a07a"
+  cap: "sphere"
+  cap_colour: "#c9996a"
+  accent: "#c9996a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#c8a050"
+  label_size: "small"
+  label_colour: "#c9a45a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "aam_page"

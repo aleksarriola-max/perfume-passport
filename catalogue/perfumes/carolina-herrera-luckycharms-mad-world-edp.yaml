@@ -82,12 +82,16 @@ review_notes:
   or launch year unless recorded above.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#4a9ad8"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#eef2fa"
+  opaque: false
+  juice: "#bcd4ef"
   cap: "cylinder"
-  cap_colour: "#1fa896"
-  accent: "#d4b46a"
-  label: "none"
-  label_size: "small"
+  cap_colour: "#1fb59a"
+  accent: "#d9b45e"
+  label: "band"
+  label_size: "large"
+  label_colour: "#5c9fe0"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ch_luckycharms_mad_world_edp"

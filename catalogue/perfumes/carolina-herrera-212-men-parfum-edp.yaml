@@ -78,13 +78,16 @@ review_notes:
   Eau de Parfum despite the name.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#d4a53a"
+  shoulders: "rounded"
+  glass: "#d9a82e"
   opaque: true
+  juice: "#d9a82e"
   cap: "cylinder"
-  cap_colour: "#d4a53a"
-  accent: "#b8862a"
+  cap_colour: "#d9a82e"
+  accent: "#8a3b12"
   label: "printed"
-  label_size: "small"
-  label_colour: "#7a3a10"
+  label_size: "large"
+  label_colour: "#8a3b12"
+  cap_finish: "metal"
+  texture: "ribbed"
   source: "ch_212_men_parfum_edp"

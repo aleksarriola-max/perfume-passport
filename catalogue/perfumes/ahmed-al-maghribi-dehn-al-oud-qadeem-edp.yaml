@@ -54,14 +54,18 @@ review_notes:
 - 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
 - 'Draft: one distinct note. Page pyramid: top Indian Oud, heart "Cambodi Blend", base Sweet Indian Oud; all oud, stored unlayered (D-011).'
 bottle:
-  body: "sculpted"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#4a2a18"
-  opaque: true
+  glass: "#5a2d1a"
+  opaque: false
+  juice: "#6a3320"
   cap: "faceted"
-  cap_colour: "#e8e0d8"
-  accent: "#c9a040"
-  label: "printed"
+  cap_colour: "#e6e8ee"
+  accent: "#c9a24a"
+  label: "plate"
   label_size: "small"
-  label_colour: "#d8b050"
+  label_colour: "#c9a24a"
+  cap_finish: "glass"
+  collar: "wide"
+  label_shape: "rect"
   source: "aam_page"

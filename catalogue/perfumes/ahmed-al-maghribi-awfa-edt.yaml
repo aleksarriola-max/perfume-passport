@@ -98,14 +98,18 @@ sillage:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#f4e6a0"
+  glass: "#f2f4f6"
   opaque: false
-  juice: "#f0d24a"
+  juice: "#e6d21a"
   cap: "sculpted"
-  cap_colour: "#c88f6a"
-  label: "none"
+  cap_colour: "#d9a878"
+  accent: "#d9a878"
+  label: "printed"
   label_size: "small"
-  source: aam_page
+  label_colour: "#d9b24a"
+  cap_finish: "metal"
+  collar: "none"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

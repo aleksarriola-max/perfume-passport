@@ -78,14 +78,19 @@ review_notes:
 - Concentration, notes and layers come from the house's own product page (carolinaherrera.com); the page names no perfumer
   or launch year unless recorded above.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#6a2a58"
-  juice: "#3e1334"
+  body: "faceted"
+  shoulders: "rounded"
+  glass: "#c9b0c4"
+  opaque: false
+  juice: "#5a1f4a"
   cap: "faceted"
-  cap_colour: "#101012"
-  accent: "#c9a063"
+  cap_colour: "#121216"
+  accent: "#d9a066"
   label: "plate"
   label_size: "large"
-  label_colour: "#f2f2ee"
+  label_colour: "#f5f3ee"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "ch_nightfall_patchouli_edp"

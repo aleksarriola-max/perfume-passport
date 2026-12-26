@@ -78,15 +78,19 @@ sillage:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#e4e8b0"
+  glass: "#e8f0b8"
   opaque: false
-  juice: "#dfe39a"
+  juice: "#e6eeb0"
   cap: "sculpted"
-  cap_colour: "#e8d8a0"
+  cap_colour: "#f0f0ea"
+  accent: "#d8b96a"
   label: "plate"
   label_size: "small"
-  label_colour: "#e0a060"
-  source: aam_page
+  label_colour: "#d4a95a"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "round"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

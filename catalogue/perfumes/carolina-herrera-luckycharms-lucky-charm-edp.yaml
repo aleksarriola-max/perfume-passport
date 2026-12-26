@@ -79,12 +79,16 @@ review_notes:
   or launch year unless recorded above.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f0c42a"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#f6f0dc"
+  opaque: false
+  juice: "#f1e3a8"
   cap: "cylinder"
-  cap_colour: "#b9773c"
-  accent: "#d4b46a"
-  label: "none"
-  label_size: "small"
+  cap_colour: "#b8703a"
+  accent: "#d9b45e"
+  label: "band"
+  label_size: "large"
+  label_colour: "#f0c42a"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ch_luckycharms_lucky_charm_edp"

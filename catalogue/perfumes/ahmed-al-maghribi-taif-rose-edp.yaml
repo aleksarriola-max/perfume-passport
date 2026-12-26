@@ -88,14 +88,17 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f0b8d0"
+  glass: "#f2b6d6"
   opaque: true
   cap: "sculpted"
-  cap_colour: "#f0d0e0"
-  accent: "#e8c8b0"
+  cap_colour: "#f0cde0"
+  accent: "#d8c9a0"
   label: "plate"
   label_size: "small"
-  label_colour: "#d8c080"
+  label_colour: "#b9ab8e"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "round"
   source: "aam_page"

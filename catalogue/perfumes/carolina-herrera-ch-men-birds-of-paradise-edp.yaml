@@ -79,14 +79,17 @@ review_notes:
   or launch year unless recorded above.
 - Limited edition (US page). The heart also lists a "watery wood accord", which names no material and is not recorded.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#1f6b4a"
-  opaque: true
+  glass: "#f3f0ea"
+  opaque: false
+  juice: "#f0d6c8"
   cap: "cylinder"
-  cap_colour: "#d9b96a"
-  accent: "#d9b96a"
+  cap_colour: "#dcb868"
+  accent: "#d9b45e"
   label: "band"
   label_size: "large"
-  label_colour: "#1f6b4a"
+  label_colour: "#14653c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "ch_ch_men_birds_of_paradise_edp"

@@ -128,12 +128,19 @@ review_notes:
 - 'Launch year 2007 (the house''s 25th anniversary) and perfumer Lucas Sieuzac: Now Smell This (2008) and Kafkaesque (2012).'
 - 'Jubilation XXV (amouage-jubilation-xxv-edp) is the companion men''s perfume from the same anniversary launch, a different composition, so it is not linked in other_versions.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#e8e0cc"
-  juice: "#c8841c"
-  cap: "sculpted"
-  cap_colour: "#d4b060"
+  glass: "#f3eee0"
+  opaque: false
+  juice: "#c47a14"
+  cap: "dome"
+  cap_colour: "#d4af4a"
+  accent: "#d4af4a"
   label: "printed"
   label_size: "small"
+  label_colour: "#d4af4a"
+  juice_bottom: "#d9a03a"
+  glass_bottom: "#d9b85c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "amouage_j25w"

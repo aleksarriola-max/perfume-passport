@@ -119,13 +119,15 @@ review_notes:
   - The house page also gives a 25% oil concentration for the bottle; the label used is the Eau de Parfum.
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#a8957a"
+  shoulders: "rounded"
+  glass: "#a89a82"
   opaque: true
   cap: "dome"
-  cap_colour: "#cdb27a"
-  accent: "#cdb27a"
+  cap_colour: "#d4b864"
+  accent: "#d4b864"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8bd80"
+  label_colour: "#d4b864"
+  cap_finish: "metal"
+  collar: "ring"
   source: "am"

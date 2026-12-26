@@ -102,13 +102,15 @@ review_notes:
   - Caviar lime (finger lime) is kept apart from lime because it comes from a different plant. Vodka is an accord the house names, so it is kept as a note.
   - Launch-era press also names passion fruit, black pepper, leather and amber, which the current house page does not list; the current page is used.
 bottle:
-  body: "flask"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#e8eef0"
+  glass: "#e3edf1"
   opaque: false
-  juice: "#dfe6e6"
-  cap: "dome"
-  cap_colour: "#c2c6c9"
+  juice: "#cfe1e7"
+  cap: "block"
+  cap_colour: "#c8ccd1"
   label: "printed"
   label_size: "large"
+  label_colour: "#8c9298"
+  cap_finish: "metal"
   source: "ch_212vipmen"

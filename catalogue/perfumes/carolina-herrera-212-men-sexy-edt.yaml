@@ -79,13 +79,14 @@ review_notes:
   or launch year unless recorded above.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#8a4a4a"
+  shoulders: "rounded"
+  glass: "#a8454a"
   opaque: true
+  juice: "#a8454a"
   cap: "cylinder"
-  cap_colour: "#8a4a4a"
-  accent: "#b87868"
+  cap_colour: "#a8454a"
   label: "printed"
   label_size: "large"
-  label_colour: "#d9a592"
+  label_colour: "#e8a89a"
+  cap_finish: "metal"
   source: "ch_212_men_sexy_edt"

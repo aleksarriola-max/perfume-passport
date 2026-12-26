@@ -112,11 +112,15 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "rounded"
-  glass: "#f2efec"
+  glass: "#f5f2ec"
   opaque: true
-  cap: "flared"
+  juice: "#f5f2ec"
+  cap: "dome"
   cap_colour: "#c9a24a"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "small"
-  label_colour: "#c9a24a"
+  label_colour: "#c9a864"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

@@ -82,12 +82,14 @@ review_notes:
 bottle:
   body: "oval"
   shoulders: "rounded"
-  glass: "#f4d6cc"
-  opaque: true
-  cap: "sculpted"
-  cap_colour: "#e6b8a4"
-  accent: "#d9a08a"
+  glass: "#f4d3c0"
+  opaque: false
+  juice: "#f2c8b0"
+  cap: "dome"
+  cap_colour: "#ecc2ae"
   label: "printed"
-  label_size: "small"
-  label_colour: "#fbf2ee"
+  label_size: "large"
+  label_colour: "#fbf0ea"
+  cap_finish: "metal"
+  texture: "smooth"
   source: "ch_212_vip_rose_hair_mist"

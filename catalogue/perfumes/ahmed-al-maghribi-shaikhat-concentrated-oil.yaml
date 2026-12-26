@@ -80,12 +80,17 @@ review_notes:
 - 'Concentration is the page''s own Fragrance Type label ("Concentrated Oil", D-026). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
 - 'Dropped as generic: Citrus (top), White Flowers (heart), Woody (base). Page lists this oil with a Spray/Atomizer dispenser.'
 bottle:
-  body: "round"
-  shoulders: "rounded"
-  glass: "#f0f0e8"
-  juice: "#e0e090"
-  cap: "sculpted"
-  cap_colour: "#b8804a"
-  accent: "#b8804a"
-  label: "none"
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f2f2ee"
+  opaque: false
+  juice: "#d8e090"
+  cap: "flared"
+  cap_colour: "#b98450"
+  accent: "#b98450"
+  label: "printed"
+  label_size: "small"
+  label_colour: "#d9a441"
+  cap_finish: "metal"
+  collar: "wide"
   source: "aam_page"

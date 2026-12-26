@@ -85,14 +85,20 @@ sillage:
   status: not_reported
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#2a1830"
-  opaque: true
-  cap: "dome"
-  cap_colour: "#1a1a1a"
-  label: "plate"
+  shoulders: "chamfered"
+  glass: "#0e0a0c"
+  opaque: false
+  juice: "#c9a08c"
+  cap: "flared"
+  cap_colour: "#121212"
+  accent: "#c9b07a"
+  label: "band"
   label_size: "small"
-  source: aam_page
+  label_colour: "#c9b07a"
+  glass_bottom: "#c98aa8"
+  cap_finish: "gloss"
+  collar: "ring"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

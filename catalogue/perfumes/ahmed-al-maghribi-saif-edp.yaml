@@ -133,13 +133,17 @@ sillage:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#5a2a12"
-  opaque: true
+  glass: "#3a1a12"
+  opaque: false
+  juice: "#5a2a1a"
   cap: "block"
-  cap_colour: "#c9b24e"
-  label: "none"
+  cap_colour: "#b9ae4a"
+  label: "printed"
   label_size: "small"
-  source: aam_page
+  label_colour: "#e0b24a"
+  cap_finish: "metal"
+  collar: "none"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

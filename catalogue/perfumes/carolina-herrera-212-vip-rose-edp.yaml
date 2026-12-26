@@ -77,14 +77,18 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - '"Champagne Rosé" is recorded as the note champagne (a new vocabulary note, mapped by judgement as fruity + fresh). Perfumer and launch year are not on the house page and were not verified.'
 bottle:
-  body: "cylinder"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f6e2d6"
-  juice: "#f0cdb4"
+  glass: "#f6d8c8"
+  opaque: false
+  juice: "#f5cdb6"
   cap: "dome"
-  cap_colour: "#d9a890"
-  accent: "#c98f78"
+  cap_colour: "#efc1ac"
+  accent: "#dca08a"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8b8a0"
+  label_colour: "#e8b49e"
+  glass_bottom: "#f8f4f0"
+  cap_finish: "metal"
+  collar: "ring"
   source: "h"

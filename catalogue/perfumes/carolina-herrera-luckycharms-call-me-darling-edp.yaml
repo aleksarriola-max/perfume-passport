@@ -79,12 +79,16 @@ review_notes:
   or launch year unless recorded above.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#b9773c"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#f4eee4"
+  opaque: false
+  juice: "#ecd09a"
   cap: "cylinder"
-  cap_colour: "#e86aa0"
-  accent: "#d4b46a"
-  label: "none"
-  label_size: "small"
+  cap_colour: "#f2a2c2"
+  accent: "#d4b061"
+  label: "band"
+  label_size: "large"
+  label_colour: "#c0803f"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ch_luckycharms_call_me_darling_edp"

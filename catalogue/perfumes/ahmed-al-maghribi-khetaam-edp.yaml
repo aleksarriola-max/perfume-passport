@@ -100,14 +100,18 @@ review_notes:
 - 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
 - 'Dropped as generic: Woody Notes (base).'
 bottle:
-  body: "tall"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f0e0c8"
-  juice: "#c8501a"
-  cap: "faceted"
-  cap_colour: "#c8a050"
-  accent: "#c8a050"
+  glass: "#f6f2ea"
+  opaque: false
+  juice: "#c2410c"
+  cap: "flared"
+  cap_colour: "#c9a23e"
+  accent: "#c9a23e"
   label: "plate"
   label_size: "large"
-  label_colour: "#1a1612"
+  label_colour: "#d9b44a"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "aam_page"

@@ -98,14 +98,18 @@ sillage:
 bottle:
   body: "faceted"
   shoulders: "chamfered"
-  glass: "#efe0b8"
+  glass: "#f5f2ee"
   opaque: false
-  juice: "#e1c15a"
-  cap: "block"
-  cap_colour: "#a8794f"
+  juice: "#d9a81a"
+  cap: "faceted"
+  cap_colour: "#a8745a"
+  accent: "#a8745a"
   label: "none"
   label_size: "small"
-  source: aam_page
+  label_colour: "#a8745a"
+  cap_finish: "metal"
+  collar: "none"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

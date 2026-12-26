@@ -90,13 +90,19 @@ review_notes:
   Ambar) are kept as display variants where they differ from the note name. No launch year or perfumer on the house page;
   both not verified (no further lookup beyond the house page).
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "rounded"
-  glass: "#e6e4ea"
-  juice: "#3e3a78"
-  cap: "flat"
-  cap_colour: "#e8e4dc"
+  glass: "#dcd6ea"
+  opaque: false
+  juice: "#8a7cc4"
+  cap: "cylinder"
+  cap_colour: "#f0ece6"
+  accent: "#f0ece6"
   label: "printed"
   label_size: "large"
-  label_colour: "#b9b4c8"
+  label_colour: "#f0ece6"
+  juice_bottom: "#1c2448"
+  cap_finish: "matte"
+  collar: "none"
+  texture: "smooth"
   source: "h"

@@ -97,13 +97,19 @@ review_notes:
 - 'Concentration is the page''s own Fragrance Type label ("Eau de Parfum (EDP)", stored as Eau de Parfum). Notes come from the page''s Top/Heart/Base Notes; launch year and perfumer are not stated, so not_verified. No bottle block (official photo not assessed).'
 - 'Dropped as generic or accord: White Flowers (heart), Warm wood (base), Ahmed Al Maghribi Aged Shamama Signature Accord (base). Rose India kept as rose.'
 bottle:
-  body: "rectangle"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#eceae6"
-  juice: "#e8a020"
-  cap: "sculpted"
-  cap_colour: "#7a6a50"
+  glass: "#f1efe6"
+  opaque: false
+  juice: "#e0901a"
+  cap: "flat"
+  cap_colour: "#7a6a4c"
+  accent: "#b9bcc0"
   label: "plate"
   label_size: "small"
-  label_colour: "#b0a898"
+  label_colour: "#b9bcc0"
+  juice_bottom: "#c06a10"
+  cap_finish: "wood"
+  collar: "none"
+  label_shape: "rect"
   source: "aam_page"

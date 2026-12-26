@@ -82,14 +82,17 @@ review_notes:
 - The product name says Eau de Parfum but the "The Fragrance" section calls it a "vibrant Eau de Toilette"; the name label
   is used.
 bottle:
-  body: "square"
+  body: "round"
   shoulders: "rounded"
-  glass: "#eef0e8"
-  juice: "#eef0dc"
+  glass: "#f4efe8"
+  opaque: false
+  juice: "#e9cfa8"
   cap: "cylinder"
-  cap_colour: "#f07a1a"
-  accent: "#d9b96a"
+  cap_colour: "#f0561f"
+  accent: "#d9a52b"
   label: "band"
   label_size: "large"
-  label_colour: "#e8409a"
+  label_colour: "#e8359a"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ch_ch_insignia_leather_edp"

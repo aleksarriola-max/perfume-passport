@@ -71,14 +71,19 @@ review_notes:
   or not available online in the US; the product page is still current.
 - 'Draft pyramid: top vanilla absolute, heart leather, base oud assam.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f2eee4"
-  juice: "#a8481c"
+  glass: "#f1f3ee"
+  opaque: false
+  juice: "#8a3a14"
   cap: "cylinder"
-  cap_colour: "#16120f"
-  accent: "#c9a02e"
+  cap_colour: "#111111"
+  accent: "#b87333"
   label: "plate"
   label_size: "small"
-  label_colour: "#16120f"
+  label_colour: "#0e0e0e"
+  juice_bottom: "#b4561c"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "amouage_page"

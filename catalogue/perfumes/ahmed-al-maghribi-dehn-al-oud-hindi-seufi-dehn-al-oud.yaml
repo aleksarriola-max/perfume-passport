@@ -55,14 +55,17 @@ review_notes:
 - 'Pyramid on the page: top Indian Super Oud Oil, heart Sweet Earthy Indian Oud Notes, base Indian Oud Notes. All three are oud, so under D-011 it is one unlayered list. No bottle: the clear glass is shown
   without a clear juice colour.'
 bottle:
-  body: "tall"
-  shoulders: "square"
-  glass: "#eef0f0"
-  juice: "#3a1a18"
+  body: "faceted"
+  shoulders: "chamfered"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#3a1018"
   cap: "cylinder"
-  cap_colour: "#c08060"
-  accent: "#c08060"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#5a2020"
+  cap_colour: "#c98a6b"
+  accent: "#c98a6b"
+  label: "none"
+  label_size: "small"
+  label_colour: "#c98a6b"
+  cap_finish: "metal"
+  collar: "ring"
   source: "aam_page"

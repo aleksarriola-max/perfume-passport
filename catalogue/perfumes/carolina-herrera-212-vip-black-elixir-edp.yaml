@@ -96,12 +96,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#2a2a2e"
+  glass: "#c8cacd"
   opaque: true
+  juice: "#c8cacd"
   cap: "block"
-  cap_colour: "#a8a9ac"
-  accent: "#cfd0d2"
+  cap_colour: "#d2d4d8"
   label: "printed"
   label_size: "small"
-  label_colour: "#1c1c20"
+  label_colour: "#6a6c70"
+  glass_bottom: "#1a1a1d"
+  cap_finish: "metal"
   source: "ch_212_vip_black_elixir_edp"

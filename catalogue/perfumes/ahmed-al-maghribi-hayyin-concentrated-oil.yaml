@@ -104,15 +104,20 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: faceted
-  shoulders: rounded
-  glass: '#d9966e'
+  body: "flask"
+  shoulders: "rounded"
+  glass: "#d9926a"
   opaque: true
-  cap: block
-  cap_colour: '#d9966e'
-  label: none
-  label_size: small
-  source: aam_page
+  cap: "cylinder"
+  cap_colour: "#d9926a"
+  accent: "#d9926a"
+  label: "plate"
+  label_size: "small"
+  label_colour: "#d9926a"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "round"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

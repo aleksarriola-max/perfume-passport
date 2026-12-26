@@ -66,14 +66,17 @@ review_notes:
   or launch year unless recorded above.
 - Limited edition (US page). The page names only three materials, so it cannot ship.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#2f8f6a"
-  opaque: true
+  glass: "#eef2e6"
+  opaque: false
+  juice: "#e6efc8"
   cap: "cylinder"
-  cap_colour: "#1c2a55"
-  accent: "#d9b96a"
+  cap_colour: "#1c2a5a"
+  accent: "#d9b078"
   label: "band"
   label_size: "large"
-  label_colour: "#2f8f6a"
+  label_colour: "#2f8f5a"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ch_ch_men_swing_edp"

@@ -78,14 +78,17 @@ review_notes:
   or launch year unless recorded above.
 - The body text also lists myrrh in the base, which the labelled Bottom Notes omit; left out.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#d9822b"
-  opaque: true
+  glass: "#f3efe8"
+  opaque: false
+  juice: "#f0c99c"
   cap: "cylinder"
-  cap_colour: "#f07a1a"
-  accent: "#d9b96a"
+  cap_colour: "#e8762b"
+  accent: "#d9a52b"
   label: "band"
   label_size: "large"
-  label_colour: "#d9822b"
+  label_colour: "#c97a3a"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ch_ch_men_insignia_leather_edp"

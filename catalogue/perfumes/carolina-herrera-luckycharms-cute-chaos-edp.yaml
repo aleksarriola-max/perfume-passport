@@ -76,12 +76,16 @@ review_notes:
   or launch year unless recorded above.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#e0483c"
-  opaque: true
+  shoulders: "rounded"
+  glass: "#f4ece6"
+  opaque: false
+  juice: "#f1b9a0"
   cap: "cylinder"
-  cap_colour: "#d9cdb8"
-  accent: "#d4b46a"
-  label: "none"
-  label_size: "small"
+  cap_colour: "#d9c4a8"
+  accent: "#d9b45e"
+  label: "band"
+  label_size: "large"
+  label_colour: "#e2453f"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ch_luckycharms_cute_chaos_edp"

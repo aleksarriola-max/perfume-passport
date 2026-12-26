@@ -66,14 +66,17 @@ review_notes:
   or launch year unless recorded above.
 - Limited edition. The page names only three materials, so it cannot ship.
 bottle:
-  body: "square"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f0e8ea"
-  juice: "#f2d6dc"
+  glass: "#f6e4e8"
+  opaque: false
+  juice: "#f0b9c9"
   cap: "cylinder"
-  cap_colour: "#e8409a"
-  accent: "#d9b96a"
+  cap_colour: "#e0198a"
+  accent: "#d9a52b"
   label: "band"
   label_size: "large"
-  label_colour: "#a8662a"
+  label_colour: "#a8672d"
+  cap_finish: "matte"
+  collar: "wide"
   source: "ch_ch_wild_love_edp"

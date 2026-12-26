@@ -92,13 +92,17 @@ review_notes:
 - 'Launch year not verified: Now Smell This (Jun 2025) reports a June 2025 travel-retail debut; no second source gives a year.'
 - 'Perfumer not verified: Now Smell This names Quentin Bisch, Christophe Raynaud and Louise Turner; FASHION Magazine (May 2026) confirms only Christophe Raynaud as one of three noses.'
 bottle:
-  body: "cylinder"
+  body: "sculpted"
   shoulders: "rounded"
-  glass: "#f3d6d6"
-  juice: "#f0c4c8"
-  cap: "sculpted"
-  cap_colour: "#c8174f"
-  accent: "#d4a54a"
-  label: "printed"
+  glass: "#d81f6a"
+  opaque: false
+  juice: "#c8145a"
+  cap: "cylinder"
+  cap_colour: "#f2c4c8"
+  accent: "#d9b45e"
+  label: "none"
   label_size: "small"
+  label_colour: "#f2c4c8"
+  cap_finish: "stone"
+  collar: "ring"
   source: "ch_la_bomba"

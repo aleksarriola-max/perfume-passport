@@ -71,14 +71,19 @@ review_notes:
   or launch year unless recorded above.
 - The top also lists a "clean accord", which names no material and is not recorded.
 bottle:
-  body: "square"
+  body: "faceted"
   shoulders: "rounded"
-  glass: "#f4f1ea"
-  juice: "#efe6d0"
+  glass: "#f4f0e6"
+  opaque: false
+  juice: "#f1ead8"
   cap: "faceted"
-  cap_colour: "#1a1a1a"
-  accent: "#d9b96a"
+  cap_colour: "#121216"
+  accent: "#e0c0a0"
   label: "plate"
   label_size: "large"
-  label_colour: "#f6f3ec"
+  label_colour: "#f5f3ee"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "ch_cedar_chic_edp"

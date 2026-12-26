@@ -41,15 +41,19 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: faceted
-  shoulders: chamfered
-  glass: '#d4b24a'
+  body: "pyramid"
+  shoulders: "chamfered"
+  glass: "#d8c45a"
   opaque: true
-  cap: faceted
-  cap_colour: '#d4b24a'
-  label: none
-  label_size: small
-  source: aam_page
+  cap: "dome"
+  cap_colour: "#d8c45a"
+  accent: "#d8c45a"
+  label: "none"
+  label_size: "small"
+  label_colour: "#d8c45a"
+  cap_finish: "metal"
+  collar: "none"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

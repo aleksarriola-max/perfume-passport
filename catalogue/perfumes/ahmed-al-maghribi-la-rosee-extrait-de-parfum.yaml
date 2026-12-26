@@ -114,14 +114,17 @@ sillage:
 bottle:
   body: "tall"
   shoulders: "rounded"
-  glass: "#c8502e"
+  glass: "#f3e6e0"
   opaque: false
-  juice: "#c8502e"
+  juice: "#d9633f"
   cap: "dome"
-  cap_colour: "#f2f0ec"
-  label: "none"
+  cap_colour: "#f3f3f0"
+  label: "band"
   label_size: "small"
-  source: aam_page
+  label_colour: "#f5f5f2"
+  cap_finish: "stone"
+  collar: "none"
+  source: "aam_page"
 image:
   status: placeholder
 sources:

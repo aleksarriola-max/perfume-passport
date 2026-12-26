@@ -79,14 +79,19 @@ review_notes:
 - This page uses an older URL (confidential-stallion-leather-...) and is not in the category listings I could read, which
   show Stallion Leather Suede and Sirocco. D-019 currency is unconfirmed; the page has no unavailable text.
 bottle:
-  body: "faceted"
-  shoulders: "rounded"
-  glass: "#f0c890"
-  juice: "#d9822a"
+  body: "square"
+  shoulders: "chamfered"
+  glass: "#f0e6dc"
+  opaque: false
+  juice: "#d9822b"
   cap: "faceted"
   cap_colour: "#141414"
-  accent: "#c99a5a"
+  accent: "#c9955a"
   label: "plate"
   label_size: "large"
   label_colour: "#f4f2ee"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "fluted"
   source: "ch_stallion_leather_edp"

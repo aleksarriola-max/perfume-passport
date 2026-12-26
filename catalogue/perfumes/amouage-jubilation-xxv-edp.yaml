@@ -176,12 +176,17 @@ review_notes:
   - The house page sells it as 'Jubilation XXV Man', EDP, 23% oil.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f1ead2"
+  shoulders: "square"
+  glass: "#f4e6b0"
   opaque: false
-  juice: "#d9b85a"
-  cap: "flared"
-  cap_colour: "#c9a24a"
+  juice: "#d9b83a"
+  cap: "sculpted"
+  cap_colour: "#d9c88a"
+  accent: "#2a3a9a"
   label: "printed"
   label_size: "small"
+  label_colour: "#b88a2a"
+  juice_bottom: "#e8d88a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "amouage_jxxv"
