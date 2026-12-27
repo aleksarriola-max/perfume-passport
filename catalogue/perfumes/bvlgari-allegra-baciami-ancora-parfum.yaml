@@ -64,14 +64,17 @@ review_notes:
 - Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
 - 'Intense version of Allegra Baciami per the house page. House pyramid shows one line labelled "Top Notes": gardenia accord and vanilla absolute; unlayered.'
 bottle:
-  body: "oval"
+  body: "square"
   shoulders: "rounded"
-  glass: "#c8141c"
-  opaque: true
-  cap: "faceted"
-  cap_colour: "#7a0f1a"
-  accent: "#d9a58f"
+  glass: "#c4141c"
+  opaque: false
+  juice: "#c4141c"
+  cap: "flared"
+  cap_colour: "#6a0c14"
+  accent: "#d9a88a"
   label: "printed"
   label_size: "small"
-  label_colour: "#f6e6e0"
+  label_colour: "#f4d0d0"
+  cap_finish: "glass"
+  collar: "ring"
   source: "bvlgari_42724"

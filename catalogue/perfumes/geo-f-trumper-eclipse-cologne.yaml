@@ -105,13 +105,16 @@ review_notes:
 - The page calls Eclipse a new cologne but gives no year, so launch year is not_verified.
 - Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f0f2ee"
-  juice: "#d8d8a0"
+  body: "round"
+  shoulders: "rounded"
+  glass: "#cfd0a8"
+  opaque: false
+  juice: "#c8c898"
   cap: "tall-cylinder"
-  cap_colour: "#d8b458"
+  cap_colour: "#d4b060"
   label: "plate"
   label_size: "large"
-  label_colour: "#1c1c20"
+  label_colour: "#1a1a22"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "gt_eclipse"

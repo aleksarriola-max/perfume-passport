@@ -77,13 +77,17 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "square"
   glass: "#eef0ee"
-  juice: "#ece4d0"
+  opaque: false
+  juice: "#e8e0c8"
   cap: "sphere"
-  cap_colour: "#5a2a3a"
+  cap_colour: "#6a5468"
   label: "plate"
   label_size: "large"
-  label_colour: "#9a8a98"
+  label_colour: "#a8a0a0"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "arch"
   source: "rdf_himitsu_violets"

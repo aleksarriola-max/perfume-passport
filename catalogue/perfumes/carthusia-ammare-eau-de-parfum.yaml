@@ -81,13 +81,17 @@ review_notes:
 - "Concentration (Eau de Parfum) is printed on the house's own product page under the name. Launch year and perfumer are not stated on the page, so they are not_verified."
 - 'Notes are those named in the house description prose; the text also mentions salt, which is not a catalogue note and is left out. No pyramid is printed, so notes are unlayered (D-011).'
 bottle:
-  body: "square"
-  shoulders: "chamfered"
-  glass: "#f4f4f0"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f5f5f5"
   opaque: true
   cap: "faceted"
-  cap_colour: "#f2f2f0"
+  cap_colour: "#f4f4f4"
+  accent: "#2b2b8a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f0"
+  label_colour: "#ffffff"
+  cap_finish: "glass"
+  collar: "none"
+  label_shape: "rect"
   source: "ca_ammare"

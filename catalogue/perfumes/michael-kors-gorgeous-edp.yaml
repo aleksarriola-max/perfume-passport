@@ -57,13 +57,16 @@ review_notes:
 - Product page was live and listed in the house site's fragrance search on 2026-12-22.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f8f2f0"
-  juice: "#f6d8d0"
+  shoulders: "chamfered"
+  glass: "#f6e6e0"
+  opaque: false
+  juice: "#f2cfc6"
   cap: "block"
-  cap_colour: "#1c1c1c"
-  accent: "#d9b96a"
+  cap_colour: "#141414"
+  accent: "#d9b98a"
   label: "printed"
   label_size: "large"
-  label_colour: "#2a2a2a"
+  label_colour: "#141414"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "mk_page"

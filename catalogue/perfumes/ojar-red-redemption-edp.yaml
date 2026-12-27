@@ -90,12 +90,17 @@ review_notes:
   not stated, so they are not_verified. Country is not stated on the pages read.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#e8eef0"
-  juice: "#8a1420"
+  shoulders: "rounded"
+  glass: "#9a1a28"
+  opaque: false
+  juice: "#7d0d1a"
   cap: "cylinder"
-  cap_colour: "#c8845a"
+  cap_colour: "#b87349"
+  accent: "#d9a76a"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9a070"
+  label_colour: "#d9a76a"
+  juice_bottom: "#a8202a"
+  cap_finish: "metal"
+  collar: "none"
   source: "ojar_red_redemption"

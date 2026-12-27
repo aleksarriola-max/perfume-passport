@@ -72,13 +72,17 @@ review_notes:
 - 'Draft: fewer than 4 house-named notes, so it cannot ship live.'
 bottle:
   body: "pyramid"
-  shoulders: "rounded"
-  glass: "#fbe9ee"
-  juice: "#f6d3dc"
+  shoulders: "chamfered"
+  glass: "#fcf0f1"
+  opaque: false
+  juice: "#f9e1e4"
   cap: "sculpted"
-  cap_colour: "#cfa575"
-  accent: "#cfa575"
+  cap_colour: "#d9b27c"
   label: "printed"
   label_size: "small"
-  label_colour: "#b08a8e"
+  label_colour: "#d99aa0"
+  juice_bottom: "#f1bfc5"
+  cap_finish: "wood"
+  collar: "none"
+  texture: "smooth"
   source: "im_page"

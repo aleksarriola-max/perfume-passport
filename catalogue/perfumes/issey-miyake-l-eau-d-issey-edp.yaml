@@ -83,13 +83,16 @@ review_notes:
   ''sun drenched flowers'' and ''exotic wood'' are generic and excluded. ''Lotus rose'' is read as the lotus note.'
 bottle:
   body: "pyramid"
-  shoulders: "rounded"
-  glass: "#f2f2e8"
-  juice: "#eceac4"
+  shoulders: "chamfered"
+  glass: "#f4f4ec"
+  opaque: false
+  juice: "#efecc8"
   cap: "sculpted"
-  cap_colour: "#b8bcc0"
-  accent: "#b8bcc0"
+  cap_colour: "#b3b7bb"
   label: "printed"
   label_size: "small"
-  label_colour: "#8a8f94"
+  label_colour: "#9a9a84"
+  cap_finish: "metal"
+  collar: "none"
+  texture: "smooth"
   source: "im_page"

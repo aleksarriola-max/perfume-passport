@@ -81,12 +81,14 @@ review_notes:
   not stated, so they are not_verified. Country is not stated on the pages read.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#e8eef0"
-  juice: "#8a1420"
+  shoulders: "rounded"
+  glass: "#8a1220"
+  opaque: false
+  juice: "#7a1020"
   cap: "cylinder"
-  cap_colour: "#c8845a"
+  cap_colour: "#c98a5a"
   label: "printed"
-  label_size: "small"
-  label_colour: "#d9a070"
+  label_size: "large"
+  label_colour: "#c9955f"
+  cap_finish: "metal"
   source: "ojar_epine_du_desert"

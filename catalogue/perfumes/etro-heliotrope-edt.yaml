@@ -110,13 +110,17 @@ review_notes:
   layers (different layers).
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f2f2e4"
-  juice: "#ece6b0"
+  shoulders: "chamfered"
+  glass: "#eef0ec"
+  opaque: false
+  juice: "#e3e5b8"
   cap: "cylinder"
-  cap_colour: "#c4c8cc"
-  accent: "#c4c8cc"
+  cap_colour: "#c9ccd0"
+  accent: "#1a1a1a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ea"
+  label_colour: "#fbfaf6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "etro_page"

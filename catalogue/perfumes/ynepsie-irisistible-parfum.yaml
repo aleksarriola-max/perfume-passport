@@ -79,11 +79,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#f4f2ee"
+  glass: "#f1ece2"
   opaque: true
-  cap: "cylinder"
-  cap_colour: "#161616"
+  cap: "tall-cylinder"
+  cap_colour: "#1a1a1a"
   label: "plate"
-  label_size: "large"
-  label_colour: "#a898d8"
+  label_size: "small"
+  label_colour: "#8a7bc4"
+  cap_finish: "matte"
+  label_shape: "rect"
   source: "yn_irisistible"

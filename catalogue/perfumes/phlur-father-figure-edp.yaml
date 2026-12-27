@@ -100,13 +100,15 @@ review_notes:
 - The heart lists both Orris Root and Iris Flower; both map to the note iris, so it appears once (display Orris Root).
 - 'Perfumer: the page quotes Frank Voelkl as ''Father Figure Perfumer''. Launch year not on the page.'
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "rounded"
-  glass: "#b8d8c8"
-  juice: "#8cc4a0"
+  glass: "#d8ede2"
+  opaque: false
+  juice: "#9fcfb5"
   cap: "cylinder"
-  cap_colour: "#f8f8f8"
+  cap_colour: "#f6f6f4"
   label: "printed"
   label_size: "small"
-  label_colour: "#1a1a1a"
+  label_colour: "#2a2a2a"
+  cap_finish: "matte"
   source: "h"

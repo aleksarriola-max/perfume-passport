@@ -110,12 +110,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#1c1c1c"
+  glass: "#1b1b1b"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#1c1c1c"
-  accent: "#b87333"
+  cap_colour: "#111111"
+  accent: "#b8733a"
   label: "printed"
   label_size: "large"
   label_colour: "#3a3a3a"
+  cap_finish: "matte"
+  collar: "ring"
   source: "diesel_page"

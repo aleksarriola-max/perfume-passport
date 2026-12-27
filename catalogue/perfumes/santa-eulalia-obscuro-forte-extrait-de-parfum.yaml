@@ -90,11 +90,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#1a1a1c"
+  glass: "#0d0d0d"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#151515"
-  label: "plate"
-  label_size: "small"
-  label_colour: "#3a3a3e"
+  cap_colour: "#0f0f0f"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#222222"
+  cap_finish: "gloss"
+  texture: "ribbed"
   source: "se_obscuro_forte"

@@ -91,13 +91,17 @@ review_notes:
   house's; materials mapped to catalogue vocabulary with the house wording in display.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f2f2e4"
-  juice: "#e6e8c8"
+  shoulders: "chamfered"
+  glass: "#eef0ec"
+  opaque: false
+  juice: "#e1e4c2"
   cap: "cylinder"
-  cap_colour: "#c4c8cc"
-  accent: "#c4c8cc"
+  cap_colour: "#c9ccd0"
+  accent: "#1a1a1a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ea"
+  label_colour: "#fbfaf6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "etro_page"

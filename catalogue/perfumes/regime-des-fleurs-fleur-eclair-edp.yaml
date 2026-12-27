@@ -91,12 +91,17 @@ review_notes:
 - Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f2f2f0"
-  juice: "#d8b860"
+  shoulders: "square"
+  glass: "#eef0ee"
+  opaque: false
+  juice: "#efe0a8"
   cap: "sphere"
-  cap_colour: "#d8b48a"
+  cap_colour: "#d4a878"
+  accent: "#c8a458"
   label: "plate"
   label_size: "large"
-  label_colour: "#f6f4ee"
+  label_colour: "#f2eee8"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "arch"
   source: "rdf_fleur_eclair"

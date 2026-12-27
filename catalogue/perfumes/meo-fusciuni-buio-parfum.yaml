@@ -118,14 +118,18 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - "Concentration (Parfum) is the label on the product page heading. The page names the notes only in running prose without top, heart or base labels, so they are stored unlayered (D-011). Launch year and perfumer are not stated, so they are not_verified. Suederal is not recorded."
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "rounded"
-  glass: "#2e2012"
-  juice: "#7a5220"
+  glass: "#3a2a14"
+  opaque: false
+  juice: "#6b4a1f"
   cap: "cylinder"
-  cap_colour: "#0c0c0c"
-  accent: "#c9a44c"
+  cap_colour: "#111111"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "large"
   label_colour: "#111111"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "mf_buio"

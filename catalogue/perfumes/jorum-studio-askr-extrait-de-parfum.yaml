@@ -125,13 +125,17 @@ review_notes:
 - 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: ash.'
 - Launch year and perfumer are not stated on the product page.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#e8dc9a"
+  glass: "#f5f5f5"
+  opaque: false
+  juice: "#f0e6b8"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#121212"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f6"
+  label_colour: "#f4f4f4"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "js_askr"

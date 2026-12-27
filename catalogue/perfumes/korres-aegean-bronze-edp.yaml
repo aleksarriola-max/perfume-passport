@@ -88,12 +88,16 @@ review_notes:
   the labelled list is used.
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#f4f4f2"
+  shoulders: "rounded"
+  glass: "#f1f1ef"
   opaque: true
-  cap: "block"
-  cap_colour: "#f6f6f4"
+  cap: "cylinder"
+  cap_colour: "#f2f2f2"
+  accent: "#c9a24a"
   label: "plate"
   label_size: "large"
-  label_colour: "#efe9dc"
+  label_colour: "#f5f1e8"
+  cap_finish: "matte"
+  collar: "none"
+  label_shape: "rect"
   source: "kr_aegean_bronze"

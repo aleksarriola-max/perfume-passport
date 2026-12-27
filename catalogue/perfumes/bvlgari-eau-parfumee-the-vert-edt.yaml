@@ -64,14 +64,17 @@ review_notes:
 - Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
 - Launch year from the house page ("launched in 1992").
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#9fdcb8"
-  opaque: true
+  glass: "#b8e6c4"
+  opaque: false
+  juice: "#a6dfb4"
   cap: "cylinder"
-  cap_colour: "#d8c8a0"
-  accent: "#d8c8a0"
+  cap_colour: "#d8d0b8"
   label: "plate"
   label_size: "large"
-  label_colour: "#f6f6f2"
+  label_colour: "#f8f8f6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "bvlgari_eau-parfumee-the-vert"

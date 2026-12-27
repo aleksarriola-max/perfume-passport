@@ -94,13 +94,15 @@ review_notes:
 - The house page labels the notes TOP, HEART and BASE. Concentration is the '50mL Eau de Parfum' line on the product page.
 - Launch year and perfumer not on the page.
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "rounded"
-  glass: "#d4a020"
-  opaque: true
+  glass: "#e8c050"
+  opaque: false
+  juice: "#d9a421"
   cap: "cylinder"
-  cap_colour: "#f8f8f8"
+  cap_colour: "#f6f6f4"
   label: "printed"
   label_size: "small"
-  label_colour: "#1a1a1a"
+  label_colour: "#2a2a2a"
+  cap_finish: "matte"
   source: "h"

@@ -137,14 +137,20 @@ review_notes:
 - 'Unlayered per D-011: the labelled pyramid has only 3 notes (black spices complex, green mandarin, roasted almond accord). The list holds every note in the house''s description (the description''s top, core and base groups) plus lemon and incense resin from the house''s story text. ''Black spices complex'' and ''vibrant woods'' are generic and not recorded. Granny Smith recorded as apple.'
 - Launch year (2019) and perfumers from the page text.
 bottle:
-  body: "faceted"
-  shoulders: "chamfered"
-  glass: "#15151a"
-  opaque: true
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#1a1a1a"
+  opaque: false
+  juice: "#0d2a10"
   cap: "cylinder"
-  cap_colour: "#111111"
-  accent: "#1e1e1e"
+  cap_colour: "#141414"
+  accent: "#2fae35"
   label: "band"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#1c1c1c"
+  juice_bottom: "#2fae35"
+  glass_bottom: "#1f8a2a"
+  cap_finish: "gloss"
+  collar: "wide"
+  texture: "smooth"
   source: "nvt"

@@ -71,12 +71,14 @@ review_notes:
 - 'Launch year and perfumer not verified: Bespoke Unit credits Gérard Haury and gives both 1996 and 1997, a single source that contradicts itself. The house page names neither. Azzaro also sells Chrome Eau de Parfum, Parfum and other flankers, which would be separate passports.'
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#dcecf2"
-  juice: "#a8d8ea"
-  cap: "cylinder"
-  cap_colour: "#c8ccd0"
+  shoulders: "square"
+  glass: "#d6ecf8"
+  opaque: false
+  juice: "#a8d8ee"
+  cap: "block"
+  cap_colour: "#d0d4d8"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8f2f6"
+  label_colour: "#e8f4fa"
+  cap_finish: "metal"
   source: "azzaro_chrome"

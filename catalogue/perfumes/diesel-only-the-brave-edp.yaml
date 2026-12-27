@@ -83,11 +83,13 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#1d2f4a"
-  opaque: true
+  glass: "#1c2a44"
+  opaque: false
+  juice: "#1f3a63"
   cap: "cylinder"
-  cap_colour: "#c9ced3"
+  cap_colour: "#b8bcc2"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8eaed"
+  label_colour: "#f0f0f0"
+  cap_finish: "metal"
   source: "diesel_page"

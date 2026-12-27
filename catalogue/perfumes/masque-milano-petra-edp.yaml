@@ -102,14 +102,19 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. The luqaimat accord and generic fruity notes are not recorded."
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f6f2e6"
-  opaque: true
+  glass: "#f2f2ef"
+  opaque: false
+  juice: "#f0d98a"
   cap: "sculpted"
-  cap_colour: "#f1f1ee"
-  accent: "#d8c9a0"
+  cap_colour: "#f5f5f3"
+  accent: "#d9c9a0"
   label: "printed"
-  label_size: "small"
-  label_colour: "#b8a060"
+  label_size: "large"
+  label_colour: "#2a2a2a"
+  juice_bottom: "#fbfbf8"
+  cap_finish: "gloss"
+  collar: "ring"
+  texture: "smooth"
   source: "mm_petra"

@@ -105,12 +105,14 @@ review_notes:
 bottle:
   body: "faceted"
   shoulders: "chamfered"
-  glass: "#f4b4d8"
-  juice: "#ec8cc6"
+  glass: "#e86fb5"
+  opaque: true
   cap: "faceted"
-  cap_colour: "#e8ecf0"
-  accent: "#c9a24c"
+  cap_colour: "#f3f3f3"
+  accent: "#d4a84a"
   label: "printed"
   label_size: "small"
   label_colour: "#1a1a1a"
+  cap_finish: "glass"
+  collar: "wide"
   source: "rc_page"

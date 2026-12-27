@@ -123,13 +123,17 @@ review_notes:
 - 'The page marks musk and ambergris as of synthetic origin; they are kept as notes. Heather is a new note; "Heather Absolute" and other absolutes are display names.'
 - Launch year and perfumer are not stated on the product page.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#e8ecd0"
+  glass: "#f5f5f5"
+  opaque: false
+  juice: "#f2f0e6"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#121212"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f6"
+  label_colour: "#f4f4f4"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "js_elegy"

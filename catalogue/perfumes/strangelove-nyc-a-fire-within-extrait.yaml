@@ -90,17 +90,21 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: rectangle
-  shoulders: rounded
-  glass: '#eef1f1'
+  body: "square"
+  shoulders: "square"
+  glass: "#f2f2f0"
   opaque: false
-  juice: '#eed27a'
-  cap: cylinder
-  cap_colour: '#c88a2e'
-  label: printed
-  label_size: large
-  label_colour: '#2a2420'
-  source: sl_page
+  juice: "#e6d58a"
+  cap: "tall-cylinder"
+  cap_colour: "#c9972e"
+  accent: "#c9972e"
+  label: "printed"
+  label_size: "large"
+  label_colour: "#1a1a1a"
+  juice_bottom: "#d9bf60"
+  cap_finish: "metal"
+  collar: "ring"
+  source: "sl_page"
 image:
   status: placeholder
 sources:

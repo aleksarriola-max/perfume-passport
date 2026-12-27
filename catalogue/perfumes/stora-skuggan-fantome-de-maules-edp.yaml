@@ -108,11 +108,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#e8d878"
+  glass: "#f4f1e6"
+  opaque: false
+  juice: "#efe6a0"
   cap: "sphere"
-  cap_colour: "#1a6a3a"
+  cap_colour: "#1f6b3a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#1a1a1a"
+  label_size: "small"
+  label_colour: "#111111"
+  cap_finish: "gloss"
   source: "ss_fantome_de_maules"

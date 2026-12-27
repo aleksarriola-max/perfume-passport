@@ -77,14 +77,19 @@ review_notes:
 - A second house page (US product finder) lists only pear, rose and vanilla; the layered list from annickgoutal.com was used.
 - 'The house''s French page showed the Eau de Parfum as sold out when read.'
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f2f0e6"
-  juice: "#f0e8b0"
-  cap: "dome"
-  cap_colour: "#d9b878"
-  accent: "#d9b878"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#eaedd2"
+  cap: "sculpted"
+  cap_colour: "#d6b04e"
+  accent: "#d9b86a"
   label: "plate"
   label_size: "small"
-  label_colour: "#f6f0e2"
+  label_colour: "#f7f7f4"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "oval"
+  texture: "fluted"
   source: "h"

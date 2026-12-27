@@ -83,13 +83,16 @@ review_notes:
 - The women's Fuel for Life is not on the current US women's listing, so it is not
   added.
 bottle:
-  body: "flask"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f4f5ef"
-  juice: "#eef0dc"
+  glass: "#f3f1e6"
+  opaque: false
+  juice: "#efe9c4"
   cap: "cylinder"
   cap_colour: "#b8963c"
   label: "printed"
   label_size: "large"
-  label_colour: "#e8e4cc"
+  label_colour: "#d6d0b0"
+  cap_finish: "metal"
+  collar: "none"
   source: "diesel_page"

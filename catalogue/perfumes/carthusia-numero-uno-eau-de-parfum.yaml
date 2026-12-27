@@ -67,12 +67,17 @@ review_notes:
 - 'Notes are those named in the house description prose (musk, rosemary, orange, lavender); the page prints no pyramid, so notes are unlayered (D-011).'
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#f2f2ee"
-  juice: "#ecea9c"
+  shoulders: "square"
+  glass: "#f4f4ee"
+  opaque: false
+  juice: "#eeeeb0"
   cap: "faceted"
-  cap_colour: "#1e1e1e"
+  cap_colour: "#1a1a1a"
+  accent: "#c8c8c0"
   label: "plate"
-  label_size: "large"
-  label_colour: "#f4f4f0"
+  label_size: "small"
+  label_colour: "#f2f2f2"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "ca_numero_uno_eau_de_parfum"

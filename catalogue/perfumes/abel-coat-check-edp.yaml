@@ -84,12 +84,15 @@ review_notes:
 - The page FAQ says Coat Check was formerly named Black Anise; the FAQ answers were collapsed and not read.
 bottle:
   body: "pyramid"
-  shoulders: "square"
-  glass: "#eeeae2"
-  juice: "#e4c880"
-  cap: "cylinder"
-  cap_colour: "#f1eee2"
+  shoulders: "chamfered"
+  glass: "#eef0ea"
+  opaque: false
+  juice: "#e0c070"
+  cap: "tall-cylinder"
+  cap_colour: "#f2eedd"
   label: "printed"
   label_size: "small"
-  label_colour: "#2a2a28"
+  label_colour: "#3a3a3a"
+  cap_finish: "matte"
+  collar: "none"
   source: "abel_coat_check"

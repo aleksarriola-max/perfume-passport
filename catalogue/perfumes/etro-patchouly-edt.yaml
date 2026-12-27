@@ -121,13 +121,17 @@ review_notes:
 - The house spells the name 'Patchouly'; kept.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f4efe0"
-  juice: "#e0a812"
+  shoulders: "chamfered"
+  glass: "#eef0ec"
+  opaque: false
+  juice: "#e6b01c"
   cap: "cylinder"
-  cap_colour: "#c8c8cc"
-  accent: "#c8c8cc"
+  cap_colour: "#c9ccd0"
+  accent: "#1a1a1a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f8f6ee"
+  label_colour: "#fbfaf6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "etro_page"

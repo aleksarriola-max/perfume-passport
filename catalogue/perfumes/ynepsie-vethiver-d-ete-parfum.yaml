@@ -83,11 +83,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "rounded"
-  glass: "#1a1a1a"
+  glass: "#1c1c1e"
   opaque: true
-  cap: "cylinder"
+  cap: "tall-cylinder"
   cap_colour: "#1a1a1a"
   label: "plate"
   label_size: "small"
-  label_colour: "#50c890"
+  label_colour: "#3fc08a"
+  cap_finish: "matte"
+  label_shape: "rect"
   source: "yn_vethiver_ete"

@@ -86,13 +86,18 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "square"
   glass: "#eef0ee"
-  juice: "#c8a038"
+  opaque: false
+  juice: "#d8b030"
   cap: "sphere"
-  cap_colour: "#6a6a20"
+  cap_colour: "#5a5a20"
+  accent: "#c8a050"
   label: "plate"
   label_size: "large"
-  label_colour: "#e0e0dc"
+  label_colour: "#f0ece4"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "arch"
   source: "rdf_falling_trees"

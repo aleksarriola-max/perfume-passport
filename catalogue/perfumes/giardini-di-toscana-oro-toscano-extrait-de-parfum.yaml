@@ -83,11 +83,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f4f2f4"
+  glass: "#f6f6f4"
   opaque: true
   cap: "block"
-  cap_colour: "#b88a5a"
+  cap_colour: "#b9743f"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "small"
-  label_colour: "#c8a860"
+  label_colour: "#b89a55"
+  cap_finish: "wood"
+  collar: "ring"
+  texture: "smooth"
   source: "gdt_oro_toscano"

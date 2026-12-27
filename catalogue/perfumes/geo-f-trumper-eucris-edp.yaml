@@ -84,11 +84,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#141416"
+  glass: "#121212"
   opaque: true
   cap: "tall-cylinder"
-  cap_colour: "#b8bcc0"
+  cap_colour: "#c8c8c8"
+  accent: "#c8c8c8"
   label: "plate"
   label_size: "large"
-  label_colour: "#2a2a2e"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "gt_eucris_edp"

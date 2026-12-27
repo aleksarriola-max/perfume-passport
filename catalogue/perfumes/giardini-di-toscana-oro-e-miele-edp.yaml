@@ -104,14 +104,16 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration (Eau de Parfum, in the product title) and the labelled Note di testa / cuore / fondo pyramid come from the house's own product page. Launch year and perfumer are not stated, so they are not_verified. Italian note names are translated; some display names keep the house's wording.
 bottle:
-  body: "rectangle"
-  shoulders: "square"
-  glass: "#f4f4f6"
+  body: "square"
+  shoulders: "rounded"
+  glass: "#f6f6f7"
   opaque: true
   cap: "block"
-  cap_colour: "#b88850"
-  accent: "#c8a24a"
-  label: "plate"
-  label_size: "large"
-  label_colour: "#e8c878"
+  cap_colour: "#a8692f"
+  accent: "#b8922f"
+  label: "band"
+  label_size: "small"
+  label_colour: "#e2c372"
+  cap_finish: "wood"
+  collar: "ring"
   source: "gdt_oro_e_miele"

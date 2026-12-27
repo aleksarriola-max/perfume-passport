@@ -88,12 +88,14 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "chamfered"
-  glass: "#4cc47c"
+  glass: "#3fc47a"
   opaque: true
-  cap: "faceted"
-  cap_colour: "#5fcf8a"
+  cap: "block"
+  cap_colour: "#3fc47a"
   accent: "#c9a24a"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#c9a24a"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ca_intenso_di_basilico_perfume"

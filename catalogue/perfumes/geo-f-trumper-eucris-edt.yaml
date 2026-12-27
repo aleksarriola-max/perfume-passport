@@ -84,13 +84,16 @@ review_notes:
 - 'Named only in the house prose, not in its pyramid, so excluded: musk, moss, jasmine, muguet, cumin, coriander (prose; the prose and the pyramid differ).'
 - Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#141416"
+  glass: "#121212"
   opaque: true
-  cap: "dome"
-  cap_colour: "#b8bcc0"
+  cap: "cylinder"
+  cap_colour: "#c8c8c8"
+  accent: "#c8c8c8"
   label: "plate"
   label_size: "large"
-  label_colour: "#2a2a2e"
+  label_colour: "#1a1a1a"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "gt_eucris_edt"

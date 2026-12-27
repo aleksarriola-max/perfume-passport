@@ -44,13 +44,16 @@ review_notes:
 - Perfumer not verified - no source found names one. Loris Azzaro is the designer, not a credited perfumer.
 - Azzaro's page names the product "Azzaro Pour Homme", so that is used as the name.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#e8b050"
-  juice: "#e0902a"
-  cap: "block"
-  cap_colour: "#141414"
+  glass: "#f5d28a"
+  opaque: false
+  juice: "#e8a010"
+  cap: "faceted"
+  cap_colour: "#0a0a0a"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8c070"
+  label_colour: "#e8c050"
+  juice_bottom: "#d98a10"
+  cap_finish: "gloss"
   source: "azzaro_ph_edt"

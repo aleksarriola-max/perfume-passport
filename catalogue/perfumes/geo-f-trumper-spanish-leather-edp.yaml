@@ -87,11 +87,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f0f2f2"
-  juice: "#e8c860"
+  glass: "#f0e0a8"
+  opaque: false
+  juice: "#e6c46a"
   cap: "tall-cylinder"
-  cap_colour: "#d8b458"
+  cap_colour: "#d4b060"
   label: "plate"
   label_size: "large"
-  label_colour: "#b84a1a"
+  label_colour: "#8a3a1a"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "gt_spanish_leather_edp"

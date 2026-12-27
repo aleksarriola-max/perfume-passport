@@ -108,13 +108,17 @@ review_notes:
 - '"Tree Moss Absolute" is stored as treemoss (D-015). Mushroom is a new note.'
 - Launch year and perfumer are not stated on the product page.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#ecdca0"
+  glass: "#f5f5f5"
+  opaque: false
+  juice: "#f1e6c2"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#121212"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f4f6"
+  label_colour: "#f2f2f4"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "js_paradisi"

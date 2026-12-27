@@ -93,12 +93,15 @@ review_notes:
 - The house's page text spells the heart balsam two ways (Gurjun in the product block, Gurgan in the notes list); it is the same balsam, stored as gurjun balsam.
 bottle:
   body: "pyramid"
-  shoulders: "square"
-  glass: "#eeeae2"
-  juice: "#e6e8c0"
-  cap: "cylinder"
-  cap_colour: "#f1eee2"
+  shoulders: "chamfered"
+  glass: "#eef0ea"
+  opaque: false
+  juice: "#e4ecc8"
+  cap: "tall-cylinder"
+  cap_colour: "#f2eedd"
   label: "printed"
   label_size: "small"
-  label_colour: "#2a2a28"
+  label_colour: "#3a3a3a"
+  cap_finish: "matte"
+  collar: "none"
   source: "abel_the_apartment"

@@ -94,11 +94,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f0f2f2"
-  juice: "#e8c870"
+  glass: "#f2e4b8"
+  opaque: false
+  juice: "#ecd090"
   cap: "tall-cylinder"
-  cap_colour: "#d8b458"
+  cap_colour: "#c48a4a"
   label: "plate"
   label_size: "large"
-  label_colour: "#b86a38"
+  label_colour: "#c07a3a"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "gt_havana"

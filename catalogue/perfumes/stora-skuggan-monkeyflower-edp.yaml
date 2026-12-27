@@ -85,11 +85,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#efe4cc"
+  glass: "#f4f1e6"
+  opaque: false
+  juice: "#f0e6a8"
   cap: "sphere"
-  cap_colour: "#e8b048"
+  cap_colour: "#e9b04a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#1a1a1a"
+  label_size: "small"
+  label_colour: "#111111"
+  cap_finish: "gloss"
   source: "ss_monkeyflower"

@@ -129,12 +129,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#16161a"
+  glass: "#141414"
   opaque: true
   cap: "block"
-  cap_colour: "#1e1e20"
-  accent: "#c8ccce"
+  cap_colour: "#1a1a1a"
+  accent: "#c8c8c8"
   label: "printed"
   label_size: "large"
-  label_colour: "#c8ccce"
+  label_colour: "#a8a8a8"
+  cap_finish: "wood"
+  collar: "ring"
   source: "bf_rake_and_ruin"

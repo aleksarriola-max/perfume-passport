@@ -87,12 +87,15 @@ review_notes:
   same perfume; sizes are not recorded. Launch year and perfumer are not stated on the page, so they are not_verified.
 bottle:
   body: "pyramid"
-  shoulders: "square"
-  glass: "#eeeae2"
-  juice: "#ece0b4"
-  cap: "cylinder"
-  cap_colour: "#f1eee2"
+  shoulders: "chamfered"
+  glass: "#eef0ea"
+  opaque: false
+  juice: "#eadfb0"
+  cap: "tall-cylinder"
+  cap_colour: "#f2eedd"
   label: "printed"
   label_size: "small"
-  label_colour: "#2a2a28"
+  label_colour: "#3a3a3a"
+  cap_finish: "matte"
+  collar: "none"
   source: "abel_cobalt_amber"

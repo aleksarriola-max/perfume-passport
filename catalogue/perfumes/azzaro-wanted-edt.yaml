@@ -49,15 +49,16 @@ review_notes:
 - Not used - cade (NST only) and juniper (Fashionisto only).
 - Perfumer not verified - only The Fashionisto credits Fabrice Pellegrin.
 bottle:
-  body: "cylinder"
-  shoulders: "rounded"
-  glass: "#f0ecdc"
+  body: "sculpted"
+  shoulders: "square"
+  glass: "#f4edd2"
   opaque: false
-  juice: "#e6c45a"
-  cap: "cylinder"
-  cap_colour: "#b9bcc0"
-  accent: "#9ea2a6"
-  label: "band"
-  label_size: "large"
-  label_colour: "#b9bcc0"
+  juice: "#f0d460"
+  cap: "sculpted"
+  cap_colour: "#c3c7cb"
+  accent: "#d4b24c"
+  label: "none"
+  label_size: "small"
+  label_colour: "#c3c7cb"
+  cap_finish: "metal"
   source: "azzaro_wanted_edt"

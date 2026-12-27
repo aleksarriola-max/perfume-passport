@@ -52,13 +52,17 @@ review_notes:
 - Concentration Parfum (the house's own label) and launch year 2025 ('Released in 2025') are from the house page. No perfumer is named by the house and none was looked up elsewhere.
 - Family, season, occasion and tags are placeholders chosen without any house-named note; overwrite them.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#e8eef0"
-  juice: "#e4e6a0"
+  glass: "#eef0f0"
+  opaque: false
+  juice: "#dcdc9a"
   cap: "cylinder"
-  cap_colour: "#8a8474"
+  cap_colour: "#a8a090"
+  accent: "#3a8a4a"
   label: "band"
   label_size: "small"
-  label_colour: "#cfc4b2"
+  label_colour: "#d8c8a4"
+  cap_finish: "stone"
+  collar: "none"
   source: "h"

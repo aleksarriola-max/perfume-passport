@@ -92,13 +92,17 @@ review_notes:
 - "Concentration and notes come from the house product page (trussardi.com). The page labels top, heart and base notes, so layers are published. Launch year is not stated on the page and no press was searched, so it is not_verified."
 - "The house page credits the perfumer (Nathalie Lorson). It does not give the launch year, so that is not_verified."
 bottle:
-  body: "flask"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#efedea"
-  opaque: true
+  glass: "#f2f2f2"
+  opaque: false
+  juice: "#f0f0f0"
   cap: "dome"
-  cap_colour: "#c8ccd0"
-  accent: "#c8ccd0"
+  cap_colour: "#c0c0c0"
   label: "printed"
   label_size: "small"
+  label_colour: "#9a9a9a"
+  glass_bottom: "#ffffff"
+  cap_finish: "metal"
+  collar: "ring"
   source: "trussardi_page"

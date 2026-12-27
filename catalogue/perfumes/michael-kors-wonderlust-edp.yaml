@@ -111,13 +111,18 @@ review_notes:
 - "Dianthus is recorded as carnation (dianthus is the carnation genus)."
 - "Perfumer not verified: Now Smell This alone credits Aurélien Guichard and Honorine Blanc."
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f2b49a"
-  opaque: true
+  glass: "#fbe6d8"
+  opaque: false
+  juice: "#f6b497"
   cap: "cylinder"
-  cap_colour: "#c9a46a"
-  accent: "#c9a46a"
+  cap_colour: "#d4af37"
+  accent: "#d4af37"
   label: "printed"
   label_size: "small"
+  label_colour: "#d4af37"
+  juice_bottom: "#ee6a45"
+  cap_finish: "metal"
+  collar: "ring"
   source: "mk_wonderlust"

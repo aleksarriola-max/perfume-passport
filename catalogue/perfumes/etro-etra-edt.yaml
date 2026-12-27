@@ -98,13 +98,17 @@ review_notes:
   'Ceylon' is given alone (not 'Ceylon cinnamon'), so it is left out rather than guessed.
 bottle:
   body: "rectangle"
-  shoulders: "rounded"
-  glass: "#f2f2e4"
-  juice: "#e6e8c8"
+  shoulders: "chamfered"
+  glass: "#eef0ec"
+  opaque: false
+  juice: "#e2e4c0"
   cap: "cylinder"
-  cap_colour: "#c4c8cc"
-  accent: "#c4c8cc"
+  cap_colour: "#c9ccd0"
+  accent: "#1a1a1a"
   label: "plate"
   label_size: "large"
-  label_colour: "#f4f2ea"
+  label_colour: "#fbfaf6"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "etro_page"

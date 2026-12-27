@@ -84,12 +84,14 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "chamfered"
-  glass: "#161616"
+  glass: "#141414"
   opaque: true
-  cap: "faceted"
-  cap_colour: "#161616"
+  cap: "block"
+  cap_colour: "#141414"
   accent: "#c9a24a"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
   label_colour: "#c9a24a"
+  cap_finish: "matte"
+  collar: "ring"
   source: "ca_intenso_di_nero"

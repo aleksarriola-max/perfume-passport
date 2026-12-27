@@ -32,13 +32,14 @@ review_notes:
 - Concentration - Azzaro sells it as "Eau de Parfum Intense". It's recorded as Eau de Parfum because the fixed list has no Intense. A reviewer should confirm that this is the version meant.
 - Launch year 2021 rests on NST alone (it announced the launch on 14 Apr 2021), so it's not verified. No perfumer was found.
 bottle:
-  body: "cylinder"
-  shoulders: "rounded"
-  glass: "#1a1a1a"
+  body: "sculpted"
+  shoulders: "square"
+  glass: "#141414"
   opaque: true
-  cap: "cylinder"
+  cap: "sculpted"
   cap_colour: "#141414"
-  label: "printed"
+  label: "none"
   label_size: "small"
-  label_colour: "#9a9a9a"
+  label_colour: "#141414"
+  cap_finish: "matte"
   source: "azzaro_tmw_edpi"

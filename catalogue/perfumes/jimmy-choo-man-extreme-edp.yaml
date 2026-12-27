@@ -77,14 +77,16 @@ review_notes:
   - Notes and layers come from the Product Details panel of the house page (Coty licence, D-010). Launch year and perfumer are not on the page and no press was searched, so both are not_verified.
   - "Pyramid as labelled on the house page. Red thyme is stored as thyme with the display name kept."
 bottle:
-  body: "flask"
-  shoulders: "rounded"
-  glass: "#a3162b"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#c8102e"
   opaque: true
   cap: "cylinder"
-  cap_colour: "#9c1428"
-  accent: "#b9bdc2"
+  cap_colour: "#c8102e"
+  accent: "#c0c0c4"
   label: "printed"
-  label_size: "large"
-  label_colour: "#d8b98c"
+  label_size: "small"
+  label_colour: "#f0d9d0"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "jc_man_extreme"

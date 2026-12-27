@@ -104,13 +104,18 @@ review_notes:
 - Read on the brand's Belgian webshop atelierrebul.be (titled "Official Webshop"); the 125 ml page was used, the 12 ml and
   50 ml pages share the same text.
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f2f2ee"
-  juice: "#ece4d0"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#ece0c0"
   cap: "cylinder"
-  cap_colour: "#c9a44c"
+  cap_colour: "#c8a050"
+  accent: "#1c1c1c"
   label: "plate"
   label_size: "large"
-  label_colour: "#e4e2dc"
+  label_colour: "#e4e0dc"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

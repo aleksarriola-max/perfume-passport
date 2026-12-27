@@ -96,12 +96,17 @@ review_notes:
   not stated, so they are not_verified. Country is not stated on the pages read.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#e8eef0"
-  juice: "#d88a18"
+  shoulders: "rounded"
+  glass: "#f0c060"
+  opaque: false
+  juice: "#e8a317"
   cap: "cylinder"
-  cap_colour: "#c8845a"
+  cap_colour: "#b87349"
+  accent: "#d9a76a"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9a070"
+  label_colour: "#d9a76a"
+  juice_bottom: "#c9780f"
+  cap_finish: "metal"
+  collar: "none"
   source: "ojar_halwa_kiss"

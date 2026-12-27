@@ -102,12 +102,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#141416"
+  glass: "#141414"
   opaque: true
   cap: "block"
-  cap_colour: "#1c1c1c"
-  accent: "#c8ccce"
+  cap_colour: "#1a1a1a"
+  accent: "#c8c8c8"
   label: "printed"
   label_size: "large"
-  label_colour: "#c8ccce"
+  label_colour: "#b8b8b8"
+  cap_finish: "wood"
+  collar: "ring"
   source: "bf_iron_duke"

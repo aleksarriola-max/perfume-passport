@@ -63,14 +63,17 @@ review_notes:
 - 'Draft: only 2 verified note(s); the ship rule needs 4.'
 - Concentration, notes and any perfumer or year come from the house's US product page (bulgari.com/en-us), read from its Olfactive Notes panel and description.
 bottle:
-  body: "oval"
+  body: "square"
   shoulders: "rounded"
-  glass: "#e0202a"
-  opaque: true
-  cap: "faceted"
-  cap_colour: "#f2a0b4"
-  accent: "#d9a58f"
+  glass: "#e8283a"
+  opaque: false
+  juice: "#e8283a"
+  cap: "flared"
+  cap_colour: "#f2a0b8"
+  accent: "#d9a88a"
   label: "printed"
   label_size: "small"
-  label_colour: "#f6e6e0"
+  label_colour: "#f8d8de"
+  cap_finish: "glass"
+  collar: "ring"
   source: "bvlgari_41241"

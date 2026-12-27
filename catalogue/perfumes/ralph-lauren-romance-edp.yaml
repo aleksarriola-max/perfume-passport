@@ -114,13 +114,16 @@ review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
   - "'Velvety soft woods' is too generic to be a note."
 bottle:
-  body: "square"
-  shoulders: "rounded"
-  glass: "#eef1f0"
+  body: "rectangle"
+  shoulders: "square"
+  glass: "#f2f2f2"
   opaque: false
-  juice: "#f4e4e6"
+  juice: "#f4f4f6"
   cap: "cylinder"
-  cap_colour: "#c4c7ca"
+  cap_colour: "#c4c6c9"
   label: "printed"
   label_size: "small"
+  label_colour: "#9a9a9a"
+  cap_finish: "metal"
+  collar: "ring"
   source: "rl_romance"

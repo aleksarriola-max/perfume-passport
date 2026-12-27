@@ -106,12 +106,16 @@ review_notes:
 - 'Launch year: Now Smell This (Jun 2005) says US launch at Nordstrom in July 2005 but believed it had appeared in duty free the year before; Happi dates the US rollout to 2005. Reviewer: check whether a 2004 travel-retail launch should make this disputed.'
 - 'Refresh 2026-12-13: source moved to the current Australian product page. It confirms the Eau de Toilette and Alberto Morillas, and names lotus, white peony, nashi pear, bamboo accord, balsa wood accord and crystal musks, matching the editorial-page pyramid. It says the flacon was redesigned with the scent unchanged. No claim changed. The heliotrope remark above refers to the old page and was not re-checked on the new one.'
 bottle:
-  body: sculpted
-  shoulders: rounded
-  glass: "#f1efed"
-  juice: "#f6efe8"
-  cap: sculpted
-  cap_colour: "#d8b6a2"
-  label: printed
-  label_size: small
-  source: bvlgari_omnia_cryst
+  body: "round"
+  shoulders: "rounded"
+  glass: "#f6ebe7"
+  opaque: false
+  juice: "#f5e2dc"
+  cap: "sculpted"
+  cap_colour: "#eac9c0"
+  accent: "#d9a898"
+  label: "none"
+  label_size: "small"
+  label_colour: "#d9a898"
+  cap_finish: "glass"
+  source: "bvlgari_omnia_cryst"

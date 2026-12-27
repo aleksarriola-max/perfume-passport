@@ -76,17 +76,19 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: rectangle
-  shoulders: rounded
-  glass: '#141414'
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#0f0f10"
   opaque: true
-  cap: cylinder
-  cap_colour: '#1b1b1d'
-  accent: '#b8bcc0'
-  label: plate
-  label_size: large
-  label_colour: '#e8e8e8'
-  source: atk_page
+  cap: "flared"
+  cap_colour: "#1a1a1a"
+  label: "plate"
+  label_size: "large"
+  label_colour: "#e7e9ea"
+  cap_finish: "matte"
+  label_shape: "round"
+  texture: "smooth"
+  source: "atk_page"
 image:
   status: placeholder
 sources:

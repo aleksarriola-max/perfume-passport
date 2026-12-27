@@ -52,13 +52,16 @@ review_notes:
 - Concentration Parfum (the house's own label) and launch year 2014 ('Released in 2014') are from the house page. No perfumer is named by the house and none was looked up elsewhere.
 - Family, season, occasion and tags are placeholders chosen without any house-named note; overwrite them.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "chamfered"
-  glass: "#e8eef0"
-  juice: "#5e6a3a"
+  glass: "#eef0f0"
+  opaque: false
+  juice: "#5a6a3c"
   cap: "cylinder"
-  cap_colour: "#9a7a42"
+  cap_colour: "#8a7440"
   label: "band"
   label_size: "small"
-  label_colour: "#d9c79c"
+  label_colour: "#d8c8a4"
+  cap_finish: "metal"
+  collar: "none"
   source: "h"

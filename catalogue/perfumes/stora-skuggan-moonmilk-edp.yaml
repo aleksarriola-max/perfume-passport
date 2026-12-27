@@ -83,11 +83,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#e0dca0"
+  glass: "#f4f1e6"
+  opaque: false
+  juice: "#e6e5a8"
   cap: "sphere"
-  cap_colour: "#e8d098"
+  cap_colour: "#d9bf8a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#1a1a1a"
+  label_size: "small"
+  label_colour: "#111111"
+  cap_finish: "gloss"
   source: "ss_moonmilk"

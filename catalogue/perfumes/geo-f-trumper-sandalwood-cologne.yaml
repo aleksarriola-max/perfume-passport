@@ -106,11 +106,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f0f2f2"
-  juice: "#e8d078"
+  glass: "#f6f0d8"
+  opaque: false
+  juice: "#ecd98a"
   cap: "tall-cylinder"
-  cap_colour: "#d8b458"
+  cap_colour: "#d4b060"
   label: "plate"
   label_size: "large"
-  label_colour: "#e0a020"
+  label_colour: "#8a5a1a"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "gt_sandalwood"

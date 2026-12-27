@@ -88,12 +88,15 @@ review_notes:
 bottle:
   body: "round"
   shoulders: "rounded"
-  glass: "#d6194a"
-  opaque: true
+  glass: "#d8164f"
+  opaque: false
+  juice: "#d9154d"
   cap: "sphere"
-  cap_colour: "#c8ccd0"
-  accent: "#e0245e"
-  label: "band"
+  cap_colour: "#c9c9cd"
+  accent: "#e0185a"
+  label: "none"
   label_size: "small"
-  label_colour: "#ffffff"
+  label_colour: "#d8164f"
+  cap_finish: "metal"
+  collar: "ring"
   source: "nr_page"

@@ -104,13 +104,14 @@ review_notes:
 - This is the green-bottle original. The house page gives the notes by layer, Carlos Benaim and the 1978 debut.
 bottle:
   body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#0f5a24"
+  shoulders: "square"
+  glass: "#0d5a2a"
   opaque: false
-  juice: "#1a5e22"
+  juice: "#0f5c2c"
   cap: "dome"
-  cap_colour: "#c9a24a"
-  accent: "#c9a24a"
+  cap_colour: "#c9a24b"
   label: "printed"
   label_size: "large"
+  label_colour: "#d4af37"
+  cap_finish: "metal"
   source: "rl_polo"

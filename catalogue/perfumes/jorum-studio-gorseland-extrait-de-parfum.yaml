@@ -104,13 +104,17 @@ review_notes:
 - 'Named in the page prose or elsewhere but not in the labelled note lists, or not a clear single note, so excluded: milk-vetch, gorsewood, zdravetz, kush.'
 - Launch year and perfumer are not stated on the product page.
 bottle:
-  body: "rectangle"
+  body: "tall"
   shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#f0e070"
+  glass: "#f5f5f5"
+  opaque: false
+  juice: "#efe3a0"
   cap: "cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#121212"
   label: "plate"
   label_size: "large"
-  label_colour: "#f0e000"
+  label_colour: "#f2e00a"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "rect"
   source: "js_gorseland"

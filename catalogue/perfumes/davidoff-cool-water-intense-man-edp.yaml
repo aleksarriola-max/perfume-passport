@@ -68,11 +68,13 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#27486e"
-  juice: "#1a3d66"
-  cap: "block"
+  glass: "#14305a"
+  opaque: false
+  juice: "#153a6b"
+  cap: "cylinder"
   cap_colour: "#111111"
   label: "printed"
   label_size: "small"
-  label_colour: "#d8e0ea"
+  label_colour: "#c9d6ea"
+  cap_finish: "gloss"
   source: "dav_page"

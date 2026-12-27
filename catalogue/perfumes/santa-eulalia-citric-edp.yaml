@@ -89,13 +89,16 @@ review_notes:
 - 'Named only in the house prose, not in its pyramid, so excluded: moss (prose only).'
 - Concentration and the top, heart and base pyramid come from the house's own product page, which labels the three layers.
 bottle:
-  body: "tall"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#f2f2f2"
-  opaque: true
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#efe9c8"
   cap: "cylinder"
-  cap_colour: "#151515"
-  label: "printed"
+  cap_colour: "#111111"
+  label: "band"
   label_size: "large"
-  label_colour: "#f2f2f2"
+  label_colour: "#f4f4f4"
+  cap_finish: "gloss"
+  texture: "smooth"
   source: "se_citric"

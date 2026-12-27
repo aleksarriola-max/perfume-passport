@@ -89,12 +89,17 @@ review_notes:
   not stated, so they are not_verified. Country is not stated on the pages read.
 bottle:
   body: "cylinder"
-  shoulders: "square"
-  glass: "#e8eef0"
-  juice: "#1a6a48"
+  shoulders: "rounded"
+  glass: "#1a7a58"
+  opaque: false
+  juice: "#0b5a3e"
   cap: "cylinder"
-  cap_colour: "#c8845a"
+  cap_colour: "#b87349"
+  accent: "#d9a76a"
   label: "printed"
   label_size: "small"
-  label_colour: "#d9a070"
+  label_colour: "#d9a76a"
+  juice_bottom: "#0f6b4a"
+  cap_finish: "metal"
+  collar: "none"
   source: "ojar_wood_whisper"

@@ -94,13 +94,17 @@ review_notes:
     clove note, so clove is left out.
   - "Refresh 2026-12-13: source moved to the current international product page (the en-ww path no longer resolves). It confirms the Eau de Toilette, the 1948 creation, Francis Fabron, and the labelled pyramid (top carnation, gardenia; heart Centifolia rose, Grasse jasmine; base Mysore sandalwood, iris). No claim changed."
 bottle:
-  body: sculpted
-  shoulders: rounded
-  glass: "#f6f1e6"
-  juice: "#e8c158"
-  cap: sculpted
-  cap_colour: "#eef0f2"
-  label: plate
-  label_size: small
-  label_colour: "#c8a24c"
-  source: nr_adt_edt
+  body: "sculpted"
+  shoulders: "rounded"
+  glass: "#f8f3e2"
+  opaque: false
+  juice: "#f0cf62"
+  cap: "sculpted"
+  cap_colour: "#f3f3f0"
+  accent: "#c9a45c"
+  label: "none"
+  label_size: "small"
+  label_colour: "#c9a45c"
+  cap_finish: "glass"
+  collar: "ring"
+  source: "nr_adt_edt"

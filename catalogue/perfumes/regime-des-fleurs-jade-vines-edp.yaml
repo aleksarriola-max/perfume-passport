@@ -78,13 +78,17 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration and the top, heart and base pyramid come from the house's own product page. Launch year and perfumer are not stated for this product, so they are not_verified.
 bottle:
-  body: "cylinder"
+  body: "rectangle"
   shoulders: "square"
   glass: "#eef0ee"
-  juice: "#ecebd0"
+  opaque: false
+  juice: "#e4e0b8"
   cap: "sphere"
-  cap_colour: "#8fa088"
+  cap_colour: "#6e8068"
   label: "plate"
   label_size: "large"
-  label_colour: "#d8dcd8"
+  label_colour: "#e8e8e4"
+  cap_finish: "gloss"
+  collar: "none"
+  label_shape: "arch"
   source: "rdf_jade_vines"

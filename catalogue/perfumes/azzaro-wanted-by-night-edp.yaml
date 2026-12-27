@@ -51,14 +51,16 @@ review_notes:
 - The house page (English and French) describes only a woody, ambery, spicy accord and names no materials, so no notes were recorded.
 - Perfumer and launch year are not on the house page and were not verified.
 bottle:
-  body: "cylinder"
-  shoulders: "rounded"
-  glass: "#6e6a66"
-  juice: "#c4701c"
-  cap: "cylinder"
-  cap_colour: "#7a7570"
-  accent: "#a8a39d"
-  label: "printed"
+  body: "sculpted"
+  shoulders: "square"
+  glass: "#6e6a68"
+  opaque: false
+  juice: "#d27a1a"
+  cap: "sculpted"
+  cap_colour: "#7a7673"
+  label: "none"
   label_size: "small"
-  label_colour: "#9a958f"
+  label_colour: "#7a7673"
+  juice_bottom: "#c06810"
+  cap_finish: "metal"
   source: "h"

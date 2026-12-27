@@ -70,12 +70,15 @@ review_notes:
 - Year and perfumer not stated on the page and not verified. The page shows both a price and some out-of-stock text; stock is unclear.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#16171a"
+  shoulders: "chamfered"
+  glass: "#151515"
   opaque: true
   cap: "block"
-  cap_colour: "#111214"
+  cap_colour: "#1c1c1c"
   label: "printed"
-  label_size: "large"
-  label_colour: "#c8c8cc"
+  label_size: "small"
+  label_colour: "#c8c8c8"
+  cap_finish: "gloss"
+  collar: "none"
+  texture: "striped"
   source: "im_nuit"

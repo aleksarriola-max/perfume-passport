@@ -96,13 +96,18 @@ review_notes:
 - Launch year and perfumer not given in the page text (the page says the name refers to the founding year of the house, which
   is not a launch year).
 bottle:
-  body: "tall"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f2f2ee"
-  juice: "#e8e6e2"
+  glass: "#f4f4f4"
+  opaque: false
+  juice: "#f0ecd8"
   cap: "cylinder"
-  cap_colour: "#c9a44c"
+  cap_colour: "#c8a050"
+  accent: "#1c1c1c"
   label: "plate"
   label_size: "large"
-  label_colour: "#c8c6c0"
+  label_colour: "#d8d4cc"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

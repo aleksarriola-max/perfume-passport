@@ -93,13 +93,15 @@ review_notes:
 - '''Orange Brandy'' is mapped to brandy with the house wording as display; a reviewer may prefer to drop it. Launch year
   and perfumer not on the page.'
 bottle:
-  body: "cylinder"
+  body: "square"
   shoulders: "rounded"
-  glass: "#8a2028"
-  juice: "#7a1018"
+  glass: "#8a1a28"
+  opaque: false
+  juice: "#6d0f1d"
   cap: "cylinder"
-  cap_colour: "#f8f8f8"
+  cap_colour: "#f6f6f4"
   label: "printed"
   label_size: "small"
-  label_colour: "#f4f0ec"
+  label_colour: "#f4f4f4"
+  cap_finish: "matte"
   source: "h"

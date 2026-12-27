@@ -89,14 +89,19 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - "Eau de Parfum comes from the product page title (\"Buy ... an Eau de Parfum\"); the notes and the 'Interpreted by' perfumer credit come from the same house page. Launch year is not stated, so it is not_verified. House wording kept as display where it differs from the catalogue note. The page labels head, heart and base notes; head is taken as top. The chestnut and chantilly accords are not recorded."
 bottle:
-  body: "rectangle"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f6f1e2"
-  opaque: true
-  cap: "faceted"
-  cap_colour: "#d9bf74"
-  accent: "#d9bf74"
+  glass: "#f6f3e6"
+  opaque: false
+  juice: "#f3d77a"
+  cap: "sculpted"
+  cap_colour: "#d9bb6a"
+  accent: "#d9bb6a"
   label: "printed"
   label_size: "large"
-  label_colour: "#c9b878"
+  label_colour: "#2a2a2a"
+  juice_bottom: "#fbf8ee"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "mm_madeleine"

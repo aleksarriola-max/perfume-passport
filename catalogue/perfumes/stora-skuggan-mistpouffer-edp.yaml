@@ -86,11 +86,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#eef0f2"
-  juice: "#e0d070"
+  glass: "#f4f1e6"
+  opaque: false
+  juice: "#eee39a"
   cap: "sphere"
-  cap_colour: "#ece6ee"
+  cap_colour: "#e6dcea"
   label: "printed"
-  label_size: "large"
-  label_colour: "#1a1a1a"
+  label_size: "small"
+  label_colour: "#111111"
+  cap_finish: "gloss"
   source: "ss_mistpouffer"

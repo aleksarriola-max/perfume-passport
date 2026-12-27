@@ -57,11 +57,13 @@ review_notes:
 bottle:
   body: "square"
   shoulders: "square"
-  glass: "#7a8a20"
-  juice: "#8a6a10"
+  glass: "#6b6a14"
+  opaque: false
+  juice: "#7a7a16"
   cap: "sphere"
-  cap_colour: "#7a9a10"
+  cap_colour: "#8a9a14"
   label: "printed"
   label_size: "small"
-  label_colour: "#a8b050"
+  label_colour: "#d8d890"
+  cap_finish: "gloss"
   source: "ss_pine"
