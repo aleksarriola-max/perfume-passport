@@ -116,13 +116,19 @@ review_notes:
 - The Interparfums page lists a different pyramid (peach, plum, jasmine, rose, patchouli, vanilla) and no concentration; it
   is not used for notes. Now Smell This says Olivier Cresp retooled the scent in 1989.
 bottle:
-  body: "oval"
+  body: "round"
   shoulders: "rounded"
-  glass: "#f2ece4"
-  juice: "#e8872a"
+  glass: "#f4e4cc"
+  opaque: false
+  juice: "#ee8c1e"
   cap: "flared"
-  cap_colour: "#c9a24a"
+  cap_colour: "#d6b04c"
+  accent: "#d6b04c"
   label: "printed"
   label_size: "small"
-  label_colour: "#f1c98a"
+  label_colour: "#f0d8a8"
+  glass_bottom: "#f0f0f0"
+  cap_finish: "metal"
+  collar: "ring"
+  texture: "smooth"
   source: "h"

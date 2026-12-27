@@ -83,13 +83,19 @@ review_notes:
   and geranium come from the landing page only.
 - No launch year or perfumer on the house page; both not verified (no further lookup beyond the house page).
 bottle:
-  body: "square"
-  shoulders: "chamfered"
-  glass: "#b8452a"
-  juice: "#e8782c"
+  body: "rectangle"
+  shoulders: "rounded"
+  glass: "#8a2410"
+  opaque: false
+  juice: "#e0561a"
   cap: "sculpted"
-  cap_colour: "#5a1c14"
-  accent: "#c98a4a"
+  cap_colour: "#5a1a12"
+  accent: "#d98a3a"
   label: "none"
   label_size: "small"
+  label_colour: "#8a2410"
+  juice_bottom: "#f08a22"
+  glass_bottom: "#6a1608"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "h"

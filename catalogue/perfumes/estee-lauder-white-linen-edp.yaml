@@ -109,14 +109,18 @@ review_notes:
   page titled plain 'White Linen'. Check that the two are not the same product renamed.
 - The '1992' in the house URL is a category number, not a year.
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#eef1f0"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#eef0ee"
   opaque: false
-  juice: "#e6dd9a"
-  cap: "tall-cylinder"
-  cap_colour: "#e3d79c"
-  accent: "#c9a24a"
+  juice: "#e8e6a8"
+  cap: "sculpted"
+  cap_colour: "#e8e0b4"
+  accent: "#c9a64a"
   label: "printed"
   label_size: "small"
+  label_colour: "#c9a64a"
+  cap_finish: "gloss"
+  collar: "none"
+  texture: "smooth"
   source: "el_white_linen"

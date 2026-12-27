@@ -73,14 +73,16 @@ review_notes:
 - The house's key-notes line reads 'lavender, amber apple, spearmint, citrus, cinnamon, and cranberry'. 'Amber apple' is recorded as apple with that display; 'citrus' alone is not a note. No layers.
 - Launch year and perfumer not verified.
 bottle:
-  body: "faceted"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#eff1f2"
-  juice: "#e9ebe6"
+  glass: "#f2f4f6"
+  opaque: false
+  juice: "#e4e9ec"
   cap: "cylinder"
-  cap_colour: "#c9ccd0"
-  accent: "#b8bbc0"
+  cap_colour: "#c9ccd1"
   label: "printed"
   label_size: "large"
-  label_colour: "#1c2c6b"
+  label_colour: "#1b2a5c"
+  cap_finish: "metal"
+  collar: "ring"
   source: "t"

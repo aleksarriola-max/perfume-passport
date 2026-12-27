@@ -119,14 +119,18 @@ review_notes:
 - 'Notes are the materials the house page lists under its own labels (notas de topo, corpo, fundo). Left out as unclear or generic: pataqueira, aquatic notes, the sun accord and the Brazilwood-flower accord. The stored copy of this page is dated 10 Dec 2026. House family: amadeirado, subfamily especiado.'
 - 'Launch year and perfumer not verified: the house page gives neither, and no press source was looked up. Natura''s Essencial line has other products not written in this batch (Sentir Intenso, Atrai, Oud Vanilla and the feminine versions).'
 bottle:
-  body: "square"
+  body: "faceted"
   shoulders: "square"
-  glass: "#ead8d0"
-  juice: "#9a2a30"
+  glass: "#a35a52"
+  opaque: false
+  juice: "#b3363f"
   cap: "block"
-  cap_colour: "#2e2a2a"
-  accent: "#b8903c"
+  cap_colour: "#242120"
+  accent: "#c9a24a"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f0e0d8"
+  label_size: "small"
+  label_colour: "#f3e4de"
+  juice_bottom: "#7a2a22"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nat_essencial-ato-masculino"

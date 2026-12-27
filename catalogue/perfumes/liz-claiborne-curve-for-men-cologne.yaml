@@ -59,14 +59,17 @@ review_notes:
 - The page words it 'Cologne Spray' under an 'Eau de Cologne' category; the concentration follows the assignment (Cologne). The page does not say which company runs the site.
 - Launch year and perfumer not stated by the house; not verified.
 bottle:
-  body: "square"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#eef0e0"
-  juice: "#7a7a2a"
-  cap: "dome"
-  cap_colour: "#f0902a"
-  accent: "#b8bcc0"
-  label: "printed"
-  label_size: "large"
-  label_colour: "#d8d0a8"
+  glass: "#c6c98a"
+  opaque: false
+  juice: "#6e7a22"
+  cap: "sphere"
+  cap_colour: "#f08a2c"
+  accent: "#d9a24a"
+  label: "none"
+  label_size: "small"
+  label_colour: "#c9c69a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "c"

@@ -132,14 +132,18 @@ review_notes:
 - 'Notes are the materials the house page lists under its own labels (notas de topo, corpo, fundo). The house''s family line is amadeirado (woody) with an aromatic subfamily.'
 - 'Launch year and perfumer not verified: the house page gives neither, and no press source was looked up. Natura''s Essencial line has other products not written in this batch (Sentir Intenso, Atrai, Oud Vanilla and the feminine versions).'
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "square"
-  glass: "#f0eadc"
-  juice: "#d9861c"
+  glass: "#ece5d0"
+  opaque: false
+  juice: "#c9741c"
   cap: "block"
-  cap_colour: "#3a3030"
-  accent: "#b8bab8"
+  cap_colour: "#4a403b"
+  accent: "#b8b5ad"
   label: "printed"
-  label_size: "large"
-  label_colour: "#f2e6d0"
+  label_size: "small"
+  label_colour: "#f5efe6"
+  juice_bottom: "#b8620f"
+  cap_finish: "matte"
+  collar: "ring"
   source: "nat_essencial-masculino"

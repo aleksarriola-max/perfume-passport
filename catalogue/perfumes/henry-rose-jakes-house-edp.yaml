@@ -80,12 +80,15 @@ review_notes:
 - 'Launch year not verified: Refinery29 (April 2019, from its URL) names Jake''s House in Henry Rose''s five-scent launch, but it is a single source. The Healthy (2022) says the brand launched with five scents in 2019 without naming them.'
 - 'Perfumer not verified: the house page credits Michelle Pfeiffer as founder and creator, and the press says IFF perfumers made the line, but no source names the perfumer of this scent.'
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#e8ecee"
-  juice: "#f2f4f4"
+  glass: "#e9eef0"
+  opaque: false
+  juice: "#e4e9ec"
   cap: "cylinder"
-  cap_colour: "#3a3836"
+  cap_colour: "#2a2523"
   label: "printed"
-  label_size: "large"
+  label_size: "small"
+  label_colour: "#2a2a2a"
+  cap_finish: "matte"
   source: "hr_jh"

@@ -91,11 +91,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f2f2ee"
-  juice: "#e0e4a0"
+  glass: "#f3f3ef"
+  opaque: false
+  juice: "#e3e8a6"
   cap: "sphere"
-  cap_colour: "#e4e4f0"
+  cap_colour: "#f1f1f4"
   label: "plate"
   label_size: "small"
   label_colour: "#ffffff"
+  cap_finish: "glass"
+  label_shape: "rect"
   source: "sj_venus"

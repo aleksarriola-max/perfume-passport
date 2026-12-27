@@ -88,13 +88,16 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Launch year and perfumer are not on the house page and were not verified.
 bottle:
-  body: "cylinder"
+  body: "round"
   shoulders: "rounded"
-  glass: "#7a3c10"
-  opaque: true
+  glass: "#8a4a16"
+  opaque: false
+  juice: "#7a3f12"
   cap: "cylinder"
-  cap_colour: "#121212"
+  cap_colour: "#141414"
   label: "printed"
   label_size: "small"
-  label_colour: "#f1e6d6"
+  label_colour: "#e8c9a0"
+  glass_bottom: "#5c2e0c"
+  cap_finish: "matte"
   source: "h"

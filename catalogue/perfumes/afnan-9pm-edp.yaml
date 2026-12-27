@@ -110,13 +110,16 @@ review_notes:
 - 'Launch year and perfumer not verified: neither house page gives them and no reliable press source was found (only blogs and shops).'
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#eceef0"
-  juice: "#dcdee0"
+  shoulders: "rounded"
+  glass: "#f1f2f4"
+  opaque: false
+  juice: "#e4e5e8"
   cap: "sphere"
-  cap_colour: "#b4b6ba"
-  accent: "#b4b6ba"
+  cap_colour: "#cfd2d6"
+  accent: "#ffffff"
   label: "plate"
   label_size: "large"
-  label_colour: "#1c1c1e"
+  label_colour: "#151515"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "afnan_9pm_us"

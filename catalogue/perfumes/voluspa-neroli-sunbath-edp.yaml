@@ -90,13 +90,17 @@ review_notes:
 - Editorial values are a curator draft for Aleks to overwrite.
 - Concentration and the top, middle and base notes come from the house's own product page (55 ml Eau De Parfum). Launch year and perfumer are not stated, so they are not_verified.
 bottle:
-  body: "cylinder"
-  shoulders: "chamfered"
-  glass: "#cfe4f2"
-  juice: "#9cc8ea"
-  cap: "cylinder"
-  cap_colour: "#141414"
+  body: "square"
+  shoulders: "square"
+  glass: "#f4f4f2"
+  opaque: false
+  juice: "#8fc7ec"
+  cap: "block"
+  cap_colour: "#121212"
   label: "plate"
   label_size: "small"
-  label_colour: "#141414"
+  label_colour: "#121212"
+  cap_finish: "gloss"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "src_voluspa_neroli_sunbath_edp"

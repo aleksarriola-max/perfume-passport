@@ -95,11 +95,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f2f2ee"
-  juice: "#e4e0a8"
+  glass: "#f3f3ef"
+  opaque: false
+  juice: "#e8e3b0"
   cap: "sphere"
-  cap_colour: "#e4e4f0"
+  cap_colour: "#f1f1f4"
   label: "plate"
   label_size: "small"
   label_colour: "#ffffff"
+  cap_finish: "glass"
+  label_shape: "rect"
   source: "sj_vanilla_nomad"

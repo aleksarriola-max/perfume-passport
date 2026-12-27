@@ -119,13 +119,18 @@ review_notes:
   1881 Pour Homme', which is the assigned name, so the name is kept.
 - 'Launch year and perfumer not verified: the house page gives neither and no second source was reached in this batch.'
 bottle:
-  body: "rectangle"
-  shoulders: "chamfered"
-  glass: "#f0f0e8"
-  juice: "#e6e4b0"
+  body: "square"
+  shoulders: "square"
+  glass: "#eef0d6"
+  opaque: false
+  juice: "#dfe2a8"
   cap: "cylinder"
-  cap_colour: "#b8bcc0"
-  accent: "#9a9ea4"
+  cap_colour: "#b4b8bd"
+  accent: "#7d8185"
   label: "none"
   label_size: "small"
+  label_colour: "#dfe2a8"
+  cap_finish: "metal"
+  collar: "wide"
+  texture: "crackle"
   source: "h"

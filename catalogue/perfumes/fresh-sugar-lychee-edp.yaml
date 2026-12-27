@@ -92,13 +92,18 @@ review_notes:
 - The house labels its base layer 'soul notes'; it is stored as the base layer. Launch
   year and perfumer are not stated, so they are not_verified.
 bottle:
-  body: "rectangle"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f0f2f2"
-  juice: "#f6e0e4"
+  glass: "#f1f3f3"
+  opaque: false
+  juice: "#f3e6e8"
   cap: "cylinder"
-  cap_colour: "#b8bcc0"
+  cap_colour: "#a8abb0"
   label: "plate"
-  label_size: "large"
-  label_colour: "#e8a0b0"
+  label_size: "small"
+  label_colour: "#efc2c6"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "fr_sugar_lychee"

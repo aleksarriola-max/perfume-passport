@@ -84,13 +84,16 @@ review_notes:
 - Launch year and perfumer not named on the house page; none verified.
 bottle:
   body: "rectangle"
-  shoulders: "square"
-  glass: "#f2f2f0"
-  juice: "#e6cc20"
+  shoulders: "rounded"
+  glass: "#f2f4f5"
+  opaque: false
+  juice: "#e6b81c"
   cap: "cylinder"
-  cap_colour: "#c9a84e"
-  accent: "#b8903c"
+  cap_colour: "#d4b25c"
+  accent: "#c9a24f"
   label: "plate"
-  label_size: "large"
-  label_colour: "#d8b860"
+  label_size: "small"
+  label_colour: "#f3e7b8"
+  cap_finish: "metal"
+  label_shape: "rect"
   source: "h"

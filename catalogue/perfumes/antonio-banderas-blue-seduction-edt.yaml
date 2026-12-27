@@ -106,12 +106,15 @@ review_notes:
   - Pyramid labels come from the house page (salida, corazón, fondo).
 bottle:
   body: "square"
-  shoulders: "rounded"
-  glass: "#e3edf7"
+  shoulders: "square"
+  glass: "#dbe9f5"
   opaque: false
-  juice: "#3f7ee0"
+  juice: "#2f7fd6"
   cap: "block"
-  cap_colour: "#f2f2f2"
+  cap_colour: "#e6e8ec"
   label: "printed"
   label_size: "small"
+  label_colour: "#2a5fb0"
+  juice_bottom: "#4a9be6"
+  cap_finish: "metal"
   source: "banderas_blue_seduction"

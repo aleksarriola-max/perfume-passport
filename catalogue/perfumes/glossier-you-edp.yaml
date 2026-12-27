@@ -90,12 +90,19 @@ review_notes:
 - Into The Gloss is Glossier's own editorial site, so it is recorded as official; Now Smell This independently names the same
   two perfumers and the 2017 launch.
 bottle:
-  body: "rectangle"
+  body: "cylinder"
   shoulders: "rounded"
-  glass: "#f3d9d6"
-  juice: "#f6e6e2"
+  glass: "#f6dede"
+  opaque: false
+  juice: "#f4d0d2"
   cap: "cylinder"
-  cap_colour: "#d6202e"
-  label: "printed"
+  cap_colour: "#d8182c"
+  label: "none"
   label_size: "small"
+  label_colour: "#f0f0f0"
+  juice_bottom: "#f4f4f4"
+  glass_bottom: "#f4f6f6"
+  cap_finish: "gloss"
+  collar: "none"
+  texture: "smooth"
   source: "glossier_you"

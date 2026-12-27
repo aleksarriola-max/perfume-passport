@@ -102,11 +102,13 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#8a8680"
-  opaque: true
+  glass: "#a59f94"
+  opaque: false
+  juice: "#8b867b"
   cap: "sculpted"
-  cap_colour: "#d4b46a"
+  cap_colour: "#d3b565"
   label: "printed"
   label_size: "small"
-  label_colour: "#d4b46a"
+  label_colour: "#d3b565"
+  cap_finish: "metal"
   source: "src_merit_retrospect_extrait"

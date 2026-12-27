@@ -92,13 +92,18 @@ review_notes:
 - The house labels its base layer 'soul notes'; it is stored as the base layer. Launch
   year and perfumer are not stated, so they are not_verified.
 bottle:
-  body: "rectangle"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#f0f2f2"
-  juice: "#f6dce0"
+  glass: "#f1f3f3"
+  opaque: false
+  juice: "#f6dde0"
   cap: "cylinder"
-  cap_colour: "#b8bcc0"
+  cap_colour: "#a8abb0"
   label: "plate"
-  label_size: "large"
-  label_colour: "#e0607a"
+  label_size: "small"
+  label_colour: "#ea7f8a"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "fr_rose_morning"

@@ -107,13 +107,17 @@ review_notes:
 - 'Notes follow the current house page (top, mid, base labelled). The 2020 release had pear instead of quince and no marshmallow in the top; following the current-formula rule, the page''s list is used and pear is left out.'
 - 'Perfumer not verified: the release credits only Firmenich, the company; no press credit was searched within the lookup budget.'
 bottle:
-  body: "sculpted"
+  body: "round"
   shoulders: "rounded"
-  glass: "#ddd0ea"
-  juice: "#cbb5e0"
+  glass: "#f1f1f6"
+  opaque: false
+  juice: "#d9c6ea"
   cap: "faceted"
-  cap_colour: "#ebeaf0"
-  accent: "#c0c2c8"
-  label: "printed"
+  cap_colour: "#e8eaf2"
+  accent: "#c0c3cc"
+  label: "none"
   label_size: "small"
+  label_colour: "#e8e8ee"
+  cap_finish: "glass"
+  collar: "ring"
   source: "ag_rem"

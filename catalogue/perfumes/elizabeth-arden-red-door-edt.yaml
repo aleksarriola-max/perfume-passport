@@ -111,11 +111,15 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#d41c20"
+  glass: "#c8141a"
   opaque: true
   cap: "block"
-  cap_colour: "#ece8e0"
-  accent: "#c9a24a"
+  cap_colour: "#e4e8ee"
+  accent: "#c8a050"
   label: "printed"
   label_size: "small"
+  label_colour: "#e8c890"
+  cap_finish: "glass"
+  collar: "ring"
+  texture: "smooth"
   source: "arden_red_door"

@@ -116,14 +116,16 @@ review_notes:
 - The house lists notes under 'Middle' rather than 'Heart'; recorded as heart. The middle list includes grapefruit and lemon and the base includes jasmine, exactly as the house prints them.
 - Launch year and perfumer are not on the house page and were not verified. The page was marked out of stock on a second Tommy URL.
 bottle:
-  body: "faceted"
+  body: "tall"
   shoulders: "chamfered"
-  glass: "#eef1ea"
-  juice: "#e6e6b4"
+  glass: "#f4f6ee"
+  opaque: false
+  juice: "#eaeab8"
   cap: "cylinder"
-  cap_colour: "#c9ccd0"
-  accent: "#b8bbc0"
+  cap_colour: "#c9ccd1"
   label: "printed"
   label_size: "large"
-  label_colour: "#d8203c"
+  label_colour: "#c8202f"
+  cap_finish: "metal"
+  collar: "ring"
   source: "t"

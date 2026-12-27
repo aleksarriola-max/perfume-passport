@@ -115,17 +115,19 @@ longevity:
 sillage:
   status: not_reported
 bottle:
-  body: rectangle
-  shoulders: square
-  glass: '#e8ecd0'
+  body: "tall"
+  shoulders: "square"
+  glass: "#f4f4f2"
   opaque: false
-  juice: '#b9b54a'
-  cap: block
-  cap_colour: '#141414'
-  label: band
-  label_size: large
-  label_colour: '#141414'
-  source: eris_page
+  juice: "#d8d868"
+  cap: "cylinder"
+  cap_colour: "#141414"
+  label: "band"
+  label_size: "small"
+  label_colour: "#1a1a1a"
+  cap_finish: "gloss"
+  collar: "ring"
+  source: "eris_page"
 image:
   status: placeholder
 sources:

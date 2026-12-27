@@ -84,13 +84,17 @@ review_notes:
 - Now Smell This (Dec 2015) covers the Reserve Blend editions but names no perfumer; launch year of this Reserve blend not
   verified from two sources.
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#eef1f0"
-  juice: "#e6ebe8"
+  glass: "#f3f4f4"
+  opaque: false
+  juice: "#eef0ee"
   cap: "block"
-  cap_colour: "#a8764a"
+  cap_colour: "#9a6f4a"
+  accent: "#7fc4b8"
   label: "plate"
   label_size: "small"
-  label_colour: "#f4f6f2"
+  label_colour: "#f4f8f6"
+  cap_finish: "wood"
+  label_shape: "rect"
   source: "h"

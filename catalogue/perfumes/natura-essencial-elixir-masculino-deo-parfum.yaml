@@ -69,13 +69,17 @@ review_notes:
 - 'Launch year and perfumer not verified: the house page gives neither, and no press source was looked up. Natura''s Essencial line has other products not written in this batch (Sentir Intenso, Atrai, Oud Vanilla and the feminine versions).'
 bottle:
   body: "faceted"
-  shoulders: "chamfered"
-  glass: "#ece4d4"
-  juice: "#c8780e"
+  shoulders: "square"
+  glass: "#5a3512"
+  opaque: false
+  juice: "#b8640f"
   cap: "block"
-  cap_colour: "#2a2220"
-  accent: "#b8903c"
+  cap_colour: "#1b1512"
+  accent: "#c9a24a"
   label: "printed"
   label_size: "small"
-  label_colour: "#e8d8b8"
+  label_colour: "#f0e6d8"
+  juice_bottom: "#5a2a0a"
+  cap_finish: "gloss"
+  collar: "ring"
   source: "nat_essencial-elixir-masculino"

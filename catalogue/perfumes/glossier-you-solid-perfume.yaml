@@ -98,12 +98,16 @@ review_notes:
 - 'Notes unlayered: the page says it is mostly base notes but labels no layers. The glossier.com (US) product page
   could not be fetched; the UK page was used.'
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#e6c3cc"
+  glass: "#f0c4cc"
   opaque: true
-  cap: "sculpted"
-  cap_colour: "#e3bcc6"
-  label: "printed"
+  cap: "flat"
+  cap_colour: "#f0c4cc"
+  label: "none"
   label_size: "small"
+  label_colour: "#f0c4cc"
+  cap_finish: "gloss"
+  collar: "none"
+  texture: "smooth"
   source: "glossier_you_solid"

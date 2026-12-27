@@ -81,14 +81,18 @@ review_notes:
 - 'Perfumer not verified: the page''s Artistic Director section (François Hénin) says Jacques Flori gave the incense a special
   touch, which does not clearly credit him as perfumer. Launch year is not stated.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#eef0ee"
-  juice: "#e0a93a"
+  glass: "#f2f2f0"
+  opaque: false
+  juice: "#ece3cc"
   cap: "block"
   cap_colour: "#141414"
-  accent: "#c9a45a"
-  label: "printed"
+  accent: "#c9a24f"
+  label: "plate"
   label_size: "large"
-  label_colour: "#c9922e"
+  label_colour: "#d9a53a"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
   source: "jv"

@@ -78,14 +78,19 @@ review_notes:
   as display. A Red limited edition is offered on the same page; not a separate passport. Launch year
   and perfumer are not on the page.
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#f4f0e0"
-  juice: "#f0e8c0"
+  glass: "#efe6c0"
+  opaque: false
+  juice: "#f0e4a8"
   cap: "cylinder"
-  cap_colour: "#e8b838"
-  accent: "#b8bcc4"
-  label: "band"
+  cap_colour: "#e8c050"
+  accent: "#c0c0c0"
+  label: "plate"
   label_size: "large"
-  label_colour: "#e4b44c"
+  label_colour: "#e0b860"
+  cap_finish: "gloss"
+  collar: "ring"
+  label_shape: "rect"
+  texture: "ribbed"
   source: "vp_dear_polly"

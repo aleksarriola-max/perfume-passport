@@ -99,12 +99,17 @@ review_notes:
 - No launch year or perfumer on the house page; not checked beyond it.
 bottle:
   body: "square"
-  shoulders: "square"
-  glass: "#eeeeee"
-  juice: "#e6c47a"
-  cap: "block"
-  cap_colour: "#f1ebe4"
+  shoulders: "rounded"
+  glass: "#f6f1e8"
+  opaque: false
+  juice: "#efdcae"
+  cap: "cylinder"
+  cap_colour: "#f5f0ea"
   label: "printed"
   label_size: "large"
-  label_colour: "#f5f0e6"
+  label_colour: "#8a6a3e"
+  juice_bottom: "#e0b36a"
+  cap_finish: "matte"
+  collar: "none"
+  texture: "smooth"
   source: "h"

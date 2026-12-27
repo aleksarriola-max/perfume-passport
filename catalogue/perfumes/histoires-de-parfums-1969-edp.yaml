@@ -87,13 +87,18 @@ review_notes:
 - 'Launch year and perfumer not verified: the house page gives neither (''1969'' is the name and theme). Press searches did
   not turn up two readable sources.'
 bottle:
-  body: "tall"
-  shoulders: "square"
-  glass: "#e8e2d0"
-  juice: "#d8b878"
+  body: "rectangle"
+  shoulders: "chamfered"
+  glass: "#f3efe0"
+  opaque: false
+  juice: "#e5cc8c"
   cap: "tall-cylinder"
-  cap_colour: "#141414"
+  cap_colour: "#101012"
+  accent: "#111111"
   label: "printed"
   label_size: "large"
-  label_colour: "#1a1a1a"
+  label_colour: "#f4f1e8"
+  cap_finish: "gloss"
+  collar: "none"
+  texture: "smooth"
   source: "hdp"

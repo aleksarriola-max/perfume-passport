@@ -102,11 +102,14 @@ review_notes:
 bottle:
   body: "cylinder"
   shoulders: "rounded"
-  glass: "#eef1f0"
+  glass: "#f6f7f8"
   opaque: false
-  juice: "#f3f3ec"
-  cap: "cylinder"
-  cap_colour: "#c2c4c6"
+  juice: "#f1f2f3"
+  cap: "tall-cylinder"
+  cap_colour: "#b9bcc1"
+  accent: "#222222"
   label: "printed"
   label_size: "small"
+  label_colour: "#f26b4e"
+  cap_finish: "metal"
   source: "cl_happy"

@@ -110,14 +110,19 @@ sources:
 review_notes:
   - Editorial values are a curator draft for Aleks to overwrite.
 bottle:
-  body: "round"
+  body: "oval"
   shoulders: "rounded"
-  glass: "#eef1f0"
+  glass: "#f7f1d8"
   opaque: false
-  juice: "#e0a81c"
+  juice: "#e2a912"
   cap: "dome"
-  cap_colour: "#e6e9ec"
-  accent: "#c9a24a"
-  label: "printed"
+  cap_colour: "#eef0f3"
+  accent: "#d4af5a"
+  label: "plate"
   label_size: "small"
+  label_colour: "#e8c04a"
+  juice_bottom: "#e8b820"
+  cap_finish: "glass"
+  collar: "ring"
+  label_shape: "oval"
   source: "vca_first"

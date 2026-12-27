@@ -96,11 +96,16 @@ review_notes:
 bottle:
   body: "sculpted"
   shoulders: "rounded"
-  glass: "#2a2f6e"
-  opaque: true
+  glass: "#f4f5f8"
+  opaque: false
+  juice: "#f0f1f6"
   cap: "sculpted"
-  cap_colour: "#eef0f4"
-  accent: "#f4f4f6"
-  label: "printed"
+  cap_colour: "#eef0f5"
+  accent: "#21307a"
+  label: "none"
   label_size: "small"
+  label_colour: "#e8e8ee"
+  glass_bottom: "#21307a"
+  cap_finish: "glass"
+  collar: "ring"
   source: "ag_cloud_intense"

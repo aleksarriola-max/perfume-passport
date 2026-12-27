@@ -99,12 +99,16 @@ review_notes:
 - 'Layers: the UK page''s Key Ingredients text labels each layer in so many words (the top, the heart, the base note), so the basis is published. The top sentence mentions a blue rose that the bergamot and grapefruit lift; rose is recorded once, in the heart, where the house names it as a note. Oriental incense is recorded as olibanum, as on other passports.'
 - 'Perfumer Michel Almairac is named on the house page. Launch year not verified: the house page gives none, and Shiseido has used the name Zen for an earlier perfume, so press would be needed to date this composition under D-014. None was looked up within the budget.'
 bottle:
-  body: "rectangle"
+  body: "square"
   shoulders: "square"
-  glass: "#f2eed2"
-  juice: "#ecdc8c"
+  glass: "#f3f1e6"
+  opaque: false
+  juice: "#ece6a6"
   cap: "block"
-  cap_colour: "#d4a870"
-  label: "printed"
+  cap_colour: "#dcb27c"
+  accent: "#c9a24f"
+  label: "none"
   label_size: "small"
+  label_colour: "#e8dca0"
+  cap_finish: "wood"
   source: "shiseido_zen_uk"

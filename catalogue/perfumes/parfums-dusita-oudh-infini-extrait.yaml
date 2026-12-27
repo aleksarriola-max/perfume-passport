@@ -115,14 +115,19 @@ review_notes:
 - Launch year disputed. The Silver Fox (May 2017) says Oudh Infini, Issara and Mélodie de l'Amour launched in March 2016 at Jovoy in Paris; CaFleureBon lists it under 2015, the year the brand was founded. 2016 shown as the first sale date; the 2015 claim is kept in other.
 - Perfumer Pissara Umavijani from CaFleureBon and Kafkaesque. The Silver Fox notes talk that she worked with a Grasse perfumer and team, so the credit is the house founder's; the house page itself names no one.
 bottle:
-  body: "square"
+  body: "rectangle"
   shoulders: "rounded"
-  glass: "#f0e0d6"
-  juice: "#b8401c"
+  glass: "#f2e6e0"
+  opaque: false
+  juice: "#b8401a"
   cap: "faceted"
-  cap_colour: "#d6b878"
-  accent: "#d6b878"
+  cap_colour: "#d2b46a"
+  accent: "#1a1a1a"
   label: "plate"
-  label_size: "large"
-  label_colour: "#f6f6f4"
+  label_size: "small"
+  label_colour: "#ffffff"
+  juice_bottom: "#9c2e12"
+  cap_finish: "metal"
+  collar: "ring"
+  label_shape: "rect"
   source: "h"

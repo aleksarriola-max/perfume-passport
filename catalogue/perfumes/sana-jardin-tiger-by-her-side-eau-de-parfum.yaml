@@ -92,11 +92,14 @@ review_notes:
 bottle:
   body: "rectangle"
   shoulders: "square"
-  glass: "#f2f2ee"
-  juice: "#dcc418"
+  glass: "#f3f3ef"
+  opaque: false
+  juice: "#e8c20a"
   cap: "sphere"
-  cap_colour: "#e8eaf0"
+  cap_colour: "#f1f1f4"
   label: "plate"
   label_size: "small"
   label_colour: "#ffffff"
+  cap_finish: "glass"
+  label_shape: "rect"
   source: "sj_tiger"

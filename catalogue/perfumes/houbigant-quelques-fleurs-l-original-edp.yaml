@@ -68,11 +68,16 @@ review_notes:
   Quelques Fleurs in 1912 and that L'Original honours that composition. L'Original is a modern version, so check
   whether it should count as its own launch (D-014).
 bottle:
-  body: "cylinder"
-  shoulders: "square"
-  glass: "#f2f2e8"
-  juice: "#f2e070"
+  body: "tall"
+  shoulders: "rounded"
+  glass: "#f5f0cc"
+  opaque: false
+  juice: "#f0e07a"
   cap: "cylinder"
-  cap_colour: "#c9a24a"
+  cap_colour: "#c9a95c"
+  accent: "#c9a95c"
   label: "none"
+  label_size: "small"
+  label_colour: "#f0e07a"
+  cap_finish: "metal"
   source: "h"

@@ -89,13 +89,18 @@ review_notes:
 - 'Concentration and the three layers come from the house''s own product page; the base layer is labelled ''soul notes'' and stored as base. Launch year and perfumer are not stated.'
 - Launch year and perfumer are not stated on the product page.
 bottle:
-  body: "cylinder"
+  body: "flask"
   shoulders: "rounded"
-  glass: "#eef0f0"
-  juice: "#f0e4e8"
+  glass: "#f1f3f3"
+  opaque: false
+  juice: "#f5e8ea"
   cap: "cylinder"
-  cap_colour: "#b8bcc4"
+  cap_colour: "#a8abb0"
   label: "plate"
-  label_size: "large"
-  label_colour: "#f0d8e0"
+  label_size: "small"
+  label_colour: "#f0c4c8"
+  cap_finish: "metal"
+  collar: "none"
+  label_shape: "rect"
+  texture: "smooth"
   source: "fr_lily_jasmine"
